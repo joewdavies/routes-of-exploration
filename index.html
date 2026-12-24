@@ -2,16 +2,27 @@
 <html lang="en">
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <title>Routes of Exploration | Interactive map of explorers' journeys</title>
-    <link rel="icon" href="data:," />
+    <meta name="description" content="Explore the history of exploration on an interactive map: the routes of voyages and expeditions, with their stories, stops and sources." />
+    <meta name="theme-color" content="#0d2e36" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230d2e36'/%3E%3Cg fill='none' stroke-width='4' stroke-linecap='round'%3E%3Cpath d='M5 23q5-13 11-7' stroke='%23f4623f'/%3E%3Cpath d='M20 16.500l1 0M27 9l0 0' stroke='%237fd6dc'/%3E%3C/g%3E%3C/svg%3E" />
   </head>
   <body>
-    <div id="map"></div>
-    <div id="bar">
-      <button id="projection" type="button">Flat map</button>
-      <p id="status" role="status"></p>
-    </div>
+    <header class="wordmark">
+      <h1>Routes of Exploration</h1>
+      <!-- The map's own code for certainty: documented, approximate, conjectural. -->
+      <svg aria-hidden="true" viewBox="0 0 164 6">
+        <path class="known" d="M2 3H66" />
+        <path class="supposed" d="M71 3h7m4 0h7m4 0h7m4 0h7" />
+        <path class="guessed" d="M116 3h0m6 0h0m6 0h0m6 0h0m6 0h0m6 0h0m6 0h0m6 0h0" />
+      </svg>
+    </header>
+    <div id="map" role="region" aria-label="Map of expedition routes"></div>
+    <main id="panel" class="panel"></main>
+    <div id="tools" class="tools"></div>
+    <div id="floating"></div>
+    <noscript>This map needs JavaScript.</noscript>
     <script type="module" src="/src/main.ts"></script>
   </body>
 </html>

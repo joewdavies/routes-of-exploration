@@ -1,0 +1,114 @@
+import { describe, expect, it } from 'vitest';
+import { eraOf } from '../src/data/eras.ts';
+import { formatDate, formatYears } from '../src/data/format.ts';
+import type { ExpeditionSummary } from '../src/data/types.ts';
+import { boundingCap, globeRadius, zoomForGlobeRadius } from '../src/geo/cap.ts';
+import { buildJourney } from '../src/geo/journey.ts';
+import { search } from '../src/state/search.ts';
+import { EMPTY, fromUrl, toUrl, type State } from '../src/state/state.ts';
+
+const make = (id: string, extra: Partial<ExpeditionSummary>): ExpeditionSummary => ({
+  id, name: id, leader: '', people: [], ships: [], startYear: 1800, endYear: 1801, regions: [], modes: ['sea'], places: [], focus: [0, 0], ...extra,
+});
+const index = [
+  make('ross', { name: "Ross's Antarctic expedition", leader: 'James Clark Ross', ships: ['HMS Erebus', 'HMS Terror'], startYear: 1839, regions: ['antarctic'] }),
+  make('franklin', { leader: 'John Franklin', ships: ['HMS Erebus', 'HMS Terror'], startYear: 1845, regions: ['arctic'], modes: ['sea', 'ice'] }),
+  make('hokulea', { name: 'Hōkūleʻa', leader: 'Mau Piailug', startYear: 1976, regions: ['pacific'], places: ['Papeʻete'] }),
+  make('xuanzang', { leader: 'Xuánzàng', startYear: 629, regions: ['asia'], modes: ['land'] }),
+];
+const ids = (patch: Partial<State>) => search(index, { ...EMPTY, ...patch }).map((r) => r.expedition.id);
+
+describe('search', () => {
+  it('returns everything, oldest first, without filters', () => {
+    expect(ids({})).toEqual(['xuanzang', 'ross', 'franklin', 'hokulea']);
+  });
+  it('finds explorers, ships and places, ignoring accents and case', () => {
+    expect(ids({ query: 'EREBUS' })).toEqual(['ross', 'franklin']);
+    expect(ids({ query: 'hokulea' })).toEqual(['hokulea']);
+    expect(ids({ query: 'xuanzang' })).toEqual(['xuanzang']);
+    expect(ids({ query: 'papeete' })).toEqual(['hokulea']);
+  });
+  it('needs every word, across fields', () => {
+    expect(ids({ query: 'ross terror' })).toEqual(['ross']);
+    expect(ids({ query: 'ross papeete' })).toEqual([]);
+  });
+  it('explains matches that the title does not show', () => {
+    const [ross] = search(index, { ...EMPTY, query: 'terror' });
+    expect(ross.reason).toBe('HMS Terror');
+    expect(search(index, { ...EMPTY, query: 'ross' })[0].reason).toBeUndefined();
+  });
+  it('combines filters: any within one, all across several', () => {
+    expect(ids({ eras: ['1800'] })).toEqual(['ross', 'franklin']);
+    expect(ids({ regions: ['arctic', 'asia'] })).toEqual(['xuanzang', 'franklin']);
+    expect(ids({ eras: ['1800'], modes: ['ice'] })).toEqual(['franklin']);
+  });
+});
+
+describe('URL', () => {
+  it('round-trips the whole state', () => {
+    const state: State = { selected: 'ross', query: 'erebus & terror', eras: ['1800', '1900'], regions: ['arctic'], modes: ['ice'], flat: true };
+    expect(fromUrl(toUrl(state), index)).toEqual(state);
+    expect(toUrl(EMPTY)).toBe('');
+  });
+  it('ignores values it does not know', () => {
+    expect(fromUrl('?expedition=nope&era=1800,x&region=moon&mode=&map=cube', index)).toEqual({ ...EMPTY, eras: ['1800'] });
+  });
+});
+
+describe('labels', () => {
+  it('formats partial dates and BCE years', () => {
+    expect(formatDate('1911-12-14')).toBe('14 December 1911');
+    expect(formatDate('1911-12')).toBe('December 1911');
+    expect(formatDate('-0325')).toBe('325 BCE');
+    expect(formatYears({ startYear: 1839, endYear: 1843 })).toBe('1839–1843');
+    expect(formatYears({ startYear: 1976, endYear: 1976 })).toBe('1976');
+  });
+  it('puts years in eras', () => {
+    expect([-325, 1399, 1400, 1799, 1911].map((y) => eraOf(y).id)).toEqual(['before-1400', 'before-1400', '1400', '1600', '1900']);
+  });
+});
+
+describe('boundingCap', () => {
+  it('centres routes across the antimeridian and over a pole', () => {
+    const pacific = boundingCap([[170, 0], [-170, 0]]);
+    expect(Math.abs(pacific.center[0])).toBeGreaterThan(179);
+    expect(pacific.radius).toBeCloseTo((10 * Math.PI) / 180, 2);
+    const pole = boundingCap([[0, -80], [90, -80], [180, -80], [-90, -80]]);
+    expect(pole.center[1]).toBeLessThan(-89);
+  });
+  it('gives the zoom for a globe size', () => {
+    expect(zoomForGlobeRadius(512 / (2 * Math.PI), 0, 85)).toBeCloseTo(0);
+    expect(zoomForGlobeRadius(100, 90, 85)).toBe(zoomForGlobeRadius(100, 85, 85));
+  });
+});
+
+describe('globeRadius', () => {
+  const [size, distance] = [200, 1200];
+  it('fits the whole globe by its visible edge', () => {
+    const radius = globeRadius(size, distance, Math.PI);
+    expect((distance * radius) / Math.sqrt((distance + radius) ** 2 - radius ** 2)).toBeCloseTo(size);
+  });
+  it('fits a small cap by its projected edge', () => {
+    const radius = globeRadius(size, distance, 0.2);
+    expect((distance * radius * Math.sin(0.2)) / (distance + radius * (1 - Math.cos(0.2)))).toBeCloseTo(size);
+    expect(radius).toBeGreaterThan(globeRadius(size, distance, 0.5));
+  });
+});
+
+describe('journey', () => {
+  const journey = buildJourney([
+    [{ lon: 0, lat: 0, stop: true }, { lon: 10, lat: 0 }],
+    [{ lon: 10, lat: 0 }, { lon: 40, lat: 0, stop: true }],
+  ]);
+  it('starts and ends at the ends', () => {
+    expect(journey.moment(0)).toMatchObject({ head: [0, 0], stop: 0, travelled: [0, 0] });
+    expect(journey.moment(1)).toMatchObject({ head: [40, 0], stop: 1 });
+  });
+  it('moves by distance, leg by leg', () => {
+    const half = journey.moment(0.5);
+    expect(half.head[0]).toBeCloseTo(20, 0);
+    expect(half.travelled[0]).toBeCloseTo((10 * Math.PI) / 180);
+    expect(half.travelled[1]).toBeCloseTo((10 * Math.PI) / 180);
+    expect(half.stop).toBe(0);
+  });
+});

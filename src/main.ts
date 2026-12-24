@@ -1,6 +1,20 @@
+import '@fontsource-variable/familjen-grotesk';
 import './style.css';
-import type { ExpeditionSummary, Routes } from './data/types.ts';
-import { AtlasMap, type LandFile } from './map/atlas-map.ts';
+import { formatDate } from './data/format.ts';
+import type { Expedition, ExpeditionSummary, Routes } from './data/types.ts';
+import type { AtlasMap } from './map/atlas-map.ts';
+import type { LandFile } from './map/style.ts';
+import { search } from './state/search.ts';
+import { EMPTY, fromUrl, toUrl, type State } from './state/state.ts';
+import { Browse } from './ui/browse.ts';
+import { Details } from './ui/details.ts';
+import { h } from './ui/dom.ts';
+import { Floating } from './ui/floating.ts';
+import { Panel } from './ui/panel.ts';
+import { playJourney } from './ui/player.ts';
+import { buildTools } from './ui/tools.ts';
+
+const byId = (id: string) => document.getElementById(id)!;
 
 async function load<T>(name: string): Promise<T> {
   const response = await fetch(`${import.meta.env.BASE_URL}data/${name}.json`);
@@ -8,20 +22,170 @@ async function load<T>(name: string): Promise<T> {
   return response.json();
 }
 
-const byId = (id: string) => document.getElementById(id)!;
+function explain(message: string): void {
+  byId('map').replaceChildren(h('p', { class: 'map-message' }, message));
+}
 
-const [land, routes, index] = await Promise.all([load<LandFile>('land'), load<Routes>('routes'), load<ExpeditionSummary[]>('index')]);
-const atlas = new AtlasMap(byId('map'), land, routes);
+async function start(): Promise<void> {
+  const mapFiles = Promise.all([import('./map/atlas-map.ts'), load<LandFile>('land'), load<Routes>('routes')]);
+  // Awaited below, after the list is usable; this only keeps an early failure from being reported as unhandled.
+  mapFiles.catch(() => {});
+  const index = await load<ExpeditionSummary[]>('index');
+  const position = new Map(index.map((e, i) => [e.id, i]));
+  let state = EMPTY;
+  let map: AtlasMap | undefined = undefined;
+  let hinted: string | undefined;
+  let stopPlaying: (() => void) | undefined;
+  /** The user has moved the map since it was last framed, so leave the view alone. */
+  let roaming = false;
 
-atlas.onPick = (hits) => {
-  const [first] = hits;
-  atlas.setStatuses((e) => (first === undefined ? 'normal' : e === first ? 'selected' : 'faded'));
-  byId('status').textContent = hits.map((e) => index[e].name).join(' / ');
-};
-atlas.onProjection = (projection) => {
-  byId('projection').textContent = projection === 'globe' ? 'Flat map' : 'Globe';
-};
-byId('projection').addEventListener('click', () => atlas.setProjection(atlas.projection === 'globe' ? 'mercator' : 'globe'));
+  const change = (patch: Partial<State>) => update({ ...state, ...patch });
+  const select = (id: string | undefined) => change({ selected: id });
 
-// Lets the browser tests move the camera; not part of the app.
-if (import.meta.env.MODE !== 'production' || location.hash === '#test') Object.assign(window, { atlas });
+  const browse = new Browse(index, {
+    change,
+    open: (id) => select(id),
+    hint: (id) => {
+      hinted = id;
+      showStatuses();
+    },
+  });
+  const details = new Details({
+    close: () => select(undefined),
+    play: () => (stopPlaying ? stopPlaying() : void play()),
+    goTo: (lon, lat) => {
+      stopPlaying?.();
+      map?.flyTo([lon, lat]);
+    },
+    retry: () => void showStory(state.selected!),
+  });
+  const panel = new Panel(byId('panel'), browse, details);
+  const floating = new Floating(byId('floating'));
+  const tools = buildTools(byId('tools'), () => change({ flat: !state.flat }));
+
+  function showStatuses(playing = false): void {
+    const shown = new Set(search(index, state).map((r) => position.get(r.expedition.id)));
+    const front = state.selected ?? hinted;
+    const selected = front === undefined ? undefined : position.get(front);
+    map?.setStatuses((e) => {
+      if (e === selected) return playing ? 'playing' : 'selected';
+      if (!shown.has(e)) return 'hidden';
+      return selected === undefined ? 'normal' : 'faded';
+    });
+  }
+
+  const stories = new Map<string, Expedition>();
+  async function showStory(id: string): Promise<void> {
+    try {
+      const story = stories.get(id) ?? (await load<Expedition>(`stories/${id}`));
+      stories.set(id, story);
+      if (state.selected !== id) return;
+      details.show(story);
+      const seen = new Set<string>();
+      const stops = story.legs.flatMap((l) => l.waypoints).filter((w) => w.stop && w.place && !seen.has(w.place) && seen.add(w.place));
+      map?.setStops(stops.map((w) => ({ lon: w.lon, lat: w.lat, place: w.place!, date: w.date ? formatDate(w.date) : '' })));
+    } catch {
+      if (state.selected === id) details.fail();
+    }
+  }
+
+  async function play(): Promise<void> {
+    const story = state.selected && stories.get(state.selected);
+    if (!story || !map) return;
+    // Partly drawn routes exist only in the globe renderer.
+    if (state.flat) change({ flat: false });
+    panel.setOpen(false);
+    showStatuses(true);
+    stopPlaying = playJourney(map, position.get(story.id)!, story, (caption) => details.setPlaying(true, caption), () => {
+      stopPlaying = undefined;
+      details.setPlaying(false);
+      showStatuses();
+      if (state.selected === story.id) frame();
+    });
+  }
+
+  function update(next: State, history: 'push' | 'replace' | 'none' = next.selected === state.selected ? 'replace' : 'push'): void {
+    const previous = state;
+    if (next.selected !== previous.selected) stopPlaying?.();
+    state = next;
+    if (history !== 'none') window.history[`${history}State`](null, '', `${location.pathname}${toUrl(state)}${location.hash}`);
+    floating.close();
+    browse.render(state, search(index, state));
+    tools.setFlat(state.flat);
+    map?.setProjection(state.flat ? 'mercator' : 'globe');
+    if (state.selected !== previous.selected) {
+      const summary = index.find((e) => e.id === state.selected);
+      document.title = summary ? `${summary.name} | Routes of Exploration` : TITLE;
+      hinted = undefined;
+      map?.setStops([]);
+      panel.show(summary ? 'details' : 'browse');
+      if (summary) {
+        details.open(summary);
+        panel.setOpen(true);
+        details.focus();
+        void showStory(summary.id);
+      } else {
+        browse.focus(previous.selected);
+      }
+      frame();
+    } else if (state.flat !== previous.flat) {
+      frame();
+    }
+    showStatuses();
+  }
+
+  /** Points the map at whatever is selected, or at everything. */
+  function frame(animate = true): void {
+    roaming = false;
+    map?.setPadding(panel.padding);
+    const selected = index.find((e) => e.id === state.selected);
+    if (selected) map?.fit(position.get(selected.id)!, selected.focus, animate);
+    else map?.showAll(animate);
+  }
+
+  const TITLE = document.title;
+  const initial = fromUrl(location.search, index);
+  update(initial, 'none');
+  window.addEventListener('popstate', () => update(fromUrl(location.search, index), 'none'));
+  document.addEventListener('keydown', (e) => {
+    if (e.key !== 'Escape') return;
+    if (stopPlaying) stopPlaying();
+    else if (!floating.close() && state.selected) select(undefined);
+  });
+  panel.onResize = () => {
+    if (!stopPlaying && !roaming) return frame();
+    map?.setPadding(panel.padding);
+    if (!stopPlaying) map?.recentre();
+  };
+
+  if (!document.createElement('canvas').getContext('webgl2')) {
+    explain('This browser cannot draw the map, because WebGL is switched off or not supported. Every expedition is still in the list.');
+    return;
+  }
+  const [{ AtlasMap: Atlas }, land, routes] = await mapFiles;
+  map = new Atlas(byId('map'), land, routes);
+  map.onProjection = (projection) => {
+    if (state.flat !== (projection === 'mercator')) change({ flat: projection === 'mercator' });
+  };
+  map.onGrab = () => (roaming = true);
+  map.onHover = (expedition, x, y) => floating.name(expedition === undefined ? undefined : index[expedition], x, y);
+  map.onPick = (hits, x, y) => {
+    if (stopPlaying) return;
+    const [first] = hits;
+    if (hits.length > 1) floating.choose(hits.slice(0, 5).map((e) => index[e]), x, y, select);
+    else if (first !== undefined) select(index[first].id);
+    else if (!floating.close()) select(undefined);
+  };
+  map.setProjection(state.flat ? 'mercator' : 'globe');
+  showStatuses();
+  frame(false);
+  if (state.selected) void showStory(state.selected);
+
+  // Lets the browser tests move the camera; not part of the app.
+  if (location.hash === '#test') Object.assign(window, { atlas: map });
+}
+
+start().catch((error) => {
+  console.error(error);
+  explain('The map did not load. Check your connection and reload the page.');
+});

@@ -1,0 +1,136 @@
+{
+  "id": "hokulea-tahiti-1976",
+  "name": "Hōkūleʻa to Tahiti",
+  "leader": "Mau Piailug and Kawika Kapahulehua",
+  "people": [
+    {
+      "name": "Mau Piailug",
+      "role": "navigator from Satawal, on the voyage south"
+    },
+    {
+      "name": "Kawika Kapahulehua",
+      "role": "captain, both ways"
+    },
+    {
+      "name": "James “Kimo” Lyman",
+      "role": "navigator on the return, using instruments"
+    },
+    {
+      "name": "Ben Finney",
+      "role": "anthropologist and crew member on the voyage south"
+    },
+    {
+      "name": "Nainoa Thompson",
+      "role": "crew member on the return"
+    }
+  ],
+  "ships": [
+    "Hōkūleʻa"
+  ],
+  "startYear": 1976,
+  "endYear": 1976,
+  "regions": [
+    "pacific",
+    "oceania"
+  ],
+  "summary": "A modern voyage made to test how the ancestors of Polynesians could have settled the Pacific. In 1976 the double-hulled canoe Hōkūleʻa, a replica of an ancient voyaging canoe, sailed from Maui to Tahiti. Mau Piailug of Satawal in Micronesia found the way without instruments, reading stars, sun, moon and swells. The lines here only join the known landfalls: they are not the canoe’s track.",
+  "outcome": "Hōkūleʻa reached Mataiva on 1 June and Tahiti on 4 June 1976. She returned to Hawaiʻi in July, navigated with modern instruments.",
+  "sources": [
+    {
+      "id": "finney",
+      "title": "Voyaging into Polynesia’s Past: Hawai‘i to Tahiti and Return, 1976",
+      "author": "Ben Finney",
+      "year": 1992,
+      "url": "https://archive.hokulea.com/finney76.html",
+      "licence": "Copyrighted; dates and facts cited only, no text or map copied"
+    },
+    {
+      "id": "wikipedia",
+      "title": "Wikipedia, Hōkūleʻa",
+      "url": "https://en.wikipedia.org/wiki/H%C5%8Dk%C5%ABle%CA%BBa",
+      "licence": "CC BY-SA 4.0 (facts only)"
+    },
+    {
+      "id": "wikidata",
+      "title": "Wikidata, coordinate locations (P625)",
+      "url": "https://www.wikidata.org/",
+      "licence": "CC0 1.0"
+    }
+  ],
+  "legs": [
+    {
+      "id": "maui-to-tahiti",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "finney",
+      "waypoints": [
+        {
+          "lon": -156.653,
+          "lat": 20.997,
+          "basis": "gazetteer",
+          "date": "1976-05-01",
+          "place": "Honolua Bay, Maui",
+          "ref": "Finney, \"Hawai‘i to Tahiti and Return: 1976\", bracketed voyage summary",
+          "source": "finney",
+          "coordSource": "wikidata",
+          "note": "Departure.",
+          "stop": true
+        },
+        {
+          "lon": -148.717,
+          "lat": -14.883,
+          "basis": "gazetteer",
+          "date": "1976-06-01",
+          "place": "Mataiva",
+          "ref": "Finney, \"Hawai‘i to Tahiti and Return: 1976\", bracketed voyage summary",
+          "source": "finney",
+          "coordSource": "wikidata",
+          "note": "First landfall, an atoll in the western Tuamotus.",
+          "stop": true
+        },
+        {
+          "lon": -149.569,
+          "lat": -17.54,
+          "basis": "gazetteer",
+          "date": "1976-06-04",
+          "place": "Papeete, Tahiti",
+          "ref": "Finney, \"Hawai‘i to Tahiti and Return: 1976\", bracketed voyage summary",
+          "source": "finney",
+          "coordSource": "wikidata",
+          "note": "Arrival, to a large welcoming crowd.",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "return-to-hawaii",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "wikipedia",
+      "waypoints": [
+        {
+          "lon": -149.569,
+          "lat": -17.54,
+          "basis": "gazetteer",
+          "date": "1976-07",
+          "place": "Papeete, Tahiti",
+          "ref": "Section \"Inaugural voyage (1976)\"",
+          "source": "wikipedia",
+          "coordSource": "wikidata",
+          "note": "Left on 4 or 5 July: accounts differ."
+        },
+        {
+          "lon": -157.857,
+          "lat": 21.305,
+          "basis": "gazetteer",
+          "date": "1976-07-26",
+          "place": "Honolulu",
+          "ref": "Section \"Inaugural voyage (1976)\"; photograph caption for Honolulu",
+          "source": "wikipedia",
+          "coordSource": "wikidata",
+          "note": "Arrival."
+        }
+      ]
+    }
+  ]
+}

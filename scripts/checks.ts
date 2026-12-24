@@ -5,6 +5,8 @@ import { expeditionSchema, type Expedition, type Leg } from './schema.ts';
 /** Generous sustained averages; anything faster is almost certainly a data error. */
 const MAX_KM_PER_DAY: Record<Leg['mode'], number> = { sea: 550, land: 120, ice: 110, river: 200, air: 5000 };
 const MAX_JUMP_KM: Record<Leg['mode'], number> = { sea: 3000, land: 1000, ice: 600, river: 600, air: 6000 };
+/** An ocean crossing whose track is not openly published is joined end to end, dashed, rather than given invented midpoints. */
+const MAX_UNRECORDED_SEA_JUMP_KM = 5000;
 /** Coastline and logged positions are both imprecise, so a leg may clip this much land in one go. */
 const LAND_TOLERANCE_KM = 80;
 /** A leg whose line is mostly our own shaping cannot claim to be documented. */
@@ -65,7 +67,7 @@ export function checkExpedition(raw: unknown, isLand: (p: Position) => boolean):
         const from: Position = [previous.lon, previous.lat];
         const km = distanceKm(from, here);
         sinceDated += km;
-        if (km > MAX_JUMP_KM[leg.mode]) errors.push(`${at(i)}: ${km.toFixed(0)} km jump`);
+        if (km > (leg.mode === 'sea' && leg.certainty !== 'documented' ? MAX_UNRECORDED_SEA_JUMP_KM : MAX_JUMP_KM[leg.mode])) errors.push(`${at(i)}: ${km.toFixed(0)} km jump`);
         // Sailing east across 180 degrees, a ship that corrects its calendar repeats a day.
         if (w.lon - previous.lon < -180) gainedDay = true;
         if (leg.mode === 'sea') {

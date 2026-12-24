@@ -39,8 +39,8 @@ test('land and sea around the poles have no gaps or spikes', async ({ page }) =>
     const rows = await pixels(page, { x: 270, y: Math.round(y) - 30, width: 60, height: 60 });
     return new Set(rows.flat().map((p) => p.join()));
   };
-  expect([...(await colours(-85))]).toEqual(['244,242,236']);
-  expect([...(await colours(85))]).toEqual(['223,230,232']);
+  expect([...(await colours(-87))]).toEqual(['26,71,81']);
+  expect([...(await colours(87))]).toEqual(['18,58,67']);
 });
 
 test('routes can be tapped at both poles, but not through the globe', async ({ page }) => {
@@ -93,7 +93,7 @@ test('dashes keep their length from the equator to the pole', async ({ page }) =
 
 test('the flat map stops at the limit and offers the globe', async ({ page }) => {
   await openWith(page, [{ points: [[90, -70], [90, -90], [100, -70]] }]);
-  await look(page, [90, -75], 1.5, 'mercator');
+  await look(page, [90, -83], 1.5, 'mercator');
   const marker = page.getByRole('button', { name: /goes to the South Pole/ });
   await expect(marker).toHaveCount(1);
   expect((await marker.boundingBox())!.height).toBeGreaterThanOrEqual(44);

@@ -1,14 +1,17 @@
+import type { Position } from 'geojson';
 import type { CustomLayerInterface, CustomRenderMethodInput, Map as MapLibreMap } from 'maplibre-gl';
 import { MERCATOR_LIMIT, type Certainty, type Routes } from '../data/types.ts';
 import { buildRibbon, FLOATS_PER_VERTEX, type Ribbon } from '../geo/ribbon.ts';
 import type { GlobeView } from '../geo/pick.ts';
-import { CASING_COLOR, CASING_WIDTH, DASH, eraColor, OPACITY, WIDTH, type Status } from './route-style.ts';
+import { eraOf } from '../data/eras.ts';
+import { CASING_COLOR, CASING_WIDTH, DASH, OPACITY, WIDTH, type Status } from './route-style.ts';
 
 /**
  * Draws on the globe what native line layers cannot:
  * - everything beyond the Mercator limit at 85.05 degrees;
  * - dashed and dotted legs along their whole length, because native dashes are measured in Mercator
- *   units and shrink towards the poles (to a quarter at 78 degrees when the view is centred on 30).
+ *   units and shrink towards the poles (to a quarter at 78 degrees when the view is centred on 30);
+ * - a journey being played back, which is cut off at the distance travelled so far.
  *
  * Width, antialiasing and blending follow MapLibre's own line shader, so a native line running into
  * the polar section shows no seam.
@@ -52,9 +55,10 @@ uniform float u_width;
 uniform vec2 u_dash;
 uniform float u_dash_radians_per_pixel;
 uniform float u_radians_per_pixel;
+uniform float u_travelled;
 out vec4 fragColor;
 void main() {
-  if (v_facing < 0.0) discard;
+  if (v_facing < 0.0 || v_distance > u_travelled) discard;
   float across = abs(v_side) * u_outset;
   float soft = v_gamma / u_pixel_ratio;
   float alpha = clamp((u_outset - across) / soft, 0.0, 1.0);
@@ -74,8 +78,11 @@ void main() {
 
 const UNIFORMS = [
   'u_matrix', 'u_clipping_plane', 'u_half_viewport', 'u_radians_per_pixel', 'u_outset', 'u_color',
-  'u_pixel_ratio', 'u_width', 'u_dash', 'u_dash_radians_per_pixel',
+  'u_pixel_ratio', 'u_width', 'u_dash', 'u_dash_radians_per_pixel', 'u_travelled',
 ] as const;
+
+/** Longer than any leg could be, in radians. */
+const FULL_LENGTH = 1e6;
 
 type Pass = 'routes' | 'casing' | 'selected';
 
@@ -85,6 +92,8 @@ interface Drawable {
   color: string;
   firstIndex: number;
   indexCount: number;
+  /** The whole leg, for playback, where the native layer would draw most of it. */
+  playbackOnly: boolean;
 }
 
 interface Program {
@@ -97,6 +106,8 @@ interface Program {
 export class GlobeRoutes {
   /** The camera of the latest globe frame, for picking. */
   view: GlobeView | undefined;
+  /** During playback: how far each leg has been travelled, in radians. */
+  travelled = new Map<number, number>();
   private readonly ribbon: Ribbon = { vertices: [], indices: [] };
   private readonly drawables: Drawable[] = [];
 
@@ -105,13 +116,19 @@ export class GlobeRoutes {
     private readonly statusOf: (leg: number) => Status,
   ) {
     for (const { id, properties, geometry } of routes.features) {
-      const solid = properties.certainty === 'documented';
-      const lines = solid ? properties.beyond.map((i) => geometry.coordinates[i]) : geometry.coordinates;
-      const firstIndex = this.ribbon.indices.length;
-      buildRibbon(lines, this.ribbon);
-      const indexCount = this.ribbon.indices.length - firstIndex;
-      if (indexCount > 0) {
-        this.drawables.push({ leg: Number(id), certainty: properties.certainty, color: eraColor(properties.startYear), firstIndex, indexCount });
+      const add = (lines: Position[][], playbackOnly: boolean) => {
+        const firstIndex = this.ribbon.indices.length;
+        buildRibbon(lines, this.ribbon);
+        const indexCount = this.ribbon.indices.length - firstIndex;
+        if (indexCount === 0) return;
+        const color = eraOf(properties.startYear).color;
+        this.drawables.push({ leg: Number(id), certainty: properties.certainty, color, firstIndex, indexCount, playbackOnly });
+      };
+      if (properties.certainty === 'documented') {
+        add(properties.beyond.map((i) => geometry.coordinates[i]), false);
+        add(geometry.coordinates, true);
+      } else {
+        add(geometry.coordinates, false);
       }
     }
   }
@@ -218,7 +235,13 @@ export class GlobeRoutes {
     };
     for (const d of this.drawables) {
       const status = this.statusOf(d.leg);
-      if (status === 'hidden' || (status === 'selected') === (pass === 'routes')) continue;
+      const playing = status === 'playing';
+      if (status === 'hidden' || (d.playbackOnly && !playing)) continue;
+      const front = status === 'selected' || playing;
+      if (front === (pass === 'routes')) continue;
+      // While playing, a solid leg is drawn whole by its playback copy, so skip its polar part.
+      if (playing && !d.playbackOnly && d.certainty === 'documented') continue;
+      gl.uniform1f(uniforms.u_travelled, playing ? (this.travelled.get(d.leg) ?? 0) : FULL_LENGTH);
       if (pass === 'casing') stroke(d, CASING_WIDTH, CASING_COLOR, 1, DASH.documented);
       else stroke(d, WIDTH[status], d.color, OPACITY[status], DASH[d.certainty]);
     }

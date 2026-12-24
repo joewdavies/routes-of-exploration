@@ -1,0 +1,1059 @@
+{
+  "id": "lewis-clark-1804",
+  "name": "Lewis and Clark Expedition",
+  "leader": "Meriwether Lewis and William Clark",
+  "people": [
+    {
+      "name": "Sacagawea",
+      "role": "Lemhi Shoshone woman who interpreted and knew parts of the country"
+    },
+    {
+      "name": "Toussaint Charbonneau",
+      "role": "interpreter; husband of Sacagawea"
+    },
+    {
+      "name": "York",
+      "role": "member of the party, enslaved by Clark"
+    },
+    {
+      "name": "George Drouillard",
+      "role": "interpreter and hunter"
+    },
+    {
+      "name": "Toby (Old Toby)",
+      "role": "Shoshone guide over the mountains in 1805"
+    },
+    {
+      "name": "Cameahwait",
+      "role": "Lemhi Shoshone chief who supplied horses"
+    },
+    {
+      "name": "Twisted Hair",
+      "role": "Nez Perce chief who cared for the horses over the winter"
+    },
+    {
+      "name": "Yellept",
+      "role": "Walla Walla chief who helped the party cross the Columbia"
+    }
+  ],
+  "ships": [],
+  "startYear": 1804,
+  "endYear": 1806,
+  "regions": [
+    "north-america"
+  ],
+  "summary": "A United States government expedition up the Missouri, over the Rocky Mountains to the Pacific and back. It crossed the homelands of many nations, among them the Otoe, Arikara, Mandan, Hidatsa, Lemhi Shoshone, Salish, Nez Perce, Walla Walla, Chinook and Clatsop, and depended on their food, horses and directions. Sacagawea, a Lemhi Shoshone woman, travelled with it. On the way home Lewis and Clark took separate routes.",
+  "outcome": "The party reached St Louis in September 1806 with journals, maps and notes on plants, animals and peoples. One member, Charles Floyd, had died in 1804.",
+  "sources": [
+    {
+      "id": "journals",
+      "title": "The Journals of Lewis and Clark, 1804-1806 (Project Gutenberg eBook 8419)",
+      "author": "Meriwether Lewis and William Clark",
+      "url": "https://www.gutenberg.org/ebooks/8419",
+      "licence": "Public domain in the USA"
+    },
+    {
+      "id": "wikidata",
+      "title": "Wikidata, coordinate locations (P625)",
+      "url": "https://www.wikidata.org/",
+      "licence": "CC0 1.0"
+    },
+    {
+      "id": "wikipedia",
+      "title": "Wikipedia, used to check modern names (Sacagawea, Drouillard, Salish, site identifications)",
+      "url": "https://en.wikipedia.org/wiki/Lewis_and_Clark_Expedition",
+      "licence": "CC BY-SA 4.0 (facts only)"
+    }
+  ],
+  "legs": [
+    {
+      "id": "missouri-1804",
+      "mode": "river",
+      "certainty": "documented",
+      "source": "journals",
+      "waypoints": [
+        {
+          "lon": -90.1012,
+          "lat": 38.8027,
+          "basis": "gazetteer",
+          "date": "1804-05-14",
+          "place": "Camp Dubois",
+          "note": "Winter camp by the Mississippi; the party set out up the Missouri.",
+          "ref": "Journals, Clark, 14 May 1804",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -90.5117,
+          "lat": 38.7886,
+          "basis": "gazetteer",
+          "date": "1804-05-16",
+          "place": "St Charles",
+          "ref": "Journals, Clark, 16 May 1804",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -91.5496,
+          "lat": 38.6742,
+          "basis": "gazetteer",
+          "date": "1804-05-27",
+          "place": "Mouth of the Gasconade",
+          "ref": "Journals, Clark, 27 May 1804",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -91.9453,
+          "lat": 38.5969,
+          "basis": "gazetteer",
+          "date": "1804-06-01",
+          "place": "Mouth of the Osage",
+          "ref": "Journals, Clark, 1 June 1804",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -94.6105,
+          "lat": 39.1165,
+          "basis": "gazetteer",
+          "date": "1804-06-26",
+          "place": "Mouth of the Kansas River",
+          "ref": "Journals, Clark, 26 June 1804",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -95.881,
+          "lat": 41.052,
+          "basis": "gazetteer",
+          "date": "1804-07-21",
+          "place": "Mouth of the Platte",
+          "ref": "Journals, Clark, 21 July 1804",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -96.0125,
+          "lat": 41.4522,
+          "basis": "gazetteer",
+          "date": "1804-08-03",
+          "place": "Council Bluff",
+          "note": "First council with Otoe and Missouria leaders.",
+          "ref": "Journals, Clark, 3 August 1804",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -96.3775,
+          "lat": 42.4626,
+          "basis": "gazetteer",
+          "date": "1804-08-20",
+          "place": "Floyd's Bluff",
+          "note": "Sergeant Charles Floyd died here.",
+          "ref": "Journals, Clark, 20 August 1804",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -100.368,
+          "lat": 44.3544,
+          "basis": "gazetteer",
+          "date": "1804-09-25",
+          "place": "Mouth of the Teton (Bad) River",
+          "note": "A tense meeting with the Teton Sioux (Lakota), who controlled this stretch of the river.",
+          "ref": "Journals, Clark, 25 September 1804",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -100.4672,
+          "lat": 45.5756,
+          "basis": "gazetteer",
+          "date": "1804-10-08",
+          "place": "Arikara villages",
+          "note": "Arikara towns, by the Grand River.",
+          "ref": "Journals, Clark, 8 October 1804",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -101.3858,
+          "lat": 47.3542,
+          "basis": "gazetteer",
+          "date": "1804-10-27",
+          "place": "Mandan and Hidatsa villages",
+          "ref": "Journals, Clark, 27 October 1804",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -101.286,
+          "lat": 47.2961,
+          "basis": "gazetteer",
+          "date": "1804-11-02",
+          "place": "Fort Mandan",
+          "note": "Winter quarters among the Mandan and Hidatsa. Toussaint Charbonneau and Sacagawea joined here.",
+          "ref": "Journals, Lewis, 2 November 1804",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "fort-mandan-to-great-falls",
+      "mode": "river",
+      "certainty": "documented",
+      "source": "journals",
+      "waypoints": [
+        {
+          "lon": -101.286,
+          "lat": 47.2961,
+          "basis": "gazetteer",
+          "date": "1805-04-07",
+          "place": "Fort Mandan",
+          "ref": "Journals, Lewis, 7 April 1805",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -102.7231,
+          "lat": 47.5781,
+          "basis": "gazetteer",
+          "date": "1805-04-12",
+          "place": "Mouth of the Little Missouri",
+          "ref": "Journals, Lewis, 12 April 1805",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -103.982,
+          "lat": 47.978,
+          "basis": "gazetteer",
+          "date": "1805-04-26",
+          "place": "Mouth of the Yellowstone",
+          "ref": "Journals, Lewis, 26 April 1805",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -106.319,
+          "lat": 48.056,
+          "basis": "gazetteer",
+          "date": "1805-05-08",
+          "place": "Mouth of the Milk River",
+          "ref": "Journals, Lewis, 8 May 1805",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -107.913,
+          "lat": 47.424,
+          "basis": "gazetteer",
+          "date": "1805-05-20",
+          "place": "Mouth of the Musselshell",
+          "ref": "Journals, Clark, 20 May 1805",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -110.4906,
+          "lat": 47.93,
+          "basis": "gazetteer",
+          "date": "1805-06-03",
+          "place": "Mouth of the Marias",
+          "note": "Days were spent deciding which fork was the Missouri.",
+          "ref": "Journals, Lewis, 3 June 1805",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -111.123,
+          "lat": 47.57,
+          "basis": "gazetteer",
+          "date": "1805-06-13",
+          "place": "Great Falls of the Missouri",
+          "note": "The falls forced a portage of about a month, boats included.",
+          "ref": "Journals, Lewis, 13 June 1805",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "great-falls-portage",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "journals",
+      "waypoints": [
+        {
+          "lon": -111.123,
+          "lat": 47.57,
+          "basis": "derived",
+          "date": "1805-06-16",
+          "place": "Lower portage camp, below the falls",
+          "note": "Camp below the falls; placed at the falls themselves.",
+          "ref": "Journals, Lewis, 16 June 1805",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -111.2864,
+          "lat": 47.5036,
+          "basis": "derived",
+          "date": "1805-07-15",
+          "place": "Upper portage camp, above the falls",
+          "note": "Camp near White Bear Islands, above the falls; placed at the present city of Great Falls.",
+          "ref": "Journals, Clark, 15 July 1805",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "upper-missouri",
+      "mode": "river",
+      "certainty": "documented",
+      "source": "journals",
+      "waypoints": [
+        {
+          "lon": -111.2864,
+          "lat": 47.5036,
+          "basis": "derived",
+          "date": "1805-07-15",
+          "place": "Upper portage camp, above the falls",
+          "note": "Camp near White Bear Islands; placed at the present city of Great Falls.",
+          "ref": "Journals, Clark, 15 July 1805",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -111.967,
+          "lat": 46.8833,
+          "basis": "gazetteer",
+          "date": "1805-07-19",
+          "place": "Gates of the Rocky Mountains",
+          "ref": "Journals, Lewis, 19 July 1805",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -111.498,
+          "lat": 45.9207,
+          "basis": "gazetteer",
+          "date": "1805-07-27",
+          "place": "Three Forks of the Missouri",
+          "note": "Sacagawea had been taken captive from near here some five years earlier.",
+          "ref": "Journals, Lewis, 27 July 1805",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -112.341,
+          "lat": 45.5614,
+          "basis": "gazetteer",
+          "date": "1805-08-06",
+          "place": "Mouth of the Wisdom (Big Hole) River",
+          "ref": "Journals, Lewis, 6 August 1805",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -112.4597,
+          "lat": 45.3863,
+          "basis": "gazetteer",
+          "date": "1805-08-10",
+          "place": "Beaver's Head",
+          "note": "Sacagawea recognised the Beaver's Head and said her people's summer country was not far off.",
+          "ref": "Journals, Lewis, 10 August 1805",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -112.857,
+          "lat": 45,
+          "basis": "gazetteer",
+          "date": "1805-08-17",
+          "place": "Camp Fortunate",
+          "note": "Meeting with the Lemhi Shoshone, whose chief Cameahwait was Sacagawea’s brother. They supplied horses.",
+          "ref": "Journals, Lewis, 17 August 1805",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "over-the-mountains",
+      "mode": "land",
+      "certainty": "documented",
+      "source": "journals",
+      "waypoints": [
+        {
+          "lon": -112.857,
+          "lat": 45,
+          "basis": "gazetteer",
+          "date": "1805-08-24",
+          "place": "Camp Fortunate",
+          "ref": "Journals, Lewis, 24 August 1805",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -113.445,
+          "lat": 44.9742,
+          "basis": "gazetteer",
+          "date": "1805-08-26",
+          "place": "Lemhi Pass",
+          "note": "Lewis, going ahead, had first crossed on 12 August.",
+          "ref": "Journals, Lewis, 26 August 1805",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -113.994,
+          "lat": 45.4061,
+          "basis": "derived",
+          "date": "1805-08-30",
+          "place": "Down the Salmon River, by the North Fork",
+          "note": "The party set out down the river with its old Shoshone guide; the point at the North Fork is our estimate of the turn north.",
+          "ref": "Journals, Clark, 30 August 1805",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -113.958,
+          "lat": 45.845,
+          "basis": "derived",
+          "date": "1805-09-04",
+          "place": "Ross's Hole",
+          "note": "The Salish welcomed the party and traded horses.",
+          "ref": "Journals, Clark, 4 September 1805",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -114.0806,
+          "lat": 46.7389,
+          "basis": "gazetteer",
+          "date": "1805-09-09",
+          "place": "Travelers' Rest",
+          "note": "Camp on Lolo Creek before the Bitterroot crossing.",
+          "ref": "Journals, Clark, 9 September 1805",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -114.5803,
+          "lat": 46.6354,
+          "basis": "derived",
+          "date": "1805-09-13",
+          "place": "Lolo Trail",
+          "note": "Crossed by way of the hot springs and pass; the day is from the journal, the point is the present Lolo Pass.",
+          "ref": "Journals, Clark, 13 September 1805",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -115.933,
+          "lat": 46.3667,
+          "basis": "gazetteer",
+          "date": "1805-09-20",
+          "place": "Weippe Prairie",
+          "note": "Hungry after the mountains, the party was fed by the Nez Perce.",
+          "ref": "Journals, Clark, 20 September 1805",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -116.2589,
+          "lat": 46.4856,
+          "basis": "derived",
+          "date": "1805-09-26",
+          "place": "Canoe Camp, at the forks of the Clearwater",
+          "note": "The journal puts the camp opposite the forks; placed near present Orofino. Canoes were built here.",
+          "ref": "Journals, Clark, 26 September 1805",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "to-the-pacific",
+      "mode": "river",
+      "certainty": "documented",
+      "source": "journals",
+      "waypoints": [
+        {
+          "lon": -116.2589,
+          "lat": 46.4856,
+          "basis": "derived",
+          "date": "1805-10-07",
+          "place": "Canoe Camp, at the forks of the Clearwater",
+          "note": "Placed near present Orofino.",
+          "ref": "Journals, Clark, 7 October 1805",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -117.037,
+          "lat": 46.425,
+          "basis": "gazetteer",
+          "date": "1805-10-10",
+          "place": "Meeting of the Clearwater and Snake",
+          "ref": "Journals, Clark, 10 October 1805",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -119.041,
+          "lat": 46.2001,
+          "basis": "gazetteer",
+          "date": "1805-10-16",
+          "place": "Meeting of the Snake and Columbia",
+          "ref": "Journals, Clark, 16 October 1805",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -120.9779,
+          "lat": 45.6494,
+          "basis": "gazetteer",
+          "date": "1805-10-23",
+          "place": "Celilo Falls",
+          "note": "A great Native fishing and trading place; the canoes were hauled round the falls.",
+          "ref": "Journals, Clark, 23 October 1805",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -121.1881,
+          "lat": 45.6069,
+          "basis": "derived",
+          "date": "1805-10-25",
+          "place": "Rock Fort camp, The Dalles",
+          "note": "Camp on a rock below the narrows, matched to the Rock Fort site.",
+          "ref": "Journals, Clark, 25 October 1805",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -121.9017,
+          "lat": 45.6671,
+          "basis": "gazetteer",
+          "date": "1805-10-31",
+          "place": "Cascades of the Columbia",
+          "ref": "Journals, Clark, 31 October 1805",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -122.401,
+          "lat": 45.5681,
+          "basis": "gazetteer",
+          "date": "1805-11-03",
+          "place": "Mouth of the Quicksand (Sandy) River",
+          "ref": "Journals, Clark, 3 November 1805",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -123.5872,
+          "lat": 46.2581,
+          "basis": "derived",
+          "date": "1805-11-07",
+          "place": "Camp opposite Pillar Rock",
+          "note": "The day Clark wrote that the ocean was in view; this was still the wide estuary. The camp faced a rock matched to Pillar Rock.",
+          "ref": "Journals, Clark, 7 November 1805",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -123.863,
+          "lat": 46.25,
+          "basis": "derived",
+          "date": "1805-11-10",
+          "place": "Dismal Nitch",
+          "note": "Storms pinned the party against the north shore; matched to the cove now called Dismal Nitch.",
+          "ref": "Journals, Clark, 10 November 1805",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -123.8803,
+          "lat": 46.1336,
+          "basis": "gazetteer",
+          "date": "1805-12-07",
+          "place": "Fort Clatsop",
+          "note": "Winter quarters in Clatsop country, south of the Columbia.",
+          "ref": "Journals, Clark, 7 December 1805",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "return-columbia",
+      "mode": "river",
+      "certainty": "documented",
+      "source": "journals",
+      "waypoints": [
+        {
+          "lon": -123.8803,
+          "lat": 46.1336,
+          "basis": "gazetteer",
+          "date": "1806-03-23",
+          "place": "Fort Clatsop",
+          "ref": "Journals, Lewis, 23 March 1806",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -122.401,
+          "lat": 45.5681,
+          "basis": "gazetteer",
+          "date": "1806-04-02",
+          "place": "Mouth of the Quicksand (Sandy) River",
+          "ref": "Journals, Lewis, 2 April 1806",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -121.9017,
+          "lat": 45.6671,
+          "basis": "gazetteer",
+          "date": "1806-04-11",
+          "place": "Cascades of the Columbia",
+          "ref": "Journals, Lewis, 11 April 1806",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -121.1881,
+          "lat": 45.6069,
+          "basis": "derived",
+          "date": "1806-04-15",
+          "place": "Rock Fort camp, The Dalles",
+          "note": "The camp they had called Rock Fort.",
+          "ref": "Journals, Lewis, 15 April 1806",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -120.9779,
+          "lat": 45.6494,
+          "basis": "gazetteer",
+          "date": "1806-04-21",
+          "place": "Celilo Falls",
+          "note": "The canoes were given up and the journey continued with horses.",
+          "ref": "Journals, Lewis, 21 April 1806",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "return-overland",
+      "mode": "land",
+      "certainty": "documented",
+      "source": "journals",
+      "waypoints": [
+        {
+          "lon": -120.9779,
+          "lat": 45.6494,
+          "basis": "gazetteer",
+          "date": "1806-04-22",
+          "place": "Celilo Falls",
+          "ref": "Journals, Lewis, 22 April 1806",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -118.906,
+          "lat": 46.0844,
+          "basis": "derived",
+          "date": "1806-04-27",
+          "place": "Walla Walla village",
+          "note": "The village of the Walla Walla chief Yellept, placed at present Wallula. Yellept lent canoes to cross the river.",
+          "ref": "Journals, Lewis, 27 April 1806",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -116.0096,
+          "lat": 46.2225,
+          "basis": "gazetteer",
+          "date": "1806-05-14",
+          "place": "Long Camp, Kamiah",
+          "note": "Weeks among the Nez Perce waiting for the mountain snow to melt.",
+          "ref": "Journals, Lewis, 14 May 1806",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -115.933,
+          "lat": 46.3667,
+          "basis": "gazetteer",
+          "date": "1806-06-10",
+          "place": "Weippe Prairie",
+          "ref": "Journals, Lewis, 10 June 1806",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -114.5803,
+          "lat": 46.6354,
+          "basis": "derived",
+          "date": "1806-06-29",
+          "place": "Lolo Trail",
+          "note": "Crossed with Nez Perce guides; the point is the present Lolo Pass.",
+          "ref": "Journals, Lewis, 29 June 1806",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -114.0806,
+          "lat": 46.7389,
+          "basis": "gazetteer",
+          "date": "1806-06-30",
+          "place": "Travelers' Rest",
+          "note": "Here the party divided.",
+          "ref": "Journals, Lewis, 30 June 1806",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "lewis-marias",
+      "mode": "land",
+      "certainty": "documented",
+      "source": "journals",
+      "waypoints": [
+        {
+          "lon": -114.0806,
+          "lat": 46.7389,
+          "basis": "gazetteer",
+          "date": "1806-07-03",
+          "place": "Travelers' Rest",
+          "ref": "Journals, Lewis, 3 July 1806",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -112.429,
+          "lat": 47.1428,
+          "basis": "gazetteer",
+          "date": "1806-07-07",
+          "place": "Lewis and Clark Pass",
+          "note": "Lewis crossed the divide here by a road the Nez Perce guides had described.",
+          "ref": "Journals, Lewis, 7 July 1806",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -111.2864,
+          "lat": 47.5036,
+          "basis": "derived",
+          "date": "1806-07-11",
+          "place": "White Bear Islands, above the falls",
+          "note": "Placed at the present city of Great Falls.",
+          "ref": "Journals, Lewis, 11 July 1806",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -112.8056,
+          "lat": 48.6656,
+          "basis": "gazetteer",
+          "date": "1806-07-22",
+          "place": "Camp Disappointment",
+          "note": "Lewis’s farthest point up the Marias system.",
+          "ref": "Journals, Lewis, 22 July 1806",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -112.4667,
+          "lat": 48.4667,
+          "basis": "gazetteer",
+          "date": "1806-07-27",
+          "place": "Two Medicine Fight Site",
+          "note": "A clash with a group of young Blackfeet (Piegan) men, two of whom were killed.",
+          "ref": "Journals, Lewis, 27 July 1806",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -110.4997,
+          "lat": 47.9372,
+          "basis": "gazetteer",
+          "place": "Mouth of the Marias",
+          "note": "Reached on 28 July after riding through most of the previous day and night.",
+          "ref": "Journals, Lewis, 28 July 1806",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "lewis-missouri",
+      "mode": "river",
+      "certainty": "documented",
+      "source": "journals",
+      "waypoints": [
+        {
+          "lon": -110.4997,
+          "lat": 47.9372,
+          "basis": "gazetteer",
+          "date": "1806-07-28",
+          "place": "Mouth of the Marias",
+          "ref": "Journals, Lewis, 28 July 1806",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -107.913,
+          "lat": 47.424,
+          "basis": "gazetteer",
+          "date": "1806-08-01",
+          "place": "Mouth of the Musselshell",
+          "ref": "Journals, Lewis, 1 August 1806",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -106.319,
+          "lat": 48.056,
+          "basis": "gazetteer",
+          "date": "1806-08-04",
+          "place": "Mouth of the Milk River",
+          "ref": "Journals, Lewis, 4 August 1806",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -103.982,
+          "lat": 47.978,
+          "basis": "gazetteer",
+          "date": "1806-08-07",
+          "place": "Mouth of the Yellowstone",
+          "ref": "Journals, Lewis, 7 August 1806",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -101.3858,
+          "lat": 47.3542,
+          "basis": "gazetteer",
+          "date": "1806-08-14",
+          "place": "Mandan and Hidatsa villages",
+          "ref": "Journals, Clark, 14 August 1806",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "clark-to-three-forks",
+      "mode": "land",
+      "certainty": "documented",
+      "source": "journals",
+      "waypoints": [
+        {
+          "lon": -114.0806,
+          "lat": 46.7389,
+          "basis": "gazetteer",
+          "date": "1806-07-03",
+          "place": "Travelers' Rest",
+          "ref": "Journals, Clark, 3 July 1806",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -113.4089,
+          "lat": 45.3681,
+          "basis": "derived",
+          "date": "1806-07-07",
+          "place": "Hot spring in the Big Hole valley",
+          "note": "Clark’s Hot Spring Valley; the spring is taken to be the one at present Jackson. Sacagawea knew this country.",
+          "ref": "Journals, Clark, 7 July 1806",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -112.857,
+          "lat": 45,
+          "basis": "gazetteer",
+          "date": "1806-07-08",
+          "place": "Camp Fortunate",
+          "note": "Canoes left here the year before were recovered.",
+          "ref": "Journals, Clark, 8 July 1806",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "clark-beaverhead",
+      "mode": "river",
+      "certainty": "documented",
+      "source": "journals",
+      "waypoints": [
+        {
+          "lon": -112.857,
+          "lat": 45,
+          "basis": "gazetteer",
+          "date": "1806-07-10",
+          "place": "Camp Fortunate",
+          "ref": "Journals, Clark, 10 July 1806",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -111.498,
+          "lat": 45.9207,
+          "basis": "gazetteer",
+          "date": "1806-07-13",
+          "place": "Three Forks of the Missouri",
+          "ref": "Journals, Clark, 13 July 1806",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "clark-to-yellowstone",
+      "mode": "land",
+      "certainty": "documented",
+      "source": "journals",
+      "waypoints": [
+        {
+          "lon": -111.498,
+          "lat": 45.9207,
+          "basis": "gazetteer",
+          "date": "1806-07-13",
+          "place": "Three Forks of the Missouri",
+          "ref": "Journals, Clark, 13 July 1806",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -110.808,
+          "lat": 45.6672,
+          "basis": "derived",
+          "date": "1806-07-15",
+          "place": "Bozeman Pass",
+          "note": "The journal describes a low gap between the Gallatin and Yellowstone waters, taken to be Bozeman Pass.",
+          "ref": "Journals, Clark, 15 July 1806",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -110.5667,
+          "lat": 45.6583,
+          "basis": "derived",
+          "date": "1806-07-15",
+          "place": "Yellowstone River",
+          "note": "Where Clark came to the Yellowstone, placed at present Livingston.",
+          "ref": "Journals, Clark, 15 July 1806",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -108.715,
+          "lat": 45.65,
+          "basis": "derived",
+          "date": "1806-07-24",
+          "place": "Mouth of Clark's Fork",
+          "note": "Canoes were built a little way upstream of here; the building camp is not placed.",
+          "ref": "Journals, Clark, 24 July 1806",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "clark-yellowstone",
+      "mode": "river",
+      "certainty": "documented",
+      "source": "journals",
+      "waypoints": [
+        {
+          "lon": -108.715,
+          "lat": 45.65,
+          "basis": "gazetteer",
+          "date": "1806-07-24",
+          "place": "Mouth of Clark's Fork",
+          "ref": "Journals, Clark, 24 July 1806",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -108.006,
+          "lat": 45.9953,
+          "basis": "gazetteer",
+          "date": "1806-07-25",
+          "place": "Pompey's Pillar",
+          "note": "Clark wrote that he marked his name and the date on the rock.",
+          "ref": "Journals, Clark, 25 July 1806",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -107.4743,
+          "lat": 46.1546,
+          "basis": "gazetteer",
+          "date": "1806-07-26",
+          "place": "Mouth of the Bighorn",
+          "ref": "Journals, Clark, 26 July 1806",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -103.982,
+          "lat": 47.978,
+          "basis": "gazetteer",
+          "date": "1806-08-03",
+          "place": "Mouth of the Yellowstone",
+          "ref": "Journals, Clark, 3 August 1806",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -101.3858,
+          "lat": 47.3542,
+          "basis": "gazetteer",
+          "date": "1806-08-14",
+          "place": "Mandan and Hidatsa villages",
+          "ref": "Journals, Clark, 14 August 1806",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "home-1806",
+      "mode": "river",
+      "certainty": "documented",
+      "source": "journals",
+      "waypoints": [
+        {
+          "lon": -101.3858,
+          "lat": 47.3542,
+          "basis": "gazetteer",
+          "date": "1806-08-17",
+          "place": "Mandan and Hidatsa villages",
+          "note": "Charbonneau, Sacagawea and their son stayed behind.",
+          "ref": "Journals, Clark, 17 August 1806",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -100.4672,
+          "lat": 45.5756,
+          "basis": "gazetteer",
+          "date": "1806-08-21",
+          "place": "Arikara villages",
+          "ref": "Journals, Clark, 21 August 1806",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -100.368,
+          "lat": 44.3544,
+          "basis": "gazetteer",
+          "date": "1806-08-26",
+          "place": "Mouth of the Teton (Bad) River",
+          "ref": "Journals, Clark, 26 August 1806",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -96.3775,
+          "lat": 42.4626,
+          "basis": "gazetteer",
+          "date": "1806-09-04",
+          "place": "Floyd's Bluff",
+          "ref": "Journals, Clark, 4 September 1806",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -96.0125,
+          "lat": 41.4522,
+          "basis": "gazetteer",
+          "date": "1806-09-08",
+          "place": "Council Bluff",
+          "ref": "Journals, Clark, 8 September 1806",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -95.881,
+          "lat": 41.052,
+          "basis": "gazetteer",
+          "date": "1806-09-09",
+          "place": "Mouth of the Platte",
+          "ref": "Journals, Clark, 9 September 1806",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -94.6105,
+          "lat": 39.1165,
+          "basis": "gazetteer",
+          "date": "1806-09-15",
+          "place": "Mouth of the Kansas River",
+          "ref": "Journals, Clark, 15 September 1806",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -90.5117,
+          "lat": 38.7886,
+          "basis": "gazetteer",
+          "date": "1806-09-21",
+          "place": "St Charles",
+          "ref": "Journals, Clark, 21 September 1806",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -90.1994,
+          "lat": 38.6264,
+          "basis": "gazetteer",
+          "date": "1806-09-23",
+          "place": "St. Louis",
+          "note": "The town turned out to greet the party.",
+          "ref": "Journals, Clark, 23 September 1806",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    }
+  ]
+}

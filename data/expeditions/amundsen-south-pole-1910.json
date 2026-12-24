@@ -407,7 +407,7 @@
      "basis": "derived",
      "date": "1911-02-14",
      "note": "Latitude from the text; longitude taken from Framheim (163 37 W), the meridian the party steered along.",
-     "place": "Depot at 80 S",
+     "place": "Depot at 80° S",
      "stop": true,
      "ref": "ch. VII, 14 February"
     },
@@ -424,7 +424,7 @@
      "basis": "derived",
      "date": "1911-02-27",
      "note": "Latitude from the text; longitude taken from Framheim (163 37 W), the meridian the party steered along.",
-     "place": "Depot at 80 S",
+     "place": "Depot at 80° S",
      "ref": "ch. VII, 27 February"
     },
     {
@@ -433,7 +433,7 @@
      "basis": "derived",
      "date": "1911-03-03",
      "note": "Latitude from the text; longitude taken from Framheim (163 37 W), the meridian the party steered along.",
-     "place": "Depot at 81 S",
+     "place": "Depot at 81° S",
      "ref": "ch. VII, 3 March"
     },
     {
@@ -442,7 +442,7 @@
      "basis": "derived",
      "date": "1911-03-08",
      "note": "Farthest south of the autumn. Latitude from the text; longitude taken from Framheim (163 37 W), the meridian the party steered along.",
-     "place": "Depot at 82 S",
+     "place": "Depot at 82° S",
      "stop": true,
      "ref": "ch. VII, 8 March"
     },
@@ -452,7 +452,7 @@
      "basis": "derived",
      "date": "1911-03-12",
      "note": "Latitude from the text; longitude taken from Framheim (163 37 W), the meridian the party steered along.",
-     "place": "Depot at 81 S",
+     "place": "Depot at 81° S",
      "ref": "ch. VII, 12 March"
     },
     {
@@ -460,7 +460,7 @@
      "lat": -80.0,
      "basis": "derived",
      "note": "Latitude from the text; longitude taken from Framheim (163 37 W), the meridian the party steered along.",
-     "place": "Depot at 80 S",
+     "place": "Depot at 80° S",
      "ref": "ch. VII, March 1911"
     },
     {
@@ -493,7 +493,7 @@
      "lat": -80.0,
      "basis": "derived",
      "note": "Latitude from the text; longitude taken from Framheim (163 37 W), the meridian the party steered along.",
-     "place": "Depot at 80 S",
+     "place": "Depot at 80° S",
      "ref": "ch. X"
     },
     {
@@ -502,7 +502,7 @@
      "basis": "derived",
      "date": "1911-10-29",
      "note": "Latitude from the text; longitude taken from Framheim (163 37 W), the meridian the party steered along.",
-     "place": "Depot at 81 S",
+     "place": "Depot at 81° S",
      "ref": "ch. X, 29 October"
     },
     {
@@ -511,7 +511,7 @@
      "basis": "derived",
      "date": "1911-11-04",
      "note": "Latitude from the text; longitude taken from Framheim (163 37 W), the meridian the party steered along.",
-     "place": "Depot at 82 S",
+     "place": "Depot at 82° S",
      "ref": "ch. X, November"
     },
     {
@@ -520,7 +520,7 @@
      "basis": "derived",
      "date": "1911-11-09",
      "note": "Latitude from the text; longitude taken from Framheim (163 37 W), the meridian the party steered along.",
-     "place": "Depot at 83 S",
+     "place": "Depot at 83° S",
      "ref": "ch. X, 9 November"
     },
     {
@@ -529,7 +529,7 @@
      "basis": "derived",
      "date": "1911-11-12",
      "note": "Latitude from the text; longitude taken from Framheim (163 37 W), the meridian the party steered along.",
-     "place": "Depot at 84 S",
+     "place": "Depot at 84° S",
      "ref": "ch. X, 12 November"
     },
     {
@@ -538,7 +538,7 @@
      "basis": "derived",
      "date": "1911-11-17",
      "note": "Main depot at the foot of the mountains. Latitude from the text; longitude taken from Framheim (163 37 W), the meridian the party steered along.",
-     "place": "Depot at 85 5' S",
+     "place": "Depot at 85° 5′ S",
      "stop": true,
      "ref": "ch. X-XI"
     }
@@ -556,7 +556,7 @@
      "basis": "derived",
      "date": "1911-11-17",
      "note": "Latitude from the text; longitude taken from Framheim (163 37 W), the meridian the party steered along.",
-     "place": "Depot at 85 5' S",
+     "place": "Depot at 85° 5′ S",
      "ref": "ch. XI, 17 November"
     },
     {
@@ -694,7 +694,7 @@
      "basis": "derived",
      "date": "1912-01-06",
      "note": "Latitude from the text; longitude taken from Framheim (163 37 W), the meridian the party steered along.",
-     "place": "Depot at 85 5' S",
+     "place": "Depot at 85° 5′ S",
      "ref": "ch. XIII, 6 January"
     }
    ]
@@ -711,7 +711,7 @@
      "basis": "derived",
      "date": "1912-01-06",
      "note": "Latitude from the text; longitude taken from Framheim (163 37 W), the meridian the party steered along.",
-     "place": "Depot at 85 5' S",
+     "place": "Depot at 85° 5′ S",
      "ref": "ch. XIII, 6 January"
     },
     {
@@ -727,7 +727,7 @@
      "basis": "derived",
      "date": "1912-01-13",
      "note": "Latitude from the text; longitude taken from Framheim (163 37 W), the meridian the party steered along.",
-     "place": "Depot at 83 S",
+     "place": "Depot at 83° S",
      "ref": "ch. XIII, 13 January"
     },
     {
@@ -736,7 +736,7 @@
      "basis": "derived",
      "date": "1912-01-16",
      "note": "Latitude from the text; longitude taken from Framheim (163 37 W), the meridian the party steered along.",
-     "place": "Depot at 82 S",
+     "place": "Depot at 82° S",
      "ref": "ch. XIII, 16 January"
     },
     {
@@ -745,7 +745,7 @@
      "basis": "derived",
      "date": "1912-01-21",
      "note": "Latitude from the text; longitude taken from Framheim (163 37 W), the meridian the party steered along.",
-     "place": "Depot at 80 S",
+     "place": "Depot at 80° S",
      "ref": "ch. XIII, 21 January"
     },
     {

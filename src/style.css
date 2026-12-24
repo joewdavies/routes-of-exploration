@@ -1,44 +1,168 @@
 :root {
-  --space: #c9d3d6;
-  --surface: #fbfaf7;
-  --ink: #1d2a30;
-}
-
-body {
-  margin: 0;
-  font: 16px/1.4 system-ui, sans-serif;
-  color: var(--ink);
-}
-
-#map {
-  position: fixed;
-  inset: 0;
+  --space: #08232a;
+  --deep: #0d2e36;
+  --sea: #123a43;
+  --raised: #1a4751;
+  --line: #34707b;
+  --text: #eaf4f3;
+  --quiet: #a9c6c8;
+  --edge: 16px;
+  color-scheme: dark;
+  color: var(--text);
   background: var(--space);
+  font: 16px/1.45 'Familjen Grotesk Variable', 'Trebuchet MS', sans-serif;
 }
 
-#bar {
+*, ::before, ::after { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; height: 100dvh; overflow: hidden; }
+h1, h2, h3, p, ul, ol, fieldset { margin: 0; padding: 0; border: 0; }
+ul, ol { list-style: none; }
+button, input { font: inherit; color: inherit; }
+button { padding: 0; border: 0; background: none; text-align: left; cursor: pointer; touch-action: manipulation; }
+a { color: inherit; text-underline-offset: 3px; }
+:focus-visible { outline: 3px solid var(--text); outline-offset: 2px; }
+[tabindex='-1']:focus { outline: none; }
+.visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+
+/* Space is darker than the sea, so the globe has an edge. */
+#map { position: fixed; inset: 0; font: inherit; background: var(--space); }
+.map-message { position: absolute; top: 26%; left: var(--edge); right: var(--edge); max-width: 32ch; margin: auto; font-size: 18px; text-align: center; }
+
+/* Wordmark: the name, underlined in the map's own line code. */
+.wordmark { position: fixed; z-index: 3; top: calc(10px + env(safe-area-inset-top)); left: var(--edge); pointer-events: none; }
+.wordmark h1 { font-size: 18px; font-weight: 700; line-height: 1.1; letter-spacing: -0.015em; }
+.wordmark svg { position: absolute; top: 100%; left: 0; width: 100%; }
+.wordmark path { stroke-width: 2.6; }
+.known { stroke: #f4623f; }
+.supposed { stroke: #fba92c; }
+.guessed { stroke: #7fd6dc; stroke-linecap: round; }
+
+/* Keeps the name and tools readable when the map fills the screen behind them. */
+.wordmark::before { content: ''; position: fixed; z-index: -1; inset: 0 0 auto; height: 72px; background: linear-gradient(var(--space) 35%, transparent); pointer-events: none; }
+.tools { position: fixed; z-index: 3; top: env(safe-area-inset-top); right: 4px; display: flex; }
+.tool { display: flex; align-items: center; min-height: 44px; padding: 0 10px; font-size: 15px; font-weight: 600; cursor: pointer; list-style: none; }
+.tool::-webkit-details-marker { display: none; }
+.tool:hover { text-decoration: underline; text-underline-offset: 4px; }
+.key { position: relative; }
+.key > div { position: absolute; top: 44px; right: 8px; width: 250px; padding: 14px 16px; border-radius: 6px; background: var(--deep); font-size: 15px; }
+.key p { color: var(--quiet); }
+.key ul { margin: 6px 0 14px; }
+.key ul:last-child { margin-bottom: 0; }
+.key li { display: flex; align-items: center; gap: 12px; line-height: 1.7; }
+
+.swatch { flex: none; display: inline-block; width: 26px; height: 0; border-top: 3px solid; }
+.swatch.approximate { height: 3px; border: 0; background: repeating-linear-gradient(90deg, currentColor 0 7px, transparent 7px 11px); }
+.swatch.conjectural { height: 3px; border: 0; background: radial-gradient(circle, currentColor 1.5px, transparent 1.7px) 0 0 / 6px 3px; }
+
+/* Bottom sheet; a side panel from 800px. Panel.padding reads --open and --peek. */
+.panel {
+  --open: 52vh;
+  --peek: 140px;
   position: fixed;
-  bottom: 12px;
-  left: 12px;
+  z-index: 2;
+  inset: auto 0 0;
+  height: var(--open);
   display: flex;
-  gap: 12px;
-  align-items: center;
+  flex-direction: column;
+  border-radius: 14px 14px 0 0;
+  background: var(--deep);
+  transform: translateY(calc(var(--open) - var(--peek)));
+  transition: transform 0.28s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+.panel.open { transform: none; }
+/* Off screen, so also out of reach of the keyboard. */
+.panel:not(.open) .scroll { visibility: hidden; }
+.handle { flex: none; height: 28px; margin-bottom: -4px; touch-action: none; position: relative; }
+.handle::before { content: ''; position: absolute; inset: -10px 0 0; }
+.handle::after { content: ''; position: absolute; top: 10px; left: calc(50% - 20px); width: 40px; height: 4px; border-radius: 2px; background: var(--line); }
+.browse, .details { flex: 1; min-height: 0; display: flex; flex-direction: column; }
+.scroll { flex: 1; min-height: 0; overflow-y: auto; overscroll-behavior: contain; padding: 0 var(--edge) calc(24px + env(safe-area-inset-bottom)); scrollbar-width: thin; scrollbar-color: var(--line) transparent; }
+
+.search { display: flex; gap: 8px; padding: 0 var(--edge); }
+.search input { flex: 1; min-width: 0; height: 48px; padding: 0 14px; border: 1px solid var(--line); border-radius: 6px; background: var(--sea); appearance: none; }
+.search input::placeholder { color: var(--quiet); opacity: 1; }
+.filters-button { flex: none; height: 48px; padding: 0 14px; border-radius: 6px; background: var(--raised); font-weight: 600; }
+.filters-button[aria-expanded='true'] { background: var(--text); color: var(--deep); }
+.summary { display: flex; align-items: center; justify-content: space-between; min-height: 44px; padding: 0 var(--edge); color: var(--quiet); font-size: 15px; }
+.link { min-height: 44px; color: var(--text); font-weight: 600; text-decoration: underline; text-underline-offset: 4px; }
+
+.filters { padding-bottom: 12px; }
+.filters fieldset + fieldset { margin-top: 14px; }
+.filters legend { margin-bottom: 6px; font-weight: 600; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.chip { display: flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 13px; border-radius: 6px; background: var(--raised); font-size: 15px; }
+.chip .swatch { width: 16px; }
+.chip[aria-pressed='true'] { background: var(--text); color: var(--deep); font-weight: 600; }
+/* The pale era colours need a dark ground when the chip turns light. */
+.chip[aria-pressed='true'] .swatch { outline: 4px solid var(--deep); border-radius: 1px; }
+
+.list [data-id] { display: grid; grid-template-columns: 26px 1fr; column-gap: 14px; width: calc(100% + 16px); margin: 0 -8px; padding: 9px 8px; border-radius: 6px; }
+.list [data-id]:hover, .stops button:hover, .chooser button:hover { background: var(--sea); }
+.list .swatch { margin-top: 10px; }
+.list .title { font-size: 17px; font-weight: 600; line-height: 1.3; }
+.list .meta, .list .reason { grid-column: 2; font-size: 15px; color: var(--quiet); }
+.list .reason { color: var(--text); }
+.nothing p + p { color: var(--quiet); }
+.nothing .button { margin-top: 14px; }
+.button { min-height: 44px; padding: 0 18px; border-radius: 6px; background: var(--text); color: var(--deep); font-weight: 600; }
+.button:disabled { opacity: 0.5; cursor: default; }
+
+.title-row { display: flex; align-items: flex-start; padding: 0 var(--edge) 0 4px; }
+.back { flex: none; display: grid; place-items: center; width: 44px; height: 44px; }
+.back svg { width: 24px; fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+.details h2 { margin-top: 5px; font-size: 21px; line-height: 1.2; letter-spacing: -0.01em; }
+.years { white-space: nowrap; }
+.details .meta .swatch { margin-top: 10px; }
+.details .meta { display: flex; align-items: flex-start; gap: 10px; color: var(--quiet); font-size: 15px; }
+.player { display: flex; align-items: center; gap: 14px; padding: 8px var(--edge) 12px 48px; }
+.player .button { flex: none; }
+.caption { font-size: 15px; line-height: 1.25; }
+.details .scroll { padding-left: 48px; }
+.story { max-width: 62ch; margin-bottom: 12px; }
+.quiet { margin-bottom: 12px; color: var(--quiet); font-size: 15px; }
+.details h3 { margin: 22px 0 6px; font-size: 17px; }
+.stops li { position: relative; padding-left: 22px; }
+.stops li::before { content: ''; position: absolute; top: 18px; left: 1px; width: 9px; height: 9px; border-radius: 50%; background: var(--text); }
+.stops li:not(:last-child)::after { content: ''; position: absolute; top: 32px; bottom: -14px; left: 5px; border-left: 1px solid var(--line); }
+.stops button { display: block; width: 100%; min-height: 44px; margin-left: -6px; padding: 8px 6px; border-radius: 6px; line-height: 1.3; }
+.stops .place { display: block; font-weight: 600; }
+.stops .date { font-size: 15px; color: var(--quiet); }
+.stops p { padding-bottom: 8px; font-size: 15px; }
+.people li, .sources li { padding: 3px 0; font-size: 15px; overflow-wrap: anywhere; }
+
+.tip, .chooser { position: fixed; z-index: 4; border-radius: 6px; background: var(--deep); }
+.tip { padding: 6px 10px; font-size: 15px; pointer-events: none; }
+.chooser { width: min(300px, calc(100vw - 16px)); padding: 8px; }
+.chooser p { padding: 4px 8px 6px; color: var(--quiet); font-size: 15px; }
+.chooser button { display: flex; align-items: center; gap: 12px; width: 100%; min-height: 48px; padding: 6px 8px; border-radius: 6px; line-height: 1.25; font-weight: 600; }
+.chooser small { display: block; font-size: 14px; font-weight: 400; color: var(--quiet); }
+
+.pole-marker { min-height: 44px; padding: 0 12px; border-radius: 6px; background: var(--text); color: var(--deep); font: 600 14px/1.2 'Familjen Grotesk Variable', sans-serif; }
+.stop-labels { position: absolute; inset: 0; overflow: hidden; pointer-events: none; }
+.stop-labels > * { position: absolute; top: 0; left: 0; }
+.stop-labels i { width: 11px; height: 11px; margin: -5.5px; border: 1.5px solid var(--deep); border-radius: 50%; background: var(--text); }
+.stop-labels span { width: max-content; max-width: 150px; visibility: hidden; font-size: 14px; line-height: 1.15; text-shadow: 0 0 2px var(--deep), 0 0 3px var(--deep), 0 0 4px var(--deep), 0 0 5px var(--deep); }
+.stop-labels small { display: block; font-size: 12.5px; }
+.journey-head { width: 18px; height: 18px; border: 4px solid var(--deep); border-radius: 50%; background: var(--text); box-shadow: 0 0 0 2px var(--text); pointer-events: none; }
+
+@media (min-width: 800px) {
+  .wordmark { top: 22px; left: 24px; }
+  .wordmark h1 { font-size: 30px; }
+  .wordmark::before { content: none; }
+  .tools { top: 12px; right: 12px; border-radius: 6px; background: var(--deep); }
+  .panel { --edge: 24px; inset: 0 auto 0 0; width: 372px; height: auto; padding-top: 88px; border-radius: 0; transform: none; transition: none; }
+  .panel:not(.open) .scroll { visibility: visible; }
+  .handle { display: none; }
+  .title-row { padding-left: 8px; }
+  .player, .details .scroll { padding-left: 52px; }
 }
 
-#bar button,
-.pole-marker {
-  min-height: 44px;
-  padding: 0 14px;
-  border: 0;
-  border-radius: 6px;
-  background: var(--ink);
-  color: var(--surface);
-  font: inherit;
-  cursor: pointer;
+/* Landscape phones: a half-height sheet would leave no map. */
+@media (max-width: 799px) and (max-height: 480px) {
+  .panel { --open: 62vh; --peek: 116px; }
 }
 
-#status {
-  margin: 0;
-  padding: 0 8px;
-  background: var(--surface);
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; }
 }

@@ -73,3 +73,8 @@ export function splitAtLatitude(path: Position[], limit: number): Piece[] {
   }
   return pieces;
 }
+
+/** The centre of a group of points on the globe. */
+export function middle(points: Position[]): Position {
+  return toLonLat(points.map(toVec).reduce(([x, y, z], v) => [x + v[0], y + v[1], z + v[2]], [0, 0, 0]));
+}

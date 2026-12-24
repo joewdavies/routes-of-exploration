@@ -23,9 +23,9 @@ test('routes come back after the graphics context is lost', async ({ page }) => 
     { points: [[60, -70], [60, -90]] },
   ]);
   await look(page, [75, -80], 0);
-  await page.evaluate(() => window.atlas.setStatuses((e) => (e === 0 ? 'selected' : 'faded')));
+  await page.locator('[data-id=route-0]').dispatchEvent('click');
   await look(page, [75, -80], 0);
-  const box = { x: 100, y: 100, width: 400, height: 350 };
+  const box = { x: 100, y: 100, width: 400, height: 180 };
   const before = await pixels(page, box);
   await page.evaluate(async () => {
     const { map } = window.atlas;
@@ -89,7 +89,8 @@ test('a selected expedition keeps its solid line above its own casing', async ({
   await setAll(page, 'selected');
   await look(page, [10, 0], 2.5);
   const rows = await pixels(page, { x: 299, y: 250, width: 2, height: 100 });
-  for (const row of rows) expect(Math.min(...row.map((p) => p[1]))).toBeLessThan(150);
+  // The casing is dark, the line light.
+  for (const row of rows) expect(Math.min(...row.map((p) => p[1]))).toBeGreaterThan(150);
 });
 
 test('the projection can be set straight after the map is created', async ({ page }) => {

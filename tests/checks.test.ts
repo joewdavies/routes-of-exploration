@@ -30,6 +30,11 @@ describe('checkExpedition', () => {
   ])('rejects %s', (_, waypoints, message) => {
     expect(errors(make(waypoints))).toMatch(message);
   });
+  it('lets an unrecorded ocean crossing be joined end to end', () => {
+    const crossing = [at(0, 0), at(38, 0)];
+    expect(errors(make(crossing, { certainty: 'approximate' }))).toBe('');
+    expect(errors(make(crossing))).toMatch(/jump/);
+  });
   it('notices a continent crossed in small steps', () => {
     expect(errors(make(Array.from({ length: 20 }, (_, i) => at(i / 5, 0))), () => true)).toMatch(/crosses/);
   });

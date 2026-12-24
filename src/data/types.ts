@@ -1,7 +1,10 @@
-import type { FeatureCollection, MultiLineString } from 'geojson';
+import type { FeatureCollection, MultiLineString, Position } from 'geojson';
 
 /** MapLibre's Mercator sources end here; anything closer to a pole is drawn by the polar layer. */
 export const MERCATOR_LIMIT = 85.051129;
+
+/** The full record, loaded when an expedition is opened. */
+export type { Expedition, Waypoint } from '../../scripts/schema.ts';
 
 export type Certainty = 'documented' | 'approximate' | 'conjectural';
 export type Mode = 'sea' | 'land' | 'ice' | 'river' | 'air';
@@ -9,6 +12,7 @@ export type Mode = 'sea' | 'land' | 'ice' | 'river' | 'air';
 export interface LegProperties {
   /** Position of the expedition in the index. */
   expedition: number;
+  leader: string;
   certainty: Certainty;
   mode: Mode;
   startYear: number;
@@ -30,4 +34,6 @@ export interface ExpeditionSummary {
   regions: string[];
   modes: Mode[];
   places: string[];
+  /** The middle of its stops: where to look when the route is too long to see at once. */
+  focus: Position;
 }
