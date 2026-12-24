@@ -1,5 +1,6 @@
 import { expect, test } from '@playwright/test';
 import { look, openWith, pixels, setAll } from './helpers.ts';
+import { packPath, type PackedLeg } from '../src/data/routes.ts';
 
 test.use({ viewport: { width: 600, height: 600 } });
 
@@ -63,17 +64,12 @@ test('a selected expedition keeps its solid line above its own casing', async ({
   await openWith(page, [{ certainty: 'approximate', points: [[10.4, -20], [10.4, 20]] }]);
   // Second leg of the same expedition, close enough for the casing to overlap.
   await page.route('**/data/routes.json', async (r) => {
-    const legs = [['documented', 10], ['approximate', 10.4]] as const;
-    await r.fulfill({
-      json: {
-        type: 'FeatureCollection',
-        features: legs.map(([certainty, lon], id) => ({
-          type: 'Feature', id,
-          properties: { expedition: 0, certainty, mode: 'sea', startYear: 1850, beyond: [] },
-          geometry: { type: 'MultiLineString', coordinates: [Array.from({ length: 41 }, (_, i) => [lon, i - 20])] },
-        })),
-      },
-    });
+    const line = (lon: number) => Array.from({ length: 41 }, (_, i) => [lon, i - 20]);
+    const legs: PackedLeg[] = [
+      { expedition: 0, certainty: 'documented', mode: 'sea', path: packPath(line(10)) },
+      { expedition: 0, certainty: 'approximate', mode: 'sea', path: packPath(line(10.4)) },
+    ];
+    await r.fulfill({ json: legs });
   });
   await page.reload();
   await page.waitForFunction(() => window.atlas?.map.loaded());
