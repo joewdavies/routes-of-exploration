@@ -2168,14 +2168,6 @@
           "ref": "Vol. II, ch. XII, December 1842"
         },
         {
-          "lon": -54.55,
-          "lat": -60.6,
-          "basis": "logged",
-          "date": "1842-12-30",
-          "ref": "Noon position in the transcribed log",
-          "source": "log"
-        },
-        {
           "lon": -55.47,
           "lat": -63.93,
           "basis": "logged",

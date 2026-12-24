@@ -2295,14 +2295,6 @@
           "source": "log"
         },
         {
-          "lon": -74.92,
-          "lat": -42.87,
-          "basis": "logged",
-          "date": "1835-01-01",
-          "ref": "Noon position in the transcribed log",
-          "source": "log"
-        },
-        {
           "lon": -74.49,
           "lat": -44.99,
           "basis": "logged",

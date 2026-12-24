@@ -2563,14 +2563,6 @@
           "source": "log"
         },
         {
-          "lon": -95.68,
-          "lat": -53.25,
-          "basis": "logged",
-          "date": "1774-02-11",
-          "ref": "Noon position in the transcribed log",
-          "source": "log"
-        },
-        {
           "lon": -96.34,
           "lat": -50.21,
           "basis": "logged",

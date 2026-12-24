@@ -1218,15 +1218,6 @@
           "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
         },
         {
-          "lon": -67.289,
-          "lat": -55.98,
-          "basis": "gazetteer",
-          "place": "Cape Horn",
-          "date": "1786-02",
-          "ref": "Voyage (1799), vol. 1",
-          "coordSource": "wikidata"
-        },
-        {
           "lon": -70.43,
           "lat": -58.4,
           "basis": "derived",

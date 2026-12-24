@@ -1786,14 +1786,6 @@
           "source": "log"
         },
         {
-          "lon": -50.43,
-          "lat": -68.65,
-          "basis": "logged",
-          "date": "1915-11-21",
-          "ref": "Noon position in the transcribed log",
-          "source": "log"
-        },
-        {
           "lon": -52.47,
           "lat": -68.63,
           "basis": "logged",
