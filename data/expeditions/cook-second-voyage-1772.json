@@ -1,0 +1,550 @@
+{
+  "id": "cook-second-voyage-1772",
+  "name": "Cook's second voyage",
+  "leader": "James Cook",
+  "people": [
+    {
+      "name": "Mahine (Hitihiti, called Oedidee)",
+      "role": "Young man from Raiatea who sailed on Resolution from 1773 to 1774"
+    },
+    {
+      "name": "Mai (Omai)",
+      "role": "Man from Raiatea who joined Adventure at Huahine and reached England"
+    },
+    {
+      "name": "Tobias Furneaux",
+      "role": "Commander of Adventure"
+    },
+    {
+      "name": "Johann Reinhold Forster",
+      "role": "Naturalist"
+    },
+    {
+      "name": "Georg Forster",
+      "role": "Naturalist and artist"
+    },
+    {
+      "name": "William Wales",
+      "role": "Astronomer who tested the sea watch"
+    },
+    {
+      "name": "William Hodges",
+      "role": "Artist"
+    }
+  ],
+  "ships": [
+    "Resolution",
+    "Adventure"
+  ],
+  "startYear": 1772,
+  "endYear": 1775,
+  "regions": [
+    "antarctic",
+    "pacific",
+    "oceania",
+    "atlantic",
+    "africa"
+  ],
+  "summary": "The British Admiralty sent Cook to settle whether a great southern continent existed. Resolution and Adventure sailed far south from the Cape, made the first recorded crossings of the Antarctic Circle and wintered among Pacific islands whose people had long settled them. Mahine of Raiatea sailed aboard Resolution for some months, and Mai left Huahine for England on Adventure.",
+  "outcome": "Cook showed that no large temperate southern continent existed. He mapped many islands, and the trial of a copy of Harrison's sea watch proved its worth for finding longitude.",
+  "sources": [
+    {
+      "id": "v1",
+      "title": "A Voyage towards the South Pole and Round the World, volume 1",
+      "url": "https://www.gutenberg.org/ebooks/15777",
+      "licence": "Public domain",
+      "author": "James Cook",
+      "year": 1777
+    },
+    {
+      "id": "v2",
+      "title": "A Voyage towards the South Pole and Round the World, volume 2",
+      "url": "https://www.gutenberg.org/ebooks/15869",
+      "licence": "Public domain",
+      "author": "James Cook",
+      "year": 1777
+    },
+    {
+      "id": "wikidata",
+      "title": "Wikidata, coordinate locations (P625)",
+      "url": "https://www.wikidata.org/",
+      "licence": "CC0 1.0"
+    }
+  ],
+  "legs": [
+    {
+      "id": "to-cape",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "v1",
+      "waypoints": [
+        {
+          "lon": -4.142,
+          "lat": 50.371,
+          "basis": "gazetteer",
+          "place": "Plymouth",
+          "date": "1772-07-13",
+          "note": "Two ships left on the search for a southern continent.",
+          "ref": "Cook, A Voyage towards the South Pole, vol. 1, July 1772",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -16.917,
+          "lat": 32.65,
+          "basis": "gazetteer",
+          "place": "Madeira",
+          "date": "1772-07-29",
+          "ref": "Cook, A Voyage towards the South Pole, vol. 1, July 1772",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -23.509,
+          "lat": 14.918,
+          "basis": "gazetteer",
+          "place": "Porto Praya, St Jago (Cape Verde)",
+          "date": "1772-08",
+          "ref": "Cook, A Voyage towards the South Pole, vol. 1, August 1772",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -8,
+          "lat": 0,
+          "basis": "logged",
+          "place": "Crossing the equator",
+          "date": "1772-09-08",
+          "ref": "Cook, A Voyage towards the South Pole, vol. 1, 8 September 1772"
+        },
+        {
+          "lon": -24.9,
+          "lat": -25.483,
+          "basis": "logged",
+          "date": "1772-09-27",
+          "ref": "Cook, A Voyage towards the South Pole, vol. 1, 27 September 1772"
+        },
+        {
+          "lon": 18.424,
+          "lat": -33.925,
+          "basis": "gazetteer",
+          "place": "Table Bay",
+          "date": "1772-10-30",
+          "ref": "Cook, A Voyage towards the South Pole, vol. 1, October 1772",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "south",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "v1",
+      "waypoints": [
+        {
+          "lon": 18.424,
+          "lat": -33.925,
+          "basis": "gazetteer",
+          "place": "Table Bay",
+          "date": "1772-11",
+          "ref": "Cook, A Voyage towards the South Pole, vol. 1, November 1772",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 39.583,
+          "lat": -66.608,
+          "basis": "logged",
+          "place": "Antarctic Circle",
+          "date": "1773-01-17",
+          "note": "The ships made the first recorded crossing of the circle.",
+          "ref": "Cook, A Voyage towards the South Pole, vol. 1, 17 January 1773",
+          "stop": true
+        },
+        {
+          "lon": 60.783,
+          "lat": -48.933,
+          "basis": "logged",
+          "date": "1773-02-03",
+          "ref": "Cook, A Voyage towards the South Pole, vol. 1, 3 February 1773"
+        },
+        {
+          "lon": 95.033,
+          "lat": -61.867,
+          "basis": "logged",
+          "date": "1773-02-23",
+          "ref": "Cook, A Voyage towards the South Pole, vol. 1, 23 February 1773"
+        },
+        {
+          "lon": 146.883,
+          "lat": -59.117,
+          "basis": "logged",
+          "date": "1773-03",
+          "ref": "Cook, A Voyage towards the South Pole, vol. 1, March 1773"
+        },
+        {
+          "lon": 166.593,
+          "lat": -45.766,
+          "basis": "gazetteer",
+          "place": "Dusky Bay",
+          "date": "1773-03-26",
+          "note": "The crew rested after months without sight of land.",
+          "ref": "Cook, A Voyage towards the South Pole, vol. 1, ch. IV",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "first-tropics",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "v1",
+      "waypoints": [
+        {
+          "lon": 166.593,
+          "lat": -45.766,
+          "basis": "gazetteer",
+          "place": "Dusky Bay",
+          "date": "1773-04",
+          "ref": "Cook, A Voyage towards the South Pole, vol. 1, ch. IV",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 169.875,
+          "lat": -47.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": 174.625,
+          "lat": -41.625,
+          "basis": "shaping"
+        },
+        {
+          "lon": 174.016,
+          "lat": -41.25,
+          "basis": "gazetteer",
+          "place": "Queen Charlotte Sound",
+          "date": "1773-05-18",
+          "note": "Resolution rejoined Adventure here.",
+          "ref": "Cook, A Voyage towards the South Pole, vol. 1, ch. VI",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 177.875,
+          "lat": -41.875,
+          "basis": "shaping"
+        },
+        {
+          "lon": -149.161,
+          "lat": -17.747,
+          "basis": "gazetteer",
+          "place": "Vaitepiha Bay, Tahiti",
+          "date": "1773-08-17",
+          "ref": "Cook, A Voyage towards the South Pole, vol. 1, ch. IX",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -151.033,
+          "lat": -16.733,
+          "basis": "gazetteer",
+          "place": "Huahine",
+          "date": "1773-09",
+          "note": "Mai joined Adventure.",
+          "ref": "Cook, A Voyage towards the South Pole, vol. 1, ch. XII",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -151.44,
+          "lat": -16.82,
+          "basis": "gazetteer",
+          "place": "Raiatea",
+          "date": "1773-09",
+          "note": "Mahine came aboard Resolution.",
+          "ref": "Cook, A Voyage towards the South Pole, vol. 1, ch. XIII",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -175.153,
+          "lat": -21.211,
+          "basis": "gazetteer",
+          "place": "Amsterdam (Tongatapu)",
+          "date": "1773-10",
+          "ref": "Cook, A Voyage towards the South Pole, vol. 1, book II, ch. II",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 177.375,
+          "lat": -40.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": 174.875,
+          "lat": -41.875,
+          "basis": "shaping"
+        },
+        {
+          "lon": 174.016,
+          "lat": -41.25,
+          "basis": "gazetteer",
+          "place": "Queen Charlotte Sound",
+          "date": "1773-11",
+          "ref": "Cook, A Voyage towards the South Pole, vol. 1, book II, ch. V",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "far-south",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "v1",
+      "waypoints": [
+        {
+          "lon": 174.016,
+          "lat": -41.25,
+          "basis": "gazetteer",
+          "place": "Queen Charlotte Sound",
+          "date": "1773-11",
+          "ref": "Cook, A Voyage towards the South Pole, vol. 1, book II, ch. VI",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -149.317,
+          "lat": -64.817,
+          "basis": "logged",
+          "date": "1773-12",
+          "ref": "Cook, A Voyage towards the South Pole, vol. 1, December 1773"
+        },
+        {
+          "lon": -127.167,
+          "lat": -48.283,
+          "basis": "logged",
+          "date": "1774-01-09",
+          "ref": "Cook, A Voyage towards the South Pole, vol. 1, 9 January 1774"
+        },
+        {
+          "lon": -106.9,
+          "lat": -71.167,
+          "basis": "logged",
+          "place": "Furthest south",
+          "date": "1774-01-30",
+          "note": "Solid ice stopped the ship at 71 degrees 10 minutes south.",
+          "ref": "Cook, A Voyage towards the South Pole, vol. 1, 30 January 1774",
+          "stop": true
+        },
+        {
+          "lon": -103.967,
+          "lat": -27.067,
+          "basis": "logged",
+          "date": "1774-03-08",
+          "ref": "Cook, A Voyage towards the South Pole, vol. 1, 8 March 1774"
+        },
+        {
+          "lon": -109.35,
+          "lat": -27.12,
+          "basis": "gazetteer",
+          "place": "Easter Island (Rapa Nui)",
+          "date": "1774-03",
+          "note": "The crew found the Rapanui and their great stone figures.",
+          "ref": "Cook, A Voyage towards the South Pole, vol. 1, ch. VII",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -139.1,
+          "lat": -9.933,
+          "basis": "gazetteer",
+          "place": "Santa Christina (Tahuata), Marquesas",
+          "date": "1774-04",
+          "ref": "Cook, A Voyage towards the South Pole, vol. 1, ch. IX and X",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -149.5,
+          "lat": -17.5,
+          "basis": "gazetteer",
+          "place": "Matavai Bay, Tahiti",
+          "date": "1774-04",
+          "ref": "Cook, A Voyage towards the South Pole, vol. 1, ch. XI",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -151.033,
+          "lat": -16.733,
+          "basis": "gazetteer",
+          "place": "Huahine",
+          "date": "1774-05-15",
+          "ref": "Cook, A Voyage towards the South Pole, vol. 1, ch. XIV",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -151.44,
+          "lat": -16.82,
+          "basis": "gazetteer",
+          "place": "Raiatea",
+          "date": "1774-05",
+          "note": "Mahine left the ship and stayed in the Society Islands.",
+          "ref": "Cook, A Voyage towards the South Pole, vol. 1, ch. XV",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "western-pacific",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "v2",
+      "waypoints": [
+        {
+          "lon": -151.44,
+          "lat": -16.82,
+          "basis": "gazetteer",
+          "place": "Raiatea",
+          "date": "1774-06",
+          "ref": "Cook, A Voyage towards the South Pole, vol. 2, book III, ch. I",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 167.956,
+          "lat": -16.422,
+          "basis": "logged",
+          "place": "Port Sandwich, Malakula",
+          "date": "1774-07",
+          "ref": "Cook, A Voyage towards the South Pole, vol. 2, book III, ch. III"
+        },
+        {
+          "lon": 169.743,
+          "lat": -19.54,
+          "basis": "logged",
+          "place": "Port Resolution, Tanna",
+          "date": "1774-08",
+          "ref": "Cook, A Voyage towards the South Pole, vol. 2, book III, ch. V"
+        },
+        {
+          "lon": 164.5,
+          "lat": -20.309,
+          "basis": "gazetteer",
+          "place": "Balade district, New Caledonia",
+          "date": "1774-09",
+          "ref": "Cook, A Voyage towards the South Pole, vol. 2, book III, ch. VIII",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 167.375,
+          "lat": -22.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": 168.267,
+          "lat": -29.042,
+          "basis": "logged",
+          "place": "Norfolk Island",
+          "date": "1774-10-10",
+          "ref": "Cook, A Voyage towards the South Pole, vol. 2, book III, ch. XI, 10 October 1774"
+        },
+        {
+          "lon": 174.016,
+          "lat": -41.25,
+          "basis": "gazetteer",
+          "place": "Queen Charlotte Sound",
+          "date": "1774-10",
+          "ref": "Cook, A Voyage towards the South Pole, vol. 2, book III, ch. XII",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "v2",
+      "waypoints": [
+        {
+          "lon": 174.016,
+          "lat": -41.25,
+          "basis": "gazetteer",
+          "place": "Queen Charlotte Sound",
+          "date": "1774-11",
+          "ref": "Cook, A Voyage towards the South Pole, vol. 2, book IV, ch. I",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -138.933,
+          "lat": -55.1,
+          "basis": "logged",
+          "date": "1774-11-27",
+          "ref": "Cook, A Voyage towards the South Pole, vol. 2, 27 November 1774"
+        },
+        {
+          "lon": -70.267,
+          "lat": -55.45,
+          "basis": "logged",
+          "place": "Christmas Sound, Tierra del Fuego",
+          "date": "1774-12",
+          "ref": "Cook, A Voyage towards the South Pole, vol. 2, book IV, ch. II"
+        },
+        {
+          "lon": -37.3,
+          "lat": -54.083,
+          "basis": "logged",
+          "place": "Possession Bay, South Georgia",
+          "date": "1775-01-17",
+          "note": "Cook claimed the icy island for Britain.",
+          "ref": "Cook, A Voyage towards the South Pole, vol. 2, book IV, ch. V",
+          "stop": true
+        },
+        {
+          "lon": -27.75,
+          "lat": -59.225,
+          "basis": "logged",
+          "place": "Southern Thule",
+          "date": "1775-01-31",
+          "ref": "Cook, A Voyage towards the South Pole, vol. 2, book IV, ch. VI"
+        },
+        {
+          "lon": 18.424,
+          "lat": -33.925,
+          "basis": "gazetteer",
+          "place": "Table Bay",
+          "date": "1775-03-22",
+          "ref": "Cook, A Voyage towards the South Pole, vol. 2, March 1775",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -5.715,
+          "lat": -15.965,
+          "basis": "gazetteer",
+          "place": "St Helena",
+          "date": "1775-05",
+          "ref": "Cook, A Voyage towards the South Pole, vol. 2, book IV, ch. IX",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -17.625,
+          "lat": 14.625,
+          "basis": "shaping"
+        },
+        {
+          "lon": -28.703,
+          "lat": 38.577,
+          "basis": "gazetteer",
+          "place": "Fayal, Azores",
+          "date": "1775-07-14",
+          "ref": "Cook, A Voyage towards the South Pole, vol. 2, book IV, ch. XI",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -1.087,
+          "lat": 50.806,
+          "basis": "gazetteer",
+          "place": "Spithead",
+          "date": "1775-07-30",
+          "note": "Resolution came home after three years and eighteen days.",
+          "ref": "Cook, A Voyage towards the South Pole, vol. 2, book IV, ch. XI",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    }
+  ]
+}

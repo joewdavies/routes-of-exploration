@@ -1,0 +1,578 @@
+{
+  "id": "bougainville-round-the-world-1766",
+  "name": "Bougainville's voyage round the world",
+  "leader": "Louis-Antoine de Bougainville",
+  "people": [
+    {
+      "name": "Ahutoru",
+      "role": "Polynesian man who joined at Tahiti, helped the French there and travelled to France; he died in 1771 on the way home"
+    },
+    {
+      "name": "Jeanne Baret",
+      "role": "Assistant to the naturalist Commerson, who came aboard disguised as a man; she left the expedition at Mauritius"
+    },
+    {
+      "name": "Philibert Commerson",
+      "role": "Naturalist"
+    },
+    {
+      "name": "Pierre-Antoine Véron",
+      "role": "Astronomer who worked out longitudes"
+    },
+    {
+      "name": "Ereti",
+      "role": "Tahitian chief who received the French"
+    }
+  ],
+  "ships": [
+    "Boudeuse",
+    "Étoile"
+  ],
+  "startYear": 1766,
+  "endYear": 1769,
+  "regions": [
+    "pacific",
+    "atlantic",
+    "oceania",
+    "south-america",
+    "indian-ocean"
+  ],
+  "summary": "The French crown sent Bougainville to hand the Falklands settlement to Spain and then cross the Pacific. His two ships went through the Strait of Magellan to Tahiti, whose people had their own chiefs and navigators, then past Samoa, Vanuatu and New Guinea. Ahutoru, from Tahiti's islands, sailed with them to France. Jeanne Baret, serving disguised as a man, became the first woman known to sail round the world.",
+  "outcome": "Both ships' people reached home having lost few men, though French soldiers had killed or wounded Tahitians during the stay. Bougainville's book shaped European ideas of Tahiti.",
+  "sources": [
+    {
+      "id": "forster",
+      "title": "A Voyage Round the World, translated by John Reinhold Forster",
+      "url": "https://archive.org/details/voyageroundworld00boug",
+      "licence": "Public domain",
+      "author": "Louis-Antoine de Bougainville",
+      "year": 1772
+    },
+    {
+      "id": "wpb",
+      "title": "Wikipedia: Louis Antoine de Bougainville (facts only, no text copied)",
+      "url": "https://en.wikipedia.org/wiki/Louis_Antoine_de_Bougainville",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "wpj",
+      "title": "Wikipedia: Jeanne Baret (facts only, no text copied)",
+      "url": "https://en.wikipedia.org/wiki/Jeanne_Baret",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "wpa",
+      "title": "Wikipedia: Ahutoru (facts only, no text copied)",
+      "url": "https://en.wikipedia.org/wiki/Ahutoru",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "wpl",
+      "title": "Wikipedia: Lambom Island (facts only, no text copied)",
+      "url": "https://en.wikipedia.org/wiki/Lambom_Island",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "wikidata",
+      "title": "Wikidata, coordinate locations (P625)",
+      "url": "https://www.wikidata.org/",
+      "licence": "CC0 1.0"
+    }
+  ],
+  "legs": [
+    {
+      "id": "atlantic-out",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "forster",
+      "waypoints": [
+        {
+          "lon": -1.554,
+          "lat": 47.217,
+          "basis": "gazetteer",
+          "place": "Nantes",
+          "date": "1766-11-15",
+          "note": "The frigate Boudeuse set out for the River Plate.",
+          "ref": "Forster translation (1772), part I, chapter I",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -4.875,
+          "lat": 47.875,
+          "basis": "shaping"
+        },
+        {
+          "lon": -4.486,
+          "lat": 48.391,
+          "basis": "gazetteer",
+          "place": "Brest",
+          "date": "1766-11-21",
+          "note": "Storm damage to the masts forced the ship into harbour.",
+          "ref": "Forster translation (1772), part I, chapter I",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -15.875,
+          "lat": 33.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": -15.864,
+          "lat": 30.146,
+          "basis": "gazetteer",
+          "place": "The Salvages",
+          "date": "1766-12-17",
+          "ref": "Forster translation (1772), part I, chapter I, 17 December",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -18,
+          "lat": 27.75,
+          "basis": "gazetteer",
+          "place": "Off Ferro, Canary Islands",
+          "date": "1766-12",
+          "ref": "Forster translation (1772), part I, chapter I",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -25.2,
+          "lat": 0,
+          "basis": "logged",
+          "place": "Crossing the equator",
+          "date": "1767-01-08",
+          "ref": "Forster translation (1772), part I, chapter I, observations of 8 January"
+        },
+        {
+          "lon": -53.875,
+          "lat": -35.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": -56.191,
+          "lat": -34.906,
+          "basis": "gazetteer",
+          "place": "Montevideo",
+          "date": "1767-01-31",
+          "ref": "Forster translation (1772), part I, chapter I",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -58.132,
+          "lat": -51.533,
+          "basis": "gazetteer",
+          "place": "French settlement in the Falklands",
+          "note": "The French colony was handed over to Spain.",
+          "ref": "Forster translation (1772), part I, chapters III and IV",
+          "source": "wpb",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -43.206,
+          "lat": -22.911,
+          "basis": "gazetteer",
+          "place": "Rio de Janeiro",
+          "date": "1767-06",
+          "note": "The store ship Étoile, carrying Commerson and Baret, joined him here.",
+          "ref": "Forster translation (1772), part I, chapter V",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -54.875,
+          "lat": -35.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": -56.191,
+          "lat": -34.906,
+          "basis": "gazetteer",
+          "place": "Montevideo",
+          "date": "1767-11-14",
+          "ref": "Forster translation (1772), departure of 14 November 1767",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "unrecorded-strait",
+      "mode": "sea",
+      "certainty": "conjectural",
+      "source": "forster",
+      "waypoints": [
+        {
+          "lon": -56.191,
+          "lat": -34.906,
+          "basis": "gazetteer",
+          "place": "Montevideo",
+          "date": "1767-11-14",
+          "ref": "Forster translation (1772), departure of 14 November 1767",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -57.875,
+          "lat": -41.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": -63.3,
+          "lat": -47,
+          "basis": "derived",
+          "date": "1767-11-27",
+          "ref": "Forster translation (1772), part I, chapter VIII, 27 November",
+          "note": "Worked out from the book: latitude about 47 degrees, about 35 leagues off the coast of Patagonia."
+        }
+      ]
+    },
+    {
+      "id": "strait",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "forster",
+      "waypoints": [
+        {
+          "lon": -63.3,
+          "lat": -47,
+          "basis": "derived",
+          "date": "1767-11-27",
+          "note": "Worked out from the book: latitude about 47 degrees, about 35 leagues off the coast of Patagonia.",
+          "ref": "Forster translation (1772), part I, chapter VIII, 27 November"
+        },
+        {
+          "lon": -68.354,
+          "lat": -52.333,
+          "basis": "gazetteer",
+          "place": "Cape Virgins",
+          "date": "1767-12-02",
+          "note": "The ships began a slow passage through the Strait of Magellan.",
+          "ref": "Forster translation (1772), part I, chapter VIII",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -69.534,
+          "lat": -52.474,
+          "basis": "gazetteer",
+          "place": "First Narrows",
+          "ref": "Forster translation (1772), part I, chapter VIII",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -70.33,
+          "lat": -52.708,
+          "basis": "gazetteer",
+          "place": "Second Narrows",
+          "ref": "Forster translation (1772), part I, chapter VIII",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -70.713,
+          "lat": -52.877,
+          "basis": "gazetteer",
+          "place": "Elizabeth Island",
+          "ref": "Forster translation (1772), part I, chapter VIII",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -71.306,
+          "lat": -53.893,
+          "basis": "gazetteer",
+          "place": "Cape Forward",
+          "ref": "Forster translation (1772), part I, chapter IX",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -74.625,
+          "lat": -53.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": -74.683,
+          "lat": -52.718,
+          "basis": "gazetteer",
+          "place": "Cape Pillar",
+          "date": "1768-01",
+          "note": "They came out into the Pacific after fifty-two days in the strait.",
+          "ref": "Forster translation (1772), part I, chapter IX",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "pacific",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "forster",
+      "waypoints": [
+        {
+          "lon": -74.683,
+          "lat": -52.718,
+          "basis": "gazetteer",
+          "place": "Cape Pillar",
+          "date": "1768-01",
+          "ref": "Forster translation (1772), part I, chapter IX",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -101.86,
+          "lat": -27.117,
+          "basis": "logged",
+          "place": "At sea, searching for Davis's Land",
+          "date": "1768-02-14",
+          "ref": "Forster translation (1772), part II, chapter I, 14 February"
+        },
+        {
+          "lon": -139.217,
+          "lat": -18.55,
+          "basis": "gazetteer",
+          "place": "Island of the Lancers",
+          "date": "1768-03",
+          "ref": "Forster translation (1772), part II, chapter I",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -149.3,
+          "lat": -17.6,
+          "basis": "gazetteer",
+          "place": "Tahiti",
+          "date": "1768-04-06",
+          "note": "The French stayed nine days; soldiers from the ships killed or wounded Tahitians.",
+          "ref": "Forster translation (1772), part II, chapters II and III",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -169.554,
+          "lat": -14.213,
+          "basis": "gazetteer",
+          "place": "Navigators' Islands (Samoa)",
+          "date": "1768-05-03",
+          "ref": "Forster translation (1772), part II, chapter IV",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 168.183,
+          "lat": -15.75,
+          "basis": "gazetteer",
+          "place": "Whitsuntide Island (Pentecost, Vanuatu)",
+          "date": "1768-05-22",
+          "ref": "Forster translation (1772), part II, chapter V",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 148.34,
+          "lat": -15,
+          "basis": "derived",
+          "place": "Breakers off the Australian coast",
+          "date": "1768-06-06",
+          "note": "The book says he had reached 146 degrees east of Paris on the parallel of 15 degrees south; converted to Greenwich.",
+          "ref": "Forster translation (1772), 6 June 1768",
+          "stop": true
+        },
+        {
+          "lon": 154.15,
+          "lat": -11.35,
+          "basis": "gazetteer",
+          "place": "Cape Deliverance, Louisiade Archipelago",
+          "date": "1768-06-26",
+          "ref": "Forster translation (1772), 26 June 1768",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 156.1,
+          "lat": -6.4,
+          "basis": "gazetteer",
+          "place": "Passage beside Choiseul",
+          "date": "1768-07",
+          "ref": "Forster translation (1772), part II, chapter V",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 154.633,
+          "lat": -5.25,
+          "basis": "gazetteer",
+          "place": "Bouka",
+          "date": "1768-07",
+          "ref": "Forster translation (1772), part II, chapter V",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 152.85,
+          "lat": -4.8,
+          "basis": "gazetteer",
+          "place": "Port Praslin, New Ireland",
+          "date": "1768-07",
+          "note": "Short of food and sick with scurvy, the crews waited out bad weather.",
+          "ref": "Forster translation (1772), part II, chapter VI",
+          "source": "wpl",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "forster",
+      "waypoints": [
+        {
+          "lon": 152.85,
+          "lat": -4.8,
+          "basis": "gazetteer",
+          "place": "Port Praslin, New Ireland",
+          "date": "1768-07",
+          "ref": "Forster translation (1772), part II, chapter VI",
+          "source": "wpl",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 151.875,
+          "lat": -3.875,
+          "basis": "shaping"
+        },
+        {
+          "lon": 130.375,
+          "lat": 0.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": 127.103,
+          "lat": -3.26,
+          "basis": "gazetteer",
+          "place": "Gulf of Cajeli, Buru",
+          "date": "1768-09-01",
+          "note": "A Dutch post gave the starving crews fresh food.",
+          "ref": "Forster translation (1772), 1 September 1768",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 125.966,
+          "lat": -2.286,
+          "basis": "gazetteer",
+          "place": "Off Xullabessie (Sula Besi)",
+          "date": "1768-09-09",
+          "ref": "Forster translation (1772), part II, chapter VII, 9 September",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 120.125,
+          "lat": -6.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": 106.625,
+          "lat": -5.875,
+          "basis": "shaping"
+        },
+        {
+          "lon": 106.827,
+          "lat": -6.175,
+          "basis": "gazetteer",
+          "place": "Batavia",
+          "date": "1768-09-28",
+          "ref": "Forster translation (1772), 28 September 1768",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 106.125,
+          "lat": -5.625,
+          "basis": "shaping"
+        },
+        {
+          "lon": 105.209,
+          "lat": -6.591,
+          "basis": "gazetteer",
+          "place": "Prince's Island, Sunda Strait",
+          "date": "1768-10",
+          "ref": "Forster translation (1772), part II, chapter IX",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 63.42,
+          "lat": -19.72,
+          "basis": "gazetteer",
+          "place": "Off Rodrigues",
+          "date": "1768-11-05",
+          "ref": "Forster translation (1772), 5 November 1768",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 57.499,
+          "lat": -20.162,
+          "basis": "gazetteer",
+          "place": "Isle de France (Mauritius)",
+          "date": "1768-11-08",
+          "note": "The Étoile stayed to refit, and Commerson and Baret remained on the island.",
+          "ref": "Forster translation (1772), part II, chapter IX",
+          "source": "wpj",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 25.125,
+          "lat": -35.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": 18.875,
+          "lat": -34.875,
+          "basis": "shaping"
+        },
+        {
+          "lon": 18.424,
+          "lat": -33.925,
+          "basis": "gazetteer",
+          "place": "Cape of Good Hope",
+          "date": "1769-01",
+          "ref": "Forster translation (1772), part II, chapter IX",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -14.35,
+          "lat": -7.95,
+          "basis": "gazetteer",
+          "place": "Ascension",
+          "date": "1769-02-04",
+          "ref": "Forster translation (1772), 4 February 1769",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -17.66,
+          "lat": 0,
+          "basis": "logged",
+          "place": "Crossing the equator",
+          "date": "1769-02-11",
+          "ref": "Forster translation (1772), part II, chapter IX, 11 February"
+        },
+        {
+          "lon": -27.317,
+          "lat": 38.733,
+          "basis": "gazetteer",
+          "place": "Off Terceira, Azores",
+          "date": "1769-03-04",
+          "ref": "Forster translation (1772), 4 March 1769",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -2.625,
+          "lat": 49.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": -2.026,
+          "lat": 48.649,
+          "basis": "gazetteer",
+          "place": "Saint-Malo",
+          "date": "1769-03-16",
+          "note": "The Boudeuse came home, two years and four months after sailing.",
+          "ref": "Forster translation (1772), 16 March 1769",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    }
+  ]
+}

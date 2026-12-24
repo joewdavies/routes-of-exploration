@@ -1,0 +1,550 @@
+{
+  "id": "humboldt-americas-1799",
+  "name": "Humboldt and Bonpland in the Americas",
+  "leader": "Alexander von Humboldt",
+  "people": [
+    {
+      "name": "Aimé Bonpland",
+      "role": "Botanist and doctor who travelled with Humboldt"
+    },
+    {
+      "name": "Carlos Montúfar",
+      "role": "Quito nobleman who joined the climb of Chimborazo and the journey onward"
+    },
+    {
+      "name": "Indigenous paddlers and guides",
+      "role": "Crews who took the party through the Orinoco and Andean stretches"
+    }
+  ],
+  "ships": [],
+  "startYear": 1799,
+  "endYear": 1804,
+  "regions": [
+    "south-america",
+    "north-america",
+    "atlantic",
+    "pacific"
+  ],
+  "summary": "With a Spanish royal passport, the Prussian naturalist Humboldt and the French botanist Aimé Bonpland spent five years measuring, collecting and writing in the Americas. They travelled by canoe to the link between the Orinoco and the Amazon, crossed the Andes, climbed high on Chimborazo and worked in New Spain. They relied on Indigenous paddlers, porters and guides, and on missionaries and local scholars.",
+  "outcome": "They returned with large collections and measurements. Humboldt's many volumes shaped geography and ecology, and his writing on the Americas and on slavery was widely read.",
+  "sources": [
+    {
+      "id": "wph",
+      "title": "Wikipedia: Alexander von Humboldt (facts only, no text copied)",
+      "url": "https://en.wikipedia.org/wiki/Alexander_von_Humboldt",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "pn1",
+      "title": "Personal Narrative of Travels to the Equinoctial Regions of America, volume 1",
+      "url": "https://www.gutenberg.org/ebooks/6322",
+      "licence": "Public domain",
+      "author": "Alexander von Humboldt and Aimé Bonpland",
+      "year": 1852
+    },
+    {
+      "id": "pn2",
+      "title": "Personal Narrative of Travels to the Equinoctial Regions of America, volume 2",
+      "url": "https://www.gutenberg.org/ebooks/7014",
+      "licence": "Public domain",
+      "author": "Alexander von Humboldt and Aimé Bonpland",
+      "year": 1852
+    },
+    {
+      "id": "osm",
+      "title": "OpenStreetMap place data, searched through Nominatim",
+      "url": "https://www.openstreetmap.org/copyright",
+      "licence": "ODbL 1.0"
+    },
+    {
+      "id": "wikidata",
+      "title": "Wikidata, coordinate locations (P625)",
+      "url": "https://www.wikidata.org/",
+      "licence": "CC0 1.0"
+    }
+  ],
+  "legs": [
+    {
+      "id": "out",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "pn1",
+      "waypoints": [
+        {
+          "lon": -8.396,
+          "lat": 43.371,
+          "basis": "gazetteer",
+          "place": "La Coruña",
+          "date": "1799-06-05",
+          "note": "The pair sailed in the Pizarro.",
+          "ref": "Wikipedia: Alexander von Humboldt, Venezuela section",
+          "source": "wph",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -9.272,
+          "lat": 42.883,
+          "basis": "gazetteer",
+          "place": "Off Cape Finisterre",
+          "date": "1799-06",
+          "ref": "Personal Narrative, vol. 1, ch. 1.1",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -13.5,
+          "lat": 29.25,
+          "basis": "gazetteer",
+          "place": "La Graciosa, Canary Islands",
+          "date": "1799-06",
+          "ref": "Personal Narrative, vol. 1, ch. 1.2",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -16.25,
+          "lat": 28.467,
+          "basis": "gazetteer",
+          "place": "Santa Cruz, Tenerife",
+          "date": "1799-06",
+          "ref": "Personal Narrative, vol. 1, ch. 1.2",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -60.667,
+          "lat": 11.25,
+          "basis": "gazetteer",
+          "place": "Off Tobago",
+          "date": "1799-07",
+          "ref": "Personal Narrative, vol. 1, ch. 1.3",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -64.625,
+          "lat": 10.625,
+          "basis": "shaping"
+        },
+        {
+          "lon": -64.167,
+          "lat": 10.45,
+          "basis": "gazetteer",
+          "place": "Cumaná",
+          "date": "1799-07-16",
+          "note": "They landed and began work in South America.",
+          "ref": "Personal Narrative, vol. 1, ch. 1.4",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "coast",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "wph",
+      "waypoints": [
+        {
+          "lon": -64.167,
+          "lat": 10.45,
+          "basis": "gazetteer",
+          "place": "Cumaná",
+          "date": "1799-09",
+          "ref": "Wikipedia: Alexander von Humboldt, Venezuela section",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -63.505,
+          "lat": 10.172,
+          "basis": "gazetteer",
+          "place": "Caripe mission",
+          "date": "1799-09",
+          "ref": "Wikipedia: Alexander von Humboldt, Venezuela section",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -66.914,
+          "lat": 10.506,
+          "basis": "gazetteer",
+          "place": "Caracas",
+          "date": "1799-11",
+          "note": "They stayed about two months.",
+          "ref": "Wikipedia: Alexander von Humboldt, Venezuela section",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -67.428,
+          "lat": 8.922,
+          "basis": "gazetteer",
+          "place": "Calabozo",
+          "date": "1800-03",
+          "ref": "Personal Narrative, vol. 2",
+          "source": "pn2",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -67.473,
+          "lat": 7.894,
+          "basis": "gazetteer",
+          "place": "San Fernando de Apure",
+          "date": "1800-03",
+          "ref": "Personal Narrative, vol. 2",
+          "source": "pn2",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "orinoco",
+      "mode": "river",
+      "certainty": "approximate",
+      "source": "pn2",
+      "waypoints": [
+        {
+          "lon": -67.473,
+          "lat": 7.894,
+          "basis": "gazetteer",
+          "place": "San Fernando de Apure",
+          "date": "1800-03",
+          "note": "They took to canoes.",
+          "ref": "Personal Narrative, vol. 2",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -67.626,
+          "lat": 5.663,
+          "basis": "gazetteer",
+          "place": "Great Cataracts at Atures",
+          "date": "1800-04-17",
+          "note": "Boats had to be got past the rapids.",
+          "ref": "Personal Narrative, vol. 2, 17 April 1800",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -67.7,
+          "lat": 4.05,
+          "basis": "gazetteer",
+          "place": "San Fernando de Atabapo",
+          "date": "1800-04",
+          "ref": "Personal Narrative, vol. 2",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -67.061,
+          "lat": 1.92,
+          "basis": "gazetteer",
+          "place": "San Carlos de Río Negro",
+          "date": "1800-05",
+          "ref": "Personal Narrative, vol. 2, May 1800",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -65.88,
+          "lat": 3.138,
+          "basis": "gazetteer",
+          "place": "Casiquiare channel",
+          "date": "1800-05",
+          "note": "They followed the natural channel linking the Orinoco and Amazon river systems.",
+          "ref": "Personal Narrative, vol. 2, May 1800",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -65.543,
+          "lat": 3.177,
+          "basis": "gazetteer",
+          "place": "Esmeralda",
+          "ref": "Personal Narrative, vol. 2, May 1800",
+          "coordSource": "osm",
+          "date": "1800-05"
+        },
+        {
+          "lon": -63.547,
+          "lat": 8.103,
+          "basis": "gazetteer",
+          "place": "Angostura (Ciudad Bolívar)",
+          "date": "1800-06",
+          "note": "The river journey ended here.",
+          "ref": "Personal Narrative, vol. 2, June 1800",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "to-cuba",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "wph",
+      "waypoints": [
+        {
+          "lon": -64.683,
+          "lat": 10.133,
+          "basis": "gazetteer",
+          "place": "Nueva Barcelona",
+          "date": "1800-11-24",
+          "ref": "Wikipedia: Alexander von Humboldt, Cuba section",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -74.875,
+          "lat": 18.625,
+          "basis": "shaping"
+        },
+        {
+          "lon": -73.875,
+          "lat": 20.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": -81.625,
+          "lat": 23.625,
+          "basis": "shaping"
+        },
+        {
+          "lon": -82.359,
+          "lat": 23.137,
+          "basis": "gazetteer",
+          "place": "Havana",
+          "date": "1800-12-19",
+          "note": "They studied Cuba and its slave-worked sugar economy.",
+          "ref": "Wikipedia: Alexander von Humboldt, Cuba section",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -82.359,
+          "lat": 23.137,
+          "basis": "gazetteer",
+          "place": "Havana",
+          "date": "1801-03-05",
+          "ref": "Wikipedia: Alexander von Humboldt, Cuba section",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -75.625,
+          "lat": 10.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": -75.525,
+          "lat": 10.424,
+          "basis": "gazetteer",
+          "place": "Cartagena de Indias",
+          "date": "1801-03-30",
+          "ref": "Wikipedia: Alexander von Humboldt, Andes section",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "andes",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "wph",
+      "waypoints": [
+        {
+          "lon": -75.525,
+          "lat": 10.424,
+          "basis": "gazetteer",
+          "place": "Cartagena de Indias",
+          "date": "1801-04",
+          "ref": "Wikipedia: Alexander von Humboldt, Andes section",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -74.737,
+          "lat": 5.207,
+          "basis": "gazetteer",
+          "place": "Honda, on the Magdalena",
+          "date": "1801",
+          "ref": "Wikipedia: Alexander von Humboldt, Andes section",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -74.082,
+          "lat": 4.61,
+          "basis": "gazetteer",
+          "place": "Bogotá",
+          "date": "1801-07-06",
+          "note": "They studied the botanist Mutis's collections.",
+          "ref": "Wikipedia: Alexander von Humboldt, Andes section",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -78.513,
+          "lat": -0.22,
+          "basis": "gazetteer",
+          "place": "Quito",
+          "date": "1802-01-06",
+          "ref": "Wikipedia: Alexander von Humboldt, Andes section",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -78.817,
+          "lat": -1.469,
+          "basis": "gazetteer",
+          "place": "Chimborazo",
+          "date": "1802",
+          "note": "They climbed to about 5,878 metres, short of the summit.",
+          "ref": "Wikipedia: Alexander von Humboldt, Andes section",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "to-mexico",
+      "mode": "sea",
+      "certainty": "conjectural",
+      "source": "wph",
+      "waypoints": [
+        {
+          "lon": -77.037,
+          "lat": -12.06,
+          "basis": "gazetteer",
+          "place": "Lima and Callao",
+          "date": "1802-11",
+          "note": "At Callao, Humboldt observed the transit of Mercury.",
+          "ref": "Wikipedia: Alexander von Humboldt, Andes section",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -81.625,
+          "lat": -5.625,
+          "basis": "shaping"
+        },
+        {
+          "lon": -81.125,
+          "lat": -3.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": -79.888,
+          "lat": -2.19,
+          "basis": "gazetteer",
+          "place": "Guayaquil",
+          "date": "1803",
+          "ref": "Wikipedia: Alexander von Humboldt, New Spain section",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -80.875,
+          "lat": -2.875,
+          "basis": "shaping"
+        },
+        {
+          "lon": -99.887,
+          "lat": 16.863,
+          "basis": "gazetteer",
+          "place": "Acapulco",
+          "date": "1803",
+          "note": "They landed in New Spain.",
+          "ref": "Wikipedia: Alexander von Humboldt, New Spain section",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "mexico",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "wph",
+      "waypoints": [
+        {
+          "lon": -99.887,
+          "lat": 16.863,
+          "basis": "gazetteer",
+          "place": "Acapulco",
+          "date": "1803",
+          "ref": "Wikipedia: Alexander von Humboldt, New Spain section",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -99.136,
+          "lat": 19.354,
+          "basis": "gazetteer",
+          "place": "Mexico City",
+          "date": "1803",
+          "note": "Humboldt gathered maps, records and measurements.",
+          "ref": "Wikipedia: Alexander von Humboldt, New Spain section",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -96.153,
+          "lat": 19.19,
+          "basis": "gazetteer",
+          "place": "Veracruz",
+          "date": "1804",
+          "ref": "Wikipedia: Alexander von Humboldt, New Spain section",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "mode": "sea",
+      "certainty": "conjectural",
+      "source": "wph",
+      "waypoints": [
+        {
+          "lon": -96.153,
+          "lat": 19.19,
+          "basis": "gazetteer",
+          "place": "Veracruz",
+          "date": "1804",
+          "ref": "Wikipedia: Alexander von Humboldt, Cuba section",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -82.625,
+          "lat": 23.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": -82.359,
+          "lat": 23.137,
+          "basis": "gazetteer",
+          "place": "Havana",
+          "date": "1804",
+          "ref": "Wikipedia: Alexander von Humboldt, Cuba section",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -79.625,
+          "lat": 26.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": -74.875,
+          "lat": 37.625,
+          "basis": "shaping"
+        },
+        {
+          "lon": -75.2,
+          "lat": 39.1,
+          "basis": "gazetteer",
+          "place": "Mouth of the Delaware, for Philadelphia and Washington",
+          "date": "1804",
+          "note": "He visited President Jefferson and shared notes on New Spain.",
+          "ref": "Wikipedia: Alexander von Humboldt, United States section",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -0.579,
+          "lat": 44.838,
+          "basis": "gazetteer",
+          "place": "Bordeaux",
+          "date": "1804-08-03",
+          "note": "They landed back in Europe.",
+          "ref": "Wikipedia: Alexander von Humboldt, United States section",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    }
+  ]
+}

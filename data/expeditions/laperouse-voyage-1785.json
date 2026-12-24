@@ -1,0 +1,506 @@
+{
+  "id": "laperouse-voyage-1785",
+  "name": "La Pérouse's voyage in the Pacific",
+  "leader": "Jean-François de Galaup de La Pérouse",
+  "people": [
+    {
+      "name": "Paul-Antoine Fleuriot de Langle",
+      "role": "Commander of the Astrolabe, killed in Samoa"
+    },
+    {
+      "name": "Joseph Lepaute Dagelet",
+      "role": "Astronomer"
+    },
+    {
+      "name": "Barthélemy de Lesseps",
+      "role": "Interpreter who carried the journals overland to France from Kamchatka"
+    }
+  ],
+  "ships": [
+    "Boussole",
+    "Astrolabe"
+  ],
+  "startYear": 1785,
+  "endYear": 1788,
+  "regions": [
+    "pacific",
+    "oceania",
+    "north-america",
+    "asia",
+    "south-america",
+    "atlantic"
+  ],
+  "summary": "Louis XVI sent La Pérouse with two frigates and a party of scholars to complete Cook's maps of the Pacific, study its peoples and look at trade. They ran from Chile to Hawaii, Alaska, California, China, the coast of Tartary, Kamchatka, Samoa and Australia, calling on Tlingit, Ainu, Samoan and many other communities. Twenty-one men drowned in Alaska and twelve were killed in Samoa.",
+  "outcome": "After leaving Botany Bay in 1788 the ships vanished. Their wrecks were later found at Vanikoro. Reports and charts sent home earlier were published.",
+  "sources": [
+    {
+      "id": "v1",
+      "title": "A Voyage round the World, in the years 1785-1788, volume 1",
+      "url": "https://archive.org/details/bim_eighteenth-century_a-voyage-round-the-world_la-prouse-jean-franoi_1799",
+      "licence": "Public domain",
+      "author": "J.-F. de Galaup de La Pérouse",
+      "year": 1799
+    },
+    {
+      "id": "v2",
+      "title": "A Voyage round the World, in the years 1785-1788, volume 2",
+      "url": "https://archive.org/details/bim_eighteenth-century_a-voyage-round-the-world_la-prouse-jean-franoi_1799_2",
+      "licence": "Public domain",
+      "author": "J.-F. de Galaup de La Pérouse",
+      "year": 1799
+    },
+    {
+      "id": "v3",
+      "title": "A Voyage round the World, in the years 1785-1788, volume 3",
+      "url": "https://archive.org/details/bim_eighteenth-century_a-voyage-round-the-world_la-prouse-jean-franoi_1799_3",
+      "licence": "Public domain",
+      "author": "J.-F. de Galaup de La Pérouse",
+      "year": 1799
+    },
+    {
+      "id": "wpl",
+      "title": "Wikipedia: Jean-François de Galaup, comte de Lapérouse (facts only, no text copied)",
+      "url": "https://en.wikipedia.org/wiki/Jean-Fran%C3%A7ois_de_Galaup%2C_comte_de_Lap%C3%A9rouse",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "wikidata",
+      "title": "Wikidata, coordinate locations (P625)",
+      "url": "https://www.wikidata.org/",
+      "licence": "CC0 1.0"
+    }
+  ],
+  "legs": [
+    {
+      "id": "to-chile",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "v1",
+      "waypoints": [
+        {
+          "lon": -4.486,
+          "lat": 48.391,
+          "basis": "gazetteer",
+          "place": "Brest",
+          "date": "1785-08-01",
+          "note": "Two frigates set out on a voyage planned to last years.",
+          "ref": "Voyage (1799), vol. 1, 1 August 1785",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -16.917,
+          "lat": 32.65,
+          "basis": "gazetteer",
+          "place": "Madeira",
+          "date": "1785-08-13",
+          "ref": "Voyage (1799), vol. 1",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -16.606,
+          "lat": 28.269,
+          "basis": "gazetteer",
+          "place": "Teneriffe",
+          "date": "1785-08",
+          "ref": "Voyage (1799), vol. 1",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -17.625,
+          "lat": 14.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": -15.663,
+          "lat": 0,
+          "basis": "logged",
+          "place": "Crossing the equator",
+          "date": "1785-09-29",
+          "ref": "Voyage (1799), vol. 1, 29 September 1785 (18 degrees west of Paris)"
+        },
+        {
+          "lon": -48.479,
+          "lat": -27.552,
+          "basis": "gazetteer",
+          "place": "Island of St Catherine, Brazil",
+          "date": "1785-11-06",
+          "ref": "Voyage (1799), vol. 1",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -31.663,
+          "lat": -44.633,
+          "basis": "logged",
+          "date": "1785-12-07",
+          "ref": "Voyage (1799), vol. 1, 7 December 1785 (34 degrees west of Paris)"
+        },
+        {
+          "lon": -67.289,
+          "lat": -55.98,
+          "basis": "gazetteer",
+          "place": "Cape Horn",
+          "date": "1786-02",
+          "ref": "Voyage (1799), vol. 1",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -73.375,
+          "lat": -54.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": -76.125,
+          "lat": -48.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": -73.625,
+          "lat": -36.625,
+          "basis": "shaping"
+        },
+        {
+          "lon": -73.114,
+          "lat": -36.715,
+          "basis": "gazetteer",
+          "place": "Talcaguana, Bay of Concepción",
+          "date": "1786-02-24",
+          "note": "The crews rested in Chile after rounding Cape Horn.",
+          "ref": "Voyage (1799), vol. 1",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -109.35,
+          "lat": -27.12,
+          "basis": "gazetteer",
+          "place": "Easter Island (Rapa Nui)",
+          "date": "1786-04-09",
+          "note": "The French spent a day among the Rapanui.",
+          "ref": "Voyage (1799), vol. 2",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "unrecorded-north",
+      "mode": "sea",
+      "certainty": "conjectural",
+      "source": "v2",
+      "waypoints": [
+        {
+          "lon": -109.35,
+          "lat": -27.12,
+          "basis": "gazetteer",
+          "place": "Easter Island (Rapa Nui)",
+          "date": "1786-04-09",
+          "ref": "Voyage (1799), vol. 2",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -136.663,
+          "lat": 20,
+          "basis": "logged",
+          "date": "1786-05-18",
+          "ref": "Voyage (1799), vol. 2, 18 May 1786 (139 degrees west of Paris)"
+        }
+      ]
+    },
+    {
+      "id": "north",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "v2",
+      "waypoints": [
+        {
+          "lon": -136.663,
+          "lat": 20,
+          "basis": "logged",
+          "date": "1786-05-18",
+          "ref": "Voyage (1799), vol. 2, 18 May 1786 (139 degrees west of Paris)"
+        },
+        {
+          "lon": -156.268,
+          "lat": 20.77,
+          "basis": "gazetteer",
+          "place": "Mowee (Maui)",
+          "date": "1786-05-29",
+          "ref": "Voyage (1799), vol. 2",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -137.573,
+          "lat": 58.637,
+          "basis": "gazetteer",
+          "place": "Port des Français (Lituya Bay)",
+          "date": "1786-07",
+          "note": "Twenty-one men drowned when boats were caught in the tide at the entrance.",
+          "ref": "Voyage (1799), vol. 2, July 1786",
+          "source": "wpl",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -131.625,
+          "lat": 51.875,
+          "basis": "shaping"
+        },
+        {
+          "lon": -128.08,
+          "lat": 50.067,
+          "basis": "logged",
+          "place": "Off Woody Point, Vancouver Island",
+          "date": "1786-08",
+          "ref": "Voyage (1799), vol. 2, position of Woody Point (longitude from Paris)"
+        },
+        {
+          "lon": -123.875,
+          "lat": 38.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": -121.895,
+          "lat": 36.6,
+          "basis": "gazetteer",
+          "place": "Monterey",
+          "date": "1786-09-14",
+          "note": "They observed the Spanish missions and how Indigenous people there were treated.",
+          "ref": "Voyage (1799), vol. 2",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -164.7,
+          "lat": 23.575,
+          "basis": "gazetteer",
+          "place": "Necker's Island",
+          "date": "1786-11-05",
+          "ref": "Voyage (1799), vol. 2, ch. XIII",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -178.7,
+          "lat": 29,
+          "basis": "derived",
+          "date": "1786-11-18",
+          "note": "A naturalist aboard gives about 29 degrees north, 179 degrees east (of Paris); converted to Greenwich.",
+          "ref": "Voyage (1799), vol. 2, 18 November 1786"
+        },
+        {
+          "lon": 145.4,
+          "lat": 19.682,
+          "basis": "gazetteer",
+          "place": "Assumption Island, Marianas",
+          "date": "1786-12-14",
+          "ref": "Voyage (1799), vol. 2",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 113.538,
+          "lat": 22.19,
+          "basis": "gazetteer",
+          "place": "Macao",
+          "date": "1787-01-03",
+          "note": "The furs traded in Alaska were sold.",
+          "ref": "Voyage (1799), vol. 2",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "asia",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "v2",
+      "waypoints": [
+        {
+          "lon": 113.538,
+          "lat": 22.19,
+          "basis": "gazetteer",
+          "place": "Macao",
+          "date": "1787-02",
+          "ref": "Voyage (1799), vol. 2",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 120.375,
+          "lat": 14.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": 120.9,
+          "lat": 14.483,
+          "basis": "gazetteer",
+          "place": "Cavite, Manila Bay",
+          "date": "1787-02-28",
+          "ref": "Voyage (1799), vol. 2",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 119.625,
+          "lat": 14.875,
+          "basis": "shaping"
+        },
+        {
+          "lon": 120.125,
+          "lat": 26.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": 126.55,
+          "lat": 33.38,
+          "basis": "gazetteer",
+          "place": "Quelpaert (Jeju)",
+          "date": "1787-05-21",
+          "ref": "Voyage (1799), vol. 2",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 129.875,
+          "lat": 35.625,
+          "basis": "shaping"
+        },
+        {
+          "lon": 140.625,
+          "lat": 48.625,
+          "basis": "shaping"
+        },
+        {
+          "lon": 140.771,
+          "lat": 51.479,
+          "basis": "gazetteer",
+          "place": "Baie de Castries",
+          "date": "1787-07",
+          "note": "Local people traded with the French on the coast facing Sakhalin.",
+          "ref": "Voyage (1799), vol. 2, July 1787",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 141.875,
+          "lat": 45.875,
+          "basis": "shaping"
+        },
+        {
+          "lon": 142.083,
+          "lat": 45.9,
+          "basis": "gazetteer",
+          "place": "Cape Crillon, the strait south of Sakhalin",
+          "date": "1787-08",
+          "ref": "Voyage (1799), vol. 2",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 158.375,
+          "lat": 51.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": 158.65,
+          "lat": 53.017,
+          "basis": "gazetteer",
+          "place": "Avatscha (Petropavlovsk)",
+          "date": "1787-09-07",
+          "note": "Lesseps left to carry the journals overland to France.",
+          "ref": "Voyage (1799), vol. 3",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "south",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "v3",
+      "waypoints": [
+        {
+          "lon": 158.65,
+          "lat": 53.017,
+          "basis": "gazetteer",
+          "place": "Avatscha (Petropavlovsk)",
+          "date": "1787-09",
+          "ref": "Voyage (1799), vol. 3",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 177.97,
+          "lat": 26.45,
+          "basis": "logged",
+          "date": "1787-11-01",
+          "ref": "Voyage (1799), vol. 3, 1 November 1787 (longitude from Paris)"
+        },
+        {
+          "lon": -170.722,
+          "lat": -14.3,
+          "basis": "gazetteer",
+          "place": "Maouna (Tutuila), Samoa",
+          "date": "1787-12",
+          "note": "A fight ashore left Langle, Lamanon and ten others dead, and Samoans too.",
+          "ref": "Voyage (1799), vol. 3, December 1787",
+          "source": "wpl",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -173.984,
+          "lat": -18.651,
+          "basis": "gazetteer",
+          "place": "Vavao (Vava'u), Tonga",
+          "date": "1787-12",
+          "ref": "Voyage (1799), vol. 3, ch. XXVI",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 167.95,
+          "lat": -29.033,
+          "basis": "gazetteer",
+          "place": "Norfolk Island",
+          "date": "1788-01",
+          "ref": "Voyage (1799), vol. 3",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 151.183,
+          "lat": -33.983,
+          "basis": "gazetteer",
+          "place": "Botany Bay",
+          "date": "1788-01-26",
+          "note": "They arrived as the first British convicts and settlers were moving to Port Jackson.",
+          "ref": "Voyage (1799), vol. 3",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "lost",
+      "mode": "sea",
+      "certainty": "conjectural",
+      "source": "wpl",
+      "waypoints": [
+        {
+          "lon": 151.183,
+          "lat": -33.983,
+          "basis": "gazetteer",
+          "place": "Botany Bay",
+          "date": "1788-03",
+          "ref": "Voyage (1799), vol. 3",
+          "source": "v3",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 166.967,
+          "lat": -11.617,
+          "basis": "gazetteer",
+          "place": "Vanikoro",
+          "date": "1788",
+          "note": "Both ships were wrecked on the reefs here.",
+          "ref": "Wikipedia article on La Pérouse",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    }
+  ]
+}

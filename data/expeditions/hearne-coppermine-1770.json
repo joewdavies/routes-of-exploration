@@ -1,0 +1,222 @@
+{
+  "id": "hearne-coppermine-1770",
+  "name": "Samuel Hearne's journey to the Coppermine River",
+  "leader": "Samuel Hearne",
+  "people": [
+    {
+      "name": "Matonabbee",
+      "role": "Chipewyan (Denesuline) leader who guided and organised the journey"
+    },
+    {
+      "name": "Matonabbee's wives",
+      "role": "Hauled sledges, carried loads, made clothing and ran the camp"
+    }
+  ],
+  "ships": [],
+  "startYear": 1770,
+  "endYear": 1772,
+  "regions": [
+    "north-america",
+    "arctic"
+  ],
+  "summary": "The Hudson's Bay Company sent Hearne overland to find the source of the copper that northern people brought to its fort. He travelled as the only European with Dene (Chipewyan) companions led by Matonabbee, whose wives hauled loads and worked the camps. Following their routes and hunting, they reached the Coppermine River and the Arctic coast, where Dene and Copper people killed an Inuit camp at Bloody Falls.",
+  "outcome": "Hearne found little copper. He showed that no strait cut westwards across the land he had crossed. His latitudes near the coast were several degrees too far north.",
+  "sources": [
+    {
+      "id": "hearne",
+      "title": "A Journey from Prince of Wales's Fort in Hudson's Bay to the Northern Ocean, edited by J. B. Tyrrell",
+      "url": "https://www.gutenberg.org/ebooks/38404",
+      "licence": "Public domain",
+      "author": "Samuel Hearne",
+      "year": 1911
+    },
+    {
+      "id": "wph",
+      "title": "Wikipedia: Samuel Hearne (facts only, no text copied)",
+      "url": "https://en.wikipedia.org/wiki/Samuel_Hearne",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "wikidata",
+      "title": "Wikidata, coordinate locations (P625)",
+      "url": "https://www.wikidata.org/",
+      "licence": "CC0 1.0"
+    }
+  ],
+  "legs": [
+    {
+      "id": "outward",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "hearne",
+      "waypoints": [
+        {
+          "lon": -94.169,
+          "lat": 58.769,
+          "basis": "gazetteer",
+          "place": "Prince of Wales's Fort (Churchill)",
+          "date": "1770-12-07",
+          "note": "Hearne set out on his third attempt, travelling with Matonabbee and his family.",
+          "ref": "Hearne, Journey (Tyrrell ed. 1911), ch. III, 7 December 1770",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -94.799,
+          "lat": 59.072,
+          "basis": "gazetteer",
+          "place": "Seal River",
+          "date": "1770-12-13",
+          "ref": "Hearne, Journey (Tyrrell ed. 1911), ch. III, 13 December",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -102.42,
+          "lat": 60.75,
+          "basis": "logged",
+          "place": "Island Lake",
+          "date": "1770-12-30",
+          "ref": "Hearne, Journey (Tyrrell ed. 1911), ch. III, footnote on Island Lake (Tyrrell's modern position)"
+        },
+        {
+          "lon": -102.006,
+          "lat": 60.283,
+          "basis": "gazetteer",
+          "place": "Crossing of the Kazan River below Kasba Lake",
+          "date": "1771-02-06",
+          "ref": "Hearne, Journey (Tyrrell ed. 1911), ch. III, 6 February 1771 and Tyrrell's footnote 50",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -104.167,
+          "lat": 60.717,
+          "basis": "gazetteer",
+          "place": "Wholdaia Lake",
+          "date": "1771-03",
+          "ref": "Hearne, Journey (Tyrrell ed. 1911), ch. IV and Tyrrell's footnotes 53-54",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -107.467,
+          "lat": 63.967,
+          "basis": "gazetteer",
+          "place": "Peshew (Cat) Lake, probably Clinton-Colden Lake",
+          "date": "1771-05",
+          "note": "Most of the women and children stayed behind while the men went on north.",
+          "ref": "Hearne, Journey (Tyrrell ed. 1911), ch. V and Tyrrell's footnote 59",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -110.617,
+          "lat": 65.6,
+          "basis": "gazetteer",
+          "place": "Cogead Lake (Contwoyto Lake)",
+          "date": "1771-06-20",
+          "ref": "Hearne, Journey (Tyrrell ed. 1911), ch. V, 20 June 1771",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -115.367,
+          "lat": 67.743,
+          "basis": "gazetteer",
+          "place": "Bloody Falls, Coppermine River",
+          "date": "1771-07-17",
+          "note": "Hearne's companions attacked a sleeping Inuit camp and killed about twenty men, women and children.",
+          "ref": "Hearne, Journey (Tyrrell ed. 1911), ch. VI, 17 July 1771",
+          "source": "wph",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -115.095,
+          "lat": 67.826,
+          "basis": "gazetteer",
+          "place": "Mouth of the Coppermine River",
+          "date": "1771-07",
+          "note": "Hearne reached the shore of the Arctic Ocean.",
+          "ref": "Hearne, Journey (Tyrrell ed. 1911), ch. VI",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "return",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "hearne",
+      "waypoints": [
+        {
+          "lon": -115.095,
+          "lat": 67.826,
+          "basis": "gazetteer",
+          "place": "Mouth of the Coppermine River",
+          "date": "1771-07",
+          "ref": "Hearne, Journey (Tyrrell ed. 1911), ch. VI",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -110.617,
+          "lat": 65.6,
+          "basis": "gazetteer",
+          "place": "Cogead Lake (Contwoyto Lake)",
+          "date": "1771-07-25",
+          "note": "The men rejoined the first of the women after a forced march.",
+          "ref": "Hearne, Journey (Tyrrell ed. 1911), ch. VI, 25 July 1771",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -113.068,
+          "lat": 65.25,
+          "basis": "gazetteer",
+          "place": "Thaye-chuck-gyed Lake, by Point Lake",
+          "date": "1771-09",
+          "ref": "Hearne, Journey (Tyrrell ed. 1911), ch. VII and Tyrrell's footnotes",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -114,
+          "lat": 61.667,
+          "basis": "gazetteer",
+          "place": "Athapuscow Lake (Great Slave Lake)",
+          "date": "1771-12-24",
+          "note": "The party crossed the great frozen lake.",
+          "ref": "Hearne, Journey (Tyrrell ed. 1911), ch. VII, 24 December 1771",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -111.891,
+          "lat": 60.005,
+          "basis": "gazetteer",
+          "place": "Slave River, near the present Fort Smith",
+          "date": "1772-01",
+          "ref": "Hearne, Journey (Tyrrell ed. 1911), ch. VIII and Tyrrell's footnote on the Athapuscow River",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -104.167,
+          "lat": 60.717,
+          "basis": "gazetteer",
+          "place": "A Naw-nee-tha'd Whoie (Wholdaia Lake)",
+          "date": "1772-05-21",
+          "ref": "Hearne, Journey (Tyrrell ed. 1911), ch. VIII and Tyrrell's footnote 117",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -94.169,
+          "lat": 58.769,
+          "basis": "gazetteer",
+          "place": "Prince of Wales's Fort (Churchill)",
+          "date": "1772-06-30",
+          "note": "He arrived back after nearly nineteen months.",
+          "ref": "Hearne, Journey (Tyrrell ed. 1911), ch. VIII, 30 June 1772",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    }
+  ]
+}

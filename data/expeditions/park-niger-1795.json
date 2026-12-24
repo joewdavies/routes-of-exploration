@@ -1,0 +1,339 @@
+{
+  "id": "park-niger-1795",
+  "name": "Mungo Park's first journey to the Niger",
+  "leader": "Mungo Park",
+  "people": [
+    {
+      "name": "Johnson",
+      "role": "Interpreter, formerly enslaved in Jamaica, who turned back before the Niger"
+    },
+    {
+      "name": "Demba",
+      "role": "Enslaved young man and interpreter, seized by the Moors and kept from Park"
+    },
+    {
+      "name": "Karfa Taura",
+      "role": "Slave trader who sheltered Park at Kamalia and brought him back to the Gambia"
+    },
+    {
+      "name": "Dr John Laidley",
+      "role": "British trader who hosted Park at Pisania"
+    }
+  ],
+  "ships": [],
+  "startYear": 1795,
+  "endYear": 1797,
+  "regions": [
+    "africa",
+    "atlantic"
+  ],
+  "summary": "The African Association sent Park to reach the River Niger and report which way it flowed. He travelled inland from the Gambia through Mandinka, Fulani, Bambara and Moorish lands with Johnson, an interpreter who had been enslaved in Jamaica, and Demba, a young man enslaved to Park's host. Moors held him captive for months. He escaped, saw the Niger at Segu, and was sheltered through the rains by Karfa Taura, a slave trader.",
+  "outcome": "Park showed that this stretch of the Niger flows east. He returned with Karfa Taura's caravan of enslaved people and left on a slave ship. His book was widely read.",
+  "sources": [
+    {
+      "id": "v1",
+      "title": "Travels in the Interior of Africa, volume 1",
+      "url": "https://www.gutenberg.org/ebooks/5266",
+      "licence": "Public domain",
+      "author": "Mungo Park",
+      "year": 1799
+    },
+    {
+      "id": "v2",
+      "title": "Travels in the Interior of Africa, volume 2",
+      "url": "https://www.gutenberg.org/ebooks/5305",
+      "licence": "Public domain",
+      "author": "Mungo Park",
+      "year": 1799
+    },
+    {
+      "id": "osm",
+      "title": "OpenStreetMap place data, searched through Nominatim",
+      "url": "https://www.openstreetmap.org/copyright",
+      "licence": "ODbL 1.0"
+    },
+    {
+      "id": "wpm",
+      "title": "Wikipedia: Mungo Park (explorer) (facts only, no text copied)",
+      "url": "https://en.wikipedia.org/wiki/Mungo_Park_%28explorer%29",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "wikidata",
+      "title": "Wikidata, coordinate locations (P625)",
+      "url": "https://www.wikidata.org/",
+      "licence": "CC0 1.0"
+    }
+  ],
+  "legs": [
+    {
+      "id": "out-sea",
+      "mode": "sea",
+      "certainty": "conjectural",
+      "source": "wpm",
+      "waypoints": [
+        {
+          "lon": -1.087,
+          "lat": 50.806,
+          "basis": "gazetteer",
+          "place": "Portsmouth",
+          "date": "1795-05-22",
+          "note": "He sailed in a trading brig.",
+          "ref": "Wikipedia: first journey",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -6.375,
+          "lat": 47.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": -17.625,
+          "lat": 26.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": -17.375,
+          "lat": 14.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": -16.578,
+          "lat": 13.453,
+          "basis": "gazetteer",
+          "place": "Mouth of the Gambia River",
+          "date": "1795-06-21",
+          "ref": "Wikipedia: first journey",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "gambia",
+      "mode": "river",
+      "certainty": "approximate",
+      "source": "v1",
+      "waypoints": [
+        {
+          "lon": -16.578,
+          "lat": 13.453,
+          "basis": "gazetteer",
+          "place": "Mouth of the Gambia River",
+          "date": "1795-06",
+          "ref": "Park, Travels, ch. I",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -14.567,
+          "lat": 13.544,
+          "basis": "gazetteer",
+          "place": "Pisania",
+          "date": "1795-07-05",
+          "note": "He spent months learning Mandinka and recovering from fever.",
+          "ref": "Park, Travels, ch. I, July 1795",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "inland",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "v1",
+      "waypoints": [
+        {
+          "lon": -14.567,
+          "lat": 13.544,
+          "basis": "gazetteer",
+          "place": "Pisania",
+          "date": "1795-12-02",
+          "note": "He set out with Johnson, Demba, a horse and two asses.",
+          "ref": "Park, Travels, ch. III, 2 December 1795",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -10.9,
+          "lat": 14.578,
+          "basis": "gazetteer",
+          "place": "Kooniakary (Koniakary)",
+          "ref": "Park, Travels, ch. VII, January 1796",
+          "coordSource": "osm",
+          "date": "1796-01"
+        },
+        {
+          "lon": -9.32,
+          "lat": 15.319,
+          "basis": "gazetteer",
+          "place": "Jarra",
+          "ref": "Park, Travels, ch. VIII and IX",
+          "coordSource": "osm",
+          "date": "1796-02",
+          "note": "Moors under Ali took him prisoner near here and held him for months.",
+          "stop": true
+        },
+        {
+          "lon": -6.267,
+          "lat": 13.45,
+          "basis": "gazetteer",
+          "place": "Sego (Ségou)",
+          "date": "1796-07",
+          "note": "He reached the Niger and saw it flowing east.",
+          "ref": "Park, Travels, ch. XV, July 1796",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -6.004,
+          "lat": 13.725,
+          "basis": "gazetteer",
+          "place": "Sansanding",
+          "date": "1796-07",
+          "note": "A little further on, at Silla, lack of means and the rains made him turn back.",
+          "ref": "Park, Travels, vol. 2, July 1796",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "homeward",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "v2",
+      "waypoints": [
+        {
+          "lon": -6.004,
+          "lat": 13.725,
+          "basis": "gazetteer",
+          "place": "Sansanding",
+          "date": "1796-08-12",
+          "ref": "Park, Travels, 12 August 1796",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -7.567,
+          "lat": 12.867,
+          "basis": "gazetteer",
+          "place": "Koolikorro (Koulikoro)",
+          "date": "1796-08-21",
+          "ref": "Park, Travels, 21 August 1796",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -7.992,
+          "lat": 12.646,
+          "basis": "gazetteer",
+          "place": "Bammakoo (Bamako)",
+          "date": "1796-08",
+          "ref": "Park, Travels, vol. 2, August 1796",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -14.567,
+          "lat": 13.544,
+          "basis": "gazetteer",
+          "place": "Pisania",
+          "date": "1797-06-10",
+          "note": "Karfa Taura, who had sheltered him for seven months at Kamalia, brought him back with a slave caravan.",
+          "ref": "Wikipedia: first journey",
+          "source": "wpm",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "down-river",
+      "mode": "river",
+      "certainty": "approximate",
+      "source": "v2",
+      "waypoints": [
+        {
+          "lon": -14.567,
+          "lat": 13.544,
+          "basis": "gazetteer",
+          "place": "Pisania",
+          "date": "1797-06",
+          "ref": "Park, Travels, vol. 2, June 1797",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -16.578,
+          "lat": 13.453,
+          "basis": "gazetteer",
+          "place": "Mouth of the Gambia River",
+          "date": "1797-06",
+          "ref": "Park, Travels, vol. 2, June 1797",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "home-sea",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "v2",
+      "waypoints": [
+        {
+          "lon": -16.578,
+          "lat": 13.453,
+          "basis": "gazetteer",
+          "place": "Mouth of the Gambia River",
+          "date": "1797-06",
+          "ref": "Park, Travels, vol. 2, June 1797",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -17.398,
+          "lat": 14.667,
+          "basis": "gazetteer",
+          "place": "Goree",
+          "date": "1797",
+          "ref": "Park, Travels, vol. 2, final chapter",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -61.845,
+          "lat": 17.121,
+          "basis": "gazetteer",
+          "place": "Antigua",
+          "date": "1797",
+          "note": "He left a slave ship here after a voyage on which many captives died.",
+          "ref": "Park, Travels, vol. 2, final chapter",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "atlantic-home",
+      "mode": "sea",
+      "certainty": "conjectural",
+      "source": "v2",
+      "waypoints": [
+        {
+          "lon": -61.845,
+          "lat": 17.121,
+          "basis": "gazetteer",
+          "place": "Antigua",
+          "date": "1797-11-24",
+          "ref": "Park, Travels, vol. 2, sailing of 24 November 1797",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -5.067,
+          "lat": 50.15,
+          "basis": "gazetteer",
+          "place": "Falmouth",
+          "date": "1797-12-22",
+          "note": "He was home after two years and seven months.",
+          "ref": "Park, Travels, vol. 2, 22 December 1797",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    }
+  ]
+}

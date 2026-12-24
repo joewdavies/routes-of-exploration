@@ -1,0 +1,468 @@
+{
+  "id": "flinders-australia-1801",
+  "name": "Flinders' voyage round Australia",
+  "leader": "Matthew Flinders",
+  "people": [
+    {
+      "name": "Bungaree",
+      "role": "Aboriginal man from the Broken Bay area who sailed with Flinders and acted as a go-between"
+    },
+    {
+      "name": "Robert Brown",
+      "role": "Naturalist"
+    },
+    {
+      "name": "Ferdinand Bauer",
+      "role": "Natural history artist"
+    },
+    {
+      "name": "William Westall",
+      "role": "Landscape artist"
+    },
+    {
+      "name": "John Franklin",
+      "role": "Midshipman"
+    }
+  ],
+  "ships": [
+    "Investigator"
+  ],
+  "startYear": 1801,
+  "endYear": 1803,
+  "regions": [
+    "oceania",
+    "indian-ocean",
+    "pacific",
+    "atlantic"
+  ],
+  "summary": "The British Admiralty sent Flinders in HMS Investigator to chart the coasts of the continent, home to many Aboriginal nations. He surveyed the south coast, then sailed north from Port Jackson and round the Gulf of Carpentaria with Bungaree, an Aboriginal man from Broken Bay who helped to meet people along the way. A rotting hull forced him to Timor and back round the west and south, completing the first known circumnavigation of Australia.",
+  "outcome": "Flinders' charts were used for decades and his book helped spread the name Australia. On the way home the French held him on Mauritius for more than six years.",
+  "sources": [
+    {
+      "id": "wpb",
+      "title": "Wikipedia: Bungaree (facts only, no text copied)",
+      "url": "https://en.wikipedia.org/wiki/Bungaree",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "v1",
+      "title": "A Voyage to Terra Australis, volume 1",
+      "url": "https://www.gutenberg.org/ebooks/12929",
+      "licence": "Public domain",
+      "author": "Matthew Flinders",
+      "year": 1814
+    },
+    {
+      "id": "v2",
+      "title": "A Voyage to Terra Australis, volume 2",
+      "url": "https://www.gutenberg.org/ebooks/13121",
+      "licence": "Public domain",
+      "author": "Matthew Flinders",
+      "year": 1814
+    },
+    {
+      "id": "wikidata",
+      "title": "Wikidata, coordinate locations (P625)",
+      "url": "https://www.wikidata.org/",
+      "licence": "CC0 1.0"
+    }
+  ],
+  "legs": [
+    {
+      "id": "out",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "v1",
+      "waypoints": [
+        {
+          "lon": -1.137,
+          "lat": 50.751,
+          "basis": "gazetteer",
+          "place": "Spithead",
+          "date": "1801-07-18",
+          "note": "Investigator sailed for the south.",
+          "ref": "Flinders, A Voyage to Terra Australis, vol. 1, July 1801",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -6.375,
+          "lat": 47.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": -17,
+          "lat": 32.75,
+          "basis": "gazetteer",
+          "place": "Madeira",
+          "date": "1801-08",
+          "ref": "Flinders, A Voyage to Terra Australis, vol. 1, August 1801",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -17.5,
+          "lat": 6,
+          "basis": "logged",
+          "date": "1801-08-27",
+          "ref": "Flinders, A Voyage to Terra Australis, vol. 1, 27 August 1801"
+        },
+        {
+          "lon": -23.283,
+          "lat": -4.733,
+          "basis": "logged",
+          "date": "1801-09-13",
+          "ref": "Flinders, A Voyage to Terra Australis, vol. 1, 13 September 1801"
+        },
+        {
+          "lon": -22.767,
+          "lat": -30.683,
+          "basis": "logged",
+          "date": "1801-09-30",
+          "ref": "Flinders, A Voyage to Terra Australis, vol. 1, 30 September 1801"
+        },
+        {
+          "lon": 18.436,
+          "lat": -34.193,
+          "basis": "gazetteer",
+          "place": "Simon's Bay, Cape of Good Hope",
+          "date": "1801-10",
+          "ref": "Flinders, A Voyage to Terra Australis, vol. 1, 16 October to 4 November 1801",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 23.625,
+          "lat": -36.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": 33.633,
+          "lat": -36.5,
+          "basis": "logged",
+          "date": "1801-11-10",
+          "ref": "Flinders, A Voyage to Terra Australis, vol. 1, 10 November 1801"
+        },
+        {
+          "lon": 76.433,
+          "lat": -38.333,
+          "basis": "logged",
+          "date": "1801-11-24",
+          "ref": "Flinders, A Voyage to Terra Australis, vol. 1, 24 November 1801"
+        },
+        {
+          "lon": 115.136,
+          "lat": -34.376,
+          "basis": "gazetteer",
+          "place": "Cape Leeuwin",
+          "date": "1801-12-07",
+          "note": "The survey of the south coast began here.",
+          "ref": "Flinders, A Voyage to Terra Australis, vol. 1, December 1801",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "south-coast",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "v1",
+      "waypoints": [
+        {
+          "lon": 115.136,
+          "lat": -34.376,
+          "basis": "gazetteer",
+          "place": "Cape Leeuwin",
+          "date": "1801-12-07",
+          "ref": "Flinders, A Voyage to Terra Australis, vol. 1, December 1801",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 117.125,
+          "lat": -35.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": 117.89,
+          "lat": -35.052,
+          "basis": "gazetteer",
+          "place": "King George's Sound",
+          "date": "1801-12-09",
+          "note": "They refitted and met the Menang people of the sound.",
+          "ref": "Flinders, A Voyage to Terra Australis, vol. 1, 9 December 1801",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 136.003,
+          "lat": -34.985,
+          "basis": "gazetteer",
+          "place": "Cape Catastrophe",
+          "date": "1802-02-21",
+          "note": "John Thistle, the master, and others of a boat party were lost at sea.",
+          "ref": "Flinders, A Voyage to Terra Australis, vol. 1, 21 February 1802",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 135.861,
+          "lat": -34.732,
+          "basis": "gazetteer",
+          "place": "Port Lincoln",
+          "date": "1802-02",
+          "ref": "Flinders, A Voyage to Terra Australis, vol. 1, ch. VI",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 137.3,
+          "lat": -35.8,
+          "basis": "gazetteer",
+          "place": "Kangaroo Island",
+          "date": "1802-03",
+          "ref": "Flinders, A Voyage to Terra Australis, vol. 1, ch. VII",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 138.733,
+          "lat": -35.583,
+          "basis": "gazetteer",
+          "place": "Encounter Bay",
+          "date": "1802-04-08",
+          "note": "He met the French expedition under Nicolas Baudin.",
+          "ref": "Flinders, A Voyage to Terra Australis, vol. 1, 8 April 1802",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 140.875,
+          "lat": -39.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": 144.625,
+          "lat": -38.625,
+          "basis": "shaping"
+        },
+        {
+          "lon": 144.867,
+          "lat": -38.15,
+          "basis": "gazetteer",
+          "place": "Port Phillip",
+          "date": "1802-04",
+          "ref": "Flinders, A Voyage to Terra Australis, vol. 1, ch. IX",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 147.125,
+          "lat": -39.625,
+          "basis": "shaping"
+        },
+        {
+          "lon": 151.625,
+          "lat": -36.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": 151.233,
+          "lat": -33.858,
+          "basis": "gazetteer",
+          "place": "Port Jackson (Sydney)",
+          "date": "1802-05-09",
+          "note": "The ship put in at the British colony on Gadigal land.",
+          "ref": "Flinders, A Voyage to Terra Australis, vol. 1, May 1802",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "north",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "v2",
+      "waypoints": [
+        {
+          "lon": 151.233,
+          "lat": -33.858,
+          "basis": "gazetteer",
+          "place": "Port Jackson (Sydney)",
+          "date": "1802-07-22",
+          "note": "Flinders sailed north with Bungaree aboard.",
+          "ref": "Flinders, A Voyage to Terra Australis, vol. 2, 22 July 1802",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 153.875,
+          "lat": -30.875,
+          "basis": "shaping"
+        },
+        {
+          "lon": 153.26,
+          "lat": -24.7,
+          "basis": "gazetteer",
+          "place": "Sandy Cape",
+          "date": "1802-07",
+          "ref": "Flinders, A Voyage to Terra Australis, vol. 2, ch. I",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 150.883,
+          "lat": -23.383,
+          "basis": "gazetteer",
+          "place": "Keppel Bay",
+          "date": "1802-08",
+          "ref": "Flinders, A Voyage to Terra Australis, vol. 2, ch. II",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 150.625,
+          "lat": -21.875,
+          "basis": "shaping"
+        },
+        {
+          "lon": 142.5,
+          "lat": -9.833,
+          "basis": "gazetteer",
+          "place": "Torres Strait",
+          "date": "1802-10",
+          "ref": "Flinders, A Voyage to Terra Australis, vol. 2, October 1802",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 139.619,
+          "lat": -17.102,
+          "basis": "gazetteer",
+          "place": "Sweers Island, Gulf of Carpentaria",
+          "date": "1802-11-30",
+          "note": "Carpenters found much of the ship's timber rotten.",
+          "ref": "Flinders, A Voyage to Terra Australis, vol. 2, 30 November 1802",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 136.6,
+          "lat": -13.933,
+          "basis": "gazetteer",
+          "place": "Groote Eylandt",
+          "date": "1803-01",
+          "ref": "Flinders, A Voyage to Terra Australis, vol. 2, January 1803",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 137.017,
+          "lat": -12.317,
+          "basis": "logged",
+          "place": "Off Cape Arnhem",
+          "date": "1803-02",
+          "ref": "Flinders, A Voyage to Terra Australis, vol. 2, February 1803"
+        },
+        {
+          "lon": 136.45,
+          "lat": -11.896,
+          "basis": "logged",
+          "place": "Malay Road, English Company's Islands",
+          "date": "1803-02-17",
+          "note": "He met Pobasso, a Makassan captain whose fleet was fishing for trepang.",
+          "ref": "Flinders, A Voyage to Terra Australis, vol. 2, February 1803",
+          "stop": true
+        },
+        {
+          "lon": 129.875,
+          "lat": -10.875,
+          "basis": "shaping"
+        },
+        {
+          "lon": 123.578,
+          "lat": -10.163,
+          "basis": "gazetteer",
+          "place": "Coupang, Timor",
+          "date": "1803-03-31",
+          "ref": "Flinders, A Voyage to Terra Australis, vol. 2, 31 March to 8 April 1803",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "home-to-sydney",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "v2",
+      "waypoints": [
+        {
+          "lon": 123.578,
+          "lat": -10.163,
+          "basis": "gazetteer",
+          "place": "Coupang, Timor",
+          "date": "1803-04-08",
+          "note": "Sickness and the unsound ship ended the close survey.",
+          "ref": "Flinders, A Voyage to Terra Australis, vol. 2, 8 April 1803",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 121.125,
+          "lat": -14.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": 113.375,
+          "lat": -22.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": 113.125,
+          "lat": -32.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": 115.136,
+          "lat": -34.376,
+          "basis": "gazetteer",
+          "place": "Off Cape Leeuwin",
+          "date": "1803-05",
+          "ref": "Flinders, A Voyage to Terra Australis, vol. 2, May 1803",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 117.125,
+          "lat": -35.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": 123.19,
+          "lat": -34.099,
+          "basis": "gazetteer",
+          "place": "Archipelago of the Recherche",
+          "date": "1803-05-17",
+          "ref": "Flinders, A Voyage to Terra Australis, vol. 2, 17 May 1803",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 146,
+          "lat": -40,
+          "basis": "gazetteer",
+          "place": "Bass Strait",
+          "date": "1803-05",
+          "ref": "Flinders, A Voyage to Terra Australis, vol. 2, May 1803",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 151.625,
+          "lat": -36.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": 151.233,
+          "lat": -33.858,
+          "basis": "gazetteer",
+          "place": "Port Jackson (Sydney)",
+          "date": "1803-06-09",
+          "note": "He had sailed right round the continent.",
+          "ref": "Flinders, A Voyage to Terra Australis, vol. 2, 9 June 1803",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    }
+  ]
+}

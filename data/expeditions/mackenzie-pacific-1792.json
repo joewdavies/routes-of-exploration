@@ -1,0 +1,330 @@
+{
+  "id": "mackenzie-pacific-1792",
+  "name": "Alexander Mackenzie's journey to the Pacific",
+  "leader": "Alexander Mackenzie",
+  "people": [
+    {
+      "name": "Alexander Mackay",
+      "role": "Clerk and second in command"
+    },
+    {
+      "name": "The Cancre",
+      "role": "Indigenous hunter and interpreter; the journal gives him by this nickname"
+    },
+    {
+      "name": "Joseph Landry and Charles Ducette",
+      "role": "Voyageurs"
+    },
+    {
+      "name": "Local guides",
+      "role": "Indigenous guides who led the party on the Peace, Fraser and overland stretches; some left partway"
+    },
+    {
+      "name": "Nuxalk hosts",
+      "role": "Villagers who received the party and lent canoes"
+    }
+  ],
+  "ships": [],
+  "startYear": 1792,
+  "endYear": 1793,
+  "regions": [
+    "north-america",
+    "pacific"
+  ],
+  "summary": "A North West Company fur trader, Mackenzie looked for a way from Lake Athabasca to the Pacific. With Alexander Mackay, six voyageurs and two Indigenous hunters and interpreters, he wintered on the Peace River, crossed the Rockies and followed directions from local people, who advised him to leave the Fraser River and walk west. Nuxalk villagers fed and lodged the party on the Bella Coola River.",
+  "outcome": "He reached salt water in July 1793 and was back at Fort Chipewyan in August. His was the first recorded crossing of North America north of Mexico.",
+  "sources": [
+    {
+      "id": "mack",
+      "title": "Voyages from Montreal through the Continent of North America, volume 2",
+      "url": "https://www.gutenberg.org/ebooks/35659",
+      "licence": "Public domain",
+      "author": "Alexander Mackenzie",
+      "year": 1801
+    },
+    {
+      "id": "wpm",
+      "title": "Wikipedia: Alexander Mackenzie (explorer) (facts only, no text copied)",
+      "url": "https://en.wikipedia.org/wiki/Alexander_Mackenzie_%28explorer%29",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "wpa",
+      "title": "Wikipedia: Alexandria, British Columbia (facts only, no text copied)",
+      "url": "https://en.wikipedia.org/wiki/Alexandria%2C_British_Columbia",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "wikidata",
+      "title": "Wikidata, coordinate locations (P625)",
+      "url": "https://www.wikidata.org/",
+      "licence": "CC0 1.0"
+    }
+  ],
+  "legs": [
+    {
+      "id": "to-winter",
+      "mode": "river",
+      "certainty": "approximate",
+      "source": "wpm",
+      "waypoints": [
+        {
+          "lon": -111.158,
+          "lat": 58.714,
+          "basis": "gazetteer",
+          "place": "Fort Chipewyan",
+          "date": "1792-10-11",
+          "note": "He set out up the Peace River before the winter.",
+          "ref": "Mackenzie, Voyages from Montreal, vol. 2, entry recalling departure on 11 October",
+          "source": "mack",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -117.475,
+          "lat": 56.138,
+          "basis": "gazetteer",
+          "place": "Fort Fork",
+          "date": "1792-11-01",
+          "note": "The party built a fort and wintered here.",
+          "ref": "Wikipedia, 1792-93 expedition",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "peace",
+      "mode": "river",
+      "certainty": "approximate",
+      "source": "mack",
+      "waypoints": [
+        {
+          "lon": -117.475,
+          "lat": 56.138,
+          "basis": "gazetteer",
+          "place": "Fort Fork",
+          "date": "1793-05-09",
+          "note": "Ten people left in one birchbark canoe.",
+          "ref": "Mackenzie, Voyages from Montreal, vol. 2, 9 May 1793",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -121.917,
+          "lat": 56.027,
+          "basis": "gazetteer",
+          "place": "Peace River canyon, near Hudson's Hope",
+          "date": "1793-05",
+          "ref": "Mackenzie, Voyages from Montreal, vol. 2, ch. II-III, May 1793",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -123.833,
+          "lat": 55.983,
+          "basis": "gazetteer",
+          "place": "Fork of the Peace River (Finlay Forks)",
+          "date": "1793-05-31",
+          "note": "Following advice from an Indigenous man, they took the southern branch.",
+          "ref": "Mackenzie, Voyages from Montreal, vol. 2, 31 May",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -121,
+          "lat": 54.4,
+          "basis": "logged",
+          "place": "Height of land between the lakes",
+          "date": "1793-06-12",
+          "note": "They carried the canoe over the divide to waters flowing west.",
+          "ref": "Mackenzie, Voyages from Montreal, vol. 2, 12 June (latitude 54 24, longitude 121)",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "fraser",
+      "mode": "river",
+      "certainty": "approximate",
+      "source": "mack",
+      "waypoints": [
+        {
+          "lon": -121,
+          "lat": 54.4,
+          "basis": "logged",
+          "place": "Height of land",
+          "date": "1793-06-12",
+          "ref": "Mackenzie, Voyages from Montreal, vol. 2, 12 June"
+        },
+        {
+          "lon": -122.749,
+          "lat": 53.917,
+          "basis": "gazetteer",
+          "place": "Great River (Fraser River)",
+          "date": "1793-06-18",
+          "ref": "Mackenzie, Voyages from Montreal, vol. 2, 18 June",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -122.45,
+          "lat": 52.633,
+          "basis": "gazetteer",
+          "place": "Turning point on the Fraser (Alexandria)",
+          "date": "1793-06-23",
+          "note": "Local people warned him off the rapids and described an overland route to the sea.",
+          "ref": "Mackenzie, Voyages from Montreal, vol. 2, 23 June and Wikipedia: Alexandria",
+          "source": "wpa",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -122.867,
+          "lat": 53.317,
+          "basis": "gazetteer",
+          "place": "West-Road River",
+          "date": "1793-07-04",
+          "ref": "Mackenzie, Voyages from Montreal, vol. 2, ch. VII",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "overland",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "mack",
+      "waypoints": [
+        {
+          "lon": -122.867,
+          "lat": 53.317,
+          "basis": "gazetteer",
+          "place": "West-Road River",
+          "date": "1793-07-04",
+          "note": "They left the canoe and set off on foot with heavy loads.",
+          "ref": "Mackenzie, Voyages from Montreal, vol. 2, 4 July",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -126.75,
+          "lat": 52.367,
+          "basis": "gazetteer",
+          "place": "Nuxalk villages on the Bella Coola River",
+          "date": "1793-07-19",
+          "note": "Nuxalk people fed them and took them downriver by canoe.",
+          "ref": "Mackenzie, Voyages from Montreal, vol. 2, 17-20 July",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "inlet",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "mack",
+      "waypoints": [
+        {
+          "lon": -126.75,
+          "lat": 52.367,
+          "basis": "gazetteer",
+          "place": "Mouth of the Bella Coola River",
+          "date": "1793-07-20",
+          "ref": "Mackenzie, Voyages from Montreal, vol. 2, 20 July",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -127.467,
+          "lat": 52.383,
+          "basis": "gazetteer",
+          "place": "Mackenzie's rock, Dean Channel",
+          "date": "1793-07-22",
+          "note": "He painted his name and the date on a rock and turned for home.",
+          "ref": "Mackenzie, Voyages from Montreal, vol. 2, 22 July",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "mack",
+      "waypoints": [
+        {
+          "lon": -127.467,
+          "lat": 52.383,
+          "basis": "gazetteer",
+          "place": "Mackenzie's rock",
+          "date": "1793-07-22",
+          "ref": "Mackenzie, Voyages from Montreal, vol. 2, 22 July",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -126.75,
+          "lat": 52.367,
+          "basis": "gazetteer",
+          "place": "Bella Coola",
+          "date": "1793-07",
+          "ref": "Mackenzie, Voyages from Montreal, vol. 2, ch. XI",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -122.867,
+          "lat": 53.317,
+          "basis": "gazetteer",
+          "place": "West-Road River",
+          "date": "1793-08",
+          "ref": "Mackenzie, Voyages from Montreal, vol. 2, ch. XII",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "home-river",
+      "mode": "river",
+      "certainty": "approximate",
+      "source": "mack",
+      "waypoints": [
+        {
+          "lon": -122.867,
+          "lat": 53.317,
+          "basis": "gazetteer",
+          "place": "West-Road River",
+          "date": "1793-08",
+          "ref": "Mackenzie, Voyages from Montreal, vol. 2, ch. XII",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -121,
+          "lat": 54.4,
+          "basis": "logged",
+          "place": "Height of land",
+          "date": "1793-08",
+          "ref": "Mackenzie, Voyages from Montreal, vol. 2, ch. XII"
+        },
+        {
+          "lon": -117.475,
+          "lat": 56.138,
+          "basis": "gazetteer",
+          "place": "Fort Fork",
+          "date": "1793-08",
+          "ref": "Mackenzie, Voyages from Montreal, vol. 2, ch. XII",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -111.158,
+          "lat": 58.714,
+          "basis": "gazetteer",
+          "place": "Fort Chipewyan",
+          "date": "1793-08-24",
+          "note": "The party was back at the fort it had left the previous October.",
+          "ref": "Mackenzie, Voyages from Montreal, vol. 2, 24 August",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    }
+  ]
+}
