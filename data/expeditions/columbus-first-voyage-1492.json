@@ -116,18 +116,60 @@
           "coordSource": "wikidata"
         },
         {
-          "lon": -40,
-          "lat": 28.092,
+          "lon": -41.6,
+          "lat": 27.44,
           "basis": "derived",
-          "note": "Not recorded as a position: placed on the latitude of La Gomera, as the journal says the ships mostly steered west until early October.",
-          "ref": "Journal, September"
+          "date": "1492-09-21",
+          "note": "Dead reckoning from the journal’s daily course and leagues, turned and scaled by us to fit between La Gomera and Guanahani.",
+          "ref": "Journal, 21 September 1492"
         },
         {
-          "lon": -60,
-          "lat": 28.092,
+          "lon": -44.2,
+          "lat": 28.3,
           "basis": "derived",
-          "note": "Not recorded as a position: placed on the latitude of La Gomera, as the journal says the ships mostly steered west until early October.",
-          "ref": "Journal, early October"
+          "date": "1492-09-23",
+          "note": "Dead reckoning from the journal’s daily course and leagues, turned and scaled by us to fit between La Gomera and Guanahani.",
+          "ref": "Journal, 23 September 1492"
+        },
+        {
+          "lon": -44.95,
+          "lat": 28.28,
+          "basis": "derived",
+          "date": "1492-09-24",
+          "note": "Dead reckoning from the journal’s daily course and leagues, turned and scaled by us to fit between La Gomera and Guanahani.",
+          "ref": "Journal, 24 September 1492"
+        },
+        {
+          "lon": -45.79,
+          "lat": 27.69,
+          "basis": "derived",
+          "date": "1492-09-25",
+          "note": "Dead reckoning from the journal’s daily course and leagues, turned and scaled by us to fit between La Gomera and Guanahani.",
+          "ref": "Journal, 25 September 1492"
+        },
+        {
+          "lon": -47.3,
+          "lat": 27.08,
+          "basis": "derived",
+          "date": "1492-09-26",
+          "note": "Dead reckoning from the journal’s daily course and leagues, turned and scaled by us to fit between La Gomera and Guanahani.",
+          "ref": "Journal, 26 September 1492"
+        },
+        {
+          "lon": -67.2,
+          "lat": 26.4,
+          "basis": "derived",
+          "date": "1492-10-07",
+          "note": "Dead reckoning from the journal’s daily course and leagues, turned and scaled by us to fit between La Gomera and Guanahani.",
+          "ref": "Journal, 7 October 1492"
+        },
+        {
+          "lon": -72.09,
+          "lat": 24.58,
+          "basis": "derived",
+          "date": "1492-10-10",
+          "note": "Dead reckoning from the journal’s daily course and leagues, turned and scaled by us to fit between La Gomera and Guanahani.",
+          "ref": "Journal, 10 October 1492"
         },
         {
           "lon": -74.498,
@@ -187,6 +229,24 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": -75.733,
+          "lat": 22.217,
+          "basis": "gazetteer",
+          "place": "Islas de Arena (Ragged Islands)",
+          "date": "1492-10-27",
+          "ref": "Journal, 26-27 October 1492",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -76.011,
+          "lat": 21.076,
+          "basis": "gazetteer",
+          "place": "Bahía de Bariay, Cuba",
+          "date": "1492-10-28",
+          "ref": "Journal, 28 October 1492",
+          "coordSource": "wikidata"
+        },
+        {
           "lon": -76.132,
           "lat": 21.108,
           "basis": "gazetteer",
@@ -212,6 +272,15 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": -74.143,
+          "lat": 20.244,
+          "basis": "gazetteer",
+          "place": "Cabo Alpha y Omega (Cape Maisí)",
+          "date": "1492-12-05",
+          "ref": "Journal, 5 December 1492",
+          "coordSource": "wikidata"
+        },
+        {
           "lon": -73.383,
           "lat": 19.8,
           "basis": "gazetteer",
@@ -230,6 +299,15 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": -72.333,
+          "lat": 19.733,
+          "basis": "gazetteer",
+          "place": "Puerto de la Mar de Santo Tomás (Acul Bay)",
+          "date": "1492-12-21",
+          "ref": "Journal, 20-21 December 1492",
+          "coordSource": "wikidata"
+        },
+        {
           "lon": -72.2,
           "lat": 19.75,
           "basis": "gazetteer",
@@ -242,8 +320,55 @@
           "stop": true
         },
         {
-          "lon": -70.125,
-          "lat": 20.375,
+          "lon": -71.65,
+          "lat": 19.85,
+          "basis": "gazetteer",
+          "place": "Monte Cristi",
+          "date": "1493-01-04",
+          "ref": "Journal, 4 January 1493",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -71.55,
+          "lat": 20.05,
+          "basis": "shaping"
+        },
+        {
+          "lon": -70.8,
+          "lat": 20.05,
+          "basis": "shaping"
+        },
+        {
+          "lon": -70.694,
+          "lat": 19.796,
+          "basis": "gazetteer",
+          "place": "Monte de Plata (Puerto Plata)",
+          "date": "1493-01-11",
+          "ref": "Journal, 11 January 1493",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -69.9,
+          "lat": 19.85,
+          "basis": "shaping"
+        },
+        {
+          "lon": -69.936,
+          "lat": 19.666,
+          "basis": "gazetteer",
+          "place": "Cabo Francés Viejo",
+          "date": "1493-01-12",
+          "ref": "Journal, 11-12 January 1493",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -69.05,
+          "lat": 19.4,
+          "basis": "shaping"
+        },
+        {
+          "lon": -69.05,
+          "lat": 19.15,
           "basis": "shaping"
         },
         {
@@ -275,11 +400,116 @@
           "coordSource": "wikidata"
         },
         {
-          "lon": -45,
-          "lat": 36.973,
+          "lon": -66.81,
+          "lat": 20.31,
           "basis": "derived",
-          "note": "Not recorded as a position: the ships worked north-east and then steered east for the Azores; placed on the latitude of Santa Maria.",
-          "ref": "Journal, early February"
+          "date": "1493-01-17",
+          "note": "Dead reckoning from the journal’s daily course and leagues, turned and scaled by us to fit between Samaná and Santa Maria.",
+          "ref": "Journal, 17 January 1493"
+        },
+        {
+          "lon": -65.47,
+          "lat": 20.56,
+          "basis": "derived",
+          "date": "1493-01-18",
+          "note": "Dead reckoning from the journal’s daily course and leagues, turned and scaled by us to fit between Samaná and Santa Maria.",
+          "ref": "Journal, 18 January 1493"
+        },
+        {
+          "lon": -63.25,
+          "lat": 24.39,
+          "basis": "derived",
+          "date": "1493-01-21",
+          "note": "Dead reckoning from the journal’s daily course and leagues, turned and scaled by us to fit between Samaná and Santa Maria.",
+          "ref": "Journal, 21 January 1493"
+        },
+        {
+          "lon": -61.2,
+          "lat": 27.1,
+          "basis": "derived",
+          "date": "1493-01-23",
+          "note": "Dead reckoning from the journal’s daily course and leagues, turned and scaled by us to fit between Samaná and Santa Maria.",
+          "ref": "Journal, 23 January 1493"
+        },
+        {
+          "lon": -59.51,
+          "lat": 28.26,
+          "basis": "derived",
+          "date": "1493-01-25",
+          "note": "Dead reckoning from the journal’s daily course and leagues, turned and scaled by us to fit between Samaná and Santa Maria.",
+          "ref": "Journal, 25 January 1493"
+        },
+        {
+          "lon": -58.4,
+          "lat": 28.18,
+          "basis": "derived",
+          "date": "1493-01-26",
+          "note": "Dead reckoning from the journal’s daily course and leagues, turned and scaled by us to fit between Samaná and Santa Maria.",
+          "ref": "Journal, 26 January 1493"
+        },
+        {
+          "lon": -57.59,
+          "lat": 29.04,
+          "basis": "derived",
+          "date": "1493-01-27",
+          "note": "Dead reckoning from the journal’s daily course and leagues, turned and scaled by us to fit between Samaná and Santa Maria.",
+          "ref": "Journal, 27 January 1493"
+        },
+        {
+          "lon": -56.19,
+          "lat": 29.77,
+          "basis": "derived",
+          "date": "1493-01-29",
+          "note": "Dead reckoning from the journal’s daily course and leagues, turned and scaled by us to fit between Samaná and Santa Maria.",
+          "ref": "Journal, 29 January 1493"
+        },
+        {
+          "lon": -55.46,
+          "lat": 29.45,
+          "basis": "derived",
+          "date": "1493-01-30",
+          "note": "Dead reckoning from the journal’s daily course and leagues, turned and scaled by us to fit between Samaná and Santa Maria.",
+          "ref": "Journal, 30 January 1493"
+        },
+        {
+          "lon": -54.37,
+          "lat": 30.33,
+          "basis": "derived",
+          "date": "1493-01-31",
+          "note": "Dead reckoning from the journal’s daily course and leagues, turned and scaled by us to fit between Samaná and Santa Maria.",
+          "ref": "Journal, 31 January 1493"
+        },
+        {
+          "lon": -46.19,
+          "lat": 34.39,
+          "basis": "derived",
+          "date": "1493-02-04",
+          "note": "Dead reckoning from the journal’s daily course and leagues, turned and scaled by us to fit between Samaná and Santa Maria.",
+          "ref": "Journal, 4 February 1493"
+        },
+        {
+          "lon": -37.15,
+          "lat": 35.46,
+          "basis": "derived",
+          "date": "1493-02-07",
+          "note": "Dead reckoning from the journal’s daily course and leagues, turned and scaled by us to fit between Samaná and Santa Maria.",
+          "ref": "Journal, 7 February 1493"
+        },
+        {
+          "lon": -36.48,
+          "lat": 34.9,
+          "basis": "derived",
+          "date": "1493-02-08",
+          "note": "Dead reckoning from the journal’s daily course and leagues, turned and scaled by us to fit between Samaná and Santa Maria.",
+          "ref": "Journal, 8 February 1493"
+        },
+        {
+          "lon": -26.82,
+          "lat": 36.07,
+          "basis": "derived",
+          "date": "1493-02-13",
+          "note": "Dead reckoning from the journal’s daily course and leagues, turned and scaled by us to fit between Samaná and Santa Maria.",
+          "ref": "Journal, 13 February 1493"
         },
         {
           "lon": -25.095,
@@ -291,6 +521,30 @@
           "ref": "Journal, 18 February",
           "coordSource": "wikidata",
           "stop": true
+        },
+        {
+          "lon": -20.25,
+          "lat": 36.82,
+          "basis": "derived",
+          "date": "1493-02-25",
+          "note": "Dead reckoning from the journal’s daily course and leagues, turned and scaled by us to fit between Santa Maria and Lisbon.",
+          "ref": "Journal, 25 February 1493"
+        },
+        {
+          "lon": -17.67,
+          "lat": 36.94,
+          "basis": "derived",
+          "date": "1493-02-26",
+          "note": "Dead reckoning from the journal’s daily course and leagues, turned and scaled by us to fit between Santa Maria and Lisbon.",
+          "ref": "Journal, 26 February 1493"
+        },
+        {
+          "lon": -11.4,
+          "lat": 38.77,
+          "basis": "derived",
+          "date": "1493-03-02",
+          "note": "Dead reckoning from the journal’s daily course and leagues, turned and scaled by us to fit between Santa Maria and Lisbon.",
+          "ref": "Journal, 2 March 1493"
         },
         {
           "lon": -9.2,

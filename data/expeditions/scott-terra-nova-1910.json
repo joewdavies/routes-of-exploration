@@ -538,11 +538,39 @@
           "ref": "Scott's journal, 22 December"
         },
         {
+          "lon": 159.133,
+          "lat": -85.833,
+          "basis": "logged",
+          "date": "1911-12-25",
+          "ref": "Scott's journal, 25 December 1911, dead reckoning"
+        },
+        {
+          "lon": 160.433,
+          "lat": -86.033,
+          "basis": "logged",
+          "date": "1911-12-26",
+          "ref": "Scott's journal, 26 December 1911"
+        },
+        {
+          "lon": 165.097,
+          "lat": -86.93,
+          "basis": "logged",
+          "date": "1911-12-31",
+          "ref": "Scott's journal, 31 December 1911"
+        },
+        {
           "lon": 157.35,
           "lat": -88.311,
           "basis": "logged",
           "date": "1912-01-07",
           "ref": "Scott's journal, 7 January 1912"
+        },
+        {
+          "lon": 159.296,
+          "lat": -88.417,
+          "basis": "logged",
+          "date": "1912-01-09",
+          "ref": "Scott's journal, 9 January 1912, Camp 61"
         },
         {
           "lon": 160.35,

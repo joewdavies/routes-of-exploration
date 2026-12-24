@@ -179,6 +179,22 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": -45.867,
+          "lat": -27.967,
+          "basis": "logged",
+          "note": "Noon position read by script from a scan of the 1831 text; the date is not legible there.",
+          "ref": "Bellingshausen 1831, part 1, noon position (undated)",
+          "source": "book"
+        },
+        {
+          "lon": -44.683,
+          "lat": -54.317,
+          "basis": "logged",
+          "note": "Noon position read by script from a scan of the 1831 text; the date is not legible there.",
+          "ref": "Bellingshausen 1831, part 1, noon position (undated)",
+          "source": "book"
+        },
+        {
           "lon": -37.083,
           "lat": -54.483,
           "basis": "gazetteer",
@@ -202,6 +218,46 @@
           "ref": "Wikipedia, December 1819",
           "source": "wp",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": -27.9,
+          "lat": -56.25,
+          "basis": "logged",
+          "note": "Noon position read by script from a scan of the 1831 text; the date is not legible there.",
+          "ref": "Bellingshausen 1831, part 1, noon position (undated)",
+          "source": "book"
+        },
+        {
+          "lon": -25.85,
+          "lat": -59.15,
+          "basis": "logged",
+          "note": "Noon position read by script from a scan of the 1831 text; the date is not legible there.",
+          "ref": "Bellingshausen 1831, part 1, noon position (undated)",
+          "source": "book"
+        },
+        {
+          "lon": -18.833,
+          "lat": -60.1,
+          "basis": "logged",
+          "note": "Noon position read by script from a scan of the 1831 text; the date is not legible there.",
+          "ref": "Bellingshausen 1831, part 1, noon position (undated)",
+          "source": "book"
+        },
+        {
+          "lon": -15.017,
+          "lat": -59.917,
+          "basis": "logged",
+          "note": "Noon position read by script from a scan of the 1831 text; the date is not legible there.",
+          "ref": "Bellingshausen 1831, part 1, noon position (undated)",
+          "source": "book"
+        },
+        {
+          "lon": -5.083,
+          "lat": -66.917,
+          "basis": "logged",
+          "note": "Noon position read by script from a scan of the 1831 text; the date is not legible there.",
+          "ref": "Bellingshausen 1831, part 1, noon position (undated)",
+          "source": "book"
         },
         {
           "lon": -2.247,
@@ -231,11 +287,51 @@
           "stop": true
         },
         {
+          "lon": 15.817,
+          "lat": -64.833,
+          "basis": "logged",
+          "note": "Noon position read by script from a scan of the 1831 text; the date is not legible there.",
+          "ref": "Bellingshausen 1831, part 1, noon position (undated)",
+          "source": "book"
+        },
+        {
+          "lon": 17.917,
+          "lat": -66,
+          "basis": "logged",
+          "note": "Noon position read by script from a scan of the 1831 text; the date is not legible there.",
+          "ref": "Bellingshausen 1831, part 1, noon position (undated)",
+          "source": "book"
+        },
+        {
+          "lon": 41.733,
+          "lat": -65.8,
+          "basis": "logged",
+          "note": "Noon position read by script from a scan of the 1831 text; the date is not legible there.",
+          "ref": "Bellingshausen 1831, part 1, noon position (undated)",
+          "source": "book"
+        },
+        {
+          "lon": 40.3,
+          "lat": -65.333,
+          "basis": "logged",
+          "note": "Noon position read by script from a scan of the 1831 text; the date is not legible there.",
+          "ref": "Bellingshausen 1831, part 1, noon position (undated)",
+          "source": "book"
+        },
+        {
           "lon": 41.098,
           "lat": -65.089,
           "basis": "logged",
           "date": "1820-02-17",
           "ref": "Bellingshausen 1831, part 1, noon position for 17 February 1820 (65°5′20″S, 41°E)"
+        },
+        {
+          "lon": 68.833,
+          "lat": -62.783,
+          "basis": "logged",
+          "note": "Noon position read by script from a scan of the 1831 text; the date is not legible there.",
+          "ref": "Bellingshausen 1831, part 1, noon position (undated)",
+          "source": "book"
         },
         {
           "lon": 86.101,
@@ -245,11 +341,35 @@
           "ref": "Bellingshausen 1831, part 1, noon position, March 1820 (60°20′55″S, 86°6′5″E)"
         },
         {
+          "lon": 97.467,
+          "lat": -58.35,
+          "basis": "logged",
+          "note": "Noon position read by script from a scan of the 1831 text; the date is not legible there.",
+          "ref": "Bellingshausen 1831, part 1, noon position (undated)",
+          "source": "book"
+        },
+        {
           "lon": 124.169,
           "lat": -56.694,
           "basis": "logged",
           "date": "1820-03",
           "ref": "Bellingshausen 1831, part 1, noon position, March 1820 (56°41′40″S, 124°10′7″E)"
+        },
+        {
+          "lon": 142.333,
+          "lat": -49.733,
+          "basis": "logged",
+          "note": "Noon position read by script from a scan of the 1831 text; the date is not legible there.",
+          "ref": "Bellingshausen 1831, part 1, noon position (undated)",
+          "source": "book"
+        },
+        {
+          "lon": 144.75,
+          "lat": -47.3,
+          "basis": "logged",
+          "note": "Noon position read by script from a scan of the 1831 text; the date is not legible there.",
+          "ref": "Bellingshausen 1831, part 1, noon position (undated)",
+          "source": "book"
         },
         {
           "lon": 145.267,
@@ -259,9 +379,12 @@
           "ref": "Bellingshausen 1831, part 1, noon position, March 1820 (45°50′S, 145°16′E)"
         },
         {
-          "lon": 151.625,
-          "lat": -37.875,
-          "basis": "shaping"
+          "lon": 149.95,
+          "lat": -41.683,
+          "basis": "logged",
+          "note": "Noon position read by script from a scan of the 1831 text; the date is not legible there.",
+          "ref": "Bellingshausen 1831, part 1, noon position (undated)",
+          "source": "book"
         },
         {
           "lon": 151.233,
@@ -293,8 +416,16 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 162.1,
+          "lat": -40.15,
+          "basis": "logged",
+          "note": "Noon position read by script from a scan of the 1831 text; the date is not legible there.",
+          "ref": "Bellingshausen 1831, part 1, noon position (undated)",
+          "source": "book"
+        },
+        {
           "lon": 174.375,
-          "lat": -40.875,
+          "lat": -40.625,
           "basis": "shaping"
         },
         {
@@ -352,6 +483,14 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 171.167,
+          "lat": -26.85,
+          "basis": "logged",
+          "note": "Noon position read by script from a scan of the 1831 text; the date is not legible there.",
+          "ref": "Bellingshausen 1831, part 2, noon position (undated)",
+          "source": "book2"
+        },
+        {
           "lon": 151.233,
           "lat": -33.858,
           "basis": "gazetteer",
@@ -379,6 +518,30 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 150.683,
+          "lat": -44.917,
+          "basis": "logged",
+          "note": "Noon position read by script from a scan of the 1831 text; the date is not legible there.",
+          "ref": "Bellingshausen 1831, part 2, noon position (undated)",
+          "source": "book2"
+        },
+        {
+          "lon": 150.35,
+          "lat": -47.3,
+          "basis": "logged",
+          "note": "Noon position read by script from a scan of the 1831 text; the date is not legible there.",
+          "ref": "Bellingshausen 1831, part 2, noon position (undated)",
+          "source": "book2"
+        },
+        {
+          "lon": 155.95,
+          "lat": -54.917,
+          "basis": "logged",
+          "note": "Noon position read by script from a scan of the 1831 text; the date is not legible there.",
+          "ref": "Bellingshausen 1831, part 2, noon position (undated)",
+          "source": "book2"
+        },
+        {
           "lon": 158.86,
           "lat": -54.63,
           "basis": "gazetteer",
@@ -387,6 +550,118 @@
           "ref": "Wikipedia, 17 November",
           "source": "wp",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 165.85,
+          "lat": -60.35,
+          "basis": "logged",
+          "note": "Noon position read by script from a scan of the 1831 text; the date is not legible there.",
+          "ref": "Bellingshausen 1831, part 2, noon position (undated)",
+          "source": "book2"
+        },
+        {
+          "lon": -178.783,
+          "lat": -62.333,
+          "basis": "logged",
+          "note": "Noon position read by script from a scan of the 1831 text; the date is not legible there.",
+          "ref": "Bellingshausen 1831, part 2, noon position (undated)",
+          "source": "book2"
+        },
+        {
+          "lon": -174.833,
+          "lat": -61.9,
+          "basis": "logged",
+          "note": "Noon position read by script from a scan of the 1831 text; the date is not legible there.",
+          "ref": "Bellingshausen 1831, part 2, noon position (undated)",
+          "source": "book2"
+        },
+        {
+          "lon": -171.7,
+          "lat": -64.8,
+          "basis": "logged",
+          "note": "Noon position read by script from a scan of the 1831 text; the date is not legible there.",
+          "ref": "Bellingshausen 1831, part 2, noon position (undated)",
+          "source": "book2"
+        },
+        {
+          "lon": -172,
+          "lat": -65.683,
+          "basis": "logged",
+          "note": "Noon position read by script from a scan of the 1831 text; the date is not legible there.",
+          "ref": "Bellingshausen 1831, part 2, noon position (undated)",
+          "source": "book2"
+        },
+        {
+          "lon": -170.37,
+          "lat": -65.9,
+          "basis": "logged",
+          "note": "Noon position read by script from a scan of the 1831 text; the date is not legible there.",
+          "ref": "Bellingshausen 1831, part 2, noon position (undated)",
+          "source": "book2"
+        },
+        {
+          "lon": -165.983,
+          "lat": -66.067,
+          "basis": "logged",
+          "note": "Noon position read by script from a scan of the 1831 text; the date is not legible there.",
+          "ref": "Bellingshausen 1831, part 2, noon position (undated)",
+          "source": "book2"
+        },
+        {
+          "lon": -155.917,
+          "lat": -65.75,
+          "basis": "logged",
+          "note": "Noon position read by script from a scan of the 1831 text; the date is not legible there.",
+          "ref": "Bellingshausen 1831, part 2, noon position (undated)",
+          "source": "book2"
+        },
+        {
+          "lon": -155.833,
+          "lat": -62.75,
+          "basis": "logged",
+          "note": "Noon position read by script from a scan of the 1831 text; the date is not legible there.",
+          "ref": "Bellingshausen 1831, part 2, noon position (undated)",
+          "source": "book2"
+        },
+        {
+          "lon": -146.95,
+          "lat": -60.417,
+          "basis": "logged",
+          "note": "Noon position read by script from a scan of the 1831 text; the date is not legible there.",
+          "ref": "Bellingshausen 1831, part 2, noon position (undated)",
+          "source": "book2"
+        },
+        {
+          "lon": -142.3,
+          "lat": -60.133,
+          "basis": "logged",
+          "note": "Noon position read by script from a scan of the 1831 text; the date is not legible there.",
+          "ref": "Bellingshausen 1831, part 2, noon position (undated)",
+          "source": "book2"
+        },
+        {
+          "lon": -120.1,
+          "lat": -62.033,
+          "basis": "logged",
+          "note": "Noon position read by script from a scan of the 1831 text; the date is not legible there.",
+          "ref": "Bellingshausen 1831, part 2, noon position (undated)",
+          "source": "book2"
+        },
+        {
+          "lon": -118.817,
+          "lat": -65.45,
+          "basis": "logged",
+          "note": "Noon position read by script from a scan of the 1831 text; the date is not legible there.",
+          "ref": "Bellingshausen 1831, part 2, noon position (undated)",
+          "source": "book2"
+        },
+        {
+          "lon": -100.3,
+          "lat": -67.917,
+          "basis": "logged",
+          "note": "Noon position read by script from a scan of the 1831 text; the date is not legible there.",
+          "ref": "Bellingshausen 1831, part 2, noon position (undated)",
+          "source": "book2"
         },
         {
           "lon": -98.033,
@@ -411,6 +686,14 @@
           "basis": "logged",
           "date": "1821-01",
           "ref": "Bellingshausen 1831, part 2, noon position for mid January 1821 (68°50′19″S, 80°46′51″W)"
+        },
+        {
+          "lon": -77.75,
+          "lat": -69.15,
+          "basis": "logged",
+          "note": "Noon position read by script from a scan of the 1831 text; the date is not legible there.",
+          "ref": "Bellingshausen 1831, part 2, noon position (undated)",
+          "source": "book2"
         },
         {
           "lon": -75.673,
@@ -440,6 +723,27 @@
           "source": "wp",
           "coordSource": "wikidata",
           "stop": true
+        },
+        {
+          "lon": -58.125,
+          "lat": -61.625,
+          "basis": "shaping"
+        },
+        {
+          "lon": -57.733,
+          "lat": -61.817,
+          "basis": "logged",
+          "note": "Noon position read by script from a scan of the 1831 text; the date is not legible there.",
+          "ref": "Bellingshausen 1831, part 2, noon position (undated)",
+          "source": "book2"
+        },
+        {
+          "lon": -56.25,
+          "lat": -60.133,
+          "basis": "logged",
+          "note": "Noon position read by script from a scan of the 1831 text; the date is not legible there.",
+          "ref": "Bellingshausen 1831, part 2, noon position (undated)",
+          "source": "book2"
         },
         {
           "lon": -43.206,
@@ -492,6 +796,14 @@
           "basis": "logged",
           "date": "1821-05-19",
           "ref": "Bellingshausen 1831, part 2, noon position for 19 May 1821 (12°8′N, 51°16′W)",
+          "source": "book2"
+        },
+        {
+          "lon": -56.317,
+          "lat": 19.482,
+          "basis": "logged",
+          "note": "Noon position read by script from a scan of the 1831 text; the date is not legible there.",
+          "ref": "Bellingshausen 1831, part 2, noon position (undated)",
           "source": "book2"
         },
         {

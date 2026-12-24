@@ -132,6 +132,53 @@
           "basis": "shaping"
         },
         {
+          "lon": -81.375,
+          "lat": 74.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": -66.45,
+          "lat": 75.92,
+          "basis": "gazetteer",
+          "place": "Cape York",
+          "date": "1903-08-15",
+          "ref": "Vol. I, reached the shore ice under Cape York, August 1903",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -68,
+          "lat": 75.85,
+          "basis": "shaping"
+        },
+        {
+          "lon": -70,
+          "lat": 76.15,
+          "basis": "shaping"
+        },
+        {
+          "lon": -69.75,
+          "lat": 76.55,
+          "basis": "gazetteer",
+          "place": "Saunders Island",
+          "date": "1903-08-16",
+          "ref": "Vol. I, called on the Literary Expedition, 16-17 August 1903",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -79.533,
+          "lat": 75,
+          "basis": "gazetteer",
+          "place": "Cape Horsburgh, into Lancaster Sound",
+          "date": "1903-08-20",
+          "ref": "Vol. I, rounded the cape, 20 August 1903",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -83.125,
+          "lat": 74.125,
+          "basis": "shaping"
+        },
+        {
           "lon": -91.85,
           "lat": 74.717,
           "basis": "gazetteer",
@@ -156,6 +203,15 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": -95.5,
+          "lat": 72.167,
+          "basis": "gazetteer",
+          "place": "De la Roquette Islands",
+          "date": "1903-08",
+          "ref": "Vol. I, ch. III",
+          "coordSource": "wikidata"
+        },
+        {
           "lon": -94.794,
           "lat": 71.994,
           "basis": "gazetteer",
@@ -172,6 +228,33 @@
           "lon": -96.375,
           "lat": 69.625,
           "basis": "shaping"
+        },
+        {
+          "lon": -96.625,
+          "lat": 71.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": -96.583,
+          "lat": 71.267,
+          "basis": "gazetteer",
+          "place": "Tasmania Islands",
+          "ref": "Vol. I, ch. III, journal of 30 August",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -96.625,
+          "lat": 69.875,
+          "basis": "shaping"
+        },
+        {
+          "lon": -95.586,
+          "lat": 69.497,
+          "basis": "gazetteer",
+          "place": "Off Matty Island",
+          "date": "1903-09",
+          "ref": "Vol. I, ch. III",
+          "coordSource": "wikidata"
         },
         {
           "lon": -95.867,
@@ -228,6 +311,15 @@
           "basis": "shaping"
         },
         {
+          "lon": -101.967,
+          "lat": 68.717,
+          "basis": "gazetteer",
+          "place": "Off Lind (Jenny Lind) Island",
+          "date": "1905-08-16",
+          "ref": "Vol. II, ch. X, August 1905",
+          "coordSource": "wikidata"
+        },
+        {
           "lon": -105.241,
           "lat": 68.965,
           "basis": "gazetteer",
@@ -237,6 +329,33 @@
           "ref": "Vol. II, 17 August 1905",
           "coordSource": "wikidata",
           "stop": true
+        },
+        {
+          "lon": -105.967,
+          "lat": 69.083,
+          "basis": "gazetteer",
+          "place": "Sound by Finlayson Island",
+          "date": "1905-08-17",
+          "ref": "Vol. II, ch. X, 17 August 1905",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -110.75,
+          "lat": 68.55,
+          "basis": "gazetteer",
+          "place": "Richardson Islands",
+          "date": "1905-08-18",
+          "ref": "Vol. II, ch. X, 18 August 1905",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -112.25,
+          "lat": 68.467,
+          "basis": "gazetteer",
+          "place": "Miles Islands",
+          "date": "1905-08-19",
+          "ref": "Vol. II, ch. X, 19 August 1905",
+          "coordSource": "wikidata"
         },
         {
           "lon": -113.375,
@@ -264,6 +383,15 @@
           "place": "Nelson Head",
           "date": "1905-08-26",
           "ref": "Vol. II, 26 August 1905",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -128,
+          "lat": 70.567,
+          "basis": "gazetteer",
+          "place": "Cape Bathurst",
+          "date": "1905-08-30",
+          "ref": "Vol. II, ch. X, August 1905",
           "coordSource": "wikidata"
         },
         {

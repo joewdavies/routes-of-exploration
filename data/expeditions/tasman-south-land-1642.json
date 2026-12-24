@@ -45,13 +45,21 @@
       "title": "Wikidata, coordinate locations (P625)",
       "url": "https://www.wikidata.org/",
       "licence": "CC0 1.0"
+    },
+    {
+      "id": "heeres",
+      "title": "J. E. Heeres (ed.), Abel Janszoon Tasman's Journal (1898), English translation",
+      "url": "https://gutenberg.net.au/ebooks06/0600571h.html",
+      "licence": "Public domain",
+      "author": "Abel Tasman; J. E. Heeres",
+      "year": 1898
     }
   ],
   "legs": [
     {
       "id": "indian",
       "mode": "sea",
-      "certainty": "approximate",
+      "certainty": "documented",
       "source": "burney",
       "waypoints": [
         {
@@ -66,33 +74,104 @@
           "stop": true
         },
         {
-          "lon": 106.3,
-          "lat": -5.75,
+          "lon": 106.125,
+          "lat": -5.625,
           "basis": "shaping"
         },
         {
-          "lon": 105.75,
-          "lat": -6,
+          "lon": 102.125,
+          "lat": -6.875,
           "basis": "shaping"
         },
         {
-          "lon": 105.1,
-          "lat": -6.6,
-          "basis": "shaping"
-        },
-        {
-          "lon": 94,
-          "lat": -14,
+          "lon": 101.992,
+          "lat": -6.8,
           "basis": "derived",
-          "note": "Worked out from the council's planned course, south-west by west from Sunda to 14 degrees south; not an observed position.",
-          "ref": "Tasman's journal in Burney (1813), August to September"
+          "date": "1642-08-18",
+          "note": "Latitude as printed in Tasman's journal. Its longitude, counted east from the Peak of Tenerife by dead reckoning, is corrected by interpolating the error between landfalls.",
+          "ref": "Journal (Heeres 1898), 18 August 1642",
+          "source": "heeres"
         },
         {
-          "lon": 79.5,
-          "lat": -20,
+          "lon": 94.541,
+          "lat": -11.2,
           "basis": "derived",
-          "note": "Worked out from the planned course, west-south-west to 20 degrees south and then west.",
-          "ref": "Tasman's journal in Burney (1813), August to September"
+          "date": "1642-08-21",
+          "note": "Latitude as printed in Tasman's journal. Its longitude, counted east from the Peak of Tenerife by dead reckoning, is corrected by interpolating the error between landfalls.",
+          "ref": "Journal (Heeres 1898), 21 August 1642",
+          "source": "heeres"
+        },
+        {
+          "lon": 92.235,
+          "lat": -13.517,
+          "basis": "derived",
+          "date": "1642-08-22",
+          "note": "Latitude as printed in Tasman's journal. Its longitude, counted east from the Peak of Tenerife by dead reckoning, is corrected by interpolating the error between landfalls.",
+          "ref": "Journal (Heeres 1898), 22 August 1642",
+          "source": "heeres"
+        },
+        {
+          "lon": 86.706,
+          "lat": -14.483,
+          "basis": "derived",
+          "date": "1642-08-24",
+          "note": "Latitude as printed in Tasman's journal. Its longitude, counted east from the Peak of Tenerife by dead reckoning, is corrected by interpolating the error between landfalls.",
+          "ref": "Journal (Heeres 1898), 24 August 1642",
+          "source": "heeres"
+        },
+        {
+          "lon": 84.083,
+          "lat": -15.217,
+          "basis": "derived",
+          "date": "1642-08-25",
+          "note": "Latitude as printed in Tasman's journal. Its longitude, counted east from the Peak of Tenerife by dead reckoning, is corrected by interpolating the error between landfalls.",
+          "ref": "Journal (Heeres 1898), 25 August 1642",
+          "source": "heeres"
+        },
+        {
+          "lon": 79.205,
+          "lat": -16.667,
+          "basis": "derived",
+          "date": "1642-08-27",
+          "note": "Latitude as printed in Tasman's journal. Its longitude, counted east from the Peak of Tenerife by dead reckoning, is corrected by interpolating the error between landfalls.",
+          "ref": "Journal (Heeres 1898), 27 August 1642",
+          "source": "heeres"
+        },
+        {
+          "lon": 70.347,
+          "lat": -19.917,
+          "basis": "derived",
+          "date": "1642-08-31",
+          "note": "Latitude as printed in Tasman's journal. Its longitude, counted east from the Peak of Tenerife by dead reckoning, is corrected by interpolating the error between landfalls.",
+          "ref": "Journal (Heeres 1898), 31 August 1642",
+          "source": "heeres"
+        },
+        {
+          "lon": 67.158,
+          "lat": -20.467,
+          "basis": "derived",
+          "date": "1642-09-01",
+          "note": "Latitude as printed in Tasman's journal. Its longitude, counted east from the Peak of Tenerife by dead reckoning, is corrected by interpolating the error between landfalls.",
+          "ref": "Journal (Heeres 1898), 1 September 1642",
+          "source": "heeres"
+        },
+        {
+          "lon": 61.229,
+          "lat": -20.6,
+          "basis": "derived",
+          "date": "1642-09-03",
+          "note": "Latitude as printed in Tasman's journal. Its longitude, counted east from the Peak of Tenerife by dead reckoning, is corrected by interpolating the error between landfalls.",
+          "ref": "Journal (Heeres 1898), 3 September 1642",
+          "source": "heeres"
+        },
+        {
+          "lon": 59.239,
+          "lat": -19.917,
+          "basis": "derived",
+          "date": "1642-09-04",
+          "note": "Latitude as printed in Tasman's journal. Its longitude, counted east from the Peak of Tenerife by dead reckoning, is corrected by interpolating the error between landfalls.",
+          "ref": "Journal (Heeres 1898), 4 September 1642",
+          "source": "heeres"
         },
         {
           "lon": 57.5,
@@ -106,12 +185,310 @@
           "stop": true
         },
         {
-          "lon": 98.166,
+          "lon": 57.609,
+          "lat": -21.083,
+          "basis": "derived",
+          "date": "1642-10-09",
+          "note": "Latitude as printed in Tasman's journal. Its longitude, counted east from the Peak of Tenerife by dead reckoning, is corrected by interpolating the error between landfalls.",
+          "ref": "Journal (Heeres 1898), 9 October 1642",
+          "source": "heeres"
+        },
+        {
+          "lon": 57.065,
+          "lat": -21.9,
+          "basis": "derived",
+          "date": "1642-10-10",
+          "note": "Latitude as printed in Tasman's journal. Its longitude, counted east from the Peak of Tenerife by dead reckoning, is corrected by interpolating the error between landfalls.",
+          "ref": "Journal (Heeres 1898), 10 October 1642",
+          "source": "heeres"
+        },
+        {
+          "lon": 56.788,
+          "lat": -23.467,
+          "basis": "derived",
+          "date": "1642-10-11",
+          "note": "Latitude as printed in Tasman's journal. Its longitude, counted east from the Peak of Tenerife by dead reckoning, is corrected by interpolating the error between landfalls.",
+          "ref": "Journal (Heeres 1898), 11 October 1642",
+          "source": "heeres"
+        },
+        {
+          "lon": 56.9,
+          "lat": -27.433,
+          "basis": "derived",
+          "date": "1642-10-13",
+          "note": "Latitude as printed in Tasman's journal. Its longitude, counted east from the Peak of Tenerife by dead reckoning, is corrected by interpolating the error between landfalls.",
+          "ref": "Journal (Heeres 1898), 13 October 1642",
+          "source": "heeres"
+        },
+        {
+          "lon": 58.112,
+          "lat": -29.75,
+          "basis": "derived",
+          "date": "1642-10-15",
+          "note": "Latitude as printed in Tasman's journal. Its longitude, counted east from the Peak of Tenerife by dead reckoning, is corrected by interpolating the error between landfalls.",
+          "ref": "Journal (Heeres 1898), 15 October 1642",
+          "source": "heeres"
+        },
+        {
+          "lon": 57.434,
+          "lat": -31.283,
+          "basis": "derived",
+          "date": "1642-10-16",
+          "note": "Latitude as printed in Tasman's journal. Its longitude, counted east from the Peak of Tenerife by dead reckoning, is corrected by interpolating the error between landfalls.",
+          "ref": "Journal (Heeres 1898), 16 October 1642",
+          "source": "heeres"
+        },
+        {
+          "lon": 59.386,
+          "lat": -36.033,
+          "basis": "derived",
+          "date": "1642-10-19",
+          "note": "Latitude as printed in Tasman's journal. Its longitude, counted east from the Peak of Tenerife by dead reckoning, is corrected by interpolating the error between landfalls.",
+          "ref": "Journal (Heeres 1898), 19 October 1642",
+          "source": "heeres"
+        },
+        {
+          "lon": 58.858,
+          "lat": -36.483,
+          "basis": "derived",
+          "date": "1642-10-20",
+          "note": "Latitude as printed in Tasman's journal. Its longitude, counted east from the Peak of Tenerife by dead reckoning, is corrected by interpolating the error between landfalls.",
+          "ref": "Journal (Heeres 1898), 20 October 1642",
+          "source": "heeres"
+        },
+        {
+          "lon": 58.914,
+          "lat": -36.367,
+          "basis": "derived",
+          "date": "1642-10-21",
+          "note": "Latitude as printed in Tasman's journal. Its longitude, counted east from the Peak of Tenerife by dead reckoning, is corrected by interpolating the error between landfalls.",
+          "ref": "Journal (Heeres 1898), 21 October 1642",
+          "source": "heeres"
+        },
+        {
+          "lon": 58.503,
+          "lat": -38.183,
+          "basis": "derived",
+          "date": "1642-10-22",
+          "note": "Latitude as printed in Tasman's journal. Its longitude, counted east from the Peak of Tenerife by dead reckoning, is corrected by interpolating the error between landfalls.",
+          "ref": "Journal (Heeres 1898), 22 October 1642",
+          "source": "heeres"
+        },
+        {
+          "lon": 60.376,
+          "lat": -40.3,
+          "basis": "derived",
+          "date": "1642-10-23",
+          "note": "Latitude as printed in Tasman's journal. Its longitude, counted east from the Peak of Tenerife by dead reckoning, is corrected by interpolating the error between landfalls.",
+          "ref": "Journal (Heeres 1898), 23 October 1642",
+          "source": "heeres"
+        },
+        {
+          "lon": 62.849,
+          "lat": -40.7,
+          "basis": "derived",
+          "date": "1642-10-24",
+          "note": "Latitude as printed in Tasman's journal. Its longitude, counted east from the Peak of Tenerife by dead reckoning, is corrected by interpolating the error between landfalls.",
+          "ref": "Journal (Heeres 1898), 24 October 1642",
+          "source": "heeres"
+        },
+        {
+          "lon": 63.721,
+          "lat": -39.967,
+          "basis": "derived",
+          "date": "1642-10-25",
+          "note": "Latitude as printed in Tasman's journal. Its longitude, counted east from the Peak of Tenerife by dead reckoning, is corrected by interpolating the error between landfalls.",
+          "ref": "Journal (Heeres 1898), 25 October 1642",
+          "source": "heeres"
+        },
+        {
+          "lon": 67.933,
+          "lat": -43,
+          "basis": "derived",
+          "date": "1642-10-27",
+          "note": "Latitude as printed in Tasman's journal. Its longitude, counted east from the Peak of Tenerife by dead reckoning, is corrected by interpolating the error between landfalls.",
+          "ref": "Journal (Heeres 1898), 27 October 1642",
+          "source": "heeres"
+        },
+        {
+          "lon": 69.006,
+          "lat": -44.783,
+          "basis": "derived",
+          "date": "1642-10-28",
+          "note": "Latitude as printed in Tasman's journal. Its longitude, counted east from the Peak of Tenerife by dead reckoning, is corrected by interpolating the error between landfalls.",
+          "ref": "Journal (Heeres 1898), 28 October 1642",
+          "source": "heeres"
+        },
+        {
+          "lon": 71.851,
+          "lat": -45.717,
+          "basis": "derived",
+          "date": "1642-10-30",
+          "note": "Latitude as printed in Tasman's journal. Its longitude, counted east from the Peak of Tenerife by dead reckoning, is corrected by interpolating the error between landfalls.",
+          "ref": "Journal (Heeres 1898), 30 October 1642",
+          "source": "heeres"
+        },
+        {
+          "lon": 75.374,
+          "lat": -47.067,
+          "basis": "derived",
+          "date": "1642-10-31",
+          "note": "Latitude as printed in Tasman's journal. Its longitude, counted east from the Peak of Tenerife by dead reckoning, is corrected by interpolating the error between landfalls.",
+          "ref": "Journal (Heeres 1898), 31 October 1642",
+          "source": "heeres"
+        },
+        {
+          "lon": 79.263,
+          "lat": -46.15,
+          "basis": "derived",
+          "date": "1642-11-01",
+          "note": "Latitude as printed in Tasman's journal. Its longitude, counted east from the Peak of Tenerife by dead reckoning, is corrected by interpolating the error between landfalls.",
+          "ref": "Journal (Heeres 1898), 1 November 1642",
+          "source": "heeres"
+        },
+        {
+          "lon": 84.192,
+          "lat": -46.783,
+          "basis": "derived",
+          "date": "1642-11-03",
+          "note": "Latitude as printed in Tasman's journal. Its longitude, counted east from the Peak of Tenerife by dead reckoning, is corrected by interpolating the error between landfalls.",
+          "ref": "Journal (Heeres 1898), 3 November 1642",
+          "source": "heeres"
+        },
+        {
+          "lon": 88.214,
+          "lat": -48.417,
+          "basis": "derived",
+          "date": "1642-11-04",
+          "note": "Latitude as printed in Tasman's journal. Its longitude, counted east from the Peak of Tenerife by dead reckoning, is corrected by interpolating the error between landfalls.",
+          "ref": "Journal (Heeres 1898), 4 November 1642",
+          "source": "heeres"
+        },
+        {
+          "lon": 91.253,
+          "lat": -48.417,
+          "basis": "derived",
+          "date": "1642-11-05",
+          "note": "Latitude as printed in Tasman's journal. Its longitude, counted east from the Peak of Tenerife by dead reckoning, is corrected by interpolating the error between landfalls.",
+          "ref": "Journal (Heeres 1898), 5 November 1642",
+          "source": "heeres"
+        },
+        {
+          "lon": 95.326,
           "lat": -49.067,
           "basis": "derived",
           "date": "1642-11-06",
-          "note": "Southernmost run before steering east. Position converted from the journal, which counts longitude east from the Peak of Tenerife (16 degrees 46 minutes west of Greenwich); it is dead reckoning and can be some degrees out.",
-          "ref": "Tasman's journal in Burney (1813), 6 November"
+          "note": "Latitude as printed in Tasman's journal. Its longitude, counted east from the Peak of Tenerife by dead reckoning, is corrected by interpolating the error between landfalls.",
+          "ref": "Journal (Heeres 1898), 6 November 1642",
+          "source": "heeres"
+        },
+        {
+          "lon": 99.549,
+          "lat": -47.933,
+          "basis": "derived",
+          "date": "1642-11-07",
+          "note": "Latitude as printed in Tasman's journal. Its longitude, counted east from the Peak of Tenerife by dead reckoning, is corrected by interpolating the error between landfalls.",
+          "ref": "Journal (Heeres 1898), 7 November 1642",
+          "source": "heeres"
+        },
+        {
+          "lon": 104.894,
+          "lat": -44.317,
+          "basis": "derived",
+          "date": "1642-11-09",
+          "note": "Latitude as printed in Tasman's journal. Its longitude, counted east from the Peak of Tenerife by dead reckoning, is corrected by interpolating the error between landfalls.",
+          "ref": "Journal (Heeres 1898), 9 November 1642",
+          "source": "heeres"
+        },
+        {
+          "lon": 107.367,
+          "lat": -44,
+          "basis": "derived",
+          "date": "1642-11-10",
+          "note": "Latitude as printed in Tasman's journal. Its longitude, counted east from the Peak of Tenerife by dead reckoning, is corrected by interpolating the error between landfalls.",
+          "ref": "Journal (Heeres 1898), 10 November 1642",
+          "source": "heeres"
+        },
+        {
+          "lon": 108.423,
+          "lat": -43.333,
+          "basis": "derived",
+          "date": "1642-11-11",
+          "note": "Latitude as printed in Tasman's journal. Its longitude, counted east from the Peak of Tenerife by dead reckoning, is corrected by interpolating the error between landfalls.",
+          "ref": "Journal (Heeres 1898), 11 November 1642",
+          "source": "heeres"
+        },
+        {
+          "lon": 110.012,
+          "lat": -43.833,
+          "basis": "derived",
+          "date": "1642-11-12",
+          "note": "Latitude as printed in Tasman's journal. Its longitude, counted east from the Peak of Tenerife by dead reckoning, is corrected by interpolating the error between landfalls.",
+          "ref": "Journal (Heeres 1898), 12 November 1642",
+          "source": "heeres"
+        },
+        {
+          "lon": 113.068,
+          "lat": -44.267,
+          "basis": "derived",
+          "date": "1642-11-13",
+          "note": "Latitude as printed in Tasman's journal. Its longitude, counted east from the Peak of Tenerife by dead reckoning, is corrected by interpolating the error between landfalls.",
+          "ref": "Journal (Heeres 1898), 13 November 1642",
+          "source": "heeres"
+        },
+        {
+          "lon": 121.413,
+          "lat": -44.05,
+          "basis": "derived",
+          "date": "1642-11-15",
+          "note": "Latitude as printed in Tasman's journal. Its longitude, counted east from the Peak of Tenerife by dead reckoning, is corrected by interpolating the error between landfalls.",
+          "ref": "Journal (Heeres 1898), 15 November 1642",
+          "source": "heeres"
+        },
+        {
+          "lon": 131.164,
+          "lat": -44.267,
+          "basis": "derived",
+          "date": "1642-11-18",
+          "note": "Latitude as printed in Tasman's journal. Its longitude, counted east from the Peak of Tenerife by dead reckoning, is corrected by interpolating the error between landfalls.",
+          "ref": "Journal (Heeres 1898), 18 November 1642",
+          "source": "heeres"
+        },
+        {
+          "lon": 134.687,
+          "lat": -44.75,
+          "basis": "derived",
+          "date": "1642-11-19",
+          "note": "Latitude as printed in Tasman's journal. Its longitude, counted east from the Peak of Tenerife by dead reckoning, is corrected by interpolating the error between landfalls.",
+          "ref": "Journal (Heeres 1898), 19 November 1642",
+          "source": "heeres"
+        },
+        {
+          "lon": 137.143,
+          "lat": -44.717,
+          "basis": "derived",
+          "date": "1642-11-20",
+          "note": "Latitude as printed in Tasman's journal. Its longitude, counted east from the Peak of Tenerife by dead reckoning, is corrected by interpolating the error between landfalls.",
+          "ref": "Journal (Heeres 1898), 20 November 1642",
+          "source": "heeres"
+        },
+        {
+          "lon": 141.855,
+          "lat": -42.967,
+          "basis": "derived",
+          "date": "1642-11-22",
+          "note": "Latitude as printed in Tasman's journal. Its longitude, counted east from the Peak of Tenerife by dead reckoning, is corrected by interpolating the error between landfalls.",
+          "ref": "Journal (Heeres 1898), 22 November 1642",
+          "source": "heeres"
+        },
+        {
+          "lon": 144.194,
+          "lat": -42.833,
+          "basis": "derived",
+          "date": "1642-11-23",
+          "note": "Latitude as printed in Tasman's journal. Its longitude, counted east from the Peak of Tenerife by dead reckoning, is corrected by interpolating the error between landfalls.",
+          "ref": "Journal (Heeres 1898), 23 November 1642",
+          "source": "heeres"
         },
         {
           "lon": 145,
@@ -124,6 +501,33 @@
           "stop": true
         },
         {
+          "lon": 144.071,
+          "lat": -43.6,
+          "basis": "derived",
+          "date": "1642-11-26",
+          "note": "Latitude as printed in Tasman's journal. Its longitude, counted east from the Peak of Tenerife by dead reckoning, is corrected by interpolating the error between landfalls.",
+          "ref": "Journal (Heeres 1898), 26 November 1642",
+          "source": "heeres"
+        },
+        {
+          "lon": 144.89,
+          "lat": -44.067,
+          "basis": "derived",
+          "date": "1642-11-27",
+          "note": "Latitude as printed in Tasman's journal. Its longitude, counted east from the Peak of Tenerife by dead reckoning, is corrected by interpolating the error between landfalls.",
+          "ref": "Journal (Heeres 1898), 27 November 1642",
+          "source": "heeres"
+        },
+        {
+          "lon": 145.708,
+          "lat": -44.2,
+          "basis": "derived",
+          "date": "1642-11-28",
+          "note": "Latitude as printed in Tasman's journal. Its longitude, counted east from the Peak of Tenerife by dead reckoning, is corrected by interpolating the error between landfalls.",
+          "ref": "Journal (Heeres 1898), 28 November 1642",
+          "source": "heeres"
+        },
+        {
           "lon": 146.306,
           "lat": -43.635,
           "basis": "gazetteer",
@@ -131,6 +535,15 @@
           "date": "1642-11-29",
           "ref": "Tasman's journal in Burney (1813), late November; identification approximate",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 148.363,
+          "lat": -43.683,
+          "basis": "derived",
+          "date": "1642-11-30",
+          "note": "Latitude as printed in Tasman's journal. Its longitude, counted east from the Peak of Tenerife by dead reckoning, is corrected by interpolating the error between landfalls.",
+          "ref": "Journal (Heeres 1898), 30 November 1642",
+          "source": "heeres"
         },
         {
           "lon": 147.861,
@@ -161,6 +574,78 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 152.816,
+          "lat": -41.25,
+          "basis": "derived",
+          "date": "1642-12-06",
+          "note": "Latitude as printed in Tasman's journal. Its longitude, counted east from the Peak of Tenerife by dead reckoning, is corrected by interpolating the error between landfalls.",
+          "ref": "Journal (Heeres 1898), 6 December 1642",
+          "source": "heeres"
+        },
+        {
+          "lon": 154.82,
+          "lat": -42.217,
+          "basis": "derived",
+          "date": "1642-12-07",
+          "note": "Latitude as printed in Tasman's journal. Its longitude, counted east from the Peak of Tenerife by dead reckoning, is corrected by interpolating the error between landfalls.",
+          "ref": "Journal (Heeres 1898), 7 December 1642",
+          "source": "heeres"
+        },
+        {
+          "lon": 156.657,
+          "lat": -42.483,
+          "basis": "derived",
+          "date": "1642-12-08",
+          "note": "Latitude as printed in Tasman's journal. Its longitude, counted east from the Peak of Tenerife by dead reckoning, is corrected by interpolating the error between landfalls.",
+          "ref": "Journal (Heeres 1898), 8 December 1642",
+          "source": "heeres"
+        },
+        {
+          "lon": 156.927,
+          "lat": -42.617,
+          "basis": "derived",
+          "date": "1642-12-09",
+          "note": "Latitude as printed in Tasman's journal. Its longitude, counted east from the Peak of Tenerife by dead reckoning, is corrected by interpolating the error between landfalls.",
+          "ref": "Journal (Heeres 1898), 9 December 1642",
+          "source": "heeres"
+        },
+        {
+          "lon": 159.181,
+          "lat": -42.75,
+          "basis": "derived",
+          "date": "1642-12-10",
+          "note": "Latitude as printed in Tasman's journal. Its longitude, counted east from the Peak of Tenerife by dead reckoning, is corrected by interpolating the error between landfalls.",
+          "ref": "Journal (Heeres 1898), 10 December 1642",
+          "source": "heeres"
+        },
+        {
+          "lon": 162.435,
+          "lat": -42.8,
+          "basis": "derived",
+          "date": "1642-12-11",
+          "note": "Latitude as printed in Tasman's journal. Its longitude, counted east from the Peak of Tenerife by dead reckoning, is corrected by interpolating the error between landfalls.",
+          "ref": "Journal (Heeres 1898), 11 December 1642",
+          "source": "heeres"
+        },
+        {
+          "lon": 165.939,
+          "lat": -42.633,
+          "basis": "derived",
+          "date": "1642-12-12",
+          "note": "Latitude as printed in Tasman's journal. Its longitude, counted east from the Peak of Tenerife by dead reckoning, is corrected by interpolating the error between landfalls.",
+          "ref": "Journal (Heeres 1898), 12 December 1642",
+          "source": "heeres"
+        },
+        {
+          "lon": 169.193,
+          "lat": -42.167,
+          "basis": "derived",
+          "date": "1642-12-13",
+          "note": "Latitude as printed in Tasman's journal. Its longitude, counted east from the Peak of Tenerife by dead reckoning, is corrected by interpolating the error between landfalls.",
+          "ref": "Journal (Heeres 1898), 13 December 1642",
+          "source": "heeres"
+        },
+        {
           "lon": 171,
           "lat": -42.167,
           "basis": "derived",
@@ -170,9 +655,31 @@
           "ref": "Tasman's journal in Burney (1813), 14 December"
         },
         {
-          "lon": 172.625,
-          "lat": -40.375,
-          "basis": "shaping"
+          "lon": 170.684,
+          "lat": -41.667,
+          "basis": "derived",
+          "date": "1642-12-15",
+          "note": "Latitude as printed in Tasman's journal. Its longitude, counted east from the Peak of Tenerife by dead reckoning, is corrected by interpolating the error between landfalls.",
+          "ref": "Journal (Heeres 1898), 15 December 1642",
+          "source": "heeres"
+        },
+        {
+          "lon": 170.838,
+          "lat": -40.967,
+          "basis": "derived",
+          "date": "1642-12-16",
+          "note": "Latitude as printed in Tasman's journal. Its longitude, counted east from the Peak of Tenerife by dead reckoning, is corrected by interpolating the error between landfalls.",
+          "ref": "Journal (Heeres 1898), 16 December 1642",
+          "source": "heeres"
+        },
+        {
+          "lon": 171.792,
+          "lat": -40.517,
+          "basis": "derived",
+          "date": "1642-12-17",
+          "note": "Latitude as printed in Tasman's journal. Its longitude, counted east from the Peak of Tenerife by dead reckoning, is corrected by interpolating the error between landfalls.",
+          "ref": "Journal (Heeres 1898), 17 December 1642",
+          "source": "heeres"
         },
         {
           "lon": 172.833,
@@ -186,6 +693,24 @@
           "stop": true
         },
         {
+          "lon": 174.081,
+          "lat": -40.85,
+          "basis": "derived",
+          "date": "1642-12-20",
+          "note": "Latitude as printed in Tasman's journal. Its longitude, counted east from the Peak of Tenerife by dead reckoning, is corrected by interpolating the error between landfalls.",
+          "ref": "Journal (Heeres 1898), 20 December 1642",
+          "source": "heeres"
+        },
+        {
+          "lon": 174.096,
+          "lat": -40.517,
+          "basis": "derived",
+          "date": "1642-12-21",
+          "note": "Latitude as printed in Tasman's journal. Its longitude, counted east from the Peak of Tenerife by dead reckoning, is corrected by interpolating the error between landfalls.",
+          "ref": "Journal (Heeres 1898), 21 December 1642",
+          "source": "heeres"
+        },
+        {
           "lon": 173.867,
           "lat": -40.833,
           "basis": "gazetteer",
@@ -195,12 +720,76 @@
           "coordSource": "wikidata"
         },
         {
-          "lon": 173.483,
+          "lon": 173.37,
+          "lat": -40.217,
+          "basis": "derived",
+          "date": "1642-12-26",
+          "note": "Latitude as printed in Tasman's journal. Its longitude, counted east from the Peak of Tenerife by dead reckoning, is corrected by interpolating the error between landfalls.",
+          "ref": "Journal (Heeres 1898), 26 December 1642",
+          "source": "heeres"
+        },
+        {
+          "lon": 171.518,
           "lat": -38.633,
           "basis": "derived",
           "date": "1642-12-27",
-          "note": "Position converted from the journal, which counts longitude east from the Peak of Tenerife (16 degrees 46 minutes west of Greenwich); it is dead reckoning and can be some degrees out.",
-          "ref": "Tasman's journal in Burney (1813), 27 December"
+          "note": "Latitude as printed in Tasman's journal. Its longitude, counted east from the Peak of Tenerife by dead reckoning, is corrected by interpolating the error between landfalls.",
+          "ref": "Journal (Heeres 1898), 27 December 1642",
+          "source": "heeres"
+        },
+        {
+          "lon": 173.666,
+          "lat": -38.033,
+          "basis": "derived",
+          "date": "1642-12-28",
+          "note": "Latitude as printed in Tasman's journal. Its longitude, counted east from the Peak of Tenerife by dead reckoning, is corrected by interpolating the error between landfalls.",
+          "ref": "Journal (Heeres 1898), 28 December 1642",
+          "source": "heeres"
+        },
+        {
+          "lon": 172.73,
+          "lat": -37.283,
+          "basis": "derived",
+          "date": "1642-12-29",
+          "note": "Latitude as printed in Tasman's journal. Its longitude, counted east from the Peak of Tenerife by dead reckoning, is corrected by interpolating the error between landfalls.",
+          "ref": "Journal (Heeres 1898), 29 December 1642",
+          "source": "heeres"
+        },
+        {
+          "lon": 173.228,
+          "lat": -37,
+          "basis": "derived",
+          "date": "1642-12-30",
+          "note": "Latitude as printed in Tasman's journal. Its longitude, counted east from the Peak of Tenerife by dead reckoning, is corrected by interpolating the error between landfalls.",
+          "ref": "Journal (Heeres 1898), 30 December 1642",
+          "source": "heeres"
+        },
+        {
+          "lon": 173.093,
+          "lat": -36.75,
+          "basis": "derived",
+          "date": "1642-12-31",
+          "note": "Latitude as printed in Tasman's journal. Its longitude, counted east from the Peak of Tenerife by dead reckoning, is corrected by interpolating the error between landfalls.",
+          "ref": "Journal (Heeres 1898), 31 December 1642",
+          "source": "heeres"
+        },
+        {
+          "lon": 171.654,
+          "lat": -35.333,
+          "basis": "derived",
+          "date": "1643-01-03",
+          "note": "Latitude as printed in Tasman's journal. Its longitude, counted east from the Peak of Tenerife by dead reckoning, is corrected by interpolating the error between landfalls.",
+          "ref": "Journal (Heeres 1898), 3 January 1643",
+          "source": "heeres"
+        },
+        {
+          "lon": 172.535,
+          "lat": -34.583,
+          "basis": "derived",
+          "date": "1643-01-04",
+          "note": "Latitude as printed in Tasman's journal. Its longitude, counted east from the Peak of Tenerife by dead reckoning, is corrected by interpolating the error between landfalls.",
+          "ref": "Journal (Heeres 1898), 4 January 1643",
+          "source": "heeres"
         },
         {
           "lon": 172.092,
@@ -229,6 +818,51 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 172.4,
+          "lat": -33.417,
+          "basis": "derived",
+          "date": "1643-01-07",
+          "note": "Latitude as printed in Tasman's journal. Its longitude, counted east from the Peak of Tenerife by dead reckoning, is corrected by interpolating the error between landfalls.",
+          "ref": "Journal (Heeres 1898), 7 January 1643",
+          "source": "heeres"
+        },
+        {
+          "lon": 173.508,
+          "lat": -32.417,
+          "basis": "derived",
+          "date": "1643-01-08",
+          "note": "Latitude as printed in Tasman's journal. Its longitude, counted east from the Peak of Tenerife by dead reckoning, is corrected by interpolating the error between landfalls.",
+          "ref": "Journal (Heeres 1898), 8 January 1643",
+          "source": "heeres"
+        },
+        {
+          "lon": 173.742,
+          "lat": -31.467,
+          "basis": "derived",
+          "date": "1643-01-10",
+          "note": "Latitude as printed in Tasman's journal. Its longitude, counted east from the Peak of Tenerife by dead reckoning, is corrected by interpolating the error between landfalls.",
+          "ref": "Journal (Heeres 1898), 10 January 1643",
+          "source": "heeres"
+        },
+        {
+          "lon": 176.325,
+          "lat": -30.083,
+          "basis": "derived",
+          "date": "1643-01-12",
+          "note": "Latitude as printed in Tasman's journal. Its longitude, counted east from the Peak of Tenerife by dead reckoning, is corrected by interpolating the error between landfalls.",
+          "ref": "Journal (Heeres 1898), 12 January 1643",
+          "source": "heeres"
+        },
+        {
+          "lon": -178.667,
+          "lat": -25.333,
+          "basis": "derived",
+          "date": "1643-01-17",
+          "note": "Latitude as printed in Tasman's journal. Its longitude, counted east from the Peak of Tenerife by dead reckoning, is corrected by interpolating the error between landfalls.",
+          "ref": "Journal (Heeres 1898), 17 January 1643",
+          "source": "heeres"
+        },
+        {
           "lon": -176.2,
           "lat": -22.333,
           "basis": "gazetteer",
@@ -236,6 +870,15 @@
           "date": "1643-01-19",
           "ref": "Tasman's journal in Burney (1813), 19 January",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": -175.142,
+          "lat": -21.833,
+          "basis": "derived",
+          "date": "1643-01-20",
+          "note": "Latitude as printed in Tasman's journal. Its longitude, counted east from the Peak of Tenerife by dead reckoning, is corrected by interpolating the error between landfalls.",
+          "ref": "Journal (Heeres 1898), 20 January 1643",
+          "source": "heeres"
         },
         {
           "lon": -175.153,
@@ -258,6 +901,33 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": -174.878,
+          "lat": -18.3,
+          "basis": "derived",
+          "date": "1643-02-03",
+          "note": "Latitude as printed in Tasman's journal. Its longitude, counted east from the Peak of Tenerife by dead reckoning, is corrected by interpolating the error between landfalls.",
+          "ref": "Journal (Heeres 1898), 3 February 1643",
+          "source": "heeres"
+        },
+        {
+          "lon": -175.344,
+          "lat": -16.667,
+          "basis": "derived",
+          "date": "1643-02-04",
+          "note": "Latitude as printed in Tasman's journal. Its longitude, counted east from the Peak of Tenerife by dead reckoning, is corrected by interpolating the error between landfalls.",
+          "ref": "Journal (Heeres 1898), 4 February 1643",
+          "source": "heeres"
+        },
+        {
+          "lon": -177.527,
+          "lat": -16.5,
+          "basis": "derived",
+          "date": "1643-02-05",
+          "note": "Latitude as printed in Tasman's journal. Its longitude, counted east from the Peak of Tenerife by dead reckoning, is corrected by interpolating the error between landfalls.",
+          "ref": "Journal (Heeres 1898), 5 February 1643",
+          "source": "heeres"
+        },
+        {
           "lon": -179.689,
           "lat": -16.503,
           "basis": "gazetteer",
@@ -269,6 +939,150 @@
           "stop": true
         },
         {
+          "lon": -179.859,
+          "lat": -16,
+          "basis": "derived",
+          "date": "1643-02-07",
+          "note": "Latitude as printed in Tasman's journal. Its longitude, counted east from the Peak of Tenerife by dead reckoning, is corrected by interpolating the error between landfalls.",
+          "ref": "Journal (Heeres 1898), 7 February 1643",
+          "source": "heeres"
+        },
+        {
+          "lon": 175.344,
+          "lat": -15.05,
+          "basis": "derived",
+          "date": "1643-02-12",
+          "note": "Latitude as printed in Tasman's journal. Its longitude, counted east from the Peak of Tenerife by dead reckoning, is corrected by interpolating the error between landfalls.",
+          "ref": "Journal (Heeres 1898), 12 February 1643",
+          "source": "heeres"
+        },
+        {
+          "lon": 173.611,
+          "lat": -15.633,
+          "basis": "derived",
+          "date": "1643-02-13",
+          "note": "Latitude as printed in Tasman's journal. Its longitude, counted east from the Peak of Tenerife by dead reckoning, is corrected by interpolating the error between landfalls.",
+          "ref": "Journal (Heeres 1898), 13 February 1643",
+          "source": "heeres"
+        },
+        {
+          "lon": 173.196,
+          "lat": -16.5,
+          "basis": "derived",
+          "date": "1643-02-15",
+          "note": "Latitude as printed in Tasman's journal. Its longitude, counted east from the Peak of Tenerife by dead reckoning, is corrected by interpolating the error between landfalls.",
+          "ref": "Journal (Heeres 1898), 15 February 1643",
+          "source": "heeres"
+        },
+        {
+          "lon": 173.399,
+          "lat": -13.35,
+          "basis": "derived",
+          "date": "1643-02-21",
+          "note": "Latitude as printed in Tasman's journal. Its longitude, counted east from the Peak of Tenerife by dead reckoning, is corrected by interpolating the error between landfalls.",
+          "ref": "Journal (Heeres 1898), 21 February 1643",
+          "source": "heeres"
+        },
+        {
+          "lon": 172.8,
+          "lat": -13.083,
+          "basis": "derived",
+          "date": "1643-02-22",
+          "note": "Latitude as printed in Tasman's journal. Its longitude, counted east from the Peak of Tenerife by dead reckoning, is corrected by interpolating the error between landfalls.",
+          "ref": "Journal (Heeres 1898), 22 February 1643",
+          "source": "heeres"
+        },
+        {
+          "lon": 172.834,
+          "lat": -12.167,
+          "basis": "derived",
+          "date": "1643-02-23",
+          "note": "Latitude as printed in Tasman's journal. Its longitude, counted east from the Peak of Tenerife by dead reckoning, is corrected by interpolating the error between landfalls.",
+          "ref": "Journal (Heeres 1898), 23 February 1643",
+          "source": "heeres"
+        },
+        {
+          "lon": 172.385,
+          "lat": -11.033,
+          "basis": "derived",
+          "date": "1643-02-24",
+          "note": "Latitude as printed in Tasman's journal. Its longitude, counted east from the Peak of Tenerife by dead reckoning, is corrected by interpolating the error between landfalls.",
+          "ref": "Journal (Heeres 1898), 24 February 1643",
+          "source": "heeres"
+        },
+        {
+          "lon": 173.438,
+          "lat": -9.083,
+          "basis": "derived",
+          "date": "1643-03-01",
+          "note": "Latitude as printed in Tasman's journal. Its longitude, counted east from the Peak of Tenerife by dead reckoning, is corrected by interpolating the error between landfalls.",
+          "ref": "Journal (Heeres 1898), 1 March 1643",
+          "source": "heeres"
+        },
+        {
+          "lon": 172.888,
+          "lat": -9.183,
+          "basis": "derived",
+          "date": "1643-03-02",
+          "note": "Latitude as printed in Tasman's journal. Its longitude, counted east from the Peak of Tenerife by dead reckoning, is corrected by interpolating the error between landfalls.",
+          "ref": "Journal (Heeres 1898), 2 March 1643",
+          "source": "heeres"
+        },
+        {
+          "lon": 172.139,
+          "lat": -8.917,
+          "basis": "derived",
+          "date": "1643-03-04",
+          "note": "Latitude as printed in Tasman's journal. Its longitude, counted east from the Peak of Tenerife by dead reckoning, is corrected by interpolating the error between landfalls.",
+          "ref": "Journal (Heeres 1898), 4 March 1643",
+          "source": "heeres"
+        },
+        {
+          "lon": 166.229,
+          "lat": -9.55,
+          "basis": "derived",
+          "date": "1643-03-15",
+          "note": "Latitude as printed in Tasman's journal. Its longitude, counted east from the Peak of Tenerife by dead reckoning, is corrected by interpolating the error between landfalls.",
+          "ref": "Journal (Heeres 1898), 15 March 1643",
+          "source": "heeres"
+        },
+        {
+          "lon": 164.814,
+          "lat": -8.117,
+          "basis": "derived",
+          "date": "1643-03-17",
+          "note": "Latitude as printed in Tasman's journal. Its longitude, counted east from the Peak of Tenerife by dead reckoning, is corrected by interpolating the error between landfalls.",
+          "ref": "Journal (Heeres 1898), 17 March 1643",
+          "source": "heeres"
+        },
+        {
+          "lon": 164.214,
+          "lat": -7.667,
+          "basis": "derived",
+          "date": "1643-03-18",
+          "note": "Latitude as printed in Tasman's journal. Its longitude, counted east from the Peak of Tenerife by dead reckoning, is corrected by interpolating the error between landfalls.",
+          "ref": "Journal (Heeres 1898), 18 March 1643",
+          "source": "heeres"
+        },
+        {
+          "lon": 161.999,
+          "lat": -5.25,
+          "basis": "derived",
+          "date": "1643-03-20",
+          "note": "Latitude as printed in Tasman's journal. Its longitude, counted east from the Peak of Tenerife by dead reckoning, is corrected by interpolating the error between landfalls.",
+          "ref": "Journal (Heeres 1898), 20 March 1643",
+          "source": "heeres"
+        },
+        {
+          "lon": 161.099,
+          "lat": -5.417,
+          "basis": "derived",
+          "date": "1643-03-21",
+          "note": "Latitude as printed in Tasman's journal. Its longitude, counted east from the Peak of Tenerife by dead reckoning, is corrected by interpolating the error between landfalls.",
+          "ref": "Journal (Heeres 1898), 21 March 1643",
+          "source": "heeres"
+        },
+        {
           "lon": 159.367,
           "lat": -5.317,
           "basis": "gazetteer",
@@ -276,6 +1090,69 @@
           "date": "1643-03-22",
           "ref": "Tasman's journal in Burney (1813), 22 March",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 158.212,
+          "lat": -4.517,
+          "basis": "derived",
+          "date": "1643-03-23",
+          "note": "Latitude as printed in Tasman's journal. Its longitude, counted east from the Peak of Tenerife by dead reckoning, is corrected by interpolating the error between landfalls.",
+          "ref": "Journal (Heeres 1898), 23 March 1643",
+          "source": "heeres"
+        },
+        {
+          "lon": 156.525,
+          "lat": -4.917,
+          "basis": "derived",
+          "date": "1643-03-24",
+          "note": "Latitude as printed in Tasman's journal. Its longitude, counted east from the Peak of Tenerife by dead reckoning, is corrected by interpolating the error between landfalls.",
+          "ref": "Journal (Heeres 1898), 24 March 1643",
+          "source": "heeres"
+        },
+        {
+          "lon": 156.304,
+          "lat": -4.567,
+          "basis": "derived",
+          "date": "1643-03-25",
+          "note": "Latitude as printed in Tasman's journal. Its longitude, counted east from the Peak of Tenerife by dead reckoning, is corrected by interpolating the error between landfalls.",
+          "ref": "Journal (Heeres 1898), 25 March 1643",
+          "source": "heeres"
+        },
+        {
+          "lon": 155.75,
+          "lat": -4.55,
+          "basis": "derived",
+          "date": "1643-03-26",
+          "note": "Latitude as printed in Tasman's journal. Its longitude, counted east from the Peak of Tenerife by dead reckoning, is corrected by interpolating the error between landfalls.",
+          "ref": "Journal (Heeres 1898), 26 March 1643",
+          "source": "heeres"
+        },
+        {
+          "lon": 154.962,
+          "lat": -4.017,
+          "basis": "derived",
+          "date": "1643-03-27",
+          "note": "Latitude as printed in Tasman's journal. Its longitude, counted east from the Peak of Tenerife by dead reckoning, is corrected by interpolating the error between landfalls.",
+          "ref": "Journal (Heeres 1898), 27 March 1643",
+          "source": "heeres"
+        },
+        {
+          "lon": 154.008,
+          "lat": -4.183,
+          "basis": "derived",
+          "date": "1643-03-28",
+          "note": "Latitude as printed in Tasman's journal. Its longitude, counted east from the Peak of Tenerife by dead reckoning, is corrected by interpolating the error between landfalls.",
+          "ref": "Journal (Heeres 1898), 28 March 1643",
+          "source": "heeres"
+        },
+        {
+          "lon": 153.871,
+          "lat": -4.333,
+          "basis": "derived",
+          "date": "1643-03-29",
+          "note": "Latitude as printed in Tasman's journal. Its longitude, counted east from the Peak of Tenerife by dead reckoning, is corrected by interpolating the error between landfalls.",
+          "ref": "Journal (Heeres 1898), 29 March 1643",
+          "source": "heeres"
         },
         {
           "lon": 153.7,
@@ -291,7 +1168,7 @@
     {
       "id": "home",
       "mode": "sea",
-      "certainty": "approximate",
+      "certainty": "documented",
       "source": "burney",
       "waypoints": [
         {
@@ -304,9 +1181,130 @@
           "coordSource": "wikidata"
         },
         {
-          "lon": 152.625,
-          "lat": -3.625,
-          "basis": "shaping"
+          "lon": 152.45,
+          "lat": -4.15,
+          "basis": "derived",
+          "date": "1643-04-02",
+          "note": "Latitude as printed in Tasman's journal. Its longitude, counted east from the Peak of Tenerife by dead reckoning, is corrected by interpolating the error between landfalls.",
+          "ref": "Journal (Heeres 1898), 2 April 1643",
+          "source": "heeres"
+        },
+        {
+          "lon": 152.122,
+          "lat": -3.7,
+          "basis": "derived",
+          "date": "1643-04-03",
+          "note": "Latitude as printed in Tasman's journal. Its longitude, counted east from the Peak of Tenerife by dead reckoning, is corrected by interpolating the error between landfalls.",
+          "ref": "Journal (Heeres 1898), 3 April 1643",
+          "source": "heeres"
+        },
+        {
+          "lon": 151.116,
+          "lat": -3,
+          "basis": "derived",
+          "date": "1643-04-05",
+          "note": "Latitude as printed in Tasman's journal. Its longitude, counted east from the Peak of Tenerife by dead reckoning, is corrected by interpolating the error between landfalls.",
+          "ref": "Journal (Heeres 1898), 5 April 1643",
+          "source": "heeres"
+        },
+        {
+          "lon": 149.549,
+          "lat": -2.433,
+          "basis": "derived",
+          "date": "1643-04-08",
+          "note": "Latitude as printed in Tasman's journal. Its longitude, counted east from the Peak of Tenerife by dead reckoning, is corrected by interpolating the error between landfalls.",
+          "ref": "Journal (Heeres 1898), 8 April 1643",
+          "source": "heeres"
+        },
+        {
+          "lon": 148.988,
+          "lat": -2.55,
+          "basis": "derived",
+          "date": "1643-04-09",
+          "note": "Latitude as printed in Tasman's journal. Its longitude, counted east from the Peak of Tenerife by dead reckoning, is corrected by interpolating the error between landfalls.",
+          "ref": "Journal (Heeres 1898), 9 April 1643",
+          "source": "heeres"
+        },
+        {
+          "lon": 149.01,
+          "lat": -3.033,
+          "basis": "derived",
+          "date": "1643-04-10",
+          "note": "Latitude as printed in Tasman's journal. Its longitude, counted east from the Peak of Tenerife by dead reckoning, is corrected by interpolating the error between landfalls.",
+          "ref": "Journal (Heeres 1898), 10 April 1643",
+          "source": "heeres"
+        },
+        {
+          "lon": 148.815,
+          "lat": -3.467,
+          "basis": "derived",
+          "date": "1643-04-11",
+          "note": "Latitude as printed in Tasman's journal. Its longitude, counted east from the Peak of Tenerife by dead reckoning, is corrected by interpolating the error between landfalls.",
+          "ref": "Journal (Heeres 1898), 11 April 1643",
+          "source": "heeres"
+        },
+        {
+          "lon": 149.309,
+          "lat": -4.367,
+          "basis": "derived",
+          "date": "1643-04-13",
+          "note": "Latitude as printed in Tasman's journal. Its longitude, counted east from the Peak of Tenerife by dead reckoning, is corrected by interpolating the error between landfalls.",
+          "ref": "Journal (Heeres 1898), 13 April 1643",
+          "source": "heeres"
+        },
+        {
+          "lon": 148.981,
+          "lat": -5.45,
+          "basis": "derived",
+          "date": "1643-04-14",
+          "note": "Latitude as printed in Tasman's journal. Its longitude, counted east from the Peak of Tenerife by dead reckoning, is corrected by interpolating the error between landfalls.",
+          "ref": "Journal (Heeres 1898), 14 April 1643",
+          "source": "heeres"
+        },
+        {
+          "lon": 148.653,
+          "lat": -5.3,
+          "basis": "derived",
+          "date": "1643-04-15",
+          "note": "Latitude as printed in Tasman's journal. Its longitude, counted east from the Peak of Tenerife by dead reckoning, is corrected by interpolating the error between landfalls.",
+          "ref": "Journal (Heeres 1898), 15 April 1643",
+          "source": "heeres"
+        },
+        {
+          "lon": 148.526,
+          "lat": -5.083,
+          "basis": "derived",
+          "date": "1643-04-16",
+          "note": "Latitude as printed in Tasman's journal. Its longitude, counted east from the Peak of Tenerife by dead reckoning, is corrected by interpolating the error between landfalls.",
+          "ref": "Journal (Heeres 1898), 16 April 1643",
+          "source": "heeres"
+        },
+        {
+          "lon": 148.098,
+          "lat": -5.133,
+          "basis": "derived",
+          "date": "1643-04-17",
+          "note": "Latitude as printed in Tasman's journal. Its longitude, counted east from the Peak of Tenerife by dead reckoning, is corrected by interpolating the error between landfalls.",
+          "ref": "Journal (Heeres 1898), 17 April 1643",
+          "source": "heeres"
+        },
+        {
+          "lon": 147.736,
+          "lat": -5,
+          "basis": "derived",
+          "date": "1643-04-18",
+          "note": "Latitude as printed in Tasman's journal. Its longitude, counted east from the Peak of Tenerife by dead reckoning, is corrected by interpolating the error between landfalls.",
+          "ref": "Journal (Heeres 1898), 18 April 1643",
+          "source": "heeres"
+        },
+        {
+          "lon": 146.975,
+          "lat": -5.15,
+          "basis": "derived",
+          "date": "1643-04-19",
+          "note": "Latitude as printed in Tasman's journal. Its longitude, counted east from the Peak of Tenerife by dead reckoning, is corrected by interpolating the error between landfalls.",
+          "ref": "Journal (Heeres 1898), 19 April 1643",
+          "source": "heeres"
         },
         {
           "lon": 146.45,
@@ -318,6 +1316,24 @@
           "ref": "Tasman's journal in Burney (1813), 20 April"
         },
         {
+          "lon": 143.841,
+          "lat": -3.65,
+          "basis": "derived",
+          "date": "1643-04-22",
+          "note": "Latitude as printed in Tasman's journal. Its longitude, counted east from the Peak of Tenerife by dead reckoning, is corrected by interpolating the error between landfalls.",
+          "ref": "Journal (Heeres 1898), 22 April 1643",
+          "source": "heeres"
+        },
+        {
+          "lon": 140.852,
+          "lat": -2.367,
+          "basis": "derived",
+          "date": "1643-04-24",
+          "note": "Latitude as printed in Tasman's journal. Its longitude, counted east from the Peak of Tenerife by dead reckoning, is corrected by interpolating the error between landfalls.",
+          "ref": "Journal (Heeres 1898), 24 April 1643",
+          "source": "heeres"
+        },
+        {
           "lon": 140.016,
           "lat": -2.183,
           "basis": "derived",
@@ -327,9 +1343,22 @@
           "ref": "Tasman's journal in Burney (1813), 25-28 April"
         },
         {
-          "lon": 137.375,
-          "lat": -1.125,
-          "basis": "shaping"
+          "lon": 138.928,
+          "lat": -1.5,
+          "basis": "derived",
+          "date": "1643-05-08",
+          "note": "Latitude as printed in Tasman's journal. Its longitude, counted east from the Peak of Tenerife by dead reckoning, is corrected by interpolating the error between landfalls.",
+          "ref": "Journal (Heeres 1898), 8 May 1643",
+          "source": "heeres"
+        },
+        {
+          "lon": 137.095,
+          "lat": -1.05,
+          "basis": "derived",
+          "date": "1643-05-11",
+          "note": "Latitude as printed in Tasman's journal. Its longitude, counted east from the Peak of Tenerife by dead reckoning, is corrected by interpolating the error between landfalls.",
+          "ref": "Journal (Heeres 1898), 11 May 1643",
+          "source": "heeres"
         },
         {
           "lon": 135.936,
@@ -341,9 +1370,27 @@
           "coordSource": "wikidata"
         },
         {
-          "lon": 130.125,
-          "lat": 0.375,
+          "lon": 134.665,
+          "lat": -0.9,
+          "basis": "derived",
+          "date": "1643-05-13",
+          "note": "Latitude as printed in Tasman's journal. Its longitude, counted east from the Peak of Tenerife by dead reckoning, is corrected by interpolating the error between landfalls.",
+          "ref": "Journal (Heeres 1898), 13 May 1643",
+          "source": "heeres"
+        },
+        {
+          "lon": 131.875,
+          "lat": -0.125,
           "basis": "shaping"
+        },
+        {
+          "lon": 131.459,
+          "lat": -0.267,
+          "basis": "derived",
+          "date": "1643-05-16",
+          "note": "Latitude as printed in Tasman's journal. Its longitude, counted east from the Peak of Tenerife by dead reckoning, is corrected by interpolating the error between landfalls.",
+          "ref": "Journal (Heeres 1898), 16 May 1643",
+          "source": "heeres"
         },
         {
           "lon": 129,
@@ -355,19 +1402,99 @@
           "ref": "Tasman's journal in Burney (1813), 26 May"
         },
         {
-          "lon": 125.625,
-          "lat": -3.125,
+          "lon": 124.981,
+          "lat": -3.133,
+          "basis": "derived",
+          "date": "1643-05-30",
+          "note": "Latitude as printed in Tasman's journal. Its longitude, counted east from the Peak of Tenerife by dead reckoning, is corrected by interpolating the error between landfalls.",
+          "ref": "Journal (Heeres 1898), 30 May 1643",
+          "source": "heeres"
+        },
+        {
+          "lon": 121.875,
+          "lat": -4.875,
           "basis": "shaping"
         },
         {
-          "lon": 119.125,
-          "lat": -6.125,
-          "basis": "shaping"
+          "lon": 121.757,
+          "lat": -4.9,
+          "basis": "derived",
+          "date": "1643-06-03",
+          "note": "Latitude as printed in Tasman's journal. Its longitude, counted east from the Peak of Tenerife by dead reckoning, is corrected by interpolating the error between landfalls.",
+          "ref": "Journal (Heeres 1898), 3 June 1643",
+          "source": "heeres"
         },
         {
-          "lon": 106.625,
-          "lat": -5.875,
-          "basis": "shaping"
+          "lon": 121.622,
+          "lat": -5.167,
+          "basis": "derived",
+          "date": "1643-06-04",
+          "note": "Latitude as printed in Tasman's journal. Its longitude, counted east from the Peak of Tenerife by dead reckoning, is corrected by interpolating the error between landfalls.",
+          "ref": "Journal (Heeres 1898), 4 June 1643",
+          "source": "heeres"
+        },
+        {
+          "lon": 121.47,
+          "lat": -5.083,
+          "basis": "derived",
+          "date": "1643-06-05",
+          "note": "Latitude as printed in Tasman's journal. Its longitude, counted east from the Peak of Tenerife by dead reckoning, is corrected by interpolating the error between landfalls.",
+          "ref": "Journal (Heeres 1898), 5 June 1643",
+          "source": "heeres"
+        },
+        {
+          "lon": 120.701,
+          "lat": -5.717,
+          "basis": "derived",
+          "date": "1643-06-06",
+          "note": "Latitude as printed in Tasman's journal. Its longitude, counted east from the Peak of Tenerife by dead reckoning, is corrected by interpolating the error between landfalls.",
+          "ref": "Journal (Heeres 1898), 6 June 1643",
+          "source": "heeres"
+        },
+        {
+          "lon": 118.449,
+          "lat": -6,
+          "basis": "derived",
+          "date": "1643-06-07",
+          "note": "Latitude as printed in Tasman's journal. Its longitude, counted east from the Peak of Tenerife by dead reckoning, is corrected by interpolating the error between landfalls.",
+          "ref": "Journal (Heeres 1898), 7 June 1643",
+          "source": "heeres"
+        },
+        {
+          "lon": 115.697,
+          "lat": -6.033,
+          "basis": "derived",
+          "date": "1643-06-08",
+          "note": "Latitude as printed in Tasman's journal. Its longitude, counted east from the Peak of Tenerife by dead reckoning, is corrected by interpolating the error between landfalls.",
+          "ref": "Journal (Heeres 1898), 8 June 1643",
+          "source": "heeres"
+        },
+        {
+          "lon": 112.66,
+          "lat": -6.433,
+          "basis": "derived",
+          "date": "1643-06-10",
+          "note": "Latitude as printed in Tasman's journal. Its longitude, counted east from the Peak of Tenerife by dead reckoning, is corrected by interpolating the error between landfalls.",
+          "ref": "Journal (Heeres 1898), 10 June 1643",
+          "source": "heeres"
+        },
+        {
+          "lon": 110.556,
+          "lat": -6.45,
+          "basis": "derived",
+          "date": "1643-06-12",
+          "note": "Latitude as printed in Tasman's journal. Its longitude, counted east from the Peak of Tenerife by dead reckoning, is corrected by interpolating the error between landfalls.",
+          "ref": "Journal (Heeres 1898), 12 June 1643",
+          "source": "heeres"
+        },
+        {
+          "lon": 108.971,
+          "lat": -6,
+          "basis": "derived",
+          "date": "1643-06-13",
+          "note": "Latitude as printed in Tasman's journal. Its longitude, counted east from the Peak of Tenerife by dead reckoning, is corrected by interpolating the error between landfalls.",
+          "ref": "Journal (Heeres 1898), 13 June 1643",
+          "source": "heeres"
         },
         {
           "lon": 106.827,

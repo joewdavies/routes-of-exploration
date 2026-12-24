@@ -363,6 +363,14 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": -76.5,
+          "lat": -48,
+          "basis": "derived",
+          "date": "1520-12-01",
+          "note": "Albo puts them in 48°S off the land that day; the longitude is our estimate, a little off the Chilean coast.",
+          "ref": "Albo's log, Stanley 1874, 1 December"
+        },
+        {
           "lon": -77.875,
           "lat": -32.875,
           "basis": "shaping"
@@ -376,15 +384,103 @@
           "ref": "Albo's log, Stanley 1874, 21 December"
         },
         {
-          "lon": -101.62,
-          "lat": -22.5,
+          "lon": -80.25,
+          "lat": -30.67,
+          "basis": "derived",
+          "date": "1520-12-22",
+          "note": "Latitude from Albo's log. His longitudes are unreliable, so the longitude is our estimate from his daily courses and latitudes, stretched to end at Guam.",
+          "ref": "Albo's log, Stanley 1874, 22 December"
+        },
+        {
+          "lon": -82.59,
+          "lat": -30,
+          "basis": "derived",
+          "date": "1520-12-23",
+          "note": "Latitude from Albo's log. His longitudes are unreliable, so the longitude is our estimate from his daily courses and latitudes, stretched to end at Guam.",
+          "ref": "Albo's log, Stanley 1874, 23 December"
+        },
+        {
+          "lon": -87.22,
+          "lat": -29.5,
+          "basis": "derived",
+          "date": "1520-12-25",
+          "note": "Latitude from Albo's log. His longitudes are unreliable, so the longitude is our estimate from his daily courses and latitudes, stretched to end at Guam.",
+          "ref": "Albo's log, Stanley 1874, 25 December"
+        },
+        {
+          "lon": -92.36,
+          "lat": -26.75,
+          "basis": "derived",
+          "date": "1520-12-28",
+          "note": "Latitude from Albo's log. His longitudes are unreliable, so the longitude is our estimate from his daily courses and latitudes, stretched to end at Guam.",
+          "ref": "Albo's log, Stanley 1874, 28 December"
+        },
+        {
+          "lon": -100.02,
+          "lat": -25,
+          "basis": "derived",
+          "date": "1521-01-01",
+          "note": "Latitude from Albo's log. His longitudes are unreliable, so the longitude is our estimate from his daily courses and latitudes, stretched to end at Guam.",
+          "ref": "Albo's log, Stanley 1874, 1 January"
+        },
+        {
+          "lon": -102.37,
+          "lat": -24,
+          "basis": "derived",
+          "date": "1521-01-02",
+          "note": "Latitude from Albo's log. His longitudes are unreliable, so the longitude is our estimate from his daily courses and latitudes, stretched to end at Guam.",
+          "ref": "Albo's log, Stanley 1874, 2 January"
+        },
+        {
+          "lon": -105.45,
+          "lat": -22,
           "basis": "derived",
           "date": "1521-01-04",
           "note": "Latitude from Albo's log. His longitudes are unreliable, so the longitude is our estimate from his daily courses and latitudes, stretched to end at Guam.",
           "ref": "Albo's log, Stanley 1874, 4 January"
         },
         {
-          "lon": -120.32,
+          "lon": -107.76,
+          "lat": -23,
+          "basis": "derived",
+          "date": "1521-01-05",
+          "note": "Latitude from Albo's log. His longitudes are unreliable, so the longitude is our estimate from his daily courses and latitudes, stretched to end at Guam.",
+          "ref": "Albo's log, Stanley 1874, 5 January"
+        },
+        {
+          "lon": -110.07,
+          "lat": -22,
+          "basis": "derived",
+          "date": "1521-01-06",
+          "note": "Latitude from Albo's log. His longitudes are unreliable, so the longitude is our estimate from his daily courses and latitudes, stretched to end at Guam.",
+          "ref": "Albo's log, Stanley 1874, 6 January"
+        },
+        {
+          "lon": -117.09,
+          "lat": -22.25,
+          "basis": "derived",
+          "date": "1521-01-09",
+          "note": "Latitude from Albo's log. His longitudes are unreliable, so the longitude is our estimate from his daily courses and latitudes, stretched to end at Guam.",
+          "ref": "Albo's log, Stanley 1874, 9 January"
+        },
+        {
+          "lon": -124,
+          "lat": -21.5,
+          "basis": "derived",
+          "date": "1521-01-12",
+          "note": "Latitude from Albo's log. His longitudes are unreliable, so the longitude is our estimate from his daily courses and latitudes, stretched to end at Guam.",
+          "ref": "Albo's log, Stanley 1874, 12 January"
+        },
+        {
+          "lon": -126.29,
+          "lat": -21,
+          "basis": "derived",
+          "date": "1521-01-13",
+          "note": "Latitude from Albo's log. His longitudes are unreliable, so the longitude is our estimate from his daily courses and latitudes, stretched to end at Guam.",
+          "ref": "Albo's log, Stanley 1874, 13 January"
+        },
+        {
+          "lon": -127.61,
           "lat": -20.25,
           "basis": "derived",
           "date": "1521-01-14",
@@ -392,7 +488,39 @@
           "ref": "Albo's log, Stanley 1874, 14 January"
         },
         {
-          "lon": -139.45,
+          "lon": -134.01,
+          "lat": -18.5,
+          "basis": "derived",
+          "date": "1521-01-17",
+          "note": "Latitude from Albo's log. His longitudes are unreliable, so the longitude is our estimate from his daily courses and latitudes, stretched to end at Guam.",
+          "ref": "Albo's log, Stanley 1874, 17 January"
+        },
+        {
+          "lon": -136.13,
+          "lat": -17.5,
+          "basis": "derived",
+          "date": "1521-01-18",
+          "note": "Latitude from Albo's log. His longitudes are unreliable, so the longitude is our estimate from his daily courses and latitudes, stretched to end at Guam.",
+          "ref": "Albo's log, Stanley 1874, 18 January"
+        },
+        {
+          "lon": -140.41,
+          "lat": -15,
+          "basis": "derived",
+          "date": "1521-01-20",
+          "note": "Latitude from Albo's log. His longitudes are unreliable, so the longitude is our estimate from his daily courses and latitudes, stretched to end at Guam.",
+          "ref": "Albo's log, Stanley 1874, 20 January"
+        },
+        {
+          "lon": -142.41,
+          "lat": -16.75,
+          "basis": "derived",
+          "date": "1521-01-22",
+          "note": "Latitude from Albo's log. His longitudes are unreliable, so the longitude is our estimate from his daily courses and latitudes, stretched to end at Guam.",
+          "ref": "Albo's log, Stanley 1874, 22 January"
+        },
+        {
+          "lon": -146.87,
           "lat": -16.25,
           "basis": "derived",
           "date": "1521-01-24",
@@ -400,7 +528,23 @@
           "ref": "Albo's log, Stanley 1874, 24 January, islet of San Pablo"
         },
         {
-          "lon": -151.69,
+          "lon": -149.26,
+          "lat": -15,
+          "basis": "derived",
+          "date": "1521-01-27",
+          "note": "Latitude from Albo's log. His longitudes are unreliable, so the longitude is our estimate from his daily courses and latitudes, stretched to end at Guam.",
+          "ref": "Albo's log, Stanley 1874, 27 January"
+        },
+        {
+          "lon": -155.62,
+          "lat": -13.5,
+          "basis": "derived",
+          "date": "1521-01-30",
+          "note": "Latitude from Albo's log. His longitudes are unreliable, so the longitude is our estimate from his daily courses and latitudes, stretched to end at Guam.",
+          "ref": "Albo's log, Stanley 1874, 30 January"
+        },
+        {
+          "lon": -160.36,
           "lat": -10.67,
           "basis": "derived",
           "date": "1521-02-04",
@@ -408,20 +552,92 @@
           "ref": "Albo's log, Stanley 1874, 4 February, Tiburones"
         },
         {
-          "lon": -165.25,
-          "lat": 0.5,
+          "lon": -167.2,
+          "lat": -5,
           "basis": "derived",
-          "date": "1521-02-13",
+          "date": "1521-02-10",
           "note": "Latitude from Albo's log. His longitudes are unreliable, so the longitude is our estimate from his daily courses and latitudes, stretched to end at Guam.",
-          "ref": "Albo's log, Stanley 1874, 13 February"
+          "ref": "Albo's log, Stanley 1874, 10 February"
         },
         {
-          "lon": 163.29,
+          "lon": -174.55,
+          "lat": 1.67,
+          "basis": "derived",
+          "date": "1521-02-15",
+          "note": "Latitude from Albo's log. His longitudes are unreliable, so the longitude is our estimate from his daily courses and latitudes, stretched to end at Guam.",
+          "ref": "Albo's log, Stanley 1874, 15 February"
+        },
+        {
+          "lon": -176.57,
+          "lat": 2.5,
+          "basis": "derived",
+          "date": "1521-02-16",
+          "note": "Latitude from Albo's log. His longitudes are unreliable, so the longitude is our estimate from his daily courses and latitudes, stretched to end at Guam.",
+          "ref": "Albo's log, Stanley 1874, 16 February"
+        },
+        {
+          "lon": 179.4,
+          "lat": 5,
+          "basis": "derived",
+          "date": "1521-02-18",
+          "note": "Latitude from Albo's log. His longitudes are unreliable, so the longitude is our estimate from his daily courses and latitudes, stretched to end at Guam.",
+          "ref": "Albo's log, Stanley 1874, 18 February"
+        },
+        {
+          "lon": 173.32,
+          "lat": 8,
+          "basis": "derived",
+          "date": "1521-02-21",
+          "note": "Latitude from Albo's log. His longitudes are unreliable, so the longitude is our estimate from his daily courses and latitudes, stretched to end at Guam.",
+          "ref": "Albo's log, Stanley 1874, 21 February"
+        },
+        {
+          "lon": 171.28,
+          "lat": 9.5,
+          "basis": "derived",
+          "date": "1521-02-22",
+          "note": "Latitude from Albo's log. His longitudes are unreliable, so the longitude is our estimate from his daily courses and latitudes, stretched to end at Guam.",
+          "ref": "Albo's log, Stanley 1874, 22 February"
+        },
+        {
+          "lon": 169.23,
+          "lat": 11.5,
+          "basis": "derived",
+          "date": "1521-02-23",
+          "note": "Latitude from Albo's log. His longitudes are unreliable, so the longitude is our estimate from his daily courses and latitudes, stretched to end at Guam.",
+          "ref": "Albo's log, Stanley 1874, 23 February"
+        },
+        {
+          "lon": 164.86,
+          "lat": 12.25,
+          "basis": "derived",
+          "date": "1521-02-25",
+          "note": "Latitude from Albo's log. His longitudes are unreliable, so the longitude is our estimate from his daily courses and latitudes, stretched to end at Guam.",
+          "ref": "Albo's log, Stanley 1874, 25 February"
+        },
+        {
+          "lon": 160.41,
           "lat": 12,
           "basis": "derived",
-          "date": "1521-02-24",
+          "date": "1521-02-27",
           "note": "Latitude from Albo's log. His longitudes are unreliable, so the longitude is our estimate from his daily courses and latitudes, stretched to end at Guam.",
-          "ref": "Albo's log, Stanley 1874, 24 February"
+          "ref": "Albo's log, Stanley 1874, 27 February"
+        },
+        {
+          "lon": 158.22,
+          "lat": 13,
+          "basis": "derived",
+          "date": "1521-02-28",
+          "note": "Latitude from Albo's log. His longitudes are unreliable, so the longitude is our estimate from his daily courses and latitudes, stretched to end at Guam.",
+          "ref": "Albo's log, Stanley 1874, 28 February"
+        },
+        {
+          "lon": 147.04,
+          "lat": 13,
+          "basis": "derived",
+          "date": "1521-03-05",
+          "note": "Latitude from Albo's log. His longitudes are unreliable, so the longitude is our estimate from his daily courses and latitudes, stretched to end at Guam.",
+          "ref": "Albo's log, Stanley 1874, 5 March"
         },
         {
           "lon": 144.8,
@@ -595,13 +811,29 @@
           "ref": "Albo's log, Stanley 1874, December"
         },
         {
-          "lon": 125,
-          "lat": -8.4,
+          "lon": 124.739,
+          "lat": -8.277,
+          "basis": "gazetteer",
+          "place": "Malua (probably Alor)",
+          "date": "1522-01-08",
+          "ref": "Albo's log, Stanley 1874, 8 January 1522",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 123.9,
+          "lat": -9.3,
           "basis": "derived",
-          "place": "Off Timor",
-          "date": "1522-01",
-          "note": "Placed off the north coast, which the log says they followed.",
-          "ref": "Albo's log, Stanley 1874, January-February 1522"
+          "date": "1522-02-05",
+          "note": "Albo gives 9°24′S on the north coast of Timor; longitude estimated by us.",
+          "ref": "Albo's log, Stanley 1874, 5 February 1522"
+        },
+        {
+          "lon": 123.45,
+          "lat": -10.53,
+          "basis": "derived",
+          "date": "1522-02-13",
+          "note": "Albo gives 10°32′S off the western end of Timor, where they set course for the Cape; longitude estimated by us.",
+          "ref": "Albo's log, Stanley 1874, 13 February 1522"
         }
       ]
     },
@@ -612,13 +844,12 @@
       "source": "stanley",
       "waypoints": [
         {
-          "lon": 125,
-          "lat": -8.4,
+          "lon": 123.45,
+          "lat": -10.53,
           "basis": "derived",
-          "place": "Off Timor",
-          "date": "1522-01",
-          "ref": "Albo's log, Stanley 1874, January-February 1522",
-          "note": "Placed off the north coast, which the log says they followed."
+          "date": "1522-02-13",
+          "note": "Albo gives 10°32′S off the western end of Timor, where they set course for the Cape; longitude estimated by us.",
+          "ref": "Albo's log, Stanley 1874, 13 February 1522"
         },
         {
           "lon": 77.555,
@@ -656,6 +887,14 @@
           "ref": "Albo's log, Stanley 1874, 8 May"
         },
         {
+          "lon": 19.3,
+          "lat": -35.65,
+          "basis": "derived",
+          "date": "1522-05-16",
+          "note": "Albo gives 35°39′S with the Cape of Good Hope twenty leagues off, east-south-east and west-north-west.",
+          "ref": "Albo's log, Stanley 1874, 16 May 1522"
+        },
+        {
           "lon": 18.875,
           "lat": -34.875,
           "basis": "shaping"
@@ -665,7 +904,7 @@
           "lat": -34.358,
           "basis": "gazetteer",
           "place": "Cape of Good Hope",
-          "date": "1522-05",
+          "date": "1522-05-19",
           "ref": "Albo's log, Stanley 1874, May",
           "coordSource": "wikidata"
         }

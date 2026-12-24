@@ -72,52 +72,84 @@
           "stop": true
         },
         {
-          "lon": 160.6,
-          "lat": 52.033,
-          "basis": "derived",
-          "date": "1741-06-06",
-          "note": "Latitude from the ship's reckoning; longitude is counted in the log east from Avacha (158.65 degrees east added), and dead reckoning can be several degrees out.",
-          "ref": "Golder, Bering's Voyages vol. 1 (1922), St Paul log, 6 June"
-        },
-        {
-          "lon": 165.467,
+          "lon": 166.018,
           "lat": 49.867,
           "basis": "derived",
           "date": "1741-06-08",
-          "note": "Latitude from the ship's reckoning; longitude is counted in the log east from Avacha (158.65 degrees east added), and dead reckoning can be several degrees out.",
-          "ref": "Golder, Bering's Voyages vol. 1 (1922), St Paul log, 8 June"
+          "note": "Latitude as printed in the St Paul journal. Its longitude is dead reckoning east of the Vaua lighthouse at Avacha, which fell behind by up to 12 degrees; corrected here by interpolating the error between landfalls.",
+          "ref": "Golder, vol. 1, St Paul journal, 8 June"
         },
         {
-          "lon": 172.233,
+          "lon": 170.36,
+          "lat": 47.75,
+          "basis": "derived",
+          "date": "1741-06-10",
+          "note": "Latitude as printed in the St Paul journal. Its longitude is dead reckoning east of the Vaua lighthouse at Avacha, which fell behind by up to 12 degrees; corrected here by interpolating the error between landfalls.",
+          "ref": "Golder, vol. 1, St Paul journal, 10 June"
+        },
+        {
+          "lon": 172.248,
+          "lat": 46.967,
+          "basis": "derived",
+          "date": "1741-06-11",
+          "note": "Latitude as printed in the St Paul journal. Its longitude is dead reckoning east of the Vaua lighthouse at Avacha, which fell behind by up to 12 degrees; corrected here by interpolating the error between landfalls.",
+          "ref": "Golder, vol. 1, St Paul journal, 11 June"
+        },
+        {
+          "lon": 173.336,
           "lat": 46.083,
           "basis": "derived",
           "date": "1741-06-12",
-          "note": "Latitude from the ship's reckoning; longitude is counted in the log east from Avacha (158.65 degrees east added), and dead reckoning can be several degrees out.",
-          "ref": "Golder, Bering's Voyages vol. 1 (1922), St Paul log, 12 June"
+          "note": "Latitude as printed in the St Paul journal. Its longitude is dead reckoning east of the Vaua lighthouse at Avacha, which fell behind by up to 12 degrees; corrected here by interpolating the error between landfalls.",
+          "ref": "Golder, vol. 1, St Paul journal, 12 June"
         },
         {
-          "lon": 174.467,
+          "lon": 174.195,
+          "lat": 46.3,
+          "basis": "derived",
+          "date": "1741-06-14",
+          "note": "Latitude as printed in the St Paul journal. Its longitude is dead reckoning east of the Vaua lighthouse at Avacha, which fell behind by up to 12 degrees; corrected here by interpolating the error between landfalls.",
+          "ref": "Golder, vol. 1, St Paul journal, 14 June"
+        },
+        {
+          "lon": 174.549,
+          "lat": 47.683,
+          "basis": "derived",
+          "date": "1741-06-15",
+          "note": "Latitude as printed in the St Paul journal. Its longitude is dead reckoning east of the Vaua lighthouse at Avacha, which fell behind by up to 12 degrees; corrected here by interpolating the error between landfalls.",
+          "ref": "Golder, vol. 1, St Paul journal, 15 June"
+        },
+        {
+          "lon": 174.954,
+          "lat": 47.917,
+          "basis": "derived",
+          "date": "1741-06-16",
+          "note": "Latitude as printed in the St Paul journal. Its longitude is dead reckoning east of the Vaua lighthouse at Avacha, which fell behind by up to 12 degrees; corrected here by interpolating the error between landfalls.",
+          "ref": "Golder, vol. 1, St Paul journal, 16 June"
+        },
+        {
+          "lon": 176.258,
           "lat": 48.2,
           "basis": "derived",
           "date": "1741-06-17",
-          "note": "Latitude from the ship's reckoning; longitude is counted in the log east from Avacha (158.65 degrees east added), and dead reckoning can be several degrees out.",
-          "ref": "Golder, Bering's Voyages vol. 1 (1922), St Paul log, 17 June"
+          "note": "Latitude as printed in the St Paul journal. Its longitude is dead reckoning east of the Vaua lighthouse at Avacha, which fell behind by up to 12 degrees; corrected here by interpolating the error between landfalls.",
+          "ref": "Golder, vol. 1, St Paul journal, 17 June"
         },
         {
-          "lon": 177.25,
-          "lat": 49.517,
+          "lon": 178.079,
+          "lat": 48.883,
           "basis": "derived",
-          "date": "1741-06-19",
-          "note": "Latitude from the ship's reckoning; longitude is counted in the log east from Avacha (158.65 degrees east added), and dead reckoning can be several degrees out.",
-          "ref": "Golder, Bering's Voyages vol. 1 (1922), St Paul log, 19 June"
+          "date": "1741-06-18",
+          "note": "Latitude as printed in the St Paul journal. Its longitude is dead reckoning east of the Vaua lighthouse at Avacha, which fell behind by up to 12 degrees; corrected here by interpolating the error between landfalls.",
+          "ref": "Golder, vol. 1, St Paul journal, 18 June"
         },
         {
-          "lon": 176.65,
-          "lat": 48.983,
+          "lon": 178.538,
+          "lat": 48.817,
           "basis": "derived",
           "place": "Where the ships parted",
           "date": "1741-06-20",
-          "note": "The ships lost sight of each other and never met again. Latitude from the ship's reckoning; longitude is counted in the log east from Avacha (158.65 degrees east added), and dead reckoning can be several degrees out.",
+          "note": "Latitude as printed in the St Paul journal. Its longitude is dead reckoning east of the Vaua lighthouse at Avacha, which fell behind by up to 12 degrees; corrected here by interpolating the error between landfalls.",
           "ref": "Golder, Bering's Voyages vol. 1 (1922), St Paul log, 20 June",
           "stop": true
         }
@@ -131,11 +163,11 @@
       "party": "St Peter, under Bering",
       "waypoints": [
         {
-          "lon": 176.65,
-          "lat": 48.983,
+          "lon": 178.538,
+          "lat": 48.817,
           "basis": "derived",
           "date": "1741-06-20",
-          "note": "Latitude from the ship's reckoning; longitude is counted in the log east from Avacha (158.65 degrees east added), and dead reckoning can be several degrees out.",
+          "note": "Latitude as printed in the St Paul journal. Its longitude is dead reckoning east of the Vaua lighthouse at Avacha, which fell behind by up to 12 degrees; corrected here by interpolating the error between landfalls.",
           "ref": "Golder, Bering's Voyages vol. 1 (1922), St Peter report and log, 20 June"
         },
         {
@@ -290,52 +322,108 @@
       "party": "St Paul, under Chirikov",
       "waypoints": [
         {
-          "lon": 176.65,
-          "lat": 48.983,
+          "lon": 178.538,
+          "lat": 48.817,
           "basis": "derived",
           "date": "1741-06-20",
-          "note": "Latitude from the ship's reckoning; longitude is counted in the log east from Avacha (158.65 degrees east added), and dead reckoning can be several degrees out.",
+          "note": "Latitude as printed in the St Paul journal. Its longitude is dead reckoning east of the Vaua lighthouse at Avacha, which fell behind by up to 12 degrees; corrected here by interpolating the error between landfalls.",
           "ref": "Golder, Bering's Voyages vol. 1 (1922), St Paul log, 20 June"
         },
         {
-          "lon": -178.117,
+          "lon": 178.476,
+          "lat": 48.45,
+          "basis": "derived",
+          "date": "1741-06-21",
+          "note": "Latitude as printed in the St Paul journal. Its longitude is dead reckoning east of the Vaua lighthouse at Avacha, which fell behind by up to 12 degrees; corrected here by interpolating the error between landfalls.",
+          "ref": "Golder, vol. 1, St Paul journal, 21 June"
+        },
+        {
+          "lon": 179.747,
+          "lat": 48.1,
+          "basis": "derived",
+          "date": "1741-06-22",
+          "note": "Latitude as printed in the St Paul journal. Its longitude is dead reckoning east of the Vaua lighthouse at Avacha, which fell behind by up to 12 degrees; corrected here by interpolating the error between landfalls.",
+          "ref": "Golder, vol. 1, St Paul journal, 22 June"
+        },
+        {
+          "lon": -178.398,
+          "lat": 48.25,
+          "basis": "derived",
+          "date": "1741-06-23",
+          "note": "Latitude as printed in the St Paul journal. Its longitude is dead reckoning east of the Vaua lighthouse at Avacha, which fell behind by up to 12 degrees; corrected here by interpolating the error between landfalls.",
+          "ref": "Golder, vol. 1, St Paul journal, 23 June"
+        },
+        {
+          "lon": -175.361,
           "lat": 48.05,
           "basis": "derived",
           "date": "1741-06-24",
-          "note": "Latitude from the ship's reckoning; longitude is counted in the log east from Avacha (158.65 degrees east added), and dead reckoning can be several degrees out.",
-          "ref": "Golder, Bering's Voyages vol. 1 (1922), St Paul log, 24 June"
+          "note": "Latitude as printed in the St Paul journal. Its longitude is dead reckoning east of the Vaua lighthouse at Avacha, which fell behind by up to 12 degrees; corrected here by interpolating the error between landfalls.",
+          "ref": "Golder, vol. 1, St Paul journal, 24 June"
         },
         {
-          "lon": -168.35,
-          "lat": 48.983,
+          "lon": -172.056,
+          "lat": 48.367,
           "basis": "derived",
-          "date": "1741-06-28",
-          "note": "Latitude from the ship's reckoning; longitude is counted in the log east from Avacha (158.65 degrees east added), and dead reckoning can be several degrees out.",
-          "ref": "Golder, Bering's Voyages vol. 1 (1922), St Paul log, 28 June"
+          "date": "1741-06-25",
+          "note": "Latitude as printed in the St Paul journal. Its longitude is dead reckoning east of the Vaua lighthouse at Avacha, which fell behind by up to 12 degrees; corrected here by interpolating the error between landfalls.",
+          "ref": "Golder, vol. 1, St Paul journal, 25 June"
         },
         {
-          "lon": -159.25,
-          "lat": 50.833,
+          "lon": -167.314,
+          "lat": 48.567,
           "basis": "derived",
-          "date": "1741-07-03",
-          "note": "Latitude from the ship's reckoning; longitude is counted in the log east from Avacha (158.65 degrees east added), and dead reckoning can be several degrees out.",
-          "ref": "Golder, Bering's Voyages vol. 1 (1922), St Paul log, 3 July"
+          "date": "1741-06-27",
+          "note": "Latitude as printed in the St Paul journal. Its longitude is dead reckoning east of the Vaua lighthouse at Avacha, which fell behind by up to 12 degrees; corrected here by interpolating the error between landfalls.",
+          "ref": "Golder, vol. 1, St Paul journal, 27 June"
         },
         {
-          "lon": -152.217,
+          "lon": -148.202,
+          "lat": 52.167,
+          "basis": "derived",
+          "date": "1741-07-07",
+          "note": "Latitude as printed in the St Paul journal. Its longitude is dead reckoning east of the Vaua lighthouse at Avacha, which fell behind by up to 12 degrees; corrected here by interpolating the error between landfalls.",
+          "ref": "Golder, vol. 1, St Paul journal, 7 July"
+        },
+        {
+          "lon": -147.915,
+          "lat": 52.533,
+          "basis": "derived",
+          "date": "1741-07-08",
+          "note": "Latitude as printed in the St Paul journal. Its longitude is dead reckoning east of the Vaua lighthouse at Avacha, which fell behind by up to 12 degrees; corrected here by interpolating the error between landfalls.",
+          "ref": "Golder, vol. 1, St Paul journal, 8 July"
+        },
+        {
+          "lon": -147.393,
           "lat": 52.817,
           "basis": "derived",
           "date": "1741-07-09",
-          "note": "Latitude from the ship's reckoning; longitude is counted in the log east from Avacha (158.65 degrees east added), and dead reckoning can be several degrees out.",
-          "ref": "Golder, Bering's Voyages vol. 1 (1922), St Paul log, 9 July"
+          "note": "Latitude as printed in the St Paul journal. Its longitude is dead reckoning east of the Vaua lighthouse at Avacha, which fell behind by up to 12 degrees; corrected here by interpolating the error between landfalls.",
+          "ref": "Golder, vol. 1, St Paul journal, 9 July"
         },
         {
-          "lon": -143.3,
+          "lon": -144.185,
+          "lat": 53.35,
+          "basis": "derived",
+          "date": "1741-07-11",
+          "note": "Latitude as printed in the St Paul journal. Its longitude is dead reckoning east of the Vaua lighthouse at Avacha, which fell behind by up to 12 degrees; corrected here by interpolating the error between landfalls.",
+          "ref": "Golder, vol. 1, St Paul journal, 11 July"
+        },
+        {
+          "lon": -140.847,
+          "lat": 54.45,
+          "basis": "derived",
+          "date": "1741-07-12",
+          "note": "Latitude as printed in the St Paul journal. Its longitude is dead reckoning east of the Vaua lighthouse at Avacha, which fell behind by up to 12 degrees; corrected here by interpolating the error between landfalls.",
+          "ref": "Golder, vol. 1, St Paul journal, 12 July"
+        },
+        {
+          "lon": -137.926,
           "lat": 54.683,
           "basis": "derived",
           "date": "1741-07-13",
-          "note": "Latitude from the ship's reckoning; longitude is counted in the log east from Avacha (158.65 degrees east added), and dead reckoning can be several degrees out.",
-          "ref": "Golder, Bering's Voyages vol. 1 (1922), St Paul log, 13 July"
+          "note": "Latitude as printed in the St Paul journal. Its longitude is dead reckoning east of the Vaua lighthouse at Avacha, which fell behind by up to 12 degrees; corrected here by interpolating the error between landfalls.",
+          "ref": "Golder, vol. 1, St Paul journal, 13 July"
         },
         {
           "lon": -133.818,
@@ -349,9 +437,20 @@
           "stop": true
         },
         {
-          "lon": -136.625,
-          "lat": 57.625,
-          "basis": "shaping"
+          "lon": -134.535,
+          "lat": 56.25,
+          "basis": "derived",
+          "date": "1741-07-16",
+          "note": "Latitude as printed in the St Paul journal. Its longitude is dead reckoning east of the Vaua lighthouse at Avacha, which fell behind by up to 12 degrees; corrected here by interpolating the error between landfalls.",
+          "ref": "Golder, vol. 1, St Paul journal, 16 July"
+        },
+        {
+          "lon": -136.37,
+          "lat": 57.65,
+          "basis": "derived",
+          "date": "1741-07-17",
+          "note": "Latitude as printed in the St Paul journal. Its longitude is dead reckoning east of the Vaua lighthouse at Avacha, which fell behind by up to 12 degrees; corrected here by interpolating the error between landfalls.",
+          "ref": "Golder, vol. 1, St Paul journal, 17 July"
         },
         {
           "lon": -136.376,
@@ -369,7 +468,7 @@
     {
       "id": "paul-home",
       "mode": "sea",
-      "certainty": "approximate",
+      "certainty": "documented",
       "source": "golder",
       "party": "St Paul, under Chirikov",
       "waypoints": [
@@ -383,9 +482,268 @@
           "coordSource": "wikidata"
         },
         {
-          "lon": -170.875,
-          "lat": 52.125,
-          "basis": "shaping"
+          "lon": -140.293,
+          "lat": 58.9,
+          "basis": "derived",
+          "date": "1741-07-28",
+          "note": "Latitude as printed in the St Paul journal. Its longitude is dead reckoning east of the Vaua lighthouse at Avacha, which fell behind by up to 12 degrees; corrected here by interpolating the error between landfalls.",
+          "ref": "Golder, vol. 1, St Paul journal, 28 July"
+        },
+        {
+          "lon": -145.506,
+          "lat": 58.417,
+          "basis": "derived",
+          "date": "1741-07-30",
+          "note": "Latitude as printed in the St Paul journal. Its longitude is dead reckoning east of the Vaua lighthouse at Avacha, which fell behind by up to 12 degrees; corrected here by interpolating the error between landfalls.",
+          "ref": "Golder, vol. 1, St Paul journal, 30 July"
+        },
+        {
+          "lon": -147.484,
+          "lat": 58.767,
+          "basis": "derived",
+          "date": "1741-08-01",
+          "note": "Latitude as printed in the St Paul journal. Its longitude is dead reckoning east of the Vaua lighthouse at Avacha, which fell behind by up to 12 degrees; corrected here by interpolating the error between landfalls.",
+          "ref": "Golder, vol. 1, St Paul journal, 1 August"
+        },
+        {
+          "lon": -147.813,
+          "lat": 57.617,
+          "basis": "derived",
+          "date": "1741-08-03",
+          "note": "Latitude as printed in the St Paul journal. Its longitude is dead reckoning east of the Vaua lighthouse at Avacha, which fell behind by up to 12 degrees; corrected here by interpolating the error between landfalls.",
+          "ref": "Golder, vol. 1, St Paul journal, 3 August"
+        },
+        {
+          "lon": -147.411,
+          "lat": 57.167,
+          "basis": "derived",
+          "date": "1741-08-04",
+          "note": "Latitude as printed in the St Paul journal. Its longitude is dead reckoning east of the Vaua lighthouse at Avacha, which fell behind by up to 12 degrees; corrected here by interpolating the error between landfalls.",
+          "ref": "Golder, vol. 1, St Paul journal, 4 August"
+        },
+        {
+          "lon": -148.742,
+          "lat": 56.817,
+          "basis": "derived",
+          "date": "1741-08-05",
+          "note": "Latitude as printed in the St Paul journal. Its longitude is dead reckoning east of the Vaua lighthouse at Avacha, which fell behind by up to 12 degrees; corrected here by interpolating the error between landfalls.",
+          "ref": "Golder, vol. 1, St Paul journal, 5 August"
+        },
+        {
+          "lon": -147.888,
+          "lat": 56.517,
+          "basis": "derived",
+          "date": "1741-08-07",
+          "note": "Latitude as printed in the St Paul journal. Its longitude is dead reckoning east of the Vaua lighthouse at Avacha, which fell behind by up to 12 degrees; corrected here by interpolating the error between landfalls.",
+          "ref": "Golder, vol. 1, St Paul journal, 7 August"
+        },
+        {
+          "lon": -147.586,
+          "lat": 55.95,
+          "basis": "derived",
+          "date": "1741-08-08",
+          "note": "Latitude as printed in the St Paul journal. Its longitude is dead reckoning east of the Vaua lighthouse at Avacha, which fell behind by up to 12 degrees; corrected here by interpolating the error between landfalls.",
+          "ref": "Golder, vol. 1, St Paul journal, 8 August"
+        },
+        {
+          "lon": -149.564,
+          "lat": 54.017,
+          "basis": "derived",
+          "date": "1741-08-10",
+          "note": "Latitude as printed in the St Paul journal. Its longitude is dead reckoning east of the Vaua lighthouse at Avacha, which fell behind by up to 12 degrees; corrected here by interpolating the error between landfalls.",
+          "ref": "Golder, vol. 1, St Paul journal, 10 August"
+        },
+        {
+          "lon": -150.396,
+          "lat": 53.333,
+          "basis": "derived",
+          "date": "1741-08-11",
+          "note": "Latitude as printed in the St Paul journal. Its longitude is dead reckoning east of the Vaua lighthouse at Avacha, which fell behind by up to 12 degrees; corrected here by interpolating the error between landfalls.",
+          "ref": "Golder, vol. 1, St Paul journal, 11 August"
+        },
+        {
+          "lon": -150.843,
+          "lat": 53.133,
+          "basis": "derived",
+          "date": "1741-08-12",
+          "note": "Latitude as printed in the St Paul journal. Its longitude is dead reckoning east of the Vaua lighthouse at Avacha, which fell behind by up to 12 degrees; corrected here by interpolating the error between landfalls.",
+          "ref": "Golder, vol. 1, St Paul journal, 12 August"
+        },
+        {
+          "lon": -151.224,
+          "lat": 53.267,
+          "basis": "derived",
+          "date": "1741-08-13",
+          "note": "Latitude as printed in the St Paul journal. Its longitude is dead reckoning east of the Vaua lighthouse at Avacha, which fell behind by up to 12 degrees; corrected here by interpolating the error between landfalls.",
+          "ref": "Golder, vol. 1, St Paul journal, 13 August"
+        },
+        {
+          "lon": -152.006,
+          "lat": 52.533,
+          "basis": "derived",
+          "date": "1741-08-14",
+          "note": "Latitude as printed in the St Paul journal. Its longitude is dead reckoning east of the Vaua lighthouse at Avacha, which fell behind by up to 12 degrees; corrected here by interpolating the error between landfalls.",
+          "ref": "Golder, vol. 1, St Paul journal, 14 August"
+        },
+        {
+          "lon": -152.787,
+          "lat": 52.4,
+          "basis": "derived",
+          "date": "1741-08-15",
+          "note": "Latitude as printed in the St Paul journal. Its longitude is dead reckoning east of the Vaua lighthouse at Avacha, which fell behind by up to 12 degrees; corrected here by interpolating the error between landfalls.",
+          "ref": "Golder, vol. 1, St Paul journal, 15 August"
+        },
+        {
+          "lon": -152.584,
+          "lat": 52.517,
+          "basis": "derived",
+          "date": "1741-08-16",
+          "note": "Latitude as printed in the St Paul journal. Its longitude is dead reckoning east of the Vaua lighthouse at Avacha, which fell behind by up to 12 degrees; corrected here by interpolating the error between landfalls.",
+          "ref": "Golder, vol. 1, St Paul journal, 16 August"
+        },
+        {
+          "lon": -153.266,
+          "lat": 53.167,
+          "basis": "derived",
+          "date": "1741-08-17",
+          "note": "Latitude as printed in the St Paul journal. Its longitude is dead reckoning east of the Vaua lighthouse at Avacha, which fell behind by up to 12 degrees; corrected here by interpolating the error between landfalls.",
+          "ref": "Golder, vol. 1, St Paul journal, 17 August"
+        },
+        {
+          "lon": -153.563,
+          "lat": 52.5,
+          "basis": "derived",
+          "date": "1741-08-18",
+          "note": "Latitude as printed in the St Paul journal. Its longitude is dead reckoning east of the Vaua lighthouse at Avacha, which fell behind by up to 12 degrees; corrected here by interpolating the error between landfalls.",
+          "ref": "Golder, vol. 1, St Paul journal, 18 August"
+        },
+        {
+          "lon": -155.176,
+          "lat": 52.017,
+          "basis": "derived",
+          "date": "1741-08-20",
+          "note": "Latitude as printed in the St Paul journal. Its longitude is dead reckoning east of the Vaua lighthouse at Avacha, which fell behind by up to 12 degrees; corrected here by interpolating the error between landfalls.",
+          "ref": "Golder, vol. 1, St Paul journal, 20 August"
+        },
+        {
+          "lon": -155.957,
+          "lat": 51.583,
+          "basis": "derived",
+          "date": "1741-08-21",
+          "note": "Latitude as printed in the St Paul journal. Its longitude is dead reckoning east of the Vaua lighthouse at Avacha, which fell behind by up to 12 degrees; corrected here by interpolating the error between landfalls.",
+          "ref": "Golder, vol. 1, St Paul journal, 21 August"
+        },
+        {
+          "lon": -155.988,
+          "lat": 52.1,
+          "basis": "derived",
+          "date": "1741-08-22",
+          "note": "Latitude as printed in the St Paul journal. Its longitude is dead reckoning east of the Vaua lighthouse at Avacha, which fell behind by up to 12 degrees; corrected here by interpolating the error between landfalls.",
+          "ref": "Golder, vol. 1, St Paul journal, 22 August"
+        },
+        {
+          "lon": -156.202,
+          "lat": 52.083,
+          "basis": "derived",
+          "date": "1741-08-23",
+          "note": "Latitude as printed in the St Paul journal. Its longitude is dead reckoning east of the Vaua lighthouse at Avacha, which fell behind by up to 12 degrees; corrected here by interpolating the error between landfalls.",
+          "ref": "Golder, vol. 1, St Paul journal, 23 August"
+        },
+        {
+          "lon": -156.783,
+          "lat": 52.383,
+          "basis": "derived",
+          "date": "1741-08-24",
+          "note": "Latitude as printed in the St Paul journal. Its longitude is dead reckoning east of the Vaua lighthouse at Avacha, which fell behind by up to 12 degrees; corrected here by interpolating the error between landfalls.",
+          "ref": "Golder, vol. 1, St Paul journal, 24 August"
+        },
+        {
+          "lon": -155.846,
+          "lat": 51.967,
+          "basis": "derived",
+          "date": "1741-08-26",
+          "note": "Latitude as printed in the St Paul journal. Its longitude is dead reckoning east of the Vaua lighthouse at Avacha, which fell behind by up to 12 degrees; corrected here by interpolating the error between landfalls.",
+          "ref": "Golder, vol. 1, St Paul journal, 26 August"
+        },
+        {
+          "lon": -155.627,
+          "lat": 52.05,
+          "basis": "derived",
+          "date": "1741-08-27",
+          "note": "Latitude as printed in the St Paul journal. Its longitude is dead reckoning east of the Vaua lighthouse at Avacha, which fell behind by up to 12 degrees; corrected here by interpolating the error between landfalls.",
+          "ref": "Golder, vol. 1, St Paul journal, 27 August"
+        },
+        {
+          "lon": -155.824,
+          "lat": 51.8,
+          "basis": "derived",
+          "date": "1741-08-28",
+          "note": "Latitude as printed in the St Paul journal. Its longitude is dead reckoning east of the Vaua lighthouse at Avacha, which fell behind by up to 12 degrees; corrected here by interpolating the error between landfalls.",
+          "ref": "Golder, vol. 1, St Paul journal, 28 August"
+        },
+        {
+          "lon": -156.003,
+          "lat": 52.35,
+          "basis": "derived",
+          "date": "1741-08-30",
+          "note": "Latitude as printed in the St Paul journal. Its longitude is dead reckoning east of the Vaua lighthouse at Avacha, which fell behind by up to 12 degrees; corrected here by interpolating the error between landfalls.",
+          "ref": "Golder, vol. 1, St Paul journal, 30 August"
+        },
+        {
+          "lon": -163.016,
+          "lat": 52.867,
+          "basis": "derived",
+          "date": "1741-09-01",
+          "note": "Latitude as printed in the St Paul journal. Its longitude is dead reckoning east of the Vaua lighthouse at Avacha, which fell behind by up to 12 degrees; corrected here by interpolating the error between landfalls.",
+          "ref": "Golder, vol. 1, St Paul journal, 1 September"
+        },
+        {
+          "lon": -165.83,
+          "lat": 52.783,
+          "basis": "derived",
+          "date": "1741-09-02",
+          "note": "Latitude as printed in the St Paul journal. Its longitude is dead reckoning east of the Vaua lighthouse at Avacha, which fell behind by up to 12 degrees; corrected here by interpolating the error between landfalls.",
+          "ref": "Golder, vol. 1, St Paul journal, 2 September"
+        },
+        {
+          "lon": -166.161,
+          "lat": 52.35,
+          "basis": "derived",
+          "date": "1741-09-03",
+          "note": "Latitude as printed in the St Paul journal. Its longitude is dead reckoning east of the Vaua lighthouse at Avacha, which fell behind by up to 12 degrees; corrected here by interpolating the error between landfalls.",
+          "ref": "Golder, vol. 1, St Paul journal, 3 September"
+        },
+        {
+          "lon": -168.192,
+          "lat": 52.383,
+          "basis": "derived",
+          "date": "1741-09-04",
+          "note": "Latitude as printed in the St Paul journal. Its longitude is dead reckoning east of the Vaua lighthouse at Avacha, which fell behind by up to 12 degrees; corrected here by interpolating the error between landfalls.",
+          "ref": "Golder, vol. 1, St Paul journal, 4 September"
+        },
+        {
+          "lon": -170.188,
+          "lat": 51.483,
+          "basis": "derived",
+          "date": "1741-09-06",
+          "note": "Latitude as printed in the St Paul journal. Its longitude is dead reckoning east of the Vaua lighthouse at Avacha, which fell behind by up to 12 degrees; corrected here by interpolating the error between landfalls.",
+          "ref": "Golder, vol. 1, St Paul journal, 6 September"
+        },
+        {
+          "lon": -172.569,
+          "lat": 51.383,
+          "basis": "derived",
+          "date": "1741-09-07",
+          "note": "Latitude as printed in the St Paul journal. Its longitude is dead reckoning east of the Vaua lighthouse at Avacha, which fell behind by up to 12 degrees; corrected here by interpolating the error between landfalls.",
+          "ref": "Golder, vol. 1, St Paul journal, 7 September"
+        },
+        {
+          "lon": -176.617,
+          "lat": 51.6,
+          "basis": "derived",
+          "date": "1741-09-08",
+          "note": "Latitude as printed in the St Paul journal. Its longitude is dead reckoning east of the Vaua lighthouse at Avacha, which fell behind by up to 12 degrees; corrected here by interpolating the error between landfalls.",
+          "ref": "Golder, vol. 1, St Paul journal, 8 September"
         },
         {
           "lon": -176.64,
@@ -399,6 +757,54 @@
           "stop": true
         },
         {
+          "lon": -177.569,
+          "lat": 50.867,
+          "basis": "derived",
+          "date": "1741-09-11",
+          "note": "Latitude as printed in the St Paul journal. Its longitude is dead reckoning east of the Vaua lighthouse at Avacha, which fell behind by up to 12 degrees; corrected here by interpolating the error between landfalls.",
+          "ref": "Golder, vol. 1, St Paul journal, 11 September"
+        },
+        {
+          "lon": -178.576,
+          "lat": 51.2,
+          "basis": "derived",
+          "date": "1741-09-12",
+          "note": "Latitude as printed in the St Paul journal. Its longitude is dead reckoning east of the Vaua lighthouse at Avacha, which fell behind by up to 12 degrees; corrected here by interpolating the error between landfalls.",
+          "ref": "Golder, vol. 1, St Paul journal, 12 September"
+        },
+        {
+          "lon": 178.628,
+          "lat": 50.517,
+          "basis": "derived",
+          "date": "1741-09-14",
+          "note": "Latitude as printed in the St Paul journal. Its longitude is dead reckoning east of the Vaua lighthouse at Avacha, which fell behind by up to 12 degrees; corrected here by interpolating the error between landfalls.",
+          "ref": "Golder, vol. 1, St Paul journal, 14 September"
+        },
+        {
+          "lon": 176.638,
+          "lat": 51.017,
+          "basis": "derived",
+          "date": "1741-09-15",
+          "note": "Latitude as printed in the St Paul journal. Its longitude is dead reckoning east of the Vaua lighthouse at Avacha, which fell behind by up to 12 degrees; corrected here by interpolating the error between landfalls.",
+          "ref": "Golder, vol. 1, St Paul journal, 15 September"
+        },
+        {
+          "lon": 174.553,
+          "lat": 52.55,
+          "basis": "derived",
+          "date": "1741-09-18",
+          "note": "Latitude as printed in the St Paul journal. Its longitude is dead reckoning east of the Vaua lighthouse at Avacha, which fell behind by up to 12 degrees; corrected here by interpolating the error between landfalls.",
+          "ref": "Golder, vol. 1, St Paul journal, 18 September"
+        },
+        {
+          "lon": 172.933,
+          "lat": 52.583,
+          "basis": "derived",
+          "date": "1741-09-21",
+          "note": "Latitude as printed in the St Paul journal. Its longitude is dead reckoning east of the Vaua lighthouse at Avacha, which fell behind by up to 12 degrees; corrected here by interpolating the error between landfalls.",
+          "ref": "Golder, vol. 1, St Paul journal, 21 September"
+        },
+        {
           "lon": 172.909,
           "lat": 52.903,
           "basis": "gazetteer",
@@ -406,6 +812,94 @@
           "date": "1741-09-22",
           "ref": "Golder, Bering's Voyages vol. 1 (1922), St Paul log, about 22 September",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 172.711,
+          "lat": 51.8,
+          "basis": "derived",
+          "date": "1741-09-23",
+          "note": "Latitude as printed in the St Paul journal. Its longitude is dead reckoning east of the Vaua lighthouse at Avacha, which fell behind by up to 12 degrees; corrected here by interpolating the error between landfalls.",
+          "ref": "Golder, vol. 1, St Paul journal, 23 September"
+        },
+        {
+          "lon": 171.575,
+          "lat": 51.833,
+          "basis": "derived",
+          "date": "1741-09-24",
+          "note": "Latitude as printed in the St Paul journal. Its longitude is dead reckoning east of the Vaua lighthouse at Avacha, which fell behind by up to 12 degrees; corrected here by interpolating the error between landfalls.",
+          "ref": "Golder, vol. 1, St Paul journal, 24 September"
+        },
+        {
+          "lon": 170.689,
+          "lat": 51.45,
+          "basis": "derived",
+          "date": "1741-09-25",
+          "note": "Latitude as printed in the St Paul journal. Its longitude is dead reckoning east of the Vaua lighthouse at Avacha, which fell behind by up to 12 degrees; corrected here by interpolating the error between landfalls.",
+          "ref": "Golder, vol. 1, St Paul journal, 25 September"
+        },
+        {
+          "lon": 169.587,
+          "lat": 52.267,
+          "basis": "derived",
+          "date": "1741-09-26",
+          "note": "Latitude as printed in the St Paul journal. Its longitude is dead reckoning east of the Vaua lighthouse at Avacha, which fell behind by up to 12 degrees; corrected here by interpolating the error between landfalls.",
+          "ref": "Golder, vol. 1, St Paul journal, 26 September"
+        },
+        {
+          "lon": 170.368,
+          "lat": 51.733,
+          "basis": "derived",
+          "date": "1741-09-27",
+          "note": "Latitude as printed in the St Paul journal. Its longitude is dead reckoning east of the Vaua lighthouse at Avacha, which fell behind by up to 12 degrees; corrected here by interpolating the error between landfalls.",
+          "ref": "Golder, vol. 1, St Paul journal, 27 September"
+        },
+        {
+          "lon": 168.843,
+          "lat": 51.917,
+          "basis": "derived",
+          "date": "1741-09-30",
+          "note": "Latitude as printed in the St Paul journal. Its longitude is dead reckoning east of the Vaua lighthouse at Avacha, which fell behind by up to 12 degrees; corrected here by interpolating the error between landfalls.",
+          "ref": "Golder, vol. 1, St Paul journal, 30 September"
+        },
+        {
+          "lon": 167.654,
+          "lat": 51.767,
+          "basis": "derived",
+          "date": "1741-10-02",
+          "note": "Latitude as printed in the St Paul journal. Its longitude is dead reckoning east of the Vaua lighthouse at Avacha, which fell behind by up to 12 degrees; corrected here by interpolating the error between landfalls.",
+          "ref": "Golder, vol. 1, St Paul journal, 2 October"
+        },
+        {
+          "lon": 166.218,
+          "lat": 51.967,
+          "basis": "derived",
+          "date": "1741-10-03",
+          "note": "Latitude as printed in the St Paul journal. Its longitude is dead reckoning east of the Vaua lighthouse at Avacha, which fell behind by up to 12 degrees; corrected here by interpolating the error between landfalls.",
+          "ref": "Golder, vol. 1, St Paul journal, 3 October"
+        },
+        {
+          "lon": 165.016,
+          "lat": 52.933,
+          "basis": "derived",
+          "date": "1741-10-04",
+          "note": "Latitude as printed in the St Paul journal. Its longitude is dead reckoning east of the Vaua lighthouse at Avacha, which fell behind by up to 12 degrees; corrected here by interpolating the error between landfalls.",
+          "ref": "Golder, vol. 1, St Paul journal, 4 October"
+        },
+        {
+          "lon": 163.313,
+          "lat": 52.55,
+          "basis": "derived",
+          "date": "1741-10-05",
+          "note": "Latitude as printed in the St Paul journal. Its longitude is dead reckoning east of the Vaua lighthouse at Avacha, which fell behind by up to 12 degrees; corrected here by interpolating the error between landfalls.",
+          "ref": "Golder, vol. 1, St Paul journal, 5 October"
+        },
+        {
+          "lon": 163.477,
+          "lat": 52.483,
+          "basis": "derived",
+          "date": "1741-10-06",
+          "note": "Latitude as printed in the St Paul journal. Its longitude is dead reckoning east of the Vaua lighthouse at Avacha, which fell behind by up to 12 degrees; corrected here by interpolating the error between landfalls.",
+          "ref": "Golder, vol. 1, St Paul journal, 6 October"
         },
         {
           "lon": 158.65,

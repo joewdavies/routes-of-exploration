@@ -115,9 +115,21 @@
           "stop": true
         },
         {
-          "lon": 28.625,
-          "lat": 71.625,
-          "basis": "shaping"
+          "lon": 24.979,
+          "lat": 71.022,
+          "basis": "gazetteer",
+          "place": "Måsøy",
+          "date": "1878-07-22",
+          "ref": "Voyage of the Vega, detained at Maosoe, left 25 July 1878",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 51.9,
+          "lat": 70.55,
+          "basis": "logged",
+          "place": "South Goose Cape",
+          "date": "1878-07-28",
+          "ref": "Voyage of the Vega, headland at the south of Goose Land, sighted 28 July 1878"
         },
         {
           "lon": 60.5,
@@ -167,6 +179,44 @@
           "ref": "Voyage of the Vega, noon, 22 August"
         },
         {
+          "lon": 115,
+          "lat": 76.8,
+          "basis": "logged",
+          "date": "1878-08-23",
+          "ref": "Voyage of the Vega, noon, 23 August"
+        },
+        {
+          "lon": 113.55,
+          "lat": 75,
+          "basis": "derived",
+          "date": "1878-08-24",
+          "note": "The table prints 73° 0′ N, but the text puts Preobrazheniye Island 17.5′ to the south-south-west of this noon position, so 75° 0′ is meant.",
+          "ref": "Voyage of the Vega, noon, 24 August"
+        },
+        {
+          "lon": 112.975,
+          "lat": 74.653,
+          "basis": "gazetteer",
+          "place": "Preobrazheniye Island",
+          "date": "1878-08-24",
+          "ref": "Voyage of the Vega, anchored off the island, 24 August 1878",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 140.617,
+          "lat": 73.083,
+          "basis": "gazetteer",
+          "place": "Dmitry Laptev Strait, past Svyatoy Nos",
+          "date": "1878-08-31",
+          "ref": "Voyage of the Vega, passed Svjatoinos on the night before 31 August",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 143.625,
+          "lat": 73.125,
+          "basis": "shaping"
+        },
+        {
           "lon": 158.375,
           "lat": 74.125,
           "basis": "shaping"
@@ -177,7 +227,8 @@
           "basis": "gazetteer",
           "place": "Bear Islands",
           "ref": "Voyage of the Vega, voyage from the Lena delta to Cape North",
-          "coordSource": "wikidata"
+          "coordSource": "wikidata",
+          "date": "1878-09-03"
         },
         {
           "lon": 170.6,
@@ -185,7 +236,8 @@
           "basis": "gazetteer",
           "place": "Cape Shelagsky",
           "ref": "Voyage of the Vega, first meeting with the Chukchi",
-          "coordSource": "wikidata"
+          "coordSource": "wikidata",
+          "date": "1878-09-06"
         },
         {
           "lon": -179.625,
@@ -199,6 +251,15 @@
           "place": "Irkaipij (Cape North)",
           "date": "1878-09-12",
           "ref": "Voyage of the Vega, table of distances and dates",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -174.617,
+          "lat": 67.467,
+          "basis": "gazetteer",
+          "place": "Off Kolyuchin Bay",
+          "date": "1878-09-27",
+          "ref": "Voyage of the Vega, passed Kolyuchin Bay, 27 September 1878",
           "coordSource": "wikidata"
         },
         {
@@ -231,6 +292,15 @@
           "lon": -169.625,
           "lat": 66.625,
           "basis": "shaping"
+        },
+        {
+          "lon": -169.652,
+          "lat": 66.079,
+          "basis": "gazetteer",
+          "place": "Cape Dezhnev",
+          "date": "1879-07-20",
+          "ref": "Voyage of the Vega, steamed past in dense fog, July 1879",
+          "coordSource": "wikidata"
         },
         {
           "lon": -170.989,

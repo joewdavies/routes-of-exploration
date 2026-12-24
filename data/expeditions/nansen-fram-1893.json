@@ -85,17 +85,17 @@
         },
         {
           "lon": 10.6,
-          "lat": 59.0,
+          "lat": 59,
           "basis": "shaping"
         },
         {
-          "lon": 8.0,
+          "lon": 8,
           "lat": 57.7,
           "basis": "shaping"
         },
         {
-          "lon": 6.0,
-          "lat": 58.0,
+          "lon": 6,
+          "lat": 58,
           "basis": "shaping"
         },
         {
@@ -133,13 +133,13 @@
           "basis": "shaping"
         },
         {
-          "lon": 8.0,
+          "lon": 8,
           "lat": 64.3,
           "basis": "shaping"
         },
         {
           "lon": 10.5,
-          "lat": 66.0,
+          "lat": 66,
           "basis": "shaping"
         },
         {
@@ -182,13 +182,13 @@
           "basis": "shaping"
         },
         {
-          "lon": 26.0,
+          "lon": 26,
           "lat": 71.4,
           "basis": "shaping"
         },
         {
-          "lon": 30.0,
-          "lat": 71.0,
+          "lon": 30,
+          "lat": 71,
           "basis": "shaping"
         },
         {
@@ -213,32 +213,32 @@
           "coordSource": "wikidata"
         },
         {
-          "lon": 65.0,
+          "lon": 65,
           "lat": 70.5,
           "basis": "shaping"
         },
         {
           "lon": 66.5,
-          "lat": 72.0,
+          "lat": 72,
           "basis": "shaping"
         },
         {
-          "lon": 68.0,
+          "lon": 68,
           "lat": 73.4,
           "basis": "shaping"
         },
         {
-          "lon": 73.0,
-          "lat": 74.0,
+          "lon": 73,
+          "lat": 74,
           "basis": "shaping"
         },
         {
-          "lon": 84.0,
+          "lon": 84,
           "lat": 74.8,
           "basis": "shaping"
         },
         {
-          "lon": 92.0,
+          "lon": 92,
           "lat": 76.3,
           "basis": "shaping"
         },
@@ -259,7 +259,7 @@
           "basis": "shaping"
         },
         {
-          "lon": 111.0,
+          "lon": 111,
           "lat": 77.4,
           "basis": "shaping"
         },
@@ -274,7 +274,7 @@
           "basis": "shaping"
         },
         {
-          "lon": 118.0,
+          "lon": 118,
           "lat": 74.3,
           "basis": "derived",
           "date": "1893-09-15",
@@ -282,7 +282,7 @@
           "ref": "Vol. I, diary, 15 September"
         },
         {
-          "lon": 138.0,
+          "lon": 138,
           "lat": 77.73,
           "basis": "derived",
           "date": "1893-09-20",
@@ -290,7 +290,7 @@
           "ref": "Vol. I, diary, 20 September"
         },
         {
-          "lon": 134.0,
+          "lon": 134,
           "lat": 78.717,
           "basis": "derived",
           "date": "1893-09-22",
@@ -307,13 +307,29 @@
       "source": "nansen1",
       "waypoints": [
         {
-          "lon": 134.0,
+          "lon": 134,
           "lat": 78.717,
           "basis": "derived",
           "date": "1893-09-22",
           "note": "Frozen in north of Kotelny Island at about 78°43′ N; longitude estimated by us.",
           "stop": true,
           "ref": "Vol. II, message of 19 May 1896"
+        },
+        {
+          "lon": 134.63,
+          "lat": 79.083,
+          "basis": "derived",
+          "date": "1893-09-29",
+          "note": "Latitude printed; longitude interpolated by us in time between the neighbouring printed longitudes.",
+          "ref": "Vol. I, diary, 29 September 1893"
+        },
+        {
+          "lon": 135.8,
+          "lat": 78.083,
+          "basis": "derived",
+          "date": "1893-10-12",
+          "note": "Latitude printed; longitude interpolated by us in time between the neighbouring printed longitudes.",
+          "ref": "Vol. I, diary, 12 October 1893"
         },
         {
           "lon": 138.133,
@@ -328,6 +344,14 @@
           "basis": "logged",
           "date": "1893-11-19",
           "ref": "Vol. I, diary, 19 November 1893"
+        },
+        {
+          "lon": 139.09,
+          "lat": 79.133,
+          "basis": "derived",
+          "date": "1893-12-12",
+          "note": "Latitude printed; longitude interpolated by us in time between the neighbouring printed longitudes.",
+          "ref": "Vol. I, diary, 12 December 1893"
         },
         {
           "lon": 137.517,
@@ -351,6 +375,13 @@
           "ref": "Vol. I, diary, 30 January 1894"
         },
         {
+          "lon": 134.95,
+          "lat": 79.817,
+          "basis": "logged",
+          "date": "1894-01-30",
+          "ref": "Vol. I, diary, 30 January 1894"
+        },
+        {
           "lon": 132.167,
           "lat": 80.167,
           "basis": "logged",
@@ -360,11 +391,43 @@
           "ref": "Vol. I, diary, 2 February 1894"
         },
         {
+          "lon": 132.42,
+          "lat": 79.95,
+          "basis": "derived",
+          "date": "1894-02-09",
+          "note": "Latitude printed; longitude interpolated by us in time between the neighbouring printed longitudes.",
+          "ref": "Vol. I, diary, 9 February 1894"
+        },
+        {
+          "lon": 132.67,
+          "lat": 80.017,
+          "basis": "derived",
+          "date": "1894-02-16",
+          "note": "Latitude printed; longitude interpolated by us in time between the neighbouring printed longitudes.",
+          "ref": "Vol. I, diary, 16 February 1894"
+        },
+        {
           "lon": 132.95,
           "lat": 79.9,
           "basis": "logged",
           "date": "1894-02-24",
           "ref": "Vol. I, diary, 24 February 1894"
+        },
+        {
+          "lon": 132.83,
+          "lat": 80.167,
+          "basis": "derived",
+          "date": "1894-02-27",
+          "note": "Latitude printed; longitude interpolated by us in time between the neighbouring printed longitudes.",
+          "ref": "Vol. I, diary, 27 February 1894"
+        },
+        {
+          "lon": 132.42,
+          "lat": 79.75,
+          "basis": "derived",
+          "date": "1894-03-09",
+          "note": "Latitude printed; longitude interpolated by us in time between the neighbouring printed longitudes.",
+          "ref": "Vol. I, diary, 9 March 1894"
         },
         {
           "lon": 129.967,
@@ -374,6 +437,14 @@
           "ref": "Vol. I, diary, table of positions, 8 May 1894"
         },
         {
+          "lon": 128.67,
+          "lat": 80.867,
+          "basis": "derived",
+          "date": "1894-05-12",
+          "note": "Latitude printed; longitude interpolated by us in time between the neighbouring printed longitudes.",
+          "ref": "Vol. I, diary, table of positions, 12 May 1894"
+        },
+        {
           "lon": 125.75,
           "lat": 81.333,
           "basis": "logged",
@@ -381,11 +452,51 @@
           "ref": "Vol. I, diary, table of positions, 21 May 1894"
         },
         {
+          "lon": 123.77,
+          "lat": 81.517,
+          "basis": "derived",
+          "date": "1894-05-27",
+          "note": "Latitude printed; longitude interpolated by us in time between the neighbouring printed longitudes.",
+          "ref": "Vol. I, diary, table of positions, 27 May 1894"
+        },
+        {
           "lon": 121.783,
           "lat": 81.517,
           "basis": "logged",
           "date": "1894-06-02",
           "ref": "Vol. I, diary, table of positions, 2 June 1894"
+        },
+        {
+          "lon": 122.95,
+          "lat": 81.867,
+          "basis": "derived",
+          "date": "1894-06-18",
+          "note": "Latitude printed; longitude interpolated by us in time between the neighbouring printed longitudes.",
+          "ref": "Vol. I, diary, table of positions, 18 June 1894"
+        },
+        {
+          "lon": 124.63,
+          "lat": 81.302,
+          "basis": "derived",
+          "date": "1894-07-11",
+          "note": "Latitude printed; longitude interpolated by us in time between the neighbouring printed longitudes.",
+          "ref": "Vol. I, diary, 11 July 1894"
+        },
+        {
+          "lon": 124.85,
+          "lat": 81.533,
+          "basis": "derived",
+          "date": "1894-07-14",
+          "note": "Latitude printed; longitude interpolated by us in time between the neighbouring printed longitudes.",
+          "ref": "Vol. I, diary, table of positions, 14 July 1894"
+        },
+        {
+          "lon": 125.65,
+          "lat": 81.433,
+          "basis": "derived",
+          "date": "1894-07-25",
+          "note": "Latitude printed; longitude interpolated by us in time between the neighbouring printed longitudes.",
+          "ref": "Vol. I, diary, 25 July 1894"
         },
         {
           "lon": 126.085,
@@ -403,11 +514,35 @@
           "ref": "Vol. I, diary, table of positions, 14 August 1894"
         },
         {
+          "lon": 125.43,
+          "lat": 81.017,
+          "basis": "derived",
+          "date": "1894-08-26",
+          "note": "Latitude printed; longitude interpolated by us in time between the neighbouring printed longitudes.",
+          "ref": "Vol. I, diary, table of positions, 26 August 1894"
+        },
+        {
+          "lon": 125.07,
+          "lat": 80.892,
+          "basis": "derived",
+          "date": "1894-08-28",
+          "note": "Latitude printed; longitude interpolated by us in time between the neighbouring printed longitudes.",
+          "ref": "Vol. I, diary, 28 August 1894"
+        },
+        {
           "lon": 123.6,
           "lat": 81.233,
           "basis": "logged",
           "date": "1894-09-05",
           "ref": "Vol. I, diary, table of positions, 5 September 1894"
+        },
+        {
+          "lon": 123.06,
+          "lat": 81.067,
+          "basis": "derived",
+          "date": "1894-09-09",
+          "note": "Latitude printed; longitude interpolated by us in time between the neighbouring printed longitudes.",
+          "ref": "Vol. I, diary, 9 September 1894"
         },
         {
           "lon": 118.467,
@@ -425,6 +560,14 @@
           "ref": "Vol. I, diary, entry printed as 31 October 1894"
         },
         {
+          "lon": 106.52,
+          "lat": 82.5,
+          "basis": "derived",
+          "date": "1894-12-12",
+          "note": "Latitude printed; longitude interpolated by us in time between the neighbouring printed longitudes.",
+          "ref": "Vol. I, diary, 12 December 1894"
+        },
+        {
           "lon": 102.85,
           "lat": 83.57,
           "basis": "logged",
@@ -432,8 +575,16 @@
           "ref": "Vol. II, diary, 7 January 1895"
         },
         {
+          "lon": 102.54,
+          "lat": 83.5,
+          "basis": "derived",
+          "date": "1895-01-28",
+          "note": "Latitude printed; longitude interpolated by us in time between the neighbouring printed longitudes.",
+          "ref": "Vol. II, diary, 28 January 1895"
+        },
+        {
           "lon": 101.917,
-          "lat": 84.0,
+          "lat": 84,
           "basis": "logged",
           "date": "1895-03-13",
           "ref": "Vol. II, diary, 13 March 1895"
@@ -475,11 +626,60 @@
           "ref": "Vol. II, Sverdrup's account, table of positions, 22 June 1895"
         },
         {
+          "lon": 79.583,
+          "lat": 84.733,
+          "basis": "logged",
+          "date": "1895-06-27",
+          "ref": "Vol. II, Sverdrup's account, table of positions, 27 June 1895"
+        },
+        {
+          "lon": 79.833,
+          "lat": 84.55,
+          "basis": "logged",
+          "date": "1895-06-29",
+          "ref": "Vol. II, Sverdrup's account, table of positions, 29 June 1895"
+        },
+        {
+          "lon": 74.117,
+          "lat": 84.8,
+          "basis": "logged",
+          "date": "1895-07-07",
+          "ref": "Vol. II, Sverdrup's account, table of positions, 7 July 1895"
+        },
+        {
+          "lon": 76.333,
+          "lat": 84.683,
+          "basis": "logged",
+          "date": "1895-07-12",
+          "ref": "Vol. II, Sverdrup's account, table of positions, 12 July 1895"
+        },
+        {
           "lon": 72.933,
           "lat": 84.6,
           "basis": "logged",
           "date": "1895-07-22",
           "ref": "Vol. II, Sverdrup's account, table of positions, 22 July 1895"
+        },
+        {
+          "lon": 76.167,
+          "lat": 84.45,
+          "basis": "logged",
+          "date": "1895-07-31",
+          "ref": "Vol. II, Sverdrup's account, table of positions, 31 July 1895"
+        },
+        {
+          "lon": 77.6,
+          "lat": 84.633,
+          "basis": "logged",
+          "date": "1895-08-08",
+          "ref": "Vol. II, Sverdrup's account, table of positions, 8 August 1895"
+        },
+        {
+          "lon": 78.783,
+          "lat": 84.15,
+          "basis": "logged",
+          "date": "1895-08-22",
+          "ref": "Vol. II, Sverdrup's account, table of positions, 22 August 1895"
         },
         {
           "lon": 79.033,
@@ -489,11 +689,39 @@
           "ref": "Vol. II, Sverdrup's account, table of positions, 25 August 1895"
         },
         {
+          "lon": 77.283,
+          "lat": 84.783,
+          "basis": "logged",
+          "date": "1895-09-02",
+          "ref": "Vol. II, Sverdrup's account, table of positions, 2 September 1895"
+        },
+        {
+          "lon": 79.867,
+          "lat": 84.717,
+          "basis": "logged",
+          "date": "1895-09-06",
+          "ref": "Vol. II, Sverdrup's account, table of positions, 6 September 1895"
+        },
+        {
+          "lon": 78.25,
+          "lat": 84.983,
+          "basis": "logged",
+          "date": "1895-09-11",
+          "ref": "Vol. II, Sverdrup's account, table of positions, 11 September 1895"
+        },
+        {
           "lon": 82.083,
           "lat": 85.033,
           "basis": "logged",
           "date": "1895-09-22",
           "ref": "Vol. II, Sverdrup's account, table of positions, 22 September 1895"
+        },
+        {
+          "lon": 79.5,
+          "lat": 85.067,
+          "basis": "logged",
+          "date": "1895-10-09",
+          "ref": "Vol. II, Sverdrup's account, table of positions, 9 October 1895"
         },
         {
           "lon": 78.35,
@@ -541,11 +769,33 @@
           "ref": "Vol. II, Sverdrup's account, table of positions, 14 December 1895"
         },
         {
+          "lon": 47.933,
+          "lat": 85.25,
+          "basis": "logged",
+          "date": "1895-12-21",
+          "ref": "Vol. II, Sverdrup's account, table of positions, 21 December 1895"
+        },
+        {
+          "lon": 48.367,
+          "lat": 85.4,
+          "basis": "logged",
+          "date": "1895-12-28",
+          "ref": "Vol. II, Sverdrup's account, table of positions, 28 December 1895"
+        },
+        {
           "lon": 41.683,
           "lat": 84.95,
           "basis": "logged",
           "date": "1896-01-09",
           "ref": "Vol. II, Sverdrup's account, table of positions, 9 January 1896"
+        },
+        {
+          "lon": 31.1,
+          "lat": 84.833,
+          "basis": "derived",
+          "date": "1896-02-01",
+          "note": "Sverdrup says they passed the longitude of Vardø that day with the latitude steady at about 84°50′.",
+          "ref": "Vol. II, Sverdrup's account, 1 February 1896"
         },
         {
           "lon": 23.467,
@@ -555,11 +805,43 @@
           "ref": "Vol. II, Sverdrup's account, 15 February 1896"
         },
         {
+          "lon": 27,
+          "lat": 84.1,
+          "basis": "derived",
+          "date": "1896-02-29",
+          "note": "Printed longitude; latitude estimated by us between the neighbouring observations.",
+          "ref": "Vol. II, Sverdrup's account, 29 February 1896"
+        },
+        {
+          "lon": 16.69,
+          "lat": 84.192,
+          "basis": "derived",
+          "date": "1896-04-13",
+          "note": "Latitude printed; longitude interpolated by us in time between the neighbouring printed longitudes.",
+          "ref": "Vol. II, Sverdrup's account, 13 April 1896"
+        },
+        {
           "lon": 12.833,
           "lat": 83.75,
           "basis": "logged",
           "date": "1896-05-16",
           "ref": "Vol. II, Sverdrup's account, 16 May 1896"
+        },
+        {
+          "lon": 13.41,
+          "lat": 83.033,
+          "basis": "derived",
+          "date": "1896-07-08",
+          "note": "Latitude printed; longitude interpolated by us in time between the neighbouring printed longitudes.",
+          "ref": "Vol. II, Sverdrup's account, 8 July 1896"
+        },
+        {
+          "lon": 13.47,
+          "lat": 83.2,
+          "basis": "derived",
+          "date": "1896-07-13",
+          "note": "Latitude printed; longitude interpolated by us in time between the neighbouring printed longitudes.",
+          "ref": "Vol. II, Sverdrup's account, 13 July 1896"
         },
         {
           "lon": 13.683,
@@ -604,18 +886,18 @@
           "coordSource": "wikidata"
         },
         {
-          "lon": 9.0,
+          "lon": 9,
           "lat": 79.3,
           "basis": "shaping"
         },
         {
-          "lon": 10.0,
-          "lat": 76.0,
+          "lon": 10,
+          "lat": 76,
           "basis": "shaping"
         },
         {
-          "lon": 16.0,
-          "lat": 72.0,
+          "lon": 16,
+          "lat": 72,
           "basis": "shaping"
         },
         {
@@ -655,7 +937,7 @@
           "basis": "shaping"
         },
         {
-          "lon": 9.0,
+          "lon": 9,
           "lat": 65.2,
           "basis": "shaping"
         },
@@ -666,7 +948,7 @@
         },
         {
           "lon": 4.2,
-          "lat": 61.0,
+          "lat": 61,
           "basis": "shaping"
         },
         {
@@ -680,13 +962,13 @@
           "basis": "shaping"
         },
         {
-          "lon": 8.0,
+          "lon": 8,
           "lat": 57.7,
           "basis": "shaping"
         },
         {
           "lon": 10.6,
-          "lat": 59.0,
+          "lat": 59,
           "basis": "shaping"
         },
         {
@@ -748,7 +1030,7 @@
           "ref": "Vol. II, diary, 5 April 1895"
         },
         {
-          "lon": 95.0,
+          "lon": 95,
           "lat": 86.227,
           "basis": "logged",
           "date": "1895-04-08",
@@ -767,7 +1049,7 @@
       "party": "Nansen and Johansen",
       "waypoints": [
         {
-          "lon": 95.0,
+          "lon": 95,
           "lat": 86.227,
           "basis": "logged",
           "date": "1895-04-08",
@@ -800,7 +1082,7 @@
           "ref": "Vol. II, diary, 14 May 1895"
         },
         {
-          "lon": 61.0,
+          "lon": 61,
           "lat": 82.867,
           "basis": "derived",
           "date": "1895-05-24",
@@ -829,7 +1111,15 @@
           "ref": "Vol. II, diary, 23 June 1895"
         },
         {
-          "lon": 63.0,
+          "lon": 58.86,
+          "lat": 82.14,
+          "basis": "derived",
+          "date": "1895-07-02",
+          "note": "Latitude printed; longitude interpolated by us in time between the neighbouring printed longitudes.",
+          "ref": "Vol. II, diary, 2 July 1895"
+        },
+        {
+          "lon": 63,
           "lat": 81.5,
           "basis": "derived",
           "date": "1895-08-06",
@@ -901,17 +1191,17 @@
           "coordSource": "wikidata"
         },
         {
-          "lon": 52.0,
+          "lon": 52,
           "lat": 79.3,
           "basis": "shaping"
         },
         {
-          "lon": 50.0,
-          "lat": 75.0,
+          "lon": 50,
+          "lat": 75,
           "basis": "shaping"
         },
         {
-          "lon": 36.0,
+          "lon": 36,
           "lat": 71.3,
           "basis": "shaping"
         },
@@ -927,7 +1217,7 @@
           "coordSource": "wikidata"
         },
         {
-          "lon": 29.0,
+          "lon": 29,
           "lat": 71.3,
           "basis": "shaping"
         },
