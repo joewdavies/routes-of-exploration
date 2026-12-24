@@ -50,6 +50,7 @@ Single tracker for the project. Keep under a page; update at each handover.
   takes sea legs the shortest way round the land.
 - **Points between waypoints every 2 degrees**: own code and data stay under the 200 KB budget (about 187 KB gzipped).
 - **Static pages** come from a Vite plugin, `scripts/pages.ts`. The site address is set once, in `.env`.
+- **Licences** (Joe): MIT for the code, CC BY 4.0 for the data, except three OpenStreetMap positions (`data/LICENSE.md`).
 - **`party` on a leg** heads its stops where an expedition split up.
 - TypeScript 6.0, because typescript-eslint does not support 7 yet.
 - Browser tests use installed Chrome for real GPU timings. Playwright's full Chromium does not start on this machine.
@@ -64,7 +65,7 @@ Single tracker for the project. Keep under a page; update at each handover.
   place names are only partly matched to modern ones. Zheng He's detached squadrons rest on Dreyer as cited by Wikipedia.
 - Weakest routes: Hanno, Nearchus and Leif Erikson (places disputed); Ibn Fadlan, Hasekura, Shirase, Norge and Kon-Tiki (Wikipedia
   only); Magellan's Pacific longitudes are our dead reckoning; Peary's and Scott's ice marches use an assumed meridian.
-- No licence chosen for the code and data. No physical phone or screen reader tested.
+- No physical phone or screen reader tested.
 - Gaps are left open where a source names no stations (Dunhuang to Chang'an, Ibn Battuta's Sumatra to China).
 - Ross and Amundsen were checked against OCR text, not page scans.
 - MapLibre zoom rises with latitude, so the same zoom shows a far bigger globe at the poles: fit views by size.

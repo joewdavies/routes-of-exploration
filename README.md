@@ -42,3 +42,8 @@ To add one, write the file, run `node scripts/sea-route.ts <id>` to keep sea leg
 - Typeface: [Familjen Grotesk](https://github.com/Familjen-Sthlm/Familjen-Grotesk), SIL Open Font Licence 1.1.
 
 Not connected with the books or websites called "Atlas of Exploration". How the project is built, and why, is in [`PLAN.md`](PLAN.md).
+
+## Licence
+
+The code is under the [MIT licence](LICENSE). The expedition data and texts are under [CC BY 4.0](data/LICENSE.md), apart from
+three positions from OpenStreetMap. The land, map library and typeface keep the licences listed above.
