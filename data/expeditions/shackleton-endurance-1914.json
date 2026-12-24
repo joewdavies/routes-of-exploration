@@ -1,6 +1,6 @@
 {
   "id": "shackleton-endurance-1914",
-  "name": "Shackleton’s Endurance expedition",
+  "name": "Shackleton's Endurance expedition",
   "leader": "Ernest Shackleton",
   "people": [
     {
@@ -43,7 +43,7 @@
   "sources": [
     {
       "id": "south",
-      "title": "South: The Story of Shackleton’s Last Expedition 1914–1917",
+      "title": "South: The Story of Shackleton's Last Expedition 1914–1917",
       "url": "https://www.gutenberg.org/ebooks/5199",
       "licence": "Public domain",
       "author": "Ernest Shackleton",

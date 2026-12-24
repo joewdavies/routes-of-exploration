@@ -1,11 +1,11 @@
 {
   "id": "peary-henson-north-pole-1908",
-  "name": "Peary and Henson’s North Pole expedition",
+  "name": "Peary and Henson's North Pole expedition",
   "leader": "Robert Peary",
   "people": [
     {
       "name": "Matthew Henson",
-      "role": "African American explorer, Peary’s long-standing assistant and dog driver"
+      "role": "African American explorer, Peary's long-standing assistant and dog driver"
     },
     {
       "name": "Ootah",
@@ -204,10 +204,10 @@
           "lon": -69.958,
           "lat": 87.783,
           "basis": "derived",
-          "place": "Bartlett’s last camp",
+          "place": "Bartlett's last camp",
           "date": "1909-04-01",
-          "note": "Bartlett turned back here; the longitude assumes Peary’s line of march up the Cape Columbia meridian.",
-          "ref": "The North Pole, ch. XXIX, Bartlett’s observation of 87° 46′ 49″",
+          "note": "Bartlett turned back here; the longitude assumes Peary's line of march up the Cape Columbia meridian.",
+          "ref": "The North Pole, ch. XXIX, Bartlett's observation of 87° 46′ 49″",
           "stop": true
         }
       ]
@@ -222,7 +222,7 @@
           "lon": -69.958,
           "lat": 87.783,
           "basis": "derived",
-          "place": "Bartlett’s last camp",
+          "place": "Bartlett's last camp",
           "date": "1909-04-01",
           "note": "Latitude as Peary printed it; longitude taken as the meridian of Cape Columbia, which Peary says they marched by. ",
           "ref": "The North Pole, ch. XXIX"
@@ -233,7 +233,7 @@
           "basis": "derived",
           "place": "Camp Jesup, claimed pole",
           "date": "1909-04-06",
-          "note": "Peary’s own reading of 89° 57′, which is disputed.",
+          "note": "Peary's own reading of 89° 57′, which is disputed.",
           "ref": "The North Pole, observation at Camp Jesup",
           "stop": true
         },
@@ -241,7 +241,7 @@
           "lon": -69.958,
           "lat": 87.783,
           "basis": "derived",
-          "place": "Bartlett’s last camp",
+          "place": "Bartlett's last camp",
           "note": "Latitude as Peary printed it; longitude taken as the meridian of Cape Columbia, which Peary says they marched by. ",
           "ref": "The North Pole, return march"
         }
@@ -257,7 +257,7 @@
           "lon": -69.958,
           "lat": 87.783,
           "basis": "derived",
-          "place": "Bartlett’s last camp",
+          "place": "Bartlett's last camp",
           "note": "Latitude as Peary printed it; longitude taken as the meridian of Cape Columbia, which Peary says they marched by. ",
           "ref": "The North Pole, return march"
         },

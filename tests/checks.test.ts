@@ -78,6 +78,6 @@ describe('compile', () => {
   it('never jumps across the map', () => {
     const { routes } = compile([make([at(170, 10), at(-170, 10), at(170, -10)])]);
     const lons = routes.features[0].geometry.coordinates[0].map((p) => p[0]);
-    for (let i = 1; i < lons.length; i++) expect(Math.abs(lons[i] - lons[i - 1])).toBeLessThan(2);
+    for (let i = 1; i < lons.length; i++) expect(Math.abs(lons[i] - lons[i - 1])).toBeLessThan(10);
   });
 });

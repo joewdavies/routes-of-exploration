@@ -5,7 +5,7 @@
  "people": [
   {
    "name": "Francis Crozier",
-   "role": "captain of HMS Terror; led the survivors after Franklin’s death"
+   "role": "captain of HMS Terror; led the survivors after Franklin's death"
   },
   {
    "name": "James Fitzjames",
@@ -389,7 +389,7 @@
      "basis": "logged",
      "date": "1847-05-24",
      "place": "Beset off King William Island",
-     "note": "Gore’s party set out from the ships. Their position that day is taken as the winter position.",
+     "note": "Gore's party set out from the ships. Their position that day is taken as the winter position.",
      "ref": "Victory Point record, McClintock ch. XV (party left the ships 24 May 1847)"
     },
     {
@@ -456,7 +456,7 @@
      "basis": "logged",
      "date": "1848-04-25",
      "place": "Crozier's landing",
-     "note": "105 men under Francis Crozier landed here. Nine officers and 15 men had already died. They meant to start next day for Back’s Fish River.",
+     "note": "105 men under Francis Crozier landed here. Nine officers and 15 men had already died. They meant to start next day for Back's Fish River.",
      "stop": true,
      "ref": "Victory Point record, McClintock ch. XV, 69°37′42″ N, 98°41′ W"
     }
@@ -474,8 +474,8 @@
      "basis": "logged",
      "date": "1848-04-26",
      "place": "Crozier's landing",
-     "note": "105 men under Francis Crozier landed here. Nine officers and 15 men had already died. They meant to start next day for Back’s Fish River.",
-     "ref": "Victory Point record, McClintock ch. XV (start on the 26th for Back’s Fish River)"
+     "note": "105 men under Francis Crozier landed here. Nine officers and 15 men had already died. They meant to start next day for Back's Fish River.",
+     "ref": "Victory Point record, McClintock ch. XV (start on the 26th for Back's Fish River)"
     },
     {
      "lon": -99.412,
@@ -492,7 +492,7 @@
      "lat": 68.9,
      "basis": "gazetteer",
      "place": "Terror Bay",
-     "note": "Ahlangyah, a Netsilik woman, told Schwatka’s party in 1879 of a tent with many dead at the head of this bay.",
+     "note": "Ahlangyah, a Netsilik woman, told Schwatka's party in 1879 of a tent with many dead at the head of this bay.",
      "ref": "Gilder, account of Ahlangyah",
      "source": "gilder",
      "coordSource": "wikidata"
@@ -515,7 +515,7 @@
      "place": "Starvation Cove",
      "note": "Netsilik people told of a boat with skeletons and of records that were destroyed.",
      "stop": true,
-     "ref": "Gilder, Schwatka’s report",
+     "ref": "Gilder, Schwatka's report",
      "source": "gilder",
      "coordSource": "wikidata"
     },

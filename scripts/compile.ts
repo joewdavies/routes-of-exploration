@@ -3,7 +3,8 @@ import { MERCATOR_LIMIT, type ExpeditionSummary, type Routes } from '../src/data
 import { distanceKm, greatCircle, middle, splitAtLatitude, unwrap } from '../src/geo/sphere.ts';
 import type { Expedition, Leg } from './schema.ts';
 
-const STEP_DEG = 1;
+/** Between waypoints a 2 degree step bends at most 3 km from the true curve and halves the download. */
+const STEP_DEG = 2;
 /** Nearly at the pole one step can sweep many meridians, which a straight Mercator chord cannot follow. */
 const POLAR_STEP_DEG = 0.1;
 /** About 50 degrees: further out, the globe's curve squeezes places together. */

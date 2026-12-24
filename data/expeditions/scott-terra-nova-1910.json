@@ -1,0 +1,521 @@
+{
+  "id": "scott-terra-nova-1910",
+  "name": "Scott's last expedition, to the South Pole",
+  "leader": "Robert Falcon Scott",
+  "people": [
+    {
+      "name": "Edward Wilson",
+      "role": "chief scientist, died on the return"
+    },
+    {
+      "name": "Henry Bowers",
+      "role": "lieutenant, died on the return"
+    },
+    {
+      "name": "Lawrence Oates",
+      "role": "army captain in charge of ponies, died on the return"
+    },
+    {
+      "name": "Edgar Evans",
+      "role": "petty officer, died on the return"
+    },
+    {
+      "name": "Cecil Meares",
+      "role": "in charge of the dogs"
+    },
+    {
+      "name": "Dimitri Gerov",
+      "role": "Russian dog driver, called Demetri in the journal"
+    },
+    {
+      "name": "Anton Omelchenko",
+      "role": "groom from Russia who cared for the ponies"
+    }
+  ],
+  "ships": [
+    "Terra Nova"
+  ],
+  "startYear": 1910,
+  "endYear": 1913,
+  "regions": [
+    "antarctic",
+    "oceania",
+    "atlantic"
+  ],
+  "summary": "The British Antarctic Expedition sailed in Terra Nova to do science and to be first to the South Pole. From a base on Ross Island, Scott led a sledging journey with ponies, dogs, motor sledges and then men hauling by hand, up the Beardmore Glacier. Five reached the pole on 17 January 1912 and found that Amundsen's Norwegians had been there first.",
+  "outcome": "All five of the polar party died on the way back. A search party found the tent with Scott, Wilson and Bowers in November 1912.",
+  "sources": [
+    {
+      "id": "cherry",
+      "title": "The Worst Journey in the World",
+      "url": "https://www.gutenberg.org/ebooks/14363",
+      "licence": "Public domain",
+      "author": "Apsley Cherry-Garrard",
+      "year": 1922
+    },
+    {
+      "id": "polar",
+      "title": "Polar Record: Captain Scott's last camp, Ross Ice Shelf (abstract; facts only)",
+      "url": "https://www.cambridge.org/core/journals/polar-record/article/abs/captain-scotts-last-camp-ross-ice-shelf/84D4D3674F9DE7200B98693B3E0DF8AC",
+      "licence": "Facts only, no text copied"
+    },
+    {
+      "id": "journal",
+      "title": "Scott's Last Expedition, volume I",
+      "url": "https://www.gutenberg.org/ebooks/11579",
+      "licence": "Public domain",
+      "author": "Robert Falcon Scott",
+      "year": 1913
+    },
+    {
+      "id": "wpt",
+      "title": "Wikipedia: Terra Nova Expedition (facts only, no text copied)",
+      "url": "https://en.wikipedia.org/wiki/Terra_Nova_Expedition",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "wikidata",
+      "title": "Wikidata, coordinate locations (P625)",
+      "url": "https://www.wikidata.org/",
+      "licence": "CC0 1.0"
+    }
+  ],
+  "legs": [
+    {
+      "id": "out",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "cherry",
+      "waypoints": [
+        {
+          "lon": -3.179,
+          "lat": 51.482,
+          "basis": "gazetteer",
+          "place": "Cardiff",
+          "date": "1910-06-15",
+          "note": "Terra Nova left Britain.",
+          "ref": "The Worst Journey in the World, sailing, 15 June 1910",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -5.875,
+          "lat": 50.625,
+          "basis": "shaping"
+        },
+        {
+          "lon": -16.917,
+          "lat": 32.65,
+          "basis": "gazetteer",
+          "place": "Funchal, Madeira",
+          "date": "1910-06-23",
+          "ref": "The Worst Journey in the World, 23 June 1910",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "oceans",
+      "mode": "sea",
+      "certainty": "conjectural",
+      "source": "cherry",
+      "waypoints": [
+        {
+          "lon": -16.917,
+          "lat": 32.65,
+          "basis": "gazetteer",
+          "place": "Funchal, Madeira",
+          "ref": "The Worst Journey in the World, June 1910",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -17.375,
+          "lat": 14.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": -9.125,
+          "lat": -7.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": 18.436,
+          "lat": -34.193,
+          "basis": "gazetteer",
+          "place": "Simon's Town",
+          "date": "1910-09-02",
+          "ref": "The Worst Journey in the World, left Simon's Bay, 2 September 1910",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 144.963,
+          "lat": -37.814,
+          "basis": "gazetteer",
+          "place": "Melbourne",
+          "date": "1910-10-12",
+          "ref": "The Worst Journey in the World, 12 October 1910",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "new-zealand",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "cherry",
+      "waypoints": [
+        {
+          "lon": 144.963,
+          "lat": -37.814,
+          "basis": "gazetteer",
+          "place": "Melbourne",
+          "ref": "The Worst Journey in the World, October 1910",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 146.125,
+          "lat": -39.625,
+          "basis": "shaping"
+        },
+        {
+          "lon": 170.125,
+          "lat": -47.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": 172.717,
+          "lat": -43.6,
+          "basis": "gazetteer",
+          "place": "Lyttelton",
+          "date": "1910-10-24",
+          "ref": "The Worst Journey in the World, 24 October 1910",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 170.619,
+          "lat": -45.818,
+          "basis": "gazetteer",
+          "place": "Port Chalmers",
+          "ref": "The Worst Journey in the World, November 1910",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "south",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "journal",
+      "waypoints": [
+        {
+          "lon": 170.619,
+          "lat": -45.818,
+          "basis": "gazetteer",
+          "place": "Port Chalmers",
+          "date": "1910-11-29",
+          "note": "The overloaded ship left New Zealand, having sailed from Britain in June.",
+          "ref": "Scott's journal, ch. I; date in Wikipedia",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 177.85,
+          "lat": -59.117,
+          "basis": "logged",
+          "date": "1910-12-06",
+          "ref": "Scott's journal, 6 December 1910"
+        },
+        {
+          "lon": -179.933,
+          "lat": -61.367,
+          "basis": "logged",
+          "date": "1910-12-07",
+          "ref": "Scott's journal, 7 December"
+        },
+        {
+          "lon": -179.467,
+          "lat": -68.683,
+          "basis": "logged",
+          "date": "1910-12-20",
+          "ref": "Scott's journal, 20 December"
+        },
+        {
+          "lon": 177.15,
+          "lat": -72.283,
+          "basis": "logged",
+          "date": "1910-12-30",
+          "ref": "Scott's journal, 30 December"
+        },
+        {
+          "lon": 166.4,
+          "lat": -77.633,
+          "basis": "gazetteer",
+          "place": "Cape Evans",
+          "date": "1911-01-04",
+          "note": "They landed on Ross Island and built their base hut.",
+          "ref": "Scott's journal, 4 January 1911",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "barrier",
+      "mode": "ice",
+      "certainty": "approximate",
+      "source": "journal",
+      "waypoints": [
+        {
+          "lon": 166.4,
+          "lat": -77.633,
+          "basis": "gazetteer",
+          "place": "Cape Evans",
+          "date": "1911-11-01",
+          "note": "The southern journey began.",
+          "ref": "Scott's journal, 1 November 1911",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 166.85,
+          "lat": -77.783,
+          "basis": "gazetteer",
+          "place": "Hut Point",
+          "ref": "Scott's journal, 1 November",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 169,
+          "lat": -79.483,
+          "basis": "derived",
+          "place": "One Ton Depot",
+          "note": "No longitude is printed; placed on 169° E, the rough line of the route according to a Polar Record study.",
+          "ref": "Scott's journal, 17 February 1911, depot laid at 79° 29′"
+        },
+        {
+          "lon": 169,
+          "lat": -80.533,
+          "basis": "derived",
+          "place": "Mount Hooper depot",
+          "date": "1911-11-21",
+          "note": "No longitude is printed; placed on 169° E, the rough line of the route according to a Polar Record study.",
+          "ref": "Scott's journal, 21 November 1911, Motor Party at 80° 32′"
+        },
+        {
+          "lon": 169,
+          "lat": -81.583,
+          "basis": "derived",
+          "place": "Middle Barrier Depot",
+          "note": "No longitude is printed; placed on 169° E, the rough line of the route according to a Polar Record study.",
+          "ref": "The Worst Journey in the World, list of depots, 81° 35′"
+        },
+        {
+          "lon": 169,
+          "lat": -82.783,
+          "basis": "derived",
+          "place": "Southern Barrier Depot",
+          "date": "1911-12-01",
+          "note": "No longitude is printed; placed on 169° E, the rough line of the route according to a Polar Record study.",
+          "ref": "Scott's journal, 1 December 1911, Camp 27, 82° 47′"
+        },
+        {
+          "lon": 169,
+          "lat": -83,
+          "basis": "derived",
+          "place": "Camp 28",
+          "date": "1911-12-02",
+          "note": "No longitude is printed; placed on 169° E, the rough line of the route according to a Polar Record study.",
+          "ref": "Scott's journal, 2 December 1911, 83°"
+        },
+        {
+          "lon": 171,
+          "lat": -83.75,
+          "basis": "gazetteer",
+          "place": "Beardmore Glacier",
+          "ref": "Scott's journal, December 1911",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "plateau",
+      "mode": "ice",
+      "certainty": "documented",
+      "source": "journal",
+      "waypoints": [
+        {
+          "lon": 171,
+          "lat": -83.75,
+          "basis": "gazetteer",
+          "place": "Beardmore Glacier",
+          "ref": "Scott's journal, December 1911",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 163.067,
+          "lat": -85.117,
+          "basis": "logged",
+          "place": "Top of the Beardmore",
+          "date": "1911-12-21",
+          "ref": "Scott's journal, 21 December 1911"
+        },
+        {
+          "lon": 161.917,
+          "lat": -85.225,
+          "basis": "logged",
+          "date": "1911-12-22",
+          "ref": "Scott's journal, 22 December"
+        },
+        {
+          "lon": 157.35,
+          "lat": -88.311,
+          "basis": "logged",
+          "date": "1912-01-07",
+          "ref": "Scott's journal, 7 January 1912"
+        },
+        {
+          "lon": 160.35,
+          "lat": -88.957,
+          "basis": "logged",
+          "date": "1912-01-12",
+          "ref": "Scott's journal, 12 January"
+        },
+        {
+          "lon": 160.946,
+          "lat": -89.449,
+          "basis": "logged",
+          "date": "1912-01-15",
+          "note": "They left their last depot before the pole.",
+          "ref": "Scott's journal, 15 January, Camp 67",
+          "stop": true
+        },
+        {
+          "lon": 160.946,
+          "lat": -90,
+          "basis": "derived",
+          "place": "South Pole",
+          "date": "1912-01-17",
+          "note": "They found that Amundsen's party had reached the pole before them.",
+          "ref": "Scott's journal, 17 January 1912",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "return",
+      "mode": "ice",
+      "certainty": "approximate",
+      "source": "journal",
+      "waypoints": [
+        {
+          "lon": 160.946,
+          "lat": -90,
+          "basis": "derived",
+          "place": "South Pole",
+          "date": "1912-01-18",
+          "note": "The pole itself, which has no meaningful longitude.",
+          "ref": "Scott's journal, 18 January 1912"
+        },
+        {
+          "lon": 163.067,
+          "lat": -85.117,
+          "basis": "logged",
+          "place": "Upper Glacier Depot",
+          "date": "1912-02-07",
+          "ref": "Scott's journal, 7 February, Upper Glacier Depot; position as logged on 21 December"
+        },
+        {
+          "lon": 171,
+          "lat": -83.75,
+          "basis": "gazetteer",
+          "place": "Foot of the Beardmore",
+          "date": "1912-02-17",
+          "note": "Edgar Evans collapsed and died near here.",
+          "ref": "Scott's journal, 17 February 1912",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 169,
+          "lat": -82.783,
+          "basis": "derived",
+          "place": "Southern Barrier Depot",
+          "date": "1912-02-24",
+          "note": "No longitude is printed; placed on 169° E, the rough line of the route according to a Polar Record study.",
+          "ref": "Scott's journal, 24 February 1912"
+        },
+        {
+          "lon": 169,
+          "lat": -81.583,
+          "basis": "derived",
+          "place": "Middle Barrier Depot",
+          "date": "1912-03-01",
+          "note": "No longitude is printed; placed on 169° E, the rough line of the route according to a Polar Record study.",
+          "ref": "Scott's journal, 2 March 1912, depot reached the day before"
+        },
+        {
+          "lon": 169,
+          "lat": -80.533,
+          "basis": "derived",
+          "place": "Mount Hooper depot",
+          "date": "1912-03-09",
+          "note": "No longitude is printed; placed on 169° E, the rough line of the route according to a Polar Record study.",
+          "ref": "Scott's journal, 10 March 1912, depot reached the day before"
+        },
+        {
+          "lon": 169,
+          "lat": -79.833,
+          "basis": "derived",
+          "place": "Where Oates left the tent",
+          "date": "1912-03-17",
+          "note": "Lawrence Oates, badly frostbitten, walked out into a blizzard; the spot is approximate. No longitude is printed; placed on 169° E, the rough line of the route according to a Polar Record study.",
+          "ref": "Scott's journal, 16 or 17 and 18 March 1912, 21 miles from One Ton on the 18th",
+          "stop": true
+        },
+        {
+          "lon": 169,
+          "lat": -79.667,
+          "basis": "derived",
+          "place": "Last camp",
+          "date": "1912-03-21",
+          "note": "Scott, Wilson and Bowers died in their tent here, unable to go on through the blizzard. No longitude is printed; placed on 169° E, the rough line of the route according to a Polar Record study.",
+          "ref": "Scott's journal, 29 March 1912, 11 miles from One Ton",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "ship-home",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "cherry",
+      "waypoints": [
+        {
+          "lon": 166.4,
+          "lat": -77.633,
+          "basis": "gazetteer",
+          "place": "Cape Evans",
+          "date": "1913-01-18",
+          "ref": "The Worst Journey in the World, Terra Nova arrived 18 January 1913",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 171.125,
+          "lat": -71.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": 170.97,
+          "lat": -45.1,
+          "basis": "gazetteer",
+          "place": "Oamaru",
+          "date": "1913-02-10",
+          "note": "The ship brought the news of the deaths; she reached Cardiff again in June.",
+          "ref": "The Worst Journey in the World, 10 February 1913",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    }
+  ]
+}

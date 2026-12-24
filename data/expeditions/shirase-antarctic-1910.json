@@ -1,6 +1,6 @@
 {
   "id": "shirase-antarctic-1910",
-  "name": "Shirase’s Japanese Antarctic expedition",
+  "name": "Shirase's Japanese Antarctic expedition",
   "leader": "Shirase Nobu",
   "people": [
     {
@@ -194,7 +194,7 @@
           "basis": "gazetteer",
           "place": "Bay of Whales",
           "date": "1912-01-19",
-          "note": "They met Amundsen’s ship Fram and landed a shore party.",
+          "note": "They met Amundsen's ship Fram and landed a shore party.",
           "ref": "Article, Dash patrol",
           "coordSource": "wikidata",
           "stop": true

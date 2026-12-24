@@ -19,6 +19,6 @@ describe('seaRouter', () => {
     }
   });
   it('gives up when there is no way through', () => {
-    expect(seaRouter(([lon]) => Math.abs(lon) < 5 || Math.abs(lon) > 170)([-10, 0], [10, 0])).toBeUndefined();
+    expect(seaRouter(([lon, lat]) => Math.abs(lon) < 5 || Math.abs(lon) > 20 || Math.abs(lat) > 20)([-10, 0], [10, 0])).toBeUndefined();
   });
 });

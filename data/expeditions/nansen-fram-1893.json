@@ -9,7 +9,7 @@
   },
   {
    "name": "Hjalmar Johansen",
-   "role": "stoker and dog driver; Nansen’s sledge companion"
+   "role": "stoker and dog driver; Nansen's sledge companion"
   },
   {
    "name": "Sigurd Scott-Hansen",
@@ -446,7 +446,7 @@
      "place": "Fram's position when the sledge party left",
      "note": "Nansen and Hjalmar Johansen left the ship with dogs, sledges and kayaks to try for the Pole.",
      "stop": true,
-     "ref": "Vol. II, message of 19 May 1896 and Sverdrup’s account"
+     "ref": "Vol. II, message of 19 May 1896 and Sverdrup's account"
     }
    ]
   },
@@ -464,7 +464,7 @@
      "place": "Fram's position when the sledge party left",
      "note": "Nansen and Hjalmar Johansen left the ship with dogs, sledges and kayaks to try for the Pole.",
      "stop": true,
-     "ref": "Vol. II, message of 19 May 1896 and Sverdrup’s account"
+     "ref": "Vol. II, message of 19 May 1896 and Sverdrup's account"
     },
     {
      "lon": 80.967,
@@ -719,7 +719,7 @@
      "place": "Fram's position when the sledge party left",
      "note": "Nansen and Hjalmar Johansen left the ship with dogs, sledges and kayaks to try for the Pole.",
      "stop": true,
-     "ref": "Vol. II, message of 19 May 1896 and Sverdrup’s account"
+     "ref": "Vol. II, message of 19 May 1896 and Sverdrup's account"
     },
     {
      "lon": 101.5,
@@ -915,7 +915,7 @@
      "basis": "gazetteer",
      "date": "1896-08-13",
      "place": "Vardø",
-     "note": "Nansen and Johansen landed from Jackson’s supply ship Windward.",
+     "note": "Nansen and Johansen landed from Jackson's supply ship Windward.",
      "stop": true,
      "ref": "Vol. II, Sverdrup's account (Nansen arrived 13 August)",
      "coordSource": "wikidata"
