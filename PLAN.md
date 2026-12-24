@@ -69,3 +69,9 @@ Single tracker for the project. Keep under a page; update at each handover.
 - Gaps are left open where a source names no stations (Dunhuang to Chang'an, Ibn Battuta's Sumatra to China).
 - Ross and Amundsen were checked against OCR text, not page scans.
 - MapLibre zoom rises with latitude, so the same zoom shows a far bigger globe at the poles: fit views by size.
+
+## Route detail (branch `detail`)
+Joe: "make sure that our routes are as accurate and detailed as possible". Done: routes.json holds only real points and the
+browser curves them; nine voyages follow transcribed daily logs (Open Government Licence); river legs follow Natural Earth.
+In progress: three Sonnet agents add positions from printed journals (`.cache/kit/BRIEF2.md`, `enrich.py`; batches g, h, i).
+Then: review each batch, credits in README/About/data README, size, screenshots, all e2e, merge, verify live.
