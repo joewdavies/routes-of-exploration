@@ -143,6 +143,7 @@ test.describe('phone details', () => {
     await page.getByRole('button', { name: /^Port Louis/ }).click();
     await expect.poll(async () => Math.round((await centre(page))[1])).toBe(-52);
     await handle(page).click();
+    await handle(page).click();
     await page.waitForTimeout(600);
     expect(Math.round((await centre(page))[1])).toBe(-52);
   });
@@ -156,17 +157,20 @@ test.describe('phone details', () => {
     })).toBeLessThan(2);
   });
 
-  test('the handle can be dragged, then tapped', async ({ page }) => {
+  test('the handle can be dragged with a mouse, and pressed to step through the sizes', async ({ page }) => {
     await visit(page);
     const panel = page.locator('#panel');
-    // A touch drag: no click follows it.
-    await handle(page).evaluate((e) => {
-      e.setPointerCapture = () => {};
-      e.dispatchEvent(new PointerEvent('pointerdown', { clientY: 600 }));
-      e.dispatchEvent(new PointerEvent('pointerup', { clientY: 300 }));
-    });
-    await expect(panel).toHaveClass(/open/);
+    const box = (await handle(page).boundingBox())!;
+    await page.mouse.move(180, box.y + 8);
+    await page.mouse.down();
+    await page.mouse.move(180, 360, { steps: 5 });
+    await page.waitForTimeout(150);
+    await page.mouse.move(180, 359);
+    await page.mouse.up();
+    await expect(panel).toHaveClass('panel open');
     await page.waitForTimeout(400);
+    await handle(page).click();
+    await expect(panel).toHaveClass(/full/);
     await handle(page).click();
     await expect(panel).not.toHaveClass(/open/);
   });
@@ -245,16 +249,15 @@ test.describe('touch', () => {
     await expect(page.locator('.tip')).toBeHidden();
   });
 
-  test('the choice of routes makes way for whatever is used next', async ({ page }) => {
-    await visit(page);
-    for (const next of [page.getByRole('searchbox'), page.getByRole('button', { name: 'Key' })]) {
+  for (const next of ['#search', '.key summary']) {
+    test(`the choice of routes makes way for ${next}`, async ({ page }) => {
+      await visit(page);
       await tapThames(page);
       await expect(choice(page)).toBeVisible();
-      await next.tap();
+      await page.locator(next).tap();
       await expect(choice(page)).toHaveCount(0);
-      await page.keyboard.press('Escape');
-    }
-  });
+    });
+  }
 
   test('the choice of routes closes when the map is moved', async ({ page }) => {
     await visit(page);
@@ -265,5 +268,50 @@ test.describe('touch', () => {
     await page.mouse.move(120, 200, { steps: 4 });
     await expect(choice(page)).toHaveCount(0);
     await page.mouse.up();
+  });
+
+  test('the text pulls the panel up, then scrolls, then pulls it down', async ({ page, browserName }) => {
+    test.skip(browserName !== 'chromium', 'only Chrome can be sent real touches');
+    await visit(page, '?expedition=ross-antarctic-1839');
+    await expect(page.getByRole('heading', { name: 'Stops' })).toBeAttached();
+    const client = await page.context().newCDPSession(page);
+    const swipe = async (from: number, to: number) => {
+      const send = (type: 'touchStart' | 'touchMove' | 'touchEnd', y?: number) => client.send('Input.dispatchTouchEvent', { type, touchPoints: y === undefined ? [] : [{ x: 180, y }] });
+      await send('touchStart', from);
+      for (let i = 1; i <= 8; i++) await send('touchMove', from + ((to - from) * i) / 8);
+      await send('touchEnd');
+      await page.waitForTimeout(500);
+    };
+    const sheet = () => page.evaluate(() => {
+      const panel = document.querySelector<HTMLElement>('#panel')!;
+      return { size: panel.className, height: panel.offsetHeight, scrolled: document.querySelector('.details .scroll')!.scrollTop > 0 };
+    });
+    expect(await sheet()).toMatchObject({ size: 'panel open', scrolled: false });
+    await swipe(600, 250);
+    expect(await sheet()).toEqual({ size: 'panel open full', height: PHONE.height - 46, scrolled: false });
+    await swipe(600, 450);
+    expect(await sheet()).toMatchObject({ size: 'panel open full', scrolled: true });
+    await page.evaluate(() => (document.querySelector('.details .scroll')!.scrollTop = 0));
+    await swipe(200, 480);
+    expect((await sheet()).size).toBe('panel open');
+    await swipe(420, 720);
+    expect((await sheet()).size).toBe('panel');
+  });
+
+  test('choosing a stop from the tall panel brings the map back', async ({ page }) => {
+    await visit(page, '?expedition=ross-antarctic-1839');
+    await page.locator('.handle').tap();
+    await expect(page.locator('#panel')).toHaveClass(/full/);
+    await page.getByRole('button', { name: /^Hobart/ }).first().tap();
+    await expect(page.locator('#panel')).toHaveClass('panel open');
+  });
+
+  test('a closed panel is only as tall as what it shows', async ({ page }) => {
+    await visit(page);
+    const height = () => page.evaluate(() => document.querySelector<HTMLElement>('#panel')!.offsetHeight);
+    expect(await height()).toBeLessThan(80);
+    await visit(page, '?region=arctic');
+    const button = (await page.locator('.summary').boundingBox())!;
+    expect(button.y + button.height).toBeLessThanOrEqual(PHONE.height + 1);
   });
 });

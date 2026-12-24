@@ -5,12 +5,20 @@ import { h } from './dom.ts';
 /** Matches the breakpoint in style.css. */
 const WIDE = matchMedia('(min-width: 800px)');
 
-/** Side panel on wide screens, bottom sheet on narrow ones. The sheet never covers more than about half the map. */
+/** Closed, sharing the screen with the map, or tall for reading. */
+const SIZES = ['peek', 'half', 'full'] as const;
+type Size = (typeof SIZES)[number];
+
+/** Faster than this, in pixels per millisecond, a drag is a flick to the next size. */
+const FLICK = 0.4;
+
+/** Side panel on wide screens, bottom sheet on narrow ones. */
 export class Panel {
   onResize: () => void = () => {};
   private readonly handle: HTMLButtonElement;
   private readonly tools: HTMLElement;
-  /** A mouse drag ends in a click, a touch drag does not; either way it is not a tap. */
+  private size: Size = 'peek';
+  /** A mouse drag ends in a click on the handle, which is then not a tap. */
   private dragged = false;
 
   constructor(
@@ -19,57 +27,145 @@ export class Panel {
     private readonly details: Details,
   ) {
     this.tools = document.getElementById('tools')!;
-    this.handle = h('button', { type: 'button', class: 'handle', onclick: () => this.dragged || this.setOpen(!this.isOpen) });
+    this.handle = h('button', { type: 'button', class: 'handle', onclick: () => this.dragged || this.setSize(SIZES[(SIZES.indexOf(this.size) + 1) % SIZES.length]) });
     element.append(this.handle, browse.element, details.element);
-    this.dragToOpen();
-    this.setOpen(false);
+    this.setSize('peek');
     this.show('browse');
+    this.listenForDrags();
     browse.onFiltersShown = () => this.setOpen(true);
-    browse.element.querySelector('input')!.addEventListener('focus', () => this.setOpen(true));
+    // The keyboard covers the lower half, where the results would be.
+    browse.element.querySelector('input')!.addEventListener('focus', () => this.setSize('full'));
     browse.isCollapsed = () => !WIDE.matches && !this.isOpen;
+    const observer = new ResizeObserver(() => this.measure());
+    for (const head of element.querySelectorAll('.search, .summary, .head')) observer.observe(head);
   }
 
   get isOpen(): boolean {
-    return this.element.classList.contains('open');
+    return this.size !== 'peek';
   }
 
   setOpen(open: boolean): void {
-    const changed = open !== this.isOpen;
-    this.element.classList.toggle('open', open);
-    this.handle.setAttribute('aria-expanded', String(open));
-    this.handle.setAttribute('aria-label', open ? 'Make the panel smaller' : 'Make the panel larger');
+    if (open !== this.isOpen) this.setSize(open ? 'half' : 'peek');
+  }
+
+  /** Brings the map back when the sheet has been pulled over it. */
+  revealMap(): void {
+    if (this.size === 'full') this.setSize('half');
+  }
+
+  setSize(size: Size): void {
+    const changed = this.isOpen !== (size !== 'peek');
+    this.size = size;
+    this.element.classList.toggle('open', this.isOpen);
+    this.element.classList.toggle('full', size === 'full');
+    this.handle.setAttribute('aria-expanded', String(this.isOpen));
+    this.handle.setAttribute('aria-label', size === 'full' ? 'Close the panel' : 'Make the panel larger');
+    // The map stays framed for the half sheet while a taller one covers it.
     if (changed) this.onResize();
   }
 
   show(view: 'browse' | 'details'): void {
     this.browse.element.hidden = view !== 'browse';
     this.details.element.hidden = view !== 'details';
+    this.measure();
   }
 
   /** Screen space the interface covers, for the map to keep clear. */
   get padding() {
     if (WIDE.matches) return { top: 0, right: 0, bottom: 0, left: this.element.offsetWidth };
-    // Read from the style, because the sheet may still be sliding.
-    const height = getComputedStyle(this.element).getPropertyValue(this.isOpen ? '--open' : '--peek');
-    const bottom = height.trim().endsWith('px') ? parseFloat(height) : (parseFloat(height) / 100) * window.innerHeight;
-    return { top: this.tools.getBoundingClientRect().bottom, right: 0, bottom, left: 0 };
+    return { top: this.tools.getBoundingClientRect().bottom, right: 0, bottom: this.heights[this.isOpen ? 'half' : 'peek'], left: 0 };
   }
 
-  private dragToOpen(): void {
-    let start: number | undefined;
+  /** Read from the style, because the sheet may still be moving. */
+  private get heights(): Record<Size, number> {
+    const style = getComputedStyle(this.element);
+    const pixels = (name: string) => {
+      const value = style.getPropertyValue(name).trim();
+      return value.endsWith('px') ? parseFloat(value) : (parseFloat(value) / 100) * window.innerHeight;
+    };
+    return { peek: pixels('--peek'), half: pixels('--half'), full: window.innerHeight - pixels('--strip') };
+  }
+
+  /** A closed sheet is exactly as tall as what it has to show. */
+  private measure(): void {
+    const view = this.browse.element.hidden ? this.details : this.browse;
+    const peek = `${this.handle.offsetHeight + view.peekHeight}px`;
+    if (this.element.style.getPropertyValue('--peek') === peek) return;
+    this.element.style.setProperty('--peek', peek);
+    if (!this.isOpen) this.onResize();
+  }
+
+  /**
+   * A finger can pull the sheet from anywhere on it. Text scrolls once the sheet is as tall as it goes,
+   * and pulling down at the top of the text shrinks the sheet again.
+   */
+  private listenForDrags(): void {
+    let start: { x: number; y: number; scroller: Element | null } | undefined;
+    let drag: ((y: number, time: number) => void) | undefined;
+    this.element.addEventListener('touchstart', (e) => {
+      const [{ clientX: x, clientY: y, target }] = e.touches;
+      start = e.touches.length === 1 && !WIDE.matches ? { x, y, scroller: (target as Element).closest('.scroll') } : undefined;
+    }, { passive: true });
+    this.element.addEventListener('touchmove', (e) => {
+      const { clientX, clientY } = e.touches[0];
+      if (start) {
+        const [across, down] = [clientX - start.x, clientY - start.y];
+        const scrolls = start.scroller && (down < 0 ? this.size === 'full' : start.scroller.scrollTop > 0);
+        if (Math.abs(down) > Math.abs(across) && !scrolls) drag = this.startDrag(start.y);
+        start = undefined;
+      }
+      if (!drag) return;
+      e.preventDefault();
+      drag(clientY, e.timeStamp);
+    }, { passive: false });
+    const end = () => {
+      start = drag = undefined;
+      this.endDrag();
+    };
+    this.element.addEventListener('touchend', end);
+    this.element.addEventListener('touchcancel', end);
+
     this.handle.addEventListener('pointerdown', (e) => {
-      start = e.clientY;
-      this.dragged = false;
+      if (e.pointerType === 'touch') return;
       this.handle.setPointerCapture(e.pointerId);
+      const move = this.startDrag(e.clientY);
+      const from = e.clientY;
+      const onMove = (m: PointerEvent) => {
+        if (Math.abs(m.clientY - from) > 4) this.dragged = true;
+        if (this.dragged) move(m.clientY, m.timeStamp);
+      };
+      this.handle.addEventListener('pointermove', onMove);
+      this.handle.addEventListener('lostpointercapture', () => {
+        this.handle.removeEventListener('pointermove', onMove);
+        this.endDrag();
+        setTimeout(() => (this.dragged = false));
+      }, { once: true });
     });
-    this.handle.addEventListener('pointerup', (e) => {
-      const moved = start === undefined ? 0 : e.clientY - start;
-      start = undefined;
-      // A tap is left to the click event.
-      if (Math.abs(moved) < 12) return;
-      this.dragged = true;
-      setTimeout(() => (this.dragged = false));
-      this.setOpen(moved < 0);
-    });
+  }
+
+  private endDrag: () => void = () => {};
+
+  private startDrag(startY: number): (y: number, time: number) => void {
+    const heights = this.heights;
+    const startHeight = this.element.offsetHeight;
+    let last = { y: startY, time: 0 };
+    let height = startHeight;
+    let speed = 0;
+    this.endDrag = () => {
+      this.endDrag = () => {};
+      this.element.classList.remove('dragging');
+      this.element.style.height = '';
+      if (height === startHeight) return;
+      const nearest = SIZES.reduce((a, b) => (Math.abs(heights[b] - height) < Math.abs(heights[a] - height) ? b : a));
+      const flicked = speed > 0 ? SIZES.find((s) => heights[s] > height) : SIZES.findLast((s) => heights[s] < height);
+      this.setSize((Math.abs(speed) > FLICK && flicked) || nearest);
+    };
+    return (y, time) => {
+      height = Math.max(heights.peek, Math.min(heights.full, startHeight + startY - y));
+      if (time > last.time) speed = last.time === 0 ? 0 : (last.y - y) / (time - last.time);
+      last = { y, time };
+      this.element.classList.add('dragging');
+      this.element.style.height = `${height}px`;
+    };
   }
 }

@@ -20,6 +20,7 @@ export class Browse {
   private readonly chips: { facet: Facet; value: string; button: HTMLButtonElement }[] = [];
   private readonly count = h('p', { class: 'count', role: 'status', tabindex: '-1' });
   private readonly clear: HTMLButtonElement;
+  private readonly summary = h('div', { class: 'summary' });
   private readonly list = h('ul', { class: 'list' });
   private state!: State;
   private restoringFocus = false;
@@ -44,9 +45,10 @@ export class Browse {
       h('form', { class: 'search', role: 'search', onsubmit: (e) => { e.preventDefault(); this.input.blur(); } },
         h('label', { for: 'search', class: 'visually-hidden' }, 'Search by explorer, expedition, ship or place'),
         this.input, this.filtersButton),
-      h('div', { class: 'summary' }, this.count, this.clear),
+      this.summary,
       h('div', { class: 'scroll' }, this.filters, this.list),
     );
+    this.summary.append(this.count, this.clear);
     this.showFilters(false);
   }
 
@@ -62,6 +64,7 @@ export class Browse {
     this.filtersButton.textContent = active > 0 ? `Filters (${active})` : 'Filters';
     this.count.textContent = isFiltered(state) ? `${results.length} of ${this.index.length} expeditions` : `${this.index.length} expeditions, oldest first`;
     this.clear.hidden = !isFiltered(state);
+    this.summary.classList.toggle('idle', !isFiltered(state));
     this.list.replaceChildren(...(results.length > 0 ? results.map((r) => this.item(r)) : [this.nothing()]));
   }
 
@@ -71,6 +74,11 @@ export class Browse {
     this.restoringFocus = true;
     (target && !this.isCollapsed() ? target : this.count).focus();
     this.restoringFocus = false;
+  }
+
+  /** What a closed sheet shows: the search, and what it found. */
+  get peekHeight(): number {
+    return this.input.form!.offsetHeight + (this.clear.hidden ? 0 : this.summary.offsetHeight);
   }
 
   private showFilters(show: boolean): void {

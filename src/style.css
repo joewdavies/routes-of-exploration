@@ -57,38 +57,42 @@ canvas:focus-visible { outline-offset: -4px; }
 .swatch.approximate { height: 3px; border: 0; background: repeating-linear-gradient(90deg, currentColor 0 7px, transparent 7px 11px); }
 .swatch.conjectural { height: 3px; border: 0; background: radial-gradient(circle, currentColor 1.5px, transparent 1.7px) 0 0 / 6px 3px; }
 
-/* Bottom sheet; a side panel from 800px. Panel.padding reads --open and --peek. */
+/* Bottom sheet; a side panel from 800px. Panel.heights reads these sizes, and sets --peek to fit the contents. */
 .panel {
-  --open: 52vh;
-  --peek: 140px;
+  --peek: 74px;
+  --half: 52dvh;
+  --strip: 46px;
   position: fixed;
   z-index: 2;
   inset: auto 0 0;
-  height: var(--open);
+  height: calc(var(--peek) + env(safe-area-inset-bottom));
   display: flex;
   flex-direction: column;
+  overflow: hidden;
   border-radius: 14px 14px 0 0;
   background: var(--deep);
-  transform: translateY(calc(var(--open) - var(--peek)));
-  transition: transform 0.28s cubic-bezier(0.2, 0.8, 0.2, 1);
+  transition: height 0.28s cubic-bezier(0.2, 0.8, 0.2, 1);
 }
-/* Room for a title and byline of two lines each, and the player. */
-.panel:has(.details:not([hidden])) { --peek: 204px; }
-.panel.open { transform: none; }
+.panel.open { height: var(--half); }
+/* Tall enough to read in, with the tools and a strip of map left to come back to. */
+.panel.full { height: calc(100dvh - var(--strip) - env(safe-area-inset-top)); }
+.panel.dragging { transition: none; }
+.wordmark:has(~ .panel.full) .byline { visibility: hidden; }
 /* Off screen, so also out of reach of the keyboard. */
-.panel:not(.open) .scroll { visibility: hidden; }
-.handle { flex: none; height: 28px; margin-bottom: -4px; touch-action: none; position: relative; }
-.handle::before { content: ''; position: absolute; inset: -10px 0 0; }
-.handle::after { content: ''; position: absolute; top: 10px; left: calc(50% - 20px); width: 40px; height: 4px; border-radius: 2px; background: var(--quiet); }
+.panel:not(.open, .dragging) .scroll { visibility: hidden; }
+.panel:not(.open, .dragging) .summary.idle { opacity: 0; }
+.handle { flex: none; height: 20px; touch-action: none; position: relative; }
+.handle::before { content: ''; position: absolute; inset: 0 0 -4px; }
+.handle::after { content: ''; position: absolute; top: 8px; left: calc(50% - 20px); width: 40px; height: 4px; border-radius: 2px; background: var(--quiet); }
 .browse, .details { flex: 1; min-height: 0; display: flex; flex-direction: column; }
 .scroll { flex: 1; min-height: 0; overflow-y: auto; overscroll-behavior: contain; padding: 0 var(--edge) calc(24px + env(safe-area-inset-bottom)); scrollbar-width: thin; scrollbar-color: var(--line) transparent; }
 
-.search { display: flex; gap: 8px; padding: 0 var(--edge); }
-.search input { flex: 1; min-width: 0; height: 48px; padding: 0 14px; border: 1px solid var(--line); border-radius: 6px; background: var(--sea); appearance: none; }
+.search { flex: none; display: flex; gap: 8px; padding: 0 var(--edge) 10px; }
+.search input { flex: 1; min-width: 0; height: 44px; padding: 0 14px; border: 1px solid var(--line); border-radius: 6px; background: var(--sea); appearance: none; }
 .search input::placeholder { color: var(--quiet); opacity: 1; }
-.filters-button { flex: none; height: 48px; padding: 0 14px; border-radius: 6px; background: var(--raised); font-weight: 600; }
+.filters-button { flex: none; height: 44px; padding: 0 14px; border-radius: 6px; background: var(--raised); font-weight: 600; }
 .filters-button[aria-expanded='true'] { background: var(--text); color: var(--deep); }
-.summary { display: flex; align-items: center; justify-content: space-between; min-height: 44px; padding: 0 var(--edge); color: var(--quiet); font-size: 15px; }
+.summary { flex: none; display: flex; align-items: center; justify-content: space-between; height: 44px; margin-top: -8px; padding: 0 var(--edge); color: var(--quiet); font-size: 15px; }
 .link { min-height: 44px; color: var(--text); font-weight: 600; text-decoration: underline; text-underline-offset: 4px; }
 
 .filters { padding-bottom: 12px; }
@@ -113,17 +117,22 @@ canvas:focus-visible { outline-offset: -4px; }
 .stops button:disabled { cursor: default; }
 .button:disabled { opacity: 0.5; cursor: default; }
 
-.title-row { display: flex; align-items: flex-start; padding: 0 var(--edge) 0 4px; }
-.back { flex: none; display: grid; place-items: center; width: 44px; height: 44px; }
+.head { flex: none; display: grid; grid-template-columns: 44px 1fr auto; padding: 0 var(--edge) 10px 4px; }
+.back { display: grid; place-items: center; width: 44px; height: 44px; }
 .back svg { width: 24px; fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
-.details h2 { margin-top: 5px; font-size: 21px; line-height: 1.2; letter-spacing: -0.01em; }
+.title { min-width: 0; }
+.details h2 { font-size: 20px; line-height: 1.2; letter-spacing: -0.01em; }
 .years { white-space: nowrap; }
-.details .meta .swatch { margin-top: 10px; }
-.details .meta { display: flex; align-items: flex-start; gap: 10px; color: var(--quiet); font-size: 15px; }
-.player { display: flex; align-items: center; gap: 14px; padding: 8px var(--edge) 12px 48px; }
-.player .button { flex: none; }
-.caption { font-size: 15px; line-height: 1.25; }
-.details .scroll { padding-left: 48px; }
+.details .meta .swatch { margin-top: 9px; }
+.details .meta { display: flex; align-items: flex-start; gap: 10px; color: var(--quiet); font-size: 15px; line-height: 1.35; }
+/* While playing, the place reached stands in for the leader, with room for two lines so nothing jumps. */
+.playing .meta { display: none; }
+.caption { min-height: 2.5em; font-size: 15px; line-height: 1.25; }
+.head:not(.playing) .caption { display: none; }
+.play { display: grid; place-items: center; width: 44px; height: 44px; margin-left: 10px; padding: 0; border-radius: 50%; }
+.play .icon { width: 14px; height: 16px; margin-left: 3px; background: currentColor; clip-path: polygon(0 0, 100% 50%, 0 100%); }
+.playing .play .icon { width: 14px; height: 14px; margin: 0; clip-path: none; }
+.play .label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
 .story { max-width: 62ch; margin-bottom: 12px; }
 .quiet { margin-bottom: 12px; color: var(--quiet); font-size: 15px; }
 .details h3 { margin: 22px 0 6px; font-size: 17px; }
@@ -159,17 +168,22 @@ canvas:focus-visible { outline-offset: -4px; }
   .wordmark .byline { top: calc(100% + 11px); font-size: 23px; }
   .wordmark::before { content: none; }
   .tools { top: 12px; right: 12px; border-radius: 6px; background: var(--deep); }
-  .panel { --edge: 24px; inset: 0 auto 0 0; width: 372px; height: auto; padding-top: 112px; border-radius: 0; transform: none; transition: none; }
+  .panel, .panel.open { --edge: 24px; inset: 0 auto 0 0; width: 372px; height: auto; padding-top: 112px; border-radius: 0; transition: none; }
   .panel:not(.open) .scroll { visibility: visible; }
+  .panel:not(.open) .summary.idle { opacity: 1; }
+  .wordmark:has(~ .panel.full) .byline { visibility: visible; }
   .handle { display: none; }
-  .title-row { padding-left: 8px; }
-  .player, .details .scroll { padding-left: 52px; }
+  .head { grid-template-columns: 44px 1fr; padding-left: 8px; }
+  .details h2 { margin-top: 5px; font-size: 21px; }
+  .play { grid-column: 2; grid-auto-flow: column; gap: 10px; justify-self: start; width: auto; margin: 10px 0 0; padding: 0 18px; border-radius: 6px; }
+  .play .icon, .playing .play .icon { margin: 0; }
+  .play .label { position: static; width: auto; height: auto; clip-path: none; }
+  .details .scroll { padding-left: 52px; }
 }
 
 /* Landscape phones: a half-height sheet would leave no map. */
 @media (max-width: 799px) and (max-height: 480px) {
-  .panel { --open: 62vh; --peek: 116px; }
-  .panel:has(.details:not([hidden])) { --peek: 148px; }
+  .panel { --half: 62dvh; }
 }
 
 @media (prefers-reduced-motion: reduce) {
