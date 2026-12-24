@@ -1,11 +1,13 @@
 import type { Position } from 'geojson';
 import { MERCATOR_LIMIT, type ExpeditionSummary, type Routes } from '../src/data/types.ts';
-import { greatCircle, middle, splitAtLatitude, unwrap } from '../src/geo/sphere.ts';
+import { distanceKm, greatCircle, middle, splitAtLatitude, unwrap } from '../src/geo/sphere.ts';
 import type { Expedition, Leg } from './schema.ts';
 
 const STEP_DEG = 1;
 /** Nearly at the pole one step can sweep many meridians, which a straight Mercator chord cannot follow. */
 const POLAR_STEP_DEG = 0.1;
+/** About 50 degrees: further out, the globe's curve squeezes places together. */
+const VISIBLE_KM = 5600;
 const round = (n: number) => Math.round(n * 1000) / 1000;
 
 function legPath(leg: Leg): Position[] {
@@ -53,7 +55,13 @@ export function compile(expeditions: Expedition[]): { routes: Routes; index: Exp
     regions: e.regions,
     modes: [...new Set(e.legs.map((l) => l.mode))],
     places: [...new Set(e.legs.flatMap((l) => l.waypoints.flatMap((w) => (w.place ? [w.place] : []))))],
-    focus: middle(e.legs.flatMap((l) => l.waypoints.filter((w) => w.stop).map((w) => [w.lon, w.lat]))).map((n) => Math.round(n)),
+    focus: busiestSide(e.legs.flatMap((l) => l.waypoints.filter((w) => w.stop).map((w) => [w.lon, w.lat]))).map((n) => Math.round(n)),
   }));
   return { routes, index, stories: expeditions };
+}
+
+/** Middle of the largest group of stops that can be seen at once. On a voyage round the world, the middle of all stops may show none of them. */
+export function busiestSide(stops: Position[]): Position {
+  const groups = stops.map((centre) => stops.filter((s) => distanceKm(centre, s) < VISIBLE_KM));
+  return middle(groups.reduce((best, group) => (group.length > best.length ? group : best), []));
 }

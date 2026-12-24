@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { checkExpedition } from '../scripts/checks.ts';
-import { compile } from '../scripts/compile.ts';
+import { busiestSide, compile } from '../scripts/compile.ts';
 import type { Expedition, Waypoint } from '../scripts/schema.ts';
 
 const at = (lon: number, lat: number, extra: Partial<Waypoint> = {}): Waypoint => ({ lon, lat, basis: 'logged', ref: 'p. 1', ...extra });
@@ -58,6 +58,12 @@ describe('checkExpedition', () => {
     const points = [at(0, 0), at(5, 0)];
     expect(errors(make(points), () => true)).toMatch(/crosses/);
     expect(errors(make(points, { mode: 'land' }), () => true)).toBe('');
+  });
+});
+
+describe('busiestSide', () => {
+  it('faces the most stops, not the empty middle', () => {
+    expect(busiestSide([[0, 0], [170, 10], [180, 0], [170, -10]]).map(Math.round)).toEqual([173, 0]);
   });
 });
 

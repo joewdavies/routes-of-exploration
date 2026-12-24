@@ -34,6 +34,6 @@ export interface ExpeditionSummary {
   regions: string[];
   modes: Mode[];
   places: string[];
-  /** The middle of its stops: where to look when the route is too long to see at once. */
+  /** Where most of its stops are: the side to look at when the route is too long to see at once. */
   focus: Position;
 }

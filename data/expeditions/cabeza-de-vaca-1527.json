@@ -1,8 +1,12 @@
 {
   "id": "cabeza-de-vaca-1527",
   "name": "Cabeza de Vaca's journey from Florida to Mexico",
-  "leader": "Pánfilo de Narváez; later Álvar Núñez Cabeza de Vaca",
+  "leader": "Álvar Núñez Cabeza de Vaca",
   "people": [
+    {
+      "name": "Pánfilo de Narváez",
+      "role": "Leader of the original expedition, lost at sea in the barges"
+    },
     {
       "name": "Estevanico",
       "role": "African enslaved by Dorantes; often went ahead and spoke with local people"

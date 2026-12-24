@@ -33,6 +33,7 @@ export function checkExpedition(raw: unknown, isLand: (p: Position) => boolean):
   const sources = new Set(data.sources.map((s) => s.id));
 
   if (data.endYear < data.startYear) errors.push('endYear is before startYear');
+  if (!data.legs.some((l) => l.waypoints.some((w) => w.stop))) warnings.push('no stops, so the map does not know where to look');
   if (new Set(data.legs.map((l) => l.id)).size !== data.legs.length) errors.push('duplicate leg id');
 
   let lastEnd: Position | undefined;
