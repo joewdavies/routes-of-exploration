@@ -11,7 +11,8 @@ const MAX_UNRECORDED_SEA_JUMP_KM = { documented: MAX_JUMP_KM.sea, approximate: 5
 const LAND_TOLERANCE_KM = 80;
 /** A leg whose line is mostly our own shaping cannot claim to be documented. */
 const MAX_SHAPING_SHARE = 0.3;
-/** Shaping rounds a coast, so land or one neighbour is always near. Otherwise it is inventing a course across open sea. */
+/** Shaping rounds a coast, so land or one neighbour is always near. Otherwise it is inventing a course across open sea,
+ *  which only a conjectural leg may do. */
 const MAX_SHAPING_KM = 600;
 const COAST_DEGREES = [0.4, 0.8, 1.2, 1.6];
 
@@ -59,7 +60,7 @@ export function checkExpedition(raw: unknown, isLand: (p: Position) => boolean):
       if (w.basis === 'shaping' && (w.stop || w.place || w.date)) errors.push(`${at(i)}: shaping points carry no stop, place or date`);
       if ((w.basis === 'logged' || w.basis === 'chart') && !w.ref) errors.push(`${at(i)}: ${w.basis} points need a ref`);
 
-      if (w.basis === 'shaping') {
+      if (w.basis === 'shaping' && leg.certainty !== 'conjectural') {
         const near = Math.min(...[leg.waypoints[i - 1], leg.waypoints[i + 1]].filter(Boolean).map((n) => distanceKm(here, [n.lon, n.lat])));
         if (near > MAX_SHAPING_KM && !nearCoast(here, isLand)) errors.push(`${at(i)}: shaping point ${near.toFixed(0)} km from its nearest neighbour`);
       }
