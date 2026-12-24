@@ -75,9 +75,20 @@
           "coordSource": "wikidata"
         },
         {
-          "lon": 18.875,
-          "lat": 74.125,
-          "basis": "shaping"
+          "lon": 12.1,
+          "lat": 69.4,
+          "basis": "derived",
+          "date": "1596-05-30",
+          "note": "Latitude from De Veer's observations or reckoning; he gives no longitude. Longitude by proportion of latitude between Fair Isle and Bear Island.",
+          "ref": "Gerrit de Veer, third voyage, 30 May"
+        },
+        {
+          "lon": 14.3,
+          "lat": 71,
+          "basis": "derived",
+          "date": "1596-06-04",
+          "note": "Latitude from De Veer's observations or reckoning; he gives no longitude. Longitude by proportion of latitude between Fair Isle and Bear Island.",
+          "ref": "Gerrit de Veer, third voyage, 4 June"
         },
         {
           "lon": 19.047,
@@ -105,9 +116,28 @@
           "ref": "Gerrit de Veer, third voyage, 19 June and editor's note"
         },
         {
-          "lon": 12.375,
-          "lat": 77.875,
-          "basis": "shaping"
+          "lon": 9.8,
+          "lat": 79,
+          "basis": "derived",
+          "date": "1596-06-25",
+          "note": "Latitude from De Veer's observations or reckoning; he gives no longitude. Longitude placed off the west coast of Spitsbergen, which they were following.",
+          "ref": "Gerrit de Veer, third voyage, 25 June"
+        },
+        {
+          "lon": 13.8,
+          "lat": 76.833,
+          "basis": "derived",
+          "date": "1596-06-29",
+          "note": "Latitude from De Veer's observations or reckoning; he gives no longitude. Longitude placed off the west coast of Spitsbergen, which they were following.",
+          "ref": "Gerrit de Veer, third voyage, 29 June"
+        },
+        {
+          "lon": 16,
+          "lat": 75,
+          "basis": "derived",
+          "date": "1596-06-30",
+          "note": "Latitude from De Veer's observations or reckoning; he gives no longitude. They steered south and somewhat east; longitude placed on that course towards Bear Island.",
+          "ref": "Gerrit de Veer, third voyage, 30 June"
         },
         {
           "lon": 19.047,
@@ -121,18 +151,72 @@
           "stop": true
         },
         {
-          "lon": 54,
-          "lat": 74.667,
+          "lon": 28.7,
+          "lat": 73.333,
+          "basis": "derived",
+          "date": "1596-07-05",
+          "note": "Latitude from De Veer's observations or reckoning; he gives no longitude. Longitude by proportion in days between Bear Island (1 July) and the meridian of Kanin Nos (11 July).",
+          "ref": "Gerrit de Veer, third voyage, 5 July"
+        },
+        {
+          "lon": 33.6,
+          "lat": 72.2,
+          "basis": "derived",
+          "date": "1596-07-07",
+          "note": "Latitude from De Veer's observations or reckoning; he gives no longitude. Longitude by proportion in days between Bear Island (1 July) and the meridian of Kanin Nos (11 July).",
+          "ref": "Gerrit de Veer, third voyage, 7 July"
+        },
+        {
+          "lon": 43.27,
+          "lat": 72,
+          "basis": "derived",
+          "place": "North of Kanin Nos",
+          "date": "1596-07-11",
+          "note": "Latitude from De Veer's observations or reckoning; he gives no longitude. De Veer reckoned the ship due north of the eastern point of the White Sea (Kanin Nos), whose longitude (Wikidata) is used.",
+          "ref": "Gerrit de Veer, third voyage, 11 July"
+        },
+        {
+          "lon": 46.8,
+          "lat": 73,
+          "basis": "derived",
+          "date": "1596-07-13",
+          "note": "Latitude from De Veer's observations or reckoning; he gives no longitude. Longitude by proportion in days between the meridian of Kanin Nos (11 July) and the landfall on Novaya Zemlya (17 July).",
+          "ref": "Gerrit de Veer, third voyage, 13 July"
+        },
+        {
+          "lon": 48.6,
+          "lat": 74.167,
+          "basis": "derived",
+          "date": "1596-07-14",
+          "note": "Latitude from De Veer's observations or reckoning; he gives no longitude. Longitude by proportion in days between the meridian of Kanin Nos (11 July) and the landfall on Novaya Zemlya (17 July).",
+          "ref": "Gerrit de Veer, third voyage, 14 July"
+        },
+        {
+          "lon": 52.8,
+          "lat": 73.333,
           "basis": "derived",
           "place": "Off Novaya Zemlya",
           "date": "1596-07-17",
-          "note": "Latitude 74 degrees 40 minutes from the account; longitude placed just off the coast of Novaya Zemlya.",
-          "ref": "Gerrit de Veer, third voyage, 17 July"
+          "note": "De Veer gives 74 degrees 40 minutes, but his own sun height and declination make 73 degrees 20 minutes, as the editor shows; longitude placed just off the coast of Novaya Zemlya.",
+          "ref": "Gerrit de Veer, third voyage, 17 July and editor's note"
         },
         {
-          "lon": 67.625,
-          "lat": 77.375,
-          "basis": "shaping"
+          "lon": 55,
+          "lat": 75.05,
+          "basis": "derived",
+          "place": "Off Admiralty Peninsula",
+          "date": "1596-07-18",
+          "note": "The point of Admiralty Island is taken as the Admiralty Peninsula (Wikidata), passed offshore.",
+          "ref": "Gerrit de Veer, third voyage, 18 July"
+        },
+        {
+          "lon": 57.8,
+          "lat": 75.75,
+          "basis": "derived",
+          "place": "Cross Island",
+          "date": "1596-07-19",
+          "note": "The editor shows the true latitude of the anchorage to be about 75 degrees 45 minutes; longitude placed off the coast there.",
+          "ref": "Gerrit de Veer, third voyage, 19-21 July and editor's note"
         },
         {
           "lon": 68.545,
@@ -193,9 +277,22 @@
           "stop": true
         },
         {
-          "lon": 54.125,
-          "lat": 75.125,
-          "basis": "shaping"
+          "lon": 57.8,
+          "lat": 75.75,
+          "basis": "derived",
+          "place": "Cross Island",
+          "date": "1597-07-19",
+          "note": "Same island as on the way out, at the editor's corrected latitude; longitude placed off the coast.",
+          "ref": "Gerrit de Veer, third voyage, 19 July 1597"
+        },
+        {
+          "lon": 54.6,
+          "lat": 75.1,
+          "basis": "derived",
+          "place": "Off Admiralty Peninsula",
+          "date": "1597-07-20",
+          "note": "The Admirable Island is taken as the Admiralty Peninsula (Wikidata), passed offshore.",
+          "ref": "Gerrit de Veer, third voyage, 20 July 1597"
         },
         {
           "lon": 52,
@@ -206,9 +303,23 @@
           "ref": "Gerrit de Veer, third voyage, 24 July"
         },
         {
-          "lon": 51.125,
+          "lon": 51.625,
           "lat": 71.375,
           "basis": "shaping"
+        },
+        {
+          "lon": 52.125,
+          "lat": 71.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": 52,
+          "lat": 71.4,
+          "basis": "derived",
+          "place": "Off Kostin Shar",
+          "date": "1597-07-27",
+          "note": "De Veer believed they were off Constint Sarke (Kostin Shar, Wikidata); placed off its mouth.",
+          "ref": "Gerrit de Veer, third voyage, 27 July 1597"
         },
         {
           "lon": 55,
@@ -223,6 +334,15 @@
           "lon": 45.125,
           "lat": 69.875,
           "basis": "shaping"
+        },
+        {
+          "lon": 43.271,
+          "lat": 68.659,
+          "basis": "gazetteer",
+          "place": "Point of Kanin Nos (Candinaes)",
+          "date": "1597-08-18",
+          "ref": "Gerrit de Veer, third voyage, 18 August 1597",
+          "coordSource": "wikidata"
         },
         {
           "lon": 34.067,

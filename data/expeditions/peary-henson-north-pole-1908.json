@@ -172,6 +172,30 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": -62.173,
+          "lat": 82.519,
+          "basis": "gazetteer",
+          "place": "Cape Belknap",
+          "ref": "The North Pole, supply stations on the trail to Cape Columbia",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -65.25,
+          "lat": 82.85,
+          "basis": "gazetteer",
+          "place": "Sail Harbour",
+          "ref": "The North Pole, supply stations on the trail to Cape Columbia",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -66.324,
+          "lat": 82.919,
+          "basis": "gazetteer",
+          "place": "Cape Colan",
+          "ref": "The North Pole, supply stations on the trail to Cape Columbia",
+          "coordSource": "wikidata"
+        },
+        {
           "lon": -69.958,
           "lat": 83.111,
           "basis": "gazetteer",
@@ -181,6 +205,24 @@
           "ref": "The North Pole, 1 March 1909",
           "coordSource": "wikidata",
           "stop": true
+        },
+        {
+          "lon": -69.958,
+          "lat": 84.483,
+          "basis": "derived",
+          "place": "Where Goodsell turned back",
+          "date": "1909-03-14",
+          "note": "Latitude from the book; it gives no longitude, so the meridian of Cape Columbia is used, as for the other camps.",
+          "ref": "The North Pole, Dr Goodsell turns back at about 84° 29′"
+        },
+        {
+          "lon": -69.958,
+          "lat": 85.383,
+          "basis": "derived",
+          "place": "Where Borup turned back",
+          "date": "1909-03-20",
+          "note": "Latitude from the book; it gives no longitude, so the meridian of Cape Columbia is used, as for the other camps.",
+          "ref": "The North Pole, Borup turns back; position figured later as 85° 23′"
         },
         {
           "lon": -69.958,
@@ -226,6 +268,15 @@
           "date": "1909-04-01",
           "note": "Latitude as Peary printed it; longitude taken as the meridian of Cape Columbia, which Peary says they marched by. ",
           "ref": "The North Pole, ch. XXIX"
+        },
+        {
+          "lon": -69.958,
+          "lat": 89.417,
+          "basis": "derived",
+          "place": "Camp at 89° 25′",
+          "date": "1909-04-05",
+          "note": "Latitude from the book; it gives no longitude, so the meridian of Cape Columbia is used, as for the other camps.",
+          "ref": "The North Pole, latitude sight of 89° 25′"
         },
         {
           "lon": -69.958,
@@ -287,6 +338,15 @@
           "ref": "The North Pole, 23 April 1909",
           "coordSource": "wikidata",
           "stop": true
+        },
+        {
+          "lon": -64.857,
+          "lat": 82.902,
+          "basis": "gazetteer",
+          "place": "Cape Hecla",
+          "date": "1909-04",
+          "ref": "The North Pole, return to the ship, one march to Cape Hecla",
+          "coordSource": "wikidata"
         },
         {
           "lon": -61.513,

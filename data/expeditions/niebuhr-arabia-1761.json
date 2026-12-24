@@ -69,6 +69,20 @@
       "title": "Wikidata, coordinate locations (P625)",
       "url": "https://www.wikidata.org/",
       "licence": "CC0 1.0"
+    },
+    {
+      "id": "voyage2",
+      "title": "Carsten Niebuhr, Voyage en Arabie, vol. 2 (French translation, Amsterdam 1780)",
+      "url": "https://archive.org/details/b30414179_0002",
+      "licence": "Public domain",
+      "author": "Carsten Niebuhr",
+      "year": 1780
+    },
+    {
+      "id": "openstreetmap",
+      "title": "OpenStreetMap, place locations (Nominatim)",
+      "url": "https://www.openstreetmap.org/copyright",
+      "licence": "ODbL 1.0"
     }
   ],
   "legs": [
@@ -300,6 +314,231 @@
           "basis": "river"
         },
         {
+          "lon": 30.77,
+          "lat": 30.8,
+          "basis": "river"
+        },
+        {
+          "lon": 30.816,
+          "lat": 30.827,
+          "basis": "river"
+        },
+        {
+          "lon": 30.762,
+          "lat": 30.827,
+          "basis": "river"
+        },
+        {
+          "lon": 30.794,
+          "lat": 30.868,
+          "basis": "river"
+        },
+        {
+          "lon": 30.757,
+          "lat": 30.886,
+          "basis": "river"
+        },
+        {
+          "lon": 30.782,
+          "lat": 30.923,
+          "basis": "river"
+        },
+        {
+          "lon": 30.751,
+          "lat": 30.977,
+          "basis": "river"
+        },
+        {
+          "lon": 30.763,
+          "lat": 30.983,
+          "basis": "river"
+        },
+        {
+          "lon": 30.728,
+          "lat": 31.019,
+          "basis": "river"
+        },
+        {
+          "lon": 30.723,
+          "lat": 31.062,
+          "basis": "river"
+        },
+        {
+          "lon": 30.57,
+          "lat": 31.199,
+          "basis": "river"
+        },
+        {
+          "lon": 30.525,
+          "lat": 31.196,
+          "basis": "river"
+        },
+        {
+          "lon": 30.515,
+          "lat": 31.238,
+          "basis": "river"
+        },
+        {
+          "lon": 30.494,
+          "lat": 31.238,
+          "basis": "river"
+        },
+        {
+          "lon": 30.52,
+          "lat": 31.289,
+          "basis": "river"
+        },
+        {
+          "lon": 30.518,
+          "lat": 31.328,
+          "basis": "river"
+        },
+        {
+          "lon": 30.483,
+          "lat": 31.354,
+          "basis": "river"
+        },
+        {
+          "lon": 30.465,
+          "lat": 31.343,
+          "basis": "river"
+        },
+        {
+          "lon": 30.448,
+          "lat": 31.375,
+          "basis": "river"
+        },
+        {
+          "lon": 30.426,
+          "lat": 31.385,
+          "basis": "river"
+        },
+        {
+          "lon": 30.419,
+          "lat": 31.401,
+          "basis": "gazetteer",
+          "place": "Rosetta",
+          "date": "1761-11",
+          "ref": "Niebuhr, Travels (Heron 1792), vol. 1, voyage from Alexandria to Rosetta, November",
+          "source": "heron",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 30.426,
+          "lat": 31.385,
+          "basis": "river"
+        },
+        {
+          "lon": 30.448,
+          "lat": 31.375,
+          "basis": "river"
+        },
+        {
+          "lon": 30.465,
+          "lat": 31.343,
+          "basis": "river"
+        },
+        {
+          "lon": 30.483,
+          "lat": 31.354,
+          "basis": "river"
+        },
+        {
+          "lon": 30.518,
+          "lat": 31.328,
+          "basis": "river"
+        },
+        {
+          "lon": 30.52,
+          "lat": 31.289,
+          "basis": "river"
+        },
+        {
+          "lon": 30.494,
+          "lat": 31.238,
+          "basis": "river"
+        },
+        {
+          "lon": 30.515,
+          "lat": 31.238,
+          "basis": "river"
+        },
+        {
+          "lon": 30.525,
+          "lat": 31.196,
+          "basis": "river"
+        },
+        {
+          "lon": 30.57,
+          "lat": 31.199,
+          "basis": "river"
+        },
+        {
+          "lon": 30.652,
+          "lat": 31.114,
+          "basis": "river"
+        },
+        {
+          "lon": 30.699,
+          "lat": 31.092,
+          "basis": "river"
+        },
+        {
+          "lon": 30.728,
+          "lat": 31.052,
+          "basis": "river"
+        },
+        {
+          "lon": 30.728,
+          "lat": 31.019,
+          "basis": "river"
+        },
+        {
+          "lon": 30.763,
+          "lat": 30.983,
+          "basis": "river"
+        },
+        {
+          "lon": 30.751,
+          "lat": 30.977,
+          "basis": "river"
+        },
+        {
+          "lon": 30.782,
+          "lat": 30.923,
+          "basis": "river"
+        },
+        {
+          "lon": 30.757,
+          "lat": 30.886,
+          "basis": "river"
+        },
+        {
+          "lon": 30.794,
+          "lat": 30.868,
+          "basis": "river"
+        },
+        {
+          "lon": 30.762,
+          "lat": 30.827,
+          "basis": "river"
+        },
+        {
+          "lon": 30.816,
+          "lat": 30.827,
+          "basis": "river"
+        },
+        {
+          "lon": 30.77,
+          "lat": 30.8,
+          "basis": "river"
+        },
+        {
+          "lon": 30.755,
+          "lat": 30.764,
+          "basis": "river"
+        },
+        {
           "lon": 30.792,
           "lat": 30.763,
           "basis": "river"
@@ -493,6 +732,21 @@
           "basis": "shaping"
         },
         {
+          "lon": 33.617,
+          "lat": 28.233,
+          "basis": "gazetteer",
+          "place": "Tor",
+          "date": "1762-10",
+          "ref": "Niebuhr, Travels (Heron 1792), vol. 1, harbour of Tor, October 1762",
+          "source": "heron",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 33.375,
+          "lat": 28.375,
+          "basis": "shaping"
+        },
+        {
           "lon": 37.875,
           "lat": 23.875,
           "basis": "shaping"
@@ -575,6 +829,97 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 43.019,
+          "lat": 14.428,
+          "basis": "gazetteer",
+          "place": "Ghalefka",
+          "date": "1763-03-07",
+          "ref": "Niebuhr, Travels (Heron 1792), vol. 1, journey to Ghalefka, 7 March",
+          "source": "heron",
+          "coordSource": "openstreetmap"
+        },
+        {
+          "lon": 43.317,
+          "lat": 14.2,
+          "basis": "gazetteer",
+          "place": "Zebid",
+          "date": "1763-03",
+          "ref": "Niebuhr, Travels (Heron 1792), vol. 1, journey to Zebid, March",
+          "source": "heron",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 43.317,
+          "lat": 14.517,
+          "basis": "gazetteer",
+          "place": "Beit el Fakih",
+          "date": "1763-03",
+          "ref": "Niebuhr, Travels (Heron 1792), vol. 1, return to Beit el Fakih, March",
+          "source": "heron",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 43.966,
+          "lat": 13.961,
+          "basis": "gazetteer",
+          "place": "Udden",
+          "date": "1763-03",
+          "note": "An excursion into the coffee mountains and the highlands.",
+          "ref": "Niebuhr, Travels (Heron 1792), vol. 1, route by Udden, late March (district position)",
+          "source": "heron",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 44.15,
+          "lat": 13.917,
+          "basis": "gazetteer",
+          "place": "Djobla",
+          "date": "1763-04",
+          "ref": "Niebuhr, Travels (Heron 1792), vol. 1, From Udden to Djobla",
+          "source": "heron",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 44.022,
+          "lat": 13.579,
+          "basis": "gazetteer",
+          "place": "Taez",
+          "date": "1763-04",
+          "ref": "Niebuhr, Travels (Heron 1792), vol. 1, route from Djobla, by Taez, to Hes",
+          "source": "heron",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 43.483,
+          "lat": 13.932,
+          "basis": "gazetteer",
+          "place": "Hes",
+          "date": "1763-04-04",
+          "ref": "Niebuhr, Travels (Heron 1792), vol. 1, arrival at Hes, 4 April",
+          "source": "heron",
+          "coordSource": "openstreetmap"
+        },
+        {
+          "lon": 43.317,
+          "lat": 14.2,
+          "basis": "gazetteer",
+          "place": "Zebid",
+          "date": "1763-04-05",
+          "ref": "Niebuhr, Travels (Heron 1792), vol. 1, Hes to Zebid, 5 April",
+          "source": "heron",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 43.317,
+          "lat": 14.517,
+          "basis": "gazetteer",
+          "place": "Beit el Fakih",
+          "date": "1763-04",
+          "ref": "Niebuhr, Travels (Heron 1792), vol. 1, return to Beit el Fakih, April",
+          "source": "heron",
+          "coordSource": "wikidata"
+        },
+        {
           "lon": 43.25,
           "lat": 13.317,
           "basis": "gazetteer",
@@ -590,8 +935,19 @@
           "lat": 13.579,
           "basis": "gazetteer",
           "place": "Taez",
-          "date": "1763-06",
-          "ref": "Niebuhr, Travels (Heron 1792), vol. 1, June",
+          "date": "1763-06-13",
+          "ref": "Niebuhr, Travels (Heron 1792), vol. 1, arrival at Taez, 13 June",
+          "source": "heron",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 44.167,
+          "lat": 13.967,
+          "basis": "gazetteer",
+          "place": "Abb",
+          "date": "1763-07-01",
+          "ref": "Niebuhr, Travels (Heron 1792), vol. 1, arrival at Abb, 1 July",
+          "source": "heron",
           "coordSource": "wikidata"
         },
         {
@@ -606,6 +962,26 @@
           "stop": true
         },
         {
+          "lon": 44.402,
+          "lat": 14.55,
+          "basis": "gazetteer",
+          "place": "Damar",
+          "date": "1763-07-13",
+          "ref": "Niebuhr, Travels (Heron 1792), vol. 1, Jerim to Damar, 13 July",
+          "source": "heron",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 44.325,
+          "lat": 15.172,
+          "basis": "gazetteer",
+          "place": "Seijan",
+          "date": "1763-07-15",
+          "ref": "Niebuhr, Travels (Heron 1792), vol. 1, route from Jerim to Sana",
+          "source": "heron",
+          "coordSource": "openstreetmap"
+        },
+        {
           "lon": 44.2,
           "lat": 15.35,
           "basis": "gazetteer",
@@ -615,6 +991,46 @@
           "ref": "Niebuhr, Travels (Heron 1792), vol. 1, July",
           "coordSource": "wikidata",
           "stop": true
+        },
+        {
+          "lon": 43.9,
+          "lat": 15.1,
+          "basis": "gazetteer",
+          "place": "Mofhak",
+          "date": "1763-07",
+          "ref": "Niebuhr, Travels (Heron 1792), vol. 1, route from Sana to Beit el Fakih, late July",
+          "source": "heron",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 43.317,
+          "lat": 14.517,
+          "basis": "gazetteer",
+          "place": "Beit el Fakih",
+          "date": "1763-08-01",
+          "ref": "Niebuhr, Travels (Heron 1792), vol. 1, arrival 1 August",
+          "source": "heron",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 43.317,
+          "lat": 14.2,
+          "basis": "gazetteer",
+          "place": "Zebid",
+          "date": "1763-08-03",
+          "ref": "Niebuhr, Travels (Heron 1792), vol. 1, 3 August",
+          "source": "heron",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 43.281,
+          "lat": 13.718,
+          "basis": "gazetteer",
+          "place": "Mauschid",
+          "date": "1763-08-04",
+          "ref": "Niebuhr, Travels (Heron 1792), vol. 1, rest at Mauschid, 4 August",
+          "source": "heron",
+          "coordSource": "openstreetmap"
         },
         {
           "lon": 43.25,
@@ -659,6 +1075,36 @@
           "stop": true
         },
         {
+          "lon": 72.375,
+          "lat": 20.625,
+          "basis": "shaping"
+        },
+        {
+          "lon": 72.84,
+          "lat": 21.205,
+          "basis": "gazetteer",
+          "place": "Surat",
+          "date": "1764-03",
+          "ref": "Niebuhr, Voyage en Arabie (1780), vol. 2, voyage from Bombay to Surat",
+          "source": "voyage2",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 72.375,
+          "lat": 19.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": 72.877,
+          "lat": 19.076,
+          "basis": "gazetteer",
+          "place": "Bombay",
+          "date": "1764",
+          "ref": "Niebuhr, Voyage en Arabie (1780), vol. 2, return to Bombay",
+          "source": "voyage2",
+          "coordSource": "wikidata"
+        },
+        {
           "lon": 58.592,
           "lat": 23.614,
           "basis": "gazetteer",
@@ -697,15 +1143,56 @@
       "id": "persia",
       "mode": "land",
       "certainty": "approximate",
-      "source": "eb",
+      "source": "voyage2",
       "waypoints": [
         {
           "lon": 50.837,
           "lat": 28.969,
           "basis": "gazetteer",
           "place": "Bushire",
-          "ref": "Britannica 1911, Niebuhr return journey (Wikisource)",
-          "source": "eb",
+          "date": "1765-02",
+          "ref": "Niebuhr, Voyage en Arabie (1780), vol. 2, departure for Shiraz, February 1765",
+          "source": "voyage2",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 51.38,
+          "lat": 28.654,
+          "basis": "gazetteer",
+          "place": "Kormudsj",
+          "date": "1765-02-18",
+          "ref": "Niebuhr, Voyage en Arabie (1780), vol. 2, 18 February",
+          "source": "voyage2",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 51.571,
+          "lat": 28.602,
+          "basis": "gazetteer",
+          "place": "Lauwar",
+          "date": "1765-02-20",
+          "ref": "Niebuhr, Voyage en Arabie (1780), vol. 2, Kormudsj to Lauwar, 20 February",
+          "source": "voyage2",
+          "coordSource": "openstreetmap"
+        },
+        {
+          "lon": 52.148,
+          "lat": 29.67,
+          "basis": "gazetteer",
+          "place": "Khaniek",
+          "date": "1765-02-25",
+          "ref": "Niebuhr, Voyage en Arabie (1780), vol. 2, camp beyond Khaniek, 25 February",
+          "source": "voyage2",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 52.401,
+          "lat": 29.622,
+          "basis": "gazetteer",
+          "place": "Chinar Raddar",
+          "date": "1765-03",
+          "ref": "Niebuhr, Voyage en Arabie (1780), vol. 2, camp at the toll house of Chinar Raddar",
+          "source": "voyage2",
           "coordSource": "wikidata"
         },
         {
@@ -713,8 +1200,10 @@
           "lat": 29.61,
           "basis": "gazetteer",
           "place": "Shiraz",
-          "ref": "Britannica 1911, Niebuhr return journey (Wikisource)",
-          "source": "eb",
+          "date": "1765-03-04",
+          "note": "Niebuhr measured the latitude as 29°36'40\" N.",
+          "ref": "Niebuhr, Voyage en Arabie (1780), vol. 2, arrival 4 March",
+          "source": "voyage2",
           "coordSource": "wikidata"
         },
         {
@@ -723,18 +1212,142 @@
           "basis": "gazetteer",
           "place": "Persepolis",
           "note": "Niebuhr copied the cuneiform inscriptions.",
-          "ref": "Britannica 1911, Niebuhr return journey (Wikisource)",
-          "source": "eb",
+          "ref": "Niebuhr, Voyage en Arabie (1780), vol. 2, Persepolis, March to April 1765",
+          "source": "voyage2",
           "coordSource": "wikidata",
-          "stop": true
+          "stop": true,
+          "date": "1765-03"
+        },
+        {
+          "lon": 52.531,
+          "lat": 29.61,
+          "basis": "gazetteer",
+          "place": "Shiraz",
+          "date": "1765-04-08",
+          "ref": "Niebuhr, Voyage en Arabie (1780), vol. 2, return to Shiraz, 8 April",
+          "source": "voyage2",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 52.148,
+          "lat": 29.67,
+          "basis": "gazetteer",
+          "place": "Khaniek",
+          "date": "1765-05-21",
+          "ref": "Niebuhr, Voyage en Arabie (1780), vol. 2, 21 May (return to the coast)",
+          "source": "voyage2",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 51.275,
+          "lat": 28.883,
+          "basis": "gazetteer",
+          "place": "Ahram",
+          "date": "1765-05",
+          "ref": "Niebuhr, Voyage en Arabie (1780), vol. 2, Ahram, where Niebuhr left the caravan",
+          "source": "voyage2",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 50.837,
+          "lat": 28.969,
+          "basis": "gazetteer",
+          "place": "Bushire",
+          "date": "1765-05",
+          "ref": "Niebuhr, Voyage en Arabie (1780), vol. 2, Bushire, end of May 1765",
+          "source": "voyage2",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 50.31,
+          "lat": 29.245,
+          "basis": "gazetteer",
+          "place": "Kharg",
+          "date": "1765-06",
+          "ref": "Niebuhr, Voyage en Arabie (1780), vol. 2, to Kharg, June to July",
+          "source": "voyage2",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 47.81,
+          "lat": 30.515,
+          "basis": "gazetteer",
+          "place": "Basra",
+          "date": "1765-08",
+          "ref": "Niebuhr, Voyage en Arabie (1780), vol. 2, arrival by sea, early August",
+          "source": "voyage2",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 47.431,
+          "lat": 31.016,
+          "basis": "gazetteer",
+          "place": "Korne",
+          "date": "1765-12",
+          "note": "By boat up the Shatt al-Arab and the Euphrates.",
+          "ref": "Niebuhr, Voyage en Arabie (1780), vol. 2, by boat from Basra to Lemlum",
+          "source": "voyage2",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 45.283,
+          "lat": 31.317,
+          "basis": "gazetteer",
+          "place": "Semaue",
+          "date": "1765-12",
+          "ref": "Niebuhr, Voyage en Arabie (1780), vol. 2, by boat from Basra to Lemlum",
+          "source": "voyage2",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 44.34,
+          "lat": 32.029,
+          "basis": "gazetteer",
+          "place": "Mesched Ali",
+          "date": "1765-12-22",
+          "ref": "Niebuhr, Voyage en Arabie (1780), vol. 2, 22 December",
+          "source": "voyage2",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 44.377,
+          "lat": 32.224,
+          "basis": "gazetteer",
+          "place": "Kefil",
+          "date": "1765-12-25",
+          "ref": "Niebuhr, Voyage en Arabie (1780), vol. 2, 25 December",
+          "source": "voyage2",
+          "coordSource": "wikidata"
         },
         {
           "lon": 44.433,
           "lat": 32.483,
           "basis": "gazetteer",
-          "place": "Ruins of Babylon (Hillah)",
-          "ref": "Britannica 1911, Niebuhr return journey (Wikisource)",
-          "source": "eb",
+          "place": "Helle",
+          "date": "1765-12",
+          "note": "Niebuhr examined the ruins of Babylon nearby.",
+          "ref": "Niebuhr, Voyage en Arabie (1780), vol. 2, Helle, late December",
+          "source": "voyage2",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 44.033,
+          "lat": 32.617,
+          "basis": "gazetteer",
+          "place": "Kerbela (Mesched Hosein)",
+          "date": "1765-12",
+          "ref": "Niebuhr, Voyage en Arabie (1780), vol. 2, visit to Kerbela",
+          "source": "voyage2",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 44.433,
+          "lat": 32.483,
+          "basis": "gazetteer",
+          "place": "Helle",
+          "date": "1766-01-05",
+          "ref": "Niebuhr, Voyage en Arabie (1780), vol. 2, departure from Helle, 5 January 1766",
+          "source": "voyage2",
           "coordSource": "wikidata"
         },
         {
@@ -742,8 +1355,59 @@
           "lat": 33.315,
           "basis": "gazetteer",
           "place": "Baghdad",
-          "ref": "Britannica 1911, Niebuhr return journey (Wikisource)",
-          "source": "eb",
+          "date": "1766-01",
+          "ref": "Niebuhr, Voyage en Arabie (1780), vol. 2, stay to 3 March 1766",
+          "source": "voyage2",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 44.449,
+          "lat": 35.139,
+          "basis": "gazetteer",
+          "place": "Tauk",
+          "date": "1766-03-09",
+          "ref": "Niebuhr, Voyage en Arabie (1780), vol. 2, 9 March",
+          "source": "voyage2",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 44.4,
+          "lat": 35.467,
+          "basis": "gazetteer",
+          "place": "Kerkuk",
+          "date": "1766-03-10",
+          "ref": "Niebuhr, Voyage en Arabie (1780), vol. 2, 10 March",
+          "source": "voyage2",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 44.144,
+          "lat": 35.753,
+          "basis": "gazetteer",
+          "place": "Altun Kupri",
+          "date": "1766-03-12",
+          "ref": "Niebuhr, Voyage en Arabie (1780), vol. 2, 12 March",
+          "source": "voyage2",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 44.009,
+          "lat": 36.191,
+          "basis": "gazetteer",
+          "place": "Arbil",
+          "date": "1766-03-14",
+          "ref": "Niebuhr, Voyage en Arabie (1780), vol. 2, 14 March; latitude 36°11' N",
+          "source": "voyage2",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 43.413,
+          "lat": 36.304,
+          "basis": "gazetteer",
+          "place": "Karmelis",
+          "date": "1766-03-17",
+          "ref": "Niebuhr, Voyage en Arabie (1780), vol. 2, 17 March",
+          "source": "voyage2",
           "coordSource": "wikidata"
         },
         {
@@ -751,8 +1415,79 @@
           "lat": 36.342,
           "basis": "gazetteer",
           "place": "Mosul",
-          "ref": "Britannica 1911, Niebuhr return journey (Wikisource)",
-          "source": "eb",
+          "date": "1766-03-18",
+          "ref": "Niebuhr, Voyage en Arabie (1780), vol. 2, 18 March",
+          "source": "voyage2",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 41.217,
+          "lat": 37.083,
+          "basis": "gazetteer",
+          "place": "Nisibin",
+          "date": "1766-04",
+          "ref": "Niebuhr, Voyage en Arabie (1780), vol. 2, Mosul to Mardin with a caravan",
+          "source": "voyage2",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 40.735,
+          "lat": 37.313,
+          "basis": "gazetteer",
+          "place": "Mardin",
+          "date": "1766-04",
+          "ref": "Niebuhr, Voyage en Arabie (1780), vol. 2, latitude 37°19' N",
+          "source": "voyage2",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 40.237,
+          "lat": 37.911,
+          "basis": "gazetteer",
+          "place": "Diarbekr",
+          "date": "1766-05",
+          "ref": "Niebuhr, Voyage en Arabie (1780), vol. 2, latitude 37°55' N",
+          "source": "voyage2",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 39.318,
+          "lat": 37.754,
+          "basis": "gazetteer",
+          "place": "Sovereck",
+          "date": "1766-05",
+          "ref": "Niebuhr, Voyage en Arabie (1780), vol. 2, latitude 37°46' N",
+          "source": "voyage2",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 38.792,
+          "lat": 37.158,
+          "basis": "gazetteer",
+          "place": "Orfa",
+          "date": "1766-05-28",
+          "ref": "Niebuhr, Voyage en Arabie (1780), vol. 2, side trip to Orfa, after 28 May",
+          "source": "voyage2",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 37.977,
+          "lat": 37.025,
+          "basis": "gazetteer",
+          "place": "Bir",
+          "date": "1766-06",
+          "ref": "Niebuhr, Voyage en Arabie (1780), vol. 2, crossing of the Euphrates; latitude 36°59' N",
+          "source": "voyage2",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 37.336,
+          "lat": 36.511,
+          "basis": "gazetteer",
+          "place": "Achterin",
+          "date": "1766-06",
+          "ref": "Niebuhr, Voyage en Arabie (1780), vol. 2, Bir to Achterin, three days",
+          "source": "voyage2",
           "coordSource": "wikidata"
         },
         {
@@ -760,9 +1495,10 @@
           "lat": 36.2,
           "basis": "gazetteer",
           "place": "Aleppo",
-          "ref": "Britannica 1911, Niebuhr return journey (Wikisource)",
-          "source": "eb",
-          "coordSource": "wikidata"
+          "ref": "Niebuhr, Voyage en Arabie (1780), vol. 2, arrival 6 June",
+          "source": "voyage2",
+          "coordSource": "wikidata",
+          "date": "1766-06-06"
         }
       ]
     },

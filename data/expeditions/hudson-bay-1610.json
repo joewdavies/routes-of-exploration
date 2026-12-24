@@ -134,6 +134,42 @@
           "stop": true
         },
         {
+          "lon": -23.625,
+          "lat": 64.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": -23.9,
+          "lat": 66.05,
+          "basis": "derived",
+          "place": "Off Dyrafjord, north-west Iceland",
+          "date": "1610-06-01",
+          "note": "Harbour in the westernmost part of Iceland, which the editor identifies with Dyrafjord; placed off its mouth. Latitude is the journal's for the day, rounded down to the fjord.",
+          "ref": "Hudson's abstract journal in Asher (1860), 1 June and editor's note"
+        },
+        {
+          "lon": -31.2,
+          "lat": 64.5,
+          "basis": "derived",
+          "date": "1610-06-03",
+          "note": "Latitude from Hudson's journal; he gives no longitude. Longitude by proportion in days between north-west Iceland and a point about 120 km off the Greenland coast at this latitude.",
+          "ref": "Hudson's abstract journal in Asher (1860), 3 June"
+        },
+        {
+          "lon": -38.5,
+          "lat": 65,
+          "basis": "derived",
+          "place": "Off east Greenland",
+          "date": "1610-06-05",
+          "note": "Latitude from Hudson's journal; he gives no longitude. Longitude is that of a point about 120 km off the Greenland coast at this latitude.",
+          "ref": "Hudson's abstract journal in Asher (1860), 4-5 June"
+        },
+        {
+          "lon": -43.625,
+          "lat": 59.375,
+          "basis": "shaping"
+        },
+        {
           "lon": -43.9,
           "lat": 59.45,
           "basis": "derived",
@@ -141,6 +177,14 @@
           "date": "1610-06-15",
           "note": "Latitude 59 degrees 27 minutes from the journal; longitude is that of Cape Farewell.",
           "ref": "Hudson's abstract journal in Asher (1860), 15 June"
+        },
+        {
+          "lon": -52,
+          "lat": 60.7,
+          "basis": "derived",
+          "date": "1610-06-20",
+          "note": "Latitude from Hudson's journal; he gives no longitude. Longitude by proportion between the landfall off southern Greenland and the mouth of Hudson Strait.",
+          "ref": "Hudson's abstract journal in Asher (1860), 20 June"
         },
         {
           "lon": -65.008,
@@ -152,6 +196,23 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": -66.2,
+          "lat": 59.267,
+          "basis": "derived",
+          "date": "1610-07-05",
+          "note": "Latitude from Hudson's journal; he gives no longitude. Longitude placed by the ship's course in Ungava Bay as the editor reconstructs it, relative to Akpatok Island (Wikidata).",
+          "ref": "Hudson's abstract journal in Asher (1860), 5 July"
+        },
+        {
+          "lon": -67.5,
+          "lat": 60,
+          "basis": "derived",
+          "place": "Off Desire Provokes (Akpatok Island)",
+          "date": "1610-07-08",
+          "note": "Latitude from Hudson's journal; he gives no longitude. Longitude placed by the ship's course in Ungava Bay as the editor reconstructs it, relative to Akpatok Island (Wikidata).",
+          "ref": "Hudson's abstract journal in Asher (1860), 8 July and editor's note"
+        },
+        {
           "lon": -70.42,
           "lat": 62.17,
           "basis": "derived",
@@ -159,6 +220,68 @@
           "date": "1610-07-11",
           "note": "Position given by the Hakluyt editor for these islands; the journal gives 62 degrees 9 minutes north.",
           "ref": "Hudson's abstract journal in Asher (1860), 11 July and editor's note"
+        },
+        {
+          "lon": -68.1,
+          "lat": 58.833,
+          "basis": "derived",
+          "date": "1610-07-16",
+          "note": "Latitude from Hudson's journal; he gives no longitude. Longitude placed by the ship's course in Ungava Bay as the editor reconstructs it, relative to Akpatok Island (Wikidata).",
+          "ref": "Hudson's abstract journal in Asher (1860), 16 July and editor's note"
+        },
+        {
+          "lon": -70.125,
+          "lat": 61.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": -70.2,
+          "lat": 61.4,
+          "basis": "derived",
+          "place": "Hold with Hope",
+          "date": "1610-07-19",
+          "note": "The journal gives 61 degrees 24 minutes; the editor puts the land seen near 61 degrees 25 minutes north, 70 degrees 20 minutes west.",
+          "ref": "Hudson's abstract journal in Asher (1860), 19 July and editor's note"
+        },
+        {
+          "lon": -71.5,
+          "lat": 61.55,
+          "basis": "derived",
+          "date": "1610-07-23",
+          "note": "Latitude from Hudson's journal; he gives no longitude. Longitude estimated by proportion along Hudson Strait between the neighbouring named places.",
+          "ref": "Hudson's abstract journal in Asher (1860), 23 July"
+        },
+        {
+          "lon": -73,
+          "lat": 62.733,
+          "basis": "derived",
+          "date": "1610-07-26",
+          "note": "Latitude from Hudson's journal; he gives no longitude. Longitude estimated by proportion along Hudson Strait between the neighbouring named places.",
+          "ref": "Hudson's abstract journal in Asher (1860), 26 July"
+        },
+        {
+          "lon": -74,
+          "lat": 63.167,
+          "basis": "derived",
+          "date": "1610-07-28",
+          "note": "Latitude from Hudson's journal; he gives no longitude. Longitude estimated by proportion along Hudson Strait between the neighbouring named places. The editor puts the ship north-east of Charles Island.",
+          "ref": "Hudson's abstract journal in Asher (1860), 28 July and editor's note"
+        },
+        {
+          "lon": -75.3,
+          "lat": 62.4,
+          "basis": "derived",
+          "date": "1610-07-31",
+          "note": "Latitude from Hudson's journal; he gives no longitude. Longitude estimated by proportion along Hudson Strait between the neighbouring named places.",
+          "ref": "Hudson's abstract journal in Asher (1860), 31 July"
+        },
+        {
+          "lon": -75.6,
+          "lat": 62.833,
+          "basis": "derived",
+          "date": "1610-08-01",
+          "note": "Latitude from Hudson's journal; he gives no longitude. Longitude estimated by proportion along Hudson Strait between the neighbouring named places.",
+          "ref": "Hudson's abstract journal in Asher (1860), 1 August"
         },
         {
           "lon": -77,

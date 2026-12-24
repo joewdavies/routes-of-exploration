@@ -77,6 +77,18 @@
       "title": "Wikidata, coordinate locations (P625)",
       "url": "https://www.wikidata.org/",
       "licence": "CC0 1.0"
+    },
+    {
+      "id": "wpam",
+      "title": "Wikipedia: Ambae (facts only, no text copied)",
+      "url": "https://en.wikipedia.org/wiki/Ambae",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "wpk",
+      "title": "Wikipedia: Kaniet Islands (facts only, no text copied)",
+      "url": "https://en.wikipedia.org/wiki/Kaniet_Islands",
+      "licence": "CC BY-SA 4.0"
     }
   ],
   "legs": [
@@ -361,6 +373,21 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 167.833,
+          "lat": -15.4,
+          "basis": "gazetteer",
+          "place": "Isle of Lepers (Ambae, Vanuatu)",
+          "date": "1768-05-24",
+          "ref": "Forster translation (1772), part II, chapter V, 23-25 May 1768",
+          "source": "wpam",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 164.625,
+          "lat": -16.125,
+          "basis": "shaping"
+        },
+        {
           "lon": 148.34,
           "lat": -15,
           "basis": "derived",
@@ -433,8 +460,18 @@
           "basis": "shaping"
         },
         {
-          "lon": 130.375,
-          "lat": 0.375,
+          "lon": 145.423,
+          "lat": -0.83,
+          "basis": "gazetteer",
+          "place": "Anchorites (Kaniet Islands)",
+          "date": "1768-08",
+          "ref": "Forster translation (1772), part II, chapter VII, August 1768",
+          "source": "wpk",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 129.875,
+          "lat": 0.125,
           "basis": "shaping"
         },
         {

@@ -95,9 +95,40 @@
           "stop": true
         },
         {
-          "lon": -62.625,
-          "lat": 48.625,
-          "basis": "shaping"
+          "lon": -58.865,
+          "lat": 50.804,
+          "basis": "gazetteer",
+          "place": "Isles St William (Great Mecatina)",
+          "date": "1535-07-29",
+          "ref": "Second voyage, Baxter 1906: 29 July 1535 and editor's note",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -60.122,
+          "lat": 50.176,
+          "basis": "gazetteer",
+          "place": "Isles St Germain (Cape Whittle)",
+          "date": "1535-07-30",
+          "ref": "Second voyage, Baxter 1906: 30 July and editor's note",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -61.817,
+          "lat": 50.183,
+          "basis": "gazetteer",
+          "place": "Cape Thiennot (Natashquan)",
+          "date": "1535-07-31",
+          "ref": "Second voyage, Baxter 1906: 31 July and editor's note",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -63.065,
+          "lat": 50.252,
+          "basis": "gazetteer",
+          "place": "Bay St Lawrence (by Mont Sainte-Geneviève)",
+          "date": "1535-08-09",
+          "ref": "Second voyage, Baxter 1906: 9 to 13 August and editor's note",
+          "coordSource": "wikidata"
         },
         {
           "lon": -66.383,
@@ -169,6 +200,104 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": -71.536,
+          "lat": 46.866,
+          "basis": "river"
+        },
+        {
+          "lon": -71.618,
+          "lat": 46.845,
+          "basis": "river"
+        },
+        {
+          "lon": -71.694,
+          "lat": 46.774,
+          "basis": "river"
+        },
+        {
+          "lon": -71.7,
+          "lat": 46.732,
+          "basis": "river"
+        },
+        {
+          "lon": -71.749,
+          "lat": 46.687,
+          "basis": "river"
+        },
+        {
+          "lon": -71.851,
+          "lat": 46.67,
+          "basis": "gazetteer",
+          "place": "Achelaiy, the rapids (near Pointe Platon)",
+          "date": "1535-09-19",
+          "ref": "Second voyage, Baxter 1906: 19 September and editor's note",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -72.832,
+          "lat": 46.204,
+          "basis": "gazetteer",
+          "place": "Great lake of the river (Lake St Peter)",
+          "date": "1535-09-28",
+          "ref": "Second voyage, Baxter 1906: 28 September",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -72.991,
+          "lat": 46.177,
+          "basis": "river"
+        },
+        {
+          "lon": -73.108,
+          "lat": 46.154,
+          "basis": "river"
+        },
+        {
+          "lon": -73.17,
+          "lat": 46.094,
+          "basis": "river"
+        },
+        {
+          "lon": -73.179,
+          "lat": 46.053,
+          "basis": "river"
+        },
+        {
+          "lon": -73.128,
+          "lat": 46.039,
+          "basis": "river"
+        },
+        {
+          "lon": -73.15,
+          "lat": 45.989,
+          "basis": "river"
+        },
+        {
+          "lon": -73.153,
+          "lat": 45.855,
+          "basis": "river"
+        },
+        {
+          "lon": -73.202,
+          "lat": 45.737,
+          "basis": "river"
+        },
+        {
+          "lon": -73.195,
+          "lat": 45.624,
+          "basis": "river"
+        },
+        {
+          "lon": -73.221,
+          "lat": 45.547,
+          "basis": "river"
+        },
+        {
+          "lon": -73.269,
+          "lat": 45.491,
+          "basis": "river"
+        },
+        {
           "lon": -73.587,
           "lat": 45.503,
           "basis": "gazetteer",
@@ -227,6 +356,15 @@
           "lon": -64.125,
           "lat": 49.375,
           "basis": "shaping"
+        },
+        {
+          "lon": -63.75,
+          "lat": 49,
+          "basis": "derived",
+          "place": "Strait of Honguedo, off Gaspé",
+          "date": "1536-05-22",
+          "note": "Passage between Anticosti and Honguedo (Gaspé): placed mid-channel off Cape Gaspé (Wikidata).",
+          "ref": "Second voyage, Baxter 1906: 21-24 May 1536"
         },
         {
           "lon": -61.48,

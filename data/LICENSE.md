@@ -8,12 +8,15 @@ The files in `data/expeditions`, including their summaries and notes, are licens
 The sources listed in each file keep their own terms. The daily ship positions credited to ACRE and the Met Office contain public
 sector information licensed under the [Open Government Licence v2.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/2/).
 
-The positions of 28 places come from OpenStreetMap, © OpenStreetMap contributors, and stay under the
-[Open Database Licence](https://www.openstreetmap.org/copyright). In the files they have `osm` as their source or
+The positions of 38 places come from OpenStreetMap, © OpenStreetMap contributors, and stay under the
+[Open Database Licence](https://www.openstreetmap.org/copyright). In the files they have `osm` or `openstreetmap` as their source or
 OpenStreetMap in their note:
 
 - `caillie-timbuktu-1827`: Sambatikila, Soforo
+- `faxian-india-0399`: Darel, Gurupada
 - `humboldt-americas-1799`: Cachipo, Carichana, Caño Pimichín, Curataquiche, Esmeralda, Javita, the mouth of the Sinú, San Francisco Solano, Santa Bárbara, Villa del Pao
 - `nain-singh-lhasa-1865`: Chushul, Nanganche Jong, Pena Jong, Phuncholing
+- `niebuhr-arabia-1761`: Ghalefka, Hes, Seijan, Mauschid, Lauwar
 - `park-niger-1795`: Baniserile, Jarra, Kolor, Kooniakary, Sibidooloo
+- `rasmussen-fifth-thule-1921`: Berthie Harbour, Tree River, Atkinson Point
 - `roosevelt-rondon-river-of-doubt-1913`: Utiarity and the six places down the River of Doubt

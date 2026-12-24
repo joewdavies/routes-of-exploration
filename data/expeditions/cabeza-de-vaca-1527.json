@@ -481,6 +481,16 @@
           "ref": "Bandelier 1905: p. 185"
         },
         {
+          "lon": -31.105,
+          "lat": 39.697,
+          "basis": "gazetteer",
+          "place": "Corvo (the island called of the Raven)",
+          "note": "Passed the day after the ship reached the longitude of the Azores, by the account's reckoning.",
+          "ref": "Bandelier 1905: p. 185",
+          "source": "bandelier",
+          "coordSource": "wikidata"
+        },
+        {
           "lon": -27.215,
           "lat": 38.656,
           "basis": "gazetteer",

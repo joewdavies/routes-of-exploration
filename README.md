@@ -49,4 +49,4 @@ Not connected with the books or websites called "Atlas of Exploration". How the 
 ## Licence
 
 The code is under the [MIT licence](LICENSE). The expedition data and texts are under [CC BY 4.0](data/LICENSE.md), apart from
-28 positions from OpenStreetMap. The land, map library and typeface keep the licences listed above.
+38 positions from OpenStreetMap. The land, map library and typeface keep the licences listed above.

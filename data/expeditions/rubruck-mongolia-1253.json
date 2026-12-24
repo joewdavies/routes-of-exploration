@@ -236,6 +236,15 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 48.45,
+          "lat": 39.7,
+          "basis": "gazetteer",
+          "place": "Plain of Moan (Mugan)",
+          "ref": "Rockhill 1900, pp. 263-264: the day after Samag",
+          "source": "rockhill",
+          "coordSource": "wikidata"
+        },
+        {
           "lon": 45.412,
           "lat": 39.209,
           "basis": "gazetteer",
@@ -292,6 +301,24 @@
           "place": "Curta (Corycus)",
           "ref": "Rockhill, Itinerary pp. xlv-xlvi",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 35.812,
+          "lat": 37.451,
+          "basis": "gazetteer",
+          "place": "Assis (Sis)",
+          "ref": "Rockhill 1900, p. 278: the court of the king of Armenia's father",
+          "source": "rockhill",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 35.792,
+          "lat": 36.768,
+          "basis": "gazetteer",
+          "place": "Auax (Ayas)",
+          "ref": "Rockhill 1900, p. 278: the port from which William crossed to Cyprus",
+          "source": "rockhill",
+          "coordSource": "wikidata"
         }
       ]
     },
@@ -302,21 +329,58 @@
       "source": "rockhill",
       "waypoints": [
         {
-          "lon": 34.154,
-          "lat": 36.465,
+          "lon": 35.792,
+          "lat": 36.768,
           "basis": "gazetteer",
-          "place": "Curta (Corycus)",
-          "ref": "Rockhill, Itinerary pp. xlv-xlvi",
+          "place": "Auax (Ayas)",
+          "ref": "Rockhill 1900, p. 278",
+          "source": "rockhill",
           "coordSource": "wikidata"
         },
         {
-          "lon": 33.633,
-          "lat": 34.917,
+          "lon": 33.365,
+          "lat": 35.172,
           "basis": "gazetteer",
-          "place": "Cyprus (port not named)",
+          "place": "Nicosia, Cyprus",
           "date": "1255-06-16",
-          "ref": "Rockhill, Itinerary pp. xlv-xlvi",
+          "ref": "Rockhill 1900, p. 278 and Itinerary p. xlvi: reached Cyprus 16 June",
+          "source": "rockhill",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 33.68,
+          "lat": 34.86,
+          "basis": "shaping"
+        },
+        {
+          "lon": 34.15,
+          "lat": 34.88,
+          "basis": "shaping"
+        },
+        {
+          "lon": 35.93,
+          "lat": 36.12,
+          "basis": "shaping"
+        },
+        {
+          "lon": 36.182,
+          "lat": 36.205,
+          "basis": "gazetteer",
+          "place": "Antioch",
+          "date": "1255-06-29",
+          "ref": "Rockhill 1900, Itinerary p. xlvi: at Antioch 29 June",
+          "source": "rockhill",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 35.93,
+          "lat": 36.12,
+          "basis": "shaping"
+        },
+        {
+          "lon": 35.6,
+          "lat": 35.5,
+          "basis": "shaping"
         },
         {
           "lon": 35.834,

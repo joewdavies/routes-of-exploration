@@ -45,6 +45,12 @@
       "title": "Wikidata, coordinate locations (P625)",
       "url": "https://www.wikidata.org/",
       "licence": "CC0 1.0"
+    },
+    {
+      "id": "openstreetmap",
+      "title": "OpenStreetMap, place locations (Nominatim)",
+      "url": "https://www.openstreetmap.org/copyright",
+      "licence": "ODbL 1.0"
     }
   ],
   "legs": [
@@ -64,6 +70,26 @@
           "ref": "Record, ch. 1",
           "coordSource": "wikidata",
           "stop": true
+        },
+        {
+          "lon": 103.832,
+          "lat": 36.062,
+          "basis": "gazetteer",
+          "place": "K'een-kwei's kingdom (Lanzhou area)",
+          "note": "The capital of this kingdom of Western Qin lay near modern Lanzhou.",
+          "ref": "Record, ch. 1",
+          "source": "legge",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 102.399,
+          "lat": 36.48,
+          "basis": "gazetteer",
+          "place": "Now-t'an's kingdom (Ledu)",
+          "note": "Ledu was the capital of the Southern Liang kingdom.",
+          "ref": "Record, ch. 1",
+          "source": "legge",
+          "coordSource": "wikidata"
         },
         {
           "lon": 100.455,
@@ -124,6 +150,16 @@
           "place": "Khotan",
           "ref": "Record, ch. 3",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 73.618,
+          "lat": 35.662,
+          "basis": "gazetteer",
+          "place": "T'o-leih (Darel)",
+          "note": "Legge identifies T'o-leih with Darel.",
+          "ref": "Record, ch. 6",
+          "source": "legge",
+          "coordSource": "openstreetmap"
         },
         {
           "lon": 72.362,
@@ -192,6 +228,16 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 82.204,
+          "lat": 26.799,
+          "basis": "gazetteer",
+          "place": "Sha-che (Saketa, Ayodhya)",
+          "note": "Legge follows Cunningham in taking Sha-che for Saketa; this is not certain.",
+          "ref": "Record, ch. 19",
+          "source": "legge",
+          "coordSource": "wikidata"
+        },
+        {
           "lon": 82.051,
           "lat": 27.517,
           "basis": "gazetteer",
@@ -205,6 +251,25 @@
           "basis": "gazetteer",
           "place": "Kapilavastu",
           "ref": "Record, ch. 22",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 83.276,
+          "lat": 27.481,
+          "basis": "gazetteer",
+          "place": "Lumbini",
+          "ref": "Record, ch. 22",
+          "source": "legge",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 83.667,
+          "lat": 27.533,
+          "basis": "gazetteer",
+          "place": "Rama (Ramagrama)",
+          "note": "The site of the Ramagrama stupa is the usual identification.",
+          "ref": "Record, ch. 23",
+          "source": "legge",
           "coordSource": "wikidata"
         },
         {
@@ -248,6 +313,16 @@
           "place": "Gaya",
           "ref": "Record, ch. 31",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 85.3,
+          "lat": 24.547,
+          "basis": "gazetteer",
+          "place": "Mount Gurupada, Cock's-foot (Gurpa?)",
+          "note": "Usually identified with Gurpa; other hills have been proposed.",
+          "ref": "Record, ch. 33",
+          "source": "legge",
+          "coordSource": "openstreetmap"
         },
         {
           "lon": 83.013,

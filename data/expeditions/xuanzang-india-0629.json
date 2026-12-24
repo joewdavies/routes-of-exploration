@@ -238,6 +238,16 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 69.006,
+          "lat": 39.911,
+          "basis": "gazetteer",
+          "place": "Sutrishna (Su-tu-li-sse-na)",
+          "note": "Identification follows the usual one since Cunningham; it is not certain.",
+          "ref": "Beal, Life, Book II",
+          "source": "life",
+          "coordSource": "wikidata"
+        },
+        {
           "lon": 66.976,
           "lat": 39.655,
           "basis": "gazetteer",
@@ -433,6 +443,35 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 77.354,
+          "lat": 30.142,
+          "basis": "gazetteer",
+          "place": "Srughna (Sugh)",
+          "note": "Identification follows the usual one since Cunningham; it is not certain.",
+          "ref": "Beal, Life, Book II",
+          "source": "life",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 78.13,
+          "lat": 29.5,
+          "basis": "gazetteer",
+          "place": "Matipura (Mandawar)",
+          "note": "Identification follows the usual one since Cunningham; it is not certain.",
+          "ref": "Beal, Life, Book II",
+          "source": "life",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 79.136,
+          "lat": 28.371,
+          "basis": "gazetteer",
+          "place": "Ahikshetra",
+          "ref": "Beal, Life, Book II",
+          "source": "life",
+          "coordSource": "wikidata"
+        },
+        {
           "lon": 79.271,
           "lat": 27.334,
           "basis": "gazetteer",
@@ -603,11 +642,41 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 87.84,
+          "lat": 25.05,
+          "basis": "gazetteer",
+          "place": "Kajughira (near Rajmahal)",
+          "note": "Identification follows the usual one since Cunningham; it is not certain.",
+          "ref": "Beal, Life, Book IV",
+          "source": "life",
+          "coordSource": "wikidata"
+        },
+        {
           "lon": 89.343,
           "lat": 24.961,
           "basis": "gazetteer",
           "place": "Mahasthangarh (Pundravardhana)",
           "ref": "Beal, Life, Book IV",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 88.19,
+          "lat": 24.029,
+          "basis": "gazetteer",
+          "place": "Karnasuvarna",
+          "note": "Identification follows the usual one since Cunningham; it is not certain.",
+          "ref": "Beal, Life, Book IV",
+          "source": "life",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 91.138,
+          "lat": 23.426,
+          "basis": "gazetteer",
+          "place": "Samatata (Mainamati area)",
+          "note": "Samatata is a country; Mainamati, one of its old centres, stands for it.",
+          "ref": "Beal, Life, Book IV",
+          "source": "life",
           "coordSource": "wikidata"
         },
         {
@@ -636,12 +705,42 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 86.333,
+          "lat": 20.85,
+          "basis": "gazetteer",
+          "place": "U-cha (Odisha, near Jajpur)",
+          "note": "Identification follows the usual one since Cunningham; it is not certain.",
+          "ref": "Beal, Life, Book IV",
+          "source": "life",
+          "coordSource": "wikidata"
+        },
+        {
           "lon": 85.07,
           "lat": 19.38,
           "basis": "gazetteer",
           "place": "Ganjam (Konyodha)",
           "note": "Beal offers Ganjam with a question mark.",
           "ref": "Beal, Life, Book IV",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 82.186,
+          "lat": 21.345,
+          "basis": "gazetteer",
+          "place": "Southern Kosala (Sirpur?)",
+          "note": "The capital of this Kosala has several proposed sites.",
+          "ref": "Beal, Life, Book IV",
+          "source": "life",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 81.107,
+          "lat": 16.809,
+          "basis": "gazetteer",
+          "place": "Andhra (Pedavegi, near Eluru)",
+          "note": "Identification follows the usual one since Cunningham; it is not certain.",
+          "ref": "Beal, Life, Book IV",
+          "source": "life",
           "coordSource": "wikidata"
         },
         {

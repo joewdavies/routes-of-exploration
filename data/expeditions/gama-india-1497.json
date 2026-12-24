@@ -133,6 +133,16 @@
           "stop": true
         },
         {
+          "lon": 17.6,
+          "lat": -32.9,
+          "basis": "shaping"
+        },
+        {
+          "lon": 18.15,
+          "lat": -34.1,
+          "basis": "shaping"
+        },
+        {
           "lon": 18.472,
           "lat": -34.358,
           "basis": "gazetteer",
@@ -156,9 +166,18 @@
           "coordSource": "wikidata"
         },
         {
-          "lon": 26.375,
-          "lat": -34.125,
+          "lon": 25.875,
+          "lat": -34.375,
           "basis": "shaping"
+        },
+        {
+          "lon": 26.624,
+          "lat": -33.718,
+          "basis": "gazetteer",
+          "place": "Last pillar of Dias (Kwaaihoek)",
+          "date": "1497-12-16",
+          "ref": "Journal (Ravenstein), 16 December and editor's note",
+          "coordSource": "wikidata"
         },
         {
           "lon": 27.131,
@@ -170,14 +189,44 @@
           "coordSource": "wikidata"
         },
         {
-          "lon": 30.875,
-          "lat": -31.125,
+          "lon": 27.4,
+          "lat": -34.2,
+          "basis": "derived",
+          "date": "1497-12-19",
+          "note": "The journal says they stood out to sea and tacked until 19 December, without a position; placed offshore between the Rio do Infante and Cross Island.",
+          "ref": "Journal (Ravenstein), 17-19 December"
+        },
+        {
+          "lon": 25.77,
+          "lat": -33.8,
+          "basis": "gazetteer",
+          "place": "Cross Island (St Croix, Algoa Bay)",
+          "date": "1497-12-20",
+          "ref": "Journal (Ravenstein), 20 December and editor's note",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 28.375,
+          "lat": -33.625,
           "basis": "shaping"
         },
         {
-          "lon": 37.125,
-          "lat": -21.375,
-          "basis": "shaping"
+          "lon": 30.6,
+          "lat": -30.7,
+          "basis": "derived",
+          "place": "Coast of Natal",
+          "date": "1497-12-25",
+          "note": "The journal gives 70 leagues of new coast by Christmas; taken as 4 degrees (17.5 leagues each, as the editor reckons) along the coast beyond the Rio do Infante and placed offshore.",
+          "ref": "Journal (Ravenstein), 25 December"
+        },
+        {
+          "lon": 35.6,
+          "lat": -24.7,
+          "basis": "derived",
+          "place": "Terra da Boa Gente",
+          "date": "1498-01-11",
+          "note": "The editor identifies the anchorage with the Zavora river; placed just off Zavora (Wikidata).",
+          "ref": "Journal (Ravenstein), 11-16 January and editor's note"
         },
         {
           "lon": 36.887,
@@ -191,8 +240,17 @@
           "stop": true
         },
         {
-          "lon": 40.125,
-          "lat": -16.625,
+          "lon": 39.4,
+          "lat": -17.35,
+          "basis": "derived",
+          "place": "Off the Primeiras islands",
+          "date": "1498-02-25",
+          "note": "Sailing north-east well off the land they found three islands out in the open, which the editor identifies with the Primeiras; placed just seaward of that group (Wikidata).",
+          "ref": "Journal (Ravenstein), 25 February and editor's note"
+        },
+        {
+          "lon": 40.875,
+          "lat": -15.375,
           "basis": "shaping"
         },
         {
@@ -207,13 +265,35 @@
           "stop": true
         },
         {
-          "lon": 40.625,
-          "lat": -9.875,
-          "basis": "shaping"
+          "lon": 40.85,
+          "lat": -12.3,
+          "basis": "derived",
+          "place": "Ilha do Açoutado (Kerimba islands)",
+          "date": "1498-04-01",
+          "note": "The editor identifies these as the Kerimba islands; the ships kept outside them, so placed offshore of the Quirimbas (Wikidata).",
+          "ref": "Journal (Ravenstein), 1 April"
         },
         {
-          "lon": 39.875,
-          "lat": -4.625,
+          "lon": 40.75,
+          "lat": -10.65,
+          "basis": "derived",
+          "place": "Off Cape Delgado",
+          "date": "1498-04-02",
+          "note": "The editor identifies them as islands off Cape Delgado; placed offshore of the cape (Wikidata).",
+          "ref": "Journal (Ravenstein), 2 April"
+        },
+        {
+          "lon": 39.75,
+          "lat": -8.85,
+          "basis": "derived",
+          "place": "Off Kilwa",
+          "date": "1498-04-04",
+          "note": "The pilots said an island had been left three leagues behind, which the editor identifies as Kilwa; he puts the ship near 8 degrees 50 minutes south.",
+          "ref": "Journal (Ravenstein), 4 April and editor's note"
+        },
+        {
+          "lon": 39.625,
+          "lat": -4.375,
           "basis": "shaping"
         },
         {

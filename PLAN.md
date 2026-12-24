@@ -50,7 +50,7 @@ Single tracker for the project. Keep under a page; update at each handover.
   takes sea legs the shortest way round the land.
 - **Points between waypoints every 2 degrees**: own code and data stay under the 200 KB budget (about 187 KB gzipped).
 - **Static pages** come from a Vite plugin, `scripts/pages.ts`. The site address is set once, in `.env`.
-- **Licences** (Joe): MIT for the code, CC BY 4.0 for the data, except 28 OpenStreetMap positions (`data/LICENSE.md`).
+- **Licences** (Joe): MIT for the code, CC BY 4.0 for the data, except 38 OpenStreetMap positions (`data/LICENSE.md`).
 - **`party` on a leg** heads its stops where an expedition split up.
 - TypeScript 6.0, because typescript-eslint does not support 7 yet.
 - Browser tests use installed Chrome for real GPU timings. Playwright's full Chromium does not start on this machine.
@@ -60,18 +60,18 @@ Single tracker for the project. Keep under a page; update at each handover.
 - Amundsen's longitudes on the polar march are Framheim's meridian; the book prints only latitudes. Fram's course
   from Gough Island to 150 E is conjectural.
 - Franklin: Stromness and Whalefish dates are weakly sourced. Nansen's spring 1895 longitudes are kept as printed, about
-  6 degrees too far west. Lewis and Clark: straight lines between camps, not river bends.
+  6 degrees too far west. Mackenzie overland and Bellingshausen in the ice are rough.
 - Ibn Battuta follows an abridged 1829 translation: the order of places is not always a true itinerary. Several medieval
   place names are only partly matched to modern ones. Zheng He's detached squadrons rest on Dreyer as cited by Wikipedia.
-- Weakest routes: Hanno, Nearchus and Leif Erikson (places disputed); Ibn Fadlan, Hasekura, Shirase, Norge and Kon-Tiki (Wikipedia
+- Weakest routes: Hanno, Nearchus and Leif Erikson (places disputed); Ibn Fadlan, Hasekura, Shirase, Norge (Wikipedia
   only); Magellan's Pacific longitudes are our dead reckoning; Peary's and Scott's ice marches use an assumed meridian.
 - No physical phone or screen reader tested.
 - Gaps are left open where a source names no stations (Dunhuang to Chang'an, Ibn Battuta's Sumatra to China).
 - Ross and Amundsen were checked against OCR text, not page scans.
 - MapLibre zoom rises with latitude, so the same zoom shows a far bigger globe at the poles: fit views by size.
 
-## Route detail (branch `detail`)
-Joe: "make sure that our routes are as accurate and detailed as possible". Done: routes.json holds only real points and the
-browser curves them; nine voyages follow transcribed daily logs (Open Government Licence); river legs follow Natural Earth.
-In progress: three Sonnet agents add positions from printed journals (`.cache/kit/BRIEF2.md`, `enrich.py`; batches g, h, i).
-Then: review each batch, credits in README/About/data README, size, screenshots, all e2e, merge, verify live.
+## Route detail
+Joe: "make sure that our routes are as accurate and detailed as possible". Done in two rounds: `routes.json` holds only real points
+and the browser curves them; nine voyages follow transcribed daily logs (Open Government Licence); river legs follow Natural
+Earth (`scripts/river-route.ts`); others were filled in from printed journals. Sourced positions: 2276 to 6048, with 39 of 60
+expeditions fuller. The rest have a thin record or no usable source yet: amundsen-south-pole-1910, bougainville-round-the-world-1766, cabeza-de-vaca-1527, caillie-timbuktu-1827, dias-cape-of-good-hope-1487, franklin-northwest-passage-1845, hanno-west-africa-0500bce, hasekura-embassy-1613, hokulea-tahiti-1976, ibn-battuta-travels-1325, leif-erikson-vinland-1000, lewis-clark-1804, marquette-jolliet-1673, nearchus-0326bce, nikitin-india-1466, norge-airship-1926, orellana-amazon-1541, rabban-bar-sauma-1275, shirase-antarctic-1910, zhang-qian-0138bce, zheng-he-seventh-voyage-1431.

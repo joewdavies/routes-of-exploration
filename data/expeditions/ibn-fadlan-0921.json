@@ -39,6 +39,13 @@
       "title": "Wikidata, coordinate locations (P625)",
       "url": "https://www.wikidata.org/",
       "licence": "CC0 1.0"
+    },
+    {
+      "id": "risala",
+      "title": "Ibn Fadlan, Risala (Arabic text, Arabic Wikisource)",
+      "url": "https://ar.wikisource.org/wiki/%D8%B1%D8%AD%D9%84%D8%A9_%D8%A7%D8%A8%D9%86_%D9%81%D8%B6%D9%84%D8%A7%D9%86",
+      "licence": "Public domain (tenth-century text); site CC BY-SA 4.0",
+      "author": "Ahmad ibn Fadlan"
     }
   ],
   "legs": [
@@ -61,6 +68,42 @@
           "stop": true
         },
         {
+          "lon": 45.855,
+          "lat": 34.465,
+          "basis": "gazetteer",
+          "place": "Hulwan (near Sarpol-e Zahab)",
+          "ref": "Ibn Fadlan, Risala, opening chapter on the road through Persia and Turkestan",
+          "source": "risala",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 47.069,
+          "lat": 34.317,
+          "basis": "gazetteer",
+          "place": "Qirmisin (Kermanshah)",
+          "ref": "Ibn Fadlan, Risala, opening chapter on the road through Persia and Turkestan",
+          "source": "risala",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 48.517,
+          "lat": 34.8,
+          "basis": "gazetteer",
+          "place": "Hamadhan",
+          "ref": "Ibn Fadlan, Risala, opening chapter on the road through Persia and Turkestan",
+          "source": "risala",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 50.357,
+          "lat": 35.021,
+          "basis": "gazetteer",
+          "place": "Sawa",
+          "ref": "Ibn Fadlan, Risala, opening chapter on the road through Persia and Turkestan",
+          "source": "risala",
+          "coordSource": "wikidata"
+        },
+        {
           "lon": 51.434,
           "lat": 35.597,
           "basis": "gazetteer",
@@ -69,11 +112,84 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 52.333,
+          "lat": 35.217,
+          "basis": "gazetteer",
+          "place": "Khuwar of Rayy (near Garmsar)",
+          "note": "Khuwar was the town of the district now around Garmsar.",
+          "ref": "Ibn Fadlan, Risala, opening chapter on the road through Persia and Turkestan",
+          "source": "risala",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 53.383,
+          "lat": 35.583,
+          "basis": "gazetteer",
+          "place": "Simnan",
+          "ref": "Ibn Fadlan, Risala, opening chapter on the road through Persia and Turkestan",
+          "source": "risala",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 54.348,
+          "lat": 36.168,
+          "basis": "gazetteer",
+          "place": "Damghan",
+          "ref": "Ibn Fadlan, Risala, opening chapter on the road through Persia and Turkestan",
+          "source": "risala",
+          "coordSource": "wikidata"
+        },
+        {
           "lon": 58.796,
           "lat": 36.213,
           "basis": "gazetteer",
           "place": "Nishapur",
           "ref": "Russian article on Ibn Fadlan, section \"Journey\"",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 61.158,
+          "lat": 36.545,
+          "basis": "gazetteer",
+          "place": "Sarakhs",
+          "ref": "Ibn Fadlan, Risala, opening chapter on the road through Persia and Turkestan",
+          "source": "risala",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 62.193,
+          "lat": 37.663,
+          "basis": "gazetteer",
+          "place": "Merv",
+          "ref": "Ibn Fadlan, Risala, opening chapter on the road through Persia and Turkestan",
+          "source": "risala",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 63.567,
+          "lat": 39.1,
+          "basis": "gazetteer",
+          "place": "Amul (Türkmenabat)",
+          "ref": "Ibn Fadlan, Risala, opening chapter on the road through Persia and Turkestan",
+          "source": "risala",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 63.6,
+          "lat": 39.167,
+          "basis": "gazetteer",
+          "place": "Afirabr, across the Oxus (Farap)",
+          "ref": "Ibn Fadlan, Risala, opening chapter on the road through Persia and Turkestan",
+          "source": "risala",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 64.012,
+          "lat": 39.587,
+          "basis": "gazetteer",
+          "place": "Baykand (Paikend)",
+          "ref": "Ibn Fadlan, Risala, opening chapter on the road through Persia and Turkestan",
+          "source": "risala",
           "coordSource": "wikidata"
         },
         {
