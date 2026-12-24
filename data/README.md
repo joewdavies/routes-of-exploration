@@ -12,6 +12,10 @@ One JSON file per expedition in `expeditions/`, named after its `id`. The schema
   `documented` leg may contain at most 30%, and each must lie within 600 km of a neighbour. They must not stand
   in for an unknown course across open sea. Join the two ends with a `conjectural` leg instead (`scripts/sea-route.ts`
   adds the points that round the capes), or leave a gap.
+- `river` points follow the mapped river, from Natural Earth, between places on a `river` leg. `scripts/river-route.ts`
+  adds them; it is the modern course, and Natural Earth simplifies the bends.
+- Daily positions come from the ship's log where one is printed or transcribed, minus those that would move the line by less
+  than about 8 km. Dead reckoning corrected between known positions is `derived`, with a note.
 - `party` on a leg names the group that travelled it, where an expedition split up; it heads their stops.
 - `ref` must let a reader find the statement: journal date, chapter or page.
 - `documented`: the source gives positions or an unbroken chain of named places. `approximate`: the course is

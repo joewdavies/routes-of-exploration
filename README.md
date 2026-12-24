@@ -37,7 +37,9 @@ To add one, write the file, run `node scripts/sea-route.ts <id>` to keep sea leg
 
 - Expedition facts and positions: mostly public domain journals and translations, with Wikipedia (CC BY-SA 4.0, facts only) and
   Wikidata (CC0). Each expedition lists its own; the site's About page lists them all.
-- Land and ice shelves: [Natural Earth](https://www.naturalearthdata.com/), public domain.
+- Daily positions of nine voyages: ship logs [transcribed for climate research](https://oldweather.github.io/Expeditions/) by ACRE
+  and the Met Office, [Open Government Licence v2.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/2/).
+- Land, ice shelves and rivers: [Natural Earth](https://www.naturalearthdata.com/), public domain.
 - Map: [MapLibre GL JS](https://maplibre.org/), BSD 3-Clause.
 - Typeface: [Familjen Grotesk](https://github.com/Familjen-Sthlm/Familjen-Grotesk), SIL Open Font Licence 1.1. The byline is set in
   [Caveat](https://github.com/googlefonts/caveat), under the same licence (`src/assets/caveat-OFL.txt`).
