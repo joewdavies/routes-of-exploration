@@ -457,6 +457,61 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 32.578,
+          "lat": 30.011,
+          "basis": "river"
+        },
+        {
+          "lon": 32.561,
+          "lat": 30.182,
+          "basis": "river"
+        },
+        {
+          "lon": 32.538,
+          "lat": 30.243,
+          "basis": "river"
+        },
+        {
+          "lon": 32.431,
+          "lat": 30.29,
+          "basis": "river"
+        },
+        {
+          "lon": 32.36,
+          "lat": 30.424,
+          "basis": "river"
+        },
+        {
+          "lon": 32.323,
+          "lat": 30.541,
+          "basis": "river"
+        },
+        {
+          "lon": 32.297,
+          "lat": 30.566,
+          "basis": "river"
+        },
+        {
+          "lon": 32.334,
+          "lat": 30.645,
+          "basis": "river"
+        },
+        {
+          "lon": 32.344,
+          "lat": 30.721,
+          "basis": "river"
+        },
+        {
+          "lon": 32.318,
+          "lat": 30.813,
+          "basis": "river"
+        },
+        {
+          "lon": 32.303,
+          "lat": 31.257,
+          "basis": "river"
+        },
+        {
           "lon": 32.306,
           "lat": 31.262,
           "basis": "gazetteer",

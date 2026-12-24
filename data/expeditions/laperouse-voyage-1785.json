@@ -68,13 +68,20 @@
       "title": "Wikidata, coordinate locations (P625)",
       "url": "https://www.wikidata.org/",
       "licence": "CC0 1.0"
+    },
+    {
+      "id": "log",
+      "title": "Daily weather and position log of the Boussole, transcribed for climate research",
+      "author": "ACRE and the Met Office (P. Brohan and others)",
+      "url": "https://oldweather.github.io/Expeditions/voyages/Boussole_1785-88.html",
+      "licence": "Open Government Licence v2.0"
     }
   ],
   "legs": [
     {
       "id": "to-chile",
       "mode": "sea",
-      "certainty": "approximate",
+      "certainty": "documented",
       "source": "v1",
       "waypoints": [
         {
@@ -89,6 +96,66 @@
           "stop": true
         },
         {
+          "lon": -7.22,
+          "lat": 46.93,
+          "basis": "derived",
+          "date": "1785-08-03",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": -8.22,
+          "lat": 45.56,
+          "basis": "derived",
+          "date": "1785-08-04",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": -8.72,
+          "lat": 44.25,
+          "basis": "logged",
+          "date": "1785-08-05",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -12.41,
+          "lat": 38.98,
+          "basis": "logged",
+          "date": "1785-08-08",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -13.45,
+          "lat": 34.67,
+          "basis": "derived",
+          "date": "1785-08-10",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": -14.01,
+          "lat": 33.03,
+          "basis": "logged",
+          "date": "1785-08-11",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -16.28,
+          "lat": 32.98,
+          "basis": "derived",
+          "date": "1785-08-13",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
           "lon": -16.917,
           "lat": 32.65,
           "basis": "gazetteer",
@@ -96,6 +163,32 @@
           "date": "1785-08-13",
           "ref": "Voyage (1799), vol. 1",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": -16.48,
+          "lat": 31.47,
+          "basis": "derived",
+          "date": "1785-08-17",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": -15.83,
+          "lat": 30.3,
+          "basis": "logged",
+          "date": "1785-08-18",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -16.38,
+          "lat": 28.53,
+          "basis": "derived",
+          "date": "1785-08-19",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
         },
         {
           "lon": -16.606,
@@ -107,9 +200,200 @@
           "coordSource": "wikidata"
         },
         {
-          "lon": -17.625,
-          "lat": 14.375,
-          "basis": "shaping"
+          "lon": -17.32,
+          "lat": 25.62,
+          "basis": "derived",
+          "date": "1785-09-01",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": -17.37,
+          "lat": 23.93,
+          "basis": "derived",
+          "date": "1785-09-02",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": -18.79,
+          "lat": 22.22,
+          "basis": "derived",
+          "date": "1785-09-03",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": -19.29,
+          "lat": 21.3,
+          "basis": "derived",
+          "date": "1785-09-04",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": -19.97,
+          "lat": 19.43,
+          "basis": "logged",
+          "date": "1785-09-05",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -20.24,
+          "lat": 17.57,
+          "basis": "derived",
+          "date": "1785-09-06",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": -20.23,
+          "lat": 16.27,
+          "basis": "logged",
+          "date": "1785-09-07",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -19.88,
+          "lat": 14.2,
+          "basis": "derived",
+          "date": "1785-09-10",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": -19.82,
+          "lat": 12.15,
+          "basis": "logged",
+          "date": "1785-09-13",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -19.63,
+          "lat": 11.03,
+          "basis": "logged",
+          "date": "1785-09-14",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -19.3,
+          "lat": 10.37,
+          "basis": "derived",
+          "date": "1785-09-15",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": -18.41,
+          "lat": 9.17,
+          "basis": "derived",
+          "date": "1785-09-16",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": -17.44,
+          "lat": 8.5,
+          "basis": "logged",
+          "date": "1785-09-17",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -16.6,
+          "lat": 7.62,
+          "basis": "logged",
+          "date": "1785-09-18",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -16.54,
+          "lat": 7.05,
+          "basis": "logged",
+          "date": "1785-09-19",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -16.19,
+          "lat": 6.12,
+          "basis": "derived",
+          "date": "1785-09-20",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": -15.61,
+          "lat": 5.35,
+          "basis": "derived",
+          "date": "1785-09-21",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": -14.51,
+          "lat": 4.7,
+          "basis": "derived",
+          "date": "1785-09-22",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": -13.83,
+          "lat": 3.68,
+          "basis": "logged",
+          "date": "1785-09-23",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -13.08,
+          "lat": 2.9,
+          "basis": "derived",
+          "date": "1785-09-24",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": -12.13,
+          "lat": 2.37,
+          "basis": "logged",
+          "date": "1785-09-25",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -13.28,
+          "lat": 1.65,
+          "basis": "logged",
+          "date": "1785-09-26",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -15.18,
+          "lat": 0.83,
+          "basis": "logged",
+          "date": "1785-09-28",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
         },
         {
           "lon": -15.663,
@@ -118,6 +402,208 @@
           "place": "Crossing the equator",
           "date": "1785-09-29",
           "ref": "Voyage (1799), vol. 1, 29 September 1785 (18 degrees west of Paris)"
+        },
+        {
+          "lon": -16.86,
+          "lat": -0.7,
+          "basis": "logged",
+          "date": "1785-09-30",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -18.71,
+          "lat": -4.28,
+          "basis": "logged",
+          "date": "1785-10-03",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -19.87,
+          "lat": -6.83,
+          "basis": "logged",
+          "date": "1785-10-05",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -20.68,
+          "lat": -8.08,
+          "basis": "logged",
+          "date": "1785-10-06",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -22.56,
+          "lat": -12.23,
+          "basis": "derived",
+          "date": "1785-10-09",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": -23.44,
+          "lat": -14.48,
+          "basis": "logged",
+          "date": "1785-10-11",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -25.81,
+          "lat": -18.65,
+          "basis": "logged",
+          "date": "1785-10-14",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -26.53,
+          "lat": -20.38,
+          "basis": "logged",
+          "date": "1785-10-15",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -29.05,
+          "lat": -20.65,
+          "basis": "derived",
+          "date": "1785-10-17",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": -28.98,
+          "lat": -20.65,
+          "basis": "logged",
+          "date": "1785-10-18",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -30.78,
+          "lat": -21.02,
+          "basis": "derived",
+          "date": "1785-10-19",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": -32.04,
+          "lat": -20.55,
+          "basis": "derived",
+          "date": "1785-10-20",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": -35.2,
+          "lat": -20.48,
+          "basis": "logged",
+          "date": "1785-10-23",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -37.61,
+          "lat": -23.43,
+          "basis": "logged",
+          "date": "1785-10-25",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -38.6,
+          "lat": -24.18,
+          "basis": "logged",
+          "date": "1785-10-26",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -39.1,
+          "lat": -25.05,
+          "basis": "logged",
+          "date": "1785-10-27",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -39.56,
+          "lat": -24.75,
+          "basis": "logged",
+          "date": "1785-10-28",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -40.55,
+          "lat": -24.82,
+          "basis": "derived",
+          "date": "1785-10-29",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": -43.01,
+          "lat": -25.95,
+          "basis": "derived",
+          "date": "1785-10-31",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": -45.55,
+          "lat": -27.55,
+          "basis": "derived",
+          "date": "1785-11-02",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": -46.83,
+          "lat": -27.5,
+          "basis": "derived",
+          "date": "1785-11-03",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": -46.98,
+          "lat": -27.18,
+          "basis": "derived",
+          "date": "1785-11-04",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": -47.47,
+          "lat": -26.85,
+          "basis": "logged",
+          "date": "1785-11-05",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -47.6,
+          "lat": -27.33,
+          "basis": "derived",
+          "date": "1785-11-06",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
         },
         {
           "lon": -48.479,
@@ -129,11 +615,607 @@
           "coordSource": "wikidata"
         },
         {
-          "lon": -31.663,
-          "lat": -44.633,
+          "lon": -47.75,
+          "lat": -27.34,
+          "basis": "derived",
+          "date": "1785-11-11",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": -47.87,
+          "lat": -27.34,
+          "basis": "derived",
+          "date": "1785-11-15",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": -47.98,
+          "lat": -27.35,
+          "basis": "derived",
+          "date": "1785-11-19",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": -47.24,
+          "lat": -27.45,
+          "basis": "derived",
+          "date": "1785-11-20",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": -46.54,
+          "lat": -27.98,
+          "basis": "logged",
+          "date": "1785-11-21",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -46.27,
+          "lat": -28.87,
+          "basis": "derived",
+          "date": "1785-11-22",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": -45.32,
+          "lat": -30.83,
+          "basis": "logged",
+          "date": "1785-11-23",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -43.29,
+          "lat": -32.58,
+          "basis": "logged",
+          "date": "1785-11-25",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -42.36,
+          "lat": -33.6,
+          "basis": "derived",
+          "date": "1785-11-26",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": -41.32,
+          "lat": -35.05,
+          "basis": "derived",
+          "date": "1785-11-27",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": -41.83,
+          "lat": -35.4,
+          "basis": "logged",
+          "date": "1785-11-28",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -40.64,
+          "lat": -35.73,
+          "basis": "logged",
+          "date": "1785-11-29",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -37.14,
+          "lat": -37.63,
+          "basis": "logged",
+          "date": "1785-12-01",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -34.22,
+          "lat": -40.02,
+          "basis": "derived",
+          "date": "1785-12-03",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": -33.01,
+          "lat": -40.82,
+          "basis": "derived",
+          "date": "1785-12-04",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": -32.57,
+          "lat": -42.52,
+          "basis": "derived",
+          "date": "1785-12-05",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": -31.9,
+          "lat": -43.8,
+          "basis": "derived",
+          "date": "1785-12-06",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": -30.81,
+          "lat": -44.57,
           "basis": "logged",
           "date": "1785-12-07",
-          "ref": "Voyage (1799), vol. 1, 7 December 1785 (34 degrees west of Paris)"
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -31.38,
+          "lat": -45.05,
+          "basis": "derived",
+          "date": "1785-12-08",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": -32.39,
+          "lat": -44.22,
+          "basis": "logged",
+          "date": "1785-12-09",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -32.29,
+          "lat": -44.73,
+          "basis": "derived",
+          "date": "1785-12-10",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": -31.81,
+          "lat": -44.85,
+          "basis": "logged",
+          "date": "1785-12-11",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -32.46,
+          "lat": -44.63,
+          "basis": "derived",
+          "date": "1785-12-12",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": -33.1,
+          "lat": -45.32,
+          "basis": "derived",
+          "date": "1785-12-13",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": -33.2,
+          "lat": -44,
+          "basis": "derived",
+          "date": "1785-12-14",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": -34.1,
+          "lat": -43.45,
+          "basis": "logged",
+          "date": "1785-12-15",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -35.45,
+          "lat": -44.22,
+          "basis": "derived",
+          "date": "1785-12-16",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": -35.76,
+          "lat": -44.7,
+          "basis": "logged",
+          "date": "1785-12-17",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -37.08,
+          "lat": -44.88,
+          "basis": "logged",
+          "date": "1785-12-18",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -38.86,
+          "lat": -44.58,
+          "basis": "derived",
+          "date": "1785-12-19",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": -40.08,
+          "lat": -44.78,
+          "basis": "logged",
+          "date": "1785-12-20",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -41.06,
+          "lat": -44.83,
+          "basis": "derived",
+          "date": "1785-12-21",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": -41.79,
+          "lat": -44.73,
+          "basis": "logged",
+          "date": "1785-12-22",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -42.18,
+          "lat": -43.43,
+          "basis": "derived",
+          "date": "1785-12-23",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": -43.08,
+          "lat": -43.43,
+          "basis": "derived",
+          "date": "1785-12-24",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": -43.88,
+          "lat": -42.38,
+          "basis": "derived",
+          "date": "1785-12-25",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": -44.58,
+          "lat": -42.38,
+          "basis": "derived",
+          "date": "1785-12-26",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": -45.49,
+          "lat": -42.7,
+          "basis": "logged",
+          "date": "1785-12-27",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -45.64,
+          "lat": -42.03,
+          "basis": "logged",
+          "date": "1785-12-28",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -46.62,
+          "lat": -41.75,
+          "basis": "logged",
+          "date": "1785-12-29",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -47,
+          "lat": -42.15,
+          "basis": "logged",
+          "date": "1785-12-30",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -48.28,
+          "lat": -42.32,
+          "basis": "derived",
+          "date": "1785-12-31",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": -48.74,
+          "lat": -41.56,
+          "basis": "logged",
+          "date": "1786-01-01",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -49.85,
+          "lat": -41.48,
+          "basis": "logged",
+          "date": "1786-01-02",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -50.99,
+          "lat": -42.58,
+          "basis": "logged",
+          "date": "1786-01-03",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -52.36,
+          "lat": -42.74,
+          "basis": "logged",
+          "date": "1786-01-04",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -53.39,
+          "lat": -43.64,
+          "basis": "logged",
+          "date": "1786-01-05",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -54.2,
+          "lat": -44.73,
+          "basis": "derived",
+          "date": "1786-01-06",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": -55.04,
+          "lat": -44.92,
+          "basis": "logged",
+          "date": "1786-01-07",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -55.94,
+          "lat": -45.52,
+          "basis": "logged",
+          "date": "1786-01-08",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -57.44,
+          "lat": -46.8,
+          "basis": "logged",
+          "date": "1786-01-09",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -57.78,
+          "lat": -47.78,
+          "basis": "derived",
+          "date": "1786-01-10",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": -58.09,
+          "lat": -48.21,
+          "basis": "logged",
+          "date": "1786-01-11",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -58.91,
+          "lat": -47.97,
+          "basis": "logged",
+          "date": "1786-01-12",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -59.8,
+          "lat": -46.84,
+          "basis": "derived",
+          "date": "1786-01-13",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": -62.31,
+          "lat": -48.92,
+          "basis": "derived",
+          "date": "1786-01-15",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": -62.38,
+          "lat": -49.67,
+          "basis": "logged",
+          "date": "1786-01-16",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -63.5,
+          "lat": -50.08,
+          "basis": "derived",
+          "date": "1786-01-17",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": -64.37,
+          "lat": -50.94,
+          "basis": "logged",
+          "date": "1786-01-18",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -65.31,
+          "lat": -50.25,
+          "basis": "logged",
+          "date": "1786-01-19",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -66.46,
+          "lat": -50.95,
+          "basis": "logged",
+          "date": "1786-01-20",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -66.79,
+          "lat": -51.59,
+          "basis": "derived",
+          "date": "1786-01-21",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": -66.58,
+          "lat": -52.36,
+          "basis": "logged",
+          "date": "1786-01-22",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -65.76,
+          "lat": -53.66,
+          "basis": "logged",
+          "date": "1786-01-23",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -64.34,
+          "lat": -54.58,
+          "basis": "logged",
+          "date": "1786-01-24",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -63.57,
+          "lat": -55.8,
+          "basis": "derived",
+          "date": "1786-01-25",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": -64.7,
+          "lat": -57.98,
+          "basis": "derived",
+          "date": "1786-01-27",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": -65.96,
+          "lat": -57.97,
+          "basis": "logged",
+          "date": "1786-01-28",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -67.28,
+          "lat": -58.37,
+          "basis": "derived",
+          "date": "1786-01-29",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": -67.77,
+          "lat": -57.9,
+          "basis": "derived",
+          "date": "1786-01-30",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": -68.2,
+          "lat": -58.38,
+          "basis": "derived",
+          "date": "1786-01-31",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
         },
         {
           "lon": -67.289,
@@ -145,14 +1227,155 @@
           "coordSource": "wikidata"
         },
         {
-          "lon": -73.375,
-          "lat": -54.375,
-          "basis": "shaping"
+          "lon": -70.43,
+          "lat": -58.4,
+          "basis": "derived",
+          "date": "1786-02-02",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
         },
         {
-          "lon": -76.125,
-          "lat": -48.375,
-          "basis": "shaping"
+          "lon": -72.26,
+          "lat": -58.84,
+          "basis": "derived",
+          "date": "1786-02-03",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": -72.84,
+          "lat": -58.83,
+          "basis": "derived",
+          "date": "1786-02-04",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": -73.69,
+          "lat": -59.81,
+          "basis": "derived",
+          "date": "1786-02-05",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": -75.01,
+          "lat": -60.63,
+          "basis": "logged",
+          "date": "1786-02-06",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -76.34,
+          "lat": -59.33,
+          "basis": "logged",
+          "date": "1786-02-07",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -77.53,
+          "lat": -58.63,
+          "basis": "logged",
+          "date": "1786-02-08",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -80.29,
+          "lat": -57.35,
+          "basis": "logged",
+          "date": "1786-02-09",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -81.45,
+          "lat": -56.02,
+          "basis": "derived",
+          "date": "1786-02-10",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": -81.9,
+          "lat": -53.08,
+          "basis": "logged",
+          "date": "1786-02-12",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -81.68,
+          "lat": -51.28,
+          "basis": "derived",
+          "date": "1786-02-13",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": -80.67,
+          "lat": -48.05,
+          "basis": "derived",
+          "date": "1786-02-15",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": -80.03,
+          "lat": -45.28,
+          "basis": "logged",
+          "date": "1786-02-16",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -79.06,
+          "lat": -43.42,
+          "basis": "logged",
+          "date": "1786-02-17",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -78.26,
+          "lat": -42.22,
+          "basis": "logged",
+          "date": "1786-02-18",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -77,
+          "lat": -41.07,
+          "basis": "logged",
+          "date": "1786-02-19",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -75.36,
+          "lat": -39.9,
+          "basis": "logged",
+          "date": "1786-02-20",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -73.94,
+          "lat": -39.13,
+          "basis": "logged",
+          "date": "1786-02-21",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
         },
         {
           "lon": -73.625,
@@ -171,6 +1394,122 @@
           "stop": true
         },
         {
+          "lon": -74.24,
+          "lat": -35.47,
+          "basis": "derived",
+          "date": "1786-03-19",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": -76.46,
+          "lat": -33.73,
+          "basis": "derived",
+          "date": "1786-03-20",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": -81.08,
+          "lat": -31.47,
+          "basis": "derived",
+          "date": "1786-03-22",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": -83.53,
+          "lat": -30.06,
+          "basis": "logged",
+          "date": "1786-03-23",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -85.39,
+          "lat": -29.77,
+          "basis": "logged",
+          "date": "1786-03-24",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -88.53,
+          "lat": -28.52,
+          "basis": "logged",
+          "date": "1786-03-26",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -90.84,
+          "lat": -27.93,
+          "basis": "derived",
+          "date": "1786-03-27",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": -96.84,
+          "lat": -27.12,
+          "basis": "logged",
+          "date": "1786-03-30",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -98.68,
+          "lat": -27.02,
+          "basis": "logged",
+          "date": "1786-03-31",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -102.95,
+          "lat": -27.15,
+          "basis": "logged",
+          "date": "1786-04-02",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -104.97,
+          "lat": -27.08,
+          "basis": "logged",
+          "date": "1786-04-03",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -106.48,
+          "lat": -27.2,
+          "basis": "logged",
+          "date": "1786-04-04",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -107.55,
+          "lat": -26.97,
+          "basis": "logged",
+          "date": "1786-04-07",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -108.6,
+          "lat": -27.13,
+          "basis": "logged",
+          "date": "1786-04-08",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
           "lon": -109.35,
           "lat": -27.12,
           "basis": "gazetteer",
@@ -183,9 +1522,9 @@
       ]
     },
     {
-      "id": "unrecorded-north",
+      "id": "north-passage",
       "mode": "sea",
-      "certainty": "conjectural",
+      "certainty": "documented",
       "source": "v2",
       "waypoints": [
         {
@@ -196,6 +1535,207 @@
           "date": "1786-04-09",
           "ref": "Voyage (1799), vol. 2",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": -109.51,
+          "lat": -26.4,
+          "basis": "logged",
+          "date": "1786-04-11",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -109.45,
+          "lat": -23.37,
+          "basis": "logged",
+          "date": "1786-04-13",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -109.53,
+          "lat": -20.57,
+          "basis": "logged",
+          "date": "1786-04-15",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -109.89,
+          "lat": -19.07,
+          "basis": "logged",
+          "date": "1786-04-16",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -110.58,
+          "lat": -17.5,
+          "basis": "logged",
+          "date": "1786-04-17",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -111.18,
+          "lat": -12.25,
+          "basis": "logged",
+          "date": "1786-04-20",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -111.12,
+          "lat": -10.12,
+          "basis": "logged",
+          "date": "1786-04-21",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -111.84,
+          "lat": -8.31,
+          "basis": "logged",
+          "date": "1786-04-22",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -112.32,
+          "lat": -6.62,
+          "basis": "logged",
+          "date": "1786-04-23",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -114.47,
+          "lat": -4.28,
+          "basis": "logged",
+          "date": "1786-04-25",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -115.47,
+          "lat": -3.35,
+          "basis": "logged",
+          "date": "1786-04-26",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -116.09,
+          "lat": -2.25,
+          "basis": "logged",
+          "date": "1786-04-27",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -116.41,
+          "lat": -0.9,
+          "basis": "logged",
+          "date": "1786-04-28",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -115.66,
+          "lat": 0.3,
+          "basis": "logged",
+          "date": "1786-04-29",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -116.77,
+          "lat": 1.67,
+          "basis": "logged",
+          "date": "1786-04-30",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -118.89,
+          "lat": 5.12,
+          "basis": "logged",
+          "date": "1786-05-03",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -118.68,
+          "lat": 6.18,
+          "basis": "derived",
+          "date": "1786-05-05",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": -121.56,
+          "lat": 9.42,
+          "basis": "logged",
+          "date": "1786-05-08",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -124.68,
+          "lat": 11.87,
+          "basis": "logged",
+          "date": "1786-05-10",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -125.99,
+          "lat": 13.57,
+          "basis": "logged",
+          "date": "1786-05-11",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -127.3,
+          "lat": 14.77,
+          "basis": "logged",
+          "date": "1786-05-12",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -129.51,
+          "lat": 16.35,
+          "basis": "logged",
+          "date": "1786-05-13",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -130.25,
+          "lat": 17.8,
+          "basis": "logged",
+          "date": "1786-05-14",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -131.68,
+          "lat": 19.18,
+          "basis": "logged",
+          "date": "1786-05-15",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -133.5,
+          "lat": 19.85,
+          "basis": "logged",
+          "date": "1786-05-16",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
         },
         {
           "lon": -136.663,
@@ -209,7 +1749,7 @@
     {
       "id": "north",
       "mode": "sea",
-      "certainty": "approximate",
+      "certainty": "documented",
       "source": "v2",
       "waypoints": [
         {
@@ -220,6 +1760,62 @@
           "ref": "Voyage (1799), vol. 2, 18 May 1786 (139 degrees west of Paris)"
         },
         {
+          "lon": -138.53,
+          "lat": 20.06,
+          "basis": "logged",
+          "date": "1786-05-19",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -141.84,
+          "lat": 19.95,
+          "basis": "logged",
+          "date": "1786-05-21",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -145.78,
+          "lat": 20.12,
+          "basis": "logged",
+          "date": "1786-05-23",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -148.09,
+          "lat": 20.79,
+          "basis": "logged",
+          "date": "1786-05-24",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -150.26,
+          "lat": 20.97,
+          "basis": "logged",
+          "date": "1786-05-25",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -153.86,
+          "lat": 21.06,
+          "basis": "logged",
+          "date": "1786-05-27",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -154.97,
+          "lat": 20.84,
+          "basis": "logged",
+          "date": "1786-05-28",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
           "lon": -156.268,
           "lat": 20.77,
           "basis": "gazetteer",
@@ -227,6 +1823,212 @@
           "date": "1786-05-29",
           "ref": "Voyage (1799), vol. 2",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": -157.35,
+          "lat": 21.24,
+          "basis": "logged",
+          "date": "1786-05-31",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -158.01,
+          "lat": 22.88,
+          "basis": "logged",
+          "date": "1786-06-01",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -158.02,
+          "lat": 24.81,
+          "basis": "logged",
+          "date": "1786-06-02",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -158.66,
+          "lat": 26.48,
+          "basis": "logged",
+          "date": "1786-06-03",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -158.91,
+          "lat": 28.03,
+          "basis": "logged",
+          "date": "1786-06-04",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -158.91,
+          "lat": 29.14,
+          "basis": "logged",
+          "date": "1786-06-05",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -158.33,
+          "lat": 30.78,
+          "basis": "logged",
+          "date": "1786-06-06",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -159.16,
+          "lat": 32.24,
+          "basis": "logged",
+          "date": "1786-06-07",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -157.18,
+          "lat": 33.9,
+          "basis": "logged",
+          "date": "1786-06-08",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -156.19,
+          "lat": 35.85,
+          "basis": "derived",
+          "date": "1786-06-10",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": -155.89,
+          "lat": 37.03,
+          "basis": "derived",
+          "date": "1786-06-11",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": -153.91,
+          "lat": 41.28,
+          "basis": "logged",
+          "date": "1786-06-14",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -152.56,
+          "lat": 43.2,
+          "basis": "logged",
+          "date": "1786-06-15",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -148.75,
+          "lat": 46.87,
+          "basis": "derived",
+          "date": "1786-06-17",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": -147.36,
+          "lat": 48.37,
+          "basis": "logged",
+          "date": "1786-06-18",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -146.15,
+          "lat": 50.08,
+          "basis": "logged",
+          "date": "1786-06-19",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -144.43,
+          "lat": 53.29,
+          "basis": "derived",
+          "date": "1786-06-21",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": -141.36,
+          "lat": 57.77,
+          "basis": "logged",
+          "date": "1786-06-23",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -140.73,
+          "lat": 59.37,
+          "basis": "logged",
+          "date": "1786-06-24",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -140.28,
+          "lat": 59.56,
+          "basis": "logged",
+          "date": "1786-06-25",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -140.34,
+          "lat": 59.68,
+          "basis": "logged",
+          "date": "1786-06-26",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -139.99,
+          "lat": 59.3,
+          "basis": "derived",
+          "date": "1786-06-27",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": -140.24,
+          "lat": 59.33,
+          "basis": "logged",
+          "date": "1786-06-28",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -139.51,
+          "lat": 59.34,
+          "basis": "derived",
+          "date": "1786-06-29",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": -139.01,
+          "lat": 58.9,
+          "basis": "logged",
+          "date": "1786-06-30",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
         },
         {
           "lon": -137.573,
@@ -241,9 +2043,153 @@
           "stop": true
         },
         {
-          "lon": -131.625,
-          "lat": 51.875,
-          "basis": "shaping"
+          "lon": -137.47,
+          "lat": 58.39,
+          "basis": "derived",
+          "date": "1786-07-30",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": -137.77,
+          "lat": 58.38,
+          "basis": "derived",
+          "date": "1786-07-31",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": -135.98,
+          "lat": 57.4,
+          "basis": "derived",
+          "date": "1786-08-05",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": -136.2,
+          "lat": 57.3,
+          "basis": "logged",
+          "date": "1786-08-06",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -135.08,
+          "lat": 56.5,
+          "basis": "logged",
+          "date": "1786-08-07",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -133.77,
+          "lat": 54.77,
+          "basis": "logged",
+          "date": "1786-08-09",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -132.72,
+          "lat": 54.38,
+          "basis": "logged",
+          "date": "1786-08-10",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -132.9,
+          "lat": 54.21,
+          "basis": "logged",
+          "date": "1786-08-11",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -133.82,
+          "lat": 54.07,
+          "basis": "derived",
+          "date": "1786-08-13",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": -133.43,
+          "lat": 53.83,
+          "basis": "logged",
+          "date": "1786-08-14",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -133.65,
+          "lat": 53.84,
+          "basis": "logged",
+          "date": "1786-08-15",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -134.34,
+          "lat": 53.33,
+          "basis": "derived",
+          "date": "1786-08-16",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": -134.26,
+          "lat": 53.2,
+          "basis": "logged",
+          "date": "1786-08-17",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -131.68,
+          "lat": 52.06,
+          "basis": "logged",
+          "date": "1786-08-19",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -131.21,
+          "lat": 51.67,
+          "basis": "logged",
+          "date": "1786-08-20",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -130.5,
+          "lat": 52.02,
+          "basis": "logged",
+          "date": "1786-08-21",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -129.38,
+          "lat": 51.78,
+          "basis": "logged",
+          "date": "1786-08-23",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -129.11,
+          "lat": 51.02,
+          "basis": "logged",
+          "date": "1786-08-24",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
         },
         {
           "lon": -128.08,
@@ -254,9 +2200,125 @@
           "ref": "Voyage (1799), vol. 2, position of Woody Point (longitude from Paris)"
         },
         {
-          "lon": -123.875,
-          "lat": 38.375,
+          "lon": -127.28,
+          "lat": 49.27,
+          "basis": "logged",
+          "date": "1786-08-26",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -127.61,
+          "lat": 48.98,
+          "basis": "derived",
+          "date": "1786-08-27",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": -126.58,
+          "lat": 48.62,
+          "basis": "logged",
+          "date": "1786-08-28",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -125.48,
+          "lat": 48.65,
+          "basis": "derived",
+          "date": "1786-08-30",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": -125.63,
+          "lat": 47.97,
+          "basis": "logged",
+          "date": "1786-08-31",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -124.4,
+          "lat": 46.65,
+          "basis": "logged",
+          "date": "1786-09-01",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -124.16,
+          "lat": 45.95,
+          "basis": "logged",
+          "date": "1786-09-02",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -124.3,
+          "lat": 44.68,
+          "basis": "logged",
+          "date": "1786-09-04",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -124.625,
+          "lat": 41.875,
           "basis": "shaping"
+        },
+        {
+          "lon": -124.36,
+          "lat": 41.46,
+          "basis": "derived",
+          "date": "1786-09-06",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": -124.65,
+          "lat": 40.81,
+          "basis": "logged",
+          "date": "1786-09-07",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -124.78,
+          "lat": 39.9,
+          "basis": "logged",
+          "date": "1786-09-08",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -124.39,
+          "lat": 38.26,
+          "basis": "derived",
+          "date": "1786-09-10",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": -123.91,
+          "lat": 37.03,
+          "basis": "logged",
+          "date": "1786-09-11",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -122.52,
+          "lat": 36.94,
+          "basis": "logged",
+          "date": "1786-09-12",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
         },
         {
           "lon": -121.895,
@@ -270,6 +2332,263 @@
           "stop": true
         },
         {
+          "lon": -121.78,
+          "lat": 35.74,
+          "basis": "derived",
+          "date": "1786-09-27",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": -123.29,
+          "lat": 34.2,
+          "basis": "derived",
+          "date": "1786-09-28",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": -125.49,
+          "lat": 32.73,
+          "basis": "logged",
+          "date": "1786-09-29",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -129.21,
+          "lat": 29.4,
+          "basis": "derived",
+          "date": "1786-10-01",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": -130.65,
+          "lat": 28.65,
+          "basis": "derived",
+          "date": "1786-10-02",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": -132.5,
+          "lat": 27.9,
+          "basis": "logged",
+          "date": "1786-10-04",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -133.15,
+          "lat": 27.48,
+          "basis": "logged",
+          "date": "1786-10-05",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -134.58,
+          "lat": 27.58,
+          "basis": "logged",
+          "date": "1786-10-06",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -135.55,
+          "lat": 27.92,
+          "basis": "derived",
+          "date": "1786-10-07",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": -136.84,
+          "lat": 28.05,
+          "basis": "derived",
+          "date": "1786-10-08",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": -139.79,
+          "lat": 28,
+          "basis": "derived",
+          "date": "1786-10-10",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": -143.68,
+          "lat": 27.74,
+          "basis": "logged",
+          "date": "1786-10-14",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -145.72,
+          "lat": 27.87,
+          "basis": "logged",
+          "date": "1786-10-15",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -145.49,
+          "lat": 27.91,
+          "basis": "derived",
+          "date": "1786-10-16",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": -146.98,
+          "lat": 27.74,
+          "basis": "derived",
+          "date": "1786-10-18",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": -146.47,
+          "lat": 28.03,
+          "basis": "derived",
+          "date": "1786-10-19",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": -147.23,
+          "lat": 27.62,
+          "basis": "derived",
+          "date": "1786-10-20",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": -147.36,
+          "lat": 27.74,
+          "basis": "logged",
+          "date": "1786-10-21",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -148.53,
+          "lat": 28.12,
+          "basis": "derived",
+          "date": "1786-10-22",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": -150.51,
+          "lat": 27.77,
+          "basis": "logged",
+          "date": "1786-10-24",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -150.8,
+          "lat": 27.46,
+          "basis": "derived",
+          "date": "1786-10-25",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": -151.61,
+          "lat": 27.4,
+          "basis": "logged",
+          "date": "1786-10-26",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -151.85,
+          "lat": 27,
+          "basis": "derived",
+          "date": "1786-10-27",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": -154.85,
+          "lat": 26.87,
+          "basis": "derived",
+          "date": "1786-10-28",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": -155.04,
+          "lat": 27.15,
+          "basis": "logged",
+          "date": "1786-10-29",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -155.03,
+          "lat": 26.33,
+          "basis": "logged",
+          "date": "1786-10-30",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -155.21,
+          "lat": 26.45,
+          "basis": "derived",
+          "date": "1786-10-31",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": -158.66,
+          "lat": 24.5,
+          "basis": "logged",
+          "date": "1786-11-02",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -160.67,
+          "lat": 24.07,
+          "basis": "derived",
+          "date": "1786-11-03",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": -162.32,
+          "lat": 23.48,
+          "basis": "logged",
+          "date": "1786-11-04",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
           "lon": -164.7,
           "lat": 23.575,
           "basis": "gazetteer",
@@ -279,12 +2598,293 @@
           "coordSource": "wikidata"
         },
         {
-          "lon": -178.7,
-          "lat": 29,
+          "lon": -165.48,
+          "lat": 23.56,
           "basis": "derived",
+          "date": "1786-11-07",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": -166.97,
+          "lat": 22.87,
+          "basis": "derived",
+          "date": "1786-11-08",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": -169.39,
+          "lat": 21.52,
+          "basis": "derived",
+          "date": "1786-11-09",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": -171.58,
+          "lat": 21.18,
+          "basis": "logged",
+          "date": "1786-11-10",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -173.19,
+          "lat": 21.11,
+          "basis": "logged",
+          "date": "1786-11-12",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -172.93,
+          "lat": 21.22,
+          "basis": "derived",
+          "date": "1786-11-13",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": -174.14,
+          "lat": 21.13,
+          "basis": "logged",
+          "date": "1786-11-14",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -174.6,
+          "lat": 20.78,
+          "basis": "logged",
+          "date": "1786-11-15",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -175.84,
+          "lat": 20.51,
+          "basis": "logged",
+          "date": "1786-11-16",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -179.68,
+          "lat": 20.22,
+          "basis": "logged",
+          "date": "1786-11-17",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -179.08,
+          "lat": 19.9,
+          "basis": "logged",
           "date": "1786-11-18",
-          "note": "A naturalist aboard gives about 29 degrees north, 179 degrees east (of Paris); converted to Greenwich.",
-          "ref": "Voyage (1799), vol. 2, 18 November 1786"
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -179.66,
+          "lat": 19.47,
+          "basis": "logged",
+          "date": "1786-11-19",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 179.27,
+          "lat": 19.6,
+          "basis": "logged",
+          "date": "1786-11-20",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 178.41,
+          "lat": 19.95,
+          "basis": "logged",
+          "date": "1786-11-21",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 177.52,
+          "lat": 20.13,
+          "basis": "logged",
+          "date": "1786-11-22",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 176.52,
+          "lat": 19.5,
+          "basis": "logged",
+          "date": "1786-11-23",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 175.88,
+          "lat": 19.68,
+          "basis": "derived",
+          "date": "1786-11-24",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": 174.87,
+          "lat": 20.65,
+          "basis": "logged",
+          "date": "1786-11-25",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 173.84,
+          "lat": 20.49,
+          "basis": "logged",
+          "date": "1786-11-26",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 172.36,
+          "lat": 20.73,
+          "basis": "logged",
+          "date": "1786-11-27",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 170.49,
+          "lat": 20.3,
+          "basis": "logged",
+          "date": "1786-11-28",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 168.81,
+          "lat": 20.64,
+          "basis": "logged",
+          "date": "1786-11-29",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 167.37,
+          "lat": 20.44,
+          "basis": "logged",
+          "date": "1786-11-30",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 166.76,
+          "lat": 20.84,
+          "basis": "logged",
+          "date": "1786-12-01",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 166.24,
+          "lat": 21.57,
+          "basis": "derived",
+          "date": "1786-12-02",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": 165.83,
+          "lat": 20.79,
+          "basis": "derived",
+          "date": "1786-12-03",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": 164.24,
+          "lat": 20.77,
+          "basis": "logged",
+          "date": "1786-12-04",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 162.18,
+          "lat": 20.99,
+          "basis": "logged",
+          "date": "1786-12-05",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 160.42,
+          "lat": 20.97,
+          "basis": "logged",
+          "date": "1786-12-06",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 159.66,
+          "lat": 21.38,
+          "basis": "derived",
+          "date": "1786-12-07",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": 158.19,
+          "lat": 21.32,
+          "basis": "logged",
+          "date": "1786-12-08",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 155.94,
+          "lat": 20.82,
+          "basis": "logged",
+          "date": "1786-12-09",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 154.18,
+          "lat": 20.94,
+          "basis": "derived",
+          "date": "1786-12-10",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": 150.5,
+          "lat": 20.47,
+          "basis": "logged",
+          "date": "1786-12-12",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 147.61,
+          "lat": 20.25,
+          "basis": "logged",
+          "date": "1786-12-14",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
         },
         {
           "lon": 145.4,
@@ -294,6 +2894,115 @@
           "date": "1786-12-14",
           "ref": "Voyage (1799), vol. 2",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 143.31,
+          "lat": 20.03,
+          "basis": "logged",
+          "date": "1786-12-18",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 142.8,
+          "lat": 19.81,
+          "basis": "logged",
+          "date": "1786-12-19",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 139.96,
+          "lat": 19.61,
+          "basis": "logged",
+          "date": "1786-12-21",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 138.66,
+          "lat": 19.97,
+          "basis": "logged",
+          "date": "1786-12-22",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 136.98,
+          "lat": 20.14,
+          "basis": "derived",
+          "date": "1786-12-23",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": 134.21,
+          "lat": 20.69,
+          "basis": "derived",
+          "date": "1786-12-24",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": 129.38,
+          "lat": 20.39,
+          "basis": "derived",
+          "date": "1786-12-26",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": 127.41,
+          "lat": 21.22,
+          "basis": "logged",
+          "date": "1786-12-27",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 125.14,
+          "lat": 21.13,
+          "basis": "logged",
+          "date": "1786-12-28",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 122.76,
+          "lat": 21.31,
+          "basis": "logged",
+          "date": "1786-12-30",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 120.54,
+          "lat": 22.33,
+          "basis": "derived",
+          "date": "1786-12-31",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": 118.26,
+          "lat": 22.32,
+          "basis": "logged",
+          "date": "1787-01-01",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 116.39,
+          "lat": 22.11,
+          "basis": "derived",
+          "date": "1787-01-03",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
         },
         {
           "lon": 113.538,
@@ -338,14 +3047,260 @@
           "coordSource": "wikidata"
         },
         {
-          "lon": 119.625,
-          "lat": 14.875,
+          "lon": 120.25,
+          "lat": 14.4,
+          "basis": "derived",
+          "date": "1787-03-11",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": 119.375,
+          "lat": 16.125,
           "basis": "shaping"
         },
         {
-          "lon": 120.125,
-          "lat": 26.125,
-          "basis": "shaping"
+          "lon": 119.67,
+          "lat": 16.38,
+          "basis": "logged",
+          "date": "1787-03-13",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 120.04,
+          "lat": 16.78,
+          "basis": "logged",
+          "date": "1787-03-14",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 120.03,
+          "lat": 17.02,
+          "basis": "logged",
+          "date": "1787-03-15",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 120.34,
+          "lat": 17.47,
+          "basis": "logged",
+          "date": "1787-03-16",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 120.07,
+          "lat": 18.15,
+          "basis": "logged",
+          "date": "1787-03-17",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 119.99,
+          "lat": 20.98,
+          "basis": "logged",
+          "date": "1787-03-19",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 119.4,
+          "lat": 21.63,
+          "basis": "derived",
+          "date": "1787-03-21",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": 119.58,
+          "lat": 22.03,
+          "basis": "logged",
+          "date": "1787-03-22",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 119.93,
+          "lat": 22.03,
+          "basis": "derived",
+          "date": "1787-03-23",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": 120.36,
+          "lat": 22.4,
+          "basis": "logged",
+          "date": "1787-03-24",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 118.99,
+          "lat": 22.93,
+          "basis": "logged",
+          "date": "1787-03-26",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 120.32,
+          "lat": 22.53,
+          "basis": "logged",
+          "date": "1787-03-27",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 120.04,
+          "lat": 22.87,
+          "basis": "logged",
+          "date": "1787-03-28",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 120.09,
+          "lat": 23.4,
+          "basis": "derived",
+          "date": "1787-03-29",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": 120.14,
+          "lat": 22.15,
+          "basis": "derived",
+          "date": "1787-03-30",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": 121.77,
+          "lat": 21.73,
+          "basis": "derived",
+          "date": "1787-05-02",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": 122.55,
+          "lat": 22.23,
+          "basis": "logged",
+          "date": "1787-05-04",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 122.95,
+          "lat": 22.67,
+          "basis": "logged",
+          "date": "1787-05-05",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 123.12,
+          "lat": 24.5,
+          "basis": "logged",
+          "date": "1787-05-06",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 123.7,
+          "lat": 26.05,
+          "basis": "logged",
+          "date": "1787-05-07",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 123.59,
+          "lat": 27.72,
+          "basis": "logged",
+          "date": "1787-05-09",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 124.35,
+          "lat": 28.68,
+          "basis": "derived",
+          "date": "1787-05-12",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": 124.48,
+          "lat": 29.45,
+          "basis": "derived",
+          "date": "1787-05-13",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": 124.32,
+          "lat": 29.77,
+          "basis": "logged",
+          "date": "1787-05-14",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 124.85,
+          "lat": 30.02,
+          "basis": "derived",
+          "date": "1787-05-15",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": 124.05,
+          "lat": 30.78,
+          "basis": "derived",
+          "date": "1787-05-17",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": 124.04,
+          "lat": 31.25,
+          "basis": "logged",
+          "date": "1787-05-18",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 124.52,
+          "lat": 32.13,
+          "basis": "derived",
+          "date": "1787-05-20",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": 126.17,
+          "lat": 32.57,
+          "basis": "logged",
+          "date": "1787-05-21",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
         },
         {
           "lon": 126.55,
@@ -357,14 +3312,237 @@
           "coordSource": "wikidata"
         },
         {
-          "lon": 129.875,
-          "lat": 35.625,
-          "basis": "shaping"
+          "lon": 127.79,
+          "lat": 33.67,
+          "basis": "logged",
+          "date": "1787-05-23",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
         },
         {
-          "lon": 140.625,
-          "lat": 48.625,
-          "basis": "shaping"
+          "lon": 128.79,
+          "lat": 34.38,
+          "basis": "logged",
+          "date": "1787-05-24",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 129.14,
+          "lat": 34.52,
+          "basis": "logged",
+          "date": "1787-05-25",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 129.93,
+          "lat": 35.48,
+          "basis": "logged",
+          "date": "1787-05-26",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 130.49,
+          "lat": 36.38,
+          "basis": "derived",
+          "date": "1787-05-27",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": 130.52,
+          "lat": 36.68,
+          "basis": "logged",
+          "date": "1787-05-28",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 131.32,
+          "lat": 37.15,
+          "basis": "logged",
+          "date": "1787-05-29",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 132.09,
+          "lat": 38.2,
+          "basis": "logged",
+          "date": "1787-05-30",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 133.03,
+          "lat": 38.37,
+          "basis": "logged",
+          "date": "1787-05-31",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 133.92,
+          "lat": 38.2,
+          "basis": "logged",
+          "date": "1787-06-01",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 137.46,
+          "lat": 44.17,
+          "basis": "derived",
+          "date": "1787-06-18",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": 137.69,
+          "lat": 44.73,
+          "basis": "logged",
+          "date": "1787-06-20",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 138.05,
+          "lat": 44.77,
+          "basis": "derived",
+          "date": "1787-06-21",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": 138.04,
+          "lat": 45.02,
+          "basis": "logged",
+          "date": "1787-06-22",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 137.59,
+          "lat": 45.22,
+          "basis": "logged",
+          "date": "1787-06-27",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 138.74,
+          "lat": 46.13,
+          "basis": "logged",
+          "date": "1787-06-28",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 139.91,
+          "lat": 46.85,
+          "basis": "logged",
+          "date": "1787-06-29",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 139.96,
+          "lat": 47.33,
+          "basis": "logged",
+          "date": "1787-06-30",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 139.64,
+          "lat": 47.87,
+          "basis": "derived",
+          "date": "1787-07-02",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": 139.96,
+          "lat": 47.85,
+          "basis": "derived",
+          "date": "1787-07-04",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": 140.14,
+          "lat": 47.72,
+          "basis": "logged",
+          "date": "1787-07-05",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 141.65,
+          "lat": 48,
+          "basis": "logged",
+          "date": "1787-07-06",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 141.53,
+          "lat": 48.52,
+          "basis": "logged",
+          "date": "1787-07-07",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 142.76,
+          "lat": 47.88,
+          "basis": "logged",
+          "date": "1787-07-12",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 142.65,
+          "lat": 47.82,
+          "basis": "derived",
+          "date": "1787-07-13",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": 141.98,
+          "lat": 48.45,
+          "basis": "derived",
+          "date": "1787-07-15",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": 141.21,
+          "lat": 48.33,
+          "basis": "derived",
+          "date": "1787-07-17",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": 141.1,
+          "lat": 48.2,
+          "basis": "derived",
+          "date": "1787-07-18",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
         },
         {
           "lon": 140.771,
@@ -377,7 +3555,15 @@
           "coordSource": "wikidata"
         },
         {
-          "lon": 141.875,
+          "lon": 141.8,
+          "lat": 49.22,
+          "basis": "logged",
+          "date": "1787-08-08",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 141.625,
           "lat": 45.875,
           "basis": "shaping"
         },
@@ -391,9 +3577,179 @@
           "coordSource": "wikidata"
         },
         {
-          "lon": 158.375,
-          "lat": 51.375,
-          "basis": "shaping"
+          "lon": 143.66,
+          "lat": 45.67,
+          "basis": "derived",
+          "date": "1787-08-12",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": 143.56,
+          "lat": 45.35,
+          "basis": "logged",
+          "date": "1787-08-13",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 144.75,
+          "lat": 47.45,
+          "basis": "derived",
+          "date": "1787-08-14",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": 145.29,
+          "lat": 46.15,
+          "basis": "logged",
+          "date": "1787-08-15",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 146.19,
+          "lat": 46.33,
+          "basis": "derived",
+          "date": "1787-08-16",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": 147.31,
+          "lat": 45.95,
+          "basis": "logged",
+          "date": "1787-08-18",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 148.69,
+          "lat": 46.32,
+          "basis": "logged",
+          "date": "1787-08-19",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 150.49,
+          "lat": 46.45,
+          "basis": "logged",
+          "date": "1787-08-20",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 151.27,
+          "lat": 47.17,
+          "basis": "logged",
+          "date": "1787-08-21",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 150.49,
+          "lat": 47.2,
+          "basis": "logged",
+          "date": "1787-08-23",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 152.02,
+          "lat": 47.47,
+          "basis": "derived",
+          "date": "1787-08-25",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": 152.39,
+          "lat": 47.18,
+          "basis": "logged",
+          "date": "1787-08-27",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 152.07,
+          "lat": 47.12,
+          "basis": "logged",
+          "date": "1787-08-28",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 152.5,
+          "lat": 46.32,
+          "basis": "derived",
+          "date": "1787-08-29",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": 153.51,
+          "lat": 45.95,
+          "basis": "logged",
+          "date": "1787-08-30",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 154.85,
+          "lat": 46.25,
+          "basis": "derived",
+          "date": "1787-08-31",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": 156.37,
+          "lat": 47.05,
+          "basis": "derived",
+          "date": "1787-09-01",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": 158.72,
+          "lat": 49.27,
+          "basis": "logged",
+          "date": "1787-09-03",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 159.21,
+          "lat": 50.38,
+          "basis": "logged",
+          "date": "1787-09-04",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 160,
+          "lat": 50.93,
+          "basis": "logged",
+          "date": "1787-09-05",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 159.94,
+          "lat": 52.43,
+          "basis": "logged",
+          "date": "1787-09-06",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
         },
         {
           "lon": 158.65,
@@ -411,7 +3767,7 @@
     {
       "id": "south",
       "mode": "sea",
-      "certainty": "approximate",
+      "certainty": "documented",
       "source": "v3",
       "waypoints": [
         {
@@ -424,11 +3780,433 @@
           "coordSource": "wikidata"
         },
         {
-          "lon": 177.97,
-          "lat": 26.45,
+          "lon": 159.3,
+          "lat": 52.66,
+          "basis": "derived",
+          "date": "1787-09-09",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": 159.34,
+          "lat": 51.3,
+          "basis": "logged",
+          "date": "1787-10-01",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 160.06,
+          "lat": 49.74,
+          "basis": "logged",
+          "date": "1787-10-02",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 160.12,
+          "lat": 47.94,
+          "basis": "logged",
+          "date": "1787-10-03",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 160.87,
+          "lat": 44.71,
+          "basis": "logged",
+          "date": "1787-10-05",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 162.02,
+          "lat": 43.27,
+          "basis": "logged",
+          "date": "1787-10-06",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 164.26,
+          "lat": 43.29,
+          "basis": "logged",
+          "date": "1787-10-08",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 165.01,
+          "lat": 41.39,
+          "basis": "logged",
+          "date": "1787-10-09",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 165.03,
+          "lat": 40.44,
+          "basis": "logged",
+          "date": "1787-10-10",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 165.93,
+          "lat": 38.76,
+          "basis": "logged",
+          "date": "1787-10-12",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 166.97,
+          "lat": 38.77,
+          "basis": "logged",
+          "date": "1787-10-13",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 167,
+          "lat": 38.08,
+          "basis": "logged",
+          "date": "1787-10-14",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 168.66,
+          "lat": 37.61,
+          "basis": "logged",
+          "date": "1787-10-15",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 176.12,
+          "lat": 37.41,
+          "basis": "logged",
+          "date": "1787-10-19",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 178.59,
+          "lat": 37.25,
+          "basis": "logged",
+          "date": "1787-10-20",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 179.86,
+          "lat": 37.07,
+          "basis": "logged",
+          "date": "1787-10-22",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -178.57,
+          "lat": 37.32,
+          "basis": "logged",
+          "date": "1787-10-23",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -177.45,
+          "lat": 36.11,
+          "basis": "logged",
+          "date": "1787-10-24",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -175.98,
+          "lat": 35.75,
+          "basis": "logged",
+          "date": "1787-10-25",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -175.11,
+          "lat": 34.93,
+          "basis": "derived",
+          "date": "1787-10-26",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": -172.9,
+          "lat": 31.52,
+          "basis": "logged",
+          "date": "1787-10-29",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -173.03,
+          "lat": 29.62,
+          "basis": "logged",
+          "date": "1787-10-30",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -173.81,
+          "lat": 27,
           "basis": "logged",
           "date": "1787-11-01",
-          "ref": "Voyage (1799), vol. 3, 1 November 1787 (longitude from Paris)"
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -172.38,
+          "lat": 26.44,
+          "basis": "logged",
+          "date": "1787-11-02",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -172.46,
+          "lat": 26.36,
+          "basis": "logged",
+          "date": "1787-11-03",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -172.43,
+          "lat": 25.21,
+          "basis": "logged",
+          "date": "1787-11-04",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -172.71,
+          "lat": 23.67,
+          "basis": "logged",
+          "date": "1787-11-05",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -172.88,
+          "lat": 21.65,
+          "basis": "derived",
+          "date": "1787-11-06",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": -172.75,
+          "lat": 17.9,
+          "basis": "logged",
+          "date": "1787-11-08",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -172.79,
+          "lat": 12.93,
+          "basis": "derived",
+          "date": "1787-11-11",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": -172.12,
+          "lat": 7.63,
+          "basis": "derived",
+          "date": "1787-11-15",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": -171.9,
+          "lat": 4.52,
+          "basis": "logged",
+          "date": "1787-11-17",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -171.62,
+          "lat": 3.66,
+          "basis": "logged",
+          "date": "1787-11-18",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -172.56,
+          "lat": 3.15,
+          "basis": "logged",
+          "date": "1787-11-19",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -172.98,
+          "lat": 2.07,
+          "basis": "logged",
+          "date": "1787-11-20",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -173.19,
+          "lat": -0.57,
+          "basis": "logged",
+          "date": "1787-11-22",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -172.41,
+          "lat": -2.79,
+          "basis": "logged",
+          "date": "1787-11-24",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -170.98,
+          "lat": -3.78,
+          "basis": "logged",
+          "date": "1787-11-25",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -170.42,
+          "lat": -3.87,
+          "basis": "logged",
+          "date": "1787-11-26",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -169.53,
+          "lat": -5.42,
+          "basis": "logged",
+          "date": "1787-11-28",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -167.09,
+          "lat": -8.98,
+          "basis": "logged",
+          "date": "1787-12-01",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -166.57,
+          "lat": -10.44,
+          "basis": "logged",
+          "date": "1787-12-02",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -166.52,
+          "lat": -11.58,
+          "basis": "logged",
+          "date": "1787-12-03",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -166.34,
+          "lat": -12.17,
+          "basis": "logged",
+          "date": "1787-12-04",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -166.81,
+          "lat": -12.7,
+          "basis": "logged",
+          "date": "1787-12-05",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -167.12,
+          "lat": -13.32,
+          "basis": "logged",
+          "date": "1787-12-06",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -167.76,
+          "lat": -14.12,
+          "basis": "logged",
+          "date": "1787-12-07",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -168.6,
+          "lat": -13.98,
+          "basis": "logged",
+          "date": "1787-12-08",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -168.77,
+          "lat": -14.21,
+          "basis": "logged",
+          "date": "1787-12-09",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -169,
+          "lat": -14.28,
+          "basis": "logged",
+          "date": "1787-12-11",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -169.93,
+          "lat": -13.56,
+          "basis": "logged",
+          "date": "1787-12-15",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -170.39,
+          "lat": -13.34,
+          "basis": "logged",
+          "date": "1787-12-16",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -170.89,
+          "lat": -13.41,
+          "basis": "logged",
+          "date": "1787-12-17",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
         },
         {
           "lon": -170.722,
@@ -443,6 +4221,70 @@
           "stop": true
         },
         {
+          "lon": -171.77,
+          "lat": -14.37,
+          "basis": "logged",
+          "date": "1787-12-20",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -172.19,
+          "lat": -14.8,
+          "basis": "logged",
+          "date": "1787-12-21",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -172.4,
+          "lat": -15.44,
+          "basis": "logged",
+          "date": "1787-12-22",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -172.13,
+          "lat": -16.06,
+          "basis": "logged",
+          "date": "1787-12-24",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -171.19,
+          "lat": -17.19,
+          "basis": "logged",
+          "date": "1787-12-25",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -170.9,
+          "lat": -18.18,
+          "basis": "logged",
+          "date": "1787-12-26",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -171.5,
+          "lat": -18.59,
+          "basis": "logged",
+          "date": "1787-12-28",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -171.91,
+          "lat": -18.42,
+          "basis": "logged",
+          "date": "1787-12-29",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
           "lon": -173.984,
           "lat": -18.651,
           "basis": "gazetteer",
@@ -452,6 +4294,104 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": -173.05,
+          "lat": -19.92,
+          "basis": "logged",
+          "date": "1787-12-31",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -173.33,
+          "lat": -21.64,
+          "basis": "logged",
+          "date": "1788-01-02",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -173.33,
+          "lat": -22.43,
+          "basis": "logged",
+          "date": "1788-01-03",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -173.55,
+          "lat": -22.6,
+          "basis": "logged",
+          "date": "1788-01-04",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -174.21,
+          "lat": -22.33,
+          "basis": "logged",
+          "date": "1788-01-05",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -175.26,
+          "lat": -22.68,
+          "basis": "derived",
+          "date": "1788-01-06",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": -178.05,
+          "lat": -23.36,
+          "basis": "derived",
+          "date": "1788-01-07",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": 179.17,
+          "lat": -25.01,
+          "basis": "logged",
+          "date": "1788-01-08",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 175.11,
+          "lat": -26.71,
+          "basis": "logged",
+          "date": "1788-01-10",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 174.2,
+          "lat": -28,
+          "basis": "logged",
+          "date": "1788-01-11",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 172.13,
+          "lat": -28.96,
+          "basis": "logged",
+          "date": "1788-01-12",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 169.52,
+          "lat": -29.12,
+          "basis": "logged",
+          "date": "1788-01-14",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
           "lon": 167.95,
           "lat": -29.033,
           "basis": "gazetteer",
@@ -459,6 +4399,62 @@
           "date": "1788-01",
           "ref": "Voyage (1799), vol. 3",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 165.53,
+          "lat": -30.43,
+          "basis": "logged",
+          "date": "1788-01-16",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 161.71,
+          "lat": -32.29,
+          "basis": "logged",
+          "date": "1788-01-18",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 160.27,
+          "lat": -32.81,
+          "basis": "logged",
+          "date": "1788-01-19",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 158.19,
+          "lat": -33.28,
+          "basis": "logged",
+          "date": "1788-01-20",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 156.97,
+          "lat": -34.03,
+          "basis": "logged",
+          "date": "1788-01-21",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 156.34,
+          "lat": -34.14,
+          "basis": "logged",
+          "date": "1788-01-22",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 155,
+          "lat": -33.72,
+          "basis": "logged",
+          "date": "1788-01-23",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
         },
         {
           "lon": 151.183,

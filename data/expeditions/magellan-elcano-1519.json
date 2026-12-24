@@ -81,6 +81,56 @@
           "stop": true
         },
         {
+          "lon": -6.007,
+          "lat": 37.389,
+          "basis": "river"
+        },
+        {
+          "lon": -6.024,
+          "lat": 37.371,
+          "basis": "river"
+        },
+        {
+          "lon": -6.02,
+          "lat": 37.322,
+          "basis": "river"
+        },
+        {
+          "lon": -6.118,
+          "lat": 37.157,
+          "basis": "river"
+        },
+        {
+          "lon": -6.167,
+          "lat": 37.138,
+          "basis": "river"
+        },
+        {
+          "lon": -6.127,
+          "lat": 37.103,
+          "basis": "river"
+        },
+        {
+          "lon": -6.1,
+          "lat": 37.112,
+          "basis": "river"
+        },
+        {
+          "lon": -6.099,
+          "lat": 37.086,
+          "basis": "river"
+        },
+        {
+          "lon": -6.17,
+          "lat": 37.012,
+          "basis": "river"
+        },
+        {
+          "lon": -6.195,
+          "lat": 36.932,
+          "basis": "river"
+        },
+        {
           "lon": -6.354,
           "lat": 36.779,
           "basis": "gazetteer",
@@ -699,6 +749,56 @@
           "date": "1522-09-06",
           "ref": "Return",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": -6.195,
+          "lat": 36.932,
+          "basis": "river"
+        },
+        {
+          "lon": -6.17,
+          "lat": 37.012,
+          "basis": "river"
+        },
+        {
+          "lon": -6.099,
+          "lat": 37.086,
+          "basis": "river"
+        },
+        {
+          "lon": -6.1,
+          "lat": 37.112,
+          "basis": "river"
+        },
+        {
+          "lon": -6.127,
+          "lat": 37.103,
+          "basis": "river"
+        },
+        {
+          "lon": -6.167,
+          "lat": 37.138,
+          "basis": "river"
+        },
+        {
+          "lon": -6.118,
+          "lat": 37.157,
+          "basis": "river"
+        },
+        {
+          "lon": -6.02,
+          "lat": 37.322,
+          "basis": "river"
+        },
+        {
+          "lon": -6.024,
+          "lat": 37.371,
+          "basis": "river"
+        },
+        {
+          "lon": -6.007,
+          "lat": 37.389,
+          "basis": "river"
         },
         {
           "lon": -5.995,

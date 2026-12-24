@@ -58,13 +58,20 @@
       "title": "Wikidata, coordinate locations (P625)",
       "url": "https://www.wikidata.org/",
       "licence": "CC0 1.0"
+    },
+    {
+      "id": "log",
+      "title": "Daily weather and position log of HMS Beagle, transcribed for climate research",
+      "author": "ACRE and the Met Office (P. Brohan and others)",
+      "url": "https://oldweather.github.io/Expeditions/voyages/Beagle_1831-6.html",
+      "licence": "Open Government Licence v2.0"
     }
   ],
   "legs": [
     {
       "id": "out",
       "mode": "sea",
-      "certainty": "approximate",
+      "certainty": "documented",
       "source": "darwin",
       "waypoints": [
         {
@@ -80,9 +87,121 @@
           "stop": true
         },
         {
-          "lon": -23.625,
-          "lat": 14.875,
+          "lon": -6.76,
+          "lat": 48.12,
+          "basis": "logged",
+          "date": "1831-12-28",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -12.02,
+          "lat": 43,
+          "basis": "logged",
+          "date": "1831-12-30",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -15.05,
+          "lat": 38.4,
+          "basis": "logged",
+          "date": "1832-01-01",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -15.53,
+          "lat": 37.48,
+          "basis": "logged",
+          "date": "1832-01-02",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -16.62,
+          "lat": 34.63,
+          "basis": "logged",
+          "date": "1832-01-03",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -16.12,
+          "lat": 32.97,
+          "basis": "logged",
+          "date": "1832-01-04",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -16.18,
+          "lat": 29.9,
+          "basis": "logged",
+          "date": "1832-01-05",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -17.125,
+          "lat": 27.875,
           "basis": "shaping"
+        },
+        {
+          "lon": -16.67,
+          "lat": 26.75,
+          "basis": "logged",
+          "date": "1832-01-08",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -18.3,
+          "lat": 25.08,
+          "basis": "logged",
+          "date": "1832-01-09",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -20,
+          "lat": 22.85,
+          "basis": "logged",
+          "date": "1832-01-10",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -20.37,
+          "lat": 21.92,
+          "basis": "logged",
+          "date": "1832-01-11",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -22,
+          "lat": 19.3,
+          "basis": "logged",
+          "date": "1832-01-13",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -23.47,
+          "lat": 17.5,
+          "basis": "logged",
+          "date": "1832-01-14",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -23.77,
+          "lat": 15.38,
+          "basis": "logged",
+          "date": "1832-01-15",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
         },
         {
           "lon": -23.509,
@@ -94,9 +213,124 @@
           "coordSource": "wikidata"
         },
         {
-          "lon": -36.625,
-          "lat": -11.875,
-          "basis": "shaping"
+          "lon": -25.08,
+          "lat": 13.55,
+          "basis": "logged",
+          "date": "1832-02-09",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -26.57,
+          "lat": 11.87,
+          "basis": "logged",
+          "date": "1832-02-10",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -26.77,
+          "lat": 9.38,
+          "basis": "logged",
+          "date": "1832-02-11",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -27.53,
+          "lat": 6.57,
+          "basis": "logged",
+          "date": "1832-02-12",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -27.35,
+          "lat": 4.05,
+          "basis": "logged",
+          "date": "1832-02-13",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -27.83,
+          "lat": 2.72,
+          "basis": "logged",
+          "date": "1832-02-14",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -28.83,
+          "lat": 1.25,
+          "basis": "logged",
+          "date": "1832-02-15",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -30.13,
+          "lat": -0.23,
+          "basis": "logged",
+          "date": "1832-02-17",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -31.78,
+          "lat": -3.18,
+          "basis": "logged",
+          "date": "1832-02-19",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -32.37,
+          "lat": -3.76,
+          "basis": "logged",
+          "date": "1832-02-20",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -32.1,
+          "lat": -3.28,
+          "basis": "logged",
+          "date": "1832-02-21",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -31.92,
+          "lat": -7.42,
+          "basis": "logged",
+          "date": "1832-02-24",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -32.42,
+          "lat": -9.63,
+          "basis": "logged",
+          "date": "1832-02-25",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -34.4,
+          "lat": -11.63,
+          "basis": "logged",
+          "date": "1832-02-26",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -36.33,
+          "lat": -12.68,
+          "basis": "logged",
+          "date": "1832-02-27",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
         },
         {
           "lon": -38.493,
@@ -109,14 +343,116 @@
           "coordSource": "wikidata"
         },
         {
-          "lon": -39.625,
-          "lat": -21.125,
-          "basis": "shaping"
+          "lon": -38.5,
+          "lat": -13.64,
+          "basis": "logged",
+          "date": "1832-03-19",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
         },
         {
-          "lon": -42.625,
-          "lat": -23.375,
-          "basis": "shaping"
+          "lon": -38.37,
+          "lat": -13.62,
+          "basis": "logged",
+          "date": "1832-03-20",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -37.99,
+          "lat": -14.5,
+          "basis": "logged",
+          "date": "1832-03-21",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -37.23,
+          "lat": -15.54,
+          "basis": "logged",
+          "date": "1832-03-22",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -36.19,
+          "lat": -17.38,
+          "basis": "logged",
+          "date": "1832-03-24",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -35.82,
+          "lat": -18.25,
+          "basis": "logged",
+          "date": "1832-03-25",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -37.1,
+          "lat": -18.04,
+          "basis": "logged",
+          "date": "1832-03-26",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -37.25,
+          "lat": -17.72,
+          "basis": "logged",
+          "date": "1832-03-27",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -38.37,
+          "lat": -18.15,
+          "basis": "logged",
+          "date": "1832-03-28",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -38.67,
+          "lat": -17.96,
+          "basis": "logged",
+          "date": "1832-03-29",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -38.6,
+          "lat": -19.87,
+          "basis": "logged",
+          "date": "1832-03-31",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -39.27,
+          "lat": -22.41,
+          "basis": "logged",
+          "date": "1832-04-01",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -40.88,
+          "lat": -23.37,
+          "basis": "logged",
+          "date": "1832-04-02",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -42.7,
+          "lat": -23.23,
+          "basis": "logged",
+          "date": "1832-04-03",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
         },
         {
           "lon": -43.206,
@@ -129,9 +465,219 @@
           "coordSource": "wikidata"
         },
         {
-          "lon": -54.875,
-          "lat": -35.375,
+          "lon": -43.15,
+          "lat": -23.1,
           "basis": "shaping"
+        },
+        {
+          "lon": -42,
+          "lat": -23.1,
+          "basis": "shaping"
+        },
+        {
+          "lon": -41.78,
+          "lat": -22.87,
+          "basis": "logged",
+          "date": "1832-05-11",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -39.625,
+          "lat": -20.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": -39.64,
+          "lat": -19.96,
+          "basis": "logged",
+          "date": "1832-05-12",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -38.98,
+          "lat": -18.48,
+          "basis": "logged",
+          "date": "1832-05-13",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -38.71,
+          "lat": -16.5,
+          "basis": "logged",
+          "date": "1832-05-14",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -38.51,
+          "lat": -12.98,
+          "basis": "logged",
+          "date": "1832-05-16",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -38.27,
+          "lat": -19.3,
+          "basis": "logged",
+          "date": "1832-05-27",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -38.52,
+          "lat": -19.69,
+          "basis": "logged",
+          "date": "1832-05-28",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -38.52,
+          "lat": -20.17,
+          "basis": "logged",
+          "date": "1832-05-30",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -39.98,
+          "lat": -21.05,
+          "basis": "logged",
+          "date": "1832-05-31",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -40.65,
+          "lat": -23.05,
+          "basis": "logged",
+          "date": "1832-06-01",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -41.28,
+          "lat": -22.93,
+          "basis": "logged",
+          "date": "1832-06-02",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -42.68,
+          "lat": -23.08,
+          "basis": "logged",
+          "date": "1832-06-03",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -43.21,
+          "lat": -23.41,
+          "basis": "logged",
+          "date": "1832-07-06",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -43.32,
+          "lat": -23.72,
+          "basis": "logged",
+          "date": "1832-07-07",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -43.11,
+          "lat": -24.17,
+          "basis": "logged",
+          "date": "1832-07-08",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -43.58,
+          "lat": -24.28,
+          "basis": "logged",
+          "date": "1832-07-09",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -42.78,
+          "lat": -25.02,
+          "basis": "logged",
+          "date": "1832-07-10",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -43.15,
+          "lat": -26.12,
+          "basis": "logged",
+          "date": "1832-07-11",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -44.13,
+          "lat": -26.65,
+          "basis": "logged",
+          "date": "1832-07-12",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -45.73,
+          "lat": -27.13,
+          "basis": "logged",
+          "date": "1832-07-13",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -46.61,
+          "lat": -27.74,
+          "basis": "logged",
+          "date": "1832-07-14",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -48.09,
+          "lat": -30.17,
+          "basis": "logged",
+          "date": "1832-07-16",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -48.46,
+          "lat": -30.27,
+          "basis": "logged",
+          "date": "1832-07-17",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -50.3,
+          "lat": -33.35,
+          "basis": "logged",
+          "date": "1832-07-19",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -53.32,
+          "lat": -34.98,
+          "basis": "logged",
+          "date": "1832-07-22",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
         },
         {
           "lon": -56.191,
@@ -147,7 +693,7 @@
     {
       "id": "atlantic-coasts",
       "mode": "sea",
-      "certainty": "approximate",
+      "certainty": "documented",
       "source": "darwin",
       "waypoints": [
         {
@@ -160,13 +706,104 @@
           "coordSource": "wikidata"
         },
         {
-          "lon": -56.875,
-          "lat": -38.125,
-          "basis": "shaping"
+          "lon": -57.52,
+          "lat": -34.88,
+          "basis": "logged",
+          "date": "1832-08-01",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
         },
         {
-          "lon": -61.625,
-          "lat": -39.375,
+          "lon": -57.02,
+          "lat": -35.19,
+          "basis": "logged",
+          "date": "1832-08-03",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -56.89,
+          "lat": -35.51,
+          "basis": "logged",
+          "date": "1832-08-20",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -56.64,
+          "lat": -36.51,
+          "basis": "logged",
+          "date": "1832-08-22",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -56.82,
+          "lat": -37.13,
+          "basis": "logged",
+          "date": "1832-08-23",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -57.51,
+          "lat": -38.22,
+          "basis": "logged",
+          "date": "1832-08-25",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -57.81,
+          "lat": -38.5,
+          "basis": "logged",
+          "date": "1832-08-26",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -57.22,
+          "lat": -38.6,
+          "basis": "logged",
+          "date": "1832-08-27",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -58.7,
+          "lat": -38.65,
+          "basis": "logged",
+          "date": "1832-08-31",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -58.58,
+          "lat": -38.73,
+          "basis": "logged",
+          "date": "1832-09-01",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -60.17,
+          "lat": -38.88,
+          "basis": "logged",
+          "date": "1832-09-03",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -61,
+          "lat": -39.17,
+          "basis": "logged",
+          "date": "1832-09-04",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -62,
+          "lat": -38.98,
           "basis": "shaping"
         },
         {
@@ -179,9 +816,209 @@
           "coordSource": "wikidata"
         },
         {
-          "lon": -61.625,
-          "lat": -42.125,
+          "lon": -62,
+          "lat": -38.98,
           "basis": "shaping"
+        },
+        {
+          "lon": -59.94,
+          "lat": -39.5,
+          "basis": "logged",
+          "date": "1832-10-11",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -59.65,
+          "lat": -39.56,
+          "basis": "logged",
+          "date": "1832-10-19",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -58.92,
+          "lat": -39.41,
+          "basis": "logged",
+          "date": "1832-10-21",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -58.19,
+          "lat": -39.66,
+          "basis": "logged",
+          "date": "1832-10-22",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -57.13,
+          "lat": -38.74,
+          "basis": "logged",
+          "date": "1832-10-23",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -56.34,
+          "lat": -36.06,
+          "basis": "logged",
+          "date": "1832-10-25",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -56.32,
+          "lat": -34.88,
+          "basis": "logged",
+          "date": "1832-10-30",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -57.7,
+          "lat": -34.69,
+          "basis": "logged",
+          "date": "1832-11-11",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -56.48,
+          "lat": -35.07,
+          "basis": "logged",
+          "date": "1832-11-13",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -56.3,
+          "lat": -37.7,
+          "basis": "logged",
+          "date": "1832-11-30",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -58.17,
+          "lat": -39.33,
+          "basis": "logged",
+          "date": "1832-12-01",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -60.06,
+          "lat": -40.1,
+          "basis": "logged",
+          "date": "1832-12-02",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -61.8,
+          "lat": -40.37,
+          "basis": "logged",
+          "date": "1832-12-03",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -61.99,
+          "lat": -41.04,
+          "basis": "logged",
+          "date": "1832-12-04",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -61.43,
+          "lat": -42.27,
+          "basis": "logged",
+          "date": "1832-12-05",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -61.37,
+          "lat": -43.57,
+          "basis": "logged",
+          "date": "1832-12-07",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -62.24,
+          "lat": -45.1,
+          "basis": "logged",
+          "date": "1832-12-08",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -63.37,
+          "lat": -46.28,
+          "basis": "logged",
+          "date": "1832-12-09",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -65.08,
+          "lat": -51.05,
+          "basis": "logged",
+          "date": "1832-12-11",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -65.52,
+          "lat": -50.59,
+          "basis": "logged",
+          "date": "1832-12-12",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -65.98,
+          "lat": -50.77,
+          "basis": "logged",
+          "date": "1832-12-13",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -66.88,
+          "lat": -51.97,
+          "basis": "logged",
+          "date": "1832-12-14",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -67.18,
+          "lat": -53.12,
+          "basis": "logged",
+          "date": "1832-12-15",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -66.48,
+          "lat": -53.7,
+          "basis": "logged",
+          "date": "1832-12-16",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -65.9,
+          "lat": -54.57,
+          "basis": "logged",
+          "date": "1832-12-17",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
         },
         {
           "lon": -65.263,
@@ -193,9 +1030,108 @@
           "coordSource": "wikidata"
         },
         {
-          "lon": -68.125,
-          "lat": -55.375,
-          "basis": "shaping"
+          "lon": -66.13,
+          "lat": -55,
+          "basis": "logged",
+          "date": "1832-12-21",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -67.22,
+          "lat": -55.99,
+          "basis": "logged",
+          "date": "1832-12-22",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -68,
+          "lat": -56.45,
+          "basis": "logged",
+          "date": "1832-12-23",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -68.7,
+          "lat": -56.6,
+          "basis": "logged",
+          "date": "1833-01-01",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -69.31,
+          "lat": -57.01,
+          "basis": "logged",
+          "date": "1833-01-03",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -69.64,
+          "lat": -56.33,
+          "basis": "logged",
+          "date": "1833-01-06",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -70.95,
+          "lat": -56.7,
+          "basis": "logged",
+          "date": "1833-01-07",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -71.45,
+          "lat": -57.13,
+          "basis": "logged",
+          "date": "1833-01-08",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -71.12,
+          "lat": -57.3,
+          "basis": "logged",
+          "date": "1833-01-09",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -70.98,
+          "lat": -56.48,
+          "basis": "logged",
+          "date": "1833-01-10",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -70.13,
+          "lat": -55.78,
+          "basis": "logged",
+          "date": "1833-01-11",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -69.3,
+          "lat": -56.18,
+          "basis": "logged",
+          "date": "1833-01-12",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -68.95,
+          "lat": -56.15,
+          "basis": "logged",
+          "date": "1833-01-13",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
         },
         {
           "lon": -68.149,
@@ -211,9 +1147,9 @@
       ]
     },
     {
-      "id": "unrecorded-falklands-and-patagonia",
+      "id": "falklands-and-patagonia-passage",
       "mode": "sea",
-      "certainty": "conjectural",
+      "certainty": "documented",
       "source": "darwin",
       "waypoints": [
         {
@@ -226,9 +1162,60 @@
           "coordSource": "wikidata"
         },
         {
-          "lon": -60.625,
-          "lat": -54.625,
-          "basis": "shaping"
+          "lon": -67.05,
+          "lat": -55.29,
+          "basis": "logged",
+          "date": "1833-01-15",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -68.07,
+          "lat": -55.4,
+          "basis": "logged",
+          "date": "1833-02-12",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -67.5,
+          "lat": -55.57,
+          "basis": "logged",
+          "date": "1833-02-18",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -66.72,
+          "lat": -55.09,
+          "basis": "logged",
+          "date": "1833-02-21",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -65.2,
+          "lat": -54.78,
+          "basis": "logged",
+          "date": "1833-02-22",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -62.88,
+          "lat": -53.3,
+          "basis": "logged",
+          "date": "1833-02-27",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -58.57,
+          "lat": -53.33,
+          "basis": "logged",
+          "date": "1833-02-28",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
         },
         {
           "lon": -57.935,
@@ -244,7 +1231,7 @@
     {
       "id": "falklands-and-patagonia",
       "mode": "sea",
-      "certainty": "approximate",
+      "certainty": "documented",
       "source": "darwin",
       "waypoints": [
         {
@@ -257,6 +1244,213 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": -59.36,
+          "lat": -50.12,
+          "basis": "logged",
+          "date": "1833-04-07",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -60.2,
+          "lat": -48.76,
+          "basis": "logged",
+          "date": "1833-04-08",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -61.8,
+          "lat": -46.88,
+          "basis": "logged",
+          "date": "1833-04-09",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -62.83,
+          "lat": -45.25,
+          "basis": "logged",
+          "date": "1833-04-10",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -62.79,
+          "lat": -44.33,
+          "basis": "logged",
+          "date": "1833-04-11",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -62.4,
+          "lat": -42.74,
+          "basis": "logged",
+          "date": "1833-04-12",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -62.73,
+          "lat": -41.3,
+          "basis": "logged",
+          "date": "1833-04-13",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -62.66,
+          "lat": -41.15,
+          "basis": "logged",
+          "date": "1833-04-14",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -64.55,
+          "lat": -41.97,
+          "basis": "logged",
+          "date": "1833-04-16",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -62.53,
+          "lat": -41.77,
+          "basis": "logged",
+          "date": "1833-04-18",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -63.13,
+          "lat": -41.21,
+          "basis": "logged",
+          "date": "1833-04-19",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -60.17,
+          "lat": -40.48,
+          "basis": "logged",
+          "date": "1833-04-20",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -58.24,
+          "lat": -39.25,
+          "basis": "logged",
+          "date": "1833-04-21",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -56.33,
+          "lat": -37.93,
+          "basis": "logged",
+          "date": "1833-04-23",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -55.59,
+          "lat": -36.95,
+          "basis": "logged",
+          "date": "1833-04-24",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -55.58,
+          "lat": -36.75,
+          "basis": "logged",
+          "date": "1833-04-25",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -54.48,
+          "lat": -34.92,
+          "basis": "logged",
+          "date": "1833-07-19",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -53.42,
+          "lat": -35.2,
+          "basis": "logged",
+          "date": "1833-07-20",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -56.64,
+          "lat": -36.29,
+          "basis": "logged",
+          "date": "1833-07-26",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -57.29,
+          "lat": -35.95,
+          "basis": "logged",
+          "date": "1833-07-27",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -56.375,
+          "lat": -36.625,
+          "basis": "shaping"
+        },
+        {
+          "lon": -58.375,
+          "lat": -39.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": -59.76,
+          "lat": -38.87,
+          "basis": "logged",
+          "date": "1833-07-30",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -60.41,
+          "lat": -40.93,
+          "basis": "logged",
+          "date": "1833-07-31",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -61.32,
+          "lat": -40.15,
+          "basis": "logged",
+          "date": "1833-08-01",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -62.1,
+          "lat": -40.79,
+          "basis": "logged",
+          "date": "1833-08-02",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -62.75,
+          "lat": -41.1,
+          "basis": "shaping"
+        },
+        {
           "lon": -62.967,
           "lat": -40.783,
           "basis": "gazetteer",
@@ -266,9 +1460,227 @@
           "coordSource": "wikidata"
         },
         {
-          "lon": -65.625,
-          "lat": -47.875,
+          "lon": -62.75,
+          "lat": -41.1,
           "basis": "shaping"
+        },
+        {
+          "lon": -61.75,
+          "lat": -40.5,
+          "basis": "logged",
+          "date": "1833-08-04",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -61.03,
+          "lat": -41.03,
+          "basis": "logged",
+          "date": "1833-08-05",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -60.01,
+          "lat": -39.04,
+          "basis": "logged",
+          "date": "1833-08-06",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -62.79,
+          "lat": -41.46,
+          "basis": "logged",
+          "date": "1833-08-13",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -63,
+          "lat": -42.17,
+          "basis": "logged",
+          "date": "1833-08-14",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -61.97,
+          "lat": -41.67,
+          "basis": "logged",
+          "date": "1833-08-15",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -56.375,
+          "lat": -37.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": -56.58,
+          "lat": -36.76,
+          "basis": "logged",
+          "date": "1833-09-25",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -57.23,
+          "lat": -38,
+          "basis": "logged",
+          "date": "1833-09-27",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -56.93,
+          "lat": -37.57,
+          "basis": "logged",
+          "date": "1833-09-28",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -56.375,
+          "lat": -36.625,
+          "basis": "shaping"
+        },
+        {
+          "lon": -56.88,
+          "lat": -36.06,
+          "basis": "logged",
+          "date": "1833-09-30",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -57.3,
+          "lat": -35.67,
+          "basis": "logged",
+          "date": "1833-10-01",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -56.53,
+          "lat": -35.47,
+          "basis": "logged",
+          "date": "1833-12-07",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -56.42,
+          "lat": -36.77,
+          "basis": "logged",
+          "date": "1833-12-08",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -56.15,
+          "lat": -37.2,
+          "basis": "logged",
+          "date": "1833-12-09",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -56.6,
+          "lat": -37.17,
+          "basis": "logged",
+          "date": "1833-12-10",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -56.82,
+          "lat": -37.93,
+          "basis": "logged",
+          "date": "1833-12-11",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -57.02,
+          "lat": -37.82,
+          "basis": "logged",
+          "date": "1833-12-12",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -57.22,
+          "lat": -39.03,
+          "basis": "logged",
+          "date": "1833-12-13",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -58.46,
+          "lat": -41.49,
+          "basis": "logged",
+          "date": "1833-12-14",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -58.82,
+          "lat": -42.53,
+          "basis": "logged",
+          "date": "1833-12-15",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -59.4,
+          "lat": -43.46,
+          "basis": "logged",
+          "date": "1833-12-16",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -60.19,
+          "lat": -43.53,
+          "basis": "logged",
+          "date": "1833-12-19",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -61.29,
+          "lat": -44.45,
+          "basis": "logged",
+          "date": "1833-12-20",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -63.17,
+          "lat": -45.54,
+          "basis": "logged",
+          "date": "1833-12-21",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -64.43,
+          "lat": -46.79,
+          "basis": "logged",
+          "date": "1833-12-22",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -65.56,
+          "lat": -47.65,
+          "basis": "logged",
+          "date": "1833-12-23",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
         },
         {
           "lon": -65.917,
@@ -280,9 +1692,20 @@
           "coordSource": "wikidata"
         },
         {
-          "lon": -67.375,
-          "lat": -49.375,
-          "basis": "shaping"
+          "lon": -66.11,
+          "lat": -48.58,
+          "basis": "logged",
+          "date": "1834-01-06",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -66.46,
+          "lat": -48.41,
+          "basis": "logged",
+          "date": "1834-01-07",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
         },
         {
           "lon": -67.73,
@@ -294,14 +1717,86 @@
           "coordSource": "wikidata"
         },
         {
-          "lon": -65.125,
-          "lat": -54.875,
+          "lon": -65.625,
+          "lat": -48.125,
           "basis": "shaping"
         },
         {
-          "lon": -68.125,
-          "lat": -55.375,
+          "lon": -65.82,
+          "lat": -47.73,
+          "basis": "logged",
+          "date": "1834-01-20",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -66.37,
+          "lat": -50.03,
+          "basis": "logged",
+          "date": "1834-01-24",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -67.32,
+          "lat": -51.27,
+          "basis": "logged",
+          "date": "1834-01-25",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -69.39,
+          "lat": -52.34,
+          "basis": "logged",
+          "date": "1834-01-27",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -70.21,
+          "lat": -52.65,
+          "basis": "logged",
+          "date": "1834-01-29",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -70.93,
+          "lat": -53.63,
+          "basis": "logged",
+          "date": "1834-02-02",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -71.875,
+          "lat": -55.125,
           "basis": "shaping"
+        },
+        {
+          "lon": -68.32,
+          "lat": -55.59,
+          "basis": "logged",
+          "date": "1834-02-25",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -66.57,
+          "lat": -55.13,
+          "basis": "logged",
+          "date": "1834-03-01",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -68.5,
+          "lat": -55.6,
+          "basis": "logged",
+          "date": "1834-03-05",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
         },
         {
           "lon": -68.149,
@@ -317,9 +1812,9 @@
       ]
     },
     {
-      "id": "unrecorded-strait-of-magellan",
+      "id": "strait-of-magellan-passage",
       "mode": "sea",
-      "certainty": "conjectural",
+      "certainty": "documented",
       "source": "darwin",
       "waypoints": [
         {
@@ -332,14 +1827,73 @@
           "coordSource": "wikidata"
         },
         {
-          "lon": -65.375,
-          "lat": -55.125,
+          "lon": -64.125,
+          "lat": -54.875,
           "basis": "shaping"
         },
         {
-          "lon": -65.125,
-          "lat": -54.625,
-          "basis": "shaping"
+          "lon": -64.66,
+          "lat": -54.5,
+          "basis": "logged",
+          "date": "1834-03-07",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -61.58,
+          "lat": -53.63,
+          "basis": "logged",
+          "date": "1834-03-08",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -58.89,
+          "lat": -52.6,
+          "basis": "logged",
+          "date": "1834-03-09",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -57.83,
+          "lat": -51.58,
+          "basis": "logged",
+          "date": "1834-03-10",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -58.58,
+          "lat": -49.83,
+          "basis": "logged",
+          "date": "1834-04-08",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -60.8,
+          "lat": -49.44,
+          "basis": "logged",
+          "date": "1834-04-09",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -63.64,
+          "lat": -50.12,
+          "basis": "logged",
+          "date": "1834-04-10",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -65.88,
+          "lat": -49.85,
+          "basis": "logged",
+          "date": "1834-04-12",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
         },
         {
           "lon": -68.523,
@@ -355,7 +1909,7 @@
     {
       "id": "strait-of-magellan",
       "mode": "sea",
-      "certainty": "approximate",
+      "certainty": "documented",
       "source": "darwin",
       "waypoints": [
         {
@@ -366,6 +1920,38 @@
           "date": "1834-04",
           "ref": "Voyage of the Beagle, chapter 9, April 1834",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": -64.86,
+          "lat": -51.87,
+          "basis": "logged",
+          "date": "1834-05-13",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -64.95,
+          "lat": -52.2,
+          "basis": "logged",
+          "date": "1834-05-14",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -66.76,
+          "lat": -52.47,
+          "basis": "logged",
+          "date": "1834-05-15",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -66.63,
+          "lat": -52.46,
+          "basis": "logged",
+          "date": "1834-05-17",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
         },
         {
           "lon": -65.125,
@@ -383,6 +1969,14 @@
           "basis": "shaping"
         },
         {
+          "lon": -70.26,
+          "lat": -52.72,
+          "basis": "logged",
+          "date": "1834-05-29",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
           "lon": -70.934,
           "lat": -53.607,
           "basis": "gazetteer",
@@ -397,19 +1991,105 @@
           "basis": "shaping"
         },
         {
-          "lon": -76.125,
-          "lat": -51.625,
+          "lon": -72.125,
+          "lat": -54.125,
           "basis": "shaping"
         },
         {
-          "lon": -75.375,
-          "lat": -45.625,
-          "basis": "shaping"
+          "lon": -73.76,
+          "lat": -54.87,
+          "basis": "logged",
+          "date": "1834-06-11",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
         },
         {
-          "lon": -74.125,
-          "lat": -42.125,
-          "basis": "shaping"
+          "lon": -74.99,
+          "lat": -54.78,
+          "basis": "logged",
+          "date": "1834-06-12",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -77.39,
+          "lat": -52.73,
+          "basis": "logged",
+          "date": "1834-06-13",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -77.56,
+          "lat": -50.34,
+          "basis": "logged",
+          "date": "1834-06-14",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -75.77,
+          "lat": -48.77,
+          "basis": "logged",
+          "date": "1834-06-15",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -77.6,
+          "lat": -48.57,
+          "basis": "logged",
+          "date": "1834-06-16",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -77.98,
+          "lat": -47.35,
+          "basis": "logged",
+          "date": "1834-06-17",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -78.96,
+          "lat": -46.7,
+          "basis": "logged",
+          "date": "1834-06-18",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -78.77,
+          "lat": -45.46,
+          "basis": "logged",
+          "date": "1834-06-20",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -76.23,
+          "lat": -44.45,
+          "basis": "logged",
+          "date": "1834-06-23",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -76.22,
+          "lat": -44.27,
+          "basis": "logged",
+          "date": "1834-06-24",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -75.08,
+          "lat": -42.69,
+          "basis": "logged",
+          "date": "1834-06-27",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
         },
         {
           "lon": -73.829,
@@ -421,14 +2101,60 @@
           "coordSource": "wikidata"
         },
         {
-          "lon": -74.125,
-          "lat": -40.125,
-          "basis": "shaping"
+          "lon": -74.94,
+          "lat": -42.25,
+          "basis": "logged",
+          "date": "1834-06-29",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
         },
         {
-          "lon": -73.625,
-          "lat": -36.625,
-          "basis": "shaping"
+          "lon": -75.38,
+          "lat": -41.88,
+          "basis": "logged",
+          "date": "1834-07-12",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -76.13,
+          "lat": -39.78,
+          "basis": "logged",
+          "date": "1834-07-17",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -75.15,
+          "lat": -37.96,
+          "basis": "logged",
+          "date": "1834-07-18",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -73.75,
+          "lat": -35.95,
+          "basis": "logged",
+          "date": "1834-07-19",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -72.89,
+          "lat": -34.17,
+          "basis": "logged",
+          "date": "1834-07-20",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -72.16,
+          "lat": -33.43,
+          "basis": "logged",
+          "date": "1834-07-21",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
         },
         {
           "lon": -71.62,
@@ -440,14 +2166,68 @@
           "coordSource": "wikidata"
         },
         {
-          "lon": -74.125,
-          "lat": -38.375,
-          "basis": "shaping"
+          "lon": -77.33,
+          "lat": -33.44,
+          "basis": "logged",
+          "date": "1834-11-12",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
         },
         {
-          "lon": -74.125,
-          "lat": -42.125,
-          "basis": "shaping"
+          "lon": -76.29,
+          "lat": -33.2,
+          "basis": "logged",
+          "date": "1834-11-13",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -76.52,
+          "lat": -31.9,
+          "basis": "logged",
+          "date": "1834-11-14",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -77.96,
+          "lat": -34.53,
+          "basis": "logged",
+          "date": "1834-11-15",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -77.66,
+          "lat": -37.02,
+          "basis": "logged",
+          "date": "1834-11-17",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -78.01,
+          "lat": -38.12,
+          "basis": "logged",
+          "date": "1834-11-18",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -77.89,
+          "lat": -40.02,
+          "basis": "logged",
+          "date": "1834-11-19",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -77.35,
+          "lat": -40.7,
+          "basis": "logged",
+          "date": "1834-11-20",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
         },
         {
           "lon": -73.829,
@@ -459,8 +2239,96 @@
           "coordSource": "wikidata"
         },
         {
-          "lon": -74.125,
-          "lat": -40.125,
+          "lon": -76.51,
+          "lat": -41.35,
+          "basis": "logged",
+          "date": "1834-11-26",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -76.38,
+          "lat": -41.45,
+          "basis": "logged",
+          "date": "1834-11-27",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -78.19,
+          "lat": -42.43,
+          "basis": "logged",
+          "date": "1834-11-29",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -77.34,
+          "lat": -43.72,
+          "basis": "logged",
+          "date": "1834-11-30",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -75.5,
+          "lat": -44.9,
+          "basis": "logged",
+          "date": "1834-12-02",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -75.43,
+          "lat": -45.79,
+          "basis": "logged",
+          "date": "1834-12-03",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -74.6,
+          "lat": -45.3,
+          "basis": "logged",
+          "date": "1834-12-13",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -74.92,
+          "lat": -42.87,
+          "basis": "logged",
+          "date": "1835-01-01",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -74.49,
+          "lat": -44.99,
+          "basis": "logged",
+          "date": "1835-01-06",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -74.3,
+          "lat": -43.8,
+          "basis": "logged",
+          "date": "1835-01-07",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -74.65,
+          "lat": -43.7,
+          "basis": "logged",
+          "date": "1835-01-16",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -73.875,
+          "lat": -39.625,
           "basis": "shaping"
         },
         {
@@ -475,7 +2343,39 @@
           "stop": true
         },
         {
-          "lon": -73.875,
+          "lon": -73.56,
+          "lat": -39.62,
+          "basis": "logged",
+          "date": "1835-02-22",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -73.73,
+          "lat": -38.28,
+          "basis": "logged",
+          "date": "1835-02-25",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -73.79,
+          "lat": -38.9,
+          "basis": "logged",
+          "date": "1835-02-26",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -73.91,
+          "lat": -38.3,
+          "basis": "logged",
+          "date": "1835-02-28",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -73.625,
           "lat": -36.875,
           "basis": "shaping"
         },
@@ -489,9 +2389,12 @@
           "coordSource": "wikidata"
         },
         {
-          "lon": -72.125,
-          "lat": -33.625,
-          "basis": "shaping"
+          "lon": -72.5,
+          "lat": -33.83,
+          "basis": "logged",
+          "date": "1835-03-09",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
         },
         {
           "lon": -71.62,
@@ -503,9 +2406,217 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": -72.31,
+          "lat": -32.96,
+          "basis": "logged",
+          "date": "1835-03-17",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -74.57,
+          "lat": -32.95,
+          "basis": "logged",
+          "date": "1835-03-18",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -76.07,
+          "lat": -33.25,
+          "basis": "logged",
+          "date": "1835-03-19",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -76.62,
+          "lat": -33.58,
+          "basis": "logged",
+          "date": "1835-03-20",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -77.59,
+          "lat": -33.92,
+          "basis": "logged",
+          "date": "1835-03-21",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -79.81,
+          "lat": -34.4,
+          "basis": "logged",
+          "date": "1835-03-22",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -81.16,
+          "lat": -35.03,
+          "basis": "logged",
+          "date": "1835-03-23",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -77.52,
+          "lat": -35.17,
+          "basis": "logged",
+          "date": "1835-03-25",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -71.6,
+          "lat": -32.91,
+          "basis": "logged",
+          "date": "1835-04-24",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -71.51,
+          "lat": -32.5,
+          "basis": "logged",
+          "date": "1835-04-27",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -71.6,
+          "lat": -32.13,
+          "basis": "logged",
+          "date": "1835-04-29",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
           "lon": -71.875,
-          "lat": -28.625,
+          "lat": -30.375,
           "basis": "shaping"
+        },
+        {
+          "lon": -71.61,
+          "lat": -30.15,
+          "basis": "logged",
+          "date": "1835-05-03",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -71.43,
+          "lat": -29.97,
+          "basis": "logged",
+          "date": "1835-05-04",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -72.93,
+          "lat": -30.54,
+          "basis": "logged",
+          "date": "1835-06-08",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -74.71,
+          "lat": -30.92,
+          "basis": "logged",
+          "date": "1835-06-09",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -75.5,
+          "lat": -31.23,
+          "basis": "logged",
+          "date": "1835-06-10",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -72.71,
+          "lat": -31.76,
+          "basis": "logged",
+          "date": "1835-06-12",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -71.6,
+          "lat": -32.39,
+          "basis": "logged",
+          "date": "1835-06-13",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -72.12,
+          "lat": -32.21,
+          "basis": "logged",
+          "date": "1835-06-29",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -72.88,
+          "lat": -29.53,
+          "basis": "logged",
+          "date": "1835-06-30",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -71.46,
+          "lat": -27.58,
+          "basis": "logged",
+          "date": "1835-07-01",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -71.02,
+          "lat": -27.33,
+          "basis": "logged",
+          "date": "1835-07-02",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -71.4,
+          "lat": -25.86,
+          "basis": "logged",
+          "date": "1835-07-07",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -71.44,
+          "lat": -25.29,
+          "basis": "logged",
+          "date": "1835-07-08",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -71.28,
+          "lat": -22.58,
+          "basis": "logged",
+          "date": "1835-07-10",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -70.71,
+          "lat": -20.64,
+          "basis": "logged",
+          "date": "1835-07-11",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
         },
         {
           "lon": -70.152,
@@ -517,9 +2628,28 @@
           "coordSource": "wikidata"
         },
         {
-          "lon": -77.125,
-          "lat": -13.375,
-          "basis": "shaping"
+          "lon": -74.62,
+          "lat": -17.21,
+          "basis": "logged",
+          "date": "1835-07-17",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -76.61,
+          "lat": -15.08,
+          "basis": "logged",
+          "date": "1835-07-18",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -77.29,
+          "lat": -12.67,
+          "basis": "logged",
+          "date": "1835-07-19",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
         },
         {
           "lon": -77.139,
@@ -535,7 +2665,7 @@
     {
       "id": "across-pacific",
       "mode": "sea",
-      "certainty": "approximate",
+      "certainty": "documented",
       "source": "darwin",
       "waypoints": [
         {
@@ -548,6 +2678,78 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": -77.47,
+          "lat": -12.02,
+          "basis": "logged",
+          "date": "1835-09-07",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -78.57,
+          "lat": -11.38,
+          "basis": "logged",
+          "date": "1835-09-08",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -80.15,
+          "lat": -9.59,
+          "basis": "logged",
+          "date": "1835-09-09",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -81.96,
+          "lat": -8.04,
+          "basis": "logged",
+          "date": "1835-09-10",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -83.62,
+          "lat": -6.43,
+          "basis": "logged",
+          "date": "1835-09-11",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -84.84,
+          "lat": -4.64,
+          "basis": "logged",
+          "date": "1835-09-12",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -86.5,
+          "lat": -2.9,
+          "basis": "logged",
+          "date": "1835-09-13",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -89.45,
+          "lat": -1.02,
+          "basis": "logged",
+          "date": "1835-09-15",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -89.95,
+          "lat": -0.84,
+          "basis": "logged",
+          "date": "1835-09-16",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
           "lon": -89.4,
           "lat": -0.8,
           "basis": "gazetteer",
@@ -557,6 +2759,38 @@
           "ref": "Voyage of the Beagle, chapter 17, September 1835",
           "coordSource": "wikidata",
           "stop": true
+        },
+        {
+          "lon": -90.53,
+          "lat": -1.31,
+          "basis": "logged",
+          "date": "1835-09-24",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -91.32,
+          "lat": -1.05,
+          "basis": "logged",
+          "date": "1835-09-28",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -90.8,
+          "lat": 0.57,
+          "basis": "logged",
+          "date": "1835-10-04",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -90.23,
+          "lat": 0.33,
+          "basis": "logged",
+          "date": "1835-10-06",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
         },
         {
           "lon": -90.7,
@@ -572,7 +2806,7 @@
     {
       "id": "open-pacific",
       "mode": "sea",
-      "certainty": "conjectural",
+      "certainty": "documented",
       "source": "darwin",
       "waypoints": [
         {
@@ -583,6 +2817,195 @@
           "date": "1835-10",
           "ref": "Voyage of the Beagle, chapter 17, October 1835",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": -89.61,
+          "lat": -0.83,
+          "basis": "logged",
+          "date": "1835-10-11",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -89.65,
+          "lat": 0.01,
+          "basis": "logged",
+          "date": "1835-10-13",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -90,
+          "lat": 0.51,
+          "basis": "logged",
+          "date": "1835-10-14",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -90.375,
+          "lat": -1.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": -90.53,
+          "lat": -1.31,
+          "basis": "logged",
+          "date": "1835-10-15",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -90.88,
+          "lat": -1.2,
+          "basis": "logged",
+          "date": "1835-10-16",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -91.29,
+          "lat": -0.57,
+          "basis": "logged",
+          "date": "1835-10-17",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -90.83,
+          "lat": 0.3,
+          "basis": "logged",
+          "date": "1835-10-18",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -91.26,
+          "lat": 0.96,
+          "basis": "logged",
+          "date": "1835-10-19",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -92.41,
+          "lat": 1.38,
+          "basis": "logged",
+          "date": "1835-10-20",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -94.42,
+          "lat": 0.68,
+          "basis": "logged",
+          "date": "1835-10-21",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -97.59,
+          "lat": 0.09,
+          "basis": "logged",
+          "date": "1835-10-22",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -99.48,
+          "lat": -0.92,
+          "basis": "logged",
+          "date": "1835-10-23",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -100.96,
+          "lat": -2.21,
+          "basis": "logged",
+          "date": "1835-10-24",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -105.44,
+          "lat": -5.48,
+          "basis": "logged",
+          "date": "1835-10-26",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -107.92,
+          "lat": -6.78,
+          "basis": "logged",
+          "date": "1835-10-27",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -112.91,
+          "lat": -8.07,
+          "basis": "logged",
+          "date": "1835-10-29",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -124.22,
+          "lat": -11.26,
+          "basis": "logged",
+          "date": "1835-11-02",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -128.92,
+          "lat": -12.19,
+          "basis": "logged",
+          "date": "1835-11-04",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -135.35,
+          "lat": -14.17,
+          "basis": "logged",
+          "date": "1835-11-07",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -138.77,
+          "lat": -14.65,
+          "basis": "logged",
+          "date": "1835-11-09",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -140.41,
+          "lat": -15.28,
+          "basis": "logged",
+          "date": "1835-11-10",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -143.97,
+          "lat": -15.5,
+          "basis": "logged",
+          "date": "1835-11-12",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -146.09,
+          "lat": -16.09,
+          "basis": "logged",
+          "date": "1835-11-13",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
         },
         {
           "lon": -149.5,
@@ -598,7 +3021,7 @@
     {
       "id": "to-australia",
       "mode": "sea",
-      "certainty": "approximate",
+      "certainty": "documented",
       "source": "darwin",
       "waypoints": [
         {
@@ -613,6 +3036,126 @@
           "stop": true
         },
         {
+          "lon": -151.09,
+          "lat": -17.25,
+          "basis": "logged",
+          "date": "1835-11-27",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -152.63,
+          "lat": -17.33,
+          "basis": "logged",
+          "date": "1835-11-28",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -158.72,
+          "lat": -18.7,
+          "basis": "logged",
+          "date": "1835-12-02",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -160.64,
+          "lat": -19.3,
+          "basis": "logged",
+          "date": "1835-12-03",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -163.28,
+          "lat": -20.33,
+          "basis": "logged",
+          "date": "1835-12-04",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -167.87,
+          "lat": -22.34,
+          "basis": "logged",
+          "date": "1835-12-06",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -175.56,
+          "lat": -25.23,
+          "basis": "logged",
+          "date": "1835-12-09",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -178.5,
+          "lat": -26.7,
+          "basis": "logged",
+          "date": "1835-12-10",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 179.67,
+          "lat": -28.66,
+          "basis": "logged",
+          "date": "1835-12-11",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 176.64,
+          "lat": -30.73,
+          "basis": "logged",
+          "date": "1835-12-14",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 175.2,
+          "lat": -32.13,
+          "basis": "logged",
+          "date": "1835-12-15",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 174.46,
+          "lat": -33,
+          "basis": "logged",
+          "date": "1835-12-16",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 175.21,
+          "lat": -33.65,
+          "basis": "logged",
+          "date": "1835-12-17",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 175.38,
+          "lat": -34.36,
+          "basis": "logged",
+          "date": "1835-12-18",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 174.68,
+          "lat": -34.46,
+          "basis": "logged",
+          "date": "1835-12-19",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
           "lon": 174.331,
           "lat": -35.172,
           "basis": "gazetteer",
@@ -622,9 +3165,84 @@
           "coordSource": "wikidata"
         },
         {
-          "lon": 170.375,
-          "lat": -34.125,
-          "basis": "shaping"
+          "lon": 172.74,
+          "lat": -34.26,
+          "basis": "logged",
+          "date": "1836-01-01",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 169.87,
+          "lat": -34.42,
+          "basis": "logged",
+          "date": "1836-01-03",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 167.84,
+          "lat": -35,
+          "basis": "logged",
+          "date": "1836-01-04",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 166.05,
+          "lat": -34.68,
+          "basis": "logged",
+          "date": "1836-01-05",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 164.88,
+          "lat": -34.33,
+          "basis": "logged",
+          "date": "1836-01-06",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 163.97,
+          "lat": -34.35,
+          "basis": "logged",
+          "date": "1836-01-07",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 159.9,
+          "lat": -35.1,
+          "basis": "logged",
+          "date": "1836-01-09",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 157.32,
+          "lat": -34.26,
+          "basis": "logged",
+          "date": "1836-01-10",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 155.46,
+          "lat": -33.89,
+          "basis": "logged",
+          "date": "1836-01-11",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 152.72,
+          "lat": -34.13,
+          "basis": "logged",
+          "date": "1836-01-12",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
         },
         {
           "lon": 151.21,
@@ -636,9 +3254,28 @@
           "coordSource": "wikidata"
         },
         {
-          "lon": 147.875,
-          "lat": -43.375,
-          "basis": "shaping"
+          "lon": 151,
+          "lat": -37.39,
+          "basis": "logged",
+          "date": "1836-02-01",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 149.72,
+          "lat": -41.04,
+          "basis": "logged",
+          "date": "1836-02-02",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 149.93,
+          "lat": -42.8,
+          "basis": "logged",
+          "date": "1836-02-03",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
         },
         {
           "lon": 147.317,
@@ -650,9 +3287,124 @@
           "coordSource": "wikidata"
         },
         {
-          "lon": 146.875,
-          "lat": -43.875,
-          "basis": "shaping"
+          "lon": 147.97,
+          "lat": -43.97,
+          "basis": "logged",
+          "date": "1836-02-18",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 145.23,
+          "lat": -44.12,
+          "basis": "logged",
+          "date": "1836-02-19",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 143.65,
+          "lat": -43.09,
+          "basis": "logged",
+          "date": "1836-02-20",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 142.05,
+          "lat": -42.92,
+          "basis": "logged",
+          "date": "1836-02-21",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 139.77,
+          "lat": -42.48,
+          "basis": "logged",
+          "date": "1836-02-22",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 135.45,
+          "lat": -42.1,
+          "basis": "logged",
+          "date": "1836-02-23",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 132.48,
+          "lat": -41.47,
+          "basis": "logged",
+          "date": "1836-02-25",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 130.9,
+          "lat": -40.93,
+          "basis": "logged",
+          "date": "1836-02-26",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 127.08,
+          "lat": -40.2,
+          "basis": "logged",
+          "date": "1836-02-28",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 125.48,
+          "lat": -39.63,
+          "basis": "logged",
+          "date": "1836-02-29",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 124.63,
+          "lat": -38.03,
+          "basis": "logged",
+          "date": "1836-03-01",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 123.93,
+          "lat": -39.43,
+          "basis": "logged",
+          "date": "1836-03-02",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 123.33,
+          "lat": -38.05,
+          "basis": "logged",
+          "date": "1836-03-03",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 122.95,
+          "lat": -37.65,
+          "basis": "logged",
+          "date": "1836-03-04",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 120.68,
+          "lat": -36.82,
+          "basis": "logged",
+          "date": "1836-03-05",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
         },
         {
           "lon": 117.89,
@@ -668,7 +3420,7 @@
     {
       "id": "home",
       "mode": "sea",
-      "certainty": "approximate",
+      "certainty": "documented",
       "source": "darwin",
       "waypoints": [
         {
@@ -681,9 +3433,84 @@
           "coordSource": "wikidata"
         },
         {
-          "lon": 115.375,
-          "lat": -35.125,
-          "basis": "shaping"
+          "lon": 115.97,
+          "lat": -35.57,
+          "basis": "logged",
+          "date": "1836-03-16",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 114,
+          "lat": -35.03,
+          "basis": "logged",
+          "date": "1836-03-17",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 113.65,
+          "lat": -34.53,
+          "basis": "logged",
+          "date": "1836-03-18",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 112.97,
+          "lat": -32.72,
+          "basis": "logged",
+          "date": "1836-03-19",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 111.23,
+          "lat": -30.57,
+          "basis": "logged",
+          "date": "1836-03-20",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 109.52,
+          "lat": -28.13,
+          "basis": "logged",
+          "date": "1836-03-21",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 107.45,
+          "lat": -25.63,
+          "basis": "logged",
+          "date": "1836-03-22",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 101.28,
+          "lat": -16.05,
+          "basis": "logged",
+          "date": "1836-03-26",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 99.12,
+          "lat": -13.37,
+          "basis": "logged",
+          "date": "1836-03-27",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 97.82,
+          "lat": -12.47,
+          "basis": "logged",
+          "date": "1836-03-28",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
         },
         {
           "lon": 96.895,
@@ -697,6 +3524,94 @@
           "stop": true
         },
         {
+          "lon": 96.29,
+          "lat": -12.11,
+          "basis": "logged",
+          "date": "1836-04-13",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 92.47,
+          "lat": -12.59,
+          "basis": "logged",
+          "date": "1836-04-14",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 87.68,
+          "lat": -13.38,
+          "basis": "logged",
+          "date": "1836-04-16",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 85.73,
+          "lat": -14.07,
+          "basis": "logged",
+          "date": "1836-04-17",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 73.62,
+          "lat": -16.8,
+          "basis": "logged",
+          "date": "1836-04-21",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 71.6,
+          "lat": -17.47,
+          "basis": "logged",
+          "date": "1836-04-22",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 67.97,
+          "lat": -17.92,
+          "basis": "logged",
+          "date": "1836-04-24",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 66.71,
+          "lat": -18.28,
+          "basis": "logged",
+          "date": "1836-04-25",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 64.23,
+          "lat": -18.55,
+          "basis": "logged",
+          "date": "1836-04-26",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 61.83,
+          "lat": -18.53,
+          "basis": "logged",
+          "date": "1836-04-27",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 59.73,
+          "lat": -19.5,
+          "basis": "logged",
+          "date": "1836-04-28",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
           "lon": 57.499,
           "lat": -20.162,
           "basis": "gazetteer",
@@ -706,14 +3621,164 @@
           "coordSource": "wikidata"
         },
         {
-          "lon": 25.125,
-          "lat": -35.125,
-          "basis": "shaping"
+          "lon": 55.13,
+          "lat": -20.25,
+          "basis": "logged",
+          "date": "1836-05-10",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
         },
         {
-          "lon": 18.875,
-          "lat": -34.875,
-          "basis": "shaping"
+          "lon": 52.1,
+          "lat": -21.95,
+          "basis": "logged",
+          "date": "1836-05-11",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 49.05,
+          "lat": -23.97,
+          "basis": "logged",
+          "date": "1836-05-12",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 46.12,
+          "lat": -26.12,
+          "basis": "logged",
+          "date": "1836-05-13",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 42.67,
+          "lat": -27.52,
+          "basis": "logged",
+          "date": "1836-05-14",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 41.02,
+          "lat": -27.5,
+          "basis": "logged",
+          "date": "1836-05-15",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 40.1,
+          "lat": -27.37,
+          "basis": "logged",
+          "date": "1836-05-16",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 35.15,
+          "lat": -28.25,
+          "basis": "logged",
+          "date": "1836-05-18",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 32.73,
+          "lat": -30.35,
+          "basis": "logged",
+          "date": "1836-05-19",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 29.72,
+          "lat": -32.47,
+          "basis": "logged",
+          "date": "1836-05-20",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 27.47,
+          "lat": -33.82,
+          "basis": "logged",
+          "date": "1836-05-21",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 25.45,
+          "lat": -34.48,
+          "basis": "logged",
+          "date": "1836-05-22",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 22.8,
+          "lat": -34.82,
+          "basis": "logged",
+          "date": "1836-05-23",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 22.68,
+          "lat": -34.72,
+          "basis": "logged",
+          "date": "1836-05-24",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 21.97,
+          "lat": -35.48,
+          "basis": "logged",
+          "date": "1836-05-25",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 21.37,
+          "lat": -35.25,
+          "basis": "logged",
+          "date": "1836-05-26",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 20.4,
+          "lat": -35.1,
+          "basis": "logged",
+          "date": "1836-05-27",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 19.97,
+          "lat": -34.87,
+          "basis": "logged",
+          "date": "1836-05-28",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 20.03,
+          "lat": -35.18,
+          "basis": "logged",
+          "date": "1836-05-29",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 19.7,
+          "lat": -35.2,
+          "basis": "logged",
+          "date": "1836-05-30",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
         },
         {
           "lon": 18.424,
@@ -726,6 +3791,134 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 17.13,
+          "lat": -34.95,
+          "basis": "logged",
+          "date": "1836-06-19",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 16.92,
+          "lat": -34.95,
+          "basis": "logged",
+          "date": "1836-06-20",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 16.92,
+          "lat": -33.58,
+          "basis": "logged",
+          "date": "1836-06-21",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 17.2,
+          "lat": -32.78,
+          "basis": "logged",
+          "date": "1836-06-22",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 17.02,
+          "lat": -31.78,
+          "basis": "logged",
+          "date": "1836-06-23",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 15.63,
+          "lat": -30.58,
+          "basis": "logged",
+          "date": "1836-06-24",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 13.58,
+          "lat": -29.18,
+          "basis": "logged",
+          "date": "1836-06-25",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 9.23,
+          "lat": -25.73,
+          "basis": "logged",
+          "date": "1836-06-27",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 6.97,
+          "lat": -23.6,
+          "basis": "logged",
+          "date": "1836-06-28",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 5.19,
+          "lat": -22.98,
+          "basis": "logged",
+          "date": "1836-06-29",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 4.82,
+          "lat": -21.98,
+          "basis": "logged",
+          "date": "1836-06-30",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 3.27,
+          "lat": -21,
+          "basis": "logged",
+          "date": "1836-07-01",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -0.53,
+          "lat": -18.87,
+          "basis": "logged",
+          "date": "1836-07-03",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -2.2,
+          "lat": -18.21,
+          "basis": "logged",
+          "date": "1836-07-04",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -3.72,
+          "lat": -17.88,
+          "basis": "logged",
+          "date": "1836-07-05",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -3.79,
+          "lat": -16.25,
+          "basis": "logged",
+          "date": "1836-07-07",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
           "lon": -5.718,
           "lat": -15.925,
           "basis": "gazetteer",
@@ -733,6 +3926,38 @@
           "date": "1836-07-08",
           "ref": "Voyage of the Beagle, chapter 21, 8 July",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": -8.99,
+          "lat": -13.36,
+          "basis": "logged",
+          "date": "1836-07-16",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -10.4,
+          "lat": -12.13,
+          "basis": "logged",
+          "date": "1836-07-17",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -12.16,
+          "lat": -10.36,
+          "basis": "logged",
+          "date": "1836-07-18",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -13.19,
+          "lat": -8.18,
+          "basis": "logged",
+          "date": "1836-07-19",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
         },
         {
           "lon": -14.412,
@@ -744,6 +3969,30 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": -19.82,
+          "lat": -10.53,
+          "basis": "logged",
+          "date": "1836-07-25",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -22.98,
+          "lat": -11.32,
+          "basis": "logged",
+          "date": "1836-07-26",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -34.98,
+          "lat": -12.77,
+          "basis": "logged",
+          "date": "1836-07-30",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
           "lon": -38.493,
           "lat": -12.983,
           "basis": "gazetteer",
@@ -753,9 +4002,36 @@
           "coordSource": "wikidata"
         },
         {
-          "lon": -34.625,
-          "lat": -9.375,
-          "basis": "shaping"
+          "lon": -37.78,
+          "lat": -12.92,
+          "basis": "logged",
+          "date": "1836-08-08",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -37.01,
+          "lat": -12.42,
+          "basis": "logged",
+          "date": "1836-08-09",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -36.2,
+          "lat": -11.35,
+          "basis": "logged",
+          "date": "1836-08-10",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -35.31,
+          "lat": -9.68,
+          "basis": "logged",
+          "date": "1836-08-11",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
         },
         {
           "lon": -34.881,
@@ -767,6 +4043,94 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": -34.42,
+          "lat": -6.67,
+          "basis": "logged",
+          "date": "1836-08-18",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -33.37,
+          "lat": -4.16,
+          "basis": "logged",
+          "date": "1836-08-19",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -31.84,
+          "lat": -1.78,
+          "basis": "logged",
+          "date": "1836-08-20",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -30.58,
+          "lat": 0.41,
+          "basis": "logged",
+          "date": "1836-08-21",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -29.5,
+          "lat": 2.3,
+          "basis": "logged",
+          "date": "1836-08-22",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -28.51,
+          "lat": 4.32,
+          "basis": "logged",
+          "date": "1836-08-23",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -26.68,
+          "lat": 6.32,
+          "basis": "logged",
+          "date": "1836-08-24",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -24.25,
+          "lat": 10.01,
+          "basis": "logged",
+          "date": "1836-08-26",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -23.7,
+          "lat": 10.67,
+          "basis": "logged",
+          "date": "1836-08-27",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -23.35,
+          "lat": 13.73,
+          "basis": "logged",
+          "date": "1836-08-29",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -23.08,
+          "lat": 14.33,
+          "basis": "logged",
+          "date": "1836-08-30",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
           "lon": -23.509,
           "lat": 14.918,
           "basis": "gazetteer",
@@ -775,12 +4139,188 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": -25.35,
+          "lat": 14.4,
+          "basis": "logged",
+          "date": "1836-09-05",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -27.9,
+          "lat": 16.19,
+          "basis": "logged",
+          "date": "1836-09-06",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -30.12,
+          "lat": 18.4,
+          "basis": "logged",
+          "date": "1836-09-07",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -31.94,
+          "lat": 20.95,
+          "basis": "logged",
+          "date": "1836-09-08",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -32.6,
+          "lat": 23.33,
+          "basis": "logged",
+          "date": "1836-09-09",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -34.66,
+          "lat": 25.85,
+          "basis": "logged",
+          "date": "1836-09-10",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -35.74,
+          "lat": 27.94,
+          "basis": "logged",
+          "date": "1836-09-11",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -35.37,
+          "lat": 28.81,
+          "basis": "logged",
+          "date": "1836-09-12",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -36.38,
+          "lat": 30.19,
+          "basis": "logged",
+          "date": "1836-09-13",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -35.75,
+          "lat": 31.31,
+          "basis": "logged",
+          "date": "1836-09-14",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -34.31,
+          "lat": 32.91,
+          "basis": "logged",
+          "date": "1836-09-15",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -31.41,
+          "lat": 35.78,
+          "basis": "logged",
+          "date": "1836-09-16",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -29.34,
+          "lat": 36.94,
+          "basis": "logged",
+          "date": "1836-09-17",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -27.55,
+          "lat": 38.18,
+          "basis": "logged",
+          "date": "1836-09-18",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
           "lon": -27.215,
           "lat": 38.656,
           "basis": "gazetteer",
           "place": "Azores",
           "ref": "Voyage of the Beagle, chapter 21",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": -26.38,
+          "lat": 37.97,
+          "basis": "logged",
+          "date": "1836-09-23",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -25.67,
+          "lat": 37.73,
+          "basis": "logged",
+          "date": "1836-09-24",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -24.5,
+          "lat": 39.33,
+          "basis": "logged",
+          "date": "1836-09-25",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -21.89,
+          "lat": 41.2,
+          "basis": "logged",
+          "date": "1836-09-26",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -19.25,
+          "lat": 42.66,
+          "basis": "logged",
+          "date": "1836-09-27",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -16.48,
+          "lat": 44.55,
+          "basis": "logged",
+          "date": "1836-09-28",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -11.97,
+          "lat": 46.41,
+          "basis": "logged",
+          "date": "1836-09-30",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -8.97,
+          "lat": 48.25,
+          "basis": "logged",
+          "date": "1836-10-01",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
         },
         {
           "lon": -5.067,

@@ -54,13 +54,20 @@
       "title": "Wikidata, coordinate locations (P625)",
       "url": "https://www.wikidata.org/",
       "licence": "CC0 1.0"
+    },
+    {
+      "id": "log",
+      "title": "Daily weather and position log of Kon-Tiki, transcribed for climate research",
+      "author": "ACRE and the Met Office (P. Brohan and others)",
+      "url": "https://github.com/oldweather/Expeditions",
+      "licence": "Open Government Licence v2.0"
     }
   ],
   "legs": [
     {
       "id": "crossing",
       "mode": "sea",
-      "certainty": "conjectural",
+      "certainty": "documented",
       "source": "wpk",
       "waypoints": [
         {
@@ -73,6 +80,390 @@
           "ref": "Article, The voyage, 28 April 1947",
           "coordSource": "wikidata",
           "stop": true
+        },
+        {
+          "lon": -78.17,
+          "lat": -11.72,
+          "basis": "logged",
+          "date": "1947-04-29",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -78.68,
+          "lat": -11.16,
+          "basis": "logged",
+          "date": "1947-04-30",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -79.42,
+          "lat": -10.75,
+          "basis": "logged",
+          "date": "1947-05-01",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -80.33,
+          "lat": -10.37,
+          "basis": "logged",
+          "date": "1947-05-02",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -81.48,
+          "lat": -10.08,
+          "basis": "logged",
+          "date": "1947-05-03",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -82.05,
+          "lat": -9.53,
+          "basis": "logged",
+          "date": "1947-05-05",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -82.9,
+          "lat": -9.41,
+          "basis": "logged",
+          "date": "1947-05-06",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -85.37,
+          "lat": -8.73,
+          "basis": "logged",
+          "date": "1947-05-10",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -86.94,
+          "lat": -8.81,
+          "basis": "logged",
+          "date": "1947-05-13",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -88.25,
+          "lat": -8.69,
+          "basis": "logged",
+          "date": "1947-05-15",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -88.92,
+          "lat": -8.19,
+          "basis": "logged",
+          "date": "1947-05-16",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -89.6,
+          "lat": -7.93,
+          "basis": "logged",
+          "date": "1947-05-17",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -94.7,
+          "lat": -7.5,
+          "basis": "logged",
+          "date": "1947-05-25",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -97.44,
+          "lat": -7.47,
+          "basis": "logged",
+          "date": "1947-05-26",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -96.5,
+          "lat": -7.45,
+          "basis": "logged",
+          "date": "1947-05-28",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -98.29,
+          "lat": -7.71,
+          "basis": "logged",
+          "date": "1947-05-30",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -99.21,
+          "lat": -7.65,
+          "basis": "logged",
+          "date": "1947-05-31",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -99.55,
+          "lat": -7.14,
+          "basis": "logged",
+          "date": "1947-06-01",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -99.93,
+          "lat": -6.82,
+          "basis": "logged",
+          "date": "1947-06-02",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -100.59,
+          "lat": -6.63,
+          "basis": "logged",
+          "date": "1947-06-03",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -101.71,
+          "lat": -6.57,
+          "basis": "logged",
+          "date": "1947-06-04",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -103.38,
+          "lat": -6.66,
+          "basis": "logged",
+          "date": "1947-06-06",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -105.04,
+          "lat": -6.46,
+          "basis": "logged",
+          "date": "1947-06-08",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -107.7,
+          "lat": -6.33,
+          "basis": "logged",
+          "date": "1947-06-11",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -109.08,
+          "lat": -6.79,
+          "basis": "logged",
+          "date": "1947-06-13",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -111.18,
+          "lat": -7.04,
+          "basis": "logged",
+          "date": "1947-06-15",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -113.05,
+          "lat": -7.43,
+          "basis": "logged",
+          "date": "1947-06-17",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -114.64,
+          "lat": -7.44,
+          "basis": "logged",
+          "date": "1947-06-19",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -116.28,
+          "lat": -7.63,
+          "basis": "logged",
+          "date": "1947-06-21",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -117.9,
+          "lat": -8.25,
+          "basis": "logged",
+          "date": "1947-06-23",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -120.35,
+          "lat": -8.48,
+          "basis": "logged",
+          "date": "1947-06-26",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -121.12,
+          "lat": -8.73,
+          "basis": "logged",
+          "date": "1947-06-27",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -123.43,
+          "lat": -10.32,
+          "basis": "logged",
+          "date": "1947-07-02",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -127.06,
+          "lat": -11.67,
+          "basis": "logged",
+          "date": "1947-07-07",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -127.7,
+          "lat": -11.76,
+          "basis": "logged",
+          "date": "1947-07-08",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -128.56,
+          "lat": -12.34,
+          "basis": "logged",
+          "date": "1947-07-10",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -129.11,
+          "lat": -12.37,
+          "basis": "logged",
+          "date": "1947-07-12",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -130.14,
+          "lat": -11.96,
+          "basis": "logged",
+          "date": "1947-07-14",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -130.52,
+          "lat": -12.11,
+          "basis": "logged",
+          "date": "1947-07-15",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -132.12,
+          "lat": -13.39,
+          "basis": "logged",
+          "date": "1947-07-19",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -132.53,
+          "lat": -13.34,
+          "basis": "logged",
+          "date": "1947-07-20",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -133.03,
+          "lat": -13.07,
+          "basis": "logged",
+          "date": "1947-07-21",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -133.6,
+          "lat": -13.03,
+          "basis": "logged",
+          "date": "1947-07-22",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -134.9,
+          "lat": -13.61,
+          "basis": "logged",
+          "date": "1947-07-24",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -136.43,
+          "lat": -13.89,
+          "basis": "logged",
+          "date": "1947-07-26",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -137.11,
+          "lat": -14.15,
+          "basis": "logged",
+          "date": "1947-07-27",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -137.57,
+          "lat": -14.49,
+          "basis": "logged",
+          "date": "1947-07-28",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -138.29,
+          "lat": -14.53,
+          "basis": "logged",
+          "date": "1947-07-29",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
         },
         {
           "lon": -138.82,
@@ -90,7 +481,7 @@
     {
       "id": "islands",
       "mode": "sea",
-      "certainty": "approximate",
+      "certainty": "documented",
       "source": "wpk",
       "waypoints": [
         {
@@ -103,6 +494,22 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": -139.44,
+          "lat": -14.91,
+          "basis": "logged",
+          "date": "1947-07-31",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -140.59,
+          "lat": -15.79,
+          "basis": "logged",
+          "date": "1947-08-03",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
           "lon": -140.867,
           "lat": -15.817,
           "basis": "gazetteer",
@@ -112,6 +519,22 @@
           "ref": "Article, The voyage, 4 August; the German article names the atoll Fangatau",
           "coordSource": "wikidata",
           "stop": true
+        },
+        {
+          "lon": -141.4,
+          "lat": -15.84,
+          "basis": "logged",
+          "date": "1947-08-05",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -141.79,
+          "lat": -16.02,
+          "basis": "logged",
+          "date": "1947-08-06",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
         },
         {
           "lon": -142.433,

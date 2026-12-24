@@ -1,1008 +1,2910 @@
 {
- "id": "ross-antarctic-1839",
- "name": "Ross's Antarctic expedition",
- "leader": "James Clark Ross",
- "people": [
-  {
-   "name": "Francis Crozier",
-   "role": "commander of HMS Terror"
-  },
-  {
-   "name": "Edward Joseph Bird",
-   "role": "first lieutenant of HMS Erebus"
-  },
-  {
-   "name": "Robert McCormick",
-   "role": "surgeon and naturalist, HMS Erebus"
-  },
-  {
-   "name": "Joseph Dalton Hooker",
-   "role": "assistant surgeon and botanist, HMS Erebus"
-  }
- ],
- "ships": [
-  "HMS Erebus",
-  "HMS Terror"
- ],
- "startYear": 1839,
- "endYear": 1843,
- "regions": [
-  "antarctic",
-  "atlantic",
-  "indian-ocean",
-  "pacific",
-  "oceania"
- ],
- "summary": "A Royal Navy voyage to make magnetic observations in the far south. Over three summers Erebus and Terror pushed through the Antarctic pack ice, charted the coast of Victoria Land, followed the great ice cliff now called the Ross Ice Shelf and tried the Weddell Sea. The same two ships later sailed to the Arctic with Sir John Franklin and were lost there.",
- "outcome": "Both ships returned to England in September 1843, having reached about 78 degrees south and brought back extensive magnetic and natural history records.",
- "sources": [
-  {
-   "id": "ross1",
-   "title": "A Voyage of Discovery and Research in the Southern and Antarctic Regions, during the Years 1839-43, Vol. I",
-   "author": "James Clark Ross",
-   "year": 1847,
-   "url": "https://archive.org/details/voyageofdiscove01ross",
-   "licence": "Public domain"
-  },
-  {
-   "id": "ross2",
-   "title": "A Voyage of Discovery and Research in the Southern and Antarctic Regions, during the Years 1839-43, Vol. II",
-   "author": "James Clark Ross",
-   "year": 1847,
-   "url": "https://archive.org/details/voyageofdiscover02rossuoft",
-   "licence": "Public domain"
-  },
-  {
-   "id": "wikidata",
-   "title": "Wikidata, coordinate locations (P625)",
-   "url": "https://www.wikidata.org/",
-   "licence": "CC0 1.0"
-  }
- ],
- "legs": [
-  {
-   "id": "outward-atlantic",
-   "mode": "sea",
-   "certainty": "documented",
-   "source": "ross1",
-   "waypoints": [
+  "id": "ross-antarctic-1839",
+  "name": "Ross's Antarctic expedition",
+  "leader": "James Clark Ross",
+  "people": [
     {
-     "lon": 1.384,
-     "lat": 51.385,
-     "basis": "gazetteer",
-     "date": "1839-09-30",
-     "place": "Margate Roads",
-     "stop": true,
-     "note": "Sailed on the evening of 30 September 1839 after waiting out westerly winds.",
-     "ref": "Vol. I, ch. I",
-     "coordSource": "wikidata"
+      "name": "Francis Crozier",
+      "role": "commander of HMS Terror"
     },
     {
-     "lon": 1.4,
-     "lat": 50.9,
-     "basis": "shaping"
+      "name": "Edward Joseph Bird",
+      "role": "first lieutenant of HMS Erebus"
     },
     {
-     "lon": -2.0,
-     "lat": 50.0,
-     "basis": "shaping"
+      "name": "Robert McCormick",
+      "role": "surgeon and naturalist, HMS Erebus"
     },
     {
-     "lon": -7.0,
-     "lat": 48.8,
-     "basis": "shaping"
-    },
-    {
-     "lon": -16.917,
-     "lat": 32.65,
-     "basis": "gazetteer",
-     "date": "1839-10-20",
-     "place": "Funchal, Madeira",
-     "ref": "Vol. I, ch. I, 20 October 1839",
-     "coordSource": "wikidata"
-    },
-    {
-     "lon": -23.509,
-     "lat": 14.918,
-     "basis": "gazetteer",
-     "date": "1839-11-14",
-     "place": "Porto Praia, Cape Verde",
-     "ref": "Vol. I, ch. I, 14 November 1839",
-     "coordSource": "wikidata"
-    },
-    {
-     "lon": -29.333,
-     "lat": 0.933,
-     "basis": "logged",
-     "place": "St Paul's Rocks",
-     "ref": "Vol. I, ch. I, St Paul's Rocks"
-    },
-    {
-     "lon": -30.683,
-     "lat": -13.75,
-     "basis": "logged",
-     "ref": "Vol. I, ch. I, magnetic equator crossing"
-    },
-    {
-     "lon": -17.483,
-     "lat": -27.433,
-     "basis": "logged",
-     "date": "1840-01-03",
-     "ref": "Vol. I, ch. II, 3 January 1840"
-    },
-    {
-     "lon": -15.5,
-     "lat": -21.0,
-     "basis": "logged",
-     "date": "1840-01-08",
-     "ref": "Vol. I, ch. II, 8 January 1840"
-    },
-    {
-     "lon": -5.718,
-     "lat": -15.925,
-     "basis": "gazetteer",
-     "date": "1840-01-31",
-     "place": "Jamestown, St Helena",
-     "stop": true,
-     "note": "Set up the St Helena magnetic observatory; sailed on 9 February.",
-     "ref": "Vol. I, ch. II",
-     "coordSource": "wikidata"
-    },
-    {
-     "lon": -12.833,
-     "lat": -26.167,
-     "basis": "logged",
-     "ref": "Vol. I, ch. II, February 1840"
-    },
-    {
-     "lon": 0.0,
-     "lat": -31.333,
-     "basis": "logged",
-     "date": "1840-02-27",
-     "note": "Crossed the Greenwich meridian.",
-     "ref": "Vol. I, ch. II, 27 February 1840"
-    },
-    {
-     "lon": 9.0,
-     "lat": -33.35,
-     "basis": "logged",
-     "date": "1840-03-03",
-     "ref": "Vol. I, ch. II, 3 March 1840"
-    },
-    {
-     "lon": 18.436,
-     "lat": -34.193,
-     "basis": "gazetteer",
-     "date": "1840-03-17",
-     "place": "Simon's Bay, Cape of Good Hope",
-     "stop": true,
-     "ref": "Vol. I, ch. II, 17 March 1840",
-     "coordSource": "wikidata"
+      "name": "Joseph Dalton Hooker",
+      "role": "assistant surgeon and botanist, HMS Erebus"
     }
-   ]
-  },
-  {
-   "id": "southern-indian-ocean",
-   "mode": "sea",
-   "certainty": "documented",
-   "source": "ross1",
-   "waypoints": [
+  ],
+  "ships": [
+    "HMS Erebus",
+    "HMS Terror"
+  ],
+  "startYear": 1839,
+  "endYear": 1843,
+  "regions": [
+    "antarctic",
+    "atlantic",
+    "indian-ocean",
+    "pacific",
+    "oceania"
+  ],
+  "summary": "A Royal Navy voyage to make magnetic observations in the far south. Over three summers Erebus and Terror pushed through the Antarctic pack ice, charted the coast of Victoria Land, followed the great ice cliff now called the Ross Ice Shelf and tried the Weddell Sea. The same two ships later sailed to the Arctic with Sir John Franklin and were lost there.",
+  "outcome": "Both ships returned to England in September 1843, having reached about 78 degrees south and brought back extensive magnetic and natural history records.",
+  "sources": [
     {
-     "lon": 18.436,
-     "lat": -34.193,
-     "basis": "gazetteer",
-     "place": "Simon's Bay, Cape of Good Hope",
-     "ref": "Vol. I, ch. III",
-     "coordSource": "wikidata"
+      "id": "ross1",
+      "title": "A Voyage of Discovery and Research in the Southern and Antarctic Regions, during the Years 1839-43, Vol. I",
+      "author": "James Clark Ross",
+      "year": 1847,
+      "url": "https://archive.org/details/voyageofdiscove01ross",
+      "licence": "Public domain"
     },
     {
-     "lon": 25.0,
-     "lat": -41.4,
-     "basis": "logged",
-     "date": "1840-04-16",
-     "ref": "Vol. I, ch. III, 16 April 1840"
+      "id": "ross2",
+      "title": "A Voyage of Discovery and Research in the Southern and Antarctic Regions, during the Years 1839-43, Vol. II",
+      "author": "James Clark Ross",
+      "year": 1847,
+      "url": "https://archive.org/details/voyageofdiscover02rossuoft",
+      "licence": "Public domain"
     },
     {
-     "lon": 58.833,
-     "lat": -47.283,
-     "basis": "logged",
-     "date": "1840-05-03",
-     "note": "First iceberg fragment seen.",
-     "ref": "Vol. I, ch. III, 3 May 1840"
+      "id": "wikidata",
+      "title": "Wikidata, coordinate locations (P625)",
+      "url": "https://www.wikidata.org/",
+      "licence": "CC0 1.0"
     },
     {
-     "lon": 69.055,
-     "lat": -48.687,
-     "basis": "gazetteer",
-     "date": "1840-05-12",
-     "place": "Christmas Harbour, Kerguelen",
-     "stop": true,
-     "note": "Magnetic and survey work at Kerguelen until July.",
-     "ref": "Vol. I, ch. III-IV",
-     "coordSource": "wikidata"
-    },
-    {
-     "lon": 70.5,
-     "lat": -48.5,
-     "basis": "shaping"
-    },
-    {
-     "lon": 100.0,
-     "lat": -47.0,
-     "basis": "derived",
-     "note": "Ross kept close to the 47th parallel towards 140 E; longitude interpolated.",
-     "ref": "Vol. I, ch. V, August 1840"
-    },
-    {
-     "lon": 128.433,
-     "lat": -46.733,
-     "basis": "logged",
-     "date": "1840-08-06",
-     "ref": "Vol. I, ch. V, 6 August 1840"
-    },
-    {
-     "lon": 134.5,
-     "lat": -46.0,
-     "basis": "logged",
-     "date": "1840-08-08",
-     "ref": "Vol. I, ch. V, 8 August 1840"
-    },
-    {
-     "lon": 146.4,
-     "lat": -44.0,
-     "basis": "shaping"
-    },
-    {
-     "lon": 147.2,
-     "lat": -43.6,
-     "basis": "shaping"
-    },
-    {
-     "lon": 147.317,
-     "lat": -42.883,
-     "basis": "gazetteer",
-     "date": "1840-08-16",
-     "place": "Hobart",
-     "stop": true,
-     "note": "Refit in Van Diemen's Land while Sir John Franklin, the governor, helped build the Rossbank observatory.",
-     "ref": "Vol. I, ch. V, 16 August 1840",
-     "coordSource": "wikidata"
+      "id": "log",
+      "title": "Daily weather and position log of HMS Erebus, transcribed for climate research",
+      "author": "ACRE and the Met Office (P. Brohan and others)",
+      "url": "https://github.com/oldweather/Expeditions/tree/master/ToDo/voyages/ross_1840-2",
+      "licence": "Open Government Licence v2.0"
     }
-   ]
-  },
-  {
-   "id": "first-antarctic-season",
-   "mode": "sea",
-   "certainty": "documented",
-   "source": "ross1",
-   "waypoints": [
+  ],
+  "legs": [
     {
-     "lon": 147.317,
-     "lat": -42.883,
-     "basis": "gazetteer",
-     "date": "1840-11-12",
-     "place": "Hobart",
-     "ref": "Vol. I, ch. VI",
-     "coordSource": "wikidata"
+      "id": "outward-atlantic",
+      "mode": "sea",
+      "certainty": "documented",
+      "source": "ross1",
+      "waypoints": [
+        {
+          "lon": 1.384,
+          "lat": 51.385,
+          "basis": "gazetteer",
+          "date": "1839-09-30",
+          "place": "Margate Roads",
+          "stop": true,
+          "note": "Sailed on the evening of 30 September 1839 after waiting out westerly winds.",
+          "ref": "Vol. I, ch. I",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 1.4,
+          "lat": 50.9,
+          "basis": "shaping"
+        },
+        {
+          "lon": -2,
+          "lat": 50,
+          "basis": "shaping"
+        },
+        {
+          "lon": -7,
+          "lat": 48.8,
+          "basis": "shaping"
+        },
+        {
+          "lon": -16.917,
+          "lat": 32.65,
+          "basis": "gazetteer",
+          "date": "1839-10-20",
+          "place": "Funchal, Madeira",
+          "ref": "Vol. I, ch. I, 20 October 1839",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -23.509,
+          "lat": 14.918,
+          "basis": "gazetteer",
+          "date": "1839-11-14",
+          "place": "Porto Praia, Cape Verde",
+          "ref": "Vol. I, ch. I, 14 November 1839",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -29.333,
+          "lat": 0.933,
+          "basis": "logged",
+          "place": "St Paul's Rocks",
+          "ref": "Vol. I, ch. I, St Paul's Rocks"
+        },
+        {
+          "lon": -30.683,
+          "lat": -13.75,
+          "basis": "logged",
+          "ref": "Vol. I, ch. I, magnetic equator crossing"
+        },
+        {
+          "lon": -17.483,
+          "lat": -27.433,
+          "basis": "logged",
+          "date": "1840-01-03",
+          "ref": "Vol. I, ch. II, 3 January 1840"
+        },
+        {
+          "lon": -15.5,
+          "lat": -21,
+          "basis": "logged",
+          "date": "1840-01-08",
+          "ref": "Vol. I, ch. II, 8 January 1840"
+        },
+        {
+          "lon": -5.718,
+          "lat": -15.925,
+          "basis": "gazetteer",
+          "date": "1840-01-31",
+          "place": "Jamestown, St Helena",
+          "stop": true,
+          "note": "Set up the St Helena magnetic observatory; sailed on 9 February.",
+          "ref": "Vol. I, ch. II",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -12.833,
+          "lat": -26.167,
+          "basis": "logged",
+          "ref": "Vol. I, ch. II, February 1840"
+        },
+        {
+          "lon": 0,
+          "lat": -31.333,
+          "basis": "logged",
+          "date": "1840-02-27",
+          "note": "Crossed the Greenwich meridian.",
+          "ref": "Vol. I, ch. II, 27 February 1840"
+        },
+        {
+          "lon": 9,
+          "lat": -33.35,
+          "basis": "logged",
+          "date": "1840-03-03",
+          "ref": "Vol. I, ch. II, 3 March 1840"
+        },
+        {
+          "lon": 18.436,
+          "lat": -34.193,
+          "basis": "gazetteer",
+          "date": "1840-03-17",
+          "place": "Simon's Bay, Cape of Good Hope",
+          "stop": true,
+          "ref": "Vol. I, ch. II, 17 March 1840",
+          "coordSource": "wikidata"
+        }
+      ]
     },
     {
-     "lon": 147.8,
-     "lat": -43.6,
-     "basis": "shaping"
+      "id": "southern-indian-ocean",
+      "mode": "sea",
+      "certainty": "documented",
+      "source": "ross1",
+      "waypoints": [
+        {
+          "lon": 18.436,
+          "lat": -34.193,
+          "basis": "gazetteer",
+          "place": "Simon's Bay, Cape of Good Hope",
+          "ref": "Vol. I, ch. III",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 25,
+          "lat": -41.4,
+          "basis": "logged",
+          "date": "1840-04-16",
+          "ref": "Vol. I, ch. III, 16 April 1840"
+        },
+        {
+          "lon": 58.833,
+          "lat": -47.283,
+          "basis": "logged",
+          "date": "1840-05-03",
+          "note": "First iceberg fragment seen.",
+          "ref": "Vol. I, ch. III, 3 May 1840"
+        },
+        {
+          "lon": 69.055,
+          "lat": -48.687,
+          "basis": "gazetteer",
+          "date": "1840-05-12",
+          "place": "Christmas Harbour, Kerguelen",
+          "stop": true,
+          "note": "Magnetic and survey work at Kerguelen until July.",
+          "ref": "Vol. I, ch. III-IV",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 76.92,
+          "lat": -48.48,
+          "basis": "logged",
+          "date": "1840-07-22",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 80.25,
+          "lat": -48.28,
+          "basis": "logged",
+          "date": "1840-07-23",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 83.68,
+          "lat": -47.92,
+          "basis": "logged",
+          "date": "1840-07-24",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 86.3,
+          "lat": -47.77,
+          "basis": "logged",
+          "date": "1840-07-25",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 89.75,
+          "lat": -47.2,
+          "basis": "logged",
+          "date": "1840-07-26",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 97.12,
+          "lat": -47.47,
+          "basis": "logged",
+          "date": "1840-07-28",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 100.28,
+          "lat": -48.03,
+          "basis": "logged",
+          "date": "1840-07-29",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 102.72,
+          "lat": -47.65,
+          "basis": "logged",
+          "date": "1840-07-30",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 106.43,
+          "lat": -47.6,
+          "basis": "logged",
+          "date": "1840-07-31",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 110.65,
+          "lat": -47.75,
+          "basis": "logged",
+          "date": "1840-08-01",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 114.27,
+          "lat": -47.58,
+          "basis": "logged",
+          "date": "1840-08-02",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 118.13,
+          "lat": -47.85,
+          "basis": "logged",
+          "date": "1840-08-03",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 121.52,
+          "lat": -47.7,
+          "basis": "logged",
+          "date": "1840-08-04",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 128.433,
+          "lat": -46.733,
+          "basis": "logged",
+          "date": "1840-08-06",
+          "ref": "Vol. I, ch. V, 6 August 1840"
+        },
+        {
+          "lon": 134.5,
+          "lat": -46,
+          "basis": "logged",
+          "date": "1840-08-08",
+          "ref": "Vol. I, ch. V, 8 August 1840"
+        },
+        {
+          "lon": 147.375,
+          "lat": -43.625,
+          "basis": "shaping"
+        },
+        {
+          "lon": 147.317,
+          "lat": -42.883,
+          "basis": "gazetteer",
+          "date": "1840-08-16",
+          "place": "Hobart",
+          "stop": true,
+          "note": "Refit in Van Diemen's Land while Sir John Franklin, the governor, helped build the Rossbank observatory.",
+          "ref": "Vol. I, ch. V, 16 August 1840",
+          "coordSource": "wikidata"
+        }
+      ]
     },
     {
-     "lon": 152.75,
-     "lat": -45.55,
-     "basis": "logged",
-     "ref": "Vol. I, ch. VI, November 1840"
+      "id": "first-antarctic-season",
+      "mode": "sea",
+      "certainty": "documented",
+      "source": "ross1",
+      "waypoints": [
+        {
+          "lon": 147.317,
+          "lat": -42.883,
+          "basis": "gazetteer",
+          "date": "1840-11-12",
+          "place": "Hobart",
+          "ref": "Vol. I, ch. VI",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 152.75,
+          "lat": -45.55,
+          "basis": "logged",
+          "ref": "Vol. I, ch. VI, November 1840"
+        },
+        {
+          "lon": 166.227,
+          "lat": -50.545,
+          "basis": "gazetteer",
+          "place": "Port Ross, Auckland Islands",
+          "note": "Observations on the islands until 12 December.",
+          "ref": "Vol. I, ch. VI",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 169.204,
+          "lat": -52.553,
+          "basis": "gazetteer",
+          "place": "Perseverance Harbour, Campbell Island",
+          "ref": "Vol. I, ch. VI",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 170.4,
+          "lat": -62.167,
+          "basis": "logged",
+          "ref": "Vol. I, ch. VII, December 1840"
+        },
+        {
+          "lon": 169.75,
+          "lat": -66.533,
+          "basis": "logged",
+          "date": "1841-01-01",
+          "note": "Entering the pack ice.",
+          "ref": "Vol. I, ch. VII, 1 January 1841"
+        },
+        {
+          "lon": 170.8,
+          "lat": -65.65,
+          "basis": "logged",
+          "date": "1841-01-03",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 172.67,
+          "lat": -65.37,
+          "basis": "logged",
+          "date": "1841-01-04",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 174.52,
+          "lat": -66.92,
+          "basis": "logged",
+          "date": "1841-01-05",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 175.62,
+          "lat": -68.52,
+          "basis": "logged",
+          "date": "1841-01-07",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 176.517,
+          "lat": -68.467,
+          "basis": "logged",
+          "date": "1841-01-08",
+          "ref": "Vol. I, ch. VII, January 1841"
+        },
+        {
+          "lon": 176.23,
+          "lat": -69.25,
+          "basis": "logged",
+          "date": "1841-01-09",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 174.833,
+          "lat": -70.383,
+          "basis": "logged",
+          "date": "1841-01-10",
+          "ref": "Vol. I, ch. VII, January 1841"
+        },
+        {
+          "lon": 171.25,
+          "lat": -71.25,
+          "basis": "logged",
+          "date": "1841-01-11",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 171.117,
+          "lat": -71.933,
+          "basis": "logged",
+          "date": "1841-01-12",
+          "place": "Possession Island",
+          "stop": true,
+          "note": "Ross landed and claimed Victoria Land for the Crown.",
+          "ref": "Vol. I, ch. VII, 12 January 1841"
+        },
+        {
+          "lon": 172.32,
+          "lat": -72.12,
+          "basis": "logged",
+          "date": "1841-01-13",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 172.67,
+          "lat": -71.85,
+          "basis": "logged",
+          "date": "1841-01-14",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 171.85,
+          "lat": -71.93,
+          "basis": "logged",
+          "date": "1841-01-15",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 172.22,
+          "lat": -72.2,
+          "basis": "logged",
+          "date": "1841-01-16",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 173.58,
+          "lat": -72.15,
+          "basis": "logged",
+          "date": "1841-01-17",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 176.1,
+          "lat": -72.93,
+          "basis": "logged",
+          "date": "1841-01-18",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 173.65,
+          "lat": -72.52,
+          "basis": "logged",
+          "date": "1841-01-19",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 171.83,
+          "lat": -73.78,
+          "basis": "logged",
+          "date": "1841-01-20",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 170.72,
+          "lat": -74,
+          "basis": "logged",
+          "date": "1841-01-21",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 172.33,
+          "lat": -73.92,
+          "basis": "logged",
+          "date": "1841-01-22",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 175.58,
+          "lat": -74.38,
+          "basis": "logged",
+          "date": "1841-01-23",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 169.72,
+          "lat": -74.73,
+          "basis": "logged",
+          "date": "1841-01-25",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 169.07,
+          "lat": -75.05,
+          "basis": "logged",
+          "date": "1841-01-26",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 168.2,
+          "lat": -76.133,
+          "basis": "logged",
+          "date": "1841-01-27",
+          "place": "Franklin Island",
+          "stop": true,
+          "note": "Landing on Franklin Island; the volcano named Mount Erebus was sighted next.",
+          "ref": "Vol. I, ch. VIII, 27 January 1841"
+        },
+        {
+          "lon": 169.42,
+          "lat": -76.95,
+          "basis": "logged",
+          "date": "1841-01-28",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 176.717,
+          "lat": -77.783,
+          "basis": "logged",
+          "date": "1841-01-29",
+          "place": "Great Ice Barrier",
+          "stop": true,
+          "note": "Running east along the ice cliff now called the Ross Ice Shelf.",
+          "ref": "Vol. I, ch. VIII, 29 January 1841"
+        },
+        {
+          "lon": -178.67,
+          "lat": -77.58,
+          "basis": "logged",
+          "date": "1841-01-30",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -171.55,
+          "lat": -77.083,
+          "basis": "logged",
+          "date": "1841-02-01",
+          "note": "Printed as 188 deg 27 min E.",
+          "ref": "Vol. I, ch. VIII, 1 February 1841"
+        },
+        {
+          "lon": -173,
+          "lat": -77.75,
+          "basis": "logged",
+          "date": "1841-02-02",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -174.53,
+          "lat": -77.28,
+          "basis": "logged",
+          "date": "1841-02-03",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -167.7,
+          "lat": -77,
+          "basis": "logged",
+          "date": "1841-02-04",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -167,
+          "lat": -77.3,
+          "basis": "logged",
+          "note": "Printed as 193 deg E.",
+          "ref": "Vol. I, ch. VIII, February 1841"
+        },
+        {
+          "lon": -171.57,
+          "lat": -77.02,
+          "basis": "logged",
+          "date": "1841-02-06",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -173.42,
+          "lat": -77.02,
+          "basis": "logged",
+          "date": "1841-02-07",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -172.92,
+          "lat": -77.65,
+          "basis": "logged",
+          "date": "1841-02-08",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -169.75,
+          "lat": -77.933,
+          "basis": "logged",
+          "note": "Printed as 190 deg 15 min E.",
+          "ref": "Vol. I, ch. VIII, February 1841"
+        },
+        {
+          "lon": -173.37,
+          "lat": -77.53,
+          "basis": "logged",
+          "date": "1841-02-10",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -172.12,
+          "lat": -76.18,
+          "basis": "logged",
+          "date": "1841-02-11",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -175.07,
+          "lat": -76.85,
+          "basis": "logged",
+          "date": "1841-02-12",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -176.73,
+          "lat": -76.9,
+          "basis": "logged",
+          "date": "1841-02-13",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 178.267,
+          "lat": -76.367,
+          "basis": "logged",
+          "ref": "Vol. I, ch. VIII, February 1841"
+        },
+        {
+          "lon": 170.25,
+          "lat": -76.05,
+          "basis": "logged",
+          "date": "1841-02-15",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 166.2,
+          "lat": -76.53,
+          "basis": "logged",
+          "date": "1841-02-16",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 164,
+          "lat": -76.2,
+          "basis": "logged",
+          "note": "Closest approach towards the south magnetic pole, on the Victoria Land side.",
+          "ref": "Vol. I, ch. VIII, February 1841"
+        },
+        {
+          "lon": 168.75,
+          "lat": -75.05,
+          "basis": "logged",
+          "date": "1841-02-19",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 171.433,
+          "lat": -73.167,
+          "basis": "logged",
+          "ref": "Vol. I, ch. VIII, February 1841"
+        },
+        {
+          "lon": 170.625,
+          "lat": -71.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": 169.97,
+          "lat": -71.08,
+          "basis": "logged",
+          "date": "1841-02-21",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 166.67,
+          "lat": -70.45,
+          "basis": "logged",
+          "date": "1841-02-22",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 167.533,
+          "lat": -70.45,
+          "basis": "logged",
+          "ref": "Vol. I, ch. VIII, February 1841"
+        },
+        {
+          "lon": 167.45,
+          "lat": -70.1,
+          "basis": "logged",
+          "date": "1841-02-25",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 167.88,
+          "lat": -69.87,
+          "basis": "logged",
+          "date": "1841-02-26",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 167.92,
+          "lat": -69.4,
+          "basis": "logged",
+          "date": "1841-02-27",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 167.08,
+          "lat": -69.95,
+          "basis": "logged",
+          "date": "1841-02-28",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 167.75,
+          "lat": -69.07,
+          "basis": "logged",
+          "date": "1841-03-01",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 167.7,
+          "lat": -68.45,
+          "basis": "logged",
+          "date": "1841-03-02",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 165.75,
+          "lat": -66.73,
+          "basis": "logged",
+          "date": "1841-03-04",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 167.78,
+          "lat": -65.57,
+          "basis": "logged",
+          "date": "1841-03-05",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 164.75,
+          "lat": -65.85,
+          "basis": "logged",
+          "date": "1841-03-06",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 162.17,
+          "lat": -65.48,
+          "basis": "logged",
+          "date": "1841-03-07",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 162.88,
+          "lat": -64.63,
+          "basis": "logged",
+          "date": "1841-03-08",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 164.75,
+          "lat": -64.85,
+          "basis": "logged",
+          "ref": "Vol. I, ch. IX, March 1841"
+        },
+        {
+          "lon": 163.15,
+          "lat": -64.05,
+          "basis": "logged",
+          "date": "1841-03-11",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 161.33,
+          "lat": -64.2,
+          "basis": "logged",
+          "date": "1841-03-12",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 159.58,
+          "lat": -63.47,
+          "basis": "logged",
+          "date": "1841-03-13",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 156.52,
+          "lat": -62.7,
+          "basis": "logged",
+          "date": "1841-03-14",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 155.95,
+          "lat": -64.02,
+          "basis": "logged",
+          "date": "1841-03-15",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 152.97,
+          "lat": -64.37,
+          "basis": "logged",
+          "date": "1841-03-17",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 151.78,
+          "lat": -63.85,
+          "basis": "logged",
+          "date": "1841-03-18",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 143.75,
+          "lat": -65.25,
+          "basis": "logged",
+          "date": "1841-03-20",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 140.367,
+          "lat": -64.117,
+          "basis": "logged",
+          "date": "1841-03-21",
+          "ref": "Vol. I, ch. IX, 21 March 1841"
+        },
+        {
+          "lon": 139.3,
+          "lat": -62.97,
+          "basis": "logged",
+          "date": "1841-03-22",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 136.3,
+          "lat": -62.2,
+          "basis": "logged",
+          "date": "1841-03-23",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 133.87,
+          "lat": -61.18,
+          "basis": "logged",
+          "date": "1841-03-24",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 131.47,
+          "lat": -60.37,
+          "basis": "logged",
+          "date": "1841-03-25",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 130.05,
+          "lat": -59.4,
+          "basis": "logged",
+          "date": "1841-03-26",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 127.77,
+          "lat": -57.35,
+          "basis": "logged",
+          "date": "1841-03-28",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 129.95,
+          "lat": -56.47,
+          "basis": "logged",
+          "date": "1841-03-29",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 132.47,
+          "lat": -55.15,
+          "basis": "logged",
+          "date": "1841-03-30",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 134.85,
+          "lat": -54.07,
+          "basis": "logged",
+          "date": "1841-03-31",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 140.6,
+          "lat": -46.567,
+          "basis": "logged",
+          "ref": "Vol. I, ch. X, April 1841",
+          "date": "1841-04"
+        },
+        {
+          "lon": 147.375,
+          "lat": -43.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": 147.317,
+          "lat": -42.883,
+          "basis": "gazetteer",
+          "date": "1841-04-07",
+          "place": "Hobart",
+          "ref": "Vol. I, ch. X",
+          "coordSource": "wikidata"
+        }
+      ]
     },
     {
-     "lon": 166.227,
-     "lat": -50.545,
-     "basis": "gazetteer",
-     "place": "Port Ross, Auckland Islands",
-     "note": "Observations on the islands until 12 December.",
-     "ref": "Vol. I, ch. VI",
-     "coordSource": "wikidata"
+      "id": "australia-new-zealand",
+      "mode": "sea",
+      "certainty": "documented",
+      "source": "ross2",
+      "waypoints": [
+        {
+          "lon": 147.317,
+          "lat": -42.883,
+          "basis": "gazetteer",
+          "date": "1841-07-07",
+          "place": "Hobart",
+          "ref": "Vol. II, ch. I-II",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 151.625,
+          "lat": -39.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": 151.233,
+          "lat": -33.858,
+          "basis": "gazetteer",
+          "date": "1841-07-14",
+          "place": "Port Jackson, Sydney",
+          "ref": "Vol. II, ch. II, 14 July 1841",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 164.3,
+          "lat": -33.667,
+          "basis": "logged",
+          "date": "1841-08-09",
+          "ref": "Vol. II, ch. II, 9 August 1841"
+        },
+        {
+          "lon": 172,
+          "lat": -34,
+          "basis": "logged",
+          "note": "Off the Three Kings.",
+          "ref": "Vol. II, ch. II, August 1841"
+        },
+        {
+          "lon": 174.45,
+          "lat": -35.172,
+          "basis": "derived",
+          "place": "Off Cape Brett",
+          "note": "Ross names the cape as his mark for entering the bay; point set just to seaward of its Wikidata position.",
+          "ref": "Vol. II, ch. II, August 1841",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 174.122,
+          "lat": -35.261,
+          "basis": "gazetteer",
+          "place": "Kororareka, Bay of Islands",
+          "stop": true,
+          "note": "In New Zealand until late November 1841.",
+          "ref": "Vol. II, ch. II",
+          "coordSource": "wikidata"
+        }
+      ]
     },
     {
-     "lon": 169.204,
-     "lat": -52.553,
-     "basis": "gazetteer",
-     "place": "Perseverance Harbour, Campbell Island",
-     "ref": "Vol. I, ch. VI",
-     "coordSource": "wikidata"
+      "id": "second-antarctic-season",
+      "mode": "sea",
+      "certainty": "documented",
+      "source": "ross2",
+      "waypoints": [
+        {
+          "lon": 174.122,
+          "lat": -35.261,
+          "basis": "gazetteer",
+          "date": "1841-11-23",
+          "place": "Kororareka, Bay of Islands",
+          "ref": "Vol. II, ch. V",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 177.567,
+          "lat": -36.45,
+          "basis": "logged",
+          "date": "1841-11-24",
+          "ref": "Vol. II, ch. V, 24 November 1841"
+        },
+        {
+          "lon": 179.85,
+          "lat": -38.283,
+          "basis": "logged",
+          "date": "1841-11-25",
+          "ref": "Vol. II, ch. V, 25 November 1841"
+        },
+        {
+          "lon": -176.683,
+          "lat": -45.667,
+          "basis": "logged",
+          "date": "1841-12-01",
+          "ref": "Vol. II, ch. V, 1 December 1841"
+        },
+        {
+          "lon": -175.38,
+          "lat": -47.35,
+          "basis": "logged",
+          "date": "1841-12-02",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -173.6,
+          "lat": -48.78,
+          "basis": "logged",
+          "date": "1841-12-03",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -172.4,
+          "lat": -49.4,
+          "basis": "logged",
+          "date": "1841-12-04",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -170.78,
+          "lat": -49.45,
+          "basis": "logged",
+          "date": "1841-12-05",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -168.67,
+          "lat": -50.02,
+          "basis": "logged",
+          "date": "1841-12-06",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -167.67,
+          "lat": -50.8,
+          "basis": "logged",
+          "date": "1841-12-07",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -165.47,
+          "lat": -51.6,
+          "basis": "logged",
+          "date": "1841-12-08",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -161.33,
+          "lat": -52.53,
+          "basis": "logged",
+          "date": "1841-12-09",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -157.82,
+          "lat": -53.02,
+          "basis": "logged",
+          "date": "1841-12-10",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -156.13,
+          "lat": -52.83,
+          "basis": "logged",
+          "date": "1841-12-11",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -154.35,
+          "lat": -53.2,
+          "basis": "logged",
+          "date": "1841-12-12",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -150.5,
+          "lat": -54.93,
+          "basis": "logged",
+          "date": "1841-12-13",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -148.13,
+          "lat": -56.33,
+          "basis": "logged",
+          "date": "1841-12-14",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -146.72,
+          "lat": -58.6,
+          "basis": "logged",
+          "date": "1841-12-16",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -146.05,
+          "lat": -61.05,
+          "basis": "logged",
+          "ref": "Vol. II, ch. V, December 1841"
+        },
+        {
+          "lon": -147.42,
+          "lat": -62.83,
+          "basis": "logged",
+          "date": "1841-12-18",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -151.57,
+          "lat": -63.78,
+          "basis": "logged",
+          "date": "1841-12-20",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -154.32,
+          "lat": -65.5,
+          "basis": "logged",
+          "date": "1841-12-22",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -156.233,
+          "lat": -66,
+          "basis": "logged",
+          "date": "1841-12-25",
+          "note": "Christmas in the pack ice.",
+          "ref": "Vol. II, ch. V, 25 December 1841"
+        },
+        {
+          "lon": -156.63,
+          "lat": -66.33,
+          "basis": "logged",
+          "date": "1841-12-28",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -156.15,
+          "lat": -66.4,
+          "basis": "logged",
+          "date": "1841-12-29",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -156.32,
+          "lat": -66.52,
+          "basis": "logged",
+          "date": "1841-12-30",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -156.82,
+          "lat": -66.48,
+          "basis": "logged",
+          "date": "1841-12-31",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -156.47,
+          "lat": -66.6,
+          "basis": "logged",
+          "date": "1842-01-02",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -156.22,
+          "lat": -66.57,
+          "basis": "logged",
+          "date": "1842-01-04",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -156.37,
+          "lat": -66.25,
+          "basis": "logged",
+          "date": "1842-01-05",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -155.95,
+          "lat": -66.13,
+          "basis": "logged",
+          "date": "1842-01-06",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -155.45,
+          "lat": -66.2,
+          "basis": "logged",
+          "date": "1842-01-08",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -155.83,
+          "lat": -65.98,
+          "basis": "logged",
+          "date": "1842-01-10",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -156.95,
+          "lat": -66.18,
+          "basis": "logged",
+          "date": "1842-01-13",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -157.5,
+          "lat": -66.03,
+          "basis": "logged",
+          "date": "1842-01-15",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -157.6,
+          "lat": -65.8,
+          "basis": "logged",
+          "date": "1842-01-16",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -157.98,
+          "lat": -65.88,
+          "basis": "logged",
+          "date": "1842-01-17",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -158.63,
+          "lat": -66.3,
+          "basis": "logged",
+          "date": "1842-01-19",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -159.65,
+          "lat": -66.6,
+          "basis": "logged",
+          "date": "1842-01-20",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -157.32,
+          "lat": -66.82,
+          "basis": "logged",
+          "date": "1842-01-21",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -156.68,
+          "lat": -66.62,
+          "basis": "logged",
+          "date": "1842-01-23",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -157.2,
+          "lat": -66.72,
+          "basis": "logged",
+          "date": "1842-01-24",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -157.22,
+          "lat": -66.85,
+          "basis": "logged",
+          "date": "1842-01-25",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -156.467,
+          "lat": -67.467,
+          "basis": "logged",
+          "date": "1842-01-27",
+          "note": "Weeks beset in the pack.",
+          "ref": "Vol. II, ch. VI, 27 January 1842"
+        },
+        {
+          "lon": -155.98,
+          "lat": -67.65,
+          "basis": "logged",
+          "date": "1842-01-28",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -156.28,
+          "lat": -67.35,
+          "basis": "logged",
+          "date": "1842-01-30",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -157.85,
+          "lat": -67.35,
+          "basis": "logged",
+          "date": "1842-01-31",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -158.2,
+          "lat": -67.13,
+          "basis": "logged",
+          "date": "1842-02-01",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -160.05,
+          "lat": -67.95,
+          "basis": "logged",
+          "date": "1842-02-02",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -159.87,
+          "lat": -68.38,
+          "basis": "logged",
+          "date": "1842-02-03",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -160.33,
+          "lat": -68.83,
+          "basis": "logged",
+          "date": "1842-02-04",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -163.88,
+          "lat": -68.98,
+          "basis": "logged",
+          "date": "1842-02-05",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -169.82,
+          "lat": -70.3,
+          "basis": "logged",
+          "date": "1842-02-07",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -174,
+          "lat": -70.32,
+          "basis": "logged",
+          "date": "1842-02-08",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -174.517,
+          "lat": -70.65,
+          "basis": "logged",
+          "ref": "Vol. II, ch. VI, February 1842"
+        },
+        {
+          "lon": -176.38,
+          "lat": -70.05,
+          "basis": "logged",
+          "date": "1842-02-10",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -178.3,
+          "lat": -70.1,
+          "basis": "logged",
+          "date": "1842-02-11",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -179.22,
+          "lat": -71.03,
+          "basis": "logged",
+          "date": "1842-02-12",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -178.67,
+          "lat": -72.45,
+          "basis": "logged",
+          "date": "1842-02-13",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -177.93,
+          "lat": -73.38,
+          "basis": "logged",
+          "date": "1842-02-14",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 178,
+          "lat": -74.43,
+          "basis": "logged",
+          "date": "1842-02-15",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 172.93,
+          "lat": -75.1,
+          "basis": "logged",
+          "date": "1842-02-16",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 175.13,
+          "lat": -75.88,
+          "basis": "logged",
+          "date": "1842-02-17",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -178,
+          "lat": -76.867,
+          "basis": "logged",
+          "ref": "Vol. II, ch. VII, February 1842"
+        },
+        {
+          "lon": -173.8,
+          "lat": -76.23,
+          "basis": "logged",
+          "date": "1842-02-19",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -167.42,
+          "lat": -76.23,
+          "basis": "logged",
+          "date": "1842-02-20",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -165.13,
+          "lat": -75.88,
+          "basis": "logged",
+          "date": "1842-02-21",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -165.83,
+          "lat": -76.7,
+          "basis": "logged",
+          "date": "1842-02-22",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -162.6,
+          "lat": -77.817,
+          "basis": "logged",
+          "date": "1842-02-23",
+          "ref": "Vol. II, ch. VII, 23 February 1842"
+        },
+        {
+          "lon": -161.45,
+          "lat": -78.158,
+          "basis": "logged",
+          "date": "1842-02-23",
+          "place": "Farthest south",
+          "stop": true,
+          "note": "Mean of the two ships' latitudes; the farthest south of the expedition.",
+          "ref": "Vol. II, ch. VII, 23 February 1842"
+        },
+        {
+          "lon": -161.5,
+          "lat": -76.85,
+          "basis": "logged",
+          "date": "1842-02-24",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -166.25,
+          "lat": -74.83,
+          "basis": "logged",
+          "date": "1842-02-25",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -170.02,
+          "lat": -72.77,
+          "basis": "logged",
+          "date": "1842-02-26",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -175.6,
+          "lat": -70.9,
+          "basis": "logged",
+          "date": "1842-02-28",
+          "ref": "Vol. II, ch. VII, 28 February 1842"
+        },
+        {
+          "lon": 179.9,
+          "lat": -69.87,
+          "basis": "logged",
+          "date": "1842-03-01",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -176.38,
+          "lat": -68.07,
+          "basis": "logged",
+          "date": "1842-03-02",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -174.45,
+          "lat": -67.467,
+          "basis": "logged",
+          "date": "1842-03-04",
+          "ref": "Vol. II, ch. VII, March 1842"
+        },
+        {
+          "lon": -171.78,
+          "lat": -67.5,
+          "basis": "logged",
+          "date": "1842-03-04",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -171.63,
+          "lat": -67.13,
+          "basis": "logged",
+          "date": "1842-03-05",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -167.65,
+          "lat": -65.1,
+          "basis": "logged",
+          "date": "1842-03-06",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -163.83,
+          "lat": -62.27,
+          "basis": "logged",
+          "date": "1842-03-08",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -160.82,
+          "lat": -60.95,
+          "basis": "logged",
+          "date": "1842-03-09",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -156.12,
+          "lat": -60.32,
+          "basis": "logged",
+          "date": "1842-03-10",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -147.42,
+          "lat": -60.2,
+          "basis": "logged",
+          "date": "1842-03-12",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -143.8,
+          "lat": -60,
+          "basis": "logged",
+          "date": "1842-03-13",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -141.45,
+          "lat": -59.38,
+          "basis": "logged",
+          "date": "1842-03-14",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -137.43,
+          "lat": -58.83,
+          "basis": "logged",
+          "date": "1842-03-15",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -132.47,
+          "lat": -59.02,
+          "basis": "logged",
+          "date": "1842-03-16",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -125,
+          "lat": -60,
+          "basis": "logged",
+          "date": "1842-03-18",
+          "ref": "Vol. II, ch. VII, 18 March 1842"
+        },
+        {
+          "lon": -118.92,
+          "lat": -60.03,
+          "basis": "logged",
+          "date": "1842-03-19",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -114.95,
+          "lat": -59.35,
+          "basis": "logged",
+          "date": "1842-03-20",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -111.13,
+          "lat": -59.15,
+          "basis": "logged",
+          "date": "1842-03-21",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -108,
+          "lat": -58.47,
+          "basis": "logged",
+          "date": "1842-03-22",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -104.667,
+          "lat": -58.6,
+          "basis": "logged",
+          "date": "1842-03-23",
+          "ref": "Vol. II, ch. VII, 23 March 1842"
+        },
+        {
+          "lon": -101.43,
+          "lat": -58.85,
+          "basis": "logged",
+          "date": "1842-03-24",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -91.5,
+          "lat": -59.03,
+          "basis": "logged",
+          "date": "1842-03-26",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -83.47,
+          "lat": -58.92,
+          "basis": "logged",
+          "date": "1842-03-28",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -79.83,
+          "lat": -58.37,
+          "basis": "logged",
+          "date": "1842-03-29",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -74.33,
+          "lat": -58.57,
+          "basis": "logged",
+          "date": "1842-03-31",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -70.37,
+          "lat": -57.33,
+          "basis": "logged",
+          "date": "1842-04-01",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -67.6,
+          "lat": -57.417,
+          "basis": "logged",
+          "note": "Off the Diego Ramirez rocks, rounding Cape Horn.",
+          "ref": "Vol. II, ch. VIII, April 1842"
+        },
+        {
+          "lon": -65,
+          "lat": -56.68,
+          "basis": "logged",
+          "date": "1842-04-03",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -61.85,
+          "lat": -54.78,
+          "basis": "logged",
+          "date": "1842-04-04",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -56.7,
+          "lat": -52.6,
+          "basis": "logged",
+          "date": "1842-04-05",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -58.132,
+          "lat": -51.533,
+          "basis": "gazetteer",
+          "date": "1842-04-06",
+          "place": "Port Louis, Falkland Islands",
+          "stop": true,
+          "note": "Winter quarters in the Falklands.",
+          "ref": "Vol. II, ch. VIII, 6 April 1842",
+          "coordSource": "wikidata"
+        }
+      ]
     },
     {
-     "lon": 170.4,
-     "lat": -62.167,
-     "basis": "logged",
-     "ref": "Vol. I, ch. VII, December 1840"
+      "id": "cape-horn",
+      "mode": "sea",
+      "certainty": "documented",
+      "source": "ross2",
+      "waypoints": [
+        {
+          "lon": -58.132,
+          "lat": -51.533,
+          "basis": "gazetteer",
+          "date": "1842-09-08",
+          "place": "Port Louis, Falkland Islands",
+          "ref": "Vol. II, ch. X",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -57.92,
+          "lat": -53.05,
+          "basis": "logged",
+          "date": "1842-09-09",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -56.82,
+          "lat": -53.32,
+          "basis": "logged",
+          "date": "1842-09-10",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -55.37,
+          "lat": -54.18,
+          "basis": "logged",
+          "date": "1842-09-11",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -54.78,
+          "lat": -54.32,
+          "basis": "logged",
+          "date": "1842-09-12",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -54.62,
+          "lat": -54.1,
+          "basis": "logged",
+          "date": "1842-09-13",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -55.2,
+          "lat": -53.78,
+          "basis": "logged",
+          "date": "1842-09-14",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -55.2,
+          "lat": -54.683,
+          "basis": "logged",
+          "date": "1842-09-16",
+          "ref": "Vol. II, ch. X, 16 September 1842"
+        },
+        {
+          "lon": -63.133,
+          "lat": -55.667,
+          "basis": "logged",
+          "date": "1842-09-18",
+          "ref": "Vol. II, ch. X, 18 September 1842"
+        },
+        {
+          "lon": -67.417,
+          "lat": -55.833,
+          "basis": "gazetteer",
+          "date": "1842-09-20",
+          "place": "St Martin's Cove, Hermite Island",
+          "stop": true,
+          "note": "Observations near Cape Horn until 7 November; the ships' people met local Fuegians.",
+          "ref": "Vol. II, ch. X",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -58.375,
+          "lat": -51.875,
+          "basis": "shaping"
+        },
+        {
+          "lon": -58.132,
+          "lat": -51.533,
+          "basis": "gazetteer",
+          "date": "1842-11-13",
+          "place": "Port Louis, Falkland Islands",
+          "ref": "Vol. II, ch. XI",
+          "coordSource": "wikidata"
+        }
+      ]
     },
     {
-     "lon": 169.75,
-     "lat": -66.533,
-     "basis": "logged",
-     "date": "1841-01-01",
-     "note": "Entering the pack ice.",
-     "ref": "Vol. I, ch. VII, 1 January 1841"
+      "id": "third-antarctic-season",
+      "mode": "sea",
+      "certainty": "documented",
+      "source": "ross2",
+      "waypoints": [
+        {
+          "lon": -58.132,
+          "lat": -51.533,
+          "basis": "gazetteer",
+          "date": "1842-12-17",
+          "place": "Port Louis, Falkland Islands",
+          "ref": "Vol. II, ch. XII, 17 December 1842",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -56.72,
+          "lat": -52.9,
+          "basis": "logged",
+          "date": "1842-12-18",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -56.02,
+          "lat": -54.38,
+          "basis": "logged",
+          "date": "1842-12-19",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -54.667,
+          "lat": -55.8,
+          "basis": "logged",
+          "date": "1842-12-20",
+          "ref": "Vol. II, ch. XII, 20 December 1842"
+        },
+        {
+          "lon": -52,
+          "lat": -58.27,
+          "basis": "logged",
+          "date": "1842-12-22",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -51.83,
+          "lat": -59.83,
+          "basis": "logged",
+          "date": "1842-12-23",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -52.32,
+          "lat": -61.38,
+          "basis": "logged",
+          "date": "1842-12-24",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -52.08,
+          "lat": -62.23,
+          "basis": "logged",
+          "date": "1842-12-25",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -51.6,
+          "lat": -62.52,
+          "basis": "logged",
+          "date": "1842-12-26",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -51.95,
+          "lat": -62.3,
+          "basis": "logged",
+          "date": "1842-12-27",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -53.72,
+          "lat": -62.73,
+          "basis": "logged",
+          "date": "1842-12-28",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -54.55,
+          "lat": -63.6,
+          "basis": "logged",
+          "ref": "Vol. II, ch. XII, December 1842"
+        },
+        {
+          "lon": -54.55,
+          "lat": -60.6,
+          "basis": "logged",
+          "date": "1842-12-30",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -55.47,
+          "lat": -63.93,
+          "basis": "logged",
+          "date": "1842-12-31",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -55.9,
+          "lat": -64.233,
+          "basis": "logged",
+          "date": "1843-01-01",
+          "ref": "Vol. II, ch. XII, 1 January 1843"
+        },
+        {
+          "lon": -56.02,
+          "lat": -64.47,
+          "basis": "logged",
+          "date": "1843-01-02",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -55.43,
+          "lat": -64.37,
+          "basis": "logged",
+          "date": "1843-01-03",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -55.68,
+          "lat": -64.58,
+          "basis": "logged",
+          "date": "1843-01-04",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -56.82,
+          "lat": -64.2,
+          "basis": "logged",
+          "date": "1843-01-06",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -57.17,
+          "lat": -64.57,
+          "basis": "logged",
+          "date": "1843-01-07",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -56.83,
+          "lat": -64.72,
+          "basis": "logged",
+          "date": "1843-01-10",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -57.93,
+          "lat": -64.67,
+          "basis": "logged",
+          "date": "1843-01-12",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -57.4,
+          "lat": -64.65,
+          "basis": "logged",
+          "note": "Surveying the ice-bound coast around Snow Hill and Cockburn Island.",
+          "ref": "Vol. II, ch. XII, January 1843"
+        },
+        {
+          "lon": -56.88,
+          "lat": -64.53,
+          "basis": "logged",
+          "date": "1843-01-15",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -56.72,
+          "lat": -64.37,
+          "basis": "logged",
+          "date": "1843-01-17",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -54.58,
+          "lat": -63.97,
+          "basis": "logged",
+          "date": "1843-01-18",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -54.53,
+          "lat": -64.37,
+          "basis": "logged",
+          "date": "1843-01-19",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -55.93,
+          "lat": -64.32,
+          "basis": "logged",
+          "date": "1843-01-21",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -56.17,
+          "lat": -64.2,
+          "basis": "logged",
+          "date": "1843-01-22",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -55.78,
+          "lat": -64.47,
+          "basis": "logged",
+          "date": "1843-01-23",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -55.183,
+          "lat": -64.4,
+          "basis": "logged",
+          "date": "1843-01-24",
+          "ref": "Vol. II, ch. XII, 24 January 1843"
+        },
+        {
+          "lon": -56,
+          "lat": -64.25,
+          "basis": "logged",
+          "date": "1843-01-25",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -55.8,
+          "lat": -64.07,
+          "basis": "logged",
+          "date": "1843-01-26",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -56.05,
+          "lat": -64.15,
+          "basis": "logged",
+          "date": "1843-01-30",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -55.33,
+          "lat": -63.98,
+          "basis": "logged",
+          "date": "1843-02-01",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -55.37,
+          "lat": -64.27,
+          "basis": "logged",
+          "date": "1843-02-02",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -55.67,
+          "lat": -64.28,
+          "basis": "logged",
+          "date": "1843-02-03",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -54.78,
+          "lat": -64.17,
+          "basis": "logged",
+          "date": "1843-02-04",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -53.02,
+          "lat": -63.5,
+          "basis": "logged",
+          "date": "1843-02-05",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -52.617,
+          "lat": -63.767,
+          "basis": "logged",
+          "date": "1843-02-06",
+          "ref": "Vol. II, ch. XIII, 6 February 1843"
+        },
+        {
+          "lon": -51.88,
+          "lat": -64.13,
+          "basis": "logged",
+          "date": "1843-02-07",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -51.12,
+          "lat": -63.82,
+          "basis": "logged",
+          "date": "1843-02-08",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -50.4,
+          "lat": -64.32,
+          "basis": "logged",
+          "date": "1843-02-09",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -47.73,
+          "lat": -64.52,
+          "basis": "logged",
+          "date": "1843-02-10",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -43.93,
+          "lat": -64.65,
+          "basis": "logged",
+          "date": "1843-02-12",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -42.98,
+          "lat": -64.93,
+          "basis": "logged",
+          "date": "1843-02-13",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -41.23,
+          "lat": -65.1,
+          "basis": "logged",
+          "date": "1843-02-14",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -39.47,
+          "lat": -64.67,
+          "basis": "logged",
+          "date": "1843-02-15",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -38.28,
+          "lat": -63.93,
+          "basis": "logged",
+          "date": "1843-02-16",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -35.4,
+          "lat": -63.6,
+          "basis": "logged",
+          "date": "1843-02-17",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -31.73,
+          "lat": -62.65,
+          "basis": "logged",
+          "date": "1843-02-18",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -26.28,
+          "lat": -61.98,
+          "basis": "logged",
+          "date": "1843-02-20",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -21.85,
+          "lat": -61.62,
+          "basis": "logged",
+          "date": "1843-02-22",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -18.97,
+          "lat": -61.77,
+          "basis": "logged",
+          "date": "1843-02-23",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -15.87,
+          "lat": -62.6,
+          "basis": "logged",
+          "date": "1843-02-24",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -14.32,
+          "lat": -64.17,
+          "basis": "logged",
+          "date": "1843-02-25",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -12,
+          "lat": -64.633,
+          "basis": "logged",
+          "date": "1843-02-26",
+          "ref": "Vol. II, ch. XIII, 26 February 1843"
+        },
+        {
+          "lon": -6.88,
+          "lat": -66.02,
+          "basis": "logged",
+          "date": "1843-02-28",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -8.58,
+          "lat": -67.1,
+          "basis": "logged",
+          "date": "1843-03-01",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -12.333,
+          "lat": -68.233,
+          "basis": "logged",
+          "ref": "Vol. II, ch. XIII, March 1843"
+        },
+        {
+          "lon": -14.48,
+          "lat": -69.43,
+          "basis": "logged",
+          "date": "1843-03-04",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -14.85,
+          "lat": -71.5,
+          "basis": "logged",
+          "date": "1843-03-05",
+          "place": "Weddell Sea farthest south",
+          "stop": true,
+          "note": "The pack stopped the ships; a cask with a signed paper was put overboard.",
+          "ref": "Vol. II, ch. XIII, March 1843"
+        },
+        {
+          "lon": -16.7,
+          "lat": -70.6,
+          "basis": "logged",
+          "date": "1843-03-07",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -17.35,
+          "lat": -70.47,
+          "basis": "logged",
+          "date": "1843-03-08",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -15.72,
+          "lat": -69.63,
+          "basis": "logged",
+          "date": "1843-03-09",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -15.33,
+          "lat": -68.1,
+          "basis": "logged",
+          "date": "1843-03-10",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -13.17,
+          "lat": -65.93,
+          "basis": "logged",
+          "date": "1843-03-11",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -13.6,
+          "lat": -63.95,
+          "basis": "logged",
+          "date": "1843-03-12",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -9.32,
+          "lat": -59.27,
+          "basis": "logged",
+          "date": "1843-03-14",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -7.87,
+          "lat": -57.45,
+          "basis": "logged",
+          "date": "1843-03-15",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -6.27,
+          "lat": -56.63,
+          "basis": "logged",
+          "date": "1843-03-17",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -4.32,
+          "lat": -55.93,
+          "basis": "logged",
+          "date": "1843-03-18",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -2.42,
+          "lat": -54.52,
+          "basis": "logged",
+          "date": "1843-03-19",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 0,
+          "lat": -54.12,
+          "basis": "logged",
+          "date": "1843-03-20",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 2.83,
+          "lat": -54.08,
+          "basis": "logged",
+          "date": "1843-03-21",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 6,
+          "lat": -54.183,
+          "basis": "logged",
+          "note": "Searching for Bouvet Island.",
+          "ref": "Vol. II, ch. XIII, March 1843"
+        },
+        {
+          "lon": 8.13,
+          "lat": -52.52,
+          "basis": "logged",
+          "date": "1843-03-23",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 9.25,
+          "lat": -50.3,
+          "basis": "logged",
+          "date": "1843-03-24",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 10.85,
+          "lat": -47.667,
+          "basis": "logged",
+          "date": "1843-03-25",
+          "ref": "Vol. II, ch. XIII, 25 March 1843"
+        },
+        {
+          "lon": 11.9,
+          "lat": -45.53,
+          "basis": "logged",
+          "date": "1843-03-26",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 13.38,
+          "lat": -43.87,
+          "basis": "logged",
+          "date": "1843-03-27",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 14.73,
+          "lat": -43.17,
+          "basis": "logged",
+          "date": "1843-03-28",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 16.67,
+          "lat": -37.67,
+          "basis": "logged",
+          "date": "1843-03-31",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 18.436,
+          "lat": -34.193,
+          "basis": "gazetteer",
+          "date": "1843-04-04",
+          "place": "Simon's Bay, Cape of Good Hope",
+          "ref": "Vol. II, ch. XIII, 4 April 1843",
+          "coordSource": "wikidata"
+        }
+      ]
     },
     {
-     "lon": 176.517,
-     "lat": -68.467,
-     "basis": "logged",
-     "date": "1841-01-08",
-     "ref": "Vol. I, ch. VII, January 1841"
-    },
-    {
-     "lon": 174.833,
-     "lat": -70.383,
-     "basis": "logged",
-     "date": "1841-01-10",
-     "ref": "Vol. I, ch. VII, January 1841"
-    },
-    {
-     "lon": 171.117,
-     "lat": -71.933,
-     "basis": "logged",
-     "date": "1841-01-12",
-     "place": "Possession Island",
-     "stop": true,
-     "note": "Ross landed and claimed Victoria Land for the Crown.",
-     "ref": "Vol. I, ch. VII, 12 January 1841"
-    },
-    {
-     "lon": 168.2,
-     "lat": -76.133,
-     "basis": "logged",
-     "date": "1841-01-27",
-     "place": "Franklin Island",
-     "stop": true,
-     "note": "Landing on Franklin Island; the volcano named Mount Erebus was sighted next.",
-     "ref": "Vol. I, ch. VIII, 27 January 1841"
-    },
-    {
-     "lon": 169.5,
-     "lat": -76.8,
-     "basis": "shaping"
-    },
-    {
-     "lon": 176.717,
-     "lat": -77.783,
-     "basis": "logged",
-     "date": "1841-01-29",
-     "place": "Great Ice Barrier",
-     "stop": true,
-     "note": "Running east along the ice cliff now called the Ross Ice Shelf.",
-     "ref": "Vol. I, ch. VIII, 29 January 1841"
-    },
-    {
-     "lon": -171.55,
-     "lat": -77.083,
-     "basis": "logged",
-     "date": "1841-02-01",
-     "note": "Printed as 188 deg 27 min E.",
-     "ref": "Vol. I, ch. VIII, 1 February 1841"
-    },
-    {
-     "lon": -167.0,
-     "lat": -77.3,
-     "basis": "logged",
-     "note": "Printed as 193 deg E.",
-     "ref": "Vol. I, ch. VIII, February 1841"
-    },
-    {
-     "lon": -169.75,
-     "lat": -77.933,
-     "basis": "logged",
-     "note": "Printed as 190 deg 15 min E.",
-     "ref": "Vol. I, ch. VIII, February 1841"
-    },
-    {
-     "lon": 178.267,
-     "lat": -76.367,
-     "basis": "logged",
-     "ref": "Vol. I, ch. VIII, February 1841"
-    },
-    {
-     "lon": 164.0,
-     "lat": -76.2,
-     "basis": "logged",
-     "note": "Closest approach towards the south magnetic pole, on the Victoria Land side.",
-     "ref": "Vol. I, ch. VIII, February 1841"
-    },
-    {
-     "lon": 171.433,
-     "lat": -73.167,
-     "basis": "logged",
-     "ref": "Vol. I, ch. VIII, February 1841"
-    },
-    {
-     "lon": 171.9,
-     "lat": -71.3,
-     "basis": "shaping"
-    },
-    {
-     "lon": 167.533,
-     "lat": -70.45,
-     "basis": "logged",
-     "ref": "Vol. I, ch. VIII, February 1841"
-    },
-    {
-     "lon": 164.75,
-     "lat": -64.85,
-     "basis": "logged",
-     "ref": "Vol. I, ch. IX, March 1841"
-    },
-    {
-     "lon": 140.367,
-     "lat": -64.117,
-     "basis": "logged",
-     "date": "1841-03-21",
-     "ref": "Vol. I, ch. IX, 21 March 1841"
-    },
-    {
-     "lon": 140.6,
-     "lat": -46.567,
-     "basis": "logged",
-     "ref": "Vol. I, ch. X, April 1841"
-    },
-    {
-     "lon": 147.6,
-     "lat": -44.3,
-     "basis": "shaping"
-    },
-    {
-     "lon": 147.317,
-     "lat": -42.883,
-     "basis": "gazetteer",
-     "date": "1841-04-07",
-     "place": "Hobart",
-     "ref": "Vol. I, ch. X",
-     "coordSource": "wikidata"
+      "id": "homeward",
+      "mode": "sea",
+      "certainty": "documented",
+      "source": "ross2",
+      "waypoints": [
+        {
+          "lon": 18.436,
+          "lat": -34.193,
+          "basis": "gazetteer",
+          "date": "1843-04-30",
+          "place": "Simon's Bay, Cape of Good Hope",
+          "ref": "Vol. II, ch. XIII, 30 April 1843",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 18,
+          "lat": -35,
+          "basis": "shaping"
+        },
+        {
+          "lon": 9.95,
+          "lat": -28.65,
+          "basis": "logged",
+          "date": "1843-05-05",
+          "ref": "Vol. II, Appendix VIII, noon position 1843-05-05"
+        },
+        {
+          "lon": 1.167,
+          "lat": -21.717,
+          "basis": "logged",
+          "date": "1843-05-09",
+          "ref": "Vol. II, Appendix VIII, noon position 1843-05-09"
+        },
+        {
+          "lon": -5.718,
+          "lat": -15.925,
+          "basis": "gazetteer",
+          "date": "1843-05-13",
+          "place": "Jamestown, St Helena",
+          "ref": "Vol. II, ch. XIII, 13 May 1843",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -14.412,
+          "lat": -7.929,
+          "basis": "gazetteer",
+          "date": "1843-05-25",
+          "place": "Georgetown, Ascension Island",
+          "ref": "Vol. II, ch. XIII",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -23.233,
+          "lat": -15.05,
+          "basis": "logged",
+          "date": "1843-06-03",
+          "ref": "Vol. II, Appendix VIII, noon position 1843-06-03"
+        },
+        {
+          "lon": -32.883,
+          "lat": -22.4,
+          "basis": "logged",
+          "date": "1843-06-09",
+          "ref": "Vol. II, Appendix VIII, noon position 1843-06-09"
+        },
+        {
+          "lon": -43,
+          "lat": -23.15,
+          "basis": "shaping"
+        },
+        {
+          "lon": -43.206,
+          "lat": -22.911,
+          "basis": "gazetteer",
+          "date": "1843-06-18",
+          "place": "Rio de Janeiro",
+          "ref": "Vol. II, ch. XIII, 18 June 1843",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -42,
+          "lat": -23.4,
+          "basis": "shaping"
+        },
+        {
+          "lon": -33.417,
+          "lat": -19.533,
+          "basis": "logged",
+          "date": "1843-06-30",
+          "ref": "Vol. II, Appendix VIII, noon position 1843-06-30"
+        },
+        {
+          "lon": -28.783,
+          "lat": -14.7,
+          "basis": "logged",
+          "date": "1843-07-03",
+          "ref": "Vol. II, Appendix VIII, noon position 1843-07-03"
+        },
+        {
+          "lon": -26,
+          "lat": -0.317,
+          "basis": "logged",
+          "date": "1843-07-10",
+          "ref": "Vol. II, Appendix VIII, noon position 1843-07-10"
+        },
+        {
+          "lon": -25.583,
+          "lat": 12.6,
+          "basis": "logged",
+          "date": "1843-07-22",
+          "ref": "Vol. II, Appendix VIII, noon position 1843-07-22"
+        },
+        {
+          "lon": -36.167,
+          "lat": 31.083,
+          "basis": "logged",
+          "date": "1843-08-05",
+          "ref": "Vol. II, Appendix VIII, noon position 1843-08-05"
+        },
+        {
+          "lon": -31.105,
+          "lat": 39.697,
+          "basis": "gazetteer",
+          "date": "1843-08-19",
+          "place": "Corvo, Azores",
+          "note": "Passed within a mile of the island.",
+          "ref": "Vol. II, ch. XIII, 19 August 1843",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -19.017,
+          "lat": 44.95,
+          "basis": "logged",
+          "date": "1843-08-25",
+          "ref": "Vol. II, Appendix VIII, noon position 1843-08-25"
+        },
+        {
+          "lon": -7.317,
+          "lat": 49.5,
+          "basis": "logged",
+          "date": "1843-08-29",
+          "ref": "Vol. II, Appendix VIII, noon position 1843-08-29"
+        },
+        {
+          "lon": -3,
+          "lat": 49.9,
+          "basis": "shaping"
+        },
+        {
+          "lon": 0.3,
+          "lat": 50.6,
+          "basis": "shaping"
+        },
+        {
+          "lon": 1.179,
+          "lat": 51.079,
+          "basis": "gazetteer",
+          "date": "1843-09-04",
+          "place": "Folkestone",
+          "stop": true,
+          "note": "Anchored off Folkestone; the ships were later paid off at Woolwich.",
+          "ref": "Vol. II, ch. XIII, 4 September 1843",
+          "coordSource": "wikidata"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "id": "australia-new-zealand",
-   "mode": "sea",
-   "certainty": "documented",
-   "source": "ross2",
-   "waypoints": [
-    {
-     "lon": 147.317,
-     "lat": -42.883,
-     "basis": "gazetteer",
-     "date": "1841-07-07",
-     "place": "Hobart",
-     "ref": "Vol. II, ch. I-II",
-     "coordSource": "wikidata"
-    },
-    {
-     "lon": 148.4,
-     "lat": -43.4,
-     "basis": "shaping"
-    },
-    {
-     "lon": 151.233,
-     "lat": -33.858,
-     "basis": "gazetteer",
-     "date": "1841-07-14",
-     "place": "Port Jackson, Sydney",
-     "ref": "Vol. II, ch. II, 14 July 1841",
-     "coordSource": "wikidata"
-    },
-    {
-     "lon": 164.3,
-     "lat": -33.667,
-     "basis": "logged",
-     "date": "1841-08-09",
-     "ref": "Vol. II, ch. II, 9 August 1841"
-    },
-    {
-     "lon": 172.0,
-     "lat": -34.0,
-     "basis": "logged",
-     "note": "Off the Three Kings.",
-     "ref": "Vol. II, ch. II, August 1841"
-    },
-    {
-     "lon": 173.2,
-     "lat": -34.2,
-     "basis": "shaping"
-    },
-    {
-     "lon": 174.45,
-     "lat": -35.172,
-     "basis": "derived",
-     "place": "Off Cape Brett",
-     "note": "Ross names the cape as his mark for entering the bay; point set just to seaward of its Wikidata position.",
-     "ref": "Vol. II, ch. II, August 1841",
-     "coordSource": "wikidata"
-    },
-    {
-     "lon": 174.122,
-     "lat": -35.261,
-     "basis": "gazetteer",
-     "place": "Kororareka, Bay of Islands",
-     "stop": true,
-     "note": "In New Zealand until late November 1841.",
-     "ref": "Vol. II, ch. II",
-     "coordSource": "wikidata"
-    }
-   ]
-  },
-  {
-   "id": "second-antarctic-season",
-   "mode": "sea",
-   "certainty": "documented",
-   "source": "ross2",
-   "waypoints": [
-    {
-     "lon": 174.122,
-     "lat": -35.261,
-     "basis": "gazetteer",
-     "date": "1841-11-23",
-     "place": "Kororareka, Bay of Islands",
-     "ref": "Vol. II, ch. V",
-     "coordSource": "wikidata"
-    },
-    {
-     "lon": 177.567,
-     "lat": -36.45,
-     "basis": "logged",
-     "date": "1841-11-24",
-     "ref": "Vol. II, ch. V, 24 November 1841"
-    },
-    {
-     "lon": 179.85,
-     "lat": -38.283,
-     "basis": "logged",
-     "date": "1841-11-25",
-     "ref": "Vol. II, ch. V, 25 November 1841"
-    },
-    {
-     "lon": -176.683,
-     "lat": -45.667,
-     "basis": "logged",
-     "date": "1841-12-01",
-     "ref": "Vol. II, ch. V, 1 December 1841"
-    },
-    {
-     "lon": -146.05,
-     "lat": -61.05,
-     "basis": "logged",
-     "ref": "Vol. II, ch. V, December 1841"
-    },
-    {
-     "lon": -156.233,
-     "lat": -66.0,
-     "basis": "logged",
-     "date": "1841-12-25",
-     "note": "Christmas in the pack ice.",
-     "ref": "Vol. II, ch. V, 25 December 1841"
-    },
-    {
-     "lon": -156.467,
-     "lat": -67.467,
-     "basis": "logged",
-     "date": "1842-01-27",
-     "note": "Weeks beset in the pack.",
-     "ref": "Vol. II, ch. VI, 27 January 1842"
-    },
-    {
-     "lon": -174.517,
-     "lat": -70.65,
-     "basis": "logged",
-     "ref": "Vol. II, ch. VI, February 1842"
-    },
-    {
-     "lon": -178.0,
-     "lat": -76.867,
-     "basis": "logged",
-     "ref": "Vol. II, ch. VII, February 1842"
-    },
-    {
-     "lon": -162.6,
-     "lat": -77.817,
-     "basis": "logged",
-     "date": "1842-02-23",
-     "ref": "Vol. II, ch. VII, 23 February 1842"
-    },
-    {
-     "lon": -161.45,
-     "lat": -78.158,
-     "basis": "logged",
-     "date": "1842-02-23",
-     "place": "Farthest south",
-     "stop": true,
-     "note": "Mean of the two ships' latitudes; the farthest south of the expedition.",
-     "ref": "Vol. II, ch. VII, 23 February 1842"
-    },
-    {
-     "lon": -175.6,
-     "lat": -70.9,
-     "basis": "logged",
-     "date": "1842-02-28",
-     "ref": "Vol. II, ch. VII, 28 February 1842"
-    },
-    {
-     "lon": -174.45,
-     "lat": -67.467,
-     "basis": "logged",
-     "date": "1842-03-04",
-     "ref": "Vol. II, ch. VII, March 1842"
-    },
-    {
-     "lon": -125.0,
-     "lat": -60.0,
-     "basis": "logged",
-     "date": "1842-03-18",
-     "ref": "Vol. II, ch. VII, 18 March 1842"
-    },
-    {
-     "lon": -104.667,
-     "lat": -58.6,
-     "basis": "logged",
-     "date": "1842-03-23",
-     "ref": "Vol. II, ch. VII, 23 March 1842"
-    },
-    {
-     "lon": -67.6,
-     "lat": -57.417,
-     "basis": "logged",
-     "note": "Off the Diego Ramirez rocks, rounding Cape Horn.",
-     "ref": "Vol. II, ch. VIII, April 1842"
-    },
-    {
-     "lon": -57.4,
-     "lat": -52.0,
-     "basis": "shaping"
-    },
-    {
-     "lon": -58.132,
-     "lat": -51.533,
-     "basis": "gazetteer",
-     "date": "1842-04-06",
-     "place": "Port Louis, Falkland Islands",
-     "stop": true,
-     "note": "Winter quarters in the Falklands.",
-     "ref": "Vol. II, ch. VIII, 6 April 1842",
-     "coordSource": "wikidata"
-    }
-   ]
-  },
-  {
-   "id": "cape-horn",
-   "mode": "sea",
-   "certainty": "documented",
-   "source": "ross2",
-   "waypoints": [
-    {
-     "lon": -58.132,
-     "lat": -51.533,
-     "basis": "gazetteer",
-     "date": "1842-09-08",
-     "place": "Port Louis, Falkland Islands",
-     "ref": "Vol. II, ch. X",
-     "coordSource": "wikidata"
-    },
-    {
-     "lon": -55.2,
-     "lat": -54.683,
-     "basis": "logged",
-     "date": "1842-09-16",
-     "ref": "Vol. II, ch. X, 16 September 1842"
-    },
-    {
-     "lon": -63.133,
-     "lat": -55.667,
-     "basis": "logged",
-     "date": "1842-09-18",
-     "ref": "Vol. II, ch. X, 18 September 1842"
-    },
-    {
-     "lon": -67.417,
-     "lat": -55.833,
-     "basis": "gazetteer",
-     "date": "1842-09-20",
-     "place": "St Martin's Cove, Hermite Island",
-     "stop": true,
-     "note": "Observations near Cape Horn until 7 November; the ships' people met local Fuegians.",
-     "ref": "Vol. II, ch. X",
-     "coordSource": "wikidata"
-    },
-    {
-     "lon": -57.4,
-     "lat": -52.0,
-     "basis": "shaping"
-    },
-    {
-     "lon": -58.132,
-     "lat": -51.533,
-     "basis": "gazetteer",
-     "date": "1842-11-13",
-     "place": "Port Louis, Falkland Islands",
-     "ref": "Vol. II, ch. XI",
-     "coordSource": "wikidata"
-    }
-   ]
-  },
-  {
-   "id": "third-antarctic-season",
-   "mode": "sea",
-   "certainty": "documented",
-   "source": "ross2",
-   "waypoints": [
-    {
-     "lon": -58.132,
-     "lat": -51.533,
-     "basis": "gazetteer",
-     "date": "1842-12-17",
-     "place": "Port Louis, Falkland Islands",
-     "ref": "Vol. II, ch. XII, 17 December 1842",
-     "coordSource": "wikidata"
-    },
-    {
-     "lon": -57.5,
-     "lat": -51.5,
-     "basis": "shaping"
-    },
-    {
-     "lon": -54.667,
-     "lat": -55.8,
-     "basis": "logged",
-     "date": "1842-12-20",
-     "ref": "Vol. II, ch. XII, 20 December 1842"
-    },
-    {
-     "lon": -54.55,
-     "lat": -63.6,
-     "basis": "logged",
-     "ref": "Vol. II, ch. XII, December 1842"
-    },
-    {
-     "lon": -55.9,
-     "lat": -64.233,
-     "basis": "logged",
-     "date": "1843-01-01",
-     "ref": "Vol. II, ch. XII, 1 January 1843"
-    },
-    {
-     "lon": -57.4,
-     "lat": -64.65,
-     "basis": "logged",
-     "note": "Surveying the ice-bound coast around Snow Hill and Cockburn Island.",
-     "ref": "Vol. II, ch. XII, January 1843"
-    },
-    {
-     "lon": -55.183,
-     "lat": -64.4,
-     "basis": "logged",
-     "date": "1843-01-24",
-     "ref": "Vol. II, ch. XII, 24 January 1843"
-    },
-    {
-     "lon": -52.617,
-     "lat": -63.767,
-     "basis": "logged",
-     "date": "1843-02-06",
-     "ref": "Vol. II, ch. XIII, 6 February 1843"
-    },
-    {
-     "lon": -12.0,
-     "lat": -64.633,
-     "basis": "logged",
-     "date": "1843-02-26",
-     "ref": "Vol. II, ch. XIII, 26 February 1843"
-    },
-    {
-     "lon": -12.333,
-     "lat": -68.233,
-     "basis": "logged",
-     "ref": "Vol. II, ch. XIII, March 1843"
-    },
-    {
-     "lon": -14.85,
-     "lat": -71.5,
-     "basis": "logged",
-     "date": "1843-03-05",
-     "place": "Weddell Sea farthest south",
-     "stop": true,
-     "note": "The pack stopped the ships; a cask with a signed paper was put overboard.",
-     "ref": "Vol. II, ch. XIII, March 1843"
-    },
-    {
-     "lon": 6.0,
-     "lat": -54.183,
-     "basis": "logged",
-     "note": "Searching for Bouvet Island.",
-     "ref": "Vol. II, ch. XIII, March 1843"
-    },
-    {
-     "lon": 10.85,
-     "lat": -47.667,
-     "basis": "logged",
-     "date": "1843-03-25",
-     "ref": "Vol. II, ch. XIII, 25 March 1843"
-    },
-    {
-     "lon": 18.436,
-     "lat": -34.193,
-     "basis": "gazetteer",
-     "date": "1843-04-04",
-     "place": "Simon's Bay, Cape of Good Hope",
-     "ref": "Vol. II, ch. XIII, 4 April 1843",
-     "coordSource": "wikidata"
-    }
-   ]
-  },
-  {
-   "id": "homeward",
-   "mode": "sea",
-   "certainty": "documented",
-   "source": "ross2",
-   "waypoints": [
-    {
-     "lon": 18.436,
-     "lat": -34.193,
-     "basis": "gazetteer",
-     "date": "1843-04-30",
-     "place": "Simon's Bay, Cape of Good Hope",
-     "ref": "Vol. II, ch. XIII, 30 April 1843",
-     "coordSource": "wikidata"
-    },
-    {
-     "lon": 18.0,
-     "lat": -35.0,
-     "basis": "shaping"
-    },
-    {
-     "lon": 9.95,
-     "lat": -28.65,
-     "basis": "logged",
-     "date": "1843-05-05",
-     "ref": "Vol. II, Appendix VIII, noon position 1843-05-05"
-    },
-    {
-     "lon": 1.167,
-     "lat": -21.717,
-     "basis": "logged",
-     "date": "1843-05-09",
-     "ref": "Vol. II, Appendix VIII, noon position 1843-05-09"
-    },
-    {
-     "lon": -5.718,
-     "lat": -15.925,
-     "basis": "gazetteer",
-     "date": "1843-05-13",
-     "place": "Jamestown, St Helena",
-     "ref": "Vol. II, ch. XIII, 13 May 1843",
-     "coordSource": "wikidata"
-    },
-    {
-     "lon": -14.412,
-     "lat": -7.929,
-     "basis": "gazetteer",
-     "date": "1843-05-25",
-     "place": "Georgetown, Ascension Island",
-     "ref": "Vol. II, ch. XIII",
-     "coordSource": "wikidata"
-    },
-    {
-     "lon": -23.233,
-     "lat": -15.05,
-     "basis": "logged",
-     "date": "1843-06-03",
-     "ref": "Vol. II, Appendix VIII, noon position 1843-06-03"
-    },
-    {
-     "lon": -32.883,
-     "lat": -22.4,
-     "basis": "logged",
-     "date": "1843-06-09",
-     "ref": "Vol. II, Appendix VIII, noon position 1843-06-09"
-    },
-    {
-     "lon": -43.0,
-     "lat": -23.15,
-     "basis": "shaping"
-    },
-    {
-     "lon": -43.206,
-     "lat": -22.911,
-     "basis": "gazetteer",
-     "date": "1843-06-18",
-     "place": "Rio de Janeiro",
-     "ref": "Vol. II, ch. XIII, 18 June 1843",
-     "coordSource": "wikidata"
-    },
-    {
-     "lon": -42.0,
-     "lat": -23.4,
-     "basis": "shaping"
-    },
-    {
-     "lon": -33.417,
-     "lat": -19.533,
-     "basis": "logged",
-     "date": "1843-06-30",
-     "ref": "Vol. II, Appendix VIII, noon position 1843-06-30"
-    },
-    {
-     "lon": -28.783,
-     "lat": -14.7,
-     "basis": "logged",
-     "date": "1843-07-03",
-     "ref": "Vol. II, Appendix VIII, noon position 1843-07-03"
-    },
-    {
-     "lon": -26.0,
-     "lat": -0.317,
-     "basis": "logged",
-     "date": "1843-07-10",
-     "ref": "Vol. II, Appendix VIII, noon position 1843-07-10"
-    },
-    {
-     "lon": -25.583,
-     "lat": 12.6,
-     "basis": "logged",
-     "date": "1843-07-22",
-     "ref": "Vol. II, Appendix VIII, noon position 1843-07-22"
-    },
-    {
-     "lon": -36.167,
-     "lat": 31.083,
-     "basis": "logged",
-     "date": "1843-08-05",
-     "ref": "Vol. II, Appendix VIII, noon position 1843-08-05"
-    },
-    {
-     "lon": -31.105,
-     "lat": 39.697,
-     "basis": "gazetteer",
-     "date": "1843-08-19",
-     "place": "Corvo, Azores",
-     "note": "Passed within a mile of the island.",
-     "ref": "Vol. II, ch. XIII, 19 August 1843",
-     "coordSource": "wikidata"
-    },
-    {
-     "lon": -19.017,
-     "lat": 44.95,
-     "basis": "logged",
-     "date": "1843-08-25",
-     "ref": "Vol. II, Appendix VIII, noon position 1843-08-25"
-    },
-    {
-     "lon": -7.317,
-     "lat": 49.5,
-     "basis": "logged",
-     "date": "1843-08-29",
-     "ref": "Vol. II, Appendix VIII, noon position 1843-08-29"
-    },
-    {
-     "lon": -3.0,
-     "lat": 49.9,
-     "basis": "shaping"
-    },
-    {
-     "lon": 0.3,
-     "lat": 50.6,
-     "basis": "shaping"
-    },
-    {
-     "lon": 1.179,
-     "lat": 51.079,
-     "basis": "gazetteer",
-     "date": "1843-09-04",
-     "place": "Folkestone",
-     "stop": true,
-     "note": "Anchored off Folkestone; the ships were later paid off at Woolwich.",
-     "ref": "Vol. II, ch. XIII, 4 September 1843",
-     "coordSource": "wikidata"
-    }
-   ]
-  }
- ]
+  ]
 }

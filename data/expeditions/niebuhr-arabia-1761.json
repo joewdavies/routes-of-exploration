@@ -270,6 +270,151 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 29.958,
+          "lat": 31.249,
+          "basis": "river"
+        },
+        {
+          "lon": 30.046,
+          "lat": 31.188,
+          "basis": "river"
+        },
+        {
+          "lon": 30.168,
+          "lat": 31.138,
+          "basis": "river"
+        },
+        {
+          "lon": 30.409,
+          "lat": 31.099,
+          "basis": "river"
+        },
+        {
+          "lon": 30.685,
+          "lat": 30.874,
+          "basis": "river"
+        },
+        {
+          "lon": 30.755,
+          "lat": 30.764,
+          "basis": "river"
+        },
+        {
+          "lon": 30.792,
+          "lat": 30.763,
+          "basis": "river"
+        },
+        {
+          "lon": 30.774,
+          "lat": 30.716,
+          "basis": "river"
+        },
+        {
+          "lon": 30.793,
+          "lat": 30.694,
+          "basis": "river"
+        },
+        {
+          "lon": 30.804,
+          "lat": 30.613,
+          "basis": "river"
+        },
+        {
+          "lon": 30.837,
+          "lat": 30.587,
+          "basis": "river"
+        },
+        {
+          "lon": 30.824,
+          "lat": 30.552,
+          "basis": "river"
+        },
+        {
+          "lon": 30.851,
+          "lat": 30.546,
+          "basis": "river"
+        },
+        {
+          "lon": 30.83,
+          "lat": 30.497,
+          "basis": "river"
+        },
+        {
+          "lon": 30.851,
+          "lat": 30.453,
+          "basis": "river"
+        },
+        {
+          "lon": 30.844,
+          "lat": 30.401,
+          "basis": "river"
+        },
+        {
+          "lon": 30.879,
+          "lat": 30.373,
+          "basis": "river"
+        },
+        {
+          "lon": 30.833,
+          "lat": 30.362,
+          "basis": "river"
+        },
+        {
+          "lon": 30.833,
+          "lat": 30.334,
+          "basis": "river"
+        },
+        {
+          "lon": 30.851,
+          "lat": 30.326,
+          "basis": "river"
+        },
+        {
+          "lon": 30.882,
+          "lat": 30.346,
+          "basis": "river"
+        },
+        {
+          "lon": 30.917,
+          "lat": 30.336,
+          "basis": "river"
+        },
+        {
+          "lon": 30.927,
+          "lat": 30.292,
+          "basis": "river"
+        },
+        {
+          "lon": 30.97,
+          "lat": 30.273,
+          "basis": "river"
+        },
+        {
+          "lon": 30.991,
+          "lat": 30.215,
+          "basis": "river"
+        },
+        {
+          "lon": 31.068,
+          "lat": 30.222,
+          "basis": "river"
+        },
+        {
+          "lon": 31.179,
+          "lat": 30.15,
+          "basis": "river"
+        },
+        {
+          "lon": 31.228,
+          "lat": 30.141,
+          "basis": "river"
+        },
+        {
+          "lon": 31.237,
+          "lat": 30.115,
+          "basis": "river"
+        },
+        {
           "lon": 31.236,
           "lat": 30.044,
           "basis": "gazetteer",

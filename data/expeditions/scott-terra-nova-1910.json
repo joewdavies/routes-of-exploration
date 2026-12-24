@@ -78,6 +78,13 @@
       "title": "Wikidata, coordinate locations (P625)",
       "url": "https://www.wikidata.org/",
       "licence": "CC0 1.0"
+    },
+    {
+      "id": "log",
+      "title": "Daily weather and position log of Terra Nova, transcribed for climate research",
+      "author": "ACRE and the Met Office (P. Brohan and others)",
+      "url": "https://oldweather.github.io/Expeditions/voyages/Terra_Nova_1910-13.html",
+      "licence": "Open Government Licence v2.0"
     }
   ],
   "legs": [
@@ -204,7 +211,7 @@
     {
       "id": "south",
       "mode": "sea",
-      "certainty": "approximate",
+      "certainty": "documented",
       "source": "journal",
       "waypoints": [
         {
@@ -219,32 +226,196 @@
           "stop": true
         },
         {
-          "lon": 177.85,
-          "lat": -59.117,
+          "lon": 170.63,
+          "lat": -49.08,
+          "basis": "logged",
+          "date": "1910-11-30",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 171.21,
+          "lat": -51.25,
+          "basis": "logged",
+          "date": "1910-12-01",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 172.59,
+          "lat": -52.17,
+          "basis": "logged",
+          "date": "1910-12-02",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 175.85,
+          "lat": -53.37,
+          "basis": "logged",
+          "date": "1910-12-03",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 177.6,
+          "lat": -55.6,
+          "basis": "logged",
+          "date": "1910-12-04",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 177.12,
+          "lat": -57.76,
+          "basis": "logged",
+          "date": "1910-12-05",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 178.96,
+          "lat": -60.24,
           "basis": "logged",
           "date": "1910-12-06",
-          "ref": "Scott's journal, 6 December 1910"
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
         },
         {
-          "lon": -179.933,
-          "lat": -61.367,
+          "lon": -178.65,
+          "lat": -62.35,
           "basis": "logged",
           "date": "1910-12-07",
-          "ref": "Scott's journal, 7 December"
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
         },
         {
-          "lon": -179.467,
-          "lat": -68.683,
+          "lon": -177.52,
+          "lat": -64.84,
+          "basis": "logged",
+          "date": "1910-12-08",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -179.16,
+          "lat": -66.57,
+          "basis": "logged",
+          "date": "1910-12-09",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -177.98,
+          "lat": -67.48,
+          "basis": "logged",
+          "date": "1910-12-13",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -177.98,
+          "lat": -67.38,
+          "basis": "logged",
+          "date": "1910-12-15",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -177.57,
+          "lat": -67.4,
+          "basis": "logged",
+          "date": "1910-12-17",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -178.98,
+          "lat": -68.28,
+          "basis": "logged",
+          "date": "1910-12-19",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -179.33,
+          "lat": -68.63,
           "basis": "logged",
           "date": "1910-12-20",
-          "ref": "Scott's journal, 20 December"
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
         },
         {
-          "lon": 177.15,
-          "lat": -72.283,
+          "lon": -179.09,
+          "lat": -68.5,
+          "basis": "logged",
+          "date": "1910-12-22",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -178.36,
+          "lat": -69.12,
+          "basis": "logged",
+          "date": "1910-12-25",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -179.33,
+          "lat": -69.25,
+          "basis": "logged",
+          "date": "1910-12-27",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 179.93,
+          "lat": -69.65,
+          "basis": "logged",
+          "date": "1910-12-28",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 178.36,
+          "lat": -71.15,
+          "basis": "logged",
+          "date": "1910-12-29",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 175.88,
+          "lat": -72.66,
           "basis": "logged",
           "date": "1910-12-30",
-          "ref": "Scott's journal, 30 December"
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 174.46,
+          "lat": -72.97,
+          "basis": "logged",
+          "date": "1910-12-31",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 174.07,
+          "lat": -74.19,
+          "basis": "logged",
+          "date": "1911-01-01",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 172.06,
+          "lat": -76.26,
+          "basis": "logged",
+          "date": "1911-01-02",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
         },
         {
           "lon": 166.4,
@@ -487,7 +658,7 @@
     {
       "id": "ship-home",
       "mode": "sea",
-      "certainty": "approximate",
+      "certainty": "documented",
       "source": "cherry",
       "waypoints": [
         {
@@ -500,9 +671,164 @@
           "coordSource": "wikidata"
         },
         {
-          "lon": 171.125,
-          "lat": -71.125,
-          "basis": "shaping"
+          "lon": 165.55,
+          "lat": -77.47,
+          "basis": "logged",
+          "date": "1913-01-21",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 164.4,
+          "lat": -76.84,
+          "basis": "logged",
+          "date": "1913-01-22",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 166.3,
+          "lat": -76.38,
+          "basis": "logged",
+          "date": "1913-01-23",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 167.67,
+          "lat": -75.88,
+          "basis": "logged",
+          "date": "1913-01-24",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 164.88,
+          "lat": -75.03,
+          "basis": "logged",
+          "date": "1913-01-25",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 170.35,
+          "lat": -74.42,
+          "basis": "logged",
+          "date": "1913-01-26",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 174.46,
+          "lat": -72.75,
+          "basis": "logged",
+          "date": "1913-01-27",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 174.92,
+          "lat": -70.92,
+          "basis": "logged",
+          "date": "1913-01-28",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 171.82,
+          "lat": -69.12,
+          "basis": "logged",
+          "date": "1913-01-29",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 166.85,
+          "lat": -67.12,
+          "basis": "logged",
+          "date": "1913-01-30",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 158.87,
+          "lat": -64.9,
+          "basis": "logged",
+          "date": "1913-01-31",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 158.87,
+          "lat": -63.11,
+          "basis": "logged",
+          "date": "1913-02-01",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 157.55,
+          "lat": -60.84,
+          "basis": "logged",
+          "date": "1913-02-02",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 158.31,
+          "lat": -58.12,
+          "basis": "logged",
+          "date": "1913-02-03",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 160.88,
+          "lat": -56.03,
+          "basis": "logged",
+          "date": "1913-02-04",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 163.35,
+          "lat": -54.87,
+          "basis": "logged",
+          "date": "1913-02-05",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 166.38,
+          "lat": -53.19,
+          "basis": "logged",
+          "date": "1913-02-06",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 169.18,
+          "lat": -50.6,
+          "basis": "logged",
+          "date": "1913-02-07",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 171.29,
+          "lat": -45.76,
+          "basis": "logged",
+          "date": "1913-02-09",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 171.85,
+          "lat": -44.82,
+          "basis": "logged",
+          "date": "1913-02-10",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
         },
         {
           "lon": 170.97,
