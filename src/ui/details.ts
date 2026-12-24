@@ -96,7 +96,7 @@ export class Details {
 function uncertainty(certainties: Set<string>): string {
   const parts = [
     certainties.has('approximate') && 'Dashed parts are approximate.',
-    certainties.has('conjectural') && 'Dotted parts are conjecture: nobody recorded the exact route.',
+    certainties.has('conjectural') && 'Dotted parts are conjecture: our sources do not record the exact route.',
   ];
   return parts.filter(Boolean).join(' ');
 }

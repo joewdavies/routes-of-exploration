@@ -1,0 +1,163 @@
+{
+  "id": "norge-airship-1926",
+  "name": "The airship Norge over the North Pole",
+  "leader": "Roald Amundsen, Lincoln Ellsworth and Umberto Nobile",
+  "people": [
+    {
+      "name": "Oscar Wisting",
+      "role": "helmsman"
+    },
+    {
+      "name": "Hjalmar Riiser-Larsen",
+      "role": "navigator"
+    },
+    {
+      "name": "Finn Malmgren",
+      "role": "meteorologist"
+    },
+    {
+      "name": "Oscar Omdal",
+      "role": "flight engineer"
+    },
+    {
+      "name": "Natale Cecioni",
+      "role": "chief mechanic"
+    }
+  ],
+  "ships": [
+    "Norge"
+  ],
+  "startYear": 1926,
+  "endYear": 1926,
+  "regions": [
+    "arctic",
+    "europe",
+    "north-america"
+  ],
+  "summary": "Amundsen, the American Lincoln Ellsworth and the Italian engineer Umberto Nobile, who designed and piloted the airship, set out to cross the Arctic from Europe to North America. Norge flew from Italy by way of England, Norway and Russia to Spitsbergen, passed over the North Pole on 12 May 1926 and came down at the Inupiaq village of Teller in Alaska.",
+  "outcome": "It was the first flight across the Arctic from Europe to America and is considered by many the first undisputed visit to the North Pole. The airship was taken to pieces at Teller.",
+  "sources": [
+    {
+      "id": "wpn",
+      "title": "Wikipedia: Norge (airship) (facts only, no text copied)",
+      "url": "https://en.wikipedia.org/wiki/Norge_%28airship%29",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "wikidata",
+      "title": "Wikidata, coordinate locations (P625)",
+      "url": "https://www.wikidata.org/",
+      "licence": "CC0 1.0"
+    }
+  ],
+  "legs": [
+    {
+      "id": "to-svalbard",
+      "mode": "air",
+      "certainty": "approximate",
+      "source": "wpn",
+      "waypoints": [
+        {
+          "lon": 12.6,
+          "lat": 41.8,
+          "basis": "gazetteer",
+          "place": "Rome (Ciampino)",
+          "date": "1926-04-10",
+          "note": "Norge set off from Italy.",
+          "ref": "Article, Polar expedition, 10 April",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 1.253,
+          "lat": 52.42,
+          "basis": "gazetteer",
+          "place": "Pulham airship station",
+          "date": "1926-04-10",
+          "ref": "Article, Polar expedition",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 10.739,
+          "lat": 59.913,
+          "basis": "gazetteer",
+          "place": "Oslo",
+          "date": "1926-04-15",
+          "ref": "Article, Polar expedition",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 30.123,
+          "lat": 59.568,
+          "basis": "gazetteer",
+          "place": "Gatchina",
+          "date": "1926-04-15",
+          "note": "The crew paused near Leningrad to overhaul the engines.",
+          "ref": "Article, Polar expedition",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 29.75,
+          "lat": 70.073,
+          "basis": "gazetteer",
+          "place": "Vadsø",
+          "date": "1926-05-05",
+          "ref": "Article, Polar expedition, 5 May",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 11.933,
+          "lat": 78.917,
+          "basis": "gazetteer",
+          "place": "King’s Bay (Ny-Ålesund)",
+          "note": "The airship was made ready for the crossing.",
+          "ref": "Article, Polar expedition",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "transpolar",
+      "mode": "air",
+      "certainty": "approximate",
+      "source": "wpn",
+      "waypoints": [
+        {
+          "lon": 11.933,
+          "lat": 78.917,
+          "basis": "gazetteer",
+          "place": "King’s Bay",
+          "date": "1926-05-11",
+          "note": "Sixteen people and a small dog took off for Alaska.",
+          "ref": "Article, Polar expedition, 11 May",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 0,
+          "lat": 90,
+          "basis": "gazetteer",
+          "place": "North Pole",
+          "date": "1926-05-12",
+          "note": "Norwegian, American and Italian flags were dropped onto the ice.",
+          "ref": "Article, Polar expedition, 01:25 GMT on 12 May",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -166.354,
+          "lat": 65.257,
+          "basis": "gazetteer",
+          "place": "Teller",
+          "date": "1926-05-14",
+          "note": "Worsening weather forced a landing short of Nome.",
+          "ref": "Article, Polar expedition, 14 May",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    }
+  ]
+}

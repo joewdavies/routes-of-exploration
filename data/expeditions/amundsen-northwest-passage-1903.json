@@ -1,0 +1,465 @@
+{
+  "id": "amundsen-northwest-passage-1903",
+  "name": "Amundsen’s voyage through the Northwest Passage",
+  "leader": "Roald Amundsen",
+  "people": [
+    {
+      "name": "Atikleura",
+      "role": "Netsilik man who befriended Amundsen and gave him Netsilik clothing"
+    },
+    {
+      "name": "Nalungia",
+      "role": "Netsilik woman, Atikleura’s wife, who helped the visitors"
+    },
+    {
+      "name": "Poieta",
+      "role": "Netsilik guide, Atikleura’s brother, who led a sledge party through the sea ice"
+    },
+    {
+      "name": "Teraiu",
+      "role": "Netsilik man who guided and worked with the expedition"
+    },
+    {
+      "name": "Talurnakto",
+      "role": "Netsilik man employed by the expedition"
+    },
+    {
+      "name": "Godfred Hansen",
+      "role": "second in command"
+    },
+    {
+      "name": "Gustav Juel Wiik",
+      "role": "engineer and magnetic observer, died at Gjøa Haven in 1906"
+    }
+  ],
+  "ships": [
+    "Gjøa"
+  ],
+  "startYear": 1903,
+  "endYear": 1906,
+  "regions": [
+    "arctic",
+    "north-america"
+  ],
+  "summary": "Amundsen took the small sloop Gjøa and six companions to study the north magnetic pole and sail the Northwest Passage. They spent two winters at Gjøa Haven on King William Island, where the Netsilik Inuit, who lived there, traded, hunted and travelled with them and showed them how to dress and live in the cold. Gjøa then became the first ship to get through the passage, wintering once more in the Yukon before reaching Nome.",
+  "outcome": "Gjøa reached Nome in August 1906, completing the first voyage by one ship through the Northwest Passage, and ended in San Francisco.",
+  "sources": [
+    {
+      "id": "book1",
+      "title": "The North West Passage, volume I",
+      "url": "https://archive.org/details/northwestpassage01amunuoft",
+      "licence": "Public domain",
+      "author": "Roald Amundsen",
+      "year": 1908
+    },
+    {
+      "id": "book2",
+      "title": "The North West Passage, volume II",
+      "url": "https://archive.org/details/northwestpassage02amun",
+      "licence": "Public domain",
+      "author": "Roald Amundsen",
+      "year": 1908
+    },
+    {
+      "id": "wpg",
+      "title": "Wikipedia: Gjøa (facts only, no text copied)",
+      "url": "https://en.wikipedia.org/wiki/Gj%C3%B8a",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "wikidata",
+      "title": "Wikidata, coordinate locations (P625)",
+      "url": "https://www.wikidata.org/",
+      "licence": "CC0 1.0"
+    }
+  ],
+  "legs": [
+    {
+      "id": "out",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "book1",
+      "waypoints": [
+        {
+          "lon": 10.739,
+          "lat": 59.913,
+          "basis": "gazetteer",
+          "place": "Christiania (Oslo)",
+          "date": "1903-06-16",
+          "note": "Seven men left at night in a small fishing sloop.",
+          "ref": "Vol. I, departure, 16 June 1903",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 10.125,
+          "lat": 58.625,
+          "basis": "shaping"
+        },
+        {
+          "lon": 6.375,
+          "lat": 57.625,
+          "basis": "shaping"
+        },
+        {
+          "lon": -45.125,
+          "lat": 59.625,
+          "basis": "shaping"
+        },
+        {
+          "lon": -49.875,
+          "lat": 61.625,
+          "basis": "shaping"
+        },
+        {
+          "lon": -54.125,
+          "lat": 66.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": -53.533,
+          "lat": 69.247,
+          "basis": "gazetteer",
+          "place": "Godhavn, Disko",
+          "note": "They took on dogs and stores in Greenland.",
+          "ref": "Vol. I, call at Godhavn",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -91.875,
+          "lat": 74.625,
+          "basis": "shaping"
+        },
+        {
+          "lon": -91.85,
+          "lat": 74.717,
+          "basis": "gazetteer",
+          "place": "Beechey Island",
+          "date": "1903-08-22",
+          "note": "They anchored where Franklin had spent his first winter.",
+          "ref": "Vol. I, 22 August 1903",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -96.125,
+          "lat": 73.875,
+          "basis": "shaping"
+        },
+        {
+          "lon": -96.833,
+          "lat": 73.05,
+          "basis": "gazetteer",
+          "place": "Prescott Island",
+          "ref": "Vol. I, ch. III",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -94.794,
+          "lat": 71.994,
+          "basis": "gazetteer",
+          "place": "Bellot Strait",
+          "ref": "Vol. I, ch. III",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -96.875,
+          "lat": 71.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": -96.375,
+          "lat": 69.625,
+          "basis": "shaping"
+        },
+        {
+          "lon": -95.867,
+          "lat": 68.633,
+          "basis": "gazetteer",
+          "place": "Gjøahavn (Gjoa Haven)",
+          "date": "1903-09-12",
+          "note": "Here they stayed two winters among the Netsilik.",
+          "ref": "Vol. I, 12 September 1903",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "through",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "book2",
+      "waypoints": [
+        {
+          "lon": -95.867,
+          "lat": 68.633,
+          "basis": "gazetteer",
+          "place": "Gjøahavn",
+          "date": "1905-08-13",
+          "ref": "Vol. II, 13 August 1905",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -97.5,
+          "lat": 68.533,
+          "basis": "gazetteer",
+          "place": "Simpson Strait",
+          "ref": "Vol. II, ch. X",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -99,
+          "lat": 68.6,
+          "basis": "shaping"
+        },
+        {
+          "lon": -100.5,
+          "lat": 69.5,
+          "basis": "gazetteer",
+          "place": "Victoria Strait",
+          "ref": "Vol. II, ch. X",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -103.875,
+          "lat": 68.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": -105.241,
+          "lat": 68.965,
+          "basis": "gazetteer",
+          "place": "Cape Colborne",
+          "date": "1905-08-17",
+          "note": "They had passed the last unsailed stretch and reached charted water.",
+          "ref": "Vol. II, 17 August 1905",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -113.375,
+          "lat": 68.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": -115.375,
+          "lat": 69.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": -116,
+          "lat": 69.133,
+          "basis": "gazetteer",
+          "place": "Dolphin and Union Strait",
+          "date": "1905-08-20",
+          "ref": "Vol. II, 20 August 1905",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -122.767,
+          "lat": 71.067,
+          "basis": "gazetteer",
+          "place": "Nelson Head",
+          "date": "1905-08-26",
+          "ref": "Vol. II, 26 August 1905",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -128.167,
+          "lat": 70.583,
+          "basis": "gazetteer",
+          "place": "Bailey (Baillie) Island",
+          "date": "1905-08-30",
+          "ref": "Vol. II, 30 August 1905",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -134.3,
+          "lat": 70.3,
+          "basis": "shaping"
+        },
+        {
+          "lon": -137.2,
+          "lat": 69.6,
+          "basis": "shaping"
+        },
+        {
+          "lon": -137.973,
+          "lat": 69.101,
+          "basis": "gazetteer",
+          "place": "King Point, Yukon",
+          "date": "1905-09",
+          "note": "Ice stopped the ship, forcing a third winter.",
+          "ref": "Vol. II, September 1905",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "mail-out",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "book2",
+      "waypoints": [
+        {
+          "lon": -137.973,
+          "lat": 69.101,
+          "basis": "gazetteer",
+          "place": "King Point",
+          "ref": "Vol. II, ch. XI",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -139.099,
+          "lat": 69.59,
+          "basis": "gazetteer",
+          "place": "Herschel Island",
+          "date": "1905-10-21",
+          "ref": "Vol. II, 21 October 1905",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -145.258,
+          "lat": 66.564,
+          "basis": "gazetteer",
+          "place": "Fort Yukon",
+          "date": "1905-11-20",
+          "ref": "Vol. II, 20 November 1905",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -144.061,
+          "lat": 65.826,
+          "basis": "gazetteer",
+          "place": "Circle City",
+          "date": "1905-11-26",
+          "ref": "Vol. II, 26 November 1905",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -141.201,
+          "lat": 64.787,
+          "basis": "gazetteer",
+          "place": "Eagle City",
+          "note": "Amundsen sledged here to telegraph news of their passage.",
+          "ref": "Vol. II, ch. XII",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "mail-back",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "book2",
+      "waypoints": [
+        {
+          "lon": -141.201,
+          "lat": 64.787,
+          "basis": "gazetteer",
+          "place": "Eagle City",
+          "date": "1906-02-03",
+          "ref": "Vol. II, 3 February 1906",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -145.258,
+          "lat": 66.564,
+          "basis": "gazetteer",
+          "place": "Fort Yukon",
+          "ref": "Vol. II, ch. XII",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -137.973,
+          "lat": 69.101,
+          "basis": "gazetteer",
+          "place": "King Point",
+          "date": "1906-03-12",
+          "ref": "Vol. II, 12 March 1906",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "book2",
+      "waypoints": [
+        {
+          "lon": -137.973,
+          "lat": 69.101,
+          "basis": "gazetteer",
+          "place": "King Point",
+          "ref": "Vol. II, ch. XIII, summer 1906",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -139.099,
+          "lat": 69.59,
+          "basis": "gazetteer",
+          "place": "Herschel Island",
+          "ref": "Vol. II, ch. XIII, July 1906",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -156.361,
+          "lat": 71.392,
+          "basis": "gazetteer",
+          "place": "Point Barrow",
+          "ref": "Vol. II, ch. XIII",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -166.625,
+          "lat": 69.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": -168.125,
+          "lat": 65.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": -165.4,
+          "lat": 64.5,
+          "basis": "gazetteer",
+          "place": "Nome",
+          "date": "1906-08-31",
+          "note": "The town gave the crew a noisy welcome.",
+          "ref": "31 August 1906",
+          "source": "wpg",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -166.125,
+          "lat": 60.875,
+          "basis": "shaping"
+        },
+        {
+          "lon": -160.125,
+          "lat": 55.625,
+          "basis": "shaping"
+        },
+        {
+          "lon": -122.419,
+          "lat": 37.775,
+          "basis": "gazetteer",
+          "place": "San Francisco",
+          "date": "1906-10-19",
+          "note": "The voyage ended here and Gjøa was left behind.",
+          "ref": "Arrival, 19 October 1906",
+          "source": "wpg",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    }
+  ]
+}

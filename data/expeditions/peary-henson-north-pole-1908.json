@@ -1,0 +1,368 @@
+{
+  "id": "peary-henson-north-pole-1908",
+  "name": "Peary and Henson’s North Pole expedition",
+  "leader": "Robert Peary",
+  "people": [
+    {
+      "name": "Matthew Henson",
+      "role": "African American explorer, Peary’s long-standing assistant and dog driver"
+    },
+    {
+      "name": "Ootah",
+      "role": "Inughuit hunter in the final party"
+    },
+    {
+      "name": "Egingwah",
+      "role": "Inughuit hunter in the final party"
+    },
+    {
+      "name": "Seegloo",
+      "role": "Inughuit hunter in the final party"
+    },
+    {
+      "name": "Ooqueah",
+      "role": "Inughuit hunter in the final party"
+    },
+    {
+      "name": "Robert Bartlett",
+      "role": "captain of Roosevelt, led the last support party"
+    },
+    {
+      "name": "Ross Marvin",
+      "role": "scientist, led a support party and died returning"
+    }
+  ],
+  "ships": [
+    "Roosevelt"
+  ],
+  "startYear": 1908,
+  "endYear": 1909,
+  "regions": [
+    "arctic",
+    "north-america"
+  ],
+  "summary": "Peary, Matthew Henson and a party helped throughout by Inughuit men and women of north-west Greenland tried to reach the North Pole by dog sledge from Ellesmere Island. Support parties turned back in stages, the last under Bob Bartlett. Peary then went on with Henson, Ootah, Egingwah, Seegloo and Ooqueah and said they reached the pole on 6 April 1909. That claim is widely doubted: no one else in the party could check his position.",
+  "outcome": "All but Ross Marvin came home; Marvin died on the return from a support journey. Whether the party reached the pole remains disputed.",
+  "sources": [
+    {
+      "id": "peary",
+      "title": "The North Pole",
+      "url": "https://www.gutenberg.org/ebooks/18975",
+      "licence": "Public domain",
+      "author": "Robert E. Peary",
+      "year": 1910
+    },
+    {
+      "id": "henson",
+      "title": "A Negro Explorer at the North Pole",
+      "url": "https://www.gutenberg.org/ebooks/20923",
+      "licence": "Public domain",
+      "author": "Matthew A. Henson",
+      "year": 1912
+    },
+    {
+      "id": "wikidata",
+      "title": "Wikidata, coordinate locations (P625)",
+      "url": "https://www.wikidata.org/",
+      "licence": "CC0 1.0"
+    }
+  ],
+  "legs": [
+    {
+      "id": "out",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "peary",
+      "waypoints": [
+        {
+          "lon": -74.006,
+          "lat": 40.713,
+          "basis": "gazetteer",
+          "place": "New York",
+          "date": "1908-07-06",
+          "note": "Roosevelt left for the Arctic.",
+          "ref": "The North Pole, sailing, 6 July 1908",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -72.125,
+          "lat": 40.625,
+          "basis": "shaping"
+        },
+        {
+          "lon": -59.625,
+          "lat": 45.625,
+          "basis": "shaping"
+        },
+        {
+          "lon": -60.183,
+          "lat": 46.138,
+          "basis": "gazetteer",
+          "place": "Sydney, Cape Breton",
+          "date": "1908-07-17",
+          "ref": "The North Pole, 17 July",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -57.625,
+          "lat": 50.875,
+          "basis": "shaping"
+        },
+        {
+          "lon": -55.375,
+          "lat": 52.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": -66.45,
+          "lat": 75.92,
+          "basis": "gazetteer",
+          "place": "Cape York",
+          "date": "1908-08-01",
+          "note": "Inughuit families joined the ship here and nearby.",
+          "ref": "The North Pole, ch. VIII, 1 August",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -70.875,
+          "lat": 76.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": -72.61,
+          "lat": 78.314,
+          "basis": "gazetteer",
+          "place": "Etah",
+          "date": "1908-08-18",
+          "ref": "The North Pole, 18 August",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -61.625,
+          "lat": 82.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": -61.513,
+          "lat": 82.472,
+          "basis": "gazetteer",
+          "place": "Cape Sheridan",
+          "date": "1908-09-05",
+          "note": "The ship wintered on the coast of Ellesmere Island.",
+          "ref": "The North Pole, 5 September",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "to-columbia",
+      "mode": "ice",
+      "certainty": "approximate",
+      "source": "peary",
+      "waypoints": [
+        {
+          "lon": -61.513,
+          "lat": 82.472,
+          "basis": "gazetteer",
+          "place": "Cape Sheridan",
+          "ref": "The North Pole, 15 to 22 February 1909",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -69.958,
+          "lat": 83.111,
+          "basis": "gazetteer",
+          "place": "Cape Columbia",
+          "date": "1909-03-01",
+          "note": "Sledge parties set out over the sea ice.",
+          "ref": "The North Pole, 1 March 1909",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -69.958,
+          "lat": 85.8,
+          "basis": "derived",
+          "place": "Camp at 85° 48′ N",
+          "date": "1909-03-22",
+          "note": "Latitude as Peary printed it; longitude taken as the meridian of Cape Columbia, which Peary says they marched by. ",
+          "ref": "The North Pole, observation of 22 March"
+        },
+        {
+          "lon": -69.958,
+          "lat": 86.633,
+          "basis": "derived",
+          "place": "Camp Abruzzi",
+          "date": "1909-03-25",
+          "note": "Latitude as Peary printed it; longitude taken as the meridian of Cape Columbia, which Peary says they marched by. ",
+          "ref": "The North Pole, observation of 25 March"
+        },
+        {
+          "lon": -69.958,
+          "lat": 87.783,
+          "basis": "derived",
+          "place": "Bartlett’s last camp",
+          "date": "1909-04-01",
+          "note": "Bartlett turned back here; the longitude assumes Peary’s line of march up the Cape Columbia meridian.",
+          "ref": "The North Pole, ch. XXIX, Bartlett’s observation of 87° 46′ 49″",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "pole",
+      "mode": "ice",
+      "certainty": "conjectural",
+      "source": "peary",
+      "waypoints": [
+        {
+          "lon": -69.958,
+          "lat": 87.783,
+          "basis": "derived",
+          "place": "Bartlett’s last camp",
+          "date": "1909-04-01",
+          "note": "Latitude as Peary printed it; longitude taken as the meridian of Cape Columbia, which Peary says they marched by. ",
+          "ref": "The North Pole, ch. XXIX"
+        },
+        {
+          "lon": -69.958,
+          "lat": 89.95,
+          "basis": "derived",
+          "place": "Camp Jesup, claimed pole",
+          "date": "1909-04-06",
+          "note": "Peary’s own reading of 89° 57′, which is disputed.",
+          "ref": "The North Pole, observation at Camp Jesup",
+          "stop": true
+        },
+        {
+          "lon": -69.958,
+          "lat": 87.783,
+          "basis": "derived",
+          "place": "Bartlett’s last camp",
+          "note": "Latitude as Peary printed it; longitude taken as the meridian of Cape Columbia, which Peary says they marched by. ",
+          "ref": "The North Pole, return march"
+        }
+      ]
+    },
+    {
+      "id": "back",
+      "mode": "ice",
+      "certainty": "approximate",
+      "source": "peary",
+      "waypoints": [
+        {
+          "lon": -69.958,
+          "lat": 87.783,
+          "basis": "derived",
+          "place": "Bartlett’s last camp",
+          "note": "Latitude as Peary printed it; longitude taken as the meridian of Cape Columbia, which Peary says they marched by. ",
+          "ref": "The North Pole, return march"
+        },
+        {
+          "lon": -69.958,
+          "lat": 83.111,
+          "basis": "gazetteer",
+          "place": "Cape Columbia",
+          "date": "1909-04-23",
+          "note": "The party reached land again.",
+          "ref": "The North Pole, 23 April 1909",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -61.513,
+          "lat": 82.472,
+          "basis": "gazetteer",
+          "place": "Cape Sheridan",
+          "ref": "The North Pole, April 1909",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "peary",
+      "waypoints": [
+        {
+          "lon": -61.513,
+          "lat": 82.472,
+          "basis": "gazetteer",
+          "place": "Cape Sheridan",
+          "date": "1909-07-18",
+          "ref": "The North Pole, 18 July 1909",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -67.625,
+          "lat": 80.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": -73.125,
+          "lat": 78.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": -68.625,
+          "lat": 75.625,
+          "basis": "shaping"
+        },
+        {
+          "lon": -66.45,
+          "lat": 75.92,
+          "basis": "gazetteer",
+          "place": "Cape York",
+          "date": "1909-08-26",
+          "note": "The Inughuit who had sailed north were left at home.",
+          "ref": "The North Pole, 26 August",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -57.204,
+          "lat": 54.442,
+          "basis": "gazetteer",
+          "place": "Indian Harbour, Labrador",
+          "date": "1909-09-05",
+          "note": "Peary telegraphed that he had reached the pole.",
+          "ref": "The North Pole, 5 September",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -55.375,
+          "lat": 53.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": -55.586,
+          "lat": 52.274,
+          "basis": "gazetteer",
+          "place": "Battle Harbour",
+          "ref": "The North Pole, three days later",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -59.625,
+          "lat": 48.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": -60.183,
+          "lat": 46.138,
+          "basis": "gazetteer",
+          "place": "Sydney",
+          "date": "1909-09-21",
+          "note": "The town welcomed the ship back.",
+          "ref": "The North Pole, 21 September",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    }
+  ]
+}

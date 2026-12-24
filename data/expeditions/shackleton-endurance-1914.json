@@ -1,0 +1,524 @@
+{
+  "id": "shackleton-endurance-1914",
+  "name": "Shackleton’s Endurance expedition",
+  "leader": "Ernest Shackleton",
+  "people": [
+    {
+      "name": "Frank Wild",
+      "role": "second in command, led the men left on Elephant Island"
+    },
+    {
+      "name": "Frank Worsley",
+      "role": "captain of Endurance and navigator"
+    },
+    {
+      "name": "Tom Crean",
+      "role": "second officer, crossed South Georgia"
+    },
+    {
+      "name": "Harry McNish",
+      "role": "carpenter, sailed in the James Caird"
+    },
+    {
+      "name": "Æneas Mackintosh",
+      "role": "leader of the Ross Sea party, died on the sea ice"
+    }
+  ],
+  "ships": [
+    "Endurance",
+    "James Caird",
+    "Aurora",
+    "Yelcho"
+  ],
+  "startYear": 1914,
+  "endYear": 1917,
+  "regions": [
+    "antarctic",
+    "atlantic",
+    "south-america",
+    "oceania"
+  ],
+  "summary": "Shackleton meant to cross Antarctica from the Weddell Sea to the Ross Sea. Endurance was caught in the pack ice, crushed and lost, leaving her men to drift on floes, take to the boats and reach Elephant Island. Shackleton and five others then sailed to South Georgia and crossed its mountains for help. On the far side of the continent the Ross Sea party laid supply depots, marooned after their ship Aurora was blown away.",
+  "outcome": "All the Weddell Sea party were rescued in August 1916. Three men of the Ross Sea party died.",
+  "sources": [
+    {
+      "id": "south",
+      "title": "South: The Story of Shackleton’s Last Expedition 1914–1917",
+      "url": "https://www.gutenberg.org/ebooks/5199",
+      "licence": "Public domain",
+      "author": "Ernest Shackleton",
+      "year": 1919
+    },
+    {
+      "id": "wikidata",
+      "title": "Wikidata, coordinate locations (P625)",
+      "url": "https://www.wikidata.org/",
+      "licence": "CC0 1.0"
+    }
+  ],
+  "legs": [
+    {
+      "id": "out",
+      "mode": "sea",
+      "certainty": "conjectural",
+      "source": "south",
+      "waypoints": [
+        {
+          "lon": -4.142,
+          "lat": 50.371,
+          "basis": "gazetteer",
+          "place": "Plymouth",
+          "date": "1914-08-08",
+          "note": "Endurance sailed as war broke out.",
+          "ref": "South, ch. I, 8 August 1914",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -40.625,
+          "lat": -22.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": -54.875,
+          "lat": -35.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": -58.382,
+          "lat": -34.6,
+          "basis": "gazetteer",
+          "place": "Buenos Aires",
+          "ref": "South, ch. I",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -57.625,
+          "lat": -34.875,
+          "basis": "shaping"
+        },
+        {
+          "lon": -54.875,
+          "lat": -37.625,
+          "basis": "shaping"
+        },
+        {
+          "lon": -36.508,
+          "lat": -54.281,
+          "basis": "gazetteer",
+          "place": "Grytviken, South Georgia",
+          "date": "1914-11-05",
+          "note": "They stayed a month at the whaling station.",
+          "ref": "South, 5 November 1914",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "weddell",
+      "mode": "sea",
+      "certainty": "documented",
+      "source": "south",
+      "waypoints": [
+        {
+          "lon": -36.508,
+          "lat": -54.281,
+          "basis": "gazetteer",
+          "place": "Grytviken",
+          "date": "1914-12-05",
+          "ref": "South, 5 December 1914",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -22.133,
+          "lat": -58.45,
+          "basis": "logged",
+          "date": "1914-12-09",
+          "ref": "South, 9 December"
+        },
+        {
+          "lon": -18.367,
+          "lat": -59.767,
+          "basis": "logged",
+          "ref": "South, December 1914"
+        },
+        {
+          "lon": -19.15,
+          "lat": -70,
+          "basis": "logged",
+          "date": "1915-01-08",
+          "ref": "South, 8 January 1915"
+        },
+        {
+          "lon": -27.267,
+          "lat": -74.15,
+          "basis": "logged",
+          "ref": "South, January 1915"
+        },
+        {
+          "lon": -31.5,
+          "lat": -76.567,
+          "basis": "logged",
+          "date": "1915-01-19",
+          "note": "The pack ice closed and held the ship fast.",
+          "ref": "South, 19 January 1915",
+          "stop": true
+        },
+        {
+          "lon": -35.117,
+          "lat": -76.95,
+          "basis": "logged",
+          "date": "1915-02-07",
+          "ref": "South, 7 February 1915"
+        },
+        {
+          "lon": -42.233,
+          "lat": -75.383,
+          "basis": "logged",
+          "date": "1915-05-02",
+          "ref": "South, 2 May"
+        },
+        {
+          "lon": -48.167,
+          "lat": -72.433,
+          "basis": "logged",
+          "date": "1915-08-01",
+          "ref": "South, 1 August"
+        },
+        {
+          "lon": -51.133,
+          "lat": -69.233,
+          "basis": "logged",
+          "date": "1915-10-03",
+          "ref": "South, 3 October"
+        },
+        {
+          "lon": -51.5,
+          "lat": -69.083,
+          "basis": "logged",
+          "date": "1915-10-27",
+          "note": "Crushed by the ice, the ship had to be abandoned.",
+          "ref": "South, 27 October",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "floes",
+      "mode": "ice",
+      "certainty": "approximate",
+      "source": "south",
+      "waypoints": [
+        {
+          "lon": -51.5,
+          "lat": -69.083,
+          "basis": "logged",
+          "date": "1915-10-27",
+          "ref": "South, 27 October"
+        },
+        {
+          "lon": -52.3,
+          "lat": -67.783,
+          "basis": "logged",
+          "place": "Ocean Camp",
+          "date": "1915-12-06",
+          "ref": "South, appendix, Ocean Camp, 6 December 1915"
+        }
+      ]
+    },
+    {
+      "id": "boats",
+      "mode": "sea",
+      "certainty": "conjectural",
+      "source": "south",
+      "waypoints": [
+        {
+          "lon": -52.3,
+          "lat": -67.783,
+          "basis": "logged",
+          "place": "Ocean Camp",
+          "ref": "South, appendix, Ocean Camp"
+        },
+        {
+          "lon": -55.12,
+          "lat": -61.14,
+          "basis": "gazetteer",
+          "place": "Elephant Island",
+          "date": "1916-04-15",
+          "note": "After months on the floes, three boats brought the party to land.",
+          "ref": "South, 15 April 1916",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "james-caird",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "south",
+      "waypoints": [
+        {
+          "lon": -55.12,
+          "lat": -61.14,
+          "basis": "gazetteer",
+          "place": "Elephant Island",
+          "date": "1916-04-24",
+          "note": "Six men set out in the James Caird for help.",
+          "ref": "South, 24 April 1916",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -37.317,
+          "lat": -54.15,
+          "basis": "gazetteer",
+          "place": "King Haakon Bay",
+          "date": "1916-05-10",
+          "note": "The small boat reached the wrong side of South Georgia.",
+          "ref": "South, 10 May",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "crossing",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "south",
+      "waypoints": [
+        {
+          "lon": -37.317,
+          "lat": -54.15,
+          "basis": "gazetteer",
+          "place": "King Haakon Bay",
+          "ref": "South, ch. X, May 1916",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -36.683,
+          "lat": -54.15,
+          "basis": "gazetteer",
+          "place": "Stromness whaling station",
+          "date": "1916-05-20",
+          "note": "Shackleton, Worsley and Crean walked in after crossing the island.",
+          "ref": "South, 20 May",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "unrecorded-rescue",
+      "mode": "sea",
+      "certainty": "conjectural",
+      "source": "south",
+      "waypoints": [
+        {
+          "lon": -36.683,
+          "lat": -54.15,
+          "basis": "gazetteer",
+          "place": "Stromness whaling station",
+          "date": "1916-05-20",
+          "ref": "South, 20 May",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -36.2,
+          "lat": -53.9,
+          "basis": "shaping"
+        },
+        {
+          "lon": -38.5,
+          "lat": -53.8,
+          "basis": "shaping"
+        },
+        {
+          "lon": -68.2,
+          "lat": -52.45,
+          "basis": "shaping"
+        },
+        {
+          "lon": -69.6,
+          "lat": -52.4,
+          "basis": "shaping"
+        },
+        {
+          "lon": -70.4,
+          "lat": -52.8,
+          "basis": "shaping"
+        },
+        {
+          "lon": -70.908,
+          "lat": -53.163,
+          "basis": "gazetteer",
+          "place": "Punta Arenas",
+          "date": "1916-08-25",
+          "ref": "South, 25 August 1916",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "rescue",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "south",
+      "waypoints": [
+        {
+          "lon": -70.908,
+          "lat": -53.163,
+          "basis": "gazetteer",
+          "place": "Punta Arenas",
+          "date": "1916-08-25",
+          "ref": "South, 25 August 1916",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -71.875,
+          "lat": -55.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": -55.12,
+          "lat": -61.14,
+          "basis": "gazetteer",
+          "place": "Elephant Island",
+          "date": "1916-08-30",
+          "note": "The Chilean tug Yelcho took off all the men.",
+          "ref": "South, 30 August",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -71.875,
+          "lat": -54.625,
+          "basis": "shaping"
+        },
+        {
+          "lon": -70.875,
+          "lat": -53.625,
+          "basis": "shaping"
+        },
+        {
+          "lon": -70.908,
+          "lat": -53.163,
+          "basis": "gazetteer",
+          "place": "Punta Arenas",
+          "date": "1916-09-03",
+          "note": "The rescued men arrived to a welcome.",
+          "ref": "South, 3 September",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "ross-sea",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "south",
+      "waypoints": [
+        {
+          "lon": 147.317,
+          "lat": -42.883,
+          "basis": "gazetteer",
+          "place": "Hobart",
+          "date": "1914-12-24",
+          "note": "Aurora left to lay depots from the other side.",
+          "ref": "Ross Sea party, sailing, 24 December 1914",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 169.967,
+          "lat": -62.733,
+          "basis": "logged",
+          "ref": "Ross Sea party, first iceberg"
+        },
+        {
+          "lon": 175,
+          "lat": -73,
+          "basis": "shaping"
+        },
+        {
+          "lon": 168,
+          "lat": -76.8,
+          "basis": "shaping"
+        },
+        {
+          "lon": 166,
+          "lat": -77.3,
+          "basis": "shaping"
+        },
+        {
+          "lon": 166.4,
+          "lat": -77.633,
+          "basis": "gazetteer",
+          "place": "Cape Evans",
+          "date": "1915-05-06",
+          "note": "Aurora broke adrift, stranding ten men ashore.",
+          "ref": "Ross Sea party, January 1915 to 6 May 1915",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 166,
+          "lat": -77.3,
+          "basis": "shaping"
+        },
+        {
+          "lon": 168,
+          "lat": -76.8,
+          "basis": "shaping"
+        },
+        {
+          "lon": 175,
+          "lat": -73,
+          "basis": "shaping"
+        },
+        {
+          "lon": 171.21,
+          "lat": -70.667,
+          "basis": "derived",
+          "date": "1915-08-10",
+          "note": "Latitude as printed; longitude from the stated bearing, 40 miles north 29° east of Cape Adare.",
+          "ref": "Ross Sea party, 10 August 1915"
+        },
+        {
+          "lon": 165,
+          "lat": -69.2,
+          "basis": "logged",
+          "date": "1915-09-22",
+          "ref": "Ross Sea party, 22 September 1915"
+        },
+        {
+          "lon": 155.296,
+          "lat": -66.817,
+          "basis": "logged",
+          "date": "1915-11-12",
+          "ref": "Ross Sea party, 12 November 1915"
+        },
+        {
+          "lon": 157.533,
+          "lat": -62.458,
+          "basis": "logged",
+          "date": "1916-03-14",
+          "ref": "Ross Sea party, 14 March 1916"
+        },
+        {
+          "lon": 170.619,
+          "lat": -45.818,
+          "basis": "gazetteer",
+          "place": "Port Chalmers",
+          "date": "1916-04-03",
+          "note": "The damaged ship was towed into port.",
+          "ref": "Ross Sea party, 3 April 1916",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    }
+  ]
+}

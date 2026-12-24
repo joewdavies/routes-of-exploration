@@ -1,0 +1,130 @@
+{
+  "id": "kon-tiki-1947",
+  "name": "Heyerdahl’s Kon-Tiki raft voyage",
+  "leader": "Thor Heyerdahl",
+  "people": [
+    {
+      "name": "Erik Hesselberg",
+      "role": "navigator and artist"
+    },
+    {
+      "name": "Bengt Danielsson",
+      "role": "steward and interpreter"
+    },
+    {
+      "name": "Knut Haugland",
+      "role": "radio operator"
+    },
+    {
+      "name": "Torstein Raaby",
+      "role": "radio operator"
+    },
+    {
+      "name": "Herman Watzinger",
+      "role": "engineer"
+    }
+  ],
+  "ships": [
+    "Kon-Tiki"
+  ],
+  "startYear": 1947,
+  "endYear": 1947,
+  "regions": [
+    "pacific",
+    "south-america",
+    "oceania"
+  ],
+  "summary": "Heyerdahl and five companions sailed a balsa-wood raft from Peru to the Tuamotu islands to show that people from South America could have drifted to Polynesia. The voyage showed that a raft could make the crossing, not that anyone did so to settle there. His theory is not accepted: evidence from archaeology, language and genetics shows that Polynesians settled their islands from the west.",
+  "outcome": "The raft was wrecked on a reef at Raroia after 101 days and all six came ashore safely. Kon-Tiki is now in a museum in Oslo.",
+  "sources": [
+    {
+      "id": "wpk",
+      "title": "Wikipedia: Kon-Tiki expedition (facts only, no text copied)",
+      "url": "https://en.wikipedia.org/wiki/Kon-Tiki_expedition",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "wpde",
+      "title": "German Wikipedia: Fangatau (facts only)",
+      "url": "https://de.wikipedia.org/wiki/Fangatau",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "wikidata",
+      "title": "Wikidata, coordinate locations (P625)",
+      "url": "https://www.wikidata.org/",
+      "licence": "CC0 1.0"
+    }
+  ],
+  "legs": [
+    {
+      "id": "crossing",
+      "mode": "sea",
+      "certainty": "conjectural",
+      "source": "wpk",
+      "waypoints": [
+        {
+          "lon": -77.139,
+          "lat": -12.052,
+          "basis": "gazetteer",
+          "place": "Callao",
+          "date": "1947-04-28",
+          "note": "The raft was towed out from Peru and set adrift westwards.",
+          "ref": "Article, The voyage, 28 April 1947",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -138.82,
+          "lat": -14.82,
+          "basis": "gazetteer",
+          "place": "Puka-Puka",
+          "date": "1947-07-30",
+          "note": "The crew sighted their first land.",
+          "ref": "Article, The voyage, 30 July",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "islands",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "wpk",
+      "waypoints": [
+        {
+          "lon": -138.82,
+          "lat": -14.82,
+          "basis": "gazetteer",
+          "place": "Puka-Puka",
+          "date": "1947-07-30",
+          "ref": "Article, The voyage, 30 July",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -140.867,
+          "lat": -15.817,
+          "basis": "gazetteer",
+          "place": "Angatau (Fangatau)",
+          "date": "1947-08-04",
+          "note": "They met islanders but could not get ashore.",
+          "ref": "Article, The voyage, 4 August; the German article names the atoll Fangatau",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -142.433,
+          "lat": -16.017,
+          "basis": "gazetteer",
+          "place": "Raroia",
+          "date": "1947-08-07",
+          "note": "The raft struck a reef and the voyage ended.",
+          "ref": "Article, The voyage, 7 August",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    }
+  ]
+}

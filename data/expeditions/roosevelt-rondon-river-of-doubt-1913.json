@@ -1,0 +1,226 @@
+{
+  "id": "roosevelt-rondon-river-of-doubt-1913",
+  "name": "Roosevelt and Rondon on the River of Doubt",
+  "leader": "Theodore Roosevelt and Cândido Rondon",
+  "people": [
+    {
+      "name": "Cândido Rondon",
+      "role": "Brazilian army colonel and joint leader, builder of the telegraph line"
+    },
+    {
+      "name": "Kermit Roosevelt",
+      "role": "Theodore Roosevelt’s son"
+    },
+    {
+      "name": "George Cherrie",
+      "role": "naturalist"
+    },
+    {
+      "name": "João Lyra",
+      "role": "lieutenant who took the positions"
+    },
+    {
+      "name": "José Cajazeira",
+      "role": "Brazilian doctor"
+    },
+    {
+      "name": "Antonio Parecis",
+      "role": "Parecis member of the canoe party"
+    },
+    {
+      "name": "Simplício",
+      "role": "Black Brazilian boatman who drowned in the rapids"
+    }
+  ],
+  "ships": [],
+  "startYear": 1913,
+  "endYear": 1914,
+  "regions": [
+    "south-america"
+  ],
+  "summary": "Theodore Roosevelt and Colonel Cândido Rondon, joint leaders, travelled up the Paraguay, crossed the highlands of western Brazil by mule and truck and then paddled down the River of Doubt, whose course mapmakers did not know. Rapids, fever, hunger and a killing in the party made the descent desperate. The river ran through Indigenous land, including that of the people now known as the Cinta Larga, who watched the party pass.",
+  "outcome": "The party reached the Madeira and Manaus in April 1914, having mapped the river, now called the Roosevelt. Three men of the party died.",
+  "sources": [
+    {
+      "id": "book",
+      "title": "Through the Brazilian Wilderness",
+      "url": "https://www.gutenberg.org/ebooks/11746",
+      "licence": "Public domain",
+      "author": "Theodore Roosevelt",
+      "year": 1914
+    },
+    {
+      "id": "wprr",
+      "title": "Wikipedia: Roosevelt–Rondon Scientific Expedition (facts only, no text copied)",
+      "url": "https://en.wikipedia.org/wiki/Roosevelt%E2%80%93Rondon_Scientific_Expedition",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "wikidata",
+      "title": "Wikidata, coordinate locations (P625)",
+      "url": "https://www.wikidata.org/",
+      "licence": "CC0 1.0"
+    }
+  ],
+  "legs": [
+    {
+      "id": "paraguay",
+      "mode": "river",
+      "certainty": "approximate",
+      "source": "book",
+      "waypoints": [
+        {
+          "lon": -57.634,
+          "lat": -25.28,
+          "basis": "gazetteer",
+          "place": "Asunción",
+          "date": "1913-12-09",
+          "note": "The party started up the Paraguay by gunboat.",
+          "ref": "Through the Brazilian Wilderness, ch. II, 9 December 1913",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -57.441,
+          "lat": -23.402,
+          "basis": "gazetteer",
+          "place": "Concepción",
+          "ref": "Through the Brazilian Wilderness, ch. II, second day",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -57.653,
+          "lat": -19.009,
+          "basis": "gazetteer",
+          "place": "Corumbá",
+          "date": "1913-12-15",
+          "ref": "Through the Brazilian Wilderness, 15 December",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -57.679,
+          "lat": -16.071,
+          "basis": "gazetteer",
+          "place": "São Luiz de Cáceres",
+          "date": "1914-01-05",
+          "ref": "Through the Brazilian Wilderness, 5 January 1914",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -57.683,
+          "lat": -15.1,
+          "basis": "gazetteer",
+          "place": "Tapirapoan",
+          "note": "Here they met the mules and oxen for the march.",
+          "ref": "Through the Brazilian Wilderness, ch. V",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "overland",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "book",
+      "waypoints": [
+        {
+          "lon": -57.683,
+          "lat": -15.1,
+          "basis": "gazetteer",
+          "place": "Tapirapoan",
+          "date": "1914-01-21",
+          "ref": "Through the Brazilian Wilderness, 21 January 1914",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -60.146,
+          "lat": -12.741,
+          "basis": "gazetteer",
+          "place": "Vilhena telegraph station",
+          "ref": "Through the Brazilian Wilderness, ch. VII, February 1914",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -60.25,
+          "lat": -12.017,
+          "basis": "logged",
+          "place": "River of Doubt bridge camp",
+          "date": "1914-02-27",
+          "note": "Seven canoes set off down the River of Doubt.",
+          "ref": "Through the Brazilian Wilderness, ch. VIII, camp at 12° 1′ S, 60° 15′ W",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "descent",
+      "mode": "river",
+      "certainty": "documented",
+      "source": "book",
+      "waypoints": [
+        {
+          "lon": -60.25,
+          "lat": -12.017,
+          "basis": "logged",
+          "date": "1914-02-27",
+          "ref": "Through the Brazilian Wilderness, ch. VIII, 27 February"
+        },
+        {
+          "lon": -60.3,
+          "lat": -11.733,
+          "basis": "logged",
+          "place": "Navaité rapids",
+          "date": "1914-03-03",
+          "ref": "Through the Brazilian Wilderness, ch. VIII, first rapids, 11° 44′ S"
+        },
+        {
+          "lon": -60.25,
+          "lat": -11.033,
+          "basis": "derived",
+          "place": "Canoe-building camp",
+          "note": "New canoes were built about here; longitude is that of the start, which they were due north of.",
+          "ref": "Through the Brazilian Wilderness, ch. IX, 11° 2′ S",
+          "stop": true
+        },
+        {
+          "lon": -60.25,
+          "lat": -10.967,
+          "basis": "derived",
+          "place": "Junction with the Cardozo",
+          "note": "Latitude 10° 58′ S as observed; longitude of the start, since the book says they were nearly north of it.",
+          "ref": "Through the Brazilian Wilderness, ch. IX"
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "mode": "river",
+      "certainty": "approximate",
+      "source": "book",
+      "waypoints": [
+        {
+          "lon": -60.382,
+          "lat": -5.119,
+          "basis": "gazetteer",
+          "place": "Aripuanã at the Madeira",
+          "note": "The river they had followed joins the Madeira here.",
+          "ref": "Through the Brazilian Wilderness, Appendix A",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -60.022,
+          "lat": -3.119,
+          "basis": "gazetteer",
+          "place": "Manaus",
+          "date": "1914-04-30",
+          "note": "The expedition reached the city, its work done.",
+          "ref": "Through the Brazilian Wilderness, 30 April 1914",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    }
+  ]
+}

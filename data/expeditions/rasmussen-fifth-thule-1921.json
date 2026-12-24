@@ -1,0 +1,373 @@
+{
+  "id": "rasmussen-fifth-thule-1921",
+  "name": "Rasmussen’s sledge journey across Arctic America",
+  "leader": "Knud Rasmussen",
+  "people": [
+    {
+      "name": "Arnarulunguaq",
+      "role": "Inughuit woman from Thule, who sledged, sewed and excavated across the whole route"
+    },
+    {
+      "name": "Miteq (Qaavigarsuaq)",
+      "role": "Inughuit hunter from Thule, her cousin"
+    },
+    {
+      "name": "Peter Freuchen",
+      "role": "member of the scientific party"
+    },
+    {
+      "name": "Kaj Birket-Smith",
+      "role": "ethnographer"
+    },
+    {
+      "name": "Therkel Mathiassen",
+      "role": "archaeologist"
+    }
+  ],
+  "ships": [
+    "Sea King"
+  ],
+  "startYear": 1921,
+  "endYear": 1924,
+  "regions": [
+    "arctic",
+    "north-america"
+  ],
+  "summary": "The Fifth Thule Expedition set out to study the history and ways of life of the Inuit, from a base on Danish Island in Arctic Canada. In March 1923 Rasmussen left by dog sled with Arnarulunguaq and Miteq, two Inughuit from Thule. They travelled westwards through Netsilik and other Inuit communities to Alaska, recording stories, songs and beliefs on the way.",
+  "outcome": "They reached Nome in August 1924 and sailed home by way of Seattle, having visited Inuit peoples across the Arctic. The expedition’s reports filled ten volumes.",
+  "sources": [
+    {
+      "id": "book",
+      "title": "Across Arctic America",
+      "url": "https://archive.org/details/acrossarcticamer006641mbp",
+      "licence": "Public domain in the United States (published 1927)",
+      "author": "Knud Rasmussen",
+      "year": 1927
+    },
+    {
+      "id": "wpr",
+      "title": "Wikipedia: Knud Rasmussen (facts only, no text copied)",
+      "url": "https://en.wikipedia.org/wiki/Knud_Rasmussen",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "wikidata",
+      "title": "Wikidata, coordinate locations (P625)",
+      "url": "https://www.wikidata.org/",
+      "licence": "CC0 1.0"
+    }
+  ],
+  "legs": [
+    {
+      "id": "voyage",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "book",
+      "waypoints": [
+        {
+          "lon": 12.569,
+          "lat": 55.676,
+          "basis": "gazetteer",
+          "place": "Copenhagen",
+          "date": "1921-06",
+          "note": "The expedition sailed for Greenland and Canada.",
+          "ref": "Across Arctic America, Introduction, June 1921",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 9.875,
+          "lat": 58.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": 5.875,
+          "lat": 57.875,
+          "basis": "shaping"
+        },
+        {
+          "lon": 4.375,
+          "lat": 60.875,
+          "basis": "shaping"
+        },
+        {
+          "lon": -21.125,
+          "lat": 83.875,
+          "basis": "shaping"
+        },
+        {
+          "lon": -66.125,
+          "lat": 81.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": -73.125,
+          "lat": 78.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": -69.125,
+          "lat": 77.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": -69.229,
+          "lat": 77.467,
+          "basis": "gazetteer",
+          "place": "Thule district",
+          "date": "1921-08-03",
+          "note": "Hunters and seamstresses from Thule joined the party.",
+          "ref": "Across Arctic America, Introduction, 3 August",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -81.875,
+          "lat": 74.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": -89.375,
+          "lat": 73.625,
+          "basis": "shaping"
+        },
+        {
+          "lon": -90.375,
+          "lat": 71.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": -87.875,
+          "lat": 69.875,
+          "basis": "shaping"
+        },
+        {
+          "lon": -82.625,
+          "lat": 69.875,
+          "basis": "shaping"
+        },
+        {
+          "lon": -80.875,
+          "lat": 68.625,
+          "basis": "shaping"
+        },
+        {
+          "lon": -81.375,
+          "lat": 66.625,
+          "basis": "shaping"
+        },
+        {
+          "lon": -85.833,
+          "lat": 65.9,
+          "basis": "logged",
+          "place": "Danish Island",
+          "date": "1921-09",
+          "note": "They built their winter base here.",
+          "ref": "Across Arctic America, ch. I, observed position of the winter house",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "barrens",
+      "mode": "ice",
+      "certainty": "approximate",
+      "source": "book",
+      "waypoints": [
+        {
+          "lon": -85.833,
+          "lat": 65.9,
+          "basis": "logged",
+          "place": "Danish Island",
+          "date": "1922",
+          "ref": "Across Arctic America, ch. IV, spring 1922"
+        },
+        {
+          "lon": -86.235,
+          "lat": 66.522,
+          "basis": "gazetteer",
+          "place": "Repulse Bay (Naujaat)",
+          "ref": "Across Arctic America, ch. IV",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -90.706,
+          "lat": 63.341,
+          "basis": "gazetteer",
+          "place": "Chesterfield Inlet",
+          "ref": "Across Arctic America, ch. IV",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -96.021,
+          "lat": 64.319,
+          "basis": "gazetteer",
+          "place": "Baker Lake",
+          "date": "1922-05-12",
+          "note": "Rasmussen came to study the inland Inuit of the Barren Grounds.",
+          "ref": "Across Arctic America, ch. IV, 12 May 1922",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "west",
+      "mode": "ice",
+      "certainty": "approximate",
+      "source": "book",
+      "waypoints": [
+        {
+          "lon": -85.833,
+          "lat": 65.9,
+          "basis": "logged",
+          "place": "Danish Island",
+          "date": "1923-03",
+          "note": "Three people and their dogs set out for the west.",
+          "ref": "Across Arctic America, ch. XII, about 10 March 1923",
+          "stop": true
+        },
+        {
+          "lon": -89.827,
+          "lat": 68.533,
+          "basis": "gazetteer",
+          "place": "Pelly Bay",
+          "ref": "Across Arctic America, ch. XII–XIII, spring 1923",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -97.3,
+          "lat": 68.567,
+          "basis": "gazetteer",
+          "place": "Malerualik",
+          "date": "1923-06-13",
+          "note": "They spent the summer among the Netsilik of King William Island.",
+          "ref": "Across Arctic America, ch. XV, 13 June 1923",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -110.133,
+          "lat": 68.017,
+          "basis": "gazetteer",
+          "place": "Cape Barrow",
+          "date": "1924-01-21",
+          "ref": "Across Arctic America, 21 January 1924",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -114.7,
+          "lat": 68.767,
+          "basis": "gazetteer",
+          "place": "Bernard Harbour",
+          "date": "1924-02-01",
+          "ref": "Across Arctic America, 1 February 1924",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -128.167,
+          "lat": 70.583,
+          "basis": "gazetteer",
+          "place": "Baillie Island",
+          "date": "1924-03-17",
+          "ref": "Across Arctic America, ch. XXII, 17 March 1924",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -139.099,
+          "lat": 69.59,
+          "basis": "gazetteer",
+          "place": "Herschel Island",
+          "ref": "Across Arctic America, ch. XXIII, spring 1924",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -141.293,
+          "lat": 69.689,
+          "basis": "gazetteer",
+          "place": "Demarcation Point",
+          "date": "1924-05-05",
+          "ref": "Across Arctic America, ch. XXIII, 5 May 1924",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -156.361,
+          "lat": 71.392,
+          "basis": "gazetteer",
+          "place": "Point Barrow",
+          "date": "1924-05-23",
+          "note": "They reached the first town since leaving Greenland.",
+          "ref": "Across Arctic America, 23 May 1924",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -161.874,
+          "lat": 70.33,
+          "basis": "gazetteer",
+          "place": "Icy Cape",
+          "date": "1924-06-08",
+          "ref": "Across Arctic America, 8 June 1924",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "coast",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "book",
+      "waypoints": [
+        {
+          "lon": -161.874,
+          "lat": 70.33,
+          "basis": "gazetteer",
+          "place": "Icy Cape",
+          "date": "1924-06-08",
+          "ref": "Across Arctic America, summer 1924",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -166.875,
+          "lat": 68.625,
+          "basis": "shaping"
+        },
+        {
+          "lon": -163.875,
+          "lat": 66.875,
+          "basis": "shaping"
+        },
+        {
+          "lon": -162.583,
+          "lat": 66.897,
+          "basis": "gazetteer",
+          "place": "Kotzebue",
+          "date": "1924-08-07",
+          "ref": "Across Arctic America, 7 August 1924",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -168.375,
+          "lat": 65.875,
+          "basis": "shaping"
+        },
+        {
+          "lon": -166.125,
+          "lat": 64.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": -165.4,
+          "lat": 64.5,
+          "basis": "gazetteer",
+          "place": "Nome",
+          "date": "1924-08-31",
+          "note": "The long journey from Canada ended here.",
+          "ref": "Across Arctic America, 31 August 1924",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    }
+  ]
+}

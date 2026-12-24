@@ -1,0 +1,323 @@
+{
+  "id": "shirase-antarctic-1910",
+  "name": "Shirase’s Japanese Antarctic expedition",
+  "leader": "Shirase Nobu",
+  "people": [
+    {
+      "name": "Yamabe Yasunosuke",
+      "role": "Sakhalin Ainu dog driver, also known as Yayomanekuh"
+    },
+    {
+      "name": "Hanamori Shinkichi",
+      "role": "Sakhalin Ainu dog driver"
+    },
+    {
+      "name": "Nomura Naokichi",
+      "role": "captain of Kainan Maru"
+    }
+  ],
+  "ships": [
+    "Kainan Maru"
+  ],
+  "startYear": 1910,
+  "endYear": 1912,
+  "regions": [
+    "antarctic",
+    "pacific",
+    "asia",
+    "oceania"
+  ],
+  "summary": "Shirase sailed from Japan in the small ship Kainan Maru to reach the South Pole. Arriving too late in the first season, he was stopped by ice and wintered in Sydney. On the second attempt he gave up the pole: a small party with two Ainu dog drivers sledged across the Ross Ice Shelf to 80° 5′ S while others landed on King Edward VII Land.",
+  "outcome": "Everyone came home safely, but most of the dogs died or were left behind in Antarctica, and Shirase was left with heavy debts.",
+  "sources": [
+    {
+      "id": "wpx",
+      "title": "Wikipedia: Japanese Antarctic Expedition (facts only, no text copied)",
+      "url": "https://en.wikipedia.org/wiki/Japanese_Antarctic_Expedition",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "jay",
+      "title": "Japanese Wikipedia: 山辺安之助 (facts only)",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E8%BE%BA%E5%AE%89%E4%B9%8B%E5%8A%A9",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "jah",
+      "title": "Japanese Wikipedia: 花守信吉 (facts only)",
+      "url": "https://ja.wikipedia.org/wiki/%E8%8A%B1%E5%AE%88%E4%BF%A1%E5%90%89",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "wikidata",
+      "title": "Wikidata, coordinate locations (P625)",
+      "url": "https://www.wikidata.org/",
+      "licence": "CC0 1.0"
+    }
+  ],
+  "legs": [
+    {
+      "id": "out",
+      "mode": "sea",
+      "certainty": "conjectural",
+      "source": "wpx",
+      "waypoints": [
+        {
+          "lon": 139.692,
+          "lat": 35.689,
+          "basis": "gazetteer",
+          "place": "Tokyo",
+          "date": "1910-11-29",
+          "note": "Kainan Maru left with hardly anyone to see her off.",
+          "ref": "Article, To New Zealand",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 139.87,
+          "lat": 34.997,
+          "basis": "gazetteer",
+          "place": "Tateyama",
+          "date": "1910-12-01",
+          "ref": "Article, To New Zealand, final departure 1 December",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 174.777,
+          "lat": -41.289,
+          "basis": "gazetteer",
+          "place": "Wellington",
+          "date": "1911-02-07",
+          "note": "Most of the sledge dogs had died on the way.",
+          "ref": "Article, To New Zealand",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "first-season",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "wpx",
+      "waypoints": [
+        {
+          "lon": 174.777,
+          "lat": -41.289,
+          "basis": "gazetteer",
+          "place": "Wellington",
+          "date": "1911-02-11",
+          "ref": "Article, First Antarctic season",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 170.375,
+          "lat": -72.875,
+          "basis": "shaping"
+        },
+        {
+          "lon": 169.75,
+          "lat": -73.483,
+          "basis": "gazetteer",
+          "place": "Coulman Island",
+          "date": "1911-03",
+          "ref": "Article, First Antarctic season",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 172.117,
+          "lat": -74.267,
+          "basis": "logged",
+          "date": "1911-03-12",
+          "note": "Ice forced them to turn back.",
+          "ref": "Article, position on 12 March 1911",
+          "stop": true
+        },
+        {
+          "lon": 170.125,
+          "lat": -70.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": 151.21,
+          "lat": -33.868,
+          "basis": "gazetteer",
+          "place": "Sydney",
+          "date": "1911-05-01",
+          "note": "They camped through the winter at Parsley Bay.",
+          "ref": "Article, First Antarctic season",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "second-season",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "wpx",
+      "waypoints": [
+        {
+          "lon": 151.21,
+          "lat": -33.868,
+          "basis": "gazetteer",
+          "place": "Sydney",
+          "date": "1911-11-19",
+          "ref": "Article, Winter in Sydney",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 171.125,
+          "lat": -71.875,
+          "basis": "shaping"
+        },
+        {
+          "lon": 169.75,
+          "lat": -73.483,
+          "basis": "gazetteer",
+          "place": "Coulman Island",
+          "date": "1912-01-04",
+          "ref": "Article, Second Antarctic season",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -161.833,
+          "lat": -78.283,
+          "basis": "logged",
+          "place": "Kainan Bay",
+          "date": "1912-01-16",
+          "ref": "Article, Second Antarctic season, 16 January"
+        },
+        {
+          "lon": -164.333,
+          "lat": -78.5,
+          "basis": "gazetteer",
+          "place": "Bay of Whales",
+          "date": "1912-01-19",
+          "note": "They met Amundsen’s ship Fram and landed a shore party.",
+          "ref": "Article, Dash patrol",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "dash",
+      "mode": "ice",
+      "certainty": "approximate",
+      "source": "wpx",
+      "waypoints": [
+        {
+          "lon": -164.333,
+          "lat": -78.5,
+          "basis": "gazetteer",
+          "place": "Bay of Whales",
+          "date": "1912-01-20",
+          "ref": "Article, Dash patrol",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -156.617,
+          "lat": -80.083,
+          "basis": "logged",
+          "place": "Yamato Yukihara",
+          "date": "1912-01-28",
+          "note": "The sledge party raised a flag and turned back.",
+          "ref": "Article, Dash patrol, 28 January",
+          "stop": true
+        },
+        {
+          "lon": -164.333,
+          "lat": -78.5,
+          "basis": "gazetteer",
+          "place": "Bay of Whales",
+          "date": "1912-01-31",
+          "ref": "Article, Dash patrol",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "king-edward",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "wpx",
+      "waypoints": [
+        {
+          "lon": -164.333,
+          "lat": -78.5,
+          "basis": "gazetteer",
+          "place": "Bay of Whales",
+          "date": "1912-01-19",
+          "ref": "Article, King Edward VII Land",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -155.917,
+          "lat": -76.933,
+          "basis": "logged",
+          "place": "Biscoe Bay",
+          "date": "1912-01-23",
+          "note": "A shore party landed on King Edward VII Land while the sledges went south.",
+          "ref": "Article, King Edward VII Land",
+          "stop": true
+        },
+        {
+          "lon": -164.333,
+          "lat": -78.5,
+          "basis": "gazetteer",
+          "place": "Bay of Whales",
+          "date": "1912-02-01",
+          "ref": "Article, King Edward VII Land",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "mode": "sea",
+      "certainty": "conjectural",
+      "source": "wpx",
+      "waypoints": [
+        {
+          "lon": -164.333,
+          "lat": -78.5,
+          "basis": "gazetteer",
+          "place": "Bay of Whales",
+          "date": "1912-02-04",
+          "ref": "Article, King Edward VII Land",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 174.777,
+          "lat": -41.289,
+          "basis": "gazetteer",
+          "place": "Wellington",
+          "date": "1912-03-23",
+          "ref": "Article, Return",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 139.634,
+          "lat": 35.45,
+          "basis": "gazetteer",
+          "place": "Yokohama",
+          "date": "1912-06-19",
+          "ref": "Article, Return",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 139.692,
+          "lat": 35.689,
+          "basis": "gazetteer",
+          "place": "Tokyo",
+          "date": "1912-06-20",
+          "note": "Crowds welcomed the ship home.",
+          "ref": "Article, Return",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    }
+  ]
+}
