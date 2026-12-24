@@ -21,6 +21,8 @@ Single tracker for the project. Keep under a page; update at each handover.
 
 ## Decisions
 
+- **Working name: Routes of Exploration** (Joe). The Benford site already shows "Atlas of Exploration" on its page.
+  The folder keeps its old name until the data agents finish; rename it before creating a remote.
 - **Who draws what.** Native layers draw solid routes to 85.05 degrees and everything on the flat map. On the globe
   `GlobeRoutes` (custom WebGL layer) draws the rest beyond 85.05 and *all* dashed and dotted legs. Native dashes are
   measured in Mercator units, so on the globe they shrink towards the poles (to a quarter at 78 degrees).
@@ -42,4 +44,3 @@ Single tracker for the project. Keep under a page; update at each handover.
   from Gough Island to 150 E is conjectural.
 - Ross and Amundsen were checked against OCR text, not page scans.
 - MapLibre zoom rises with latitude, so the same zoom shows a far bigger globe at the poles: fit views by size.
-- The Benford site shows "Atlas of Exploration" as its own on-page title. Joe to decide if we keep the name.
