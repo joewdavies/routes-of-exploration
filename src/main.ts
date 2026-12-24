@@ -176,7 +176,14 @@ async function start(): Promise<void> {
   map.onProjection = (projection) => {
     if (state.flat !== (projection === 'flat')) change({ flat: projection === 'flat' });
   };
-  map.onGrab = () => (roaming = true);
+  map.onGrab = () => {
+    roaming = true;
+    floating.close();
+  };
+  // A tap on the map itself is for onPick, which closes the choice without dropping the selection.
+  document.addEventListener('pointerdown', (e) => {
+    if (!(e.target as Element).closest('#map, #floating')) floating.close();
+  });
   map.onResize = () => panel.onResize();
   map.onHover = (expedition, x, y) => floating.name(expedition === undefined ? undefined : index[expedition], x, y);
   map.onPick = (hits, x, y) => {

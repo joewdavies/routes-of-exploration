@@ -85,6 +85,15 @@ test.describe('map', () => {
     await expect(page).toHaveURL(/expedition=ross/);
   });
 
+  test('a mouse shows the name of a route and takes it away again', async ({ page }) => {
+    await visit(page);
+    const { x, y } = await page.evaluate(() => window.atlas.map.project([1.4, 51.4]));
+    await page.mouse.move(x, y);
+    await expect(page.locator('.tip')).toBeVisible();
+    await page.getByRole('searchbox').hover();
+    await expect(page.locator('.tip')).toBeHidden();
+  });
+
   test('a journey plays, reports where it is and can be stopped', async ({ page }) => {
     await visit(page, '?expedition=amundsen-south-pole-1910');
     await page.getByRole('button', { name: 'Play journey' }).click();
@@ -213,5 +222,48 @@ test.describe('state', () => {
     release();
     await expect(page.getByRole('button', { name: 'Play journey' })).toBeEnabled();
     await expect(page.locator('.sources a').first()).toBeFocused();
+  });
+});
+
+test.describe('touch', () => {
+  // Without isMobile the browser also claims to support hover, as some phones do.
+  test.use({ viewport: PHONE, hasTouch: true });
+
+  const tapThames = async (page: Page) => {
+    const { x, y } = await page.evaluate(() => window.atlas.map.project([1.4, 51.4]));
+    await page.touchscreen.tap(x, y);
+  };
+  const choice = (page: Page) => page.getByRole('group', { name: 'Several routes pass here' });
+
+  test('nothing is left floating after a tap', async ({ page }) => {
+    await visit(page);
+    await tapThames(page);
+    await expect(choice(page)).toBeVisible();
+    await choice(page).getByRole('button', { name: /Ross/ }).tap();
+    await expect(page).toHaveURL(/expedition=ross/);
+    await expect(choice(page)).toHaveCount(0);
+    await expect(page.locator('.tip')).toBeHidden();
+  });
+
+  test('the choice of routes makes way for whatever is used next', async ({ page }) => {
+    await visit(page);
+    for (const next of [page.getByRole('searchbox'), page.getByRole('button', { name: 'Key' })]) {
+      await tapThames(page);
+      await expect(choice(page)).toBeVisible();
+      await next.tap();
+      await expect(choice(page)).toHaveCount(0);
+      await page.keyboard.press('Escape');
+    }
+  });
+
+  test('the choice of routes closes when the map is moved', async ({ page }) => {
+    await visit(page);
+    await tapThames(page);
+    await expect(choice(page)).toBeVisible();
+    await page.mouse.move(180, 150);
+    await page.mouse.down();
+    await page.mouse.move(120, 200, { steps: 4 });
+    await expect(choice(page)).toHaveCount(0);
+    await page.mouse.up();
   });
 });

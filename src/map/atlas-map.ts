@@ -96,14 +96,15 @@ export class AtlasMap {
     this.map.on('resize', () => this.onResize());
     this.map.on('click', (e) => this.onPick(this.pick(e.point.x, e.point.y), e.point.x, e.point.y));
     this.map.on('movestart', (e) => e.originalEvent && this.onGrab());
-    if (matchMedia('(hover: hover)').matches) {
-      this.map.on('mousemove', (e) => {
-        const [hit] = e.originalEvent.buttons === 0 ? this.pick(e.point.x, e.point.y, HOVER_RADIUS) : [];
-        this.map.getCanvas().style.cursor = hit === undefined ? '' : 'pointer';
-        this.onHover(hit, e.point.x, e.point.y);
-      });
-      this.map.on('mouseout', () => this.onHover(undefined, 0, 0));
-    }
+    // Not MapLibre's mousemove: a tap sends one too, and no finger ever leaves to clear the name again.
+    const canvas = this.map.getCanvas();
+    canvas.addEventListener('pointermove', (e) => {
+      if (e.pointerType !== 'mouse') return;
+      const [hit] = e.buttons === 0 ? this.pick(e.offsetX, e.offsetY, HOVER_RADIUS) : [];
+      canvas.style.cursor = hit === undefined ? '' : 'pointer';
+      this.onHover(hit, e.offsetX, e.offsetY);
+    });
+    canvas.addEventListener('pointerleave', () => this.onHover(undefined, 0, 0));
   }
 
   get projection(): Projection {
