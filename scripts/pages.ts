@@ -138,6 +138,7 @@ function aboutPage(all: Expedition[]): Page {
 <li>Land and ice shelves: <a href="https://www.naturalearthdata.com/">Natural Earth</a>, public domain</li>
 <li>Map drawing: <a href="https://maplibre.org/">MapLibre GL JS</a>, BSD 3-Clause licence</li>
 <li>Typeface: <a href="https://github.com/Familjen-Sthlm/Familjen-Grotesk">Familjen Grotesk</a>, SIL Open Font Licence 1.1</li>
+<li>Handwriting: <a href="https://github.com/googlefonts/caveat">Caveat</a>, SIL Open Font Licence 1.1</li>
 </ul>
 <h2>Reuse</h2>
 <p>You may reuse the expedition data and texts under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, and the code under the MIT licence, both from <a href="https://github.com/joewdavies/routes-of-exploration">GitHub</a>. Please credit Routes of Exploration with a link. Three positions, named in the data licence, are © OpenStreetMap contributors and stay under the <a href="https://www.openstreetmap.org/copyright">ODbL</a>.</p>

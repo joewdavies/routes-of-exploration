@@ -39,7 +39,8 @@ To add one, write the file, run `node scripts/sea-route.ts <id>` to keep sea leg
   Wikidata (CC0). Each expedition lists its own; the site's About page lists them all.
 - Land and ice shelves: [Natural Earth](https://www.naturalearthdata.com/), public domain.
 - Map: [MapLibre GL JS](https://maplibre.org/), BSD 3-Clause.
-- Typeface: [Familjen Grotesk](https://github.com/Familjen-Sthlm/Familjen-Grotesk), SIL Open Font Licence 1.1.
+- Typeface: [Familjen Grotesk](https://github.com/Familjen-Sthlm/Familjen-Grotesk), SIL Open Font Licence 1.1. The byline is set in
+  [Caveat](https://github.com/googlefonts/caveat), under the same licence (`src/assets/caveat-OFL.txt`).
 
 Not connected with the books or websites called "Atlas of Exploration". How the project is built, and why, is in [`PLAN.md`](PLAN.md).
 

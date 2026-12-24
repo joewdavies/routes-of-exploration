@@ -1,5 +1,12 @@
 @import './tokens.css';
 
+/* Caveat, cut down to the letters of the byline (and a few more): any other text needs a new cut. */
+@font-face {
+  font-family: 'Caveat Credits';
+  src: url('./assets/caveat-credits.woff2') format('woff2');
+  font-display: swap;
+}
+
 :root {
   --edge: 16px;
 }
@@ -27,6 +34,7 @@ canvas:focus-visible { outline-offset: -4px; }
 .wordmark h1 { font-size: 18px; font-weight: 700; line-height: 1.1; letter-spacing: -0.015em; }
 .wordmark svg { position: absolute; top: 100%; left: 0; width: 100%; }
 .wordmark path { stroke-width: 2.6; }
+.wordmark .byline { position: absolute; top: calc(100% + 6px); right: 0; font: 18px/1.2 'Caveat Credits', cursive; white-space: nowrap; }
 .known { stroke: #f4623f; }
 .supposed { stroke: #fba92c; }
 .guessed { stroke: #7fd6dc; stroke-linecap: round; }
@@ -148,9 +156,10 @@ canvas:focus-visible { outline-offset: -4px; }
 @media (min-width: 800px) {
   .wordmark { top: 22px; left: 24px; }
   .wordmark h1 { font-size: 30px; }
+  .wordmark .byline { top: calc(100% + 11px); font-size: 23px; }
   .wordmark::before { content: none; }
   .tools { top: 12px; right: 12px; border-radius: 6px; background: var(--deep); }
-  .panel { --edge: 24px; inset: 0 auto 0 0; width: 372px; height: auto; padding-top: 88px; border-radius: 0; transform: none; transition: none; }
+  .panel { --edge: 24px; inset: 0 auto 0 0; width: 372px; height: auto; padding-top: 112px; border-radius: 0; transform: none; transition: none; }
   .panel:not(.open) .scroll { visibility: visible; }
   .handle { display: none; }
   .title-row { padding-left: 8px; }

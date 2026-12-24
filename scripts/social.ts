@@ -9,7 +9,8 @@ await page.addStyleTag({
   content: `.panel, .tools, #floating, .maplibregl-control-container { display: none !important }
     .wordmark { top: 236px !important; left: 64px !important }
     .wordmark h1 { width: min-content; font-size: 76px !important; line-height: 1 !important }
-    .wordmark svg { margin-top: 18px }`,
+    .wordmark svg { margin-top: 18px }
+    .wordmark .byline { top: calc(100% + 44px) !important; font-size: 46px !important }`,
 });
 await page.waitForFunction(() => 'atlas' in window && (window.atlas as AtlasMap).map.loaded());
 await page.evaluate(async () => {
