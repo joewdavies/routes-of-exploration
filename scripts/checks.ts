@@ -60,7 +60,8 @@ export function checkExpedition(raw: unknown, isLand: (p: Position) => boolean):
       for (const id of [w.source, w.coordSource]) if (id && !sources.has(id)) errors.push(`${at(i)}: unknown source "${id}"`);
       if (w.basis === 'gazetteer' && !(w.place && w.coordSource)) errors.push(`${at(i)}: gazetteer points need place and coordSource`);
       if (w.basis === 'derived' && !w.note) errors.push(`${at(i)}: derived points need a note`);
-      if (w.basis === 'shaping' && (w.stop || w.place || w.date)) errors.push(`${at(i)}: shaping points carry no stop, place or date`);
+      if (w.basis === 'river' && leg.mode !== 'river') errors.push(`${at(i)}: river points belong in river legs`);
+      if ((w.basis === 'shaping' || w.basis === 'river') && (w.stop || w.place || w.date)) errors.push(`${at(i)}: shaping points carry no stop, place or date`);
       if ((w.basis === 'logged' || w.basis === 'chart') && !w.ref) errors.push(`${at(i)}: ${w.basis} points need a ref`);
 
       if (w.basis === 'shaping') {

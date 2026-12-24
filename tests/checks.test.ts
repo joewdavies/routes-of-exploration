@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { checkExpedition } from '../scripts/checks.ts';
 import { busiestSide, compile } from '../scripts/compile.ts';
+import { unpackRoutes } from '../src/data/routes.ts';
 import type { Expedition, Waypoint } from '../scripts/schema.ts';
 
 const at = (lon: number, lat: number, extra: Partial<Waypoint> = {}): Waypoint => ({ lon, lat, basis: 'logged', ref: 'p. 1', ...extra });
@@ -67,17 +68,24 @@ describe('busiestSide', () => {
   });
 });
 
-describe('compile', () => {
+describe('routes as packed for the browser', () => {
+  const curved = (e: Expedition) => {
+    const { routes, index } = compile([e]);
+    return unpackRoutes(routes, index).features;
+  };
+  it('keeps every waypoint exactly', () => {
+    const points = [at(179.123, -45.6), at(-179.5, 0.001), at(-120.25, 60)];
+    const drawn = curved(make(points))[0].geometry.coordinates[0].map(([lon, lat]) => `${(((lon + 540) % 360) - 180).toFixed(3)} ${lat.toFixed(3)}`);
+    for (const { lon, lat } of points) expect(drawn).toContain(`${lon.toFixed(3)} ${lat.toFixed(3)}`);
+  });
   it('keeps the real pole and marks the part beyond the Mercator limit', () => {
-    const { routes } = compile([make([at(-163, -80), at(-163, -90)], { mode: 'ice' })]);
-    const [feature] = routes.features;
+    const [feature] = curved(make([at(-163, -80), at(-163, -90)], { mode: 'ice' }));
     expect(feature.properties.beyond).toEqual([1]);
     expect(feature.geometry.coordinates[0].at(-1)).toEqual(feature.geometry.coordinates[1][0]);
     expect(feature.geometry.coordinates[1].at(-1)).toEqual([-163, -90]);
   });
   it('never jumps across the map', () => {
-    const { routes } = compile([make([at(170, 10), at(-170, 10), at(170, -10)])]);
-    const lons = routes.features[0].geometry.coordinates[0].map((p) => p[0]);
+    const lons = curved(make([at(170, 10), at(-170, 10), at(170, -10)]))[0].geometry.coordinates[0].map((p) => p[0]);
     for (let i = 1; i < lons.length; i++) expect(Math.abs(lons[i] - lons[i - 1])).toBeLessThan(10);
   });
 });

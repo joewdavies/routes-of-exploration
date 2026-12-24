@@ -184,11 +184,11 @@ test.describe('state', () => {
   });
 
   test('no route stays highlighted after going back or filtering it out', async ({ page }) => {
-    const { features } = await (await page.request.get('/data/routes.json')).json();
+    const legData = await (await page.request.get('/data/routes.json')).json();
     const names = (await (await page.request.get('/data/index.json')).json()).map((e: { name: string }) => e.name);
-    const highlighted = async () => (await legs()).map((id) => names[features[id].properties.expedition]);
+    const highlighted = async () => (await legs()).map((id) => names[legData[id].expedition]);
     const legs = () => page.evaluate((count) =>
-      [...Array(count).keys()].filter((id) => window.atlas.map.getFeatureState({ source: 'routes', id })?.status === 'selected'), features.length);
+      [...Array(count).keys()].filter((id) => window.atlas.map.getFeatureState({ source: 'routes', id })?.status === 'selected'), legData.length);
     await visit(page);
     await page.getByRole('button', { name: /Ross's Antarctic/ }).click();
     expect(await highlighted()).not.toEqual([]);

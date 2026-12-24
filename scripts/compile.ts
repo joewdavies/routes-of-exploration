@@ -1,50 +1,15 @@
 import type { Position } from 'geojson';
-import { MERCATOR_LIMIT, type ExpeditionSummary, type Routes } from '../src/data/types.ts';
-import { distanceKm, greatCircle, middle, splitAtLatitude, unwrap } from '../src/geo/sphere.ts';
-import type { Expedition, Leg } from './schema.ts';
+import { packPath, type PackedLeg } from '../src/data/routes.ts';
+import type { ExpeditionSummary } from '../src/data/types.ts';
+import { distanceKm, middle } from '../src/geo/sphere.ts';
+import type { Expedition } from './schema.ts';
 
-/** Between waypoints a 2 degree step bends at most 3 km from the true curve and halves the download. */
-const STEP_DEG = 2;
-/** Nearly at the pole one step can sweep many meridians, which a straight Mercator chord cannot follow. */
-const POLAR_STEP_DEG = 0.1;
 /** About 50 degrees: further out, the globe's curve squeezes places together. */
 const VISIBLE_KM = 5600;
-const round = (n: number) => Math.round(n * 1000) / 1000;
 
-function legPath(leg: Leg): Position[] {
-  const path: Position[] = [];
-  for (let i = 1; i < leg.waypoints.length; i++) {
-    const [a, b] = [leg.waypoints[i - 1], leg.waypoints[i]];
-    const step = Math.max(Math.abs(a.lat), Math.abs(b.lat)) > 80 ? POLAR_STEP_DEG : STEP_DEG;
-    path.push(...greatCircle([a.lon, a.lat], [b.lon, b.lat], step).slice(i === 1 ? 0 : 1));
-  }
-  return unwrap(path);
-}
-
-export function compile(expeditions: Expedition[]): { routes: Routes; index: ExpeditionSummary[]; stories: Expedition[] } {
-  const routes: Routes = { type: 'FeatureCollection', features: [] };
-  expeditions.forEach((e, expedition) => {
-    for (const leg of e.legs) {
-      const pieces = splitAtLatitude(legPath(leg), MERCATOR_LIMIT);
-      routes.features.push({
-        type: 'Feature',
-        id: routes.features.length,
-        properties: {
-          expedition,
-          leader: e.leader,
-          certainty: leg.certainty,
-          mode: leg.mode,
-          startYear: e.startYear,
-          beyond: pieces.flatMap((p, i) => (p.beyond ? [i] : [])),
-        },
-        geometry: {
-          type: 'MultiLineString',
-          // The cut latitude keeps full precision so both renderers start from the same point.
-          coordinates: pieces.map((p) => p.points.map(([x = 0, y = 0]) => [round(x), Math.abs(y) === MERCATOR_LIMIT ? y : round(y)])),
-        },
-      });
-    }
-  });
+export function compile(expeditions: Expedition[]): { routes: PackedLeg[]; index: ExpeditionSummary[]; stories: Expedition[] } {
+  const routes = expeditions.flatMap((e, expedition) =>
+    e.legs.map(({ certainty, mode, waypoints }) => ({ expedition, certainty, mode, path: packPath(waypoints.map((w) => [w.lon, w.lat])) })));
   const index = expeditions.map((e) => ({
     id: e.id,
     name: e.name,

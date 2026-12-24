@@ -13,9 +13,10 @@ export const REGIONS = [
  * - gazetteer: the source names the place; coordinates come from `coordSource`
  * - chart: read off a published chart or track map
  * - derived: computed from the source (e.g. logged latitude on a stated meridian); explain in `note`
+ * - river: follows the mapped course of a river the source says they travelled; the modern course, from Natural Earth
  * - shaping: only keeps the line in open water; no evidence the expedition was exactly there
  */
-export const BASES = ['logged', 'gazetteer', 'chart', 'derived', 'shaping'] as const;
+export const BASES = ['logged', 'gazetteer', 'chart', 'derived', 'river', 'shaping'] as const;
 
 const slug = z.string().regex(/^[a-z0-9]+(-[a-z0-9]+)*$/);
 /** YYYY, YYYY-MM or YYYY-MM-DD; a leading minus marks BCE. */

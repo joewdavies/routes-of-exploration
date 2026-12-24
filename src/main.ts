@@ -1,7 +1,8 @@
 import '@fontsource-variable/familjen-grotesk';
 import './style.css';
 import { formatDate } from './data/format.ts';
-import type { Expedition, ExpeditionSummary, Routes } from './data/types.ts';
+import { unpackRoutes, type PackedLeg } from './data/routes.ts';
+import type { Expedition, ExpeditionSummary } from './data/types.ts';
 import type { AtlasMap } from './map/atlas-map.ts';
 import type { LandFile } from './map/style.ts';
 import { search } from './state/search.ts';
@@ -27,7 +28,7 @@ function explain(message: string): void {
 }
 
 async function start(): Promise<void> {
-  const mapFiles = Promise.all([import('./map/atlas-map.ts'), load<LandFile>('land'), load<Routes>('routes')]);
+  const mapFiles = Promise.all([import('./map/atlas-map.ts'), load<LandFile>('land'), load<PackedLeg[]>('routes')]);
   // Awaited below, after the list is usable; this only keeps an early failure from being reported as unhandled.
   mapFiles.catch(() => {});
   const index = await load<ExpeditionSummary[]>('index');
@@ -172,7 +173,7 @@ async function start(): Promise<void> {
     return;
   }
   const [{ AtlasMap: Atlas }, land, routes] = await mapFiles;
-  map = new Atlas(byId('map'), land, routes);
+  map = new Atlas(byId('map'), land, unpackRoutes(routes, index));
   map.onProjection = (projection) => {
     if (state.flat !== (projection === 'flat')) change({ flat: projection === 'flat' });
   };
