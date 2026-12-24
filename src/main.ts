@@ -58,6 +58,7 @@ async function start(): Promise<void> {
     goTo: (lon, lat) => {
       stopPlaying?.();
       roaming = true;
+      panel.revealMap();
       map?.flyTo([lon, lat]);
     },
     retry: () => void showStory(state.selected!),
@@ -129,7 +130,7 @@ async function start(): Promise<void> {
       panel.show(summary ? 'details' : 'browse');
       if (summary) {
         details.open(summary);
-        panel.setOpen(true);
+        panel.setSize('half');
         details.focus();
         void showStory(summary.id);
       } else {

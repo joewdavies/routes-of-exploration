@@ -15,26 +15,35 @@ export interface DetailsActions {
 export class Details {
   readonly element = h('section', { class: 'details', 'aria-labelledby': 'expedition-name' });
   private heading = h('h2');
+  private readonly playLabel = h('span', { class: 'label' });
   private playButton = h('button');
+  /** Always the same element, so its size can be watched. */
+  private readonly head = h('div', { class: 'head' });
   private hasMap = false;
   private body = h('div', { class: 'scroll' });
   private readonly caption = h('p', { class: 'caption', role: 'status' });
 
-  constructor(private readonly actions: DetailsActions) {}
+  constructor(private readonly actions: DetailsActions) {
+    this.element.append(this.head, this.body);
+  }
+
+  get peekHeight(): number {
+    return this.head.offsetHeight;
+  }
 
   open(summary: ExpeditionSummary): void {
     this.heading = h('h2', { id: 'expedition-name', tabindex: '-1' }, summary.name);
-    this.playButton = h('button', { type: 'button', class: 'button', disabled: true, onclick: this.actions.play }, 'Play journey');
+    this.playButton = h('button', { type: 'button', class: 'button play', disabled: true, onclick: this.actions.play }, h('span', { class: 'icon', 'aria-hidden': 'true' }), this.playLabel);
     this.body = h('div', { class: 'scroll' }, h('p', { class: 'quiet' }, 'Loading the story'));
-    this.element.replaceChildren(
-      h('div', { class: 'title-row' },
-        h('button', { type: 'button', class: 'back', onclick: this.actions.close, 'aria-label': 'Back to all expeditions' }, chevron()),
-        h('div', {},
-          this.heading,
-          h('p', { class: 'meta' }, swatch('documented', eraOf(summary.startYear).color), byline(summary)))),
-      h('div', { class: 'player' }, this.playButton, this.caption),
-      this.body,
+    this.head.replaceChildren(
+      h('button', { type: 'button', class: 'back', onclick: this.actions.close, 'aria-label': 'Back to all expeditions' }, chevron()),
+      h('div', { class: 'title' },
+        this.heading,
+        h('p', { class: 'meta' }, swatch('documented', eraOf(summary.startYear).color), byline(summary)),
+        this.caption),
+      this.playButton,
     );
+    this.element.replaceChildren(this.head, this.body);
     this.setPlaying(false);
   }
 
@@ -84,7 +93,8 @@ export class Details {
   }
 
   setPlaying(playing: boolean, caption = ''): void {
-    this.playButton.textContent = playing ? 'Stop' : 'Play journey';
+    this.playLabel.textContent = playing ? 'Stop' : 'Play journey';
+    this.head.classList.toggle('playing', playing);
     if (this.caption.textContent !== caption) this.caption.textContent = caption;
   }
 }
