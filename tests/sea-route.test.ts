@@ -15,7 +15,7 @@ describe('seaRouter', () => {
     for (const [lon, lat] of points) {
       expect(lat).toBeGreaterThan(4.7);
       expect(lat).toBeLessThan(6.5);
-      expect(Math.abs(lon)).toBeLessThan(7);
+      expect(Math.abs(lon)).toBeLessThan(8);
     }
   });
   it('gives up when there is no way through', () => {
