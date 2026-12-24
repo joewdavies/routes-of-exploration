@@ -2,7 +2,7 @@ import { formatYears } from '../data/format.ts';
 import type { ExpeditionSummary } from '../data/types.ts';
 
 type Child = Node | string | undefined | false;
-type Props = Record<string, string | boolean | undefined | ((event: Event) => void)>;
+type Props = Record<string, string | boolean | undefined | ((event: Event) => unknown)>;
 
 /** Creates an element. `on…` props become listeners; `true` sets an empty attribute; `false` and undefined are skipped. */
 export function h<K extends keyof HTMLElementTagNameMap>(tag: K, props: Props = {}, ...children: Child[]): HTMLElementTagNameMap[K] {

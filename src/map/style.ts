@@ -1,8 +1,10 @@
-import type { FilterSpecification, LineLayerSpecification, StyleSpecification } from 'maplibre-gl';
+import type { FilterSpecification, LayerSpecification, LineLayerSpecification, StyleSpecification } from 'maplibre-gl';
 import latin from '@fontsource-variable/familjen-grotesk/files/familjen-grotesk-latin-wght-normal.woff2?url';
 import latinExtended from '@fontsource-variable/familjen-grotesk/files/familjen-grotesk-latin-ext-wght-normal.woff2?url';
-import type { Feature, FeatureCollection, MultiLineString, Polygon } from 'geojson';
+import type { Feature, FeatureCollection, MultiLineString, Polygon, Position } from 'geojson';
 import type { Routes } from '../data/types.ts';
+import { shiftForFlat } from '../geo/flat.ts';
+import { withoutRetraced } from '../geo/retrace.ts';
 import { coastline, decodeRing } from '../geo/rings.ts';
 import { byStatus, CASING_COLOR, CASING_WIDTH, colorExpression, dashExpression, OPACITY, WIDTH, type Status } from './route-style.ts';
 
@@ -18,8 +20,8 @@ const only = (values: Partial<Record<Status, number>>) => byStatus({ normal: 0, 
 
 export const ofExpedition = (expedition: number | undefined): FilterSpecification => ['==', ['get', 'expedition'], expedition ?? -1];
 
-/** The part of every route that a Mercator source can hold. */
-export const withoutPoles = (routes: Routes): Routes => ({
+/** The part of every route that MapLibre can draw on its globe. */
+const withoutPoles = (routes: Routes): Routes => ({
   ...routes,
   features: routes.features.map((f) => ({
     ...f,
@@ -27,33 +29,23 @@ export const withoutPoles = (routes: Routes): Routes => ({
   })),
 });
 
+/** Every route as single lines, so that dashes do not start afresh where the globe hands over to the polar layer. */
+const inOnePiece = (routes: Routes): Routes => ({
+  ...routes,
+  features: routes.features.map((f) => ({
+    ...f,
+    geometry: { ...f.geometry, coordinates: [f.geometry.coordinates.flatMap((line, i) => (i === 0 ? line : line.slice(1)))] },
+  })),
+});
+
+/** The flat map has its own copy of every source and layer, because its coordinates differ; see geo/flat.ts. */
+export const FLAT = 'flat-';
+/** Dashed legs of the flat map without the stretches that repeat an earlier one. */
+export const DASHES = `${FLAT}dashes`;
+
 export function buildStyle(file: LandFile, routes: Routes): StyleSpecification {
-  const fills = (polygons: number[][][]): FeatureCollection<Polygon> => ({
-    type: 'FeatureCollection',
-    features: polygons.map((rings) => ({ type: 'Feature', properties: {}, geometry: { type: 'Polygon', coordinates: rings.map(decodeRing) } })),
-  });
-  const coast: Feature<MultiLineString> = {
-    type: 'Feature',
-    properties: {},
-    geometry: { type: 'MultiLineString', coordinates: file.land.flat().flatMap((ring) => coastline(decodeRing(ring))) },
-  };
-
-  const line = (id: string, kind: 'solid' | 'broken', paint: LineLayerSpecification['paint']): LineLayerSpecification => ({
-    id,
-    type: 'line',
-    source: 'routes',
-    filter: [kind === 'solid' ? '==' : '!=', ['get', 'certainty'], 'documented'],
-    layout: {
-      'line-join': 'round',
-      // Dashed legs are native on the flat map only; GlobeRoutes explains why.
-      visibility: kind === 'solid' ? 'visible' : 'none',
-      ...(kind === 'broken' && { 'line-cap': ['match', ['get', 'certainty'], 'conjectural', 'round', 'butt'] }),
-    },
-    paint: { 'line-color': colorExpression, ...(kind === 'broken' && { 'line-dasharray': dashExpression }), ...paint },
-  });
-  const base = { 'line-width': byStatus({ ...WIDTH, playing: WIDTH.faded }), 'line-opacity': byStatus({ ...OPACITY, selected: 0, playing: OPACITY.faded }) };
-  const selected = { 'line-width': WIDTH.selected, 'line-opacity': only({ selected: OPACITY.selected }) };
-
+  const globe = buildMap(file, withoutPoles(routes), '', (p) => p);
+  const flat = buildMap(file, inOnePiece(routes), FLAT, shiftForFlat);
   return {
     version: 8,
     projection: { type: 'globe' },
@@ -63,23 +55,66 @@ export function buildStyle(file: LandFile, routes: Routes): StyleSpecification {
         { url: latinExtended, 'unicode-range': ['U+0100-0130', 'U+0132-0151', 'U+0154-02BA', 'U+1E00-1E9F', 'U+1EF2-1EFF'] },
       ],
     },
-    sources: {
-      land: { type: 'geojson', data: fills(file.land) },
-      ice: { type: 'geojson', data: fills(file.iceShelves) },
-      coast: { type: 'geojson', data: coast },
-      routes: { type: 'geojson', data: withoutPoles(routes), tolerance: 0.1 },
-    },
+    sources: { ...globe.sources, ...flat.sources },
     layers: [
       { id: 'sea', type: 'background', paint: { 'background-color': COLOR.sea } },
-      { id: 'land', type: 'fill', source: 'land', paint: { 'fill-color': COLOR.land, 'fill-antialias': false } },
-      { id: 'ice', type: 'fill', source: 'ice', paint: { 'fill-color': COLOR.ice, 'fill-antialias': false } },
-      { id: 'coast', type: 'line', source: 'coast', paint: { 'line-color': COLOR.coast, 'line-width': 0.6 } },
+      ...globe.layers,
+      ...flat.layers.map((layer) => ({ ...layer, layout: { ...layer.layout, visibility: 'none' } }) as LayerSpecification),
+    ],
+  };
+}
+
+function buildMap(file: LandFile, routes: Routes, prefix: '' | typeof FLAT, place: (p: Position) => Position): Pick<StyleSpecification, 'sources' | 'layers'> {
+  const isFlat = prefix === FLAT;
+  const ring = (encoded: number[]) => decodeRing(encoded).map(place);
+  const fills = (polygons: Position[][][]): FeatureCollection<Polygon> => ({
+    type: 'FeatureCollection',
+    features: polygons.map((coordinates) => ({ type: 'Feature', properties: {}, geometry: { type: 'Polygon', coordinates } })),
+  });
+  const coast: Feature<MultiLineString> = {
+    type: 'Feature',
+    properties: {},
+    geometry: { type: 'MultiLineString', coordinates: file.land.flat().flatMap((r) => coastline(decodeRing(r))).map((line) => line.map(place)) },
+  };
+  const placed = (all: Routes): Routes => ({
+    ...all,
+    features: all.features.map((f) => ({ ...f, geometry: { ...f.geometry, coordinates: f.geometry.coordinates.map((line) => line.map(place)) } })),
+  });
+  const world = [[-180, -90], [180, -90], [180, 90], [-180, 90], [-180, -90]].map(place);
+
+  const source = `${prefix}routes`;
+  const line = (id: string, kind: 'solid' | 'broken', paint: LineLayerSpecification['paint']): LineLayerSpecification => ({
+    id: prefix + id,
+    type: 'line',
+    source: kind === 'broken' ? DASHES : source,
+    filter: [kind === 'solid' ? '==' : '!=', ['get', 'certainty'], 'documented'],
+    layout: { 'line-join': 'round', ...(kind === 'broken' && { 'line-cap': ['match', ['get', 'certainty'], 'conjectural', 'round', 'butt'] }) },
+    paint: { 'line-color': colorExpression, ...(kind === 'broken' && { 'line-dasharray': dashExpression }), ...paint },
+  });
+  const base = { 'line-width': byStatus({ ...WIDTH, playing: WIDTH.faded }), 'line-opacity': byStatus({ ...OPACITY, selected: 0, playing: OPACITY.faded }) };
+  const selected = { 'line-width': WIDTH.selected, 'line-opacity': only({ selected: OPACITY.selected }) };
+
+  return {
+    sources: {
+      ...(isFlat && { [`${prefix}sea`]: { type: 'geojson', data: fills([[world]]) } }),
+      [`${prefix}land`]: { type: 'geojson', data: fills(file.land.map((p) => p.map(ring))) },
+      [`${prefix}ice`]: { type: 'geojson', data: fills(file.iceShelves.map((p) => p.map(ring))) },
+      [`${prefix}coast`]: { type: 'geojson', data: coast },
+      [source]: { type: 'geojson', data: placed(routes), tolerance: 0.1 },
+      ...(isFlat && { [DASHES]: { type: 'geojson', data: placed(withoutRetraced(routes)), tolerance: 0.1 } }),
+    },
+    layers: [
+      ...(isFlat ? [{ id: `${prefix}sea`, type: 'fill', source: `${prefix}sea`, paint: { 'fill-color': COLOR.sea, 'fill-antialias': false } } as const] : []),
+      { id: `${prefix}land`, type: 'fill', source: `${prefix}land`, paint: { 'fill-color': COLOR.land, 'fill-antialias': false } },
+      { id: `${prefix}ice`, type: 'fill', source: `${prefix}ice`, paint: { 'fill-color': COLOR.ice, 'fill-antialias': false } },
+      { id: `${prefix}coast`, type: 'line', source: `${prefix}coast`, paint: { 'line-color': COLOR.coast, 'line-width': 0.6 } },
       line('routes-solid', 'solid', base),
-      line('routes-broken', 'broken', base),
+      // Dashed legs are native on the flat map only; GlobeRoutes explains why.
+      ...(isFlat ? [line('routes-broken', 'broken', base)] : []),
       {
-        id: 'names',
+        id: `${prefix}names`,
         type: 'symbol',
-        source: 'routes',
+        source,
         minzoom: 2.2,
         layout: {
           'symbol-placement': 'line',
@@ -92,18 +127,18 @@ export function buildStyle(file: LandFile, routes: Routes): StyleSpecification {
         paint: { 'text-color': COLOR.text, 'text-halo-color': COLOR.sea, 'text-halo-width': 1.6, 'text-opacity': only({ normal: 1 }) },
       },
       {
-        id: 'selected-casing',
+        id: `${prefix}selected-casing`,
         type: 'line',
-        source: 'routes',
+        source,
         layout: { 'line-join': 'round' },
         paint: { 'line-color': CASING_COLOR, 'line-width': CASING_WIDTH, 'line-opacity': only({ selected: 1 }) },
       },
       line('selected-solid', 'solid', selected),
-      line('selected-broken', 'broken', selected),
+      ...(isFlat ? [line('selected-broken', 'broken', selected)] : []),
       {
-        id: 'direction',
+        id: `${prefix}direction`,
         type: 'symbol',
-        source: 'routes',
+        source,
         filter: ofExpedition(undefined),
         layout: { 'symbol-placement': 'line', 'symbol-spacing': 110, 'icon-image': 'arrow', 'icon-allow-overlap': true, 'icon-ignore-placement': true },
         paint: { 'icon-opacity': only({ selected: 1 }) },

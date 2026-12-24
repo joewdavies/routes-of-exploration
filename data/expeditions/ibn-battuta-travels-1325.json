@@ -1,0 +1,2667 @@
+{
+  "id": "ibn-battuta-travels-1325",
+  "name": "Ibn Battuta's travels",
+  "leader": "Ibn Battuta",
+  "people": [
+    {
+      "name": "Ibn Juzayy",
+      "role": "scholar in Fez who wrote down and edited the account after the journeys"
+    }
+  ],
+  "ships": [],
+  "startYear": 1325,
+  "endYear": 1354,
+  "regions": [
+    "africa",
+    "asia",
+    "europe",
+    "indian-ocean"
+  ],
+  "summary": "A young jurist left Tangier for the pilgrimage to Mecca and kept travelling for nearly thirty years, through North Africa, West Asia, East Africa, Anatolia, the steppe, India, the Maldives, China, al-Andalus and Mali. He moved along established pilgrim and trade routes, finding hosts and posts as a scholar. His account was dictated from memory, and historians doubt that he saw some of the places it describes.",
+  "outcome": "He returned to Morocco, where the sultan had his recollections written down. The book, known as the Rihla, is a major source for the fourteenth-century world.",
+  "sources": [
+    {
+      "id": "lee",
+      "title": "The Travels of Ibn Batuta, translated from the abridged Arabic manuscript copies",
+      "url": "https://archive.org/details/b28406084",
+      "licence": "Public domain",
+      "author": "Ibn Battuta; Samuel Lee (translator)",
+      "year": 1829
+    },
+    {
+      "id": "wpib",
+      "title": "Wikipedia: Ibn Battuta (facts only, no text copied)",
+      "url": "https://en.wikipedia.org/wiki/Ibn_Battuta",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "wpbaba",
+      "title": "Wikipedia: Babadag (facts only, no text copied)",
+      "url": "https://en.wikipedia.org/wiki/Babadag",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "wikidata",
+      "title": "Wikidata, coordinate locations (P625)",
+      "url": "https://www.wikidata.org/",
+      "licence": "CC0 1.0"
+    }
+  ],
+  "legs": [
+    {
+      "id": "maghreb",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "lee",
+      "waypoints": [
+        {
+          "lon": -5.804,
+          "lat": 35.769,
+          "basis": "gazetteer",
+          "place": "Tangier",
+          "date": "1325",
+          "note": "Left home for the pilgrimage.",
+          "stop": true,
+          "ref": "Lee, ch. I",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -1.317,
+          "lat": 34.883,
+          "basis": "gazetteer",
+          "place": "Tlemcen",
+          "ref": "Lee, ch. I",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 2.222,
+          "lat": 36.308,
+          "basis": "gazetteer",
+          "place": "Miliana",
+          "ref": "Lee, ch. I",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 3.059,
+          "lat": 36.776,
+          "basis": "gazetteer",
+          "place": "Algiers",
+          "ref": "Lee, ch. I",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 5.064,
+          "lat": 36.751,
+          "basis": "gazetteer",
+          "place": "Bejaia",
+          "ref": "Lee, ch. I",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 6.615,
+          "lat": 36.365,
+          "basis": "gazetteer",
+          "place": "Constantine",
+          "ref": "Lee, ch. I",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 7.767,
+          "lat": 36.9,
+          "basis": "gazetteer",
+          "place": "Annaba (Buna)",
+          "ref": "Lee, ch. I",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 10.18,
+          "lat": 36.801,
+          "basis": "gazetteer",
+          "place": "Tunis",
+          "ref": "Lee, ch. I",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 10.633,
+          "lat": 35.833,
+          "basis": "gazetteer",
+          "place": "Sousse",
+          "ref": "Lee, ch. I",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 10.76,
+          "lat": 34.74,
+          "basis": "gazetteer",
+          "place": "Sfax",
+          "ref": "Lee, ch. I",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 10.098,
+          "lat": 33.881,
+          "basis": "gazetteer",
+          "place": "Gabes",
+          "ref": "Lee, ch. I",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 13.188,
+          "lat": 32.888,
+          "basis": "gazetteer",
+          "place": "Tripoli",
+          "ref": "Lee, ch. I",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 15.09,
+          "lat": 32.378,
+          "basis": "gazetteer",
+          "place": "Misrata",
+          "ref": "Lee, ch. I",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 16.6,
+          "lat": 31.2,
+          "basis": "gazetteer",
+          "place": "Sirte",
+          "ref": "Lee, ch. I",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "egypt",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "lee",
+      "waypoints": [
+        {
+          "lon": 29.892,
+          "lat": 31.198,
+          "basis": "gazetteer",
+          "place": "Alexandria",
+          "note": "A holy man here foretold that he would travel to India and China.",
+          "stop": true,
+          "ref": "Lee, ch. II",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 30.467,
+          "lat": 31.05,
+          "basis": "gazetteer",
+          "place": "Damanhur",
+          "ref": "Lee, ch. II",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 31.715,
+          "lat": 31.33,
+          "basis": "gazetteer",
+          "place": "Faraskur",
+          "ref": "Lee, ch. II",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 31.236,
+          "lat": 30.044,
+          "basis": "gazetteer",
+          "place": "Cairo",
+          "ref": "Lee, ch. II",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 31.171,
+          "lat": 27.187,
+          "basis": "gazetteer",
+          "place": "Asyut",
+          "ref": "Lee, ch. III",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 31.746,
+          "lat": 26.564,
+          "basis": "gazetteer",
+          "place": "Akhmim",
+          "ref": "Lee, ch. III",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 32.717,
+          "lat": 26.167,
+          "basis": "gazetteer",
+          "place": "Qena",
+          "ref": "Lee, ch. III",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 32.644,
+          "lat": 25.697,
+          "basis": "gazetteer",
+          "place": "Luxor",
+          "ref": "Lee, ch. III",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 32.556,
+          "lat": 25.293,
+          "basis": "gazetteer",
+          "place": "Esna",
+          "ref": "Lee, ch. III",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 32.879,
+          "lat": 24.978,
+          "basis": "gazetteer",
+          "place": "Edfu",
+          "ref": "Lee, ch. III",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 36.49,
+          "lat": 22.331,
+          "basis": "gazetteer",
+          "place": "Aydhab",
+          "note": "Could not cross the Red Sea from this port and turned back to Cairo.",
+          "ref": "Lee, ch. III",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "syria",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "lee",
+      "waypoints": [
+        {
+          "lon": 31.236,
+          "lat": 30.044,
+          "basis": "gazetteer",
+          "place": "Cairo",
+          "date": "1326",
+          "ref": "Lee, ch. IV",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 31.567,
+          "lat": 30.417,
+          "basis": "gazetteer",
+          "place": "Bilbeis",
+          "ref": "Lee, ch. IV",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 34.46,
+          "lat": 31.508,
+          "basis": "gazetteer",
+          "place": "Gaza",
+          "ref": "Lee, ch. IV",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 35.099,
+          "lat": 31.535,
+          "basis": "gazetteer",
+          "place": "Hebron",
+          "ref": "Lee, ch. IV",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 35.234,
+          "lat": 31.777,
+          "basis": "gazetteer",
+          "place": "Jerusalem",
+          "ref": "Lee, ch. V",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 34.546,
+          "lat": 31.662,
+          "basis": "gazetteer",
+          "place": "Ascalon",
+          "ref": "Lee, ch. V",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 35.084,
+          "lat": 32.926,
+          "basis": "gazetteer",
+          "place": "Acre",
+          "ref": "Lee, ch. V",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 35.2,
+          "lat": 33.267,
+          "basis": "gazetteer",
+          "place": "Tyre",
+          "ref": "Lee, ch. V",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 35.513,
+          "lat": 33.887,
+          "basis": "gazetteer",
+          "place": "Beirut",
+          "ref": "Lee, ch. V",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 35.834,
+          "lat": 34.437,
+          "basis": "gazetteer",
+          "place": "Tripoli (Syria)",
+          "ref": "Lee, ch. V",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 36.717,
+          "lat": 34.733,
+          "basis": "gazetteer",
+          "place": "Homs",
+          "ref": "Lee, ch. V",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 36.75,
+          "lat": 35.135,
+          "basis": "gazetteer",
+          "place": "Hama",
+          "ref": "Lee, ch. V",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 37.16,
+          "lat": 36.2,
+          "basis": "gazetteer",
+          "place": "Aleppo",
+          "ref": "Lee, ch. V",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 36.182,
+          "lat": 36.205,
+          "basis": "gazetteer",
+          "place": "Antioch",
+          "ref": "Lee, ch. V",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 35.778,
+          "lat": 35.52,
+          "basis": "gazetteer",
+          "place": "Latakia",
+          "ref": "Lee, ch. V",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 36.209,
+          "lat": 34.006,
+          "basis": "gazetteer",
+          "place": "Baalbek",
+          "ref": "Lee, ch. V",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 36.292,
+          "lat": 33.513,
+          "basis": "gazetteer",
+          "place": "Damascus",
+          "date": "1326",
+          "note": "Arrived in the month of Ramadan.",
+          "stop": true,
+          "ref": "Lee, ch. V",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "hajj",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "lee",
+      "waypoints": [
+        {
+          "lon": 39.61,
+          "lat": 24.47,
+          "basis": "gazetteer",
+          "place": "Medina",
+          "note": "Travelled from Damascus with the Syrian pilgrim caravan; the abridged account names no stations on the way.",
+          "ref": "Lee, ch. VI",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 39.826,
+          "lat": 21.422,
+          "basis": "gazetteer",
+          "place": "Mecca",
+          "date": "1326",
+          "note": "Made the pilgrimage he had set out for.",
+          "stop": true,
+          "ref": "Lee, ch. VI",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "iraq-persia",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "lee",
+      "waypoints": [
+        {
+          "lon": 39.826,
+          "lat": 21.422,
+          "basis": "gazetteer",
+          "place": "Mecca",
+          "ref": "Lee, ch. VI",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 39.61,
+          "lat": 24.47,
+          "basis": "gazetteer",
+          "place": "Medina",
+          "ref": "Lee, ch. VI",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 44.34,
+          "lat": 32.029,
+          "basis": "gazetteer",
+          "place": "Najaf",
+          "ref": "Lee, ch. VI",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 47.81,
+          "lat": 30.515,
+          "basis": "gazetteer",
+          "place": "Basra",
+          "ref": "Lee, ch. VI",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 49.869,
+          "lat": 31.831,
+          "basis": "gazetteer",
+          "place": "Izeh (Idhaj)",
+          "ref": "Lee, ch. VII",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 51.675,
+          "lat": 32.653,
+          "basis": "gazetteer",
+          "place": "Isfahan",
+          "ref": "Lee, ch. VII",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 52.531,
+          "lat": 29.61,
+          "basis": "gazetteer",
+          "place": "Shiraz",
+          "ref": "Lee, ch. VII",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 51.65,
+          "lat": 29.617,
+          "basis": "gazetteer",
+          "place": "Kazerun",
+          "ref": "Lee, ch. VII",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 44.4,
+          "lat": 32.03,
+          "basis": "gazetteer",
+          "place": "Kufa",
+          "ref": "Lee, ch. VII",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 44.033,
+          "lat": 32.617,
+          "basis": "gazetteer",
+          "place": "Karbala",
+          "ref": "Lee, ch. VIII",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 44.366,
+          "lat": 33.315,
+          "basis": "gazetteer",
+          "place": "Baghdad",
+          "ref": "Lee, ch. VIII",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 46.296,
+          "lat": 38.074,
+          "basis": "gazetteer",
+          "place": "Tabriz",
+          "ref": "Lee, ch. VIII",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 44.366,
+          "lat": 33.315,
+          "basis": "gazetteer",
+          "place": "Baghdad",
+          "ref": "Lee, ch. VIII",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 43.886,
+          "lat": 34.196,
+          "basis": "gazetteer",
+          "place": "Samarra",
+          "ref": "Lee, ch. VIII",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 42.185,
+          "lat": 37.33,
+          "basis": "gazetteer",
+          "place": "Cizre (Island of Ibn Omar)",
+          "ref": "Lee, ch. VIII",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 41.217,
+          "lat": 37.083,
+          "basis": "gazetteer",
+          "place": "Nusaybin",
+          "ref": "Lee, ch. VIII",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 41.876,
+          "lat": 36.321,
+          "basis": "gazetteer",
+          "place": "Sinjar",
+          "ref": "Lee, ch. VIII",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 40.735,
+          "lat": 37.313,
+          "basis": "gazetteer",
+          "place": "Mardin",
+          "ref": "Lee, ch. VIII",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 43.129,
+          "lat": 36.342,
+          "basis": "gazetteer",
+          "place": "Mosul",
+          "ref": "Lee, ch. VIII",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 44.366,
+          "lat": 33.315,
+          "basis": "gazetteer",
+          "place": "Baghdad",
+          "ref": "Lee, ch. VIII",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "red-sea",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "lee",
+      "waypoints": [
+        {
+          "lon": 39.161,
+          "lat": 21.529,
+          "basis": "gazetteer",
+          "place": "Jeddah",
+          "ref": "Lee, ch. IX",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 37.33,
+          "lat": 19.102,
+          "basis": "gazetteer",
+          "place": "Suakin",
+          "ref": "Lee, ch. IX",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 40,
+          "lat": 17.5,
+          "basis": "shaping"
+        },
+        {
+          "lon": 42,
+          "lat": 15.5,
+          "basis": "shaping"
+        },
+        {
+          "lon": 43.317,
+          "lat": 14.2,
+          "basis": "gazetteer",
+          "place": "Zabid",
+          "ref": "Lee, ch. IX",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "yemen",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "lee",
+      "waypoints": [
+        {
+          "lon": 43.317,
+          "lat": 14.2,
+          "basis": "gazetteer",
+          "place": "Zabid",
+          "ref": "Lee, ch. IX",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 44.15,
+          "lat": 13.917,
+          "basis": "gazetteer",
+          "place": "Jibla",
+          "ref": "Lee, ch. IX",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 44.022,
+          "lat": 13.579,
+          "basis": "gazetteer",
+          "place": "Taiz",
+          "ref": "Lee, ch. IX",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "sanaa",
+      "mode": "land",
+      "certainty": "conjectural",
+      "source": "lee",
+      "waypoints": [
+        {
+          "lon": 44.022,
+          "lat": 13.579,
+          "basis": "gazetteer",
+          "place": "Taiz",
+          "ref": "Lee, ch. IX",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 44.2,
+          "lat": 15.35,
+          "basis": "gazetteer",
+          "place": "Sanaa",
+          "note": "The account gives Sanaa between Taiz and Aden, an implausible detour that historians doubt.",
+          "ref": "Lee, ch. IX",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 45.033,
+          "lat": 12.8,
+          "basis": "gazetteer",
+          "place": "Aden",
+          "ref": "Lee, ch. IX",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "east-africa",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "lee",
+      "waypoints": [
+        {
+          "lon": 45.033,
+          "lat": 12.8,
+          "basis": "gazetteer",
+          "place": "Aden",
+          "ref": "Lee, ch. IX",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 43.474,
+          "lat": 11.354,
+          "basis": "gazetteer",
+          "place": "Zeila",
+          "ref": "Lee, ch. IX",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 48,
+          "lat": 12.2,
+          "basis": "shaping"
+        },
+        {
+          "lon": 51.8,
+          "lat": 12.2,
+          "basis": "shaping"
+        },
+        {
+          "lon": 51.8,
+          "lat": 9,
+          "basis": "shaping"
+        },
+        {
+          "lon": 50,
+          "lat": 5,
+          "basis": "shaping"
+        },
+        {
+          "lon": 45.342,
+          "lat": 2.039,
+          "basis": "gazetteer",
+          "place": "Mogadishu",
+          "note": "Stayed as a guest of the ruler, whom he calls the Sheikh.",
+          "stop": true,
+          "ref": "Lee, ch. IX",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 39.667,
+          "lat": -4.05,
+          "basis": "gazetteer",
+          "place": "Mombasa",
+          "ref": "Lee, ch. IX",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 39.517,
+          "lat": -8.982,
+          "basis": "gazetteer",
+          "place": "Kilwa",
+          "note": "The furthest south he reached on this coast.",
+          "ref": "Lee, ch. IX",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "oman",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "lee",
+      "waypoints": [
+        {
+          "lon": 54.135,
+          "lat": 17.009,
+          "basis": "gazetteer",
+          "place": "Zafar (Al-Baleed)",
+          "ref": "Lee, ch. IX",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 54.6,
+          "lat": 16.8,
+          "basis": "shaping"
+        },
+        {
+          "lon": 55.9,
+          "lat": 17.2,
+          "basis": "shaping"
+        },
+        {
+          "lon": 57.2,
+          "lat": 18,
+          "basis": "shaping"
+        },
+        {
+          "lon": 58.6,
+          "lat": 19.3,
+          "basis": "shaping"
+        },
+        {
+          "lon": 59.6,
+          "lat": 20.8,
+          "basis": "shaping"
+        },
+        {
+          "lon": 60.1,
+          "lat": 22.4,
+          "basis": "shaping"
+        },
+        {
+          "lon": 59.37,
+          "lat": 22.7,
+          "basis": "gazetteer",
+          "place": "Qalhat",
+          "ref": "Lee, ch. IX",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "nizwa",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "lee",
+      "waypoints": [
+        {
+          "lon": 59.37,
+          "lat": 22.7,
+          "basis": "gazetteer",
+          "place": "Qalhat",
+          "ref": "Lee, ch. IX",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 57.533,
+          "lat": 22.933,
+          "basis": "gazetteer",
+          "place": "Nizwa",
+          "ref": "Lee, ch. IX",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "gulf",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "lee",
+      "waypoints": [
+        {
+          "lon": 56.46,
+          "lat": 27.067,
+          "basis": "gazetteer",
+          "place": "Hormuz",
+          "note": "The text gives no landfalls between Oman and Hormuz.",
+          "ref": "Lee, ch. X",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 54.342,
+          "lat": 27.683,
+          "basis": "gazetteer",
+          "place": "Lar",
+          "ref": "Lee, ch. X",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 50.009,
+          "lat": 26.568,
+          "basis": "gazetteer",
+          "place": "Qatif",
+          "ref": "Lee, ch. X",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 49.6,
+          "lat": 25.361,
+          "basis": "gazetteer",
+          "place": "Hofuf (Hajar)",
+          "ref": "Lee, ch. X",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 47.305,
+          "lat": 24.148,
+          "basis": "gazetteer",
+          "place": "Yamama",
+          "note": "Point for the historical region, not a particular town.",
+          "ref": "Lee, ch. X",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 39.826,
+          "lat": 21.422,
+          "basis": "gazetteer",
+          "place": "Mecca",
+          "date": "1332",
+          "ref": "Lee, ch. X",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "to-anatolia",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "lee",
+      "waypoints": [
+        {
+          "lon": 35.778,
+          "lat": 35.52,
+          "basis": "gazetteer",
+          "place": "Latakia (Ladhikiya)",
+          "ref": "Lee, ch. X",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 34.6,
+          "lat": 35.85,
+          "basis": "shaping"
+        },
+        {
+          "lon": 32.5,
+          "lat": 35.8,
+          "basis": "shaping"
+        },
+        {
+          "lon": 32,
+          "lat": 36.1,
+          "basis": "shaping"
+        },
+        {
+          "lon": 32.0,
+          "lat": 36.544,
+          "basis": "gazetteer",
+          "place": "Alanya",
+          "note": "Crossed to Anatolia by sea.",
+          "ref": "Lee, ch. X",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "anatolia",
+      "mode": "land",
+      "certainty": "conjectural",
+      "source": "lee",
+      "waypoints": [
+        {
+          "lon": 32.0,
+          "lat": 36.544,
+          "basis": "gazetteer",
+          "place": "Alanya",
+          "ref": "Lee, ch. XI",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 30.283,
+          "lat": 37.717,
+          "basis": "gazetteer",
+          "place": "Burdur",
+          "ref": "Lee, ch. XI",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 30.55,
+          "lat": 37.767,
+          "basis": "gazetteer",
+          "place": "Isparta",
+          "ref": "Lee, ch. XI",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 30.851,
+          "lat": 37.875,
+          "basis": "gazetteer",
+          "place": "Egirdir",
+          "ref": "Lee, ch. XI",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 27.783,
+          "lat": 37.317,
+          "basis": "gazetteer",
+          "place": "Milas",
+          "ref": "Lee, ch. XI",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 32.492,
+          "lat": 37.873,
+          "basis": "gazetteer",
+          "place": "Konya",
+          "note": "Historians have serious doubts about parts of the Anatolian circuit (Dunn, cited by Wikipedia).",
+          "ref": "Lee, ch. XI",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 33.217,
+          "lat": 37.183,
+          "basis": "gazetteer",
+          "place": "Karaman",
+          "ref": "Lee, ch. XI",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 34.03,
+          "lat": 38.369,
+          "basis": "gazetteer",
+          "place": "Aksaray",
+          "ref": "Lee, ch. XI",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 34.679,
+          "lat": 37.967,
+          "basis": "gazetteer",
+          "place": "Nigde",
+          "ref": "Lee, ch. XI",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 37.017,
+          "lat": 39.75,
+          "basis": "gazetteer",
+          "place": "Sivas",
+          "ref": "Lee, ch. XI",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 35.833,
+          "lat": 40.65,
+          "basis": "gazetteer",
+          "place": "Amasya",
+          "ref": "Lee, ch. XI",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 39.491,
+          "lat": 39.746,
+          "basis": "gazetteer",
+          "place": "Erzincan",
+          "ref": "Lee, ch. XI",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 41.276,
+          "lat": 39.91,
+          "basis": "gazetteer",
+          "place": "Erzurum",
+          "ref": "Lee, ch. XI",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "western-anatolia",
+      "mode": "land",
+      "certainty": "conjectural",
+      "source": "lee",
+      "waypoints": [
+        {
+          "lon": 28.065,
+          "lat": 38.255,
+          "basis": "gazetteer",
+          "place": "Birgi",
+          "note": "The account jumps here from Erzurum with no stages between.",
+          "ref": "Lee, ch. XI",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 27.732,
+          "lat": 38.09,
+          "basis": "gazetteer",
+          "place": "Tire",
+          "ref": "Lee, ch. XI",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 27.373,
+          "lat": 37.947,
+          "basis": "gazetteer",
+          "place": "Ephesus (Ayasuluk)",
+          "ref": "Lee, ch. XI",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 27.138,
+          "lat": 38.413,
+          "basis": "gazetteer",
+          "place": "Izmir",
+          "ref": "Lee, ch. XI",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 27.426,
+          "lat": 38.612,
+          "basis": "gazetteer",
+          "place": "Manisa",
+          "ref": "Lee, ch. XI",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 27.178,
+          "lat": 39.119,
+          "basis": "gazetteer",
+          "place": "Bergama",
+          "ref": "Lee, ch. XI",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 29.719,
+          "lat": 40.429,
+          "basis": "gazetteer",
+          "place": "Iznik",
+          "ref": "Lee, ch. XI",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 31.6,
+          "lat": 40.733,
+          "basis": "gazetteer",
+          "place": "Bolu",
+          "ref": "Lee, ch. XI",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 33.783,
+          "lat": 41.383,
+          "basis": "gazetteer",
+          "place": "Kastamonu",
+          "ref": "Lee, ch. XI",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 35.151,
+          "lat": 42.027,
+          "basis": "gazetteer",
+          "place": "Sinop",
+          "ref": "Lee, ch. XI",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "black-sea",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "lee",
+      "waypoints": [
+        {
+          "lon": 35.151,
+          "lat": 42.027,
+          "basis": "gazetteer",
+          "place": "Sinop",
+          "ref": "Lee, ch. XII",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 36.468,
+          "lat": 45.339,
+          "basis": "gazetteer",
+          "place": "Kerch",
+          "note": "Lee prints the landfall as Kirash. Modern identification, not given by the source and not checked against a specialist study.",
+          "ref": "Lee, ch. XII",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "steppe",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "lee",
+      "waypoints": [
+        {
+          "lon": 36.468,
+          "lat": 45.339,
+          "basis": "gazetteer",
+          "place": "Kerch",
+          "ref": "Lee, ch. XII",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 35.379,
+          "lat": 45.049,
+          "basis": "gazetteer",
+          "place": "Caffa (Feodosia)",
+          "ref": "Lee, ch. XII",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 35.089,
+          "lat": 45.029,
+          "basis": "gazetteer",
+          "place": "Staryi Krym (El Kiram)",
+          "ref": "Lee, ch. XII",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 39.417,
+          "lat": 47.1,
+          "basis": "gazetteer",
+          "place": "Azov (Azak)",
+          "ref": "Lee, ch. XII",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 44.15,
+          "lat": 44.783,
+          "basis": "gazetteer",
+          "place": "Majar",
+          "ref": "Lee, ch. XII",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 43.05,
+          "lat": 44.033,
+          "basis": "gazetteer",
+          "place": "Beshtau, near Pyatigorsk (Bish Tag)",
+          "note": "Joined the travelling camp of Uzbek Khan.",
+          "ref": "Lee, ch. XII",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "bulghar",
+      "mode": "land",
+      "certainty": "conjectural",
+      "source": "lee",
+      "waypoints": [
+        {
+          "lon": 49.054,
+          "lat": 54.977,
+          "basis": "gazetteer",
+          "place": "Bolghar",
+          "note": "Historians think it very unlikely that he made this northern excursion.",
+          "ref": "Lee, ch. XII",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 48.035,
+          "lat": 46.35,
+          "basis": "gazetteer",
+          "place": "Astrakhan",
+          "ref": "Lee, ch. XII",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "constantinople",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "lee",
+      "waypoints": [
+        {
+          "lon": 28.712,
+          "lat": 44.893,
+          "basis": "gazetteer",
+          "place": "Babadag (Baba Saltuk)",
+          "note": "Identification of Baba Saltuk with Babadag. The stages from Astrakhan are not mapped.",
+          "ref": "Lee, ch. XII",
+          "source": "wpbaba",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 28.96,
+          "lat": 41.01,
+          "basis": "gazetteer",
+          "place": "Constantinople",
+          "note": "Travelled with a Byzantine princess, wife of the khan, on her visit home.",
+          "stop": true,
+          "ref": "Lee, ch. XIII",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "khwarazm",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "lee",
+      "waypoints": [
+        {
+          "lon": 48.035,
+          "lat": 46.35,
+          "basis": "gazetteer",
+          "place": "Astrakhan",
+          "ref": "Lee, ch. XIII",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 51.733,
+          "lat": 47.5,
+          "basis": "gazetteer",
+          "place": "Saraijuk",
+          "ref": "Lee, ch. XIII",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 59.153,
+          "lat": 42.326,
+          "basis": "gazetteer",
+          "place": "Urgench (Khwarezm)",
+          "ref": "Lee, ch. XIII",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 64.429,
+          "lat": 39.775,
+          "basis": "gazetteer",
+          "place": "Bukhara",
+          "note": "Found the city still wrecked from the Mongol conquest.",
+          "stop": true,
+          "ref": "Lee, ch. XIII",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 66.976,
+          "lat": 39.655,
+          "basis": "gazetteer",
+          "place": "Samarkand",
+          "ref": "Lee, ch. XIII",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 65.8,
+          "lat": 38.867,
+          "basis": "gazetteer",
+          "place": "Qarshi (Nasaf)",
+          "ref": "Lee, ch. XIII",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 67.278,
+          "lat": 37.224,
+          "basis": "gazetteer",
+          "place": "Termez",
+          "ref": "Lee, ch. XIII",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 66.899,
+          "lat": 36.758,
+          "basis": "gazetteer",
+          "place": "Balkh",
+          "ref": "Lee, ch. XIII",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "khorasan",
+      "mode": "land",
+      "certainty": "conjectural",
+      "source": "lee",
+      "waypoints": [
+        {
+          "lon": 66.899,
+          "lat": 36.758,
+          "basis": "gazetteer",
+          "place": "Balkh",
+          "note": "Historians doubt the journey from here to Bastam (Dunn, cited by Wikipedia).",
+          "ref": "Lee, ch. XIII",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 62.203,
+          "lat": 34.342,
+          "basis": "gazetteer",
+          "place": "Herat",
+          "ref": "Lee, ch. XIII",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 60.623,
+          "lat": 35.244,
+          "basis": "gazetteer",
+          "place": "Jam",
+          "ref": "Lee, ch. XIII",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 59.518,
+          "lat": 36.486,
+          "basis": "gazetteer",
+          "place": "Tus",
+          "ref": "Lee, ch. XIII",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 59.606,
+          "lat": 36.297,
+          "basis": "gazetteer",
+          "place": "Mashhad",
+          "ref": "Lee, ch. XIII",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 61.158,
+          "lat": 36.545,
+          "basis": "gazetteer",
+          "place": "Sarakhs",
+          "ref": "Lee, ch. XIII",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 58.796,
+          "lat": 36.213,
+          "basis": "gazetteer",
+          "place": "Nishapur",
+          "ref": "Lee, ch. XIII",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 55.0,
+          "lat": 36.485,
+          "basis": "gazetteer",
+          "place": "Bastam",
+          "ref": "Lee, ch. XIII",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "hindu-kush",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "lee",
+      "waypoints": [
+        {
+          "lon": 68.857,
+          "lat": 36.729,
+          "basis": "gazetteer",
+          "place": "Kunduz",
+          "ref": "Lee, ch. XIII",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 69.167,
+          "lat": 35.017,
+          "basis": "gazetteer",
+          "place": "Charikar (Parwan)",
+          "ref": "Lee, ch. XIII",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 68.423,
+          "lat": 33.549,
+          "basis": "gazetteer",
+          "place": "Ghazni",
+          "ref": "Lee, ch. XIII",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 69.166,
+          "lat": 34.533,
+          "basis": "gazetteer",
+          "place": "Kabul",
+          "ref": "Lee, ch. XIII",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "indus",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "lee",
+      "waypoints": [
+        {
+          "lon": 67.859,
+          "lat": 26.419,
+          "basis": "gazetteer",
+          "place": "Sehwan (Sivastan)",
+          "note": "He reached the Indus on 12 September 1333 by modern reckoning; how he got down to Sind is uncertain.",
+          "ref": "Lee, ch. XIV",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 71.067,
+          "lat": 31.633,
+          "basis": "gazetteer",
+          "place": "Bhakkar",
+          "ref": "Lee, ch. XIV",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 71.061,
+          "lat": 29.239,
+          "basis": "gazetteer",
+          "place": "Uch",
+          "ref": "Lee, ch. XIV",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 71.471,
+          "lat": 30.198,
+          "basis": "gazetteer",
+          "place": "Multan",
+          "ref": "Lee, ch. XIV",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 74.2,
+          "lat": 30.133,
+          "basis": "gazetteer",
+          "place": "Abohar",
+          "ref": "Lee, ch. XIV",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 75.032,
+          "lat": 29.532,
+          "basis": "gazetteer",
+          "place": "Sirsa (Sarsati)",
+          "ref": "Lee, ch. XIV",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 77.217,
+          "lat": 28.667,
+          "basis": "gazetteer",
+          "place": "Delhi",
+          "note": "Served Sultan Muhammad bin Tughluq as a judge.",
+          "stop": true,
+          "ref": "Lee, ch. XVI",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "embassy",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "lee",
+      "waypoints": [
+        {
+          "lon": 77.217,
+          "lat": 28.667,
+          "basis": "gazetteer",
+          "place": "Delhi",
+          "date": "1342",
+          "note": "Set out as the sultan's envoy to China.",
+          "ref": "Lee, ch. XVII",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 77.28,
+          "lat": 26.9,
+          "basis": "gazetteer",
+          "place": "Bayana",
+          "ref": "Lee, ch. XVII",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 78.08,
+          "lat": 27.88,
+          "basis": "gazetteer",
+          "place": "Koil (Aligarh)",
+          "ref": "Lee, ch. XVII",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 79.922,
+          "lat": 27.031,
+          "basis": "gazetteer",
+          "place": "Kannauj",
+          "ref": "Lee, ch. XVII",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 78.177,
+          "lat": 26.212,
+          "basis": "gazetteer",
+          "place": "Gwalior",
+          "ref": "Lee, ch. XVII",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 78.13,
+          "lat": 24.72,
+          "basis": "gazetteer",
+          "place": "Chanderi",
+          "ref": "Lee, ch. XVII",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 75.217,
+          "lat": 19.945,
+          "basis": "gazetteer",
+          "place": "Daulatabad",
+          "ref": "Lee, ch. XVII",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 72.619,
+          "lat": 22.313,
+          "basis": "gazetteer",
+          "place": "Cambay (Khambhat)",
+          "ref": "Lee, ch. XVII",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "to-malabar",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "lee",
+      "waypoints": [
+        {
+          "lon": 72.619,
+          "lat": 22.313,
+          "basis": "gazetteer",
+          "place": "Cambay",
+          "ref": "Lee, ch. XVIII",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 72.28,
+          "lat": 21.68,
+          "basis": "gazetteer",
+          "place": "Gogha",
+          "ref": "Lee, ch. XVIII",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 72.35,
+          "lat": 21.2,
+          "basis": "shaping"
+        },
+        {
+          "lon": 72.2,
+          "lat": 20.5,
+          "basis": "shaping"
+        },
+        {
+          "lon": 72.3,
+          "lat": 19,
+          "basis": "shaping"
+        },
+        {
+          "lon": 72.9,
+          "lat": 17,
+          "basis": "shaping"
+        },
+        {
+          "lon": 73.2,
+          "lat": 15.7,
+          "basis": "shaping"
+        },
+        {
+          "lon": 73.883,
+          "lat": 15.442,
+          "basis": "gazetteer",
+          "place": "Sindabur (Goa)",
+          "ref": "Lee, ch. XVIII",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 73.6,
+          "lat": 15,
+          "basis": "shaping"
+        },
+        {
+          "lon": 74,
+          "lat": 14.3,
+          "basis": "shaping"
+        },
+        {
+          "lon": 74.444,
+          "lat": 14.28,
+          "basis": "gazetteer",
+          "place": "Honavar (Hinaur)",
+          "ref": "Lee, ch. XVIII",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 74.2,
+          "lat": 13.6,
+          "basis": "shaping"
+        },
+        {
+          "lon": 74.843,
+          "lat": 12.872,
+          "basis": "gazetteer",
+          "place": "Mangalore (Manjarun)",
+          "ref": "Lee, ch. XVIII",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 74.5,
+          "lat": 12.5,
+          "basis": "shaping"
+        },
+        {
+          "lon": 75.2,
+          "lat": 11.6,
+          "basis": "shaping"
+        },
+        {
+          "lon": 75.7,
+          "lat": 11.43,
+          "basis": "gazetteer",
+          "place": "Pantalayani (Fandaraina)",
+          "note": "Modern identification, not given by the source and not checked against a specialist study.",
+          "ref": "Lee, ch. XVIII",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 75.78,
+          "lat": 11.248,
+          "basis": "gazetteer",
+          "place": "Calicut",
+          "note": "The embassy was wrecked here before it could leave for China.",
+          "stop": true,
+          "ref": "Lee, ch. XVIII",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 75.6,
+          "lat": 10.8,
+          "basis": "shaping"
+        },
+        {
+          "lon": 75.9,
+          "lat": 9.6,
+          "basis": "shaping"
+        },
+        {
+          "lon": 76.586,
+          "lat": 8.885,
+          "basis": "gazetteer",
+          "place": "Kollam (Kawlam)",
+          "ref": "Lee, ch. XVIII",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "maldives",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "lee",
+      "waypoints": [
+        {
+          "lon": 74.444,
+          "lat": 14.28,
+          "basis": "gazetteer",
+          "place": "Honavar",
+          "ref": "Lee, ch. XIX",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 73.508,
+          "lat": 4.175,
+          "basis": "gazetteer",
+          "place": "Male, Maldives",
+          "note": "Served as a judge in the islands.",
+          "stop": true,
+          "ref": "Lee, ch. XIX",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 79.835,
+          "lat": 8.034,
+          "basis": "gazetteer",
+          "place": "Puttalam (Battala)",
+          "note": "Lee's Battala, usually read as Puttalam.",
+          "ref": "Lee, ch. XX",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "ceylon",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "lee",
+      "waypoints": [
+        {
+          "lon": 79.835,
+          "lat": 8.034,
+          "basis": "gazetteer",
+          "place": "Puttalam",
+          "ref": "Lee, ch. XX",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 80.577,
+          "lat": 7.165,
+          "basis": "gazetteer",
+          "place": "Gampola (Kankar)",
+          "note": "Kankar read as Gampola. Modern identification, not given by the source and not checked against a specialist study.",
+          "ref": "Lee, ch. XX",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 80.5,
+          "lat": 6.809,
+          "basis": "gazetteer",
+          "place": "Adam's Peak",
+          "note": "Made the pilgrimage to the footprint on the summit.",
+          "ref": "Lee, ch. XX",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 80.59,
+          "lat": 5.923,
+          "basis": "gazetteer",
+          "place": "Dondra (Dinaur)",
+          "ref": "Lee, ch. XX",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 80.216,
+          "lat": 6.033,
+          "basis": "gazetteer",
+          "place": "Galle (Kali)",
+          "ref": "Lee, ch. XX",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 79.861,
+          "lat": 6.927,
+          "basis": "gazetteer",
+          "place": "Colombo",
+          "ref": "Lee, ch. XX",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 79.835,
+          "lat": 8.034,
+          "basis": "gazetteer",
+          "place": "Puttalam",
+          "ref": "Lee, ch. XX",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "to-bengal-inland",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "lee",
+      "waypoints": [
+        {
+          "lon": 91.832,
+          "lat": 22.335,
+          "basis": "gazetteer",
+          "place": "Chittagong (Sadkawan)",
+          "note": "Sadkawan is read here as Chittagong, a modern identification.",
+          "ref": "Lee, ch. XXI",
+          "source": "wpib",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 91.867,
+          "lat": 24.9,
+          "basis": "gazetteer",
+          "place": "Sylhet (mountains of Kamru)",
+          "note": "Went to meet the holy man Shah Jalal.",
+          "ref": "Lee, ch. XXI",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 90.617,
+          "lat": 23.65,
+          "basis": "gazetteer",
+          "place": "Sonargaon",
+          "ref": "Lee, ch. XXI",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "to-sumatra",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "lee",
+      "waypoints": [
+        {
+          "lon": 91.832,
+          "lat": 22.335,
+          "basis": "gazetteer",
+          "place": "Chittagong",
+          "note": "He sailed from the Sonargaon area; the river passage down is not mapped.",
+          "ref": "Lee, ch. XXI",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 91.5,
+          "lat": 21,
+          "basis": "shaping"
+        },
+        {
+          "lon": 92.5,
+          "lat": 18,
+          "basis": "shaping"
+        },
+        {
+          "lon": 93.6,
+          "lat": 15,
+          "basis": "shaping"
+        },
+        {
+          "lon": 95.5,
+          "lat": 8,
+          "basis": "shaping"
+        },
+        {
+          "lon": 97.201,
+          "lat": 5.134,
+          "basis": "gazetteer",
+          "place": "Samudera, Sumatra",
+          "ref": "Lee, ch. XXII",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "china-south",
+      "mode": "sea",
+      "certainty": "conjectural",
+      "source": "lee",
+      "waypoints": [
+        {
+          "lon": 118.586,
+          "lat": 24.914,
+          "basis": "gazetteer",
+          "place": "Quanzhou (Zaitun)",
+          "note": "Parts of the China account are doubted. The voyage here from Sumatra passes unlocated lands and is left unmapped.",
+          "stop": true,
+          "ref": "Lee, ch. XXIII",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 118.7,
+          "lat": 24.3,
+          "basis": "shaping"
+        },
+        {
+          "lon": 117.3,
+          "lat": 23.1,
+          "basis": "shaping"
+        },
+        {
+          "lon": 114.8,
+          "lat": 22.2,
+          "basis": "shaping"
+        },
+        {
+          "lon": 113.7,
+          "lat": 22.3,
+          "basis": "shaping"
+        },
+        {
+          "lon": 113.26,
+          "lat": 23.13,
+          "basis": "gazetteer",
+          "place": "Guangzhou (Sin Kilan)",
+          "ref": "Lee, ch. XXIII",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "china-north",
+      "mode": "river",
+      "certainty": "conjectural",
+      "source": "lee",
+      "waypoints": [
+        {
+          "lon": 118.586,
+          "lat": 24.914,
+          "basis": "gazetteer",
+          "place": "Quanzhou",
+          "ref": "Lee, ch. XXIII",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 119.292,
+          "lat": 26.077,
+          "basis": "gazetteer",
+          "place": "Fuzhou (Kanjanfu)",
+          "note": "Identification from modern scholarship.",
+          "ref": "Lee, ch. XXIII",
+          "source": "wpib",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 120.168,
+          "lat": 30.25,
+          "basis": "gazetteer",
+          "place": "Hangzhou (Khansa)",
+          "note": "The account goes on to Khan Balik (Beijing). Scholars point to errors in the China account, and that stage is left unmapped.",
+          "ref": "Lee, ch. XXIII",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "return-sea",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "lee",
+      "waypoints": [
+        {
+          "lon": 75.78,
+          "lat": 11.248,
+          "basis": "gazetteer",
+          "place": "Calicut",
+          "ref": "Lee, ch. XXIV",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 54.135,
+          "lat": 17.009,
+          "basis": "gazetteer",
+          "place": "Zafar (Al-Baleed)",
+          "date": "1347-04",
+          "note": "Month and year as converted by Lee.",
+          "ref": "Lee, ch. XXIV",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 54.6,
+          "lat": 16.8,
+          "basis": "shaping"
+        },
+        {
+          "lon": 55.9,
+          "lat": 17.2,
+          "basis": "shaping"
+        },
+        {
+          "lon": 57.2,
+          "lat": 18,
+          "basis": "shaping"
+        },
+        {
+          "lon": 58.6,
+          "lat": 19.3,
+          "basis": "shaping"
+        },
+        {
+          "lon": 59.6,
+          "lat": 20.8,
+          "basis": "shaping"
+        },
+        {
+          "lon": 60.1,
+          "lat": 22.4,
+          "basis": "shaping"
+        },
+        {
+          "lon": 59.9,
+          "lat": 22.9,
+          "basis": "shaping"
+        },
+        {
+          "lon": 59,
+          "lat": 23.7,
+          "basis": "shaping"
+        },
+        {
+          "lon": 58.592,
+          "lat": 23.614,
+          "basis": "gazetteer",
+          "place": "Muscat",
+          "ref": "Lee, ch. XXIV",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 56.46,
+          "lat": 27.067,
+          "basis": "gazetteer",
+          "place": "Hormuz",
+          "ref": "Lee, ch. XXIV",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "return-land",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "lee",
+      "waypoints": [
+        {
+          "lon": 56.46,
+          "lat": 27.067,
+          "basis": "gazetteer",
+          "place": "Hormuz",
+          "ref": "Lee, ch. XXIV",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 54.342,
+          "lat": 27.683,
+          "basis": "gazetteer",
+          "place": "Lar",
+          "ref": "Lee, ch. XXIV",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 52.531,
+          "lat": 29.61,
+          "basis": "gazetteer",
+          "place": "Shiraz",
+          "ref": "Lee, ch. XXIV",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 51.675,
+          "lat": 32.653,
+          "basis": "gazetteer",
+          "place": "Isfahan",
+          "ref": "Lee, ch. XXIV",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 47.81,
+          "lat": 30.515,
+          "basis": "gazetteer",
+          "place": "Basra",
+          "ref": "Lee, ch. XXIV",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 44.34,
+          "lat": 32.029,
+          "basis": "gazetteer",
+          "place": "Najaf",
+          "ref": "Lee, ch. XXIV",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 44.4,
+          "lat": 32.03,
+          "basis": "gazetteer",
+          "place": "Kufa",
+          "ref": "Lee, ch. XXIV",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 44.366,
+          "lat": 33.315,
+          "basis": "gazetteer",
+          "place": "Baghdad",
+          "date": "1348",
+          "ref": "Lee, ch. XXIV",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 38.27,
+          "lat": 34.55,
+          "basis": "gazetteer",
+          "place": "Palmyra (Tadmor)",
+          "ref": "Lee, ch. XXIV",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 36.292,
+          "lat": 33.513,
+          "basis": "gazetteer",
+          "place": "Damascus",
+          "ref": "Lee, ch. XXIV",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 37.16,
+          "lat": 36.2,
+          "basis": "gazetteer",
+          "place": "Aleppo",
+          "ref": "Lee, ch. XXIV",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 36.292,
+          "lat": 33.513,
+          "basis": "gazetteer",
+          "place": "Damascus",
+          "note": "The Black Death was spreading through the region.",
+          "ref": "Lee, ch. XXIV",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 35.234,
+          "lat": 31.777,
+          "basis": "gazetteer",
+          "place": "Jerusalem",
+          "ref": "Lee, ch. XXIV",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 35.099,
+          "lat": 31.535,
+          "basis": "gazetteer",
+          "place": "Hebron",
+          "ref": "Lee, ch. XXIV",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 34.46,
+          "lat": 31.508,
+          "basis": "gazetteer",
+          "place": "Gaza",
+          "ref": "Lee, ch. XXIV",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 31.821,
+          "lat": 31.417,
+          "basis": "gazetteer",
+          "place": "Damietta",
+          "ref": "Lee, ch. XXIV",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 31.715,
+          "lat": 31.33,
+          "basis": "gazetteer",
+          "place": "Faraskur",
+          "ref": "Lee, ch. XXIV",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 30.467,
+          "lat": 31.05,
+          "basis": "gazetteer",
+          "place": "Damanhur",
+          "ref": "Lee, ch. XXIV",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 29.892,
+          "lat": 31.198,
+          "basis": "gazetteer",
+          "place": "Alexandria",
+          "ref": "Lee, ch. XXIV",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 31.236,
+          "lat": 30.044,
+          "basis": "gazetteer",
+          "place": "Cairo",
+          "note": "Plague was killing thousands a day in the city.",
+          "ref": "Lee, ch. XXIV",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "last-hajj-sea",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "lee",
+      "waypoints": [
+        {
+          "lon": 36.49,
+          "lat": 22.331,
+          "basis": "gazetteer",
+          "place": "Aydhab",
+          "ref": "Lee, ch. XXIV",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 39.161,
+          "lat": 21.529,
+          "basis": "gazetteer",
+          "place": "Jeddah",
+          "ref": "Lee, ch. XXIV",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "last-hajj-land",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "lee",
+      "waypoints": [
+        {
+          "lon": 39.161,
+          "lat": 21.529,
+          "basis": "gazetteer",
+          "place": "Jeddah",
+          "ref": "Lee, ch. XXIV",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 39.826,
+          "lat": 21.422,
+          "basis": "gazetteer",
+          "place": "Mecca",
+          "date": "1348",
+          "note": "Made the pilgrimage again.",
+          "ref": "Lee, ch. XXIV",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "to-fez",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "lee",
+      "waypoints": [
+        {
+          "lon": 29.892,
+          "lat": 31.198,
+          "basis": "gazetteer",
+          "place": "Alexandria",
+          "date": "1349",
+          "ref": "Lee, ch. XXIV",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 28,
+          "lat": 32.2,
+          "basis": "shaping"
+        },
+        {
+          "lon": 24.5,
+          "lat": 32.8,
+          "basis": "shaping"
+        },
+        {
+          "lon": 21,
+          "lat": 33.5,
+          "basis": "shaping"
+        },
+        {
+          "lon": 17,
+          "lat": 33.8,
+          "basis": "shaping"
+        },
+        {
+          "lon": 13,
+          "lat": 34,
+          "basis": "shaping"
+        },
+        {
+          "lon": 10.883,
+          "lat": 33.784,
+          "basis": "gazetteer",
+          "place": "Djerba",
+          "ref": "Lee, ch. XXIV",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 10.098,
+          "lat": 33.881,
+          "basis": "gazetteer",
+          "place": "Gabes",
+          "ref": "Lee, ch. XXIV",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 10.76,
+          "lat": 34.74,
+          "basis": "gazetteer",
+          "place": "Sfax",
+          "ref": "Lee, ch. XXIV",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 11.3,
+          "lat": 35.5,
+          "basis": "shaping"
+        },
+        {
+          "lon": 11.3,
+          "lat": 37.2,
+          "basis": "shaping"
+        },
+        {
+          "lon": 10.5,
+          "lat": 37.1,
+          "basis": "shaping"
+        },
+        {
+          "lon": 10.18,
+          "lat": 36.801,
+          "basis": "gazetteer",
+          "place": "Tunis",
+          "ref": "Lee, ch. XXIV",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "lee",
+      "waypoints": [
+        {
+          "lon": -1.317,
+          "lat": 34.883,
+          "basis": "gazetteer",
+          "place": "Tlemcen",
+          "ref": "Lee, ch. XXIV",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -5.003,
+          "lat": 34.043,
+          "basis": "gazetteer",
+          "place": "Fez",
+          "date": "1349",
+          "note": "Came back to Morocco after some twenty-four years away.",
+          "ref": "Lee, ch. XXIV",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -5.804,
+          "lat": 35.769,
+          "basis": "gazetteer",
+          "place": "Tangier",
+          "note": "Visited his father's tomb.",
+          "ref": "Lee, ch. XXV",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -5.3,
+          "lat": 35.887,
+          "basis": "gazetteer",
+          "place": "Ceuta",
+          "ref": "Lee, ch. XXV",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "andalus",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "lee",
+      "waypoints": [
+        {
+          "lon": -5.35,
+          "lat": 36.14,
+          "basis": "gazetteer",
+          "place": "Gibraltar",
+          "ref": "Lee, ch. XXV",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -4.883,
+          "lat": 36.511,
+          "basis": "gazetteer",
+          "place": "Marbella",
+          "ref": "Lee, ch. XXV",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -4.417,
+          "lat": 36.717,
+          "basis": "gazetteer",
+          "place": "Malaga",
+          "ref": "Lee, ch. XXV",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -3.988,
+          "lat": 37.003,
+          "basis": "gazetteer",
+          "place": "Alhama",
+          "ref": "Lee, ch. XXV",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -3.6,
+          "lat": 37.175,
+          "basis": "gazetteer",
+          "place": "Granada",
+          "note": "Here he met Ibn Juzayy, who later wrote down his account.",
+          "stop": true,
+          "ref": "Lee, ch. XXV",
+          "source": "wpib",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "sahara",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "lee",
+      "waypoints": [
+        {
+          "lon": -5.003,
+          "lat": 34.043,
+          "basis": "gazetteer",
+          "place": "Fez",
+          "ref": "Lee, ch. XXV",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -4.28,
+          "lat": 31.28,
+          "basis": "gazetteer",
+          "place": "Sijilmasa",
+          "ref": "Lee, ch. XXV",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -4.2,
+          "lat": 23,
+          "basis": "gazetteer",
+          "place": "Taghaza",
+          "date": "1352",
+          "note": "Salt-mining town where houses were built of salt.",
+          "ref": "Lee, ch. XXV",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -7.024,
+          "lat": 17.298,
+          "basis": "gazetteer",
+          "place": "Walata (Abu Latin)",
+          "ref": "Lee, ch. XXV",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "mali",
+      "mode": "land",
+      "certainty": "conjectural",
+      "source": "lee",
+      "waypoints": [
+        {
+          "lon": -7.024,
+          "lat": 17.298,
+          "basis": "gazetteer",
+          "place": "Walata",
+          "ref": "Lee, ch. XXV",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -8.384,
+          "lat": 11.38,
+          "basis": "gazetteer",
+          "place": "Capital of Mali (Niani)",
+          "note": "The site of the Mali capital is not agreed; Niani is one proposal.",
+          "stop": true,
+          "ref": "Lee, ch. XXV",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -2.999,
+          "lat": 16.773,
+          "basis": "gazetteer",
+          "place": "Timbuktu",
+          "ref": "Lee, ch. XXV",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "niger-home",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "lee",
+      "waypoints": [
+        {
+          "lon": -2.999,
+          "lat": 16.773,
+          "basis": "gazetteer",
+          "place": "Timbuktu",
+          "ref": "Lee, ch. XXV",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -0.05,
+          "lat": 16.267,
+          "basis": "gazetteer",
+          "place": "Gao",
+          "ref": "Lee, ch. XXV",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 6.783,
+          "lat": 17.509,
+          "basis": "gazetteer",
+          "place": "Takedda",
+          "date": "1353",
+          "note": "Here he was ordered back to Fez.",
+          "ref": "Lee, ch. XXV",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 5.523,
+          "lat": 22.785,
+          "basis": "gazetteer",
+          "place": "Hoggar, near Tamanrasset (Hakar)",
+          "ref": "Lee, ch. XXV",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "last-stage",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "lee",
+      "waypoints": [
+        {
+          "lon": -4.28,
+          "lat": 31.28,
+          "basis": "gazetteer",
+          "place": "Sijilmasa",
+          "ref": "Lee, ch. XXV",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -5.003,
+          "lat": 34.043,
+          "basis": "gazetteer",
+          "place": "Fez",
+          "date": "1354",
+          "note": "His travels ended at the court in Fez.",
+          "stop": true,
+          "ref": "Lee, ch. XXV",
+          "source": "wpib",
+          "coordSource": "wikidata"
+        }
+      ]
+    }
+  ]
+}

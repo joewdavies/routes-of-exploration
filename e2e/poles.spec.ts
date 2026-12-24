@@ -91,15 +91,16 @@ test('dashes keep their length from the equator to the pole', async ({ page }) =
   expect(counts[0]).toBeGreaterThan(12);
 });
 
-test('the flat map stops at the limit and offers the globe', async ({ page }) => {
-  await openWith(page, [{ points: [[90, -70], [90, -90], [100, -70]] }]);
-  await look(page, [90, -83], 1.5, 'mercator');
-  const marker = page.getByRole('button', { name: /goes to the South Pole/ });
-  await expect(marker).toHaveCount(1);
-  expect((await marker.boundingBox())!.height).toBeGreaterThanOrEqual(44);
-  await marker.click();
-  await expect(marker).toHaveCount(0);
-  expect(await page.evaluate(() => window.atlas.projection)).toBe('globe');
+test('the flat map reaches both poles, true to distance along a meridian', async ({ page }) => {
+  await openWith(page, [{ points: [[0, -60], [0, -90]] }, { certainty: 'approximate', points: [[20, 70], [20, 90]] }]);
+  await look(page, [0, 0], 0, 'flat');
+  const y = (lat: number) => page.evaluate((lat) => window.atlas.map.project(window.atlas.toMap([0, lat])).y, lat);
+  const steps = [(await y(-90)) - (await y(-80)), (await y(0)) - (await y(10)), (await y(80)) - (await y(90))];
+  for (const step of steps) expect(step).toBeCloseTo(steps[0], 3);
+  const south = await page.evaluate(() => window.atlas.map.project(window.atlas.toMap([0, -89.5])));
+  expect(await tap(page, south.x, south.y)).toEqual([0]);
+  const north = await page.evaluate(() => window.atlas.map.project(window.atlas.toMap([20, 89.5])));
+  expect(await tap(page, north.x, north.y)).toEqual([1]);
 });
 
 test('real routes load without errors', async ({ page }) => {

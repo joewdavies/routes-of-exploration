@@ -108,3 +108,110 @@ test.describe('map', () => {
     await expect(page.getByRole('heading', { name: 'Sources' })).toBeAttached();
   });
 });
+
+test.describe('phone details', () => {
+  test.use({ viewport: PHONE });
+  const handle = (page: Page) => page.locator('.handle');
+  const centre = (page: Page) => page.evaluate(() => window.atlas.map.getCenter().toArray());
+
+  for (const viewport of [PHONE, { width: 740, height: 360 }]) {
+    test(`the whole player shows while playing at ${viewport.width}px`, async ({ page }) => {
+      await page.setViewportSize(viewport);
+      for (const id of ['amundsen-south-pole-1910', 'lewis-clark-1804', 'hokulea-tahiti-1976']) {
+        await visit(page, `?expedition=${id}`);
+        await page.getByRole('button', { name: 'Play journey' }).click();
+        await expect(page.locator('#panel')).not.toHaveClass(/open/);
+        await expect.poll(async () => {
+          const box = (await page.getByRole('button', { name: 'Stop' }).boundingBox())!;
+          return box.y + box.height;
+        }, id).toBeLessThanOrEqual(viewport.height);
+      }
+    });
+  }
+
+  test('going to a stop survives closing the sheet', async ({ page }) => {
+    await visit(page, '?expedition=ross-antarctic-1839');
+    await page.getByRole('button', { name: /^Port Louis/ }).click();
+    await expect.poll(async () => Math.round((await centre(page))[1])).toBe(-52);
+    await handle(page).click();
+    await page.waitForTimeout(600);
+    expect(Math.round((await centre(page))[1])).toBe(-52);
+  });
+
+  test('turning the phone fits the map to the new space', async ({ page }) => {
+    await visit(page, '?expedition=ross-antarctic-1839');
+    await page.setViewportSize({ width: 740, height: 360 });
+    await expect.poll(async () => page.evaluate(() => {
+      const covered = window.innerHeight - document.querySelector('#panel')!.getBoundingClientRect().top;
+      return Math.abs(window.atlas.map.getPadding().bottom! - covered);
+    })).toBeLessThan(2);
+  });
+
+  test('the handle can be dragged, then tapped', async ({ page }) => {
+    await visit(page);
+    const panel = page.locator('#panel');
+    // A touch drag: no click follows it.
+    await handle(page).evaluate((e) => {
+      e.setPointerCapture = () => {};
+      e.dispatchEvent(new PointerEvent('pointerdown', { clientY: 600 }));
+      e.dispatchEvent(new PointerEvent('pointerup', { clientY: 300 }));
+    });
+    await expect(panel).toHaveClass(/open/);
+    await page.waitForTimeout(400);
+    await handle(page).click();
+    await expect(panel).not.toHaveClass(/open/);
+  });
+
+  test('the flat map shows a polar expedition clear of the sheet', async ({ page }) => {
+    await visit(page, '?map=flat&expedition=amundsen-south-pole-1910');
+    const [pole, sheet] = await page.evaluate(() => [
+      window.atlas.map.project(window.atlas.toMap([-163.6, -90])).y,
+      document.querySelector('#panel')!.getBoundingClientRect().top,
+    ]);
+    expect(pole).toBeLessThan(sheet);
+  });
+});
+
+test.describe('state', () => {
+  test.use({ viewport: DESKTOP });
+
+  test('switching to the flat map ends playback', async ({ page }) => {
+    await visit(page, '?expedition=ross-antarctic-1839');
+    await page.getByRole('button', { name: 'Play journey' }).click();
+    await page.getByRole('button', { name: 'Flat map' }).click();
+    await expect(page.getByRole('button', { name: 'Play journey' })).toBeVisible();
+    await expect(page.locator('.journey-head')).toHaveCount(0);
+  });
+
+  test('no route stays highlighted after going back or filtering it out', async ({ page }) => {
+    const { features } = await (await page.request.get('/data/routes.json')).json();
+    const names = (await (await page.request.get('/data/index.json')).json()).map((e: { name: string }) => e.name);
+    const highlighted = async () => (await legs()).map((id) => names[features[id].properties.expedition]);
+    const legs = () => page.evaluate(() =>
+      [...Array(200).keys()].filter((id) => window.atlas.map.getFeatureState({ source: 'routes', id })?.status === 'selected'));
+    await visit(page);
+    await page.getByRole('button', { name: /Ross's Antarctic/ }).click();
+    expect(await highlighted()).not.toEqual([]);
+    await page.keyboard.press('Escape');
+    expect(await highlighted()).toEqual([]);
+    await page.getByRole('searchbox').focus();
+    await page.getByRole('button', { name: /Amundsen/ }).hover();
+    await page.keyboard.type('erebus');
+    await expect(page.locator('.list li')).toHaveCount(2);
+    // The shorter list may have moved a match under the mouse, which is then rightly shown.
+    expect(await highlighted()).not.toContain("Amundsen's South Pole Expedition");
+  });
+
+  test('the story is not reloaded when the map arrives after it', async ({ page }) => {
+    let release = () => {};
+    const held = new Promise<void>((resolve) => (release = resolve));
+    await page.route('**/data/routes.json', async (r) => { await held; await r.continue(); });
+    await page.goto('/?expedition=ross-antarctic-1839#test');
+    await expect(page.getByRole('heading', { name: 'Sources' })).toBeAttached();
+    await expect(page.getByRole('button', { name: 'Play journey' })).toBeDisabled();
+    await page.locator('.sources a').first().focus();
+    release();
+    await expect(page.getByRole('button', { name: 'Play journey' })).toBeEnabled();
+    await expect(page.locator('.sources a').first()).toBeFocused();
+  });
+});

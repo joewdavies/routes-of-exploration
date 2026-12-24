@@ -1,0 +1,989 @@
+{
+  "id": "xuanzang-india-0629",
+  "name": "Xuanzang's journey to India",
+  "leader": "Xuanzang",
+  "people": [
+    {
+      "name": "Qu Wentai",
+      "role": "king of Gaochang, who supplied letters and support for the road west"
+    },
+    {
+      "name": "Prajnakara",
+      "role": "monk who travelled with him from Balkh to Bamiyan"
+    },
+    {
+      "name": "Silabhadra",
+      "role": "his teacher at Nalanda"
+    },
+    {
+      "name": "Harsha (Siladitya)",
+      "role": "king who hosted him at Kannauj and Prayag and provided the escort home"
+    }
+  ],
+  "ships": [],
+  "startYear": 629,
+  "endYear": 645,
+  "regions": [
+    "asia"
+  ],
+  "summary": "A Chinese monk left Chang'an without official permission to study Buddhist texts where they were composed. He followed the oasis roads and crossed the Tian Shan and Hindu Kush, spent years in India, chiefly at the great monastery of Nalanda, and came home through the Pamirs and Khotan. He travelled through a well-connected world of kings, merchants and monasteries. The departure year is disputed: most accounts give 629, some 627 or 630.",
+  "outcome": "He reached Chang'an in spring 645 with relics, images and hundreds of Sanskrit manuscripts, and spent the rest of his life translating them.",
+  "sources": [
+    {
+      "id": "life",
+      "title": "The Life of Hiuen-Tsiang, by the Shaman Hwui Li, translated by Samuel Beal (1911 edition)",
+      "url": "https://archive.org/details/in.ernet.dli.2015.39398",
+      "licence": "Public domain",
+      "author": "Hui Li; Samuel Beal (translator)",
+      "year": 1911
+    },
+    {
+      "id": "wpx",
+      "title": "Wikipedia: Xuanzang (facts only, no text copied)",
+      "url": "https://en.wikipedia.org/wiki/Xuanzang",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "wikidata",
+      "title": "Wikidata, coordinate locations (P625)",
+      "url": "https://www.wikidata.org/",
+      "licence": "CC0 1.0"
+    }
+  ],
+  "legs": [
+    {
+      "id": "china",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "life",
+      "waypoints": [
+        {
+          "lon": 108.858,
+          "lat": 34.308,
+          "basis": "gazetteer",
+          "place": "Chang'an",
+          "date": "0629",
+          "note": "Set out from the Tang capital. Beal gives 629 or 630 in different places; some scholars argue for 627.",
+          "stop": true,
+          "ref": "Beal, Life, Book I",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 105.731,
+          "lat": 34.581,
+          "basis": "gazetteer",
+          "place": "Tianshui (Tsin-chow)",
+          "ref": "Beal, Life, Book I",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 103.832,
+          "lat": 36.062,
+          "basis": "gazetteer",
+          "place": "Lanzhou (Lan-chow)",
+          "ref": "Beal, Life, Book I",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 102.633,
+          "lat": 37.928,
+          "basis": "gazetteer",
+          "place": "Wuwei (Liang-chow)",
+          "note": "The governor, enforcing a ban on leaving the empire, told him to turn back; he went on in secret.",
+          "ref": "Beal, Life, Book I",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 95.781,
+          "lat": 40.515,
+          "basis": "gazetteer",
+          "place": "Guazhou (Kwa-chow)",
+          "note": "The source puts the Jade Gate barrier of his day on a river north of here.",
+          "ref": "Beal, Life, Book I",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 93.515,
+          "lat": 42.832,
+          "basis": "gazetteer",
+          "place": "Hami (I-gu)",
+          "note": "Reached after nearly dying of thirst in the desert.",
+          "ref": "Beal, Life, Book I",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 89.529,
+          "lat": 42.853,
+          "basis": "gazetteer",
+          "place": "Gaochang, near Turfan (Kau-chang)",
+          "note": "King Qu Wentai pressed him to stay, then equipped him for the journey.",
+          "stop": true,
+          "ref": "Beal, Life, Book I",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "tarim-north",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "life",
+      "waypoints": [
+        {
+          "lon": 89.529,
+          "lat": 42.853,
+          "basis": "gazetteer",
+          "place": "Gaochang",
+          "ref": "Beal, Life, Book II",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 86.567,
+          "lat": 42.05,
+          "basis": "gazetteer",
+          "place": "Karashahr (O-ki-ni)",
+          "ref": "Beal, Life, Book II",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 82.9,
+          "lat": 41.65,
+          "basis": "gazetteer",
+          "place": "Kucha (Kiu-chi)",
+          "ref": "Beal, Life, Book II",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 80.25,
+          "lat": 41.166,
+          "basis": "gazetteer",
+          "place": "Aksu (Poh-luh-kia)",
+          "ref": "Beal, Life, Book II",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "tian-shan",
+      "mode": "land",
+      "certainty": "conjectural",
+      "source": "life",
+      "waypoints": [
+        {
+          "lon": 80.25,
+          "lat": 41.166,
+          "basis": "gazetteer",
+          "place": "Aksu",
+          "ref": "Beal, Life, Book II",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 78.408,
+          "lat": 41.408,
+          "basis": "gazetteer",
+          "place": "Bedel Pass (the \"Ling Mountain\")",
+          "note": "The source names only an ice mountain. Bedel is a modern identification; Beal proposed the Muzart Pass.",
+          "ref": "Beal, Life, Book II",
+          "source": "life",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 77.25,
+          "lat": 42.417,
+          "basis": "gazetteer",
+          "place": "Issyk-Kul (the \"clear lake\")",
+          "ref": "Beal, Life, Book II",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "transoxiana",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "life",
+      "waypoints": [
+        {
+          "lon": 77.25,
+          "lat": 42.417,
+          "basis": "gazetteer",
+          "place": "Issyk-Kul",
+          "ref": "Beal, Life, Book II",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 75.267,
+          "lat": 42.8,
+          "basis": "gazetteer",
+          "place": "Suyab (Su-ye)",
+          "note": "Met the khan of the western Turks, who gave him an interpreter and letters.",
+          "stop": true,
+          "ref": "Beal, Life, Book II",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 71.367,
+          "lat": 42.883,
+          "basis": "gazetteer",
+          "place": "Taraz (Ta-la-sse)",
+          "ref": "Beal, Life, Book II",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 69.28,
+          "lat": 41.311,
+          "basis": "gazetteer",
+          "place": "Tashkent (Che-shi)",
+          "ref": "Beal, Life, Book II",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 66.976,
+          "lat": 39.655,
+          "basis": "gazetteer",
+          "place": "Samarkand (Sa-mo-kien)",
+          "note": "The king and people followed fire worship, the account says.",
+          "stop": true,
+          "ref": "Beal, Life, Book II",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 66.833,
+          "lat": 39.05,
+          "basis": "gazetteer",
+          "place": "Shahrisabz (Kesh)",
+          "ref": "Beal, Life, Book II",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 66.907,
+          "lat": 38.222,
+          "basis": "gazetteer",
+          "place": "Iron Gates",
+          "note": "The defile marked the edge of Turkic territory towards Tukhara.",
+          "ref": "Beal, Life, Book II",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 68.857,
+          "lat": 36.729,
+          "basis": "gazetteer",
+          "place": "Kunduz (Hwo)",
+          "ref": "Beal, Life, Book II",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 66.899,
+          "lat": 36.758,
+          "basis": "gazetteer",
+          "place": "Balkh (Po-ho)",
+          "ref": "Beal, Life, Book II",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 67.817,
+          "lat": 34.817,
+          "basis": "gazetteer",
+          "place": "Bamiyan (Fan-yen-na)",
+          "note": "Saw the colossal standing Buddhas cut into the cliff.",
+          "stop": true,
+          "ref": "Beal, Life, Book II",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "gandhara-kashmir",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "life",
+      "waypoints": [
+        {
+          "lon": 67.817,
+          "lat": 34.817,
+          "basis": "gazetteer",
+          "place": "Bamiyan",
+          "ref": "Beal, Life, Book II",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 69.233,
+          "lat": 34.933,
+          "basis": "gazetteer",
+          "place": "Bagram (capital of Kapisa)",
+          "note": "Modern identification, not given by the source and not checked against a specialist study.",
+          "ref": "Beal, Life, Book II",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 70.209,
+          "lat": 34.668,
+          "basis": "gazetteer",
+          "place": "Laghman (Lan-po)",
+          "ref": "Beal, Life, Book II",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 70.453,
+          "lat": 34.43,
+          "basis": "gazetteer",
+          "place": "Jalalabad (Nagarahara)",
+          "ref": "Beal, Life, Book II",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 70.469,
+          "lat": 34.366,
+          "basis": "gazetteer",
+          "place": "Hadda",
+          "ref": "Beal, Life, Book II",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 71.567,
+          "lat": 34.014,
+          "basis": "gazetteer",
+          "place": "Peshawar (Purushapura)",
+          "note": "Capital of Gandhara.",
+          "stop": true,
+          "ref": "Beal, Life, Book II",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 72.36,
+          "lat": 34.772,
+          "basis": "gazetteer",
+          "place": "Swat valley (Udyana)",
+          "ref": "Beal, Life, Book II",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 72.787,
+          "lat": 33.746,
+          "basis": "gazetteer",
+          "place": "Taxila (Takshasila)",
+          "ref": "Beal, Life, Book II",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 74.806,
+          "lat": 34.091,
+          "basis": "gazetteer",
+          "place": "Kashmir (near Srinagar)",
+          "note": "Stayed to study and to have texts copied.",
+          "stop": true,
+          "ref": "Beal, Life, Book II",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 74.3,
+          "lat": 33.38,
+          "basis": "gazetteer",
+          "place": "Rajouri (Rajapuri)",
+          "ref": "Beal, Life, Book II",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 74.533,
+          "lat": 32.5,
+          "basis": "gazetteer",
+          "place": "Sialkot (Sakala)",
+          "note": "Sakala is usually identified with Sialkot.",
+          "ref": "Beal, Life, Book II",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "to-kannauj",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "life",
+      "waypoints": [
+        {
+          "lon": 74.533,
+          "lat": 32.5,
+          "basis": "gazetteer",
+          "place": "Sialkot",
+          "ref": "Beal, Life, Book II",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 75.579,
+          "lat": 31.326,
+          "basis": "gazetteer",
+          "place": "Jalandhar",
+          "ref": "Beal, Life, Book II",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 77.674,
+          "lat": 27.492,
+          "basis": "gazetteer",
+          "place": "Mathura",
+          "ref": "Beal, Life, Book II",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 76.825,
+          "lat": 29.969,
+          "basis": "gazetteer",
+          "place": "Thanesar (Sthanvisvara)",
+          "ref": "Beal, Life, Book II",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 79.271,
+          "lat": 27.334,
+          "basis": "gazetteer",
+          "place": "Sankissa (Kapittha)",
+          "ref": "Beal, Life, Book II",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 79.922,
+          "lat": 27.031,
+          "basis": "gazetteer",
+          "place": "Kannauj (Kanyakubja)",
+          "note": "Capital of King Harsha.",
+          "stop": true,
+          "ref": "Beal, Life, Book II",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "holy-places",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "life",
+      "waypoints": [
+        {
+          "lon": 79.922,
+          "lat": 27.031,
+          "basis": "gazetteer",
+          "place": "Kannauj",
+          "ref": "Beal, Life, Book III",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 82.204,
+          "lat": 26.799,
+          "basis": "gazetteer",
+          "place": "Ayodhya",
+          "ref": "Beal, Life, Book III",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 81.85,
+          "lat": 25.45,
+          "basis": "gazetteer",
+          "place": "Prayag (Allahabad)",
+          "ref": "Beal, Life, Book III",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 81.393,
+          "lat": 25.339,
+          "basis": "gazetteer",
+          "place": "Kaushambi",
+          "ref": "Beal, Life, Book III",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 82.051,
+          "lat": 27.517,
+          "basis": "gazetteer",
+          "place": "Shravasti",
+          "ref": "Beal, Life, Book III",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 83.055,
+          "lat": 27.576,
+          "basis": "gazetteer",
+          "place": "Kapilavastu",
+          "note": "The site of ancient Kapilavastu is disputed.",
+          "ref": "Beal, Life, Book III",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 83.889,
+          "lat": 26.74,
+          "basis": "gazetteer",
+          "place": "Kushinagar",
+          "note": "Where the Buddha died.",
+          "ref": "Beal, Life, Book III",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 83.021,
+          "lat": 25.381,
+          "basis": "gazetteer",
+          "place": "Sarnath, near Varanasi",
+          "ref": "Beal, Life, Book III",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 83.567,
+          "lat": 25.583,
+          "basis": "gazetteer",
+          "place": "Ghazipur (Chen-chu)",
+          "note": "Identification given by Beal.",
+          "ref": "Beal, Life, Book III",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 85.126,
+          "lat": 25.987,
+          "basis": "gazetteer",
+          "place": "Vaishali",
+          "ref": "Beal, Life, Book III",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 85.141,
+          "lat": 25.61,
+          "basis": "gazetteer",
+          "place": "Pataliputra (Patna)",
+          "ref": "Beal, Life, Book III",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 84.993,
+          "lat": 24.695,
+          "basis": "gazetteer",
+          "place": "Bodh Gaya",
+          "note": "Worshipped at the Bodhi tree.",
+          "stop": true,
+          "ref": "Beal, Life, Book III",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 85.444,
+          "lat": 25.137,
+          "basis": "gazetteer",
+          "place": "Nalanda",
+          "note": "Studied under Silabhadra at the great monastery.",
+          "stop": true,
+          "ref": "Beal, Life, Book III",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "east-coast",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "life",
+      "waypoints": [
+        {
+          "lon": 85.444,
+          "lat": 25.137,
+          "basis": "gazetteer",
+          "place": "Nalanda",
+          "ref": "Beal, Life, Book IV",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 86.465,
+          "lat": 25.381,
+          "basis": "gazetteer",
+          "place": "Munger (Hiranyaparvata)",
+          "note": "Modern identification, not given by the source and not checked against a specialist study.",
+          "ref": "Beal, Life, Book IV",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 87.017,
+          "lat": 25.25,
+          "basis": "gazetteer",
+          "place": "Bhagalpur (Champa)",
+          "ref": "Beal, Life, Book IV",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 89.343,
+          "lat": 24.961,
+          "basis": "gazetteer",
+          "place": "Mahasthangarh (Pundravardhana)",
+          "ref": "Beal, Life, Book IV",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 87.917,
+          "lat": 22.3,
+          "basis": "gazetteer",
+          "place": "Tamluk (Tamralipti)",
+          "note": "Here he heard of the sea route to Sri Lanka.",
+          "ref": "Beal, Life, Book IV",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "to-kanchi",
+      "mode": "land",
+      "certainty": "conjectural",
+      "source": "life",
+      "waypoints": [
+        {
+          "lon": 87.917,
+          "lat": 22.3,
+          "basis": "gazetteer",
+          "place": "Tamluk",
+          "ref": "Beal, Life, Book IV",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 85.07,
+          "lat": 19.38,
+          "basis": "gazetteer",
+          "place": "Ganjam (Konyodha)",
+          "note": "Beal offers Ganjam with a question mark.",
+          "ref": "Beal, Life, Book IV",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 80.357,
+          "lat": 16.576,
+          "basis": "gazetteer",
+          "place": "Amaravati (Dhanyakataka)",
+          "note": "Modern identification, not given by the source and not checked against a specialist study.",
+          "ref": "Beal, Life, Book IV",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 79.708,
+          "lat": 12.831,
+          "basis": "gazetteer",
+          "place": "Kanchipuram",
+          "note": "Met monks from Sri Lanka and did not cross to the island. The road from the north-east is given as bearings and distances to kingdoms that are hard to place.",
+          "stop": true,
+          "ref": "Beal, Life, Book IV",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "western-india",
+      "mode": "land",
+      "certainty": "conjectural",
+      "source": "life",
+      "waypoints": [
+        {
+          "lon": 73.783,
+          "lat": 20,
+          "basis": "gazetteer",
+          "place": "Nashik region (Maharashtra)",
+          "note": "The Maharashtra capital is not securely identified.",
+          "ref": "Beal, Life, Book IV",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 72.967,
+          "lat": 21.7,
+          "basis": "gazetteer",
+          "place": "Bharuch",
+          "ref": "Beal, Life, Book IV",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 71.879,
+          "lat": 21.888,
+          "basis": "gazetteer",
+          "place": "Vallabhi",
+          "note": "Order and extent of the western circuit are uncertain.",
+          "ref": "Beal, Life, Book IV",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 75.777,
+          "lat": 23.183,
+          "basis": "gazetteer",
+          "place": "Ujjain",
+          "ref": "Beal, Life, Book IV",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 71.471,
+          "lat": 30.198,
+          "basis": "gazetteer",
+          "place": "Multan",
+          "ref": "Beal, Life, Book IV",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "prayag-assembly",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "life",
+      "waypoints": [
+        {
+          "lon": 85.444,
+          "lat": 25.137,
+          "basis": "gazetteer",
+          "place": "Nalanda",
+          "ref": "Beal, Life, Books IV-V",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 79.922,
+          "lat": 27.031,
+          "basis": "gazetteer",
+          "place": "Kannauj",
+          "note": "Debated before King Harsha.",
+          "ref": "Beal, Life, Book V",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 81.85,
+          "lat": 25.45,
+          "basis": "gazetteer",
+          "place": "Prayag",
+          "note": "Attended Harsha's great almsgiving assembly, then asked leave to go home.",
+          "stop": true,
+          "ref": "Beal, Life, Book V",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "homeward-india",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "life",
+      "waypoints": [
+        {
+          "lon": 81.85,
+          "lat": 25.45,
+          "basis": "gazetteer",
+          "place": "Prayag",
+          "ref": "Beal, Life, Book V",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 81.393,
+          "lat": 25.339,
+          "basis": "gazetteer",
+          "place": "Kaushambi",
+          "ref": "Beal, Life, Book V",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 75.579,
+          "lat": 31.326,
+          "basis": "gazetteer",
+          "place": "Jalandhar",
+          "ref": "Beal, Life, Book V",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 72.787,
+          "lat": 33.746,
+          "basis": "gazetteer",
+          "place": "Taxila",
+          "note": "Just beyond here the boat crossing the Indus was nearly swamped and manuscripts were lost.",
+          "ref": "Beal, Life, Book V",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 70.209,
+          "lat": 34.668,
+          "basis": "gazetteer",
+          "place": "Laghman (Lan-po)",
+          "ref": "Beal, Life, Book V",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 70.606,
+          "lat": 32.989,
+          "basis": "gazetteer",
+          "place": "Bannu (Varana)",
+          "note": "Reading Varana as Bannu is a modern identification, not checked against a specialist study.",
+          "ref": "Beal, Life, Book V",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 69.233,
+          "lat": 34.933,
+          "basis": "gazetteer",
+          "place": "Bagram (Kapisa)",
+          "ref": "Beal, Life, Book V",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "hindu-kush",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "life",
+      "waypoints": [
+        {
+          "lon": 69.233,
+          "lat": 34.933,
+          "basis": "gazetteer",
+          "place": "Bagram",
+          "ref": "Beal, Life, Book V",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 69.177,
+          "lat": 35.628,
+          "basis": "gazetteer",
+          "place": "Andarab",
+          "ref": "Beal, Life, Book V",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 69.665,
+          "lat": 35.905,
+          "basis": "gazetteer",
+          "place": "Khost",
+          "ref": "Beal, Life, Book V",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 68.857,
+          "lat": 36.729,
+          "basis": "gazetteer",
+          "place": "Kunduz",
+          "ref": "Beal, Life, Book V",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 70.583,
+          "lat": 37.122,
+          "basis": "gazetteer",
+          "place": "Badakhshan (near Fayzabad)",
+          "ref": "Beal, Life, Book V",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "pamir",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "life",
+      "waypoints": [
+        {
+          "lon": 70.583,
+          "lat": 37.122,
+          "basis": "gazetteer",
+          "place": "Badakhshan",
+          "ref": "Beal, Life, Book V",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 72.317,
+          "lat": 36.949,
+          "basis": "gazetteer",
+          "place": "Khandud, Wakhan (Hwan-to)",
+          "note": "Capital of Ta-mo-si-tie-ti. Modern identification, not given by the source and not checked against a specialist study.",
+          "ref": "Beal, Life, Book V",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 73.725,
+          "lat": 37.45,
+          "basis": "gazetteer",
+          "place": "Zorkul (the great Pamir lake)",
+          "note": "The source does not name the lake; Zorkul is a modern identification.",
+          "ref": "Beal, Life, Book V",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 75.234,
+          "lat": 37.783,
+          "basis": "gazetteer",
+          "place": "Tashkurgan (Kie-p'an-to)",
+          "coordSource": "wikidata",
+          "note": "Modern identification, not given by the source and not checked against a specialist study.",
+          "ref": "Beal, Life, Book V"
+        },
+        {
+          "lon": 75.983,
+          "lat": 39.45,
+          "basis": "gazetteer",
+          "place": "Kashgar (Kie-sha)",
+          "note": "Order of the Pamir states and Kashgar follows the Life.",
+          "ref": "Beal, Life, Book V",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 77.25,
+          "lat": 38.414,
+          "basis": "gazetteer",
+          "place": "Yarkand (Cho-kiu-kia)",
+          "note": "Beal gives this identification with a question mark.",
+          "ref": "Beal, Life, Book V",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 79.933,
+          "lat": 37.101,
+          "basis": "gazetteer",
+          "place": "Khotan",
+          "note": "Waited some months for the emperor's permission to return.",
+          "stop": true,
+          "ref": "Beal, Life, Book V",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "silk-road-home",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "life",
+      "waypoints": [
+        {
+          "lon": 79.933,
+          "lat": 37.101,
+          "basis": "gazetteer",
+          "place": "Khotan",
+          "ref": "Beal, Life, Book V",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 82.772,
+          "lat": 37.823,
+          "basis": "gazetteer",
+          "place": "Niya (Ni-jang)",
+          "ref": "Beal, Life, Book V",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 85.524,
+          "lat": 38.131,
+          "basis": "gazetteer",
+          "place": "Qiemo (Che-mo-t'o)",
+          "ref": "Beal, Life, Book V",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 88.168,
+          "lat": 39.018,
+          "basis": "gazetteer",
+          "place": "Ruoqiang district (Na-fo-po, Loulan)",
+          "ref": "Beal, Life, Book V",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 94.664,
+          "lat": 40.141,
+          "basis": "gazetteer",
+          "place": "Dunhuang (Sha-chow)",
+          "note": "Sent word ahead to the emperor, and reached Chang'an in spring 645. The source names no stations on that last stretch.",
+          "stop": true,
+          "ref": "Beal, Life, Book V",
+          "coordSource": "wikidata"
+        }
+      ]
+    }
+  ]
+}

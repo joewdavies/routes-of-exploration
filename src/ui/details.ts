@@ -15,6 +15,7 @@ export class Details {
   readonly element = h('section', { class: 'details', 'aria-labelledby': 'expedition-name' });
   private heading = h('h2');
   private playButton = h('button');
+  private hasMap = false;
   private body = h('div', { class: 'scroll' });
   private readonly caption = h('p', { class: 'caption', role: 'status' });
 
@@ -41,9 +42,15 @@ export class Details {
   }
 
   show(story: Expedition): void {
-    this.playButton.disabled = false;
+    this.playButton.setAttribute('data-needs-map', '');
+    this.playButton.disabled = !this.hasMap;
     const certainties = new Set(story.legs.map((l) => l.certainty));
-    const stops = story.legs.flatMap((l) => l.waypoints.filter((w) => w.stop));
+    // Parties that split up start from the same stop; list it once.
+    const listed = new Set<string>();
+    const stops = story.legs.flatMap((l) => l.waypoints).filter((w) => {
+      const key = `${w.place} ${w.date}`;
+      return w.stop && !listed.has(key) && listed.add(key);
+    });
     this.body.replaceChildren(
       h('p', { class: 'story' }, story.summary),
       h('p', { class: 'story' }, story.outcome),
@@ -54,7 +61,7 @@ export class Details {
       h('h3', {}, 'Stops'),
       h('ol', { class: 'stops' }, ...stops.map((w) =>
         h('li', {},
-          h('button', { type: 'button', onclick: () => this.actions.goTo(w.lon, w.lat) },
+          h('button', { type: 'button', 'data-needs-map': true, disabled: !this.hasMap, onclick: () => this.actions.goTo(w.lon, w.lat) },
             h('span', { class: 'place' }, w.place ?? 'At sea'),
             w.date && h('span', { class: 'date' }, formatDate(w.date))),
           w.note && h('p', {}, w.note)))),
@@ -71,6 +78,12 @@ export class Details {
     this.body.replaceChildren(
       h('p', {}, 'The story did not load. Check your connection.'),
       h('button', { type: 'button', class: 'button', onclick: this.actions.retry }, 'Try again'));
+  }
+
+  /** Play and the stops act on the map, so they wait for it. */
+  setMapReady(): void {
+    this.hasMap = true;
+    for (const button of this.element.querySelectorAll<HTMLButtonElement>('[data-needs-map]')) button.disabled = false;
   }
 
   setPlaying(playing: boolean, caption = ''): void {

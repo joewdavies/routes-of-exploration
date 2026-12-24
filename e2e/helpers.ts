@@ -32,7 +32,7 @@ export async function look(page: Page, center: [number, number], zoom: number, p
       if (atlas.projection !== projection) atlas.setProjection(projection);
       const idle = new Promise((resolve) => atlas.map.once('idle', resolve));
       // Without the space kept for the panel, so the centre is the middle of the page.
-      atlas.map.jumpTo({ center, zoom, padding: { top: 0, right: 0, bottom: 0, left: 0 } });
+      atlas.map.jumpTo({ center: atlas.toMap(center), zoom, padding: { top: 0, right: 0, bottom: 0, left: 0 } });
       atlas.map.triggerRepaint();
       await idle;
     },

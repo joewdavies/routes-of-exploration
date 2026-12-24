@@ -14,6 +14,13 @@ export function buildTools(container: HTMLElement, onProjection: () => void): { 
         h('li', {}, swatch('documented'), 'Documented'),
         h('li', {}, swatch('approximate'), 'Approximate'),
         h('li', {}, swatch('conjectural'), 'Conjectural'))));
+  const flatNote = h('p', { class: 'note' }, 'On this flat map, north–south distances are true. East–west distances stretch towards the poles.');
+  key.querySelector('div')!.append(flatNote);
   container.append(projection, key);
-  return { setFlat: (flat) => (projection.textContent = flat ? 'Globe' : 'Flat map') };
+  return {
+    setFlat: (flat) => {
+      projection.textContent = flat ? 'Globe' : 'Flat map';
+      flatNote.hidden = !flat;
+    },
+  };
 }

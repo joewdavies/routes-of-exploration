@@ -1,6 +1,6 @@
 import type { FeatureCollection, MultiLineString, Position } from 'geojson';
 
-/** MapLibre's Mercator sources end here; anything closer to a pole is drawn by the polar layer. */
+/** MapLibre's sources end here; on the globe, anything closer to a pole is drawn by the polar layer. */
 export const MERCATOR_LIMIT = 85.051129;
 
 /** The full record, loaded when an expedition is opened. */

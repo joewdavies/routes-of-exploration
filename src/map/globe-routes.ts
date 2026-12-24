@@ -3,6 +3,7 @@ import type { CustomLayerInterface, CustomRenderMethodInput, Map as MapLibreMap 
 import { MERCATOR_LIMIT, type Certainty, type Routes } from '../data/types.ts';
 import { buildRibbon, FLOATS_PER_VERTEX, type Ribbon } from '../geo/ribbon.ts';
 import type { GlobeView } from '../geo/pick.ts';
+import { withoutRetraced } from '../geo/retrace.ts';
 import { eraOf } from '../data/eras.ts';
 import { CASING_COLOR, CASING_WIDTH, DASH, OPACITY, WIDTH, type Status } from './route-style.ts';
 
@@ -92,7 +93,7 @@ interface Drawable {
   color: string;
   firstIndex: number;
   indexCount: number;
-  /** The whole leg, for playback, where the native layer would draw most of it. */
+  /** The whole leg, for playback, including what is otherwise left to the native layer or to an earlier leg. */
   playbackOnly: boolean;
 }
 
@@ -115,6 +116,7 @@ export class GlobeRoutes {
     routes: Routes,
     private readonly statusOf: (leg: number) => Status,
   ) {
+    const once = new Map(withoutRetraced(routes).features.map((f) => [f.id, f.geometry.coordinates]));
     for (const { id, properties, geometry } of routes.features) {
       const add = (lines: Position[][], playbackOnly: boolean) => {
         const firstIndex = this.ribbon.indices.length;
@@ -126,10 +128,10 @@ export class GlobeRoutes {
       };
       if (properties.certainty === 'documented') {
         add(properties.beyond.map((i) => geometry.coordinates[i]), false);
-        add(geometry.coordinates, true);
       } else {
-        add(geometry.coordinates, false);
+        add(once.get(id) ?? [], false);
       }
+      add(geometry.coordinates, true);
     }
   }
 
@@ -237,10 +239,15 @@ export class GlobeRoutes {
       const status = this.statusOf(d.leg);
       const playing = status === 'playing';
       if (status === 'hidden' || (d.playbackOnly && !playing)) continue;
-      const front = status === 'selected' || playing;
-      if (front === (pass === 'routes')) continue;
-      // While playing, a solid leg is drawn whole by its playback copy, so skip its polar part.
-      if (playing && !d.playbackOnly && d.certainty === 'documented') continue;
+      if (playing && pass === 'routes') {
+        // What lies ahead stays visible, faintly, like the solid legs in the native layer.
+        gl.uniform1f(uniforms.u_travelled, FULL_LENGTH);
+        if (!d.playbackOnly) stroke(d, WIDTH.faded, d.color, OPACITY.faded, DASH[d.certainty]);
+        continue;
+      }
+      if ((status === 'selected' || playing) === (pass === 'routes')) continue;
+      // While playing, a leg is drawn whole by its playback copy.
+      if (playing && !d.playbackOnly) continue;
       gl.uniform1f(uniforms.u_travelled, playing ? (this.travelled.get(d.leg) ?? 0) : FULL_LENGTH);
       if (pass === 'casing') stroke(d, CASING_WIDTH, CASING_COLOR, 1, DASH.documented);
       else stroke(d, WIDTH[status], d.color, OPACITY[status], DASH[d.certainty]);

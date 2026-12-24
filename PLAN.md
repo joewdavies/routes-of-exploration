@@ -7,10 +7,9 @@ Single tracker for the project. Keep under a page; update at each handover.
 | Task | Owner | Status |
 |---|---|---|
 | 1. Foundation: schema, pipeline, polar rendering, Ross, Amundsen, Cook | lead | done, reviewed |
-| 2. Data: Franklin, Nansen, Lewis and Clark, Hōkūleʻa | data agents | done |
-| 2. Data: Zheng He, Ibn Battuta, Xuanzang | data agent | in progress |
-| 2. Visual design, search, filters, selection, playback | lead | built, in review |
-| 2. **Stop for Joe** with screenshots of the sample | lead | next |
+| 2. Data: seven more expeditions, ten in all | data agents | done |
+| 2. Visual design, search, filters, selection, playback | lead | reviewed, 15 findings fixed |
+| 2. **Stop for Joe** with screenshots of the sample | lead | waiting for Joe |
 | 3. Scale to about 60 expeditions | - | waiting for Joe |
 | 4. Release: accessibility, SEO, copy, credits, deploy. **Ask before publishing** | - | - |
 
@@ -26,7 +25,7 @@ Single tracker for the project. Keep under a page; update at each handover.
 
 - **Working name: Routes of Exploration** (Joe). The Benford site already shows "Atlas of Exploration" on its page.
   The folder keeps its old name until the data agents finish; rename it before creating a remote.
-- **Who draws what.** Native layers draw solid routes to 85.05 degrees and everything on the flat map. On the globe
+- **Who draws what.** Native layers draw solid routes to 85.05 degrees on the globe, and everything on the flat map. On the globe
   `GlobeRoutes` (custom WebGL layer) draws the rest beyond 85.05 and *all* dashed and dotted legs. Native dashes are
   measured in Mercator units, so on the globe they shrink towards the poles (to a quarter at 78 degrees).
 - **Style lives in one place**, `route-style.ts`, read by both renderers. The seam is tested pixel by pixel.
@@ -35,7 +34,10 @@ Single tracker for the project. Keep under a page; update at each handover.
   context is lost and restored. `setProjection` and `setStatuses` are safe to call at any time.
 - **Shaping points** only round coasts. The checks reject them in open sea and cap their share of documented legs.
 - **Max zoom 9.** MapLibre's globe turns into Mercator at 11 to 12, and the data does not justify going closer.
-- **Pole marker** is an HTML button on the flat map, one per expedition and pole.
+- **Flat map: equidistant cylindrical, not Mercator** (Joe). North-south distances are true, as are east-west ones along
+  40 degrees. It shows both poles, so no route is cut and the "continues to the pole" marker is gone. MapLibre can only draw
+  Mercator, so `src/geo/flat.ts` shifts our bundled coordinates; flat layers are copies prefixed `flat-`.
+  East-west distances still stretch towards the poles; the key says so, and the globe stays the default.
 - `basis` on every waypoint records how its coordinate was obtained; `shaping` points are never shown as stops.
 - **Look: deep water.** One petrol hue for space, sea, land and panel, so only the routes have colour. Era runs from ember
   to ice (`src/data/eras.ts`); the five colours pass the colour-blind check in all pairs and 3:1 on sea, land and panel.
@@ -46,6 +48,7 @@ Single tracker for the project. Keep under a page; update at each handover.
   either side of the limit could not avoid each other. Names along routes still use MapLibre's collision handling.
 - **Long routes** (over about 57 degrees across) are framed on the middle of their stops, not on the whole line.
 - Lines run straight between sourced positions. Curving them would look smoother but suggest knowledge we lack.
+- **Retraced stretches are drawn once** (`src/geo/retrace.ts`); two overlapping dashed lines would look solid.
 - **Ocean crossings without an open track** may be joined end to end if marked approximate (Hōkūleʻa).
 - TypeScript 6.0, because typescript-eslint does not support 7 yet.
 - Browser tests use installed Chrome for real GPU timings. Playwright's full Chromium does not start on this machine.
@@ -56,5 +59,8 @@ Single tracker for the project. Keep under a page; update at each handover.
   from Gough Island to 150 E is conjectural.
 - Franklin: Stromness and Whalefish dates are weakly sourced. Nansen's spring 1895 longitudes are kept as printed, about
   6 degrees too far west. Lewis and Clark: straight lines between camps, not river bends.
+- Ibn Battuta follows an abridged 1829 translation: the order of places is not always a true itinerary. Several medieval
+  place names are only partly matched to modern ones. Zheng He's detached squadrons rest on Dreyer as cited by Wikipedia.
+- Gaps are left open where a source names no stations (Dunhuang to Chang'an, Ibn Battuta's Sumatra to China).
 - Ross and Amundsen were checked against OCR text, not page scans.
 - MapLibre zoom rises with latitude, so the same zoom shows a far bigger globe at the poles: fit views by size.

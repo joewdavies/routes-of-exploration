@@ -22,6 +22,7 @@ export class Browse {
   private readonly clear: HTMLButtonElement;
   private readonly list = h('ul', { class: 'list' });
   private state!: State;
+  private restoringFocus = false;
 
   constructor(
     private readonly index: ExpeditionSummary[],
@@ -31,7 +32,7 @@ export class Browse {
       type: 'search', id: 'search', placeholder: 'Explorer, ship or place', autocomplete: 'off', enterkeyhint: 'search',
       oninput: () => actions.change({ query: this.input.value }),
     });
-    this.filtersButton = h('button', { type: 'button', class: 'filters-button', 'aria-controls': 'filters', onclick: () => this.showFilters(this.filters.hidden !== false) }, 'Filters');
+    this.filtersButton = h('button', { type: 'button', class: 'filters-button', 'aria-controls': 'filters', onclick: () => this.showFilters(this.filters.hidden !== false || this.isCollapsed()) }, 'Filters');
     this.clear = h('button', { type: 'button', class: 'link', onclick: () => this.reset() }, 'Clear all');
     const used = (values: string[]) => [...new Set(values)];
     this.filters = h('div', { id: 'filters', class: 'filters' },
@@ -50,6 +51,8 @@ export class Browse {
   }
 
   onFiltersShown: () => void = () => {};
+  /** Whether the list and filters are out of sight, in a closed sheet. */
+  isCollapsed: () => boolean = () => false;
 
   render(state: State, results: Result[]): void {
     this.state = state;
@@ -64,7 +67,10 @@ export class Browse {
 
   focus(id?: string): void {
     const target = id && this.list.querySelector<HTMLElement>(`[data-id="${id}"]`);
-    (target || this.count).focus();
+    // Coming back to an item is not a wish to see its route again.
+    this.restoringFocus = true;
+    (target && !this.isCollapsed() ? target : this.count).focus();
+    this.restoringFocus = false;
   }
 
   private showFilters(show: boolean): void {
@@ -94,10 +100,11 @@ export class Browse {
   }
 
   private item({ expedition: e, reason }: Result): HTMLElement {
-    const hint = () => this.actions.hint(e.id);
+    // On mousemove, not mouseenter: the list may also appear under a mouse that is not moving.
+    const hint = () => this.restoringFocus || this.actions.hint(e.id);
     const unhint = () => this.actions.hint(undefined);
     return h('li', {},
-      h('button', { type: 'button', 'data-id': e.id, onclick: () => this.actions.open(e.id), onmouseenter: hint, onmouseleave: unhint, onfocus: hint, onblur: unhint },
+      h('button', { type: 'button', 'data-id': e.id, onclick: () => this.actions.open(e.id), onmousemove: hint, onmouseleave: unhint, onfocus: hint, onblur: unhint },
         swatch('documented', eraOf(e.startYear).color),
         h('span', { class: 'title' }, e.name),
         h('span', { class: 'meta' }, byline(e)),

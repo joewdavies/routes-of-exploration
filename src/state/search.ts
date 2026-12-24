@@ -19,7 +19,7 @@ export const fold = (text: string): string =>
 
 /** Expeditions that fit every filter and every word of the query, oldest first. */
 export function search(index: ExpeditionSummary[], state: State): Result[] {
-  const words = fold(state.query).split(/\s+/).filter(Boolean);
+  const words = fold(state.query).split(/[^\p{L}\p{N}]+/u).filter(Boolean);
   const any = (wanted: string[], has: string[]) => wanted.length === 0 || wanted.some((w) => has.includes(w));
   return index
     .filter((e) => any(state.eras, [eraOf(e.startYear).id]) && any(state.regions, e.regions) && any(state.modes, e.modes))

@@ -10,6 +10,8 @@ export class Panel {
   onResize: () => void = () => {};
   private readonly handle: HTMLButtonElement;
   private readonly tools: HTMLElement;
+  /** A mouse drag ends in a click, a touch drag does not; either way it is not a tap. */
+  private dragged = false;
 
   constructor(
     private readonly element: HTMLElement,
@@ -17,14 +19,14 @@ export class Panel {
     private readonly details: Details,
   ) {
     this.tools = document.getElementById('tools')!;
-    this.handle = h('button', { type: 'button', class: 'handle', onclick: () => this.setOpen(!this.isOpen) });
+    this.handle = h('button', { type: 'button', class: 'handle', onclick: () => this.dragged || this.setOpen(!this.isOpen) });
     element.append(this.handle, browse.element, details.element);
     this.dragToOpen();
     this.setOpen(false);
     this.show('browse');
     browse.onFiltersShown = () => this.setOpen(true);
     browse.element.querySelector('input')!.addEventListener('focus', () => this.setOpen(true));
-    WIDE.addEventListener('change', () => this.onResize());
+    browse.isCollapsed = () => !WIDE.matches && !this.isOpen;
   }
 
   get isOpen(): boolean {
@@ -57,6 +59,7 @@ export class Panel {
     let start: number | undefined;
     this.handle.addEventListener('pointerdown', (e) => {
       start = e.clientY;
+      this.dragged = false;
       this.handle.setPointerCapture(e.pointerId);
     });
     this.handle.addEventListener('pointerup', (e) => {
@@ -64,7 +67,8 @@ export class Panel {
       start = undefined;
       // A tap is left to the click event.
       if (Math.abs(moved) < 12) return;
-      this.handle.addEventListener('click', (click) => click.stopImmediatePropagation(), { once: true, capture: true });
+      this.dragged = true;
+      setTimeout(() => (this.dragged = false));
       this.setOpen(moved < 0);
     });
   }

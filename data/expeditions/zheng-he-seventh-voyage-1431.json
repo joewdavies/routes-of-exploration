@@ -1,0 +1,917 @@
+{
+  "id": "zheng-he-seventh-voyage-1431",
+  "name": "Zheng He's seventh voyage",
+  "leader": "Zheng He",
+  "people": [
+    {
+      "name": "Wang Jinghong",
+      "role": "co-principal envoy"
+    },
+    {
+      "name": "Hong Bao",
+      "role": "assistant envoy who led a detached squadron"
+    },
+    {
+      "name": "Ma Huan",
+      "role": "interpreter and author, sent from Calicut to Mecca"
+    },
+    {
+      "name": "Fei Xin",
+      "role": "soldier and author"
+    },
+    {
+      "name": "Gong Zhen",
+      "role": "secretary and author"
+    }
+  ],
+  "ships": [
+    "Qinghe",
+    "Huikang",
+    "Changning",
+    "Anji",
+    "Qingyuan"
+  ],
+  "startYear": 1431,
+  "endYear": 1433,
+  "regions": [
+    "asia",
+    "indian-ocean",
+    "africa"
+  ],
+  "summary": "The last of the Ming treasure voyages took some 27,500 people from Nanjing to Hormuz and back, calling at ports that had traded with China and each other for centuries. It is the voyage with a surviving dated itinerary, copied by the writer Zhu Yunming. Detached squadrons went to Bengal, Arabia and East Africa, though their courses are far less certain than that of the main fleet, whose own track between ports is known only in outline.",
+  "outcome": "The fleet was back in China in July 1433, with envoys from several states following to the court. Zheng He died in 1433 or 1435, and no further voyage of this kind was sent.",
+  "sources": [
+    {
+      "id": "zhu",
+      "title": "前聞記 (Qianwen ji), section 下西洋 \"Down to the Western Ocean\"",
+      "url": "https://zh.wikisource.org/wiki/前聞記",
+      "licence": "Public domain (Ming-dynasty text)",
+      "author": "Zhu Yunming",
+      "year": 1526
+    },
+    {
+      "id": "wpmtv",
+      "title": "Wikipedia: Ming treasure voyages (facts only, no text copied)",
+      "url": "https://en.wikipedia.org/wiki/Ming_treasure_voyages",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "wphb",
+      "title": "Wikipedia: Hong Bao (facts only, no text copied)",
+      "url": "https://en.wikipedia.org/wiki/Hong_Bao",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "wpfx",
+      "title": "Wikipedia: Fei Xin (facts only, no text copied)",
+      "url": "https://en.wikipedia.org/wiki/Fei_Xin",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "wikidata",
+      "title": "Wikidata, coordinate locations (P625)",
+      "url": "https://www.wikidata.org/",
+      "licence": "CC0 1.0"
+    }
+  ],
+  "legs": [
+    {
+      "id": "yangtze",
+      "mode": "river",
+      "certainty": "approximate",
+      "source": "zhu",
+      "waypoints": [
+        {
+          "lon": 118.779,
+          "lat": 32.061,
+          "basis": "gazetteer",
+          "place": "Nanjing (Longwan anchorage)",
+          "date": "1431-01-19",
+          "note": "Dates are the Western equivalents of the lunar dates in the source, as converted by Dreyer and Mills and reported by Wikipedia.",
+          "stop": true,
+          "ref": "Qianwen ji, \"Xia Xiyang\"",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 121.266,
+          "lat": 31.504,
+          "basis": "gazetteer",
+          "place": "Liujiagang",
+          "date": "1431-02-03",
+          "note": "Raised a stone inscription to the sea goddess Tianfei.",
+          "stop": true,
+          "ref": "Qianwen ji, \"Xia Xiyang\"",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "china-coast",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "zhu",
+      "waypoints": [
+        {
+          "lon": 121.266,
+          "lat": 31.504,
+          "basis": "gazetteer",
+          "place": "Liujiagang",
+          "ref": "Qianwen ji, \"Xia Xiyang\"",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 122.4,
+          "lat": 31,
+          "basis": "shaping"
+        },
+        {
+          "lon": 122.8,
+          "lat": 30,
+          "basis": "shaping"
+        },
+        {
+          "lon": 121.9,
+          "lat": 28.3,
+          "basis": "shaping"
+        },
+        {
+          "lon": 120.6,
+          "lat": 26.7,
+          "basis": "shaping"
+        },
+        {
+          "lon": 119.506,
+          "lat": 25.963,
+          "basis": "gazetteer",
+          "place": "Changle",
+          "date": "1431-04-08",
+          "note": "Waited months here for the winter monsoon.",
+          "stop": true,
+          "ref": "Qianwen ji, \"Xia Xiyang\"",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 119.635,
+          "lat": 26.049,
+          "basis": "gazetteer",
+          "place": "Wuhumen, mouth of the Min",
+          "date": "1432-01-12",
+          "ref": "Qianwen ji, \"Xia Xiyang\"",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 119.8,
+          "lat": 25,
+          "basis": "shaping"
+        },
+        {
+          "lon": 117.5,
+          "lat": 22.8,
+          "basis": "shaping"
+        },
+        {
+          "lon": 113.5,
+          "lat": 20.5,
+          "basis": "shaping"
+        },
+        {
+          "lon": 110.8,
+          "lat": 17,
+          "basis": "shaping"
+        },
+        {
+          "lon": 109.8,
+          "lat": 15,
+          "basis": "shaping"
+        },
+        {
+          "lon": 109.075,
+          "lat": 13.929,
+          "basis": "gazetteer",
+          "place": "Champa (Vijaya, near Qui Nhon)",
+          "date": "1432-01-27",
+          "note": "First foreign port of call.",
+          "stop": true,
+          "ref": "Qianwen ji, \"Xia Xiyang\"",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "to-java-sumatra",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "zhu",
+      "waypoints": [
+        {
+          "lon": 109.075,
+          "lat": 13.929,
+          "basis": "gazetteer",
+          "place": "Champa",
+          "date": "1432-02-12",
+          "ref": "Qianwen ji, \"Xia Xiyang\"",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 109.5,
+          "lat": 13.7,
+          "basis": "shaping"
+        },
+        {
+          "lon": 109.8,
+          "lat": 12,
+          "basis": "shaping"
+        },
+        {
+          "lon": 108,
+          "lat": 9,
+          "basis": "shaping"
+        },
+        {
+          "lon": 108.5,
+          "lat": 2,
+          "basis": "shaping"
+        },
+        {
+          "lon": 108.3,
+          "lat": -2,
+          "basis": "shaping"
+        },
+        {
+          "lon": 110,
+          "lat": -5,
+          "basis": "shaping"
+        },
+        {
+          "lon": 112.738,
+          "lat": -7.246,
+          "basis": "gazetteer",
+          "place": "Surabaya",
+          "date": "1432-03-07",
+          "note": "Stayed in Java until July, waiting for the wind.",
+          "stop": true,
+          "ref": "Qianwen ji, \"Xia Xiyang\"",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 112.8,
+          "lat": -6.5,
+          "basis": "shaping"
+        },
+        {
+          "lon": 108,
+          "lat": -5.3,
+          "basis": "shaping"
+        },
+        {
+          "lon": 106.2,
+          "lat": -3.2,
+          "basis": "shaping"
+        },
+        {
+          "lon": 105.6,
+          "lat": -2.5,
+          "basis": "shaping"
+        },
+        {
+          "lon": 105,
+          "lat": -2.1,
+          "basis": "shaping"
+        },
+        {
+          "lon": 104.9,
+          "lat": -2.3,
+          "basis": "shaping"
+        }
+      ]
+    },
+    {
+      "id": "musi-river",
+      "mode": "river",
+      "certainty": "approximate",
+      "source": "zhu",
+      "waypoints": [
+        {
+          "lon": 104.9,
+          "lat": -2.3,
+          "basis": "shaping"
+        },
+        {
+          "lon": 104.764,
+          "lat": -2.983,
+          "basis": "gazetteer",
+          "place": "Palembang (Old Harbour)",
+          "date": "1432-07-24",
+          "ref": "Qianwen ji, \"Xia Xiyang\"",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 104.9,
+          "lat": -2.3,
+          "basis": "shaping"
+        }
+      ]
+    },
+    {
+      "id": "to-malacca-samudera",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "zhu",
+      "waypoints": [
+        {
+          "lon": 104.9,
+          "lat": -2.3,
+          "basis": "shaping"
+        },
+        {
+          "lon": 105,
+          "lat": -1.3,
+          "basis": "shaping"
+        },
+        {
+          "lon": 104.9,
+          "lat": 0,
+          "basis": "shaping"
+        },
+        {
+          "lon": 104.5,
+          "lat": 1.1,
+          "basis": "shaping"
+        },
+        {
+          "lon": 103.6,
+          "lat": 1.1,
+          "basis": "shaping"
+        },
+        {
+          "lon": 102.251,
+          "lat": 2.189,
+          "basis": "gazetteer",
+          "place": "Malacca",
+          "date": "1432-08-03",
+          "note": "The fleet's entrepot on the strait.",
+          "stop": true,
+          "ref": "Qianwen ji, \"Xia Xiyang\"",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 100,
+          "lat": 3.5,
+          "basis": "shaping"
+        },
+        {
+          "lon": 98.5,
+          "lat": 5.0,
+          "basis": "shaping"
+        },
+        {
+          "lon": 97.201,
+          "lat": 5.134,
+          "basis": "gazetteer",
+          "place": "Samudera, Sumatra",
+          "date": "1432-09-12",
+          "note": "Assembly port before the open ocean.",
+          "stop": true,
+          "ref": "Qianwen ji, \"Xia Xiyang\"",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "indian-ocean",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "zhu",
+      "waypoints": [
+        {
+          "lon": 97.201,
+          "lat": 5.134,
+          "basis": "gazetteer",
+          "place": "Samudera",
+          "date": "1432-11-02",
+          "ref": "Qianwen ji, \"Xia Xiyang\"",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 93.833,
+          "lat": 7,
+          "basis": "gazetteer",
+          "place": "Great Nicobar (Cuilanxu)",
+          "date": "1432-11-14",
+          "note": "From Fei Xin's account; the island identification is probable, not certain.",
+          "ref": "Dreyer 2007, p. 154, citing Fei Xin, as cited by Wikipedia",
+          "source": "wpmtv",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 81.8,
+          "lat": 5.8,
+          "basis": "shaping"
+        },
+        {
+          "lon": 80.5,
+          "lat": 5.7,
+          "basis": "shaping"
+        },
+        {
+          "lon": 79.983,
+          "lat": 6.467,
+          "basis": "gazetteer",
+          "place": "Beruwala, Sri Lanka",
+          "date": "1432-11-28",
+          "ref": "Qianwen ji, \"Xia Xiyang\"",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 79,
+          "lat": 7,
+          "basis": "shaping"
+        },
+        {
+          "lon": 77.4,
+          "lat": 7.6,
+          "basis": "shaping"
+        },
+        {
+          "lon": 76,
+          "lat": 9.5,
+          "basis": "shaping"
+        },
+        {
+          "lon": 75.78,
+          "lat": 11.248,
+          "basis": "gazetteer",
+          "place": "Calicut",
+          "date": "1432-12-10",
+          "note": "The main port of south-west India.",
+          "stop": true,
+          "ref": "Qianwen ji, \"Xia Xiyang\"",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 61,
+          "lat": 22,
+          "basis": "shaping"
+        },
+        {
+          "lon": 58,
+          "lat": 25,
+          "basis": "shaping"
+        },
+        {
+          "lon": 56.46,
+          "lat": 27.067,
+          "basis": "gazetteer",
+          "place": "Hormuz",
+          "date": "1433-01-17",
+          "note": "The furthest point in the recorded itinerary.",
+          "stop": true,
+          "ref": "Qianwen ji, \"Xia Xiyang\"",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "return-ocean",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "zhu",
+      "waypoints": [
+        {
+          "lon": 56.46,
+          "lat": 27.067,
+          "basis": "gazetteer",
+          "place": "Hormuz",
+          "date": "1433-03-09",
+          "ref": "Qianwen ji, \"Xia Xiyang\"",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 58,
+          "lat": 25,
+          "basis": "shaping"
+        },
+        {
+          "lon": 61,
+          "lat": 22,
+          "basis": "shaping"
+        },
+        {
+          "lon": 75.78,
+          "lat": 11.248,
+          "basis": "gazetteer",
+          "place": "Calicut",
+          "date": "1433-03-31",
+          "ref": "Qianwen ji, \"Xia Xiyang\"",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 76,
+          "lat": 9.5,
+          "basis": "shaping"
+        },
+        {
+          "lon": 77.4,
+          "lat": 7.6,
+          "basis": "shaping"
+        },
+        {
+          "lon": 80.5,
+          "lat": 5.5,
+          "basis": "shaping"
+        },
+        {
+          "lon": 82,
+          "lat": 6,
+          "basis": "shaping"
+        },
+        {
+          "lon": 95,
+          "lat": 6,
+          "basis": "shaping"
+        },
+        {
+          "lon": 96,
+          "lat": 5.6,
+          "basis": "shaping"
+        },
+        {
+          "lon": 97.2,
+          "lat": 5.5,
+          "basis": "shaping"
+        },
+        {
+          "lon": 97.201,
+          "lat": 5.134,
+          "basis": "gazetteer",
+          "place": "Samudera",
+          "date": "1433-04-25",
+          "ref": "Qianwen ji, \"Xia Xiyang\"",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 97.4,
+          "lat": 5.45,
+          "basis": "shaping"
+        },
+        {
+          "lon": 98.5,
+          "lat": 5,
+          "basis": "shaping"
+        },
+        {
+          "lon": 100,
+          "lat": 3.5,
+          "basis": "shaping"
+        },
+        {
+          "lon": 102.251,
+          "lat": 2.189,
+          "basis": "gazetteer",
+          "place": "Malacca",
+          "date": "1433-05-09",
+          "ref": "Qianwen ji, \"Xia Xiyang\"",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 103.6,
+          "lat": 1.1,
+          "basis": "shaping"
+        },
+        {
+          "lon": 104.6,
+          "lat": 1.4,
+          "basis": "shaping"
+        },
+        {
+          "lon": 106.606,
+          "lat": 8.683,
+          "basis": "gazetteer",
+          "place": "Con Dao (Kunlun sea)",
+          "date": "1433-05-28",
+          "ref": "Qianwen ji, \"Xia Xiyang\"",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 109.3,
+          "lat": 11.3,
+          "basis": "shaping"
+        },
+        {
+          "lon": 109.7,
+          "lat": 12.8,
+          "basis": "shaping"
+        },
+        {
+          "lon": 109.5,
+          "lat": 13.75,
+          "basis": "shaping"
+        },
+        {
+          "lon": 109.075,
+          "lat": 13.929,
+          "basis": "gazetteer",
+          "place": "Champa",
+          "date": "1433-06-13",
+          "ref": "Qianwen ji, \"Xia Xiyang\"",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 109.5,
+          "lat": 13.8,
+          "basis": "shaping"
+        },
+        {
+          "lon": 109.118,
+          "lat": 15.381,
+          "basis": "gazetteer",
+          "place": "Ly Son (Wailuo)",
+          "date": "1433-06-19",
+          "ref": "Qianwen ji, \"Xia Xiyang\"",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 117.023,
+          "lat": 23.423,
+          "basis": "gazetteer",
+          "place": "Nan'ao",
+          "date": "1433-06-25",
+          "ref": "Qianwen ji, \"Xia Xiyang\"",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 119.8,
+          "lat": 24.8,
+          "basis": "shaping"
+        },
+        {
+          "lon": 122,
+          "lat": 27.5,
+          "basis": "shaping"
+        },
+        {
+          "lon": 122.8,
+          "lat": 30,
+          "basis": "shaping"
+        },
+        {
+          "lon": 122.2,
+          "lat": 31.4,
+          "basis": "shaping"
+        },
+        {
+          "lon": 121.104,
+          "lat": 31.452,
+          "basis": "gazetteer",
+          "place": "Taicang",
+          "date": "1433-07-07",
+          "note": "Back at the mouth of the Yangtze.",
+          "stop": true,
+          "ref": "Qianwen ji, \"Xia Xiyang\"",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "to-nanjing",
+      "mode": "river",
+      "certainty": "approximate",
+      "source": "zhu",
+      "waypoints": [
+        {
+          "lon": 121.104,
+          "lat": 31.452,
+          "basis": "gazetteer",
+          "place": "Taicang",
+          "ref": "Qianwen ji, \"Xia Xiyang\"",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 118.779,
+          "lat": 32.061,
+          "basis": "gazetteer",
+          "place": "Nanjing",
+          "date": "1433-07-22",
+          "note": "Reached the capital.",
+          "stop": true,
+          "ref": "Qianwen ji, \"Xia Xiyang\"",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "bengal-squadron",
+      "mode": "sea",
+      "certainty": "conjectural",
+      "source": "wphb",
+      "waypoints": [
+        {
+          "lon": 97.201,
+          "lat": 5.134,
+          "basis": "gazetteer",
+          "place": "Samudera",
+          "note": "Hong Bao's squadron, with Ma Huan, probably separated here; this follows Dreyer's reconstruction.",
+          "ref": "Dreyer 2007, pp. 156-157, as cited by Wikipedia",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 95.5,
+          "lat": 8,
+          "basis": "shaping"
+        },
+        {
+          "lon": 93.6,
+          "lat": 15,
+          "basis": "shaping"
+        },
+        {
+          "lon": 92.5,
+          "lat": 18,
+          "basis": "shaping"
+        },
+        {
+          "lon": 91.5,
+          "lat": 21,
+          "basis": "shaping"
+        },
+        {
+          "lon": 91.832,
+          "lat": 22.335,
+          "basis": "gazetteer",
+          "place": "Chittagong",
+          "note": "The party went on inland to Sonargaon and Gaur, then sailed to Calicut.",
+          "stop": true,
+          "ref": "Dreyer 2007, pp. 156-157, as cited by Wikipedia",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "arabia-squadron",
+      "mode": "sea",
+      "certainty": "conjectural",
+      "source": "wphb",
+      "waypoints": [
+        {
+          "lon": 75.78,
+          "lat": 11.248,
+          "basis": "gazetteer",
+          "place": "Calicut",
+          "note": "Detached ships under Hong Bao; which squadron went west from where is debated.",
+          "ref": "Dreyer 2007, pp. 156-157, as cited by Wikipedia",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 54.135,
+          "lat": 17.009,
+          "basis": "gazetteer",
+          "place": "Dhofar",
+          "ref": "History of Ming, via Dreyer 2007, as cited by Wikipedia",
+          "source": "wpmtv",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 53,
+          "lat": 15.5,
+          "basis": "shaping"
+        },
+        {
+          "lon": 50,
+          "lat": 14.2,
+          "basis": "shaping"
+        },
+        {
+          "lon": 47,
+          "lat": 13,
+          "basis": "shaping"
+        },
+        {
+          "lon": 45.033,
+          "lat": 12.8,
+          "basis": "gazetteer",
+          "place": "Aden",
+          "ref": "Dreyer 2007, pp. 156-157, as cited by Wikipedia",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 48.5,
+          "lat": 12.5,
+          "basis": "shaping"
+        },
+        {
+          "lon": 51.8,
+          "lat": 12.2,
+          "basis": "shaping"
+        },
+        {
+          "lon": 51.8,
+          "lat": 9,
+          "basis": "shaping"
+        },
+        {
+          "lon": 50,
+          "lat": 5,
+          "basis": "shaping"
+        },
+        {
+          "lon": 45.342,
+          "lat": 2.039,
+          "basis": "gazetteer",
+          "place": "Mogadishu",
+          "note": "An East African port usually attributed to the detached ships.",
+          "stop": true,
+          "ref": "Dreyer 2007, pp. 156-157, as cited by Wikipedia",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "mecca-party",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "wphb",
+      "waypoints": [
+        {
+          "lon": 75.78,
+          "lat": 11.248,
+          "basis": "gazetteer",
+          "place": "Calicut",
+          "note": "Seven men, very probably including Ma Huan, sailed with a Calicut ship bound for Mecca.",
+          "ref": "Ma Huan, via Dreyer 2007, pp. 158-159, as cited by Wikipedia",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 63,
+          "lat": 12.5,
+          "basis": "shaping"
+        },
+        {
+          "lon": 58,
+          "lat": 12.8,
+          "basis": "shaping"
+        },
+        {
+          "lon": 52.5,
+          "lat": 13,
+          "basis": "shaping"
+        },
+        {
+          "lon": 48,
+          "lat": 12.5,
+          "basis": "shaping"
+        },
+        {
+          "lon": 43.4,
+          "lat": 12.6,
+          "basis": "shaping"
+        },
+        {
+          "lon": 41.5,
+          "lat": 15.5,
+          "basis": "shaping"
+        },
+        {
+          "lon": 39.5,
+          "lat": 19,
+          "basis": "shaping"
+        },
+        {
+          "lon": 39.161,
+          "lat": 21.529,
+          "basis": "gazetteer",
+          "place": "Jeddah",
+          "ref": "Jost 2019, pp. 86-88",
+          "source": "wpmtv",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "mecca-road",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "wphb",
+      "waypoints": [
+        {
+          "lon": 39.161,
+          "lat": 21.529,
+          "basis": "gazetteer",
+          "place": "Jeddah",
+          "ref": "Jost 2019, pp. 86-88",
+          "source": "wpmtv",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 39.826,
+          "lat": 21.422,
+          "basis": "gazetteer",
+          "place": "Mecca",
+          "note": "Ma Huan described the city; the round trip took about a year.",
+          "stop": true,
+          "ref": "Ma Huan, via Dreyer 2007, pp. 158-159, as cited by Wikipedia",
+          "coordSource": "wikidata"
+        }
+      ]
+    }
+  ]
+}

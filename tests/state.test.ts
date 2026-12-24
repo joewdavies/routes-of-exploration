@@ -3,6 +3,7 @@ import { eraOf } from '../src/data/eras.ts';
 import { formatDate, formatYears } from '../src/data/format.ts';
 import type { ExpeditionSummary } from '../src/data/types.ts';
 import { boundingCap, globeRadius, zoomForGlobeRadius } from '../src/geo/cap.ts';
+import { FLAT_HEIGHT, flatPoint, shiftForFlat } from '../src/geo/flat.ts';
 import { buildJourney } from '../src/geo/journey.ts';
 import { search } from '../src/state/search.ts';
 import { EMPTY, fromUrl, toUrl, type State } from '../src/state/state.ts';
@@ -31,6 +32,7 @@ describe('search', () => {
   it('needs every word, across fields', () => {
     expect(ids({ query: 'ross terror' })).toEqual(['ross']);
     expect(ids({ query: 'ross papeete' })).toEqual([]);
+    expect(ids({ query: 'Ross, James & Clark' })).toEqual(['ross']);
   });
   it('explains matches that the title does not show', () => {
     const [ross] = search(index, { ...EMPTY, query: 'terror' });
@@ -82,6 +84,24 @@ describe('boundingCap', () => {
   });
 });
 
+describe('flat map', () => {
+  it('spaces latitudes evenly, poles included', () => {
+    const y = (lat: number) => flatPoint([0, lat])[1];
+    expect(y(0) - y(10)).toBeCloseTo(y(80) - y(90));
+    expect(y(-90) - y(90)).toBeCloseTo(FLAT_HEIGHT);
+  });
+  it('is true to scale along 40 degrees', () => {
+    const [x0, y0] = flatPoint([0, 40]);
+    const [x1, y1] = flatPoint([1, 41]);
+    expect((x1 - x0) / (y0 - y1)).toBeCloseTo(Math.cos((40 * Math.PI) / 180));
+  });
+  it('shifts latitudes to where Mercator draws them at that height', () => {
+    const [, lat] = shiftForFlat([0, -78]);
+    const mercatorY = 0.5 - Math.asinh(Math.tan((lat * Math.PI) / 180)) / (2 * Math.PI);
+    expect(mercatorY).toBeCloseTo(flatPoint([0, -78])[1]);
+  });
+});
+
 describe('globeRadius', () => {
   const [size, distance] = [200, 1200];
   it('fits the whole globe by its visible edge', () => {
@@ -103,6 +123,15 @@ describe('journey', () => {
   it('starts and ends at the ends', () => {
     expect(journey.moment(0)).toMatchObject({ head: [0, 0], stop: 0, travelled: [0, 0] });
     expect(journey.moment(1)).toMatchObject({ head: [40, 0], stop: 1 });
+  });
+  it('gives an arrival its own moment before following another party', () => {
+    const start = { lon: 0, lat: 0, stop: true };
+    const split = buildJourney([[start, { lon: 10, lat: 0, stop: true }], [start, { lon: -10, lat: 0, stop: true }]]);
+    const [, arrival, restart] = split.stops;
+    expect(restart.at).toBeGreaterThan(arrival.at);
+    expect(split.moment(arrival.at)).toMatchObject({ head: [10, 0], stop: 1 });
+    expect(split.moment((arrival.at + restart.at) / 2)).toMatchObject({ head: [10, 0], stop: 1 });
+    expect(split.moment(1)).toMatchObject({ head: [-10, 0], stop: 3 });
   });
   it('moves by distance, leg by leg', () => {
     const half = journey.moment(0.5);
