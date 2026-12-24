@@ -1,0 +1,419 @@
+{
+  "id": "bering-chirikov-america-1741",
+  "name": "Bering and Chirikov sail to Alaska",
+  "leader": "Vitus Bering",
+  "people": [
+    {
+      "name": "Aleksei Chirikov",
+      "role": "Captain of the St Paul"
+    },
+    {
+      "name": "Georg Wilhelm Steller",
+      "role": "German naturalist aboard the St Peter"
+    },
+    {
+      "name": "Sven Waxel",
+      "role": "Lieutenant who took command of the St Peter's survivors"
+    },
+    {
+      "name": "Sofron Khitrov",
+      "role": "Fleet master of the St Peter"
+    },
+    {
+      "name": "Chukchi and Koryak interpreters (names not recorded here)",
+      "role": "Tried to speak with the Unangax"
+    }
+  ],
+  "ships": [
+    "St Peter",
+    "St Paul"
+  ],
+  "startYear": 1741,
+  "endYear": 1742,
+  "regions": [
+    "pacific",
+    "north-america",
+    "asia"
+  ],
+  "summary": "Two Russian ships under the Danish officer Vitus Bering and Aleksei Chirikov sailed from Kamchatka to find the coast of America. Storm and fog parted them. Each reached Alaska, the homeland of Tlingit, Sugpiaq and Unangax peoples, and each had a hard passage back through the Aleutian Islands.",
+  "outcome": "Chirikov returned in October 1741, having lost two boat crews. Bering's ship was wrecked on an island where Bering and many others died; the survivors built a small vessel and got home in 1742. Sea otter furs they brought back drew Russian hunters east, with violent results for the islanders.",
+  "sources": [
+    {
+      "id": "golder",
+      "title": "F. A. Golder, Bering's Voyages, vol. 1: the log books and official reports",
+      "url": "https://archive.org/details/beringsvoyagesac01gold",
+      "licence": "Public domain",
+      "author": "F. A. Golder",
+      "year": 1922
+    },
+    {
+      "id": "wikidata",
+      "title": "Wikidata, coordinate locations (P625)",
+      "url": "https://www.wikidata.org/",
+      "licence": "CC0 1.0"
+    }
+  ],
+  "legs": [
+    {
+      "id": "together",
+      "mode": "sea",
+      "certainty": "documented",
+      "source": "golder",
+      "waypoints": [
+        {
+          "lon": 158.65,
+          "lat": 53.017,
+          "basis": "gazetteer",
+          "place": "Avacha Bay (Petropavlovsk)",
+          "date": "1741-06-04",
+          "note": "The two ships left Kamchatka together.",
+          "ref": "Golder, Bering's Voyages vol. 1 (1922), 4 June 1741 (Russian calendar)",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 160.6,
+          "lat": 52.033,
+          "basis": "derived",
+          "date": "1741-06-06",
+          "note": "Latitude from the ship's reckoning; longitude is counted in the log east from Avacha (158.65 degrees east added), and dead reckoning can be several degrees out.",
+          "ref": "Golder, Bering's Voyages vol. 1 (1922), St Paul log, 6 June"
+        },
+        {
+          "lon": 165.467,
+          "lat": 49.867,
+          "basis": "derived",
+          "date": "1741-06-08",
+          "note": "Latitude from the ship's reckoning; longitude is counted in the log east from Avacha (158.65 degrees east added), and dead reckoning can be several degrees out.",
+          "ref": "Golder, Bering's Voyages vol. 1 (1922), St Paul log, 8 June"
+        },
+        {
+          "lon": 172.233,
+          "lat": 46.083,
+          "basis": "derived",
+          "date": "1741-06-12",
+          "note": "Latitude from the ship's reckoning; longitude is counted in the log east from Avacha (158.65 degrees east added), and dead reckoning can be several degrees out.",
+          "ref": "Golder, Bering's Voyages vol. 1 (1922), St Paul log, 12 June"
+        },
+        {
+          "lon": 174.467,
+          "lat": 48.2,
+          "basis": "derived",
+          "date": "1741-06-17",
+          "note": "Latitude from the ship's reckoning; longitude is counted in the log east from Avacha (158.65 degrees east added), and dead reckoning can be several degrees out.",
+          "ref": "Golder, Bering's Voyages vol. 1 (1922), St Paul log, 17 June"
+        },
+        {
+          "lon": 177.25,
+          "lat": 49.517,
+          "basis": "derived",
+          "date": "1741-06-19",
+          "note": "Latitude from the ship's reckoning; longitude is counted in the log east from Avacha (158.65 degrees east added), and dead reckoning can be several degrees out.",
+          "ref": "Golder, Bering's Voyages vol. 1 (1922), St Paul log, 19 June"
+        },
+        {
+          "lon": 176.65,
+          "lat": 48.983,
+          "basis": "derived",
+          "place": "Where the ships parted",
+          "date": "1741-06-20",
+          "note": "The ships lost sight of each other and never met again. Latitude from the ship's reckoning; longitude is counted in the log east from Avacha (158.65 degrees east added), and dead reckoning can be several degrees out.",
+          "ref": "Golder, Bering's Voyages vol. 1 (1922), St Paul log, 20 June",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "peter-east",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "golder",
+      "waypoints": [
+        {
+          "lon": 176.65,
+          "lat": 48.983,
+          "basis": "derived",
+          "date": "1741-06-20",
+          "note": "Latitude from the ship's reckoning; longitude is counted in the log east from Avacha (158.65 degrees east added), and dead reckoning can be several degrees out.",
+          "ref": "Golder, Bering's Voyages vol. 1 (1922), St Peter report and log, 20 June"
+        },
+        {
+          "lon": 175.033,
+          "lat": 45.217,
+          "basis": "derived",
+          "note": "Latitude from the ship's reckoning; longitude is counted in the log east from Avacha (158.65 degrees east added), and dead reckoning can be several degrees out.",
+          "ref": "Golder, Bering's Voyages vol. 1 (1922), St Peter report and log, late June"
+        },
+        {
+          "lon": -165.35,
+          "lat": 48.633,
+          "basis": "derived",
+          "note": "Latitude from the ship's reckoning; longitude is counted in the log east from Avacha (158.65 degrees east added), and dead reckoning can be several degrees out.",
+          "ref": "Golder, Bering's Voyages vol. 1 (1922), St Peter report and log, early July"
+        },
+        {
+          "lon": -144.368,
+          "lat": 59.934,
+          "basis": "gazetteer",
+          "place": "Kayak Island",
+          "date": "1741-07-20",
+          "note": "A party including Steller landed and found signs of people, but met no one.",
+          "ref": "Golder, Bering's Voyages vol. 1 (1922), St Peter report and log, 20 July",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "peter-west",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "golder",
+      "waypoints": [
+        {
+          "lon": -144.368,
+          "lat": 59.934,
+          "basis": "gazetteer",
+          "place": "Kayak Island",
+          "date": "1741-07-21",
+          "ref": "Golder, Bering's Voyages vol. 1 (1922), St Peter report and log, 21 July",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -154.875,
+          "lat": 56.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": -156.698,
+          "lat": 56.062,
+          "basis": "gazetteer",
+          "place": "Semidi Islands",
+          "date": "1741-08-04",
+          "ref": "Golder, Bering's Voyages vol. 1 (1922), St Peter report and log, 4 August",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -160.154,
+          "lat": 54.953,
+          "basis": "gazetteer",
+          "place": "Shumagin Islands",
+          "date": "1741-08-30",
+          "note": "Unangax men came out in kayaks; the meeting ended with Russians firing muskets to free their interpreter.",
+          "ref": "Golder, Bering's Voyages vol. 1 (1922), St Peter report and log, 30 August to 6 September",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -176.64,
+          "lat": 51.784,
+          "basis": "gazetteer",
+          "place": "Adak and Atka",
+          "date": "1741-09-24",
+          "ref": "Golder, Bering's Voyages vol. 1 (1922), St Peter report and log, 24 September",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 177.46,
+          "lat": 51.964,
+          "basis": "gazetteer",
+          "place": "Kiska",
+          "date": "1741-10-25",
+          "ref": "Golder, Bering's Voyages vol. 1 (1922), St Peter report and log, 25 October",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 175.925,
+          "lat": 52.358,
+          "basis": "gazetteer",
+          "place": "Buldir",
+          "date": "1741-10-28",
+          "ref": "Golder, Bering's Voyages vol. 1 (1922), St Peter report and log, 28 October",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 166.25,
+          "lat": 55,
+          "basis": "gazetteer",
+          "place": "Bering Island",
+          "date": "1741-11-06",
+          "note": "The ship was driven ashore; Bering died here on 8 December, one of many lost to scurvy.",
+          "ref": "Golder, Bering's Voyages vol. 1 (1922), St Peter report and log, 4-6 November",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "boat",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "golder",
+      "waypoints": [
+        {
+          "lon": 166.25,
+          "lat": 55,
+          "basis": "gazetteer",
+          "place": "Bering Island",
+          "date": "1742-08-13",
+          "note": "The survivors sailed in a small vessel built from the wreck.",
+          "ref": "Golder, Bering's Voyages vol. 1 (1922), log of the hooker St Peter, 13 August 1742",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 158.625,
+          "lat": 52.875,
+          "basis": "shaping"
+        },
+        {
+          "lon": 158.65,
+          "lat": 53.017,
+          "basis": "gazetteer",
+          "place": "Petropavlovsk",
+          "date": "1742-08-26",
+          "note": "They reached the harbour they had left the year before.",
+          "ref": "Golder, Bering's Voyages vol. 1 (1922), log of the hooker St Peter, 27 August (sea day)",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "paul-east",
+      "mode": "sea",
+      "certainty": "documented",
+      "source": "golder",
+      "waypoints": [
+        {
+          "lon": 176.65,
+          "lat": 48.983,
+          "basis": "derived",
+          "date": "1741-06-20",
+          "note": "Latitude from the ship's reckoning; longitude is counted in the log east from Avacha (158.65 degrees east added), and dead reckoning can be several degrees out.",
+          "ref": "Golder, Bering's Voyages vol. 1 (1922), St Paul log, 20 June"
+        },
+        {
+          "lon": -178.117,
+          "lat": 48.05,
+          "basis": "derived",
+          "date": "1741-06-24",
+          "note": "Latitude from the ship's reckoning; longitude is counted in the log east from Avacha (158.65 degrees east added), and dead reckoning can be several degrees out.",
+          "ref": "Golder, Bering's Voyages vol. 1 (1922), St Paul log, 24 June"
+        },
+        {
+          "lon": -168.35,
+          "lat": 48.983,
+          "basis": "derived",
+          "date": "1741-06-28",
+          "note": "Latitude from the ship's reckoning; longitude is counted in the log east from Avacha (158.65 degrees east added), and dead reckoning can be several degrees out.",
+          "ref": "Golder, Bering's Voyages vol. 1 (1922), St Paul log, 28 June"
+        },
+        {
+          "lon": -159.25,
+          "lat": 50.833,
+          "basis": "derived",
+          "date": "1741-07-03",
+          "note": "Latitude from the ship's reckoning; longitude is counted in the log east from Avacha (158.65 degrees east added), and dead reckoning can be several degrees out.",
+          "ref": "Golder, Bering's Voyages vol. 1 (1922), St Paul log, 3 July"
+        },
+        {
+          "lon": -152.217,
+          "lat": 52.817,
+          "basis": "derived",
+          "date": "1741-07-09",
+          "note": "Latitude from the ship's reckoning; longitude is counted in the log east from Avacha (158.65 degrees east added), and dead reckoning can be several degrees out.",
+          "ref": "Golder, Bering's Voyages vol. 1 (1922), St Paul log, 9 July"
+        },
+        {
+          "lon": -143.3,
+          "lat": 54.683,
+          "basis": "derived",
+          "date": "1741-07-13",
+          "note": "Latitude from the ship's reckoning; longitude is counted in the log east from Avacha (158.65 degrees east added), and dead reckoning can be several degrees out.",
+          "ref": "Golder, Bering's Voyages vol. 1 (1922), St Paul log, 13 July"
+        },
+        {
+          "lon": -133.818,
+          "lat": 55.441,
+          "basis": "gazetteer",
+          "place": "Cape Addington",
+          "date": "1741-07-15",
+          "note": "Chirikov's crew sighted the American coast.",
+          "ref": "Golder, Bering's Voyages vol. 1 (1922), report on the St Paul, 15 July; identification by the editor",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -136.625,
+          "lat": 57.625,
+          "basis": "shaping"
+        },
+        {
+          "lon": -136.376,
+          "lat": 57.919,
+          "basis": "gazetteer",
+          "place": "Lisianski Strait",
+          "date": "1741-07-18",
+          "note": "Two boats sent ashore with their crews never came back.",
+          "ref": "Golder, Bering's Voyages vol. 1 (1922), St Paul journal, 18-24 July; identification by the editor",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "paul-home",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "golder",
+      "waypoints": [
+        {
+          "lon": -136.376,
+          "lat": 57.919,
+          "basis": "gazetteer",
+          "place": "Lisianski Strait",
+          "date": "1741-07-26",
+          "ref": "Golder, Bering's Voyages vol. 1 (1922), St Paul log, 26 July",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -170.875,
+          "lat": 52.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": -176.64,
+          "lat": 51.784,
+          "basis": "gazetteer",
+          "place": "Adak Island",
+          "date": "1741-09-09",
+          "note": "Unangax people paddled out, traded and brought water.",
+          "ref": "Golder, Bering's Voyages vol. 1 (1922), St Paul log, 9-10 September",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 172.909,
+          "lat": 52.903,
+          "basis": "gazetteer",
+          "place": "Attu",
+          "date": "1741-09-22",
+          "ref": "Golder, Bering's Voyages vol. 1 (1922), St Paul log, about 22 September",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 158.65,
+          "lat": 53.017,
+          "basis": "gazetteer",
+          "place": "Petropavlovsk",
+          "date": "1741-10-10",
+          "note": "The St Paul came home short of water and men.",
+          "ref": "Golder, Bering's Voyages vol. 1 (1922), St Paul log, 10 October",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    }
+  ]
+}

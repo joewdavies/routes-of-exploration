@@ -1,0 +1,273 @@
+{
+  "id": "marquette-jolliet-1673",
+  "name": "Marquette and Jolliet down the Mississippi",
+  "leader": "Louis Jolliet",
+  "people": [
+    {
+      "name": "Jacques Marquette",
+      "role": "Jesuit missionary whose narrative is the main source"
+    },
+    {
+      "name": "Two Miami guides (names not recorded)",
+      "role": "Led the party to the portage to the Wisconsin"
+    },
+    {
+      "name": "Peoria and Moingwena people of the Illinois",
+      "role": "Hosts who gave the travellers a calumet, a peace pipe, for safe passage"
+    },
+    {
+      "name": "A child (name not recorded)",
+      "role": "Enslaved child given to Jolliet by the Illinois leader"
+    }
+  ],
+  "ships": [],
+  "startYear": 1673,
+  "endYear": 1673,
+  "regions": [
+    "north-america"
+  ],
+  "summary": "Fur trader Louis Jolliet and the Jesuit Jacques Marquette, with five other Frenchmen in two canoes, set out to learn where the Mississippi ran. They travelled through the homelands of many nations, relying on Miami guides to reach the Wisconsin River and on Illinois and Quapaw hosts further south.",
+  "outcome": "They turned back near the Arkansas River, satisfied that the Mississippi ran to the Gulf of Mexico rather than the Pacific, and returned by the Illinois River to Green Bay. French claims to the valley followed.",
+  "sources": [
+    {
+      "id": "shea",
+      "title": "John Gilmary Shea, Discovery and Exploration of the Mississippi Valley (with Marquette's narrative)",
+      "url": "https://archive.org/details/discoveryexplora00shea_3",
+      "licence": "Public domain",
+      "author": "Jacques Marquette and J. G. Shea",
+      "year": 1852
+    },
+    {
+      "id": "wpm",
+      "title": "Wikipedia: Jacques Marquette (facts only, no text copied)",
+      "url": "https://en.wikipedia.org/wiki/Jacques_Marquette",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "wikidata",
+      "title": "Wikidata, coordinate locations (P625)",
+      "url": "https://www.wikidata.org/",
+      "licence": "CC0 1.0"
+    }
+  ],
+  "legs": [
+    {
+      "id": "to-river",
+      "mode": "river",
+      "certainty": "approximate",
+      "source": "shea",
+      "waypoints": [
+        {
+          "lon": -84.726,
+          "lat": 45.866,
+          "basis": "gazetteer",
+          "place": "Mission of St Ignace",
+          "date": "1673-05-17",
+          "note": "Seven Frenchmen set out in two canoes.",
+          "ref": "Marquette's narrative in Shea (1852), 17 May 1673",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -86.5,
+          "lat": 45.6,
+          "basis": "shaping"
+        },
+        {
+          "lon": -87.6,
+          "lat": 45,
+          "basis": "shaping"
+        },
+        {
+          "lon": -88.074,
+          "lat": 44.446,
+          "basis": "gazetteer",
+          "place": "Bay of the Fetid (Green Bay)",
+          "ref": "Marquette's narrative in Shea (1852), section II",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -88.949,
+          "lat": 43.97,
+          "basis": "gazetteer",
+          "place": "Maskoutens village",
+          "date": "1673-06-07",
+          "note": "At a town shared by Miami, Mascouten and Kickapoo people they asked for guides.",
+          "ref": "Marquette's narrative in Shea (1852), 7 June; site approximate",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -89.467,
+          "lat": 43.55,
+          "basis": "gazetteer",
+          "place": "Portage to the Wisconsin",
+          "date": "1673-06",
+          "note": "Two Miami guides led them to the portage and then turned home.",
+          "ref": "Marquette's narrative in Shea (1852), 10 June onwards",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "down",
+      "mode": "river",
+      "certainty": "documented",
+      "source": "shea",
+      "waypoints": [
+        {
+          "lon": -89.467,
+          "lat": 43.55,
+          "basis": "gazetteer",
+          "place": "Portage",
+          "date": "1673-06",
+          "ref": "Marquette's narrative in Shea (1852), June",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -91.109,
+          "lat": 42.98,
+          "basis": "gazetteer",
+          "place": "Mouth of the Wisconsin",
+          "date": "1673-06-17",
+          "note": "The canoes entered the Mississippi.",
+          "ref": "Marquette's narrative in Shea (1852), 17 June",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -91.555,
+          "lat": 40.431,
+          "basis": "gazetteer",
+          "place": "Illinois (Peoria) village",
+          "date": "1673-06-25",
+          "note": "The Illinois welcomed them with a feast, gave them a calumet and advised them not to go further.",
+          "ref": "Marquette's narrative in Shea (1852), 25 June; location from Wikipedia",
+          "source": "wpm",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -90.16,
+          "lat": 38.9,
+          "basis": "gazetteer",
+          "place": "Mouth of the Missouri (Pekitanoui)",
+          "ref": "Marquette's narrative in Shea (1852), about 38 degrees 50 minutes; location from Wikipedia",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -89.18,
+          "lat": 37.013,
+          "basis": "gazetteer",
+          "place": "Mouth of the Ohio (Ouaboukigou)",
+          "ref": "Marquette's narrative in Shea (1852), 36 degrees north",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -91.03,
+          "lat": 33.667,
+          "basis": "derived",
+          "place": "Akamsea",
+          "date": "1673-07",
+          "note": "At the Quapaw village of Akamsea they were advised of danger downriver and decided to turn back; latitude from the narrative, longitude of the river there.",
+          "ref": "Marquette's narrative in Shea (1852), 33 degrees 40 minutes",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "back",
+      "mode": "river",
+      "certainty": "approximate",
+      "source": "shea",
+      "waypoints": [
+        {
+          "lon": -91.03,
+          "lat": 33.667,
+          "basis": "derived",
+          "place": "Akamsea",
+          "date": "1673-07-17",
+          "note": "Latitude from the narrative, longitude of the river there.",
+          "ref": "Marquette's narrative in Shea (1852), 17 July"
+        },
+        {
+          "lon": -89.18,
+          "lat": 37.013,
+          "basis": "gazetteer",
+          "place": "Mouth of the Ohio",
+          "ref": "Marquette's narrative in Shea (1852), return",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -90.431,
+          "lat": 38.97,
+          "basis": "gazetteer",
+          "place": "Mouth of the Illinois",
+          "ref": "Marquette's narrative in Shea (1852), about 38 degrees",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -88.99,
+          "lat": 41.321,
+          "basis": "gazetteer",
+          "place": "Kaskaskia town of the Illinois",
+          "note": "A leader of the Kaskaskia and young men guided them towards Lake Michigan.",
+          "ref": "Marquette's narrative in Shea (1852), return; site identification approximate",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -87.807,
+          "lat": 41.806,
+          "basis": "gazetteer",
+          "place": "Portage to Lake Michigan",
+          "ref": "Marquette's narrative in Shea (1852), return; route identification from Wikipedia",
+          "source": "wpm",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -87.55,
+          "lat": 41.9,
+          "basis": "shaping"
+        },
+        {
+          "lon": -87.75,
+          "lat": 43,
+          "basis": "shaping"
+        },
+        {
+          "lon": -87.4,
+          "lat": 44,
+          "basis": "shaping"
+        },
+        {
+          "lon": -87,
+          "lat": 44.8,
+          "basis": "shaping"
+        },
+        {
+          "lon": -86.9,
+          "lat": 45.35,
+          "basis": "shaping"
+        },
+        {
+          "lon": -87.6,
+          "lat": 45,
+          "basis": "shaping"
+        },
+        {
+          "lon": -88.074,
+          "lat": 44.446,
+          "basis": "gazetteer",
+          "place": "Bay of the Fetid (Green Bay)",
+          "date": "1673-09",
+          "note": "They were back after about four months.",
+          "ref": "Marquette's narrative in Shea (1852), end of September",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    }
+  ]
+}

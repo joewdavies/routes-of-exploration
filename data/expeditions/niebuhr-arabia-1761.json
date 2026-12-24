@@ -1,0 +1,693 @@
+{
+  "id": "niebuhr-arabia-1761",
+  "name": "Carsten Niebuhr and the Danish Arabia expedition",
+  "leader": "Carsten Niebuhr",
+  "people": [
+    {
+      "name": "Peter Forsskål",
+      "role": "Naturalist, died in Yemen"
+    },
+    {
+      "name": "Frederik Christian von Haven",
+      "role": "Philologist, died at Mocha"
+    },
+    {
+      "name": "Christian Carl Kramer",
+      "role": "Physician, died at Bombay"
+    },
+    {
+      "name": "Georg Wilhelm Baurenfeind",
+      "role": "Artist, died at sea"
+    },
+    {
+      "name": "Lars Berggren",
+      "role": "Swedish servant, died at sea"
+    }
+  ],
+  "ships": [],
+  "startYear": 1761,
+  "endYear": 1767,
+  "regions": [
+    "asia",
+    "africa",
+    "europe"
+  ],
+  "summary": "King Frederick V of Denmark sent a party of scholars, with Niebuhr as surveyor, to study Arabia and above all Yemen. They crossed Egypt, visited Sinai and went down the Red Sea. Illness killed Niebuhr's five companions, and Niebuhr made the long journey home alone.",
+  "outcome": "Niebuhr, the only survivor, returned in 1767 by India, Persia and Iraq. The maps, descriptions and copies of the inscriptions at Persepolis that Niebuhr published were widely used; the copies helped later scholars to read cuneiform writing.",
+  "sources": [
+    {
+      "id": "heron",
+      "title": "Carsten Niebuhr, Travels through Arabia, trans. Robert Heron, vol. 1",
+      "url": "https://archive.org/details/bim_eighteenth-century_travels-through-arabia-_niebuhr-carsten_1792_1",
+      "licence": "Public domain",
+      "author": "Carsten Niebuhr",
+      "year": 1792
+    },
+    {
+      "id": "heron2",
+      "title": "Carsten Niebuhr, Travels through Arabia, trans. Robert Heron, vol. 2",
+      "url": "https://archive.org/details/bim_eighteenth-century_travels-through-arabia-_niebuhr-carsten_1792_2",
+      "licence": "Public domain",
+      "author": "Carsten Niebuhr",
+      "year": 1792
+    },
+    {
+      "id": "eb",
+      "title": "Encyclopaedia Britannica, 11th edition: Niebuhr, Karsten (Wikisource)",
+      "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Niebuhr,_Karsten",
+      "licence": "Public domain",
+      "year": 1911
+    },
+    {
+      "id": "wpn",
+      "title": "Wikipedia: Carsten Niebuhr (facts only, no text copied)",
+      "url": "https://en.wikipedia.org/wiki/Carsten_Niebuhr",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "wikidata",
+      "title": "Wikidata, coordinate locations (P625)",
+      "url": "https://www.wikidata.org/",
+      "licence": "CC0 1.0"
+    }
+  ],
+  "legs": [
+    {
+      "id": "out",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "heron",
+      "waypoints": [
+        {
+          "lon": 12.569,
+          "lat": 55.676,
+          "basis": "gazetteer",
+          "place": "Copenhagen",
+          "date": "1761-01-07",
+          "note": "Five men of learning and a servant sailed for the East.",
+          "ref": "Niebuhr, Travels (Heron 1792), vol. 1, 7 January 1761",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 12.611,
+          "lat": 56.036,
+          "basis": "gazetteer",
+          "place": "Elsinore",
+          "date": "1761-03-10",
+          "ref": "Niebuhr, Travels (Heron 1792), vol. 1, 10 March",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 9.625,
+          "lat": 58.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": 0.625,
+          "lat": 50.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": -5.375,
+          "lat": 48.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": -9.875,
+          "lat": 42.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": -9.375,
+          "lat": 36.875,
+          "basis": "shaping"
+        },
+        {
+          "lon": -5.625,
+          "lat": 35.875,
+          "basis": "shaping"
+        },
+        {
+          "lon": -0.625,
+          "lat": 37.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": 5.376,
+          "lat": 43.297,
+          "basis": "gazetteer",
+          "place": "Marseilles",
+          "date": "1761-05-14",
+          "ref": "Niebuhr, Travels (Heron 1792), vol. 1, 14 May",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 8.625,
+          "lat": 38.625,
+          "basis": "shaping"
+        },
+        {
+          "lon": 14.512,
+          "lat": 35.898,
+          "basis": "gazetteer",
+          "place": "Malta",
+          "date": "1761-06-14",
+          "ref": "Niebuhr, Travels (Heron 1792), vol. 1, 14-20 June",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 24.625,
+          "lat": 36.875,
+          "basis": "shaping"
+        },
+        {
+          "lon": 27.138,
+          "lat": 38.413,
+          "basis": "gazetteer",
+          "place": "Smyrna",
+          "date": "1761-07-03",
+          "ref": "Niebuhr, Travels (Heron 1792), vol. 1, 3 July",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 26.75,
+          "lat": 38.55,
+          "basis": "shaping"
+        },
+        {
+          "lon": 26.6,
+          "lat": 38.75,
+          "basis": "shaping"
+        },
+        {
+          "lon": 26.2,
+          "lat": 38.95,
+          "basis": "shaping"
+        },
+        {
+          "lon": 26,
+          "lat": 39.5,
+          "basis": "shaping"
+        },
+        {
+          "lon": 26.4,
+          "lat": 40.2,
+          "basis": "gazetteer",
+          "place": "Dardanelles",
+          "date": "1761-07",
+          "ref": "Niebuhr, Travels (Heron 1792), vol. 1, July",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 28.96,
+          "lat": 41.01,
+          "basis": "gazetteer",
+          "place": "Constantinople",
+          "date": "1761-07",
+          "ref": "Niebuhr, Travels (Heron 1792), vol. 1, July",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 26.4,
+          "lat": 40.2,
+          "basis": "gazetteer",
+          "place": "Dardanelles",
+          "date": "1761-09-15",
+          "ref": "Niebuhr, Travels (Heron 1792), vol. 1, 15 September",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 25.9,
+          "lat": 39.8,
+          "basis": "shaping"
+        },
+        {
+          "lon": 25.9,
+          "lat": 39,
+          "basis": "shaping"
+        },
+        {
+          "lon": 27.375,
+          "lat": 36.625,
+          "basis": "shaping"
+        },
+        {
+          "lon": 28.217,
+          "lat": 36.433,
+          "basis": "gazetteer",
+          "place": "Rhodes",
+          "date": "1761-09-21",
+          "ref": "Niebuhr, Travels (Heron 1792), vol. 1, 21 September",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 29.892,
+          "lat": 31.198,
+          "basis": "gazetteer",
+          "place": "Alexandria",
+          "date": "1761-09",
+          "note": "They landed in Egypt and stayed there for most of a year.",
+          "ref": "Niebuhr, Travels (Heron 1792), vol. 1, late September",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "egypt",
+      "mode": "river",
+      "certainty": "approximate",
+      "source": "heron",
+      "waypoints": [
+        {
+          "lon": 29.892,
+          "lat": 31.198,
+          "basis": "gazetteer",
+          "place": "Alexandria",
+          "date": "1761-11",
+          "ref": "Niebuhr, Travels (Heron 1792), vol. 1, November",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 31.236,
+          "lat": 30.044,
+          "basis": "gazetteer",
+          "place": "Cairo",
+          "date": "1761-11",
+          "note": "Niebuhr mapped the city and the Nile delta while the party waited.",
+          "ref": "Niebuhr, Travels (Heron 1792), vol. 1, November 1761 to August 1762",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "sinai",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "heron",
+      "waypoints": [
+        {
+          "lon": 31.236,
+          "lat": 30.044,
+          "basis": "gazetteer",
+          "place": "Cairo",
+          "date": "1762-08",
+          "ref": "Niebuhr, Travels (Heron 1792), vol. 1, August 1762",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 32.533,
+          "lat": 29.967,
+          "basis": "gazetteer",
+          "place": "Suez",
+          "date": "1762-09",
+          "ref": "Niebuhr, Travels (Heron 1792), vol. 1, early September",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 33.62,
+          "lat": 28.719,
+          "basis": "gazetteer",
+          "place": "Valley of Faran",
+          "date": "1762-09-14",
+          "note": "Guided by local sheikhs, Niebuhr went to look for ancient inscriptions near Mount Sinai.",
+          "ref": "Niebuhr, Travels (Heron 1792), vol. 1, 14 September",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 32.533,
+          "lat": 29.967,
+          "basis": "gazetteer",
+          "place": "Suez",
+          "date": "1762-09-25",
+          "ref": "Niebuhr, Travels (Heron 1792), vol. 1, 25 September",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "redsea",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "heron",
+      "waypoints": [
+        {
+          "lon": 32.533,
+          "lat": 29.967,
+          "basis": "gazetteer",
+          "place": "Suez",
+          "date": "1762-10-10",
+          "ref": "Niebuhr, Travels (Heron 1792), vol. 1, 10 October 1762",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 33.375,
+          "lat": 28.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": 37.875,
+          "lat": 23.875,
+          "basis": "shaping"
+        },
+        {
+          "lon": 38.062,
+          "lat": 24.089,
+          "basis": "gazetteer",
+          "place": "Jambo",
+          "date": "1762-10",
+          "ref": "Niebuhr, Travels (Heron 1792), vol. 1, October",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 39.161,
+          "lat": 21.529,
+          "basis": "gazetteer",
+          "place": "Jidda",
+          "date": "1762-10-29",
+          "note": "They waited here for a passage to Yemen.",
+          "ref": "Niebuhr, Travels (Heron 1792), vol. 1, 29 October to 13 December",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 38.8,
+          "lat": 20.9,
+          "basis": "shaping"
+        },
+        {
+          "lon": 39.6,
+          "lat": 19.6,
+          "basis": "shaping"
+        },
+        {
+          "lon": 41.2,
+          "lat": 17.6,
+          "basis": "shaping"
+        },
+        {
+          "lon": 42.625,
+          "lat": 15.625,
+          "basis": "shaping"
+        },
+        {
+          "lon": 42.692,
+          "lat": 15.704,
+          "basis": "gazetteer",
+          "place": "Loheia",
+          "date": "1762-12-29",
+          "note": "The party reached Yemen and was well received.",
+          "ref": "Niebuhr, Travels (Heron 1792), vol. 1, 29 December",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "yemen",
+      "mode": "land",
+      "certainty": "documented",
+      "source": "heron",
+      "waypoints": [
+        {
+          "lon": 42.692,
+          "lat": 15.704,
+          "basis": "gazetteer",
+          "place": "Loheia",
+          "date": "1763-02-20",
+          "ref": "Niebuhr, Travels (Heron 1792), vol. 1, 20 February 1763",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 43.317,
+          "lat": 14.517,
+          "basis": "gazetteer",
+          "place": "Beit el Fakih",
+          "date": "1763-03",
+          "ref": "Niebuhr, Travels (Heron 1792), vol. 1, March to April",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 43.25,
+          "lat": 13.317,
+          "basis": "gazetteer",
+          "place": "Mocha",
+          "date": "1763-04-23",
+          "note": "Von Haven, the philologist, died here in May.",
+          "ref": "Niebuhr, Travels (Heron 1792), vol. 1, 23 April",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 44.022,
+          "lat": 13.579,
+          "basis": "gazetteer",
+          "place": "Taez",
+          "date": "1763-06",
+          "ref": "Niebuhr, Travels (Heron 1792), vol. 1, June",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 44.378,
+          "lat": 14.298,
+          "basis": "gazetteer",
+          "place": "Jerim",
+          "date": "1763-07",
+          "note": "Forsskål, the naturalist, died at this town.",
+          "ref": "Niebuhr, Travels (Heron 1792), vol. 1, July",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 44.2,
+          "lat": 15.35,
+          "basis": "gazetteer",
+          "place": "Sana",
+          "date": "1763-07",
+          "note": "The Imam of Yemen received the sick survivors.",
+          "ref": "Niebuhr, Travels (Heron 1792), vol. 1, July",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 43.25,
+          "lat": 13.317,
+          "basis": "gazetteer",
+          "place": "Mocha",
+          "date": "1763-08",
+          "ref": "Niebuhr, Travels (Heron 1792), vol. 1, August",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "india",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "heron2",
+      "waypoints": [
+        {
+          "lon": 43.25,
+          "lat": 13.317,
+          "basis": "gazetteer",
+          "place": "Mocha",
+          "date": "1763-08-23",
+          "ref": "Niebuhr, Travels (Heron 1792), vol. 2, 23 August 1763",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 43.875,
+          "lat": 12.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": 72.877,
+          "lat": 19.076,
+          "basis": "gazetteer",
+          "place": "Bombay",
+          "date": "1763-09",
+          "note": "Baurenfeind and Berggren had died on the way and Kramer died after landing, leaving Niebuhr alone.",
+          "ref": "Niebuhr, Travels (Heron 1792), vol. 2, September 1763",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 58.592,
+          "lat": 23.614,
+          "basis": "gazetteer",
+          "place": "Muscat",
+          "ref": "Wikipedia, Carsten Niebuhr, return journey",
+          "source": "wpn",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 56.125,
+          "lat": 26.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": 52.875,
+          "lat": 26.625,
+          "basis": "shaping"
+        },
+        {
+          "lon": 50.625,
+          "lat": 28.625,
+          "basis": "shaping"
+        },
+        {
+          "lon": 50.837,
+          "lat": 28.969,
+          "basis": "gazetteer",
+          "place": "Bushire",
+          "ref": "Wikipedia, Carsten Niebuhr, return journey",
+          "source": "wpn",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "persia",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "eb",
+      "waypoints": [
+        {
+          "lon": 50.837,
+          "lat": 28.969,
+          "basis": "gazetteer",
+          "place": "Bushire",
+          "ref": "Britannica 1911, Niebuhr return journey (Wikisource)",
+          "source": "eb",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 52.531,
+          "lat": 29.61,
+          "basis": "gazetteer",
+          "place": "Shiraz",
+          "ref": "Britannica 1911, Niebuhr return journey (Wikisource)",
+          "source": "eb",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 52.89,
+          "lat": 29.935,
+          "basis": "gazetteer",
+          "place": "Persepolis",
+          "note": "Niebuhr copied the cuneiform inscriptions.",
+          "ref": "Britannica 1911, Niebuhr return journey (Wikisource)",
+          "source": "eb",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 44.433,
+          "lat": 32.483,
+          "basis": "gazetteer",
+          "place": "Ruins of Babylon (Hillah)",
+          "ref": "Britannica 1911, Niebuhr return journey (Wikisource)",
+          "source": "eb",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 44.366,
+          "lat": 33.315,
+          "basis": "gazetteer",
+          "place": "Baghdad",
+          "ref": "Britannica 1911, Niebuhr return journey (Wikisource)",
+          "source": "eb",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 43.129,
+          "lat": 36.342,
+          "basis": "gazetteer",
+          "place": "Mosul",
+          "ref": "Britannica 1911, Niebuhr return journey (Wikisource)",
+          "source": "eb",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 37.16,
+          "lat": 36.2,
+          "basis": "gazetteer",
+          "place": "Aleppo",
+          "ref": "Britannica 1911, Niebuhr return journey (Wikisource)",
+          "source": "eb",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "mode": "land",
+      "certainty": "conjectural",
+      "source": "eb",
+      "waypoints": [
+        {
+          "lon": 37.16,
+          "lat": 36.2,
+          "basis": "gazetteer",
+          "place": "Aleppo",
+          "ref": "Britannica 1911, Niebuhr return journey (Wikisource)",
+          "source": "eb",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 35.234,
+          "lat": 31.777,
+          "basis": "gazetteer",
+          "place": "Jerusalem",
+          "ref": "Britannica 1911, Niebuhr return journey (Wikisource)",
+          "source": "eb",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 33.002,
+          "lat": 36.996,
+          "basis": "gazetteer",
+          "place": "Mount Taurus",
+          "ref": "Britannica 1911, Niebuhr return journey (Wikisource)",
+          "source": "eb",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 29.081,
+          "lat": 40.191,
+          "basis": "gazetteer",
+          "place": "Brussa",
+          "ref": "Britannica 1911, Niebuhr return journey (Wikisource)",
+          "source": "eb",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 28.96,
+          "lat": 41.01,
+          "basis": "gazetteer",
+          "place": "Constantinople",
+          "date": "1767-02",
+          "note": "Niebuhr arrived back in the Ottoman capital.",
+          "ref": "Britannica 1911, Niebuhr return journey (Wikisource)",
+          "source": "eb",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 12.569,
+          "lat": 55.676,
+          "basis": "gazetteer",
+          "place": "Copenhagen",
+          "date": "1767-11",
+          "note": "Niebuhr reached home almost seven years after leaving.",
+          "ref": "Britannica 1911, Niebuhr return journey (Wikisource)",
+          "source": "eb",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    }
+  ]
+}

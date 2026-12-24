@@ -1,0 +1,386 @@
+{
+  "id": "tasman-south-land-1642",
+  "name": "Abel Tasman's voyage of 1642-1643",
+  "leader": "Abel Tasman",
+  "people": [
+    {
+      "name": "Frans Jacobszoon Visscher",
+      "role": "Chief pilot, who advised on the route"
+    },
+    {
+      "name": "Isaac Gilsemans",
+      "role": "Merchant and draughtsman"
+    }
+  ],
+  "ships": [
+    "Heemskerck",
+    "Zeehaen"
+  ],
+  "startYear": 1642,
+  "endYear": 1643,
+  "regions": [
+    "oceania",
+    "pacific",
+    "indian-ocean"
+  ],
+  "summary": "The Dutch East India Company sent Tasman with two ships to look for a great southern land and a passage towards Chile. Sailing from Batavia by Mauritius, they reached Tasmania, then Aotearoa New Zealand, home of Māori communities, and returned past Tonga, Fiji and New Guinea.",
+  "outcome": "At Golden Bay, Ngāti Tūmatakōkiri canoes attacked a boat and four Dutch sailors died; the ships fired and left without landing. The voyage showed that Australia was bounded by sea to the south, but found no trade for the Company.",
+  "sources": [
+    {
+      "id": "burney",
+      "title": "James Burney, A Chronological History of the Voyages and Discoveries in the South Sea, vol. III (translating Tasman's journal)",
+      "url": "https://gutenberg.net.au/ebooks06/0600611.txt",
+      "licence": "Public domain",
+      "author": "James Burney",
+      "year": 1813
+    },
+    {
+      "id": "wpt",
+      "title": "Wikipedia: Abel Tasman (facts only, no text copied)",
+      "url": "https://en.wikipedia.org/wiki/Abel_Tasman",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "wikidata",
+      "title": "Wikidata, coordinate locations (P625)",
+      "url": "https://www.wikidata.org/",
+      "licence": "CC0 1.0"
+    }
+  ],
+  "legs": [
+    {
+      "id": "indian",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "burney",
+      "waypoints": [
+        {
+          "lon": 106.827,
+          "lat": -6.175,
+          "basis": "gazetteer",
+          "place": "Batavia",
+          "date": "1642-08-14",
+          "note": "Two ships left the Dutch headquarters in Java.",
+          "ref": "Tasman's journal in Burney (1813), 14 August 1642",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 106.3,
+          "lat": -5.75,
+          "basis": "shaping"
+        },
+        {
+          "lon": 105.75,
+          "lat": -6,
+          "basis": "shaping"
+        },
+        {
+          "lon": 105.1,
+          "lat": -6.6,
+          "basis": "shaping"
+        },
+        {
+          "lon": 94,
+          "lat": -14,
+          "basis": "derived",
+          "note": "Worked out from the council's planned course, south-west by west from Sunda to 14 degrees south; not an observed position.",
+          "ref": "Tasman's journal in Burney (1813), August to September"
+        },
+        {
+          "lon": 79.5,
+          "lat": -20,
+          "basis": "derived",
+          "note": "Worked out from the planned course, west-south-west to 20 degrees south and then west.",
+          "ref": "Tasman's journal in Burney (1813), August to September"
+        },
+        {
+          "lon": 57.5,
+          "lat": -20.2,
+          "basis": "gazetteer",
+          "place": "Mauritius",
+          "date": "1642-09-05",
+          "note": "The ships refitted and took on food before turning south.",
+          "ref": "Tasman's journal in Burney (1813), 5 September",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 98.166,
+          "lat": -49.067,
+          "basis": "derived",
+          "date": "1642-11-06",
+          "note": "Southernmost run before steering east. Position converted from the journal, which counts longitude east from the Peak of Tenerife (16 degrees 46 minutes west of Greenwich); it is dead reckoning and can be some degrees out.",
+          "ref": "Tasman's journal in Burney (1813), 6 November"
+        },
+        {
+          "lon": 145,
+          "lat": -42.5,
+          "basis": "derived",
+          "place": "West coast of Tasmania",
+          "date": "1642-11-24",
+          "note": "The crews sighted mountains and named the country Van Diemen's Land; latitude from the journal, longitude placed off the modern coast because the reckoning falls inland.",
+          "ref": "Tasman's journal in Burney (1813), 24 November",
+          "stop": true
+        },
+        {
+          "lon": 146.306,
+          "lat": -43.635,
+          "basis": "gazetteer",
+          "place": "Off southern Tasmania",
+          "date": "1642-11-29",
+          "ref": "Tasman's journal in Burney (1813), late November; identification approximate",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 147.861,
+          "lat": -42.86,
+          "basis": "gazetteer",
+          "place": "Frederik Hendrik Bay (Blackman Bay)",
+          "date": "1642-12-02",
+          "note": "Boats went ashore and saw signs of people, whose country this was.",
+          "ref": "Tasman's journal in Burney (1813), 1-4 December",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "nz",
+      "mode": "sea",
+      "certainty": "documented",
+      "source": "burney",
+      "waypoints": [
+        {
+          "lon": 147.861,
+          "lat": -42.86,
+          "basis": "gazetteer",
+          "place": "Blackman Bay",
+          "date": "1642-12-05",
+          "ref": "Tasman's journal in Burney (1813), 5 December",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 171,
+          "lat": -42.167,
+          "basis": "derived",
+          "place": "West coast of the South Island",
+          "date": "1642-12-14",
+          "note": "Latitude from the journal; longitude placed off the modern coast because the reckoning falls inland.",
+          "ref": "Tasman's journal in Burney (1813), 14 December"
+        },
+        {
+          "lon": 172.625,
+          "lat": -40.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": 172.833,
+          "lat": -40.667,
+          "basis": "gazetteer",
+          "place": "Golden Bay (Murderers' Bay)",
+          "date": "1642-12-19",
+          "note": "Ngāti Tūmatakōkiri canoes rammed a Dutch boat, four sailors were killed or fatally wounded, and the ships fired on the canoes.",
+          "ref": "Tasman's journal in Burney (1813), 18-19 December",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 173.867,
+          "lat": -40.833,
+          "basis": "gazetteer",
+          "place": "Shelter in western Cook Strait",
+          "date": "1642-12-22",
+          "ref": "Tasman's journal in Burney (1813), 21-25 December; identification approximate",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 173.483,
+          "lat": -38.633,
+          "basis": "derived",
+          "date": "1642-12-27",
+          "note": "Position converted from the journal, which counts longitude east from the Peak of Tenerife (16 degrees 46 minutes west of Greenwich); it is dead reckoning and can be some degrees out.",
+          "ref": "Tasman's journal in Burney (1813), 27 December"
+        },
+        {
+          "lon": 172.092,
+          "lat": -34.158,
+          "basis": "gazetteer",
+          "place": "Three Kings Islands",
+          "date": "1643-01-05",
+          "ref": "Tasman's journal in Burney (1813), 4-6 January 1643",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "islands",
+      "mode": "sea",
+      "certainty": "documented",
+      "source": "burney",
+      "waypoints": [
+        {
+          "lon": 172.092,
+          "lat": -34.158,
+          "basis": "gazetteer",
+          "place": "Three Kings Islands",
+          "date": "1643-01-06",
+          "ref": "Tasman's journal in Burney (1813), 6 January",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -176.2,
+          "lat": -22.333,
+          "basis": "gazetteer",
+          "place": "'Ata (Pylstaart)",
+          "date": "1643-01-19",
+          "ref": "Tasman's journal in Burney (1813), 19 January",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -175.153,
+          "lat": -21.211,
+          "basis": "gazetteer",
+          "place": "Tongatapu (Amsterdam)",
+          "date": "1643-01-21",
+          "note": "Tongans traded food and water with the ships and were received aboard.",
+          "ref": "Tasman's journal in Burney (1813), 21 January",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -174.8,
+          "lat": -20.25,
+          "basis": "gazetteer",
+          "place": "Nomuka (Rotterdam)",
+          "date": "1643-01-25",
+          "ref": "Tasman's journal in Burney (1813), late January to 1 February",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -179.689,
+          "lat": -16.503,
+          "basis": "gazetteer",
+          "place": "Reefs of north-east Fiji",
+          "date": "1643-02-06",
+          "note": "The ships only just escaped being wrecked among the reefs.",
+          "ref": "Tasman's journal in Burney (1813), 6 February; identification approximate",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 159.367,
+          "lat": -5.317,
+          "basis": "gazetteer",
+          "place": "Ontong Java",
+          "date": "1643-03-22",
+          "ref": "Tasman's journal in Burney (1813), 22 March",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 153.7,
+          "lat": -4.083,
+          "basis": "gazetteer",
+          "place": "Feni Islands (St Jan's)",
+          "date": "1643-03-30",
+          "ref": "Tasman's journal in Burney (1813), 30 March to 1 April",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "burney",
+      "waypoints": [
+        {
+          "lon": 153.7,
+          "lat": -4.083,
+          "basis": "gazetteer",
+          "place": "Off New Ireland",
+          "date": "1643-04-01",
+          "ref": "Tasman's journal in Burney (1813), April",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 152.625,
+          "lat": -3.625,
+          "basis": "shaping"
+        },
+        {
+          "lon": 146.45,
+          "lat": -4.5,
+          "basis": "derived",
+          "place": "North coast of New Guinea",
+          "date": "1643-04-20",
+          "note": "Position converted from the journal, which counts longitude east from the Peak of Tenerife (16 degrees 46 minutes west of Greenwich); it is dead reckoning and can be some degrees out.",
+          "ref": "Tasman's journal in Burney (1813), 20 April"
+        },
+        {
+          "lon": 140.016,
+          "lat": -2.183,
+          "basis": "derived",
+          "place": "Moa and Jamna",
+          "date": "1643-04-25",
+          "note": "Position converted from the journal, which counts longitude east from the Peak of Tenerife (16 degrees 46 minutes west of Greenwich); it is dead reckoning and can be some degrees out.",
+          "ref": "Tasman's journal in Burney (1813), 25-28 April"
+        },
+        {
+          "lon": 137.375,
+          "lat": -1.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": 135.936,
+          "lat": -0.945,
+          "basis": "gazetteer",
+          "place": "Schouten's Island (Biak)",
+          "date": "1643-05-12",
+          "ref": "Tasman's journal in Burney (1813), 12 May",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 130.125,
+          "lat": 0.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": 129,
+          "lat": -2.6,
+          "basis": "derived",
+          "place": "Off Seram",
+          "date": "1643-05-26",
+          "note": "Placed off the north coast of Seram; the journal only says the coast was seen.",
+          "ref": "Tasman's journal in Burney (1813), 26 May"
+        },
+        {
+          "lon": 125.625,
+          "lat": -3.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": 119.125,
+          "lat": -6.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": 106.625,
+          "lat": -5.875,
+          "basis": "shaping"
+        },
+        {
+          "lon": 106.827,
+          "lat": -6.175,
+          "basis": "gazetteer",
+          "place": "Batavia",
+          "date": "1643-06-15",
+          "note": "Both ships were back after ten months.",
+          "ref": "Tasman's journal in Burney (1813), 15 June 1643",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    }
+  ]
+}

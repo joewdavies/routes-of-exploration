@@ -1,0 +1,451 @@
+{
+  "id": "hasekura-embassy-1613",
+  "name": "Hasekura Tsunenaga's embassy to Europe",
+  "leader": "Hasekura Tsunenaga",
+  "people": [
+    {
+      "name": "Luis Sotelo",
+      "role": "Spanish Franciscan who travelled as guide and interpreter"
+    },
+    {
+      "name": "Date Masamune",
+      "role": "Lord of Sendai who sent the embassy"
+    },
+    {
+      "name": "Sebastián Vizcaíno",
+      "role": "Spanish navigator who crossed to Mexico as a passenger"
+    },
+    {
+      "name": "Yokozawa Shōgen",
+      "role": "Captain of the ship on its second crossing to Mexico"
+    }
+  ],
+  "ships": [
+    "San Juan Bautista"
+  ],
+  "startYear": 1613,
+  "endYear": 1620,
+  "regions": [
+    "asia",
+    "pacific",
+    "north-america",
+    "atlantic",
+    "europe"
+  ],
+  "summary": "Date Masamune, lord of Sendai, sent the samurai Hasekura Tsunenaga with the Franciscan friar Luis Sotelo to ask Spain for trade and the Pope for missionaries. The party crossed the Pacific in a Japanese-built ship, passed through Mexico and reached Spain and Rome.",
+  "outcome": "Neither Spain nor Rome agreed to what was asked, as Japan had by then turned against Christianity. Hasekura returned in 1620 by way of Manila and died about two years later. Some of the party appear to have settled near Seville.",
+  "sources": [
+    {
+      "id": "wph",
+      "title": "Wikipedia: Hasekura Tsunenaga (facts only, no text copied)",
+      "url": "https://en.wikipedia.org/wiki/Hasekura_Tsunenaga",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "wikidata",
+      "title": "Wikidata, coordinate locations (P625)",
+      "url": "https://www.wikidata.org/",
+      "licence": "CC0 1.0"
+    }
+  ],
+  "legs": [
+    {
+      "id": "pacific",
+      "mode": "sea",
+      "certainty": "conjectural",
+      "source": "wph",
+      "waypoints": [
+        {
+          "lon": 141.303,
+          "lat": 38.434,
+          "basis": "gazetteer",
+          "place": "Tsukinoura, near Ishinomaki",
+          "date": "1613-10-28",
+          "note": "About 180 people, Japanese and European, left in a new galleon.",
+          "ref": "Wikipedia, Hasekura Tsunenaga, departure, 28 October 1613",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -124.409,
+          "lat": 40.44,
+          "basis": "gazetteer",
+          "place": "Cape Mendocino",
+          "date": "1613-12-26",
+          "ref": "Wikipedia, Hasekura Tsunenaga, 26 December 1613",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -122.375,
+          "lat": 36.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": -112.375,
+          "lat": 24.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": -102.625,
+          "lat": 17.625,
+          "basis": "shaping"
+        },
+        {
+          "lon": -99.887,
+          "lat": 16.863,
+          "basis": "gazetteer",
+          "place": "Acapulco",
+          "date": "1614-01-25",
+          "note": "The embassy landed to a ceremonial welcome, then fighting broke out with some Spaniards.",
+          "ref": "Wikipedia, Hasekura Tsunenaga, 25 January 1614",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "mexico",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "wph",
+      "waypoints": [
+        {
+          "lon": -99.887,
+          "lat": 16.863,
+          "basis": "gazetteer",
+          "place": "Acapulco",
+          "date": "1614-03",
+          "ref": "Wikipedia, Hasekura Tsunenaga, March 1614",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -99.136,
+          "lat": 19.354,
+          "basis": "gazetteer",
+          "place": "Mexico City",
+          "date": "1614-03-24",
+          "note": "Many of the Japanese were baptised here.",
+          "ref": "Wikipedia, Hasekura Tsunenaga, 24 March 1614",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -96.153,
+          "lat": 19.19,
+          "basis": "gazetteer",
+          "place": "Veracruz",
+          "date": "1614-06-10",
+          "ref": "Wikipedia, Hasekura Tsunenaga, embarkation, 10 June 1614",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "atlantic",
+      "mode": "sea",
+      "certainty": "conjectural",
+      "source": "wph",
+      "waypoints": [
+        {
+          "lon": -96.153,
+          "lat": 19.19,
+          "basis": "gazetteer",
+          "place": "Veracruz",
+          "date": "1614-06-10",
+          "ref": "Wikipedia, Hasekura Tsunenaga, 10 June 1614",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -82.625,
+          "lat": 23.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": -82.359,
+          "lat": 23.137,
+          "basis": "gazetteer",
+          "place": "Havana",
+          "date": "1614-07",
+          "ref": "Wikipedia, Hasekura Tsunenaga, July 1614",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -6.625,
+          "lat": 36.625,
+          "basis": "shaping"
+        },
+        {
+          "lon": -6.354,
+          "lat": 36.779,
+          "basis": "gazetteer",
+          "place": "Sanlúcar de Barrameda",
+          "date": "1614-10-05",
+          "ref": "Wikipedia, Hasekura Tsunenaga, 5 October 1614",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "spain",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "wph",
+      "waypoints": [
+        {
+          "lon": -6.354,
+          "lat": 36.779,
+          "basis": "gazetteer",
+          "place": "Sanlúcar de Barrameda",
+          "date": "1614-10",
+          "ref": "Wikipedia, Hasekura Tsunenaga, October 1614",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -5.995,
+          "lat": 37.389,
+          "basis": "gazetteer",
+          "place": "Seville",
+          "date": "1614-10-23",
+          "ref": "Wikipedia, Hasekura Tsunenaga, October 1614",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -3.703,
+          "lat": 40.417,
+          "basis": "gazetteer",
+          "place": "Madrid",
+          "date": "1615-01-30",
+          "note": "King Philip III received the embassy, and Hasekura was baptised the following month.",
+          "ref": "Wikipedia, Hasekura Tsunenaga, 30 January 1615",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "italy",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "wph",
+      "waypoints": [
+        {
+          "lon": 6.639,
+          "lat": 43.27,
+          "basis": "gazetteer",
+          "place": "Saint-Tropez",
+          "date": "1615",
+          "note": "Bad weather held the ships here on the way to Italy.",
+          "ref": "Wikipedia, Hasekura Tsunenaga, 1615",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 10.375,
+          "lat": 42.625,
+          "basis": "shaping"
+        },
+        {
+          "lon": 12.483,
+          "lat": 41.893,
+          "basis": "gazetteer",
+          "place": "Rome",
+          "date": "1615-11-03",
+          "note": "Pope Paul V received Hasekura, who asked for missionaries and trade with Mexico.",
+          "ref": "Wikipedia, Hasekura Tsunenaga, 1615; audience 3 November",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "return-spain",
+      "mode": "land",
+      "certainty": "conjectural",
+      "source": "wph",
+      "waypoints": [
+        {
+          "lon": -3.703,
+          "lat": 40.417,
+          "basis": "gazetteer",
+          "place": "Madrid",
+          "date": "1616-04",
+          "ref": "Wikipedia, Hasekura Tsunenaga, second audience, April 1616",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -5.995,
+          "lat": 37.389,
+          "basis": "gazetteer",
+          "place": "Seville",
+          "date": "1616-06",
+          "note": "After the king refused a trade agreement, the embassy sailed for Mexico.",
+          "ref": "Wikipedia, Hasekura Tsunenaga, June 1616",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "unrecorded-return-mexico",
+      "mode": "sea",
+      "certainty": "conjectural",
+      "source": "wph",
+      "waypoints": [
+        {
+          "lon": -5.995,
+          "lat": 37.389,
+          "basis": "gazetteer",
+          "place": "Seville",
+          "date": "1616-06",
+          "ref": "Wikipedia, Hasekura Tsunenaga, June 1616",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -6.42,
+          "lat": 36.77,
+          "basis": "shaping"
+        },
+        {
+          "lon": -9.875,
+          "lat": 36.625,
+          "basis": "shaping"
+        },
+        {
+          "lon": -81.125,
+          "lat": 24.875,
+          "basis": "shaping"
+        },
+        {
+          "lon": -96.153,
+          "lat": 19.19,
+          "basis": "gazetteer",
+          "place": "Veracruz",
+          "date": "1617",
+          "ref": "Wikipedia, Hasekura Tsunenaga, return",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "return-mexico",
+      "mode": "land",
+      "certainty": "conjectural",
+      "source": "wph",
+      "waypoints": [
+        {
+          "lon": -96.153,
+          "lat": 19.19,
+          "basis": "gazetteer",
+          "place": "Veracruz",
+          "date": "1617",
+          "ref": "Wikipedia, Hasekura Tsunenaga, return",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -99.887,
+          "lat": 16.863,
+          "basis": "gazetteer",
+          "place": "Acapulco",
+          "date": "1618",
+          "ref": "Wikipedia, Hasekura Tsunenaga, return",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "unrecorded-home",
+      "mode": "sea",
+      "certainty": "conjectural",
+      "source": "wph",
+      "waypoints": [
+        {
+          "lon": -99.887,
+          "lat": 16.863,
+          "basis": "gazetteer",
+          "place": "Acapulco",
+          "date": "1618",
+          "ref": "Wikipedia, Hasekura Tsunenaga, return",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 155.375,
+          "lat": 16.625,
+          "basis": "shaping"
+        },
+        {
+          "lon": 120.977,
+          "lat": 14.596,
+          "basis": "gazetteer",
+          "place": "Manila",
+          "date": "1618-04",
+          "ref": "Wikipedia, Hasekura Tsunenaga, April 1618 to 1620",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "wph",
+      "waypoints": [
+        {
+          "lon": 120.977,
+          "lat": 14.596,
+          "basis": "gazetteer",
+          "place": "Manila",
+          "date": "1618-04",
+          "note": "The ship was taken into Spanish service and Hasekura stayed about two years.",
+          "ref": "Wikipedia, Hasekura Tsunenaga, April 1618 to 1620",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 119.625,
+          "lat": 14.875,
+          "basis": "shaping"
+        },
+        {
+          "lon": 120.375,
+          "lat": 21.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": 129.88,
+          "lat": 32.75,
+          "basis": "gazetteer",
+          "place": "Nagasaki",
+          "date": "1620-08",
+          "ref": "Wikipedia, Hasekura Tsunenaga, August 1620",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 130.375,
+          "lat": 30.875,
+          "basis": "shaping"
+        },
+        {
+          "lon": 140.875,
+          "lat": 35.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": 141.125,
+          "lat": 38.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": 140.869,
+          "lat": 38.268,
+          "basis": "gazetteer",
+          "place": "Sendai",
+          "date": "1620",
+          "note": "Two days after Hasekura got back, the lord of Sendai banned Christianity.",
+          "ref": "Wikipedia, Hasekura Tsunenaga, report to Date Masamune",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    }
+  ]
+}

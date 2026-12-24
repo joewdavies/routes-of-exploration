@@ -5,8 +5,9 @@ import { expeditionSchema, type Expedition, type Leg } from './schema.ts';
 /** Generous sustained averages; anything faster is almost certainly a data error. */
 const MAX_KM_PER_DAY: Record<Leg['mode'], number> = { sea: 550, land: 120, ice: 110, river: 200, air: 5000 };
 const MAX_JUMP_KM: Record<Leg['mode'], number> = { sea: 3000, land: 1000, ice: 600, river: 600, air: 6000 };
-/** An ocean crossing whose track is unknown is joined end to end, dashed or dotted, rather than given invented midpoints. */
-const MAX_UNRECORDED_SEA_JUMP_KM = { documented: MAX_JUMP_KM.sea, approximate: 5000, conjectural: 12000 };
+/** A stretch whose track is unknown is joined end to end, dashed or dotted, rather than given invented midpoints. */
+const MAX_UNRECORDED_LAND_JUMP_KM = 2500;
+const MAX_UNRECORDED_SEA_JUMP_KM = { documented: MAX_JUMP_KM.sea, approximate: 5000, conjectural: 15000 };
 /** Coastline and logged positions are both imprecise, so a leg may clip this much land in one go. */
 const LAND_TOLERANCE_KM = 80;
 /** A leg whose line is mostly our own shaping cannot claim to be documented. */
@@ -69,7 +70,7 @@ export function checkExpedition(raw: unknown, isLand: (p: Position) => boolean):
         const from: Position = [previous.lon, previous.lat];
         const km = distanceKm(from, here);
         sinceDated += km;
-        if (km > (leg.mode === 'sea' ? MAX_UNRECORDED_SEA_JUMP_KM[leg.certainty] : MAX_JUMP_KM[leg.mode])) errors.push(`${at(i)}: ${km.toFixed(0)} km jump`);
+        if (km > maxJump(leg)) errors.push(`${at(i)}: ${km.toFixed(0)} km jump`);
         // Sailing east across 180 degrees, a ship that corrects its calendar repeats a day.
         if (w.lon - previous.lon < -180) gainedDay = true;
         if (leg.mode === 'sea') {
@@ -103,6 +104,11 @@ export function checkExpedition(raw: unknown, isLand: (p: Position) => boolean):
     lastEnd = [end.lon, end.lat];
   }
   return { data, errors, warnings };
+}
+
+function maxJump({ mode, certainty }: Leg): number {
+  if (mode === 'sea') return MAX_UNRECORDED_SEA_JUMP_KM[certainty];
+  return mode === 'land' && certainty === 'conjectural' ? MAX_UNRECORDED_LAND_JUMP_KM : MAX_JUMP_KM[mode];
 }
 
 function nearCoast([lon, lat]: Position, isLand: (p: Position) => boolean): boolean {

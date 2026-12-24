@@ -1,0 +1,737 @@
+{
+  "id": "drake-circumnavigation-1577",
+  "name": "Francis Drake's voyage round the world",
+  "leader": "Francis Drake",
+  "people": [
+    {
+      "name": "Diego",
+      "role": "African who had escaped slavery; interpreter and Drake's servant, fatally wounded at Mocha"
+    },
+    {
+      "name": "Maria",
+      "role": "Enslaved African woman taken from a Spanish ship and abandoned pregnant on an island"
+    },
+    {
+      "name": "Nuno da Silva",
+      "role": "Portuguese pilot seized off Cape Verde and held until Guatulco"
+    },
+    {
+      "name": "Francis Fletcher",
+      "role": "Chaplain, whose notes underlie the 1628 account"
+    },
+    {
+      "name": "Thomas Doughty",
+      "role": "Gentleman of the fleet, executed at Port St Julian"
+    }
+  ],
+  "ships": [
+    "Pelican (renamed Golden Hind)",
+    "Elizabeth",
+    "Marigold",
+    "Swan",
+    "Christopher"
+  ],
+  "startYear": 1577,
+  "endYear": 1580,
+  "regions": [
+    "atlantic",
+    "pacific",
+    "south-america",
+    "north-america",
+    "asia"
+  ],
+  "summary": "Drake left England with five ships on a voyage backed by Elizabeth I that was in large part a raid on Spanish and Portuguese shipping and towns. Drake had earlier sailed on John Hawkins's slave-trading voyages. Diego, an African who had escaped Spanish enslavement and joined Drake in 1572, sailed with them as servant and interpreter. Only Drake's own ship completed the circuit.",
+  "outcome": "One ship returned to Plymouth in 1580 laden with plundered silver and with spices, and Drake was knighted. Diego died of arrow wounds on the way. An enslaved woman, Maria, was abandoned pregnant on an Indonesian island.",
+  "sources": [
+    {
+      "id": "we",
+      "title": "The World Encompassed by Sir Francis Drake (ed. Vaux, Hakluyt Society), with appended narratives",
+      "url": "https://archive.org/details/worldencompassed16drak",
+      "licence": "Public domain",
+      "author": "Francis Fletcher and others",
+      "year": 1854
+    },
+    {
+      "id": "wpd",
+      "title": "Wikipedia: Francis Drake's circumnavigation (facts only, no text copied)",
+      "url": "https://en.wikipedia.org/wiki/Francis_Drake%27s_circumnavigation",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "wikidata",
+      "title": "Wikidata, coordinate locations (P625)",
+      "url": "https://www.wikidata.org/",
+      "licence": "CC0 1.0"
+    }
+  ],
+  "legs": [
+    {
+      "id": "out",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "we",
+      "waypoints": [
+        {
+          "lon": -4.142,
+          "lat": 50.371,
+          "basis": "gazetteer",
+          "place": "Plymouth",
+          "date": "1577-12-13",
+          "note": "The fleet put to sea for the second time, after bad weather drove it back.",
+          "ref": "World Encompassed (1854), 13 December 1577",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -10.125,
+          "lat": 41.625,
+          "basis": "shaping"
+        },
+        {
+          "lon": -9.769,
+          "lat": 31.513,
+          "basis": "gazetteer",
+          "place": "Mogador",
+          "date": "1577-12-27",
+          "ref": "World Encompassed (1854), 25-31 December",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -17.375,
+          "lat": 22.625,
+          "basis": "shaping"
+        },
+        {
+          "lon": -17.047,
+          "lat": 20.771,
+          "basis": "gazetteer",
+          "place": "Cape Blanc",
+          "ref": "World Encompassed (1854), January 1578",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -23.156,
+          "lat": 15.231,
+          "basis": "gazetteer",
+          "place": "Maio, Cape Verde Islands",
+          "date": "1578-01-28",
+          "ref": "World Encompassed (1854), 28-30 January",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -41.625,
+          "lat": -23.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": -54.875,
+          "lat": -35.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": -56.7,
+          "lat": -35.1,
+          "basis": "gazetteer",
+          "place": "River Plate",
+          "date": "1578-04-14",
+          "ref": "World Encompassed (1854), April",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -56.625,
+          "lat": -39.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": -67.625,
+          "lat": -49.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": -67.73,
+          "lat": -49.307,
+          "basis": "gazetteer",
+          "place": "Port St Julian",
+          "date": "1578-06-19",
+          "note": "Thomas Doughty was tried on charges of plotting against the voyage and beheaded.",
+          "ref": "World Encompassed (1854), 19 June to 17 August",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -68.354,
+          "lat": -52.333,
+          "basis": "gazetteer",
+          "place": "Cape Virgins",
+          "date": "1578-08-20",
+          "ref": "World Encompassed (1854), 20 August",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -65.125,
+          "lat": -54.875,
+          "basis": "shaping"
+        },
+        {
+          "lon": -71.125,
+          "lat": -55.875,
+          "basis": "shaping"
+        },
+        {
+          "lon": -71.625,
+          "lat": -54.625,
+          "basis": "shaping"
+        },
+        {
+          "lon": -70.625,
+          "lat": -53.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": -70.713,
+          "lat": -52.877,
+          "basis": "gazetteer",
+          "place": "Islands in the Strait of Magellan",
+          "date": "1578-08-24",
+          "ref": "World Encompassed (1854), 24 August: Elizabeth Island; identification approximate",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -70.875,
+          "lat": -53.625,
+          "basis": "shaping"
+        },
+        {
+          "lon": -71.125,
+          "lat": -53.875,
+          "basis": "shaping"
+        },
+        {
+          "lon": -71.875,
+          "lat": -53.875,
+          "basis": "shaping"
+        },
+        {
+          "lon": -73.375,
+          "lat": -54.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": -74.728,
+          "lat": -52.731,
+          "basis": "gazetteer",
+          "place": "Western mouth of the Strait",
+          "date": "1578-09-06",
+          "note": "The three remaining ships reached the Pacific and were at once caught in a long storm.",
+          "ref": "World Encompassed (1854), 6-7 September",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "storm",
+      "mode": "sea",
+      "certainty": "conjectural",
+      "source": "we",
+      "waypoints": [
+        {
+          "lon": -74.728,
+          "lat": -52.731,
+          "basis": "gazetteer",
+          "place": "Western mouth of the Strait",
+          "ref": "World Encompassed (1854), 7 September",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -70.125,
+          "lat": -56.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": -67.289,
+          "lat": -55.98,
+          "basis": "derived",
+          "place": "Southernmost islands",
+          "date": "1578-10-28",
+          "note": "The account puts the southernmost islands at about 55 degrees south; the longitude of Cape Horn is used. Which island Drake reached is disputed.",
+          "ref": "World Encompassed (1854), storm, 7 September to 28 October"
+        }
+      ]
+    },
+    {
+      "id": "unrecorded-peru",
+      "mode": "sea",
+      "certainty": "conjectural",
+      "source": "we",
+      "waypoints": [
+        {
+          "lon": -67.289,
+          "lat": -55.98,
+          "basis": "derived",
+          "place": "Southernmost islands",
+          "date": "1578-10-28",
+          "ref": "World Encompassed (1854), storm, 7 September to 28 October",
+          "note": "The account puts the southernmost islands at about 55 degrees south; the longitude of Cape Horn is used. Which island Drake reached is disputed."
+        },
+        {
+          "lon": -73.375,
+          "lat": -54.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": -76.125,
+          "lat": -48.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": -73.915,
+          "lat": -38.365,
+          "basis": "gazetteer",
+          "place": "Mocha Island",
+          "date": "1578-11-25",
+          "ref": "World Encompassed (1854), 25 November",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "peru",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "we",
+      "waypoints": [
+        {
+          "lon": -73.915,
+          "lat": -38.365,
+          "basis": "gazetteer",
+          "place": "Mocha Island",
+          "date": "1578-11-25",
+          "note": "Mapuche islanders, who had suffered from Spanish raids, attacked the landing party; Diego was among the wounded.",
+          "ref": "World Encompassed (1854), 25 November",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -73.375,
+          "lat": -36.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": -71.62,
+          "lat": -33.046,
+          "basis": "gazetteer",
+          "place": "Valparaiso",
+          "date": "1578-12-05",
+          "ref": "World Encompassed (1854), 5 December",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -71.875,
+          "lat": -28.625,
+          "basis": "shaping"
+        },
+        {
+          "lon": -70.321,
+          "lat": -18.478,
+          "basis": "gazetteer",
+          "place": "Arica",
+          "ref": "World Encompassed (1854), early February 1579",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -77.125,
+          "lat": -14.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": -77.139,
+          "lat": -12.052,
+          "basis": "gazetteer",
+          "place": "Callao, the port of Lima",
+          "date": "1579-02-15",
+          "ref": "World Encompassed (1854), 15 February",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -81.625,
+          "lat": -5.625,
+          "basis": "shaping"
+        },
+        {
+          "lon": -81.114,
+          "lat": -5.085,
+          "basis": "gazetteer",
+          "place": "Paita",
+          "date": "1579-02-20",
+          "ref": "World Encompassed (1854), 20 February",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -81.625,
+          "lat": -3.875,
+          "basis": "shaping"
+        },
+        {
+          "lon": -80.375,
+          "lat": 0.875,
+          "basis": "shaping"
+        },
+        {
+          "lon": -80.1,
+          "lat": 1,
+          "basis": "derived",
+          "place": "Off Cape San Francisco",
+          "date": "1579-03-01",
+          "note": "Drake seized a Spanish treasure ship here; the account puts the cape at 1 degree north and the longitude is from the nearby coast.",
+          "ref": "World Encompassed (1854), 1 March",
+          "stop": true
+        },
+        {
+          "lon": -83.879,
+          "lat": 8.706,
+          "basis": "gazetteer",
+          "place": "Caño Island",
+          "date": "1579-03-16",
+          "ref": "World Encompassed (1854), 16 March",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -96.123,
+          "lat": 15.759,
+          "basis": "gazetteer",
+          "place": "Guatulco",
+          "date": "1579-04-15",
+          "note": "The crew looted the town and took people captive; Nuno da Silva was put ashore here.",
+          "ref": "World Encompassed (1854), 15-16 April; Anonymous narrative in Vaux 1854 appendix, ",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "north",
+      "mode": "sea",
+      "certainty": "conjectural",
+      "source": "we",
+      "waypoints": [
+        {
+          "lon": -96.123,
+          "lat": 15.759,
+          "basis": "gazetteer",
+          "place": "Guatulco",
+          "date": "1579-04-16",
+          "ref": "World Encompassed (1854), 16 April",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -98.125,
+          "lat": 15.625,
+          "basis": "shaping"
+        },
+        {
+          "lon": -105.625,
+          "lat": 19.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": -112.875,
+          "lat": 25.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": -121.125,
+          "lat": 34.625,
+          "basis": "shaping"
+        },
+        {
+          "lon": -124.625,
+          "lat": 40.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": -126,
+          "lat": 43,
+          "basis": "derived",
+          "place": "Northern limit (disputed)",
+          "date": "1579-06-05",
+          "note": "Cold and contrary winds turned them back; accounts give 43 or 48 degrees north, and the longitude is placed offshore.",
+          "ref": "Hakluyt's Famous Voyage, reprinted in Vaux 1854, 5 June",
+          "stop": true
+        },
+        {
+          "lon": -123.125,
+          "lat": 37.875,
+          "basis": "shaping"
+        },
+        {
+          "lon": -122.942,
+          "lat": 38.047,
+          "basis": "gazetteer",
+          "place": "Nova Albion (Drake's Estero?)",
+          "date": "1579-06-17",
+          "note": "Coast Miwok people visited the camp while the ship was repaired; where exactly it lay is disputed.",
+          "ref": "World Encompassed (1854), 38 degrees 30 minutes, 17 June to 23 July; site identification from Wikipedia",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "unrecorded-pacific",
+      "mode": "sea",
+      "certainty": "conjectural",
+      "source": "we",
+      "waypoints": [
+        {
+          "lon": -122.942,
+          "lat": 38.047,
+          "basis": "gazetteer",
+          "place": "Nova Albion (Drake's Estero?)",
+          "date": "1579-06-17",
+          "ref": "World Encompassed (1854), 38 degrees 30 minutes, 17 June to 23 July; site identification from Wikipedia",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 134.55,
+          "lat": 7.467,
+          "basis": "gazetteer",
+          "place": "Islands at about 8 degrees north (Palau?)",
+          "date": "1579-09",
+          "ref": "World Encompassed (1854), late September 1579; identification from Wikipedia",
+          "source": "wpd",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "pacific",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "we",
+      "waypoints": [
+        {
+          "lon": 134.55,
+          "lat": 7.467,
+          "basis": "gazetteer",
+          "place": "Islands at about 8 degrees north (Palau?)",
+          "date": "1579-09",
+          "ref": "World Encompassed (1854), late September 1579; identification from Wikipedia",
+          "source": "wpd",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 126.781,
+          "lat": 4.312,
+          "basis": "gazetteer",
+          "place": "Talaud Islands",
+          "date": "1579-10-25",
+          "ref": "Hakluyt's Famous Voyage, reprinted in Vaux 1854, and World Encompassed (1854), 25 October, at 3 degrees 40 minutes north",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 127.367,
+          "lat": 0.783,
+          "basis": "gazetteer",
+          "place": "Ternate",
+          "date": "1579-11-04",
+          "note": "The Sultan of Ternate received the English, who took on cloves.",
+          "ref": "World Encompassed (1854), 4 November",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "indies",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "we",
+      "waypoints": [
+        {
+          "lon": 127.367,
+          "lat": 0.783,
+          "basis": "gazetteer",
+          "place": "Ternate",
+          "date": "1579-11-04",
+          "ref": "World Encompassed (1854), November",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 123.3,
+          "lat": -1.667,
+          "basis": "derived",
+          "place": "Island south of Celebes",
+          "date": "1579-11-14",
+          "note": "Maria and two African men were left here; only the latitude is recorded, so the longitude is a guess.",
+          "ref": "World Encompassed (1854), 14 November to 12 December; Anonymous narrative in Vaux 1854 appendix, p. 184",
+          "stop": true
+        },
+        {
+          "lon": 123.125,
+          "lat": -5.875,
+          "basis": "shaping"
+        },
+        {
+          "lon": 117.875,
+          "lat": -9.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": 108.875,
+          "lat": -7.875,
+          "basis": "shaping"
+        },
+        {
+          "lon": 109,
+          "lat": -7.733,
+          "basis": "gazetteer",
+          "place": "Java (Cilacap?)",
+          "date": "1580-03-09",
+          "note": "Local rulers traded food and hospitality with the crew.",
+          "ref": "World Encompassed (1854), 9-26 March; the port is identified by Wikipedia",
+          "source": "wpd",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "unrecorded-home",
+      "mode": "sea",
+      "certainty": "conjectural",
+      "source": "we",
+      "waypoints": [
+        {
+          "lon": 109,
+          "lat": -7.733,
+          "basis": "gazetteer",
+          "place": "Java (Cilacap?)",
+          "date": "1580-03-09",
+          "ref": "World Encompassed (1854), 9-26 March; the port is identified by Wikipedia",
+          "source": "wpd",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 30.6,
+          "lat": -31.5,
+          "basis": "derived",
+          "place": "Coast of Africa",
+          "date": "1580-05-31",
+          "ref": "World Encompassed (1854), 31 May",
+          "note": "First sight of Africa; latitude from the account, longitude placed off the coast."
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "we",
+      "waypoints": [
+        {
+          "lon": 30.6,
+          "lat": -31.5,
+          "basis": "derived",
+          "place": "Coast of Africa",
+          "date": "1580-05-31",
+          "note": "First sight of Africa; latitude from the account, longitude placed off the coast.",
+          "ref": "World Encompassed (1854), 31 May"
+        },
+        {
+          "lon": 24.125,
+          "lat": -35.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": 18.875,
+          "lat": -34.875,
+          "basis": "shaping"
+        },
+        {
+          "lon": 18.472,
+          "lat": -34.358,
+          "basis": "gazetteer",
+          "place": "Cape of Good Hope",
+          "date": "1580-06-15",
+          "ref": "World Encompassed (1854), 15 June",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "unrecorded-atlantic-home",
+      "mode": "sea",
+      "certainty": "conjectural",
+      "source": "we",
+      "waypoints": [
+        {
+          "lon": 18.472,
+          "lat": -34.358,
+          "basis": "gazetteer",
+          "place": "Cape of Good Hope",
+          "date": "1580-06-15",
+          "ref": "World Encompassed (1854), 15 June",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -13.375,
+          "lat": 8.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": -13.236,
+          "lat": 8.487,
+          "basis": "gazetteer",
+          "place": "Sierra Leone",
+          "date": "1580-07-22",
+          "ref": "World Encompassed (1854), 22 July",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "atlantic-home",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "we",
+      "waypoints": [
+        {
+          "lon": -13.236,
+          "lat": 8.487,
+          "basis": "gazetteer",
+          "place": "Sierra Leone",
+          "date": "1580-07-22",
+          "ref": "World Encompassed (1854), 22 July",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -17.125,
+          "lat": 12.625,
+          "basis": "shaping"
+        },
+        {
+          "lon": -17.625,
+          "lat": 22.625,
+          "basis": "shaping"
+        },
+        {
+          "lon": -6.375,
+          "lat": 47.875,
+          "basis": "shaping"
+        },
+        {
+          "lon": -4.142,
+          "lat": 50.371,
+          "basis": "gazetteer",
+          "place": "Plymouth",
+          "date": "1580-09-26",
+          "note": "Drake returned with one ship and a great haul of plunder.",
+          "ref": "World Encompassed (1854), 26 September",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    }
+  ]
+}

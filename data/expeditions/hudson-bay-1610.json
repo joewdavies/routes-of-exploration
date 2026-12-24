@@ -1,0 +1,328 @@
+{
+  "id": "hudson-bay-1610",
+  "name": "Henry Hudson's last voyage",
+  "leader": "Henry Hudson",
+  "people": [
+    {
+      "name": "Abacuk Prickett",
+      "role": "Survivor whose account is the main source; travelled on behalf of the backers and is not a neutral witness"
+    },
+    {
+      "name": "John Hudson",
+      "role": "Ship's boy, set adrift in the shallop"
+    },
+    {
+      "name": "Henry Greene",
+      "role": "Leader of the mutiny, killed in the fight at Digges Island"
+    },
+    {
+      "name": "Robert Juet",
+      "role": "Mate and mutineer who died on the way home"
+    },
+    {
+      "name": "John King",
+      "role": "Carpenter who chose to join the men set adrift"
+    },
+    {
+      "name": "Robert Bylot",
+      "role": "Mate who brought the ship home"
+    }
+  ],
+  "ships": [
+    "Discovery"
+  ],
+  "startYear": 1610,
+  "endYear": 1611,
+  "regions": [
+    "arctic",
+    "north-america",
+    "atlantic"
+  ],
+  "summary": "Hudson sailed from London in the Discovery to look for a north-west passage to Asia. The ship passed through the strait now named after Hudson into the great bay beyond, homeland of Inuit and Cree people, and wintered, short of food, at the southern end. In June 1611 much of the crew mutinied.",
+  "outcome": "Hudson, the boy John Hudson and several others, many of them sick, were put adrift in a small boat and never seen again. Some of the mutineers were killed in a fight with Inuit; the survivors reached England, and none was punished for the mutiny.",
+  "sources": [
+    {
+      "id": "asher",
+      "title": "Henry Hudson the Navigator: the original documents (ed. G. M. Asher, Hakluyt Society)",
+      "url": "https://archive.org/details/henryhudsonnavig27ashe",
+      "licence": "Public domain",
+      "author": "Henry Hudson, Abacuk Prickett and others",
+      "year": 1860
+    },
+    {
+      "id": "wph",
+      "title": "Wikipedia: Henry Hudson (facts only, no text copied)",
+      "url": "https://en.wikipedia.org/wiki/Henry_Hudson",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "wikidata",
+      "title": "Wikidata, coordinate locations (P625)",
+      "url": "https://www.wikidata.org/",
+      "licence": "CC0 1.0"
+    }
+  ],
+  "legs": [
+    {
+      "id": "out",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "asher",
+      "waypoints": [
+        {
+          "lon": -0.003,
+          "lat": 51.506,
+          "basis": "gazetteer",
+          "place": "Blackwall, London",
+          "date": "1610-04-17",
+          "note": "The Discovery set off down the Thames to seek a north-west passage.",
+          "ref": "Hudson's abstract journal in Asher (1860), 17 April 1610",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 2.125,
+          "lat": 52.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": 0.875,
+          "lat": 53.875,
+          "basis": "shaping"
+        },
+        {
+          "lon": -0.083,
+          "lat": 54.116,
+          "basis": "gazetteer",
+          "place": "Flamborough Head",
+          "date": "1610-05-02",
+          "ref": "Hudson's abstract journal in Asher (1860), 2 May",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -2.625,
+          "lat": 58.875,
+          "basis": "shaping"
+        },
+        {
+          "lon": -3,
+          "lat": 59,
+          "basis": "gazetteer",
+          "place": "Orkney",
+          "date": "1610-05",
+          "ref": "Hudson's abstract journal in Asher (1860), May",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -6.844,
+          "lat": 61.97,
+          "basis": "gazetteer",
+          "place": "Faroe Islands",
+          "date": "1610-05-08",
+          "ref": "Hudson's abstract journal in Asher (1860), 8 May",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -20.342,
+          "lat": 63.388,
+          "basis": "gazetteer",
+          "place": "Westman Islands, Iceland",
+          "date": "1610-05-15",
+          "note": "The ship waited out contrary winds around Iceland until June.",
+          "ref": "Hudson's abstract journal in Asher (1860), 15 May",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -43.9,
+          "lat": 59.45,
+          "basis": "derived",
+          "place": "Off southern Greenland",
+          "date": "1610-06-15",
+          "note": "Latitude 59 degrees 27 minutes from the journal; longitude is that of Cape Farewell.",
+          "ref": "Hudson's abstract journal in Asher (1860), 15 June"
+        },
+        {
+          "lon": -65.008,
+          "lat": 61.508,
+          "basis": "gazetteer",
+          "place": "Mouth of Hudson Strait",
+          "date": "1610-06-24",
+          "ref": "Hudson's abstract journal in Asher (1860), 24-25 June; identification from the editor",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -70.42,
+          "lat": 62.17,
+          "basis": "derived",
+          "place": "Isles of God's Mercies",
+          "date": "1610-07-11",
+          "note": "Position given by the Hakluyt editor for these islands; the journal gives 62 degrees 9 minutes north.",
+          "ref": "Hudson's abstract journal in Asher (1860), 11 July and editor's note"
+        },
+        {
+          "lon": -77,
+          "lat": 63.533,
+          "basis": "gazetteer",
+          "place": "Salisbury's Foreland",
+          "date": "1610-08-02",
+          "ref": "Hudson's abstract journal in Asher (1860), 2 August",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -77.51,
+          "lat": 62.581,
+          "basis": "gazetteer",
+          "place": "Cape Wolstenholme",
+          "date": "1610-08-03",
+          "note": "They reached the western end of the strait, where the journal that survives in Hudson's name breaks off.",
+          "ref": "Hudson's abstract journal in Asher (1860), 3 August",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "winter",
+      "mode": "sea",
+      "certainty": "conjectural",
+      "source": "asher",
+      "waypoints": [
+        {
+          "lon": -77.51,
+          "lat": 62.581,
+          "basis": "gazetteer",
+          "place": "Cape Wolstenholme",
+          "date": "1610-08-03",
+          "ref": "Prickett's narrative in Asher (1860), August 1610",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -80.125,
+          "lat": 58.875,
+          "basis": "shaping"
+        },
+        {
+          "lon": -79.375,
+          "lat": 51.875,
+          "basis": "shaping"
+        },
+        {
+          "lon": -78.999,
+          "lat": 51.583,
+          "basis": "gazetteer",
+          "place": "Winter quarters, James Bay",
+          "date": "1610-11-01",
+          "note": "Frozen in for the winter, the crew went hungry; a local man came once to trade.",
+          "ref": "Prickett's narrative in Asher (1860), 1 and 10 November; the exact site is not known, Rupert Bay is a traditional identification",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -80.583,
+          "lat": 53.083,
+          "basis": "derived",
+          "place": "In the ice (place unknown)",
+          "date": "1611-06-22",
+          "note": "Mutineers forced Hudson and others into a small boat here or hereabouts; the spot is unknown, so mid James Bay is used.",
+          "ref": "Prickett's narrative in Asher (1860), 21-22 June 1611",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "home-bay",
+      "mode": "sea",
+      "certainty": "conjectural",
+      "source": "asher",
+      "waypoints": [
+        {
+          "lon": -80.583,
+          "lat": 53.083,
+          "basis": "derived",
+          "date": "1611-06",
+          "note": "Mid James Bay stands in for the unknown spot.",
+          "ref": "Prickett's narrative in Asher (1860), June 1611"
+        },
+        {
+          "lon": -77.833,
+          "lat": 62.583,
+          "basis": "gazetteer",
+          "place": "Digges Island",
+          "date": "1611-07-29",
+          "note": "A fight with Inuit left several of the mutineers dead or dying.",
+          "ref": "Prickett's narrative in Asher (1860), 27-29 July",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "asher",
+      "waypoints": [
+        {
+          "lon": -77.833,
+          "lat": 62.583,
+          "basis": "gazetteer",
+          "place": "Digges Island",
+          "date": "1611-07",
+          "ref": "Prickett's narrative in Asher (1860), July 1611",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -67.625,
+          "lat": 61.875,
+          "basis": "shaping"
+        },
+        {
+          "lon": -65.008,
+          "lat": 61.508,
+          "basis": "gazetteer",
+          "place": "Mouth of Hudson Strait",
+          "date": "1611-08",
+          "ref": "Prickett's narrative in Asher (1860), August",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -41.125,
+          "lat": 59.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": -9.911,
+          "lat": 51.654,
+          "basis": "gazetteer",
+          "place": "Berehaven, Ireland",
+          "note": "The starving survivors got food and help to sail on.",
+          "ref": "Prickett's narrative in Asher (1860), arrival after a starving passage",
+          "source": "asher",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -4.875,
+          "lat": 49.625,
+          "basis": "shaping"
+        },
+        {
+          "lon": 0.375,
+          "lat": 50.625,
+          "basis": "shaping"
+        },
+        {
+          "lon": 0.369,
+          "lat": 51.442,
+          "basis": "gazetteer",
+          "place": "Gravesend",
+          "note": "The survivors came back to the Thames.",
+          "ref": "Prickett's narrative in Asher (1860), by way of Plymouth and the Downs",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    }
+  ]
+}

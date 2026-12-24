@@ -1,0 +1,293 @@
+{
+  "id": "barentsz-third-voyage-1596",
+  "name": "Willem Barentsz's third Arctic voyage",
+  "leader": "Willem Barentsz",
+  "people": [
+    {
+      "name": "Jacob van Heemskerck",
+      "role": "Captain and supercargo of the ship that wintered"
+    },
+    {
+      "name": "Gerrit de Veer",
+      "role": "Crew member who wrote the account"
+    },
+    {
+      "name": "Jan Cornelisz Rijp",
+      "role": "Captain of the second ship, who later met the survivors at Kola"
+    }
+  ],
+  "ships": [],
+  "startYear": 1596,
+  "endYear": 1597,
+  "regions": [
+    "arctic",
+    "europe"
+  ],
+  "summary": "Two Dutch ships set out to reach Asia by the north. They sighted Bear Island and Spitsbergen, then separated. Barentsz, sailing as pilot with Jacob van Heemskerck, rounded the north end of Novaya Zemlya, where ice trapped the ship. The crew built a timber house and lived through the polar winter there.",
+  "outcome": "The survivors left in two open boats in June 1597. Barentsz died on the way. The rest reached Kola with help from Russian and Sami people met along the coast, and came home on a ship captained by Jan Cornelisz Rijp.",
+  "sources": [
+    {
+      "id": "veer",
+      "title": "Gerrit de Veer, The Three Voyages of William Barents (Hakluyt Society)",
+      "url": "https://archive.org/details/threevoyagesofwi54veer",
+      "licence": "Public domain",
+      "author": "Gerrit de Veer",
+      "year": 1876
+    },
+    {
+      "id": "wpb",
+      "title": "Wikipedia: Willem Barentsz (facts only, no text copied)",
+      "url": "https://en.wikipedia.org/wiki/Willem_Barentsz",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "wikidata",
+      "title": "Wikidata, coordinate locations (P625)",
+      "url": "https://www.wikidata.org/",
+      "licence": "CC0 1.0"
+    }
+  ],
+  "legs": [
+    {
+      "id": "north",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "veer",
+      "waypoints": [
+        {
+          "lon": 4.956,
+          "lat": 53.258,
+          "basis": "gazetteer",
+          "place": "Vlie passage",
+          "date": "1596-05-18",
+          "note": "Two ships left the Netherlands to look for a northern route to Asia.",
+          "ref": "Gerrit de Veer, third voyage, 18 May 1596",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -1.63,
+          "lat": 59.53,
+          "basis": "gazetteer",
+          "place": "Fair Isle",
+          "date": "1596-05-22",
+          "ref": "Gerrit de Veer, third voyage, 22 May",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 18.875,
+          "lat": 74.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": 19.047,
+          "lat": 74.44,
+          "basis": "gazetteer",
+          "place": "Bear Island",
+          "date": "1596-06-09",
+          "note": "The crews landed and named the island after a bear they killed.",
+          "ref": "Gerrit de Veer, third voyage, 9-13 June",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 10.125,
+          "lat": 78.625,
+          "basis": "shaping"
+        },
+        {
+          "lon": 10.8,
+          "lat": 79.82,
+          "basis": "derived",
+          "place": "North-west Spitsbergen",
+          "date": "1596-06-19",
+          "note": "The account's sum gives 80 degrees 11 minutes; the Hakluyt editor corrects it to 79 degrees 49 minutes. Longitude placed off north-west Spitsbergen.",
+          "ref": "Gerrit de Veer, third voyage, 19 June and editor's note"
+        },
+        {
+          "lon": 12.375,
+          "lat": 77.875,
+          "basis": "shaping"
+        },
+        {
+          "lon": 19.047,
+          "lat": 74.44,
+          "basis": "gazetteer",
+          "place": "Bear Island",
+          "date": "1596-07-01",
+          "note": "The two ships parted company after a disagreement about the course.",
+          "ref": "Gerrit de Veer, third voyage, 1 July",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 54,
+          "lat": 74.667,
+          "basis": "derived",
+          "place": "Off Novaya Zemlya",
+          "date": "1596-07-17",
+          "note": "Latitude 74 degrees 40 minutes from the account; longitude placed just off the coast of Novaya Zemlya.",
+          "ref": "Gerrit de Veer, third voyage, 17 July"
+        },
+        {
+          "lon": 67.625,
+          "lat": 77.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": 68.545,
+          "lat": 76.952,
+          "basis": "gazetteer",
+          "place": "Point of Desire",
+          "date": "1596-08",
+          "ref": "Gerrit de Veer, third voyage, August",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 68.262,
+          "lat": 76.26,
+          "basis": "gazetteer",
+          "place": "Ice Haven (Saved House)",
+          "date": "1596-08-26",
+          "note": "Ice trapped the ship and the crew built a house to survive the winter.",
+          "ref": "Gerrit de Veer, third voyage, 21-26 August; house site from Wikidata",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "boats",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "veer",
+      "waypoints": [
+        {
+          "lon": 68.262,
+          "lat": 76.26,
+          "basis": "gazetteer",
+          "place": "Ice Haven",
+          "date": "1597-06-14",
+          "note": "The survivors abandoned the ship and set out in two open boats.",
+          "ref": "Gerrit de Veer, third voyage, 14 June 1597",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 68.545,
+          "lat": 76.952,
+          "basis": "gazetteer",
+          "place": "Point of Desire",
+          "date": "1597-06-15",
+          "ref": "Gerrit de Veer, third voyage, 15 June",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 66.8,
+          "lat": 76.9,
+          "basis": "derived",
+          "place": "Where Barentsz died",
+          "date": "1597-06-20",
+          "note": "Barentsz died in the boats on the north coast; the position is estimated, between the Orange Islands and Cape Nassau.",
+          "ref": "Gerrit de Veer, third voyage, 20 June",
+          "stop": true
+        },
+        {
+          "lon": 54.125,
+          "lat": 75.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": 52,
+          "lat": 73.167,
+          "basis": "derived",
+          "date": "1597-07-24",
+          "note": "Latitude 73 degrees 10 minutes from the account; longitude placed just off the coast.",
+          "ref": "Gerrit de Veer, third voyage, 24 July"
+        },
+        {
+          "lon": 51.125,
+          "lat": 71.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": 55,
+          "lat": 68.7,
+          "basis": "derived",
+          "place": "Russian coast near the Pechora",
+          "date": "1597-08-05",
+          "note": "Longitude 55 degrees east of the Pechora mouth is from the Hakluyt editor; latitude placed on that coast.",
+          "ref": "Gerrit de Veer, third voyage, early August and editor's note"
+        },
+        {
+          "lon": 45.125,
+          "lat": 69.875,
+          "basis": "shaping"
+        },
+        {
+          "lon": 34.067,
+          "lat": 69.35,
+          "basis": "gazetteer",
+          "place": "Kildin",
+          "date": "1597-08-25",
+          "ref": "Gerrit de Veer, third voyage, 25 August",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 33.02,
+          "lat": 68.881,
+          "basis": "gazetteer",
+          "place": "Kola",
+          "date": "1597-09-02",
+          "note": "They found Rijp's ship and were taken aboard.",
+          "ref": "Gerrit de Veer, third voyage, 2 September",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "veer",
+      "waypoints": [
+        {
+          "lon": 33.02,
+          "lat": 68.881,
+          "basis": "gazetteer",
+          "place": "Kola",
+          "date": "1597-09-18",
+          "ref": "Gerrit de Veer, third voyage, 18 September",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 30.125,
+          "lat": 71.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": 11.625,
+          "lat": 69.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": 4.125,
+          "lat": 60.625,
+          "basis": "shaping"
+        },
+        {
+          "lon": 4.883,
+          "lat": 52.367,
+          "basis": "gazetteer",
+          "place": "Amsterdam",
+          "date": "1597-11-01",
+          "note": "The survivors walked into the city still wearing their Arctic fur caps.",
+          "ref": "Gerrit de Veer, third voyage, 1 November",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    }
+  ]
+}
