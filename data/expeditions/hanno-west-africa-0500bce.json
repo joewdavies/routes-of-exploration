@@ -1,0 +1,268 @@
+{
+  "id": "hanno-west-africa-0500bce",
+  "name": "Hanno's voyage down the West African coast",
+  "leader": "Hanno of Carthage",
+  "people": [],
+  "ships": [],
+  "startYear": -500,
+  "endYear": -500,
+  "regions": [
+    "africa",
+    "atlantic"
+  ],
+  "summary": "A short Greek text says Hanno of Carthage led sixty ships past Gibraltar to found towns on the Moroccan coast, then sailed on south. People from the Lixus river went along as interpreters. The date is uncertain, about the 5th century BCE, and places beyond Morocco are disputed.",
+  "outcome": "The fleet turned back when food ran short, after its men killed three captured females, people or apes, and took their skins to Carthage.",
+  "sources": [
+    {
+      "id": "schoff",
+      "title": "The Periplus of Hanno, translated with notes by W. H. Schoff (archive.org full text)",
+      "url": "https://archive.org/details/cu31924031441847",
+      "licence": "Public domain",
+      "author": "Hanno; trans. Wilfred H. Schoff",
+      "year": 1912
+    },
+    {
+      "id": "wp",
+      "title": "Wikipedia: Hanno the Navigator (facts only, no text copied)",
+      "url": "https://en.wikipedia.org/wiki/Hanno_the_Navigator",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "wikidata",
+      "title": "Wikidata, coordinate locations (P625)",
+      "url": "https://www.wikidata.org/",
+      "licence": "CC0 1.0"
+    }
+  ],
+  "legs": [
+    {
+      "id": "to-straits",
+      "mode": "sea",
+      "certainty": "conjectural",
+      "source": "schoff",
+      "waypoints": [
+        {
+          "lon": 10.323,
+          "lat": 36.853,
+          "basis": "gazetteer",
+          "place": "Carthage",
+          "note": "Set out with a large fleet and settlers.",
+          "ref": "Periplus, section 1",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 9.125,
+          "lat": 37.625,
+          "basis": "shaping"
+        },
+        {
+          "lon": -5.516,
+          "lat": 35.974,
+          "basis": "gazetteer",
+          "place": "Pillars of Hercules",
+          "ref": "Periplus, section 2; notes, section 1",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "colonies",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "schoff",
+      "waypoints": [
+        {
+          "lon": -5.516,
+          "lat": 35.974,
+          "basis": "gazetteer",
+          "place": "Pillars of Hercules",
+          "ref": "Periplus, section 2; notes, section 1",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -7.125,
+          "lat": 34.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": -6.675,
+          "lat": 34.256,
+          "basis": "gazetteer",
+          "place": "Thymiaterium (Mehdya?)",
+          "note": "Founded the first of several towns.",
+          "ref": "Periplus, section 2; notes, section 2",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -9.625,
+          "lat": 32.625,
+          "basis": "shaping"
+        },
+        {
+          "lon": -9.6,
+          "lat": 32.6,
+          "basis": "shaping"
+        },
+        {
+          "lon": -9.769,
+          "lat": 31.513,
+          "basis": "gazetteer",
+          "place": "Gytta (Essaouira?)",
+          "ref": "Periplus, section 5; notes, section 5",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -10.1,
+          "lat": 30.7,
+          "basis": "shaping"
+        },
+        {
+          "lon": -9.583,
+          "lat": 30.421,
+          "basis": "gazetteer",
+          "place": "Acra (Agadir?)",
+          "ref": "Periplus, section 5; notes, section 5",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -11.124,
+          "lat": 28.675,
+          "basis": "gazetteer",
+          "place": "River Lixus (Draa?)",
+          "note": "Stayed with herders and took on interpreters.",
+          "ref": "Periplus, section 6; notes, section 6",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "south",
+      "mode": "sea",
+      "certainty": "conjectural",
+      "source": "schoff",
+      "waypoints": [
+        {
+          "lon": -11.124,
+          "lat": 28.675,
+          "basis": "gazetteer",
+          "place": "River Lixus (Draa?)",
+          "ref": "Periplus, section 6; notes, section 6",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -14.125,
+          "lat": 27.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": -15.95,
+          "lat": 23.717,
+          "basis": "gazetteer",
+          "place": "Cerne (Herne Island?)",
+          "note": "Settled a small island as a base.",
+          "ref": "Periplus, section 8; notes, section 8",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -17.375,
+          "lat": 21.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": -16.5,
+          "lat": 16.033,
+          "basis": "gazetteer",
+          "place": "Great river (Senegal?)",
+          "ref": "Periplus, section 10; notes, section 10",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -17.375,
+          "lat": 22.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": -15.95,
+          "lat": 23.717,
+          "basis": "gazetteer",
+          "place": "Cerne again",
+          "ref": "Periplus, section 10",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -17.625,
+          "lat": 20.625,
+          "basis": "shaping"
+        },
+        {
+          "lon": -17.52,
+          "lat": 14.745,
+          "basis": "gazetteer",
+          "place": "Wooded mountains (Cap-Vert?)",
+          "ref": "Periplus, section 12-13; notes, sections 12-13",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -16.578,
+          "lat": 13.453,
+          "basis": "gazetteer",
+          "place": "Great opening of the sea (Gambia?)",
+          "ref": "Periplus, section 13; notes, sections 12-13",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -17.125,
+          "lat": 12.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": -16.083,
+          "lat": 11.25,
+          "basis": "gazetteer",
+          "place": "Western Horn (Bissagos?)",
+          "note": "Fled an island after hearing drums and seeing fires at night.",
+          "ref": "Periplus, section 14; notes, section 14",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -13.875,
+          "lat": 9.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": -13.448,
+          "lat": 9.771,
+          "basis": "gazetteer",
+          "place": "Chariot of the Gods (Mount Kakoulima?)",
+          "ref": "Periplus, section 16; notes, section 16",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -14,
+          "lat": 9.3,
+          "basis": "shaping"
+        },
+        {
+          "lon": -13.6,
+          "lat": 8.7,
+          "basis": "shaping"
+        },
+        {
+          "lon": -12.7,
+          "lat": 7.55,
+          "basis": "gazetteer",
+          "place": "Southern Horn (Sherbro?)",
+          "note": "Seized three females, killed them and turned back.",
+          "ref": "Periplus, section 18; notes, sections 17-18",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    }
+  ]
+}

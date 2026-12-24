@@ -1,0 +1,443 @@
+{
+  "id": "faxian-india-0399",
+  "name": "Faxian's pilgrimage to India and Sri Lanka",
+  "leader": "Faxian",
+  "people": [
+    {
+      "name": "Huijing",
+      "role": "monk who set out with him and died crossing the mountains"
+    },
+    {
+      "name": "Daozheng",
+      "role": "monk who set out with him and stayed in India"
+    },
+    {
+      "name": "Baoyun",
+      "role": "monk who joined the party at Zhangye"
+    }
+  ],
+  "ships": [],
+  "startYear": 399,
+  "endYear": 414,
+  "regions": [
+    "asia",
+    "indian-ocean"
+  ],
+  "summary": "The Chinese monk Faxian left Chang'an with four companions to find Buddhist books of monastic rules. He crossed deserts and mountains to India, studied and copied texts there for years, then went on to Sri Lanka and came home by sea. His companion Huijing died in the mountains.",
+  "outcome": "He reached China with many Sanskrit texts, translated some of them and wrote a record of the lands and Buddhist communities he saw.",
+  "sources": [
+    {
+      "id": "legge",
+      "title": "A Record of Buddhistic Kingdoms, translated by James Legge (Project Gutenberg)",
+      "url": "https://www.gutenberg.org/ebooks/2124",
+      "licence": "Public domain",
+      "author": "Faxian; trans. James Legge",
+      "year": 1886
+    },
+    {
+      "id": "wp",
+      "title": "Wikipedia: Faxian (facts only, no text copied)",
+      "url": "https://en.wikipedia.org/wiki/Faxian",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "wikidata",
+      "title": "Wikidata, coordinate locations (P625)",
+      "url": "https://www.wikidata.org/",
+      "licence": "CC0 1.0"
+    }
+  ],
+  "legs": [
+    {
+      "id": "to-khotan",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "legge",
+      "waypoints": [
+        {
+          "lon": 108.942,
+          "lat": 34.261,
+          "basis": "gazetteer",
+          "place": "Chang'an",
+          "date": "0399",
+          "note": "Set out with four other monks to look for monastic rules.",
+          "ref": "Record, ch. 1",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 100.455,
+          "lat": 38.935,
+          "basis": "gazetteer",
+          "place": "Zhangye",
+          "ref": "Record, ch. 1",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 94.664,
+          "lat": 40.141,
+          "basis": "gazetteer",
+          "place": "Dunhuang",
+          "note": "The prefect supplied them for the desert crossing.",
+          "ref": "Record, ch. 1",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 89.841,
+          "lat": 40.528,
+          "basis": "gazetteer",
+          "place": "Shanshan",
+          "ref": "Record, ch. 2",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 86.567,
+          "lat": 42.061,
+          "basis": "gazetteer",
+          "place": "Wuyi (Yanqi)",
+          "ref": "Record, ch. 2",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 79.933,
+          "lat": 37.101,
+          "basis": "gazetteer",
+          "place": "Khotan",
+          "note": "Saw the great procession of images.",
+          "ref": "Record, ch. 2-3",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "india",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "legge",
+      "waypoints": [
+        {
+          "lon": 79.933,
+          "lat": 37.101,
+          "basis": "gazetteer",
+          "place": "Khotan",
+          "ref": "Record, ch. 3",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 72.362,
+          "lat": 34.783,
+          "basis": "gazetteer",
+          "place": "Udyana (Swat)",
+          "ref": "Record, ch. 8",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 72.787,
+          "lat": 33.746,
+          "basis": "gazetteer",
+          "place": "Takshasila (Taxila)",
+          "ref": "Record, ch. 11",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 71.567,
+          "lat": 34.014,
+          "basis": "gazetteer",
+          "place": "Purushapura (Peshawar)",
+          "ref": "Record, ch. 12",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 70.453,
+          "lat": 34.43,
+          "basis": "gazetteer",
+          "place": "Nagarahara (near Jalalabad)",
+          "ref": "Record, ch. 13",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 70.606,
+          "lat": 32.989,
+          "basis": "gazetteer",
+          "place": "Poh-na (Bannu)",
+          "note": "His companion Huijing had died crossing the snowy mountains.",
+          "ref": "Record, ch. 14",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 77.674,
+          "lat": 27.492,
+          "basis": "gazetteer",
+          "place": "Mathura",
+          "ref": "Record, ch. 16",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 79.271,
+          "lat": 27.334,
+          "basis": "gazetteer",
+          "place": "Sankashya",
+          "ref": "Record, ch. 17",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 79.922,
+          "lat": 27.031,
+          "basis": "gazetteer",
+          "place": "Kanyakubja (Kannauj)",
+          "ref": "Record, ch. 18",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 82.051,
+          "lat": 27.517,
+          "basis": "gazetteer",
+          "place": "Shravasti",
+          "ref": "Record, ch. 20",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 83.055,
+          "lat": 27.576,
+          "basis": "gazetteer",
+          "place": "Kapilavastu",
+          "ref": "Record, ch. 22",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 83.889,
+          "lat": 26.74,
+          "basis": "gazetteer",
+          "place": "Kushinagar",
+          "ref": "Record, ch. 24",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 85.126,
+          "lat": 25.987,
+          "basis": "gazetteer",
+          "place": "Vaishali",
+          "ref": "Record, ch. 25",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 85.141,
+          "lat": 25.61,
+          "basis": "gazetteer",
+          "place": "Pataliputra (Patna)",
+          "note": "Spent three years learning Sanskrit and copying texts.",
+          "ref": "Record, ch. 27, 36",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 85.42,
+          "lat": 25.03,
+          "basis": "gazetteer",
+          "place": "Rajagriha (Rajgir)",
+          "ref": "Record, ch. 28-30",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 84.993,
+          "lat": 24.695,
+          "basis": "gazetteer",
+          "place": "Gaya",
+          "ref": "Record, ch. 31",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 83.013,
+          "lat": 25.319,
+          "basis": "gazetteer",
+          "place": "Varanasi",
+          "ref": "Record, ch. 34",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 85.141,
+          "lat": 25.61,
+          "basis": "gazetteer",
+          "place": "Pataliputra (Patna)",
+          "ref": "Record, ch. 36",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 86.942,
+          "lat": 25.237,
+          "basis": "gazetteer",
+          "place": "Champa",
+          "ref": "Record, ch. 37",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 87.917,
+          "lat": 22.3,
+          "basis": "gazetteer",
+          "place": "Tamralipti (Tamluk)",
+          "note": "Stayed two years copying books and drawing images.",
+          "ref": "Record, ch. 37",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "lanka",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "legge",
+      "waypoints": [
+        {
+          "lon": 87.917,
+          "lat": 22.3,
+          "basis": "gazetteer",
+          "place": "Tamralipti (Tamluk)",
+          "ref": "Record, ch. 37",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 86.625,
+          "lat": 19.625,
+          "basis": "shaping"
+        },
+        {
+          "lon": 79.625,
+          "lat": 8.875,
+          "basis": "shaping"
+        },
+        {
+          "lon": 80.411,
+          "lat": 8.335,
+          "basis": "gazetteer",
+          "place": "Sri Lanka (Anuradhapura)",
+          "note": "Spent two years collecting more texts.",
+          "ref": "Record, ch. 38-40",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "java",
+      "mode": "sea",
+      "certainty": "conjectural",
+      "source": "legge",
+      "waypoints": [
+        {
+          "lon": 80.411,
+          "lat": 8.335,
+          "basis": "gazetteer",
+          "place": "Sri Lanka",
+          "ref": "Record, ch. 40",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 79.625,
+          "lat": 9.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": 81.375,
+          "lat": 10.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": 107.125,
+          "lat": -8.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": 108.875,
+          "lat": -7.875,
+          "basis": "shaping"
+        },
+        {
+          "lon": 109.418,
+          "lat": -7.312,
+          "basis": "gazetteer",
+          "place": "Yavadvipa (Java or Sumatra)",
+          "note": "Arrived after a storm and a leak, and stayed five months.",
+          "ref": "Record, ch. 40",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "china",
+      "mode": "sea",
+      "certainty": "conjectural",
+      "source": "legge",
+      "waypoints": [
+        {
+          "lon": 109.418,
+          "lat": -7.312,
+          "basis": "gazetteer",
+          "place": "Yavadvipa (Java or Sumatra)",
+          "date": "0412",
+          "ref": "Record, ch. 40",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 108.125,
+          "lat": 9.875,
+          "basis": "shaping"
+        },
+        {
+          "lon": 121.875,
+          "lat": 28.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": 122.375,
+          "lat": 34.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": 120.592,
+          "lat": 36.192,
+          "basis": "gazetteer",
+          "place": "Mount Lao, Shandong",
+          "date": "0412",
+          "note": "Blown far north of Guangzhou and landed short of water.",
+          "ref": "Record, ch. 40",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "nanjing",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "wp",
+      "waypoints": [
+        {
+          "lon": 120.592,
+          "lat": 36.192,
+          "basis": "gazetteer",
+          "place": "Mount Lao, Shandong",
+          "ref": "Record, ch. 40",
+          "source": "legge",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 118.779,
+          "lat": 32.061,
+          "basis": "gazetteer",
+          "place": "Nanjing",
+          "date": "0414",
+          "note": "Settled to translate the books he had brought.",
+          "ref": "Record, ch. 40",
+          "source": "legge",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    }
+  ]
+}

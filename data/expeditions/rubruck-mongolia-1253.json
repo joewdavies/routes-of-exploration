@@ -1,0 +1,335 @@
+{
+  "id": "rubruck-mongolia-1253",
+  "name": "William of Rubruck's journey to Karakorum",
+  "leader": "William of Rubruck",
+  "people": [
+    {
+      "name": "Bartholomew of Cremona",
+      "role": "Franciscan companion who stayed in Mongolia"
+    },
+    {
+      "name": "Homo Dei (Abdullah?)",
+      "role": "interpreter"
+    }
+  ],
+  "ships": [],
+  "startYear": 1253,
+  "endYear": 1255,
+  "regions": [
+    "asia",
+    "europe"
+  ],
+  "summary": "The Franciscan friar William travelled with the backing of Louis IX of France to preach to the Mongols. Passed from camp to camp with Bartholomew of Cremona, an interpreter and others, he reached the Great Khan Möngke and took part in a religious debate at Karakorum.",
+  "outcome": "He made few converts and won no alliance, but his report to the king is one of the most detailed medieval accounts of the Mongol empire.",
+  "sources": [
+    {
+      "id": "rockhill",
+      "title": "The journey of William of Rubruck, translated by W. W. Rockhill (archive.org)",
+      "url": "https://archive.org/details/journeyofwilliam00ruys",
+      "licence": "Public domain",
+      "author": "William of Rubruck; trans. W. W. Rockhill",
+      "year": 1900
+    },
+    {
+      "id": "wp",
+      "title": "Wikipedia: William of Rubruck (facts only, no text copied)",
+      "url": "https://en.wikipedia.org/wiki/William_of_Rubruck",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "wikidata",
+      "title": "Wikidata, coordinate locations (P625)",
+      "url": "https://www.wikidata.org/",
+      "licence": "CC0 1.0"
+    }
+  ],
+  "legs": [
+    {
+      "id": "black-sea",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "rockhill",
+      "waypoints": [
+        {
+          "lon": 28.976,
+          "lat": 41.012,
+          "basis": "gazetteer",
+          "place": "Constantinople",
+          "date": "1253-05-07",
+          "note": "Entered the Black Sea on his way to Crimea.",
+          "ref": "Rockhill, Itinerary pp. xlv-xlvi",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 34.972,
+          "lat": 44.851,
+          "basis": "gazetteer",
+          "place": "Soldaia (Sudak)",
+          "date": "1253-05-21",
+          "ref": "Rockhill, Itinerary pp. xlv-xlvi",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "steppe-out",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "rockhill",
+      "waypoints": [
+        {
+          "lon": 34.972,
+          "lat": 44.851,
+          "basis": "gazetteer",
+          "place": "Soldaia (Sudak)",
+          "ref": "Rockhill, Itinerary pp. xlv-xlvi",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 33.693,
+          "lat": 46.162,
+          "basis": "gazetteer",
+          "place": "Isthmus of Perekop",
+          "ref": "Rockhill, Itinerary pp. xlv-xlvi",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 43.533,
+          "lat": 48.683,
+          "basis": "derived",
+          "place": "River Don (crossing place unknown)",
+          "note": "The friar crossed the Don on the way; the crossing place is not known.",
+          "ref": "Rockhill, Itinerary pp. xlv-xlvi"
+        },
+        {
+          "lon": 45.962,
+          "lat": 51.421,
+          "basis": "gazetteer",
+          "place": "Crossing of the Volga to Batu's court (near Ukek)",
+          "note": "Met Batu, who sent him on to the Great Khan.",
+          "ref": "Rockhill, Itinerary pp. xlv-xlvi; note on Ukek",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "to-khan",
+      "mode": "land",
+      "certainty": "conjectural",
+      "source": "rockhill",
+      "waypoints": [
+        {
+          "lon": 45.962,
+          "lat": 51.421,
+          "basis": "gazetteer",
+          "place": "Crossing of the Volga to Batu's court (near Ukek)",
+          "ref": "Rockhill, Itinerary pp. xlv-xlvi; note on Ukek",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 51.373,
+          "lat": 51.222,
+          "basis": "derived",
+          "place": "River Ural (crossing place unknown)",
+          "date": "1253-09-27",
+          "note": "Reached the Ural River on 27 September; the crossing place is not known.",
+          "ref": "Rockhill, Itinerary pp. xlv-xlvi"
+        }
+      ]
+    },
+    {
+      "id": "talas",
+      "mode": "land",
+      "certainty": "conjectural",
+      "source": "rockhill",
+      "waypoints": [
+        {
+          "lon": 71.367,
+          "lat": 42.883,
+          "basis": "derived",
+          "place": "Kinchat (near Taraz?)",
+          "date": "1253-11-08",
+          "note": "Kinchat lay near the Talas river; its site is not known, so modern Taraz stands in.",
+          "ref": "Rockhill, Itinerary pp. xlv-xlvi"
+        },
+        {
+          "lon": 80.261,
+          "lat": 45.666,
+          "basis": "gazetteer",
+          "place": "Cailac (Qayaliq)",
+          "ref": "Rockhill, Itinerary pp. xlv-xlvi",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 81.764,
+          "lat": 46.081,
+          "basis": "gazetteer",
+          "place": "Lake Ala Kul",
+          "ref": "Rockhill, Itinerary pp. xlv-xlvi",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "court",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "rockhill",
+      "waypoints": [
+        {
+          "lon": 102.824,
+          "lat": 47.198,
+          "basis": "gazetteer",
+          "place": "Möngke's camp, south of Karakorum",
+          "date": "1253-12-27",
+          "note": "Reached the Great Khan’s court, shown here at Karakorum because the camp’s exact place is not known.",
+          "ref": "Rockhill, Itinerary pp. xlv-xlvi",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 102.824,
+          "lat": 47.198,
+          "basis": "gazetteer",
+          "place": "Karakorum",
+          "date": "1254-04-05",
+          "note": "Debated religion before judges, then set off for home that summer.",
+          "ref": "Rockhill, Itinerary pp. xlv-xlvi",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "to-levant",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "rockhill",
+      "waypoints": [
+        {
+          "lon": 47.452,
+          "lat": 47.169,
+          "basis": "gazetteer",
+          "place": "Sarai on the Volga",
+          "ref": "Rockhill, Itinerary pp. xlv-xlvi",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 48.289,
+          "lat": 42.058,
+          "basis": "gazetteer",
+          "place": "Iron Gate (Derbent)",
+          "date": "1254-11-17",
+          "note": "Passed through the walled gate by the Caspian.",
+          "ref": "Rockhill, Itinerary pp. xlv-xlvi",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 48.639,
+          "lat": 40.634,
+          "basis": "gazetteer",
+          "place": "Samag (Shamakhi)",
+          "ref": "Rockhill, Itinerary pp. xlv-xlvi",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 45.412,
+          "lat": 39.209,
+          "basis": "gazetteer",
+          "place": "Naxua (Nakhchivan)",
+          "note": "Spent Christmas waiting out the winter.",
+          "ref": "Rockhill, Itinerary pp. xlv-xlvi",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 43.573,
+          "lat": 40.508,
+          "basis": "gazetteer",
+          "place": "Ani",
+          "ref": "Rockhill, Itinerary pp. xlv-xlvi",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 39.036,
+          "lat": 39.603,
+          "basis": "gazetteer",
+          "place": "Camath on the Euphrates",
+          "ref": "Rockhill, Itinerary pp. xlv-xlvi",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 37.017,
+          "lat": 39.75,
+          "basis": "gazetteer",
+          "place": "Sebaste (Sivas)",
+          "ref": "Rockhill, Itinerary pp. xlv-xlvi",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 35.487,
+          "lat": 38.722,
+          "basis": "gazetteer",
+          "place": "Caesarea (Kayseri)",
+          "ref": "Rockhill, Itinerary pp. xlv-xlvi",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 32.492,
+          "lat": 37.873,
+          "basis": "gazetteer",
+          "place": "Iconium (Konya)",
+          "ref": "Rockhill, Itinerary pp. xlv-xlvi",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 34.154,
+          "lat": 36.465,
+          "basis": "gazetteer",
+          "place": "Curta (Corycus)",
+          "ref": "Rockhill, Itinerary pp. xlv-xlvi",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "levant",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "rockhill",
+      "waypoints": [
+        {
+          "lon": 34.154,
+          "lat": 36.465,
+          "basis": "gazetteer",
+          "place": "Curta (Corycus)",
+          "ref": "Rockhill, Itinerary pp. xlv-xlvi",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 33.633,
+          "lat": 34.917,
+          "basis": "gazetteer",
+          "place": "Cyprus (port not named)",
+          "date": "1255-06-16",
+          "ref": "Rockhill, Itinerary pp. xlv-xlvi",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 35.834,
+          "lat": 34.437,
+          "basis": "gazetteer",
+          "place": "Tripoli",
+          "date": "1255-08-15",
+          "note": "Ended the journey and was ordered to write to the king.",
+          "ref": "Rockhill, Itinerary pp. xlv-xlvi",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,180 @@
+{
+  "id": "leif-erikson-vinland-1000",
+  "name": "Leif Erikson's voyage to Vinland",
+  "leader": "Leif Erikson",
+  "people": [
+    {
+      "name": "Tyrker",
+      "role": "German member of the household who is said to have found grapes"
+    },
+    {
+      "name": "Bjarni Herjolfsson",
+      "role": "sailor who had sighted the coasts earlier and sold Leif his ship"
+    }
+  ],
+  "ships": [],
+  "startYear": 1000,
+  "endYear": 1001,
+  "regions": [
+    "north-america",
+    "atlantic"
+  ],
+  "summary": "Icelandic sagas written about two centuries later say Leif Erikson sailed from Greenland with 35 men to find lands another sailor had sighted. He named Helluland, Markland and Vinland and wintered in Vinland. Indigenous peoples lived along these coasts. The two sagas disagree, and the places are disputed.",
+  "outcome": "Others followed, and later parties fought the people living there. A Norse site at L’Anse aux Meadows proves Norse people reached Newfoundland, though not that it was Leif’s camp.",
+  "sources": [
+    {
+      "id": "reeves",
+      "title": "A. M. Reeves, The finding of Wineland the Good (translation of the sagas; archive.org)",
+      "url": "https://archive.org/details/findingofwinelan00reev",
+      "licence": "Public domain",
+      "author": "trans. Arthur Middleton Reeves",
+      "year": 1890
+    },
+    {
+      "id": "wp",
+      "title": "Wikipedia: Leif Erikson (facts only, no text copied)",
+      "url": "https://en.wikipedia.org/wiki/Leif_Erikson",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "wikidata",
+      "title": "Wikidata, coordinate locations (P625)",
+      "url": "https://www.wikidata.org/",
+      "licence": "CC0 1.0"
+    }
+  ],
+  "legs": [
+    {
+      "id": "out",
+      "mode": "sea",
+      "certainty": "conjectural",
+      "source": "reeves",
+      "waypoints": [
+        {
+          "lon": -45.516,
+          "lat": 61.156,
+          "basis": "gazetteer",
+          "place": "Brattahlid, Greenland",
+          "date": "1000",
+          "note": "Sailed with 35 men in a ship bought from Bjarni.",
+          "ref": "Flatey Book account, Reeves pp. 64",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -45.9,
+          "lat": 60.4,
+          "basis": "shaping"
+        },
+        {
+          "lon": -49.375,
+          "lat": 61.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": -55,
+          "lat": 64,
+          "basis": "shaping"
+        },
+        {
+          "lon": -63.625,
+          "lat": 67.625,
+          "basis": "shaping"
+        },
+        {
+          "lon": -64.025,
+          "lat": 67.558,
+          "basis": "gazetteer",
+          "place": "Helluland (Baffin Island?)",
+          "note": "Found bare flat rock below ice mountains.",
+          "ref": "Flatey Book account, Reeves pp. 65",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -60.625,
+          "lat": 66.625,
+          "basis": "shaping"
+        },
+        {
+          "lon": -60,
+          "lat": 62,
+          "basis": "shaping"
+        },
+        {
+          "lon": -57.127,
+          "lat": 53.938,
+          "basis": "gazetteer",
+          "place": "Markland (Labrador?)",
+          "note": "Found level wooded land with white sand.",
+          "ref": "Flatey Book account, Reeves pp. 65",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -55.375,
+          "lat": 53.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": -55.359,
+          "lat": 51.929,
+          "basis": "gazetteer",
+          "place": "Island north of the land (Belle Isle?)",
+          "ref": "Flatey Book account, Reeves pp. 65",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -55.531,
+          "lat": 51.595,
+          "basis": "gazetteer",
+          "place": "Leif's booths (L'Anse aux Meadows?)",
+          "note": "Built houses and spent the winter.",
+          "ref": "Flatey Book account, Reeves pp. 65-66",
+          "source": "reeves",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "mode": "sea",
+      "certainty": "conjectural",
+      "source": "reeves",
+      "waypoints": [
+        {
+          "lon": -55.531,
+          "lat": 51.595,
+          "basis": "gazetteer",
+          "place": "Leif's booths (L'Anse aux Meadows?)",
+          "date": "1001",
+          "note": "Left in spring with timber and grapes.",
+          "ref": "Flatey Book account, Reeves pp. 67",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -55,
+          "lat": 58,
+          "basis": "shaping"
+        },
+        {
+          "lon": -45.9,
+          "lat": 60.4,
+          "basis": "shaping"
+        },
+        {
+          "lon": -45.516,
+          "lat": 61.156,
+          "basis": "gazetteer",
+          "place": "Brattahlid, Greenland",
+          "note": "Came home with shipwrecked people rescued from a reef on the way.",
+          "ref": "Flatey Book account, Reeves pp. 67",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    }
+  ]
+}

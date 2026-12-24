@@ -1,0 +1,173 @@
+{
+  "id": "ibn-fadlan-0921",
+  "name": "Ibn Fadlan's journey to the Volga Bulgars",
+  "leader": "Ibn Fadlan",
+  "people": [
+    {
+      "name": "Susan al-Rassi",
+      "role": "court official who led the embassy"
+    },
+    {
+      "name": "Almish",
+      "role": "ruler of the Volga Bulgars who received it"
+    }
+  ],
+  "ships": [],
+  "startYear": 921,
+  "endYear": 922,
+  "regions": [
+    "asia",
+    "europe"
+  ],
+  "summary": "The Abbasid caliph sent an embassy from Baghdad to the ruler of the Volga Bulgars, who had accepted Islam and asked for teachers and a fort. Ibn Fadlan went as secretary and described the Oghuz, Bashkirs, Bulgars and Rus traders he met, including a funeral in which an enslaved girl was killed.",
+  "outcome": "The money for the fort never arrived, but his account became a rare eyewitness record of the peoples of the steppe and the Volga. The way home is not preserved.",
+  "sources": [
+    {
+      "id": "wp",
+      "title": "Wikipedia: Ahmad ibn Fadlan (facts only, no text copied)",
+      "url": "https://en.wikipedia.org/wiki/Ahmad_ibn_Fadlan",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "wpru",
+      "title": "Russian Wikipedia: Ибн Фадлан (facts only, no text copied)",
+      "url": "https://ru.wikipedia.org/wiki/%D0%98%D0%B1%D0%BD_%D0%A4%D0%B0%D0%B4%D0%BB%D0%B0%D0%BD",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "wikidata",
+      "title": "Wikidata, coordinate locations (P625)",
+      "url": "https://www.wikidata.org/",
+      "licence": "CC0 1.0"
+    }
+  ],
+  "legs": [
+    {
+      "id": "caravan",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "wpru",
+      "waypoints": [
+        {
+          "lon": 44.366,
+          "lat": 33.315,
+          "basis": "gazetteer",
+          "place": "Baghdad",
+          "date": "0921-06-21",
+          "note": "Left with the caliph’s embassy.",
+          "ref": "Article, section \"The embassy\"",
+          "source": "wp",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 51.434,
+          "lat": 35.597,
+          "basis": "gazetteer",
+          "place": "Rayy",
+          "ref": "Russian article on Ibn Fadlan, section \"Journey\"",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 58.796,
+          "lat": 36.213,
+          "basis": "gazetteer",
+          "place": "Nishapur",
+          "ref": "Russian article on Ibn Fadlan, section \"Journey\"",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 64.429,
+          "lat": 39.775,
+          "basis": "gazetteer",
+          "place": "Bukhara",
+          "note": "Passed through the Samanid capital.",
+          "ref": "Russian article on Ibn Fadlan, section \"Journey\"",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "oxus",
+      "mode": "river",
+      "certainty": "approximate",
+      "source": "wpru",
+      "waypoints": [
+        {
+          "lon": 64.429,
+          "lat": 39.775,
+          "basis": "gazetteer",
+          "place": "Bukhara",
+          "ref": "Russian article on Ibn Fadlan, section \"Journey\"",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 60.75,
+          "lat": 41.683,
+          "basis": "gazetteer",
+          "place": "Kath (near Beruniy)",
+          "ref": "Russian article on Ibn Fadlan, section \"Journey\"",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 59.153,
+          "lat": 42.326,
+          "basis": "gazetteer",
+          "place": "Jurjaniya (Gurganj)",
+          "note": "Waited out the winter.",
+          "ref": "Russian article on Ibn Fadlan, section \"Journey\"",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "steppe",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "wpru",
+      "waypoints": [
+        {
+          "lon": 59.153,
+          "lat": 42.326,
+          "basis": "gazetteer",
+          "place": "Jurjaniya (Gurganj)",
+          "date": "0922-03-04",
+          "ref": "Russian article on Ibn Fadlan, section \"Journey\"",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 55.55,
+          "lat": 43.283,
+          "basis": "gazetteer",
+          "place": "Ustyurt plateau, Oghuz country",
+          "note": "Some of the party turned back rather than cross Oghuz land.",
+          "ref": "Russian article on Ibn Fadlan, section \"Journey\"",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 51.373,
+          "lat": 51.222,
+          "basis": "derived",
+          "place": "Ural River (crossing place unknown)",
+          "note": "The embassy met Pechenegs by the Ural River; the crossing place is not known.",
+          "ref": "Russian article on Ibn Fadlan, section \"Journey\""
+        },
+        {
+          "lon": 49.054,
+          "lat": 54.977,
+          "basis": "gazetteer",
+          "place": "Bulgar ruler’s camp (near Bolghar)",
+          "date": "0922-05-12",
+          "note": "Delivered the caliph’s letter but not the promised money.",
+          "ref": "Article, section \"The embassy\"",
+          "source": "wp",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    }
+  ]
+}

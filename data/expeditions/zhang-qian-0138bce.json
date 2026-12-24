@@ -1,0 +1,240 @@
+{
+  "id": "zhang-qian-0138bce",
+  "name": "Zhang Qian's embassy to the west",
+  "leader": "Zhang Qian",
+  "people": [
+    {
+      "name": "Ganfu",
+      "role": "companion and hunter, a former slave"
+    },
+    {
+      "name": "Zhang Qian’s wife (unnamed)",
+      "role": "Xiongnu woman who escaped to China with him"
+    }
+  ],
+  "ships": [],
+  "startYear": -138,
+  "endYear": -125,
+  "regions": [
+    "asia"
+  ],
+  "summary": "The Han court sent Zhang Qian with about a hundred men to seek the Yuezhi as allies against the Xiongnu. The Xiongnu held him for over ten years before he escaped west. Ganfu, a man of Xiongnu origin who had been enslaved in a Chinese household, went with him and hunted for food.",
+  "outcome": "He won no alliance, but only he and Ganfu of the original party returned, with reports on the states of Central Asia that shaped later Han policy.",
+  "sources": [
+    {
+      "id": "shiji",
+      "title": "F. Hirth, The story of Chang K'ien, Journal of the American Oriental Society 37 (translation of Shiji ch. 123; archive.org)",
+      "url": "https://archive.org/details/jstor-592911",
+      "licence": "Public domain",
+      "author": "Sima Qian; trans. Friedrich Hirth",
+      "year": 1917
+    },
+    {
+      "id": "wp",
+      "title": "Wikipedia: Zhang Qian (facts only, no text copied)",
+      "url": "https://en.wikipedia.org/wiki/Zhang_Qian",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "wikidata",
+      "title": "Wikidata, coordinate locations (P625)",
+      "url": "https://www.wikidata.org/",
+      "licence": "CC0 1.0"
+    }
+  ],
+  "legs": [
+    {
+      "id": "out",
+      "mode": "land",
+      "certainty": "conjectural",
+      "source": "shiji",
+      "waypoints": [
+        {
+          "lon": 108.942,
+          "lat": 34.261,
+          "basis": "gazetteer",
+          "place": "Chang'an",
+          "date": "-0138",
+          "note": "Set out as an imperial envoy.",
+          "ref": "Shiji ch. 123, section 2-4",
+          "source": "wp",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 103.861,
+          "lat": 35.377,
+          "basis": "gazetteer",
+          "place": "Longxi",
+          "note": "Left Han territory and was soon captured by the Xiongnu.",
+          "ref": "Shiji ch. 123, section 4",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "tarim-west",
+      "mode": "land",
+      "certainty": "conjectural",
+      "source": "wp",
+      "waypoints": [
+        {
+          "lon": 90.583,
+          "lat": 40.167,
+          "basis": "gazetteer",
+          "place": "Lop Nur",
+          "ref": "Zhang Qian, biography",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 86.153,
+          "lat": 41.765,
+          "basis": "gazetteer",
+          "place": "Northern edge of the Tarim basin (Korla)",
+          "ref": "Zhang Qian, biography",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 82.9,
+          "lat": 41.65,
+          "basis": "gazetteer",
+          "place": "Kucha",
+          "ref": "Zhang Qian, biography",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 75.983,
+          "lat": 39.45,
+          "basis": "gazetteer",
+          "place": "Kashgar",
+          "ref": "Zhang Qian, biography",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 70.942,
+          "lat": 40.529,
+          "basis": "gazetteer",
+          "place": "Dayuan (Fergana)",
+          "note": "Escaped after more than ten years and was given guides onward.",
+          "ref": "Shiji ch. 123, section 7-9",
+          "source": "shiji",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "yuezhi",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "shiji",
+      "waypoints": [
+        {
+          "lon": 70.942,
+          "lat": 40.529,
+          "basis": "gazetteer",
+          "place": "Dayuan (Fergana)",
+          "ref": "Shiji ch. 123, section 7-9",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 66.976,
+          "lat": 39.655,
+          "basis": "gazetteer",
+          "place": "Kangju (Sogdiana)",
+          "ref": "Shiji ch. 123, section 9",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 67.278,
+          "lat": 37.224,
+          "basis": "gazetteer",
+          "place": "Yuezhi country north of the Oxus",
+          "note": "The Yuezhi would not join a war.",
+          "ref": "Shiji ch. 123, section 10",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 66.899,
+          "lat": 36.758,
+          "basis": "gazetteer",
+          "place": "Daxia (Bactria)",
+          "note": "Stayed about a year and gathered information.",
+          "ref": "Shiji ch. 123, section 11-12",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "mode": "land",
+      "certainty": "conjectural",
+      "source": "wp",
+      "waypoints": [
+        {
+          "lon": 66.899,
+          "lat": 36.758,
+          "basis": "gazetteer",
+          "place": "Daxia (Bactria)",
+          "ref": "Shiji ch. 123, section 12",
+          "source": "shiji",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 75.983,
+          "lat": 39.45,
+          "basis": "gazetteer",
+          "place": "Kashgar",
+          "ref": "Zhang Qian, biography",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 79.933,
+          "lat": 37.101,
+          "basis": "gazetteer",
+          "place": "Southern edge of the Tarim basin (Khotan)",
+          "ref": "Zhang Qian, biography",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 90.583,
+          "lat": 40.167,
+          "basis": "gazetteer",
+          "place": "Lop Nur",
+          "ref": "Zhang Qian, biography",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 94.664,
+          "lat": 40.141,
+          "basis": "derived",
+          "place": "Nan-shan, western end",
+          "note": "The way home skirted the Nan-shan range; the point marks its western end, not a known stop.",
+          "ref": "Shiji ch. 123, section 12"
+        },
+        {
+          "lon": 102.633,
+          "lat": 37.928,
+          "basis": "derived",
+          "place": "Nan-shan, eastern end",
+          "note": "This point follows the Nan-shan range east; it is not a known stop.",
+          "ref": "Shiji ch. 123, section 12"
+        },
+        {
+          "lon": 108.942,
+          "lat": 34.261,
+          "basis": "gazetteer",
+          "place": "Chang'an",
+          "date": "-0125",
+          "note": "Returned after a second spell as a Xiongnu prisoner.",
+          "ref": "Zhang Qian, biography",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    }
+  ]
+}

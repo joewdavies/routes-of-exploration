@@ -1,0 +1,592 @@
+{
+  "id": "marco-polo-asia-1271",
+  "name": "Marco Polo's travels to China and home",
+  "leader": "Marco Polo",
+  "people": [
+    {
+      "name": "Niccolò Polo",
+      "role": "Marco’s father, a merchant"
+    },
+    {
+      "name": "Maffeo Polo",
+      "role": "Marco’s uncle, a merchant"
+    },
+    {
+      "name": "Rustichello of Pisa",
+      "role": "writer who set the book down"
+    },
+    {
+      "name": "Kököchin",
+      "role": "Mongol princess escorted to Persia"
+    }
+  ],
+  "ships": [],
+  "startYear": 1271,
+  "endYear": 1295,
+  "regions": [
+    "asia",
+    "europe",
+    "indian-ocean"
+  ],
+  "summary": "Marco Polo of Venice went to Asia with his father Niccolò and uncle Maffeo, who had already met Kublai Khan. His book, written with Rustichello of Pisa, says he served the Khan for seventeen years. It mixes what he saw with what he heard, so much of this route is inferred, and some readers have doubted parts of it.",
+  "outcome": "The Polos sailed home escorting a Mongol bride to Persia, losing most of the company on the way. The book shaped European ideas of Asia for centuries.",
+  "sources": [
+    {
+      "id": "yule1",
+      "title": "The Book of Ser Marco Polo, ed. Yule and Cordier, volume 1 (Project Gutenberg)",
+      "url": "https://www.gutenberg.org/ebooks/10636",
+      "licence": "Public domain",
+      "author": "Marco Polo; trans. Henry Yule, rev. Henri Cordier",
+      "year": 1903
+    },
+    {
+      "id": "yule2",
+      "title": "The Book of Ser Marco Polo, ed. Yule and Cordier, volume 2 (Project Gutenberg)",
+      "url": "https://www.gutenberg.org/ebooks/12410",
+      "licence": "Public domain",
+      "author": "Marco Polo; trans. Henry Yule, rev. Henri Cordier",
+      "year": 1903
+    },
+    {
+      "id": "wp",
+      "title": "Wikipedia: Marco Polo (facts only, no text copied)",
+      "url": "https://en.wikipedia.org/wiki/Marco_Polo",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "wikidata",
+      "title": "Wikidata, coordinate locations (P625)",
+      "url": "https://www.wikidata.org/",
+      "licence": "CC0 1.0"
+    }
+  ],
+  "legs": [
+    {
+      "id": "med",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "yule1",
+      "waypoints": [
+        {
+          "lon": 12.332,
+          "lat": 45.44,
+          "basis": "gazetteer",
+          "place": "Venice",
+          "date": "1271",
+          "note": "Set out with his father and uncle.",
+          "ref": "Yule and Cordier, Prologue, ch. 9 and notes",
+          "source": "wp",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 20.125,
+          "lat": 38.625,
+          "basis": "shaping"
+        },
+        {
+          "lon": 21.625,
+          "lat": 36.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": 35.084,
+          "lat": 32.926,
+          "basis": "gazetteer",
+          "place": "Acre",
+          "note": "Received letters from the new pope for Kublai.",
+          "ref": "Yule and Cordier, Prologue, ch. 9-12",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 35.792,
+          "lat": 36.768,
+          "basis": "gazetteer",
+          "place": "Layas (Ayas)",
+          "ref": "Yule and Cordier, Prologue, ch. 11-12",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "persia",
+      "mode": "land",
+      "certainty": "conjectural",
+      "source": "yule1",
+      "waypoints": [
+        {
+          "lon": 35.792,
+          "lat": 36.768,
+          "basis": "gazetteer",
+          "place": "Layas (Ayas)",
+          "ref": "Yule and Cordier, Prologue, ch. 12",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 46.296,
+          "lat": 38.074,
+          "basis": "gazetteer",
+          "place": "Tauris (Tabriz)",
+          "ref": "Book 1, ch. 11",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 50.357,
+          "lat": 35.021,
+          "basis": "gazetteer",
+          "place": "Saba (Saveh)",
+          "ref": "Book 1, ch. 13",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 54.367,
+          "lat": 31.897,
+          "basis": "gazetteer",
+          "place": "Yasdi (Yazd)",
+          "ref": "Book 1, ch. 16",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 57.068,
+          "lat": 30.291,
+          "basis": "gazetteer",
+          "place": "Kerman",
+          "ref": "Book 1, ch. 17",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 57.087,
+          "lat": 27.131,
+          "basis": "gazetteer",
+          "place": "Old Hormuz (near Minab)",
+          "note": "Reached the Gulf port but did not go on by sea.",
+          "ref": "Book 1, ch. 19",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 57.068,
+          "lat": 30.291,
+          "basis": "gazetteer",
+          "place": "Kerman again",
+          "ref": "Book 1, ch. 19-21",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 56.282,
+          "lat": 31.41,
+          "basis": "gazetteer",
+          "place": "Cobinan (Kuhbanan)",
+          "ref": "Book 1, ch. 21",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 58.172,
+          "lat": 34.019,
+          "basis": "gazetteer",
+          "place": "Tonocain country (near Ferdows)",
+          "ref": "Book 1, ch. 22",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 65.752,
+          "lat": 36.665,
+          "basis": "gazetteer",
+          "place": "Sapurgan (Sheberghan)",
+          "ref": "Book 1, ch. 26",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 66.899,
+          "lat": 36.758,
+          "basis": "gazetteer",
+          "place": "Balkh",
+          "ref": "Book 1, ch. 27",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "central-asia",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "yule1",
+      "waypoints": [
+        {
+          "lon": 66.899,
+          "lat": 36.758,
+          "basis": "gazetteer",
+          "place": "Balkh",
+          "ref": "Book 1, ch. 27",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 70.583,
+          "lat": 37.122,
+          "basis": "gazetteer",
+          "place": "Badakhshan",
+          "ref": "Book 1, ch. 29",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 75.983,
+          "lat": 39.45,
+          "basis": "gazetteer",
+          "place": "Cascar (Kashgar)",
+          "ref": "Book 1, ch. 33",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 77.25,
+          "lat": 38.414,
+          "basis": "gazetteer",
+          "place": "Yarcan (Yarkand)",
+          "ref": "Book 1, ch. 35",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 79.933,
+          "lat": 37.101,
+          "basis": "gazetteer",
+          "place": "Cotan (Khotan)",
+          "ref": "Book 1, ch. 36",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 90.583,
+          "lat": 40.167,
+          "basis": "gazetteer",
+          "place": "Lop and the great desert",
+          "ref": "Book 1, ch. 39",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 94.664,
+          "lat": 40.141,
+          "basis": "gazetteer",
+          "place": "Sachiu (Dunhuang)",
+          "ref": "Book 1, ch. 40",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 100.455,
+          "lat": 38.935,
+          "basis": "gazetteer",
+          "place": "Campichu (Zhangye)",
+          "ref": "Book 1, ch. 44",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 106.225,
+          "lat": 38.485,
+          "basis": "gazetteer",
+          "place": "Egrigaia (Ningxia)",
+          "ref": "Book 1, ch. 58",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 116.185,
+          "lat": 42.358,
+          "basis": "gazetteer",
+          "place": "Chandu (Shangdu)",
+          "date": "1275",
+          "note": "Met Kublai Khan at his summer capital.",
+          "ref": "Book 1, ch. 61; Yule and Cordier, Prologue, ch. 13",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "china",
+      "mode": "land",
+      "certainty": "conjectural",
+      "source": "yule1",
+      "waypoints": [
+        {
+          "lon": 116.185,
+          "lat": 42.358,
+          "basis": "gazetteer",
+          "place": "Chandu (Shangdu)",
+          "ref": "Book 1, ch. 61",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 116.4,
+          "lat": 39.933,
+          "basis": "gazetteer",
+          "place": "Cambaluc (Beijing)",
+          "note": "Served the Khan and was sent on missions.",
+          "ref": "Book 2, ch. 11",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 119.436,
+          "lat": 32.391,
+          "basis": "gazetteer",
+          "place": "Yanju (Yangzhou)",
+          "ref": "Book 2, ch. 68",
+          "source": "yule2",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 120.619,
+          "lat": 31.3,
+          "basis": "gazetteer",
+          "place": "Suju (Suzhou)",
+          "ref": "Book 2, ch. 75",
+          "source": "yule2",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 120.168,
+          "lat": 30.25,
+          "basis": "gazetteer",
+          "place": "Kinsay (Hangzhou)",
+          "ref": "Book 2, ch. 76",
+          "source": "yule2",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 118.586,
+          "lat": 24.914,
+          "basis": "gazetteer",
+          "place": "Zayton (Quanzhou)",
+          "date": "1292",
+          "note": "Sailed with fourteen ships escorting a princess to Persia.",
+          "ref": "Book 2, ch. 82; Yule and Cordier, Prologue, ch. 18",
+          "source": "yule2",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "sea-home",
+      "mode": "sea",
+      "certainty": "conjectural",
+      "source": "yule2",
+      "waypoints": [
+        {
+          "lon": 118.586,
+          "lat": 24.914,
+          "basis": "gazetteer",
+          "place": "Zayton (Quanzhou)",
+          "ref": "Book 2, ch. 82",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 114.625,
+          "lat": 19.875,
+          "basis": "shaping"
+        },
+        {
+          "lon": 109.075,
+          "lat": 13.929,
+          "basis": "gazetteer",
+          "place": "Chamba (central Vietnam)",
+          "ref": "Book 3, ch. 5",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 109.6,
+          "lat": 13.8,
+          "basis": "shaping"
+        },
+        {
+          "lon": 109.8,
+          "lat": 12.5,
+          "basis": "shaping"
+        },
+        {
+          "lon": 104.375,
+          "lat": 1.625,
+          "basis": "shaping"
+        },
+        {
+          "lon": 103.875,
+          "lat": 1.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": 99.625,
+          "lat": 3.875,
+          "basis": "shaping"
+        },
+        {
+          "lon": 97.125,
+          "lat": 5.625,
+          "basis": "shaping"
+        },
+        {
+          "lon": 97.201,
+          "lat": 5.134,
+          "basis": "gazetteer",
+          "place": "Samara, Sumatra",
+          "note": "Waited months for the winds behind defences.",
+          "ref": "Book 3, ch. 10",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 94.875,
+          "lat": 5.875,
+          "basis": "shaping"
+        },
+        {
+          "lon": 80.216,
+          "lat": 6.033,
+          "basis": "gazetteer",
+          "place": "Seilan (port not named)",
+          "ref": "Book 3, ch. 14",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 78.116,
+          "lat": 8.566,
+          "basis": "gazetteer",
+          "place": "Cail, south India",
+          "ref": "Book 3, ch. 21",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 77.375,
+          "lat": 7.875,
+          "basis": "shaping"
+        },
+        {
+          "lon": 56.875,
+          "lat": 26.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": 57.087,
+          "lat": 27.131,
+          "basis": "gazetteer",
+          "place": "Old Hormuz (near Minab)",
+          "note": "Reached Persia after heavy loss of life on the voyage.",
+          "ref": "Yule and Cordier, Prologue, ch. 18",
+          "source": "yule1",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "persia-home",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "yule1",
+      "waypoints": [
+        {
+          "lon": 46.296,
+          "lat": 38.074,
+          "basis": "gazetteer",
+          "place": "Tauris (Tabriz)",
+          "note": "Stayed some months before going on.",
+          "ref": "Yule and Cordier, Prologue, ch. 18, note 6",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 39.722,
+          "lat": 41.005,
+          "basis": "gazetteer",
+          "place": "Trebizond",
+          "ref": "Yule and Cordier, Prologue, ch. 18",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "yule1",
+      "waypoints": [
+        {
+          "lon": 39.722,
+          "lat": 41.005,
+          "basis": "gazetteer",
+          "place": "Trebizond",
+          "ref": "Yule and Cordier, Prologue, ch. 18",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 32.875,
+          "lat": 42.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": 29.15,
+          "lat": 41.27,
+          "basis": "shaping"
+        },
+        {
+          "lon": 29.08,
+          "lat": 41.12,
+          "basis": "shaping"
+        },
+        {
+          "lon": 28.98,
+          "lat": 40.98,
+          "basis": "shaping"
+        },
+        {
+          "lon": 28.976,
+          "lat": 41.012,
+          "basis": "gazetteer",
+          "place": "Constantinople",
+          "ref": "Yule and Cordier, Prologue, ch. 18",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 26.67,
+          "lat": 40.41,
+          "basis": "shaping"
+        },
+        {
+          "lon": 26.4,
+          "lat": 40.2,
+          "basis": "shaping"
+        },
+        {
+          "lon": 23.595,
+          "lat": 38.462,
+          "basis": "gazetteer",
+          "place": "Negropont (Euboea)",
+          "ref": "Yule and Cordier, Prologue, ch. 18",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 23.125,
+          "lat": 36.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": 20.875,
+          "lat": 37.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": 15.625,
+          "lat": 43.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": 12.332,
+          "lat": 45.44,
+          "basis": "gazetteer",
+          "place": "Venice",
+          "date": "1295",
+          "note": "Arrived home after 24 years.",
+          "ref": "Yule and Cordier, Prologue, ch. 18",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    }
+  ]
+}

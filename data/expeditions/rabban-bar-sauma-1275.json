@@ -1,0 +1,343 @@
+{
+  "id": "rabban-bar-sauma-1275",
+  "name": "Rabban Bar Sauma's journey from China to Europe",
+  "leader": "Rabban Bar Sauma",
+  "people": [
+    {
+      "name": "Markos (Yahballaha III)",
+      "role": "student and companion, later patriarch"
+    },
+    {
+      "name": "Thomas d’Anfossi",
+      "role": "Genoese interpreter on the embassy"
+    },
+    {
+      "name": "Ughetto",
+      "role": "Italian interpreter on the embassy"
+    }
+  ],
+  "ships": [],
+  "startYear": 1275,
+  "endYear": 1288,
+  "regions": [
+    "asia",
+    "europe"
+  ],
+  "summary": "Bar Sauma, a Turkic monk of the Church of the East born near Beijing, set out for Jerusalem with his student Markos. War stopped them in the Mongol Ilkhanate. Years later the ruler Arghun sent Bar Sauma as his envoy to Constantinople, Rome, France and the English king to seek allies against the Mamluks.",
+  "outcome": "Europe promised support that never came. He settled in Baghdad, where he wrote the account later folded into a Syriac history of Markos, by then patriarch.",
+  "sources": [
+    {
+      "id": "chabot",
+      "title": "J.-B. Chabot, Histoire de Mar Jabalaha III et du moine Rabban Çauma (French translation from Syriac; archive.org)",
+      "url": "https://archive.org/details/histoiredemarja00chab",
+      "licence": "Public domain",
+      "author": "trans. J.-B. Chabot",
+      "year": 1895
+    },
+    {
+      "id": "wp",
+      "title": "Wikipedia: Rabban Bar Sauma (facts only, no text copied)",
+      "url": "https://en.wikipedia.org/wiki/Rabban_Bar_Sauma",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "wikidata",
+      "title": "Wikidata, coordinate locations (P625)",
+      "url": "https://www.wikidata.org/",
+      "licence": "CC0 1.0"
+    }
+  ],
+  "legs": [
+    {
+      "id": "pilgrimage",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "chabot",
+      "waypoints": [
+        {
+          "lon": 116.4,
+          "lat": 39.933,
+          "basis": "gazetteer",
+          "place": "Near Beijing",
+          "note": "Set out for Jerusalem with Markos.",
+          "ref": "Chabot, ch. III",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 111.663,
+          "lat": 40.815,
+          "basis": "gazetteer",
+          "place": "Koshang (site uncertain)",
+          "ref": "Chabot, ch. III",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 106.225,
+          "lat": 38.485,
+          "basis": "gazetteer",
+          "place": "Tangut (Ningxia)",
+          "ref": "Chabot, ch. III",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "tarim",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "chabot",
+      "waypoints": [
+        {
+          "lon": 79.933,
+          "lat": 37.101,
+          "basis": "gazetteer",
+          "place": "Khotan",
+          "ref": "Chabot, ch. III",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 75.983,
+          "lat": 39.45,
+          "basis": "gazetteer",
+          "place": "Kashgar",
+          "ref": "Chabot, ch. III",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 71.367,
+          "lat": 42.883,
+          "basis": "gazetteer",
+          "place": "Talas",
+          "note": "Received safe conduct from the ruler Kaidu.",
+          "ref": "Chabot, ch. III",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "ilkhanate",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "chabot",
+      "waypoints": [
+        {
+          "lon": 46.239,
+          "lat": 37.392,
+          "basis": "gazetteer",
+          "place": "Maragha",
+          "note": "Came by way of Khorasan and met the head of their church.",
+          "ref": "Chabot, ch. III",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 44.366,
+          "lat": 33.315,
+          "basis": "gazetteer",
+          "place": "Baghdad",
+          "note": "Visited its churches and obtained royal letters for the patriarch.",
+          "ref": "Chabot, ch. III",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 43.573,
+          "lat": 40.508,
+          "basis": "gazetteer",
+          "place": "Ani",
+          "note": "Entered Georgia from here but turned back because the roads were unsafe.",
+          "ref": "Chabot, ch. III",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "to-byzantium",
+      "mode": "land",
+      "certainty": "conjectural",
+      "source": "wp",
+      "waypoints": [
+        {
+          "lon": 44.366,
+          "lat": 33.315,
+          "basis": "gazetteer",
+          "place": "Baghdad",
+          "date": "1287",
+          "note": "Left as Arghun’s envoy.",
+          "ref": "Chabot, ch. VII",
+          "source": "chabot",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 39.722,
+          "lat": 41.005,
+          "basis": "gazetteer",
+          "place": "Black Sea coast (Trebizond or Simisso)",
+          "ref": "Article, section \"Ambassador to Europe\"",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "europe-sea",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "chabot",
+      "waypoints": [
+        {
+          "lon": 39.722,
+          "lat": 41.005,
+          "basis": "gazetteer",
+          "place": "Black Sea coast (Trebizond or Simisso)",
+          "ref": "Chabot, ch. VII",
+          "source": "wp",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 32.875,
+          "lat": 42.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": 29.15,
+          "lat": 41.27,
+          "basis": "shaping"
+        },
+        {
+          "lon": 29.08,
+          "lat": 41.12,
+          "basis": "shaping"
+        },
+        {
+          "lon": 28.98,
+          "lat": 40.98,
+          "basis": "shaping"
+        },
+        {
+          "lon": 28.976,
+          "lat": 41.012,
+          "basis": "gazetteer",
+          "place": "Constantinople",
+          "note": "Received by the Byzantine emperor.",
+          "ref": "Chabot, ch. VII",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 26.67,
+          "lat": 40.41,
+          "basis": "shaping"
+        },
+        {
+          "lon": 26.4,
+          "lat": 40.2,
+          "basis": "shaping"
+        },
+        {
+          "lon": 22.875,
+          "lat": 36.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": 15.875,
+          "lat": 37.875,
+          "basis": "shaping"
+        },
+        {
+          "lon": 15.625,
+          "lat": 38.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": 14.249,
+          "lat": 40.836,
+          "basis": "gazetteer",
+          "place": "Naples",
+          "date": "1287-06",
+          "note": "Watched a sea battle from the city.",
+          "ref": "Chabot, ch. VII",
+          "source": "wp",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "europe-land",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "chabot",
+      "waypoints": [
+        {
+          "lon": 14.249,
+          "lat": 40.836,
+          "basis": "gazetteer",
+          "place": "Naples",
+          "ref": "Chabot, ch. VII",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 12.483,
+          "lat": 41.893,
+          "basis": "gazetteer",
+          "place": "Rome",
+          "note": "Found the pope had died and no successor chosen.",
+          "ref": "Chabot, ch. VII",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 8.934,
+          "lat": 44.407,
+          "basis": "gazetteer",
+          "place": "Genoa",
+          "ref": "Chabot, ch. VII",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 2.352,
+          "lat": 48.857,
+          "basis": "gazetteer",
+          "place": "Paris",
+          "note": "Welcomed by King Philip IV.",
+          "ref": "Chabot, ch. VII",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -0.579,
+          "lat": 44.838,
+          "basis": "gazetteer",
+          "place": "Gascony (Bordeaux)",
+          "note": "Met Edward I of England.",
+          "ref": "Chabot, ch. VII",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 8.934,
+          "lat": 44.407,
+          "basis": "gazetteer",
+          "place": "Genoa",
+          "ref": "Chabot, ch. VII",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 12.483,
+          "lat": 41.893,
+          "basis": "gazetteer",
+          "place": "Rome",
+          "date": "1288",
+          "note": "Took communion from the new pope, Nicholas IV.",
+          "ref": "Chabot, ch. VII",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    }
+  ]
+}

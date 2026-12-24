@@ -1,0 +1,369 @@
+{
+  "id": "nearchus-0326bce",
+  "name": "Nearchus's voyage from the Indus to Persia",
+  "leader": "Nearchus",
+  "people": [
+    {
+      "name": "Onesicritus",
+      "role": "chief pilot of the fleet"
+    },
+    {
+      "name": "Hydraces",
+      "role": "Gedrosian pilot who joined at Mosarna"
+    },
+    {
+      "name": "Mazenes",
+      "role": "governor of Oaracta who volunteered as pilot"
+    },
+    {
+      "name": "Archias",
+      "role": "Macedonian officer who sailed with Nearchus"
+    }
+  ],
+  "ships": [],
+  "startYear": -326,
+  "endYear": -324,
+  "regions": [
+    "asia",
+    "indian-ocean"
+  ],
+  "summary": "Alexander the Great sent his officer Nearchus to take the fleet from the Indus to the head of the Persian Gulf and report on the coast. The crews went hungry along Makran, where fishing peoples lived, and took food from them by force. A local pilot, Hydraces, guided part of the way.",
+  "outcome": "The fleet reached the rivers of southern Persia and rejoined Alexander near Susa. Arrian later retold Nearchus’s lost account.",
+  "sources": [
+    {
+      "id": "arrian",
+      "title": "Arrian's account of the voyage of Nearkhos, in J. W. McCrindle, The Commerce and Navigation of the Erythraean Sea (Project Gutenberg)",
+      "url": "https://www.gutenberg.org/ebooks/55054",
+      "licence": "Public domain",
+      "author": "Arrian; trans. J. W. McCrindle",
+      "year": 1879
+    },
+    {
+      "id": "wp",
+      "title": "Wikipedia: Nearchus (facts only, no text copied)",
+      "url": "https://en.wikipedia.org/wiki/Nearchus",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "wikidata",
+      "title": "Wikidata, coordinate locations (P625)",
+      "url": "https://www.wikidata.org/",
+      "licence": "CC0 1.0"
+    }
+  ],
+  "legs": [
+    {
+      "id": "indus",
+      "mode": "river",
+      "certainty": "conjectural",
+      "source": "arrian",
+      "waypoints": [
+        {
+          "lon": 67.924,
+          "lat": 24.746,
+          "basis": "gazetteer",
+          "place": "Station on the lower Indus (near Thatta?)",
+          "note": "Left the river with the fleet after the monsoon winds eased.",
+          "ref": "Indica, ch. 21",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 67.01,
+          "lat": 24.86,
+          "basis": "gazetteer",
+          "place": "Alexander's Haven (Karachi?)",
+          "ref": "Indica, ch. 21",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "india",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "arrian",
+      "waypoints": [
+        {
+          "lon": 67.01,
+          "lat": 24.86,
+          "basis": "gazetteer",
+          "place": "Alexander's Haven (Karachi?)",
+          "note": "Waited 24 days behind a stone wall for better weather.",
+          "ref": "Indica, ch. 21",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 66.664,
+          "lat": 24.826,
+          "basis": "gazetteer",
+          "place": "Morontobara (Cape Monze?)",
+          "ref": "Indica, ch. 22; note 45",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 66.6,
+          "lat": 25.422,
+          "basis": "gazetteer",
+          "place": "Mouth of the Arabis (Porali)",
+          "ref": "Indica, ch. 22; note 48",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 65.467,
+          "lat": 25.383,
+          "basis": "gazetteer",
+          "place": "River Tomerus (Hingol)",
+          "note": "Attacked local people who stood armed on the shore.",
+          "ref": "Indica, ch. 24; note 54",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "makran",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "arrian",
+      "waypoints": [
+        {
+          "lon": 65.467,
+          "lat": 25.383,
+          "basis": "gazetteer",
+          "place": "River Tomerus (Hingol)",
+          "ref": "Indica, ch. 24; note 54",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 64.625,
+          "lat": 25.218,
+          "basis": "gazetteer",
+          "place": "Bagisara (Ormara)",
+          "ref": "Indica, ch. 26; note 59",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 63.847,
+          "lat": 25.122,
+          "basis": "gazetteer",
+          "place": "Carbine (Astola)",
+          "ref": "Indica, ch. 26; note 62",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 63.472,
+          "lat": 25.265,
+          "basis": "gazetteer",
+          "place": "Mosarna (near Pasni?)",
+          "note": "Took on a local pilot, Hydraces.",
+          "ref": "Indica, ch. 26-27; note 64",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 61.742,
+          "lat": 25.05,
+          "basis": "gazetteer",
+          "place": "Town on Gwatar Bay (near Jiwani?)",
+          "note": "Seized a fishing town by a trick and took its grain.",
+          "ref": "Indica, ch. 27-28; note 71",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 60.643,
+          "lat": 25.292,
+          "basis": "gazetteer",
+          "place": "Talmena (Chabahar Bay)",
+          "ref": "Indica, ch. 29; note 72",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "gulf",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "arrian",
+      "waypoints": [
+        {
+          "lon": 60.643,
+          "lat": 25.292,
+          "basis": "gazetteer",
+          "place": "Talmena (Chabahar Bay)",
+          "ref": "Indica, ch. 29; note 72",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 58.125,
+          "lat": 25.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": 57.776,
+          "lat": 25.645,
+          "basis": "gazetteer",
+          "place": "Badis (near Jask)",
+          "ref": "Indica, ch. 32; note 82",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 56.875,
+          "lat": 26.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": 57.087,
+          "lat": 27.131,
+          "basis": "gazetteer",
+          "place": "Harmozeia, on the Anamis (Minab)",
+          "note": "Went inland to report to Alexander, who had feared the fleet lost.",
+          "ref": "Indica, ch. 33-36; notes 85-86",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 55.77,
+          "lat": 26.77,
+          "basis": "gazetteer",
+          "place": "Oaracta (Qeshm)",
+          "ref": "Indica, ch. 37; note 89",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 54.125,
+          "lat": 26.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": 53.975,
+          "lat": 26.535,
+          "basis": "gazetteer",
+          "place": "Cataea (Kish)",
+          "ref": "Indica, ch. 37; note 93",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 51.125,
+          "lat": 27.875,
+          "basis": "shaping"
+        },
+        {
+          "lon": 51.703,
+          "lat": 28.393,
+          "basis": "gazetteer",
+          "place": "River Sitacus (Mond)",
+          "note": "Stopped 21 days to repair the ships and load stores.",
+          "ref": "Indica, ch. 38; note 100",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "persis",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "arrian",
+      "waypoints": [
+        {
+          "lon": 51.703,
+          "lat": 28.393,
+          "basis": "gazetteer",
+          "place": "River Sitacus (Mond)",
+          "ref": "Indica, ch. 38; note 100",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 51.35,
+          "lat": 28,
+          "basis": "shaping"
+        },
+        {
+          "lon": 50.6,
+          "lat": 28.8,
+          "basis": "shaping"
+        },
+        {
+          "lon": 50.837,
+          "lat": 28.969,
+          "basis": "gazetteer",
+          "place": "Mesambria (Bushehr)",
+          "ref": "Indica, ch. 39; note 102",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 49.712,
+          "lat": 30.236,
+          "basis": "gazetteer",
+          "place": "River Arosis (near Hendijan)",
+          "ref": "Indica, ch. 39-40; note 106",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 48.183,
+          "lat": 29.783,
+          "basis": "gazetteer",
+          "place": "Diridotis, mouth of the Euphrates (site disputed)",
+          "ref": "Indica, ch. 41; note 110",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "up-river",
+      "mode": "river",
+      "certainty": "conjectural",
+      "source": "arrian",
+      "waypoints": [
+        {
+          "lon": 48.183,
+          "lat": 29.783,
+          "basis": "gazetteer",
+          "place": "Diridotis (site disputed)",
+          "ref": "Indica, ch. 41; note 110",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 48.684,
+          "lat": 31.319,
+          "basis": "gazetteer",
+          "place": "Bridge on the Pasitigris (near Ahvaz?)",
+          "ref": "Indica, ch. 42",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "susa",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "arrian",
+      "waypoints": [
+        {
+          "lon": 48.684,
+          "lat": 31.319,
+          "basis": "gazetteer",
+          "place": "Bridge on the Pasitigris (near Ahvaz?)",
+          "note": "Rejoined Alexander and his army.",
+          "ref": "Indica, ch. 42",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 48.256,
+          "lat": 32.189,
+          "basis": "gazetteer",
+          "place": "Susa",
+          "note": "Rewarded with a golden crown.",
+          "ref": "Indica, ch. 42",
+          "source": "wp",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    }
+  ]
+}
