@@ -7,7 +7,7 @@ const EARTH_KM = 6371.0088;
 
 /** Unit vector in MapLibre's globe frame: y points north, z points to 0N 0E. */
 export function toVec(p: Position): Vec3 {
-  const [lon, lat] = [p[0]! * RAD, p[1]! * RAD];
+  const [lon, lat] = [p[0] * RAD, p[1] * RAD];
   return [Math.sin(lon) * Math.cos(lat), Math.sin(lat), Math.cos(lon) * Math.cos(lat)];
 }
 
@@ -31,7 +31,7 @@ function slerp(a: Vec3, b: Vec3, omega: number, t: number): Vec3 {
 export function greatCircle(a: Position, b: Position, stepDeg: number): Position[] {
   const [va, vb] = [toVec(a), toVec(b)];
   const omega = angle(va, vb);
-  const steps = Math.max(1, Math.ceil(omega / (stepDeg * RAD)));
+  const steps = Math.max(1, Math.ceil(omega / (stepDeg * RAD) - 1e-9));
   const path: Position[] = [a];
   for (let i = 1; i < steps; i++) path.push(toLonLat(slerp(va, vb, omega, i / steps)));
   path.push(b);
@@ -58,14 +58,14 @@ export interface Piece {
  * and adding the exact crossing point to both sides so they meet. `path` must be unwrapped.
  */
 export function splitAtLatitude(path: Position[], limit: number): Piece[] {
-  const isBeyond = (p: Position) => Math.abs(p[1]!) > limit;
-  const pieces: Piece[] = [{ points: [path[0]!], beyond: isBeyond(path[0]!) }];
+  const isBeyond = (p: Position) => Math.abs(p[1]) > limit;
+  const pieces: Piece[] = [{ points: [path[0]], beyond: isBeyond(path[0]) }];
   for (let i = 1; i < path.length; i++) {
-    const [p, q] = [path[i]!, path[i - 1]!];
+    const [p, q] = [path[i], path[i - 1]];
     if (isBeyond(p) !== isBeyond(q)) {
-      const edge = Math.sign(isBeyond(p) ? p[1]! : q[1]!) * limit;
-      const t = (edge - q[1]!) / (p[1]! - q[1]!);
-      const cut: Position = [q[0]! + t * (p[0]! - q[0]!), edge];
+      const edge = Math.sign(isBeyond(p) ? p[1] : q[1]) * limit;
+      const t = (edge - q[1]) / (p[1] - q[1]);
+      const cut: Position = [q[0] + t * (p[0] - q[0]), edge];
       pieces.at(-1)!.points.push(cut);
       pieces.push({ points: [cut], beyond: isBeyond(p) });
     }

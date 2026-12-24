@@ -1,0 +1,44 @@
+:root {
+  --space: #c9d3d6;
+  --surface: #fbfaf7;
+  --ink: #1d2a30;
+}
+
+body {
+  margin: 0;
+  font: 16px/1.4 system-ui, sans-serif;
+  color: var(--ink);
+}
+
+#map {
+  position: fixed;
+  inset: 0;
+  background: var(--space);
+}
+
+#bar {
+  position: fixed;
+  bottom: 12px;
+  left: 12px;
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+#bar button,
+.pole-marker {
+  min-height: 44px;
+  padding: 0 14px;
+  border: 0;
+  border-radius: 6px;
+  background: var(--ink);
+  color: var(--surface);
+  font: inherit;
+  cursor: pointer;
+}
+
+#status {
+  margin: 0;
+  padding: 0 8px;
+  background: var(--surface);
+}

@@ -11,7 +11,7 @@ const round = (n: number) => Math.round(n * 1000) / 1000;
 function legPath(leg: Leg): Position[] {
   const path: Position[] = [];
   for (let i = 1; i < leg.waypoints.length; i++) {
-    const [a, b] = [leg.waypoints[i - 1]!, leg.waypoints[i]!];
+    const [a, b] = [leg.waypoints[i - 1], leg.waypoints[i]];
     const step = Math.max(Math.abs(a.lat), Math.abs(b.lat)) > 80 ? POLAR_STEP_DEG : STEP_DEG;
     path.push(...greatCircle([a.lon, a.lat], [b.lon, b.lat], step).slice(i === 1 ? 0 : 1));
   }

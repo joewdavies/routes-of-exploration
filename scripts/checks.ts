@@ -29,9 +29,9 @@ export function checkExpedition(raw: unknown, isLand: (p: Position) => boolean):
   let lastDate: { days: number; text: string } | undefined;
   let lastEnd: Position | undefined;
   for (const leg of data.legs) {
-    const at = (i: number) => `leg ${leg.id} [${i}] ${leg.waypoints[i]!.place ?? ''}`.trimEnd();
+    const at = (i: number) => `leg ${leg.id} [${i}] ${leg.waypoints[i].place ?? ''}`.trimEnd();
     if (!sources.has(leg.source)) errors.push(`leg ${leg.id}: unknown source "${leg.source}"`);
-    const start: Position = [leg.waypoints[0]!.lon, leg.waypoints[0]!.lat];
+    const start: Position = [leg.waypoints[0].lon, leg.waypoints[0].lat];
     if (lastEnd && distanceKm(lastEnd, start) > 50) warnings.push(`leg ${leg.id}: starts ${distanceKm(lastEnd, start).toFixed(0)} km from the previous leg's end`);
 
     let dated: { i: number; days: number } | undefined;
@@ -45,7 +45,7 @@ export function checkExpedition(raw: unknown, isLand: (p: Position) => boolean):
       if ((w.basis === 'logged' || w.basis === 'chart') && !w.ref) errors.push(`${at(i)}: ${w.basis} points need a ref`);
 
       if (i > 0) {
-        const previous = leg.waypoints[i - 1]!;
+        const previous = leg.waypoints[i - 1];
         const from: Position = [previous.lon, previous.lat];
         const km = distanceKm(from, here);
         sinceDated += km;

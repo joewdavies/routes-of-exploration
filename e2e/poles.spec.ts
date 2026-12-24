@@ -1,0 +1,111 @@
+import { expect, test } from '@playwright/test';
+import { MERCATOR_LIMIT } from '../src/data/types.ts';
+import { look, open, openWith, pixels, setAll } from './helpers.ts';
+
+test.use({ viewport: { width: 600, height: 600 } });
+
+const tap = (page: import('@playwright/test').Page, x: number, y: number) => page.evaluate(([x, y]) => window.atlas.pick(x, y), [x, y]);
+
+for (const deviceScaleFactor of [1, 2]) {
+  test.describe(`at ${deviceScaleFactor}x`, () => {
+    test.use({ deviceScaleFactor });
+
+    test('native and polar sections of a solid line join without a seam', async ({ page }) => {
+      await openWith(page, [{ points: [[90, -75], [90, -90]] }]);
+      for (const status of ['normal', 'selected', 'faded'] as const) {
+        await setAll(page, status);
+        await look(page, [90, -MERCATOR_LIMIT], 1);
+        const rows = await pixels(page, { x: 285, y: 270, width: 30, height: 60 });
+        const [background] = rows[0];
+        // Ink per row, and where its centre lies; a gap, overlap, width change or offset would show in either.
+        const ink = rows.map((row) => row.map((p) => p.reduce((sum, c, i) => sum + Math.abs(c - background[i]), 0)));
+        const totals = ink.map((row) => row.reduce((a, b) => a + b, 0));
+        const centres = ink.map((row, y) => row.reduce((sum, v, x) => sum + v * x, 0) / totals[y] / deviceScaleFactor);
+        const mean = totals.reduce((a, b) => a + b, 0) / totals.length;
+        expect(mean, status).toBeGreaterThan(20);
+        for (const total of totals) expect(Math.abs(total - mean) / mean, status).toBeLessThan(0.06);
+        expect(Math.max(...centres) - Math.min(...centres), status).toBeLessThan(0.35);
+      }
+    });
+  });
+}
+
+test('land and sea around the poles have no gaps or spikes', async ({ page }) => {
+  await openWith(page, [{ points: [[0, 0], [1, 0]] }]);
+  const colours = async (lat: number) => {
+    // The whole visible patch lies beyond about 86 degrees: all land in the south, all sea in the north.
+    await look(page, [0, lat], 1);
+    const y = await page.evaluate((lat) => window.atlas.map.project([0, lat]).y, Math.sign(lat) * 90);
+    const rows = await pixels(page, { x: 270, y: Math.round(y) - 30, width: 60, height: 60 });
+    return new Set(rows.flat().map((p) => p.join()));
+  };
+  expect([...(await colours(-85))]).toEqual(['244,242,236']);
+  expect([...(await colours(85))]).toEqual(['223,230,232']);
+});
+
+test('routes can be tapped at both poles, but not through the globe', async ({ page }) => {
+  await openWith(page, [
+    { points: [[-163, -80], [-163, -90]] },
+    { certainty: 'approximate', points: [[20, 80], [20, 90]] },
+    { certainty: 'conjectural', points: [[90, -70], [90, -89]] },
+  ]);
+  const at = (point: [number, number]) => page.evaluate((point) => window.atlas.map.project(point), point);
+  await look(page, [-163, -84], 0);
+  const south = await at([-163, -89.5]);
+  expect(await tap(page, south.x, south.y)).toContain(0);
+  expect(await tap(page, south.x + 15, south.y)).toContain(0);
+  await look(page, [20, 84], 0);
+  const north = await at([20, 89.5]);
+  expect(await tap(page, north.x, north.y)).toEqual([1]);
+
+  await look(page, [0, 40], 0);
+  const hits = await page.evaluate(() => {
+    const found = new Set<number>();
+    for (let x = 0; x < 600; x += 20) for (let y = 0; y < 600; y += 20) for (const e of window.atlas.pick(x, y)) found.add(e);
+    return [...found];
+  });
+  expect(hits).toEqual([1]);
+});
+
+test('the far side of the globe is not drawn', async ({ page }) => {
+  await openWith(page, [{ certainty: 'approximate', points: [[170, -60], [170, -90], [-170, -60]] }]);
+  await look(page, [0, 30], 0);
+  const box = { x: 0, y: 0, width: 600, height: 500 };
+  const shown = await pixels(page, box);
+  await setAll(page, 'hidden');
+  expect(shown).toEqual(await pixels(page, box));
+});
+
+test('dashes keep their length from the equator to the pole', async ({ page }) => {
+  await openWith(page, [{ certainty: 'approximate', points: [[90, 0], [90, -45], [90, -90]] }]);
+  const dashes = async (lat: number, zoom: number) => {
+    await look(page, [90, lat], zoom);
+    const rows = await pixels(page, { x: 290, y: 190, width: 20, height: 150 });
+    const [background] = rows[0];
+    const on = rows.map((row) => row.some((p) => Math.abs(p[1] - background[1]) > 40));
+    return on.filter((v, y) => v && !on[y - 1]).length;
+  };
+  // The same ground scale at three latitudes: zoom offsets cancel the Mercator scale factor.
+  const counts = [await dashes(-45, 2.5), await dashes(-78, 0.73), await dashes(-85, -0.52)];
+  expect(Math.max(...counts) - Math.min(...counts)).toBeLessThanOrEqual(2);
+  expect(counts[0]).toBeGreaterThan(12);
+});
+
+test('the flat map stops at the limit and offers the globe', async ({ page }) => {
+  await openWith(page, [{ points: [[90, -70], [90, -90], [100, -70]] }]);
+  await look(page, [90, -75], 1.5, 'mercator');
+  const marker = page.getByRole('button', { name: /continues to the South Pole/ });
+  await expect(marker).toHaveCount(1);
+  expect((await marker.boundingBox())!.height).toBeGreaterThanOrEqual(44);
+  await marker.click();
+  await expect(marker).toHaveCount(0);
+  expect(await page.evaluate(() => window.atlas.projection)).toBe('globe');
+});
+
+test('real routes load without errors', async ({ page }) => {
+  const errors: string[] = [];
+  page.on('pageerror', (e) => errors.push(e.message));
+  page.on('console', (m) => m.type() === 'error' && errors.push(m.text()));
+  await open(page);
+  expect(errors).toEqual([]);
+});
