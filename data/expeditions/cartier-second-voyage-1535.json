@@ -1,0 +1,272 @@
+{
+  "id": "cartier-second-voyage-1535",
+  "name": "Cartier's second voyage up the St Lawrence",
+  "leader": "Jacques Cartier",
+  "people": [
+    {
+      "name": "Taignoagny",
+      "role": "Guide from Stadacona, taken to France in 1534 and seized again in 1536"
+    },
+    {
+      "name": "Domagaya",
+      "role": "Guide from Stadacona who showed the French the scurvy remedy; seized in 1536"
+    },
+    {
+      "name": "Donnacona",
+      "role": "Leader at Stadacona, seized and taken to France"
+    }
+  ],
+  "ships": [
+    "Grande Hermine",
+    "Petite Hermine",
+    "Émérillon"
+  ],
+  "startYear": 1535,
+  "endYear": 1536,
+  "regions": [
+    "north-america",
+    "atlantic"
+  ],
+  "summary": "Cartier returned to the Gulf of St Lawrence with three ships and with Taignoagny and Domagaya, two young men he had carried off to France the year before. They guided him up the river to Stadacona, home of their leader Donnacona. Cartier went on to Hochelaga against their wishes, then wintered near Stadacona, where many of his men died of scurvy before Domagaya showed them a cure made from a tree.",
+  "outcome": "Before leaving, Cartier had Donnacona, his two guides and others seized and took them to France, where Donnacona died. The voyage showed the French a great river route into the continent.",
+  "sources": [
+    {
+      "id": "baxter",
+      "title": "J. P. Baxter, A Memoir of Jacques Cartier (1906): translation of the narrative of the second voyage",
+      "url": "https://archive.org/details/amemoirofjacquescartierjamesphinneybaxter1906",
+      "licence": "Public domain",
+      "author": "J. P. Baxter",
+      "year": 1906
+    },
+    {
+      "id": "wp",
+      "title": "Wikipedia: Jacques Cartier (facts only, no text copied)",
+      "url": "https://en.wikipedia.org/wiki/Jacques_Cartier",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "wikidata",
+      "title": "Wikidata, coordinate locations (P625)",
+      "url": "https://www.wikidata.org/",
+      "licence": "CC0 1.0"
+    }
+  ],
+  "legs": [
+    {
+      "id": "out",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "baxter",
+      "waypoints": [
+        {
+          "lon": -2.026,
+          "lat": 48.649,
+          "basis": "gazetteer",
+          "place": "Saint-Malo",
+          "date": "1535-05-19",
+          "note": "Sailed with three ships.",
+          "ref": "Second voyage, Baxter 1906: 19 May 1535",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -53.182,
+          "lat": 49.75,
+          "basis": "gazetteer",
+          "place": "Isle of Birds (Funk Island)",
+          "date": "1535-07-07",
+          "ref": "Second voyage, Baxter 1906: 7 July",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -56.625,
+          "lat": 51.625,
+          "basis": "shaping"
+        },
+        {
+          "lon": -57.202,
+          "lat": 51.413,
+          "basis": "gazetteer",
+          "place": "Blanc Sablon",
+          "date": "1535-07-15",
+          "note": "The ships met here after being scattered by storms.",
+          "ref": "Second voyage, Baxter 1906: 15-29 July",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -62.625,
+          "lat": 48.625,
+          "basis": "shaping"
+        },
+        {
+          "lon": -66.383,
+          "lat": 50.217,
+          "basis": "gazetteer",
+          "place": "Seven islands (Sept-Îles)",
+          "date": "1535-08",
+          "ref": "Second voyage, Baxter 1906: August",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -67.625,
+          "lat": 49.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": -68.703,
+          "lat": 48.375,
+          "basis": "gazetteer",
+          "place": "Isles of St John (Le Bic)",
+          "date": "1535-08-29",
+          "ref": "Second voyage, Baxter 1906: 29 August",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -69.717,
+          "lat": 48.15,
+          "basis": "gazetteer",
+          "place": "Mouth of the Saguenay",
+          "date": "1535-09-01",
+          "ref": "Second voyage, Baxter 1906: 1 September",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -70.383,
+          "lat": 47.4,
+          "basis": "gazetteer",
+          "place": "Isle of Filberts (Île aux Coudres)",
+          "date": "1535-09-06",
+          "ref": "Second voyage, Baxter 1906: 6 September",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -71.224,
+          "lat": 46.816,
+          "basis": "gazetteer",
+          "place": "Stadacona (Quebec)",
+          "date": "1535-09-14",
+          "note": "Reached Donnacona's town, where the two guides rejoined their people.",
+          "ref": "Second voyage, Baxter 1906: 14 September",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "hochelaga",
+      "mode": "river",
+      "certainty": "approximate",
+      "source": "baxter",
+      "waypoints": [
+        {
+          "lon": -71.224,
+          "lat": 46.816,
+          "basis": "gazetteer",
+          "place": "Stadacona",
+          "date": "1535-09",
+          "ref": "Second voyage, Baxter 1906: September",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -73.587,
+          "lat": 45.503,
+          "basis": "gazetteer",
+          "place": "Hochelaga (Montreal)",
+          "date": "1535-10-02",
+          "note": "More than a thousand people welcomed the French to their town.",
+          "ref": "Second voyage, Baxter 1906: 2 October",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -71.224,
+          "lat": 46.816,
+          "basis": "gazetteer",
+          "place": "Stadacona",
+          "date": "1535-10-11",
+          "note": "Wintered in a fort by the ships, where scurvy killed many.",
+          "ref": "Second voyage, Baxter 1906: 11 October",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "baxter",
+      "waypoints": [
+        {
+          "lon": -71.224,
+          "lat": 46.816,
+          "basis": "gazetteer",
+          "place": "Stadacona",
+          "date": "1536-05-06",
+          "note": "Seized Donnacona and his companions and sailed off with them.",
+          "ref": "Second voyage, Baxter 1906: 3-6 May 1536",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -70.383,
+          "lat": 47.4,
+          "basis": "gazetteer",
+          "place": "Isle of Filberts",
+          "date": "1536-05-07",
+          "ref": "Second voyage, Baxter 1906: 7-21 May",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -67.625,
+          "lat": 49.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": -64.125,
+          "lat": 49.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": -61.48,
+          "lat": 47.791,
+          "basis": "gazetteer",
+          "place": "Brion Island",
+          "date": "1536-05",
+          "ref": "Second voyage, Baxter 1906: May",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -56.178,
+          "lat": 46.778,
+          "basis": "gazetteer",
+          "place": "Isles of St Pierre",
+          "date": "1536-06-11",
+          "ref": "Second voyage, Baxter 1906: 11-16 June",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -52.944,
+          "lat": 46.86,
+          "basis": "gazetteer",
+          "place": "Harbour of Rougnouse (Renews)",
+          "date": "1536-06",
+          "ref": "Second voyage, Baxter 1906: June",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -2.026,
+          "lat": 48.649,
+          "basis": "gazetteer",
+          "place": "Saint-Malo",
+          "date": "1536-07-06",
+          "note": "Came home with the captives; other accounts give 16 July.",
+          "ref": "Second voyage, Baxter 1906: 6 July 1536",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    }
+  ]
+}

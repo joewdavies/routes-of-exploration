@@ -1,0 +1,325 @@
+{
+  "id": "columbus-first-voyage-1492",
+  "name": "Columbus's first voyage across the Atlantic",
+  "leader": "Christopher Columbus",
+  "people": [
+    {
+      "name": "Martín Alonso Pinzón",
+      "role": "Captain of the Pinta"
+    },
+    {
+      "name": "Vicente Yáñez Pinzón",
+      "role": "Captain of the Niña"
+    },
+    {
+      "name": "Luis de Torres",
+      "role": "Interpreter, sent inland in Cuba"
+    },
+    {
+      "name": "Guacanagarí",
+      "role": "Taíno cacique who helped save the flagship's cargo"
+    },
+    {
+      "name": "Captive Taíno",
+      "role": "Men, women and children seized in the Bahamas and Cuba, whose names the journal does not give"
+    }
+  ],
+  "ships": [
+    "Santa María",
+    "Niña",
+    "Pinta"
+  ],
+  "startYear": 1492,
+  "endYear": 1493,
+  "regions": [
+    "atlantic",
+    "north-america",
+    "europe"
+  ],
+  "summary": "Backed by the rulers of Castile and Aragon, Columbus sailed west from Spain looking for Asia. He reached islands in the Bahamas, then Cuba and Hispaniola, home to the Taíno. He claimed the lands for Spain, seized islanders to guide him and to carry back, and lost his flagship off Hispaniola. Which Bahamian island he reached first is still disputed. The journal survives only in an abstract by Bartolomé de las Casas.",
+  "outcome": "He returned to Spain with a few captive Taíno and left men behind at La Navidad, who were all dead when he came back. The voyage opened the way to Spanish conquest and enslavement.",
+  "sources": [
+    {
+      "id": "journal",
+      "title": "The Journal of Christopher Columbus (during his first voyage, 1492-93), translated by Clements R. Markham",
+      "url": "https://archive.org/details/journalofchristo00colurich",
+      "licence": "Public domain",
+      "author": "Christopher Columbus, abstracted by Las Casas",
+      "year": 1893
+    },
+    {
+      "id": "wpv",
+      "title": "Wikipedia: Voyages of Christopher Columbus (facts only, no text copied)",
+      "url": "https://en.wikipedia.org/wiki/Voyages_of_Christopher_Columbus",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "wikidata",
+      "title": "Wikidata, coordinate locations (P625)",
+      "url": "https://www.wikidata.org/",
+      "licence": "CC0 1.0"
+    }
+  ],
+  "legs": [
+    {
+      "id": "canaries",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "journal",
+      "waypoints": [
+        {
+          "lon": -6.893,
+          "lat": 37.228,
+          "basis": "gazetteer",
+          "place": "Palos (bar of Saltes)",
+          "date": "1492-08-03",
+          "note": "Sailed with three ships.",
+          "ref": "Journal, 3 August 1492",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -15.431,
+          "lat": 28.127,
+          "basis": "gazetteer",
+          "place": "Gran Canaria",
+          "note": "The Pinta was repaired here.",
+          "ref": "Journal, August 1492",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -17.11,
+          "lat": 28.092,
+          "basis": "gazetteer",
+          "place": "La Gomera",
+          "date": "1492-09-06",
+          "note": "Last port before the open ocean.",
+          "ref": "Journal, 6 September",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "crossing",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "journal",
+      "waypoints": [
+        {
+          "lon": -17.11,
+          "lat": 28.092,
+          "basis": "gazetteer",
+          "place": "La Gomera",
+          "date": "1492-09-06",
+          "ref": "Journal, 6 September",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -40,
+          "lat": 28.092,
+          "basis": "derived",
+          "note": "Not recorded as a position: placed on the latitude of La Gomera, as the journal says the ships mostly steered west until early October.",
+          "ref": "Journal, September"
+        },
+        {
+          "lon": -60,
+          "lat": 28.092,
+          "basis": "derived",
+          "note": "Not recorded as a position: placed on the latitude of La Gomera, as the journal says the ships mostly steered west until early October.",
+          "ref": "Journal, early October"
+        },
+        {
+          "lon": -74.498,
+          "lat": 24.035,
+          "basis": "gazetteer",
+          "place": "Guanahani (probably San Salvador Island)",
+          "date": "1492-10-12",
+          "note": "Landed among the Taíno and claimed the island; which island this was is disputed.",
+          "ref": "Journal, 12 October",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "islands",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "journal",
+      "waypoints": [
+        {
+          "lon": -74.498,
+          "lat": 24.035,
+          "basis": "gazetteer",
+          "place": "Guanahani",
+          "date": "1492-10-14",
+          "ref": "Journal, 14 October",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -74.871,
+          "lat": 23.674,
+          "basis": "gazetteer",
+          "place": "Santa María de la Concepción (perhaps Rum Cay)",
+          "ref": "Journal, 15-16 October",
+          "source": "wpv",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -75.1,
+          "lat": 23.25,
+          "basis": "gazetteer",
+          "place": "Fernandina (Long Island)",
+          "date": "1492-10-16",
+          "ref": "Journal, 16 October",
+          "source": "wpv",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -74.2,
+          "lat": 22.75,
+          "basis": "gazetteer",
+          "place": "Isabela (Crooked Island)",
+          "date": "1492-10-19",
+          "ref": "Journal, 19-20 October",
+          "source": "wpv",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -76.132,
+          "lat": 21.108,
+          "basis": "gazetteer",
+          "place": "Río de Mares (Gibara is one proposed site)",
+          "date": "1492-10-29",
+          "note": "Seized five young men, seven women and three children to take to Spain.",
+          "ref": "Journal, 29 October to 12 November",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -75,
+          "lat": 21,
+          "basis": "shaping"
+        },
+        {
+          "lon": -74.496,
+          "lat": 20.344,
+          "basis": "gazetteer",
+          "place": "Puerto Santo (Baracoa)",
+          "date": "1492-12-01",
+          "ref": "Journal, 1 December",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -73.383,
+          "lat": 19.8,
+          "basis": "gazetteer",
+          "place": "Puerto de San Nicolás, Hispaniola",
+          "date": "1492-12-06",
+          "ref": "Journal, 6 December",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -72.79,
+          "lat": 20.04,
+          "basis": "gazetteer",
+          "place": "Tortuga",
+          "note": "Anchorages off this island and the nearby coast held the ships in mid December.",
+          "ref": "Journal, December",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -72.2,
+          "lat": 19.75,
+          "basis": "gazetteer",
+          "place": "La Navidad, near Cap-Haïtien",
+          "date": "1492-12-25",
+          "note": "The flagship ran aground; men were left here in a fort with help from Guacanagarí's people.",
+          "ref": "Journal, 25 December to 4 January",
+          "source": "wpv",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -70.125,
+          "lat": 20.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": -69.417,
+          "lat": 19.167,
+          "basis": "gazetteer",
+          "place": "Bay of Samaná",
+          "date": "1493-01-13",
+          "note": "A fight broke out with local bowmen, the first of the voyage.",
+          "ref": "Journal, 13-16 January 1493",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "return",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "journal",
+      "waypoints": [
+        {
+          "lon": -69.417,
+          "lat": 19.167,
+          "basis": "gazetteer",
+          "place": "Bay of Samaná",
+          "date": "1493-01-16",
+          "ref": "Journal, 16 January",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -45,
+          "lat": 36.973,
+          "basis": "derived",
+          "note": "Not recorded as a position: the ships worked north-east and then steered east for the Azores; placed on the latitude of Santa Maria.",
+          "ref": "Journal, early February"
+        },
+        {
+          "lon": -25.095,
+          "lat": 36.973,
+          "basis": "gazetteer",
+          "place": "Santa Maria, Azores",
+          "date": "1493-02-18",
+          "note": "Reached after a great storm; the Portuguese detained part of the crew for a time.",
+          "ref": "Journal, 18 February",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -9.2,
+          "lat": 38.7,
+          "basis": "gazetteer",
+          "place": "Lisbon (Restelo)",
+          "date": "1493-03-04",
+          "note": "Another storm forced the ship into the Portuguese capital.",
+          "ref": "Journal, 4 March",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -8.875,
+          "lat": 36.625,
+          "basis": "shaping"
+        },
+        {
+          "lon": -6.893,
+          "lat": 37.228,
+          "basis": "gazetteer",
+          "place": "Palos (bar of Saltes)",
+          "date": "1493-03-15",
+          "note": "Arrived back with captives, gold ornaments and news of the islands.",
+          "ref": "Journal, 15 March",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    }
+  ]
+}

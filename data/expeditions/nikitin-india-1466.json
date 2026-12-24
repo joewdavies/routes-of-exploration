@@ -1,0 +1,604 @@
+{
+  "id": "nikitin-india-1466",
+  "name": "Afanasy Nikitin's journey to India and back",
+  "leader": "Afanasy Nikitin",
+  "people": [
+    {
+      "name": "Hasan Beg",
+      "role": "Envoy of the ruler of Shirvan, with whose party Nikitin travelled down the Volga"
+    }
+  ],
+  "ships": [],
+  "startYear": 1466,
+  "endYear": 1475,
+  "regions": [
+    "europe",
+    "asia",
+    "indian-ocean"
+  ],
+  "summary": "Nikitin, a merchant from Tver, set out down the Volga to trade around the Caspian Sea. Robbed near Astrakhan and unable to go home, he went on through Persia and sailed from Hormuz to India with horses to sell. He spent several years in the Bahmani sultanate, travelling with local merchants and Hindu pilgrims, before returning by way of Persia and the Black Sea. His dates are disputed: he is thought to have left in 1466 or 1468.",
+  "outcome": "He died near Smolensk before reaching Tver, about 1475. Merchants took his notes to Moscow, where they were copied into chronicles as A Journey Beyond Three Seas.",
+  "sources": [
+    {
+      "id": "major",
+      "title": "India in the Fifteenth Century: \"The Travels of Athanasius Nikitin, of Twer\", translated by Count Wielhorsky",
+      "url": "https://archive.org/details/indiainfifteenth00majorich",
+      "licence": "Public domain",
+      "author": "Afanasy Nikitin; ed. R. H. Major",
+      "year": 1857
+    },
+    {
+      "id": "wp",
+      "title": "Wikipedia: Afanasy Nikitin (facts only, no text copied)",
+      "url": "https://en.wikipedia.org/wiki/Afanasy_Nikitin",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "wikidata",
+      "title": "Wikidata, coordinate locations (P625)",
+      "url": "https://www.wikidata.org/",
+      "licence": "CC0 1.0"
+    }
+  ],
+  "legs": [
+    {
+      "id": "volga",
+      "mode": "river",
+      "certainty": "approximate",
+      "source": "major",
+      "waypoints": [
+        {
+          "lon": 35.922,
+          "lat": 56.858,
+          "basis": "gazetteer",
+          "place": "Tver",
+          "date": "1466",
+          "note": "Set out down the Volga with the grand duke's permission to trade abroad.",
+          "ref": "Nikitin, Hakluyt 1857, p. 3",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 37.85,
+          "lat": 57.233,
+          "basis": "gazetteer",
+          "place": "Kalyazin",
+          "ref": "Nikitin, Hakluyt 1857, pp. 3-4",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 38.333,
+          "lat": 57.533,
+          "basis": "gazetteer",
+          "place": "Uglich",
+          "ref": "Nikitin, Hakluyt 1857, p. 4",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 40.927,
+          "lat": 57.768,
+          "basis": "gazetteer",
+          "place": "Kostroma",
+          "ref": "Nikitin, Hakluyt 1857, p. 4",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 44.008,
+          "lat": 56.327,
+          "basis": "gazetteer",
+          "place": "Nizhny Novgorod",
+          "note": "Waited two weeks to join the envoy returning to Shirvan.",
+          "ref": "Nikitin, Hakluyt 1857, p. 4",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 49.114,
+          "lat": 55.791,
+          "basis": "gazetteer",
+          "place": "Kazan",
+          "ref": "Nikitin, Hakluyt 1857, p. 5",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 50.117,
+          "lat": 53.183,
+          "basis": "shaping"
+        },
+        {
+          "lon": 46.033,
+          "lat": 51.533,
+          "basis": "shaping"
+        },
+        {
+          "lon": 44.515,
+          "lat": 48.709,
+          "basis": "shaping"
+        },
+        {
+          "lon": 47.452,
+          "lat": 47.169,
+          "basis": "gazetteer",
+          "place": "Sarai",
+          "ref": "Nikitin, Hakluyt 1857, p. 5",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 48.035,
+          "lat": 46.35,
+          "basis": "gazetteer",
+          "place": "Astrakhan",
+          "note": "Tatars attacked the boats, killed a man and took Nikitin's goods.",
+          "ref": "Nikitin, Hakluyt 1857, pp. 5-6",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "caspian",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "major",
+      "waypoints": [
+        {
+          "lon": 48.035,
+          "lat": 46.35,
+          "basis": "gazetteer",
+          "place": "Astrakhan",
+          "ref": "Nikitin, Hakluyt 1857, p. 6",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 48.289,
+          "lat": 42.058,
+          "basis": "gazetteer",
+          "place": "Derbent",
+          "note": "Some of the party, shipwrecked and taken captive, were freed here.",
+          "ref": "Nikitin, Hakluyt 1857, pp. 6-7",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 50.625,
+          "lat": 40.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": 49.835,
+          "lat": 40.367,
+          "basis": "gazetteer",
+          "place": "Baku",
+          "ref": "Nikitin, Hakluyt 1857, p. 7",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "across",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "wp",
+      "waypoints": [
+        {
+          "lon": 49.835,
+          "lat": 40.367,
+          "basis": "gazetteer",
+          "place": "Baku",
+          "ref": "Life",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 52.907,
+          "lat": 36.703,
+          "basis": "gazetteer",
+          "place": "Chapakrud, Mazandaran",
+          "ref": "Life; the 1857 translation reads Bokhara",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "persia",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "major",
+      "waypoints": [
+        {
+          "lon": 52.907,
+          "lat": 36.703,
+          "basis": "gazetteer",
+          "place": "Chapakrud, Mazandaran",
+          "ref": "Life; Major p. 7 reads Bokhara",
+          "source": "wp",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 53.06,
+          "lat": 36.566,
+          "basis": "gazetteer",
+          "place": "Sari",
+          "ref": "Nikitin, Hakluyt 1857, p. 7",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 52.351,
+          "lat": 36.47,
+          "basis": "gazetteer",
+          "place": "Amol",
+          "ref": "Nikitin, Hakluyt 1857, p. 7",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 51.434,
+          "lat": 35.597,
+          "basis": "gazetteer",
+          "place": "Rey",
+          "ref": "Nikitin, Hakluyt 1857, p. 7",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 51.443,
+          "lat": 33.988,
+          "basis": "gazetteer",
+          "place": "Kashan",
+          "ref": "Nikitin, Hakluyt 1857, p. 8",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 53.087,
+          "lat": 32.86,
+          "basis": "gazetteer",
+          "place": "Nain",
+          "ref": "Nikitin, Hakluyt 1857, p. 8",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 54.367,
+          "lat": 31.897,
+          "basis": "gazetteer",
+          "place": "Yazd",
+          "ref": "Nikitin, Hakluyt 1857, p. 8",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 55.681,
+          "lat": 29.451,
+          "basis": "gazetteer",
+          "place": "Sirjan",
+          "ref": "Nikitin, Hakluyt 1857, p. 8",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 55.743,
+          "lat": 28.184,
+          "basis": "gazetteer",
+          "place": "Tarom",
+          "ref": "Nikitin, Hakluyt 1857, p. 8",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 54.342,
+          "lat": 27.683,
+          "basis": "gazetteer",
+          "place": "Lar",
+          "ref": "Nikitin, Hakluyt 1857, p. 8",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 56.281,
+          "lat": 27.186,
+          "basis": "gazetteer",
+          "place": "Bandar Abbas",
+          "ref": "Nikitin, Hakluyt 1857, p. 8",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 56.46,
+          "lat": 27.067,
+          "basis": "gazetteer",
+          "place": "Hormuz",
+          "note": "Stayed a month, then took ship for India with a horse to sell.",
+          "ref": "Nikitin, Hakluyt 1857, p. 8",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "to-india",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "major",
+      "waypoints": [
+        {
+          "lon": 56.46,
+          "lat": 27.067,
+          "basis": "gazetteer",
+          "place": "Hormuz",
+          "ref": "Nikitin, Hakluyt 1857, p. 8",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 58.592,
+          "lat": 23.614,
+          "basis": "gazetteer",
+          "place": "Muscat",
+          "ref": "Nikitin, Hakluyt 1857, p. 8",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 71.375,
+          "lat": 20.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": 72.375,
+          "lat": 21.625,
+          "basis": "shaping"
+        },
+        {
+          "lon": 72.619,
+          "lat": 22.313,
+          "basis": "gazetteer",
+          "place": "Cambay",
+          "ref": "Nikitin, Hakluyt 1857, p. 8",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 72.625,
+          "lat": 18.625,
+          "basis": "shaping"
+        },
+        {
+          "lon": 72.927,
+          "lat": 18.546,
+          "basis": "gazetteer",
+          "place": "Chaul",
+          "note": "Landed in India after six weeks at sea.",
+          "ref": "Nikitin, Hakluyt 1857, pp. 8-9",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "india",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "major",
+      "waypoints": [
+        {
+          "lon": 72.927,
+          "lat": 18.546,
+          "basis": "gazetteer",
+          "place": "Chaul",
+          "ref": "Nikitin, Hakluyt 1857, p. 9",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 73.88,
+          "lat": 19.2,
+          "basis": "gazetteer",
+          "place": "Junnar",
+          "note": "Sat out the rains for two months, and the governor seized his horse for a time.",
+          "ref": "Nikitin, Hakluyt 1857, pp. 9-11",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 77.55,
+          "lat": 17.9,
+          "basis": "gazetteer",
+          "place": "Bidar",
+          "note": "Sold the horse in the sultan's capital and got to know Hindu residents.",
+          "ref": "Nikitin, Hakluyt 1857, pp. 12-15",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 78.868,
+          "lat": 16.074,
+          "basis": "gazetteer",
+          "place": "Parvattum (Srisailam)",
+          "note": "Went with Hindu companions to a great pilgrim fair.",
+          "ref": "Nikitin, Hakluyt 1857, pp. 16-17",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 77.55,
+          "lat": 17.9,
+          "basis": "gazetteer",
+          "place": "Bidar",
+          "ref": "Nikitin, Hakluyt 1857, p. 18",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 76.833,
+          "lat": 17.333,
+          "basis": "gazetteer",
+          "place": "Kulburga (Gulbarga)",
+          "ref": "Nikitin, Hakluyt 1857, p. 30",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 73.175,
+          "lat": 17.587,
+          "basis": "gazetteer",
+          "place": "Dabul",
+          "note": "Decided to go home and paid for a passage to Hormuz.",
+          "ref": "Nikitin, Hakluyt 1857, p. 30",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "to-hormuz",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "major",
+      "waypoints": [
+        {
+          "lon": 73.175,
+          "lat": 17.587,
+          "basis": "gazetteer",
+          "place": "Dabul",
+          "ref": "Nikitin, Hakluyt 1857, p. 30",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 58.592,
+          "lat": 23.614,
+          "basis": "gazetteer",
+          "place": "Muscat",
+          "note": "Before this the ship spent five days on a coast he calls Ethiopia, which cannot be placed; it is left off the line.",
+          "ref": "Nikitin, Hakluyt 1857, p. 30",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 56.46,
+          "lat": 27.067,
+          "basis": "gazetteer",
+          "place": "Hormuz",
+          "ref": "Nikitin, Hakluyt 1857, p. 30",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "major",
+      "waypoints": [
+        {
+          "lon": 56.46,
+          "lat": 27.067,
+          "basis": "gazetteer",
+          "place": "Hormuz",
+          "ref": "Nikitin, Hakluyt 1857, p. 31",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 54.342,
+          "lat": 27.683,
+          "basis": "gazetteer",
+          "place": "Lar",
+          "ref": "Nikitin, Hakluyt 1857, p. 31",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 52.531,
+          "lat": 29.61,
+          "basis": "gazetteer",
+          "place": "Shiraz",
+          "ref": "Nikitin, Hakluyt 1857, p. 31",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 54.367,
+          "lat": 31.897,
+          "basis": "gazetteer",
+          "place": "Yazd",
+          "ref": "Nikitin, Hakluyt 1857, p. 31",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 51.675,
+          "lat": 32.653,
+          "basis": "gazetteer",
+          "place": "Isfahan",
+          "ref": "Nikitin, Hakluyt 1857, p. 31",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 51.443,
+          "lat": 33.988,
+          "basis": "gazetteer",
+          "place": "Kashan",
+          "ref": "Nikitin, Hakluyt 1857, p. 31",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 50.876,
+          "lat": 34.64,
+          "basis": "gazetteer",
+          "place": "Qom",
+          "ref": "Nikitin, Hakluyt 1857, p. 31",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 50.357,
+          "lat": 35.021,
+          "basis": "gazetteer",
+          "place": "Saveh",
+          "ref": "Nikitin, Hakluyt 1857, p. 31",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 48.797,
+          "lat": 36.435,
+          "basis": "gazetteer",
+          "place": "Soltaniyeh",
+          "ref": "Nikitin, Hakluyt 1857, p. 31",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 46.296,
+          "lat": 38.074,
+          "basis": "gazetteer",
+          "place": "Tabriz",
+          "note": "Spent ten days in the camp of the ruler Uzun Hasan, as war had closed the road.",
+          "ref": "Nikitin, Hakluyt 1857, p. 31",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 39.491,
+          "lat": 39.746,
+          "basis": "gazetteer",
+          "place": "Erzincan",
+          "ref": "Nikitin, Hakluyt 1857, p. 31",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 39.722,
+          "lat": 41.005,
+          "basis": "gazetteer",
+          "place": "Trebizond",
+          "note": "Officials searched his baggage for letters before he could sail.",
+          "ref": "Nikitin, Hakluyt 1857, p. 31",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "black-sea",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "major",
+      "waypoints": [
+        {
+          "lon": 39.722,
+          "lat": 41.005,
+          "basis": "gazetteer",
+          "place": "Trebizond",
+          "ref": "Nikitin, Hakluyt 1857, pp. 31-32",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 35.379,
+          "lat": 45.049,
+          "basis": "gazetteer",
+          "place": "Caffa (Feodosia)",
+          "note": "Reached the port after storms had twice driven the ship back.",
+          "ref": "Nikitin, Hakluyt 1857, p. 32",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    }
+  ]
+}

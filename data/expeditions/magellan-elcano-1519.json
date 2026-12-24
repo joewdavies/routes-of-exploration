@@ -1,0 +1,718 @@
+{
+  "id": "magellan-elcano-1519",
+  "name": "Magellan and Elcano's voyage round the world",
+  "leader": "Ferdinand Magellan; Juan Sebastián Elcano",
+  "people": [
+    {
+      "name": "Antonio Pigafetta",
+      "role": "Italian who wrote the fullest account"
+    },
+    {
+      "name": "Francisco Albo",
+      "role": "Pilot who kept a log of latitudes"
+    },
+    {
+      "name": "Enrique",
+      "role": "Malay man enslaved by Magellan, who served as interpreter"
+    },
+    {
+      "name": "Lapulapu",
+      "role": "Leader on Mactan whose people defeated Magellan"
+    }
+  ],
+  "ships": [
+    "Trinidad",
+    "San Antonio",
+    "Concepción",
+    "Victoria",
+    "Santiago"
+  ],
+  "startYear": 1519,
+  "endYear": 1522,
+  "regions": [
+    "atlantic",
+    "south-america",
+    "pacific",
+    "indian-ocean",
+    "asia",
+    "africa"
+  ],
+  "summary": "Magellan, a Portuguese captain sailing for Spain, set out to reach the spice islands of Maluku by going west. He put down a mutiny in Patagonia, found a strait into the Pacific and crossed it while the crews starved. He was killed fighting on Mactan in the Philippines. Elcano later brought one ship, the Victoria, home across the Indian Ocean. Peoples already lived on the shores and islands they passed, and the expedition took captives and used violence.",
+  "outcome": "Eighteen men reached Spain in the Victoria in 1522, the first known to have gone round the world. Most of those who set out had died, deserted or been captured.",
+  "sources": [
+    {
+      "id": "stanley",
+      "title": "The First Voyage Round the World, by Magellan: Pigafetta's account and Francisco Albo's log-book, translated by Lord Stanley of Alderley",
+      "url": "https://archive.org/details/firstvoyageround00piga",
+      "licence": "Public domain",
+      "author": "Antonio Pigafetta, Francisco Albo",
+      "year": 1874
+    },
+    {
+      "id": "wp",
+      "title": "Wikipedia: Magellan expedition (facts only, no text copied)",
+      "url": "https://en.wikipedia.org/wiki/Magellan_expedition",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "wikidata",
+      "title": "Wikidata, coordinate locations (P625)",
+      "url": "https://www.wikidata.org/",
+      "licence": "CC0 1.0"
+    }
+  ],
+  "legs": [
+    {
+      "id": "river-out",
+      "mode": "river",
+      "certainty": "approximate",
+      "source": "stanley",
+      "waypoints": [
+        {
+          "lon": -5.995,
+          "lat": 37.389,
+          "basis": "gazetteer",
+          "place": "Seville",
+          "date": "1519-08-10",
+          "note": "Left down the Guadalquivir with five ships.",
+          "ref": "Departure",
+          "source": "wp",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -6.354,
+          "lat": 36.779,
+          "basis": "gazetteer",
+          "place": "Sanlúcar de Barrameda",
+          "date": "1519-09-20",
+          "ref": "Departure",
+          "source": "wp",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "atlantic",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "stanley",
+      "waypoints": [
+        {
+          "lon": -6.354,
+          "lat": 36.779,
+          "basis": "gazetteer",
+          "place": "Sanlúcar de Barrameda",
+          "date": "1519-09-20",
+          "ref": "Departure",
+          "source": "wp",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -16.25,
+          "lat": 28.467,
+          "basis": "gazetteer",
+          "place": "Tenerife",
+          "ref": "Pigafetta, Stanley 1874, first book",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -34.6,
+          "lat": -8.4,
+          "basis": "derived",
+          "place": "Off Cape St Augustine",
+          "date": "1519-11-29",
+          "note": "Placed just offshore: the log begins near this cape.",
+          "ref": "Albo's log, Stanley 1874, 29 November 1519"
+        },
+        {
+          "lon": -39.3,
+          "lat": -19.98,
+          "basis": "derived",
+          "date": "1519-12-08",
+          "note": "Latitude from the log; longitude placed just off the coast.",
+          "ref": "Albo's log, Stanley 1874, 8 December"
+        },
+        {
+          "lon": -42.125,
+          "lat": -23.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": -42.019,
+          "lat": -22.879,
+          "basis": "gazetteer",
+          "place": "Cape Frio",
+          "ref": "Albo's log, Stanley 1874, December",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -43,
+          "lat": -23.2,
+          "basis": "shaping"
+        },
+        {
+          "lon": -43.206,
+          "lat": -22.911,
+          "basis": "gazetteer",
+          "place": "Bay of Santa Lucia (Rio de Janeiro)",
+          "date": "1519-12-13",
+          "note": "Traded fish hooks and bells for food with the people there.",
+          "ref": "Albo's log, Stanley 1874, 13-27 December",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "patagonia",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "stanley",
+      "waypoints": [
+        {
+          "lon": -43.206,
+          "lat": -22.911,
+          "basis": "gazetteer",
+          "place": "Bay of Santa Lucia",
+          "date": "1519-12-27",
+          "ref": "Albo's log, Stanley 1874, 27 December",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -54.875,
+          "lat": -35.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": -56.191,
+          "lat": -34.906,
+          "basis": "gazetteer",
+          "place": "Off Montevideo, River Plate",
+          "date": "1520-01-10",
+          "ref": "Albo's log, Stanley 1874, January 1520",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -56.875,
+          "lat": -38.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": -63.875,
+          "lat": -41.625,
+          "basis": "shaping"
+        },
+        {
+          "lon": -64.25,
+          "lat": -41.5,
+          "basis": "gazetteer",
+          "place": "Bay of St Matthias",
+          "date": "1520-02-24",
+          "ref": "Albo's log, Stanley 1874, 24 February",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -66.125,
+          "lat": -48.875,
+          "basis": "shaping"
+        },
+        {
+          "lon": -67.73,
+          "lat": -49.307,
+          "basis": "gazetteer",
+          "place": "Port St Julian",
+          "date": "1520-03-31",
+          "note": "Wintered here, where Magellan crushed a mutiny by some of his captains.",
+          "ref": "Albo's log, Stanley 1874, 31 March - 24 August",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -67.4,
+          "lat": -49.9,
+          "basis": "shaping"
+        },
+        {
+          "lon": -68.523,
+          "lat": -50.019,
+          "basis": "gazetteer",
+          "place": "River Santa Cruz",
+          "date": "1520-08-26",
+          "ref": "Albo's log, Stanley 1874, 26 August - 18 October",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -68.354,
+          "lat": -52.333,
+          "basis": "gazetteer",
+          "place": "Cape of the Virgins",
+          "date": "1520-10-21",
+          "note": "Found the entrance to the strait.",
+          "ref": "Albo's log, Stanley 1874, 21 October",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -69.534,
+          "lat": -52.474,
+          "basis": "gazetteer",
+          "place": "First Narrows",
+          "ref": "Albo's log, Stanley 1874, October",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -70.33,
+          "lat": -52.708,
+          "basis": "gazetteer",
+          "place": "Second Narrows",
+          "ref": "Albo's log, Stanley 1874, October",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -71.306,
+          "lat": -53.893,
+          "basis": "gazetteer",
+          "place": "Southern part of the strait (Cape Froward)",
+          "ref": "Albo's log, Stanley 1874, October-November",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -74.875,
+          "lat": -52.875,
+          "basis": "shaping"
+        },
+        {
+          "lon": -75.087,
+          "lat": -52.386,
+          "basis": "gazetteer",
+          "place": "Western mouth of the strait",
+          "date": "1520-11-28",
+          "note": "Came out into the ocean after one ship had turned back to Spain.",
+          "ref": "Entry into the Pacific",
+          "source": "wp",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "pacific",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "stanley",
+      "waypoints": [
+        {
+          "lon": -75.087,
+          "lat": -52.386,
+          "basis": "gazetteer",
+          "place": "Western mouth of the strait",
+          "date": "1520-11-28",
+          "ref": "Entry into the Pacific",
+          "source": "wp",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -77.875,
+          "lat": -32.875,
+          "basis": "shaping"
+        },
+        {
+          "lon": -77.77,
+          "lat": -30.67,
+          "basis": "derived",
+          "date": "1520-12-21",
+          "note": "Latitude from Albo's log. His longitudes are unreliable, so the longitude is our estimate from his daily courses and latitudes, stretched to end at Guam.",
+          "ref": "Albo's log, Stanley 1874, 21 December"
+        },
+        {
+          "lon": -101.62,
+          "lat": -22.5,
+          "basis": "derived",
+          "date": "1521-01-04",
+          "note": "Latitude from Albo's log. His longitudes are unreliable, so the longitude is our estimate from his daily courses and latitudes, stretched to end at Guam.",
+          "ref": "Albo's log, Stanley 1874, 4 January"
+        },
+        {
+          "lon": -120.32,
+          "lat": -20.25,
+          "basis": "derived",
+          "date": "1521-01-14",
+          "note": "Latitude from Albo's log. His longitudes are unreliable, so the longitude is our estimate from his daily courses and latitudes, stretched to end at Guam.",
+          "ref": "Albo's log, Stanley 1874, 14 January"
+        },
+        {
+          "lon": -139.45,
+          "lat": -16.25,
+          "basis": "derived",
+          "date": "1521-01-24",
+          "note": "Latitude from Albo's log. His longitudes are unreliable, so the longitude is our estimate from his daily courses and latitudes, stretched to end at Guam.",
+          "ref": "Albo's log, Stanley 1874, 24 January, islet of San Pablo"
+        },
+        {
+          "lon": -151.69,
+          "lat": -10.67,
+          "basis": "derived",
+          "date": "1521-02-04",
+          "note": "Latitude from Albo's log. His longitudes are unreliable, so the longitude is our estimate from his daily courses and latitudes, stretched to end at Guam.",
+          "ref": "Albo's log, Stanley 1874, 4 February, Tiburones"
+        },
+        {
+          "lon": -165.25,
+          "lat": 0.5,
+          "basis": "derived",
+          "date": "1521-02-13",
+          "note": "Latitude from Albo's log. His longitudes are unreliable, so the longitude is our estimate from his daily courses and latitudes, stretched to end at Guam.",
+          "ref": "Albo's log, Stanley 1874, 13 February"
+        },
+        {
+          "lon": 163.29,
+          "lat": 12,
+          "basis": "derived",
+          "date": "1521-02-24",
+          "note": "Latitude from Albo's log. His longitudes are unreliable, so the longitude is our estimate from his daily courses and latitudes, stretched to end at Guam.",
+          "ref": "Albo's log, Stanley 1874, 24 February"
+        },
+        {
+          "lon": 144.8,
+          "lat": 13.5,
+          "basis": "gazetteer",
+          "place": "Guam (Ladrones)",
+          "date": "1521-03-06",
+          "note": "After taking a ship's boat, islanders suffered a Spanish raid on their village.",
+          "ref": "Albo's log, Stanley 1874, 6 March",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "philippines",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "stanley",
+      "waypoints": [
+        {
+          "lon": 144.8,
+          "lat": 13.5,
+          "basis": "gazetteer",
+          "place": "Guam",
+          "date": "1521-03-09",
+          "ref": "Albo's log, Stanley 1874, 9 March",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 125.956,
+          "lat": 10.764,
+          "basis": "gazetteer",
+          "place": "Suluan",
+          "date": "1521-03-16",
+          "ref": "Albo's log, Stanley 1874, 16 March",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 125.075,
+          "lat": 9.908,
+          "basis": "gazetteer",
+          "place": "Mazaba (usually taken as Limasawa)",
+          "ref": "Albo's log, Stanley 1874, March",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 123.902,
+          "lat": 10.293,
+          "basis": "gazetteer",
+          "place": "Cebu",
+          "date": "1521-04-07",
+          "note": "The ruler and many people were baptised.",
+          "ref": "Pigafetta, Stanley 1874, 7 April",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 123.967,
+          "lat": 10.3,
+          "basis": "gazetteer",
+          "place": "Mactan",
+          "date": "1521-04-27",
+          "note": "Magellan was killed attacking the island.",
+          "ref": "Pigafetta, Stanley 1874, 27 April",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "maluku",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "stanley",
+      "waypoints": [
+        {
+          "lon": 123.902,
+          "lat": 10.293,
+          "basis": "gazetteer",
+          "place": "Cebu",
+          "date": "1521-05-01",
+          "note": "Enrique, denied his freedom, was accused of helping plan an attack that killed many officers.",
+          "ref": "Pigafetta, Stanley 1874, 1 May",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 123.7,
+          "lat": 9.5,
+          "basis": "derived",
+          "place": "Off Bohol",
+          "note": "Placed off the west side of Bohol, where the log says the ships anchored.",
+          "ref": "Albo's log, Stanley 1874, May"
+        },
+        {
+          "lon": 122.875,
+          "lat": 8.875,
+          "basis": "shaping"
+        },
+        {
+          "lon": 118.744,
+          "lat": 9.74,
+          "basis": "gazetteer",
+          "place": "Palawan (Poluan)",
+          "ref": "Albo's log, Stanley 1874, June",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 117.5,
+          "lat": 7.8,
+          "basis": "shaping"
+        },
+        {
+          "lon": 114.917,
+          "lat": 4.917,
+          "basis": "gazetteer",
+          "place": "Brunei",
+          "date": "1521-07",
+          "ref": "Pigafetta, Stanley 1874, July",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 117.125,
+          "lat": 7.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": 125.422,
+          "lat": 5.412,
+          "basis": "gazetteer",
+          "place": "Sarangani",
+          "ref": "Albo's log, Stanley 1874, October",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 127.4,
+          "lat": 0.683,
+          "basis": "gazetteer",
+          "place": "Tidore",
+          "date": "1521-11-08",
+          "note": "Loaded cloves in the islands they had set out to reach.",
+          "ref": "Voyage through the Philippines and Maluku",
+          "source": "wp",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "stanley",
+      "waypoints": [
+        {
+          "lon": 127.4,
+          "lat": 0.683,
+          "basis": "gazetteer",
+          "place": "Tidore",
+          "date": "1521-12-21",
+          "ref": "Albo's log, Stanley 1874, 21 December",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 125.9,
+          "lat": -3.4,
+          "basis": "derived",
+          "place": "Off Buru",
+          "note": "Placed off the west end of Buru, which the log says they coasted.",
+          "ref": "Albo's log, Stanley 1874, December"
+        },
+        {
+          "lon": 125,
+          "lat": -8.4,
+          "basis": "derived",
+          "place": "Off Timor",
+          "date": "1522-01",
+          "note": "Placed off the north coast, which the log says they followed.",
+          "ref": "Albo's log, Stanley 1874, January-February 1522"
+        }
+      ]
+    },
+    {
+      "id": "unrecorded-cape",
+      "mode": "sea",
+      "certainty": "conjectural",
+      "source": "stanley",
+      "waypoints": [
+        {
+          "lon": 125,
+          "lat": -8.4,
+          "basis": "derived",
+          "place": "Off Timor",
+          "date": "1522-01",
+          "ref": "Albo's log, Stanley 1874, January-February 1522",
+          "note": "Placed off the north coast, which the log says they followed."
+        },
+        {
+          "lon": 77.555,
+          "lat": -37.826,
+          "basis": "gazetteer",
+          "place": "Amsterdam Island",
+          "date": "1522-03-18",
+          "ref": "Albo's log, Stanley 1874, 18 March",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "cape",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "stanley",
+      "waypoints": [
+        {
+          "lon": 77.555,
+          "lat": -37.826,
+          "basis": "gazetteer",
+          "place": "Amsterdam Island",
+          "date": "1522-03-18",
+          "ref": "Albo's log, Stanley 1874, 18 March",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 27.13,
+          "lat": -33.9,
+          "basis": "derived",
+          "place": "Off the Great Fish River",
+          "date": "1522-05-08",
+          "note": "Placed about eight leagues off the Great Fish River, as the log states.",
+          "ref": "Albo's log, Stanley 1874, 8 May"
+        },
+        {
+          "lon": 18.875,
+          "lat": -34.875,
+          "basis": "shaping"
+        },
+        {
+          "lon": 18.472,
+          "lat": -34.358,
+          "basis": "gazetteer",
+          "place": "Cape of Good Hope",
+          "date": "1522-05",
+          "ref": "Albo's log, Stanley 1874, May",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "unrecorded-north",
+      "mode": "sea",
+      "certainty": "conjectural",
+      "source": "stanley",
+      "waypoints": [
+        {
+          "lon": 18.472,
+          "lat": -34.358,
+          "basis": "gazetteer",
+          "place": "Cape of Good Hope",
+          "date": "1522-05",
+          "ref": "Albo's log, Stanley 1874, May",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -23.625,
+          "lat": 15.078,
+          "basis": "gazetteer",
+          "place": "Santiago, Cape Verde",
+          "date": "1522-07",
+          "ref": "Albo's log, Stanley 1874, July",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "north",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "stanley",
+      "waypoints": [
+        {
+          "lon": -23.625,
+          "lat": 15.078,
+          "basis": "gazetteer",
+          "place": "Santiago, Cape Verde",
+          "date": "1522-07",
+          "note": "Portuguese officials seized some of the starving men who went ashore.",
+          "ref": "Albo's log, Stanley 1874, July",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -8.994,
+          "lat": 37.025,
+          "basis": "gazetteer",
+          "place": "Cape St Vincent",
+          "date": "1522-09",
+          "ref": "Albo's log, Stanley 1874, September",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -6.354,
+          "lat": 36.779,
+          "basis": "gazetteer",
+          "place": "Sanlúcar de Barrameda",
+          "date": "1522-09-06",
+          "ref": "Return",
+          "source": "wp",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "river-home",
+      "mode": "river",
+      "certainty": "approximate",
+      "source": "wp",
+      "waypoints": [
+        {
+          "lon": -6.354,
+          "lat": 36.779,
+          "basis": "gazetteer",
+          "place": "Sanlúcar de Barrameda",
+          "date": "1522-09-06",
+          "ref": "Return",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -5.995,
+          "lat": 37.389,
+          "basis": "gazetteer",
+          "place": "Seville",
+          "date": "1522-09-08",
+          "note": "Elcano brought the Victoria in with a handful of survivors.",
+          "ref": "Return",
+          "source": "wp",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    }
+  ]
+}

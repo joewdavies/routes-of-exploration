@@ -1,0 +1,501 @@
+{
+  "id": "cabeza-de-vaca-1527",
+  "name": "Cabeza de Vaca's journey from Florida to Mexico",
+  "leader": "Pánfilo de Narváez; later Álvar Núñez Cabeza de Vaca",
+  "people": [
+    {
+      "name": "Estevanico",
+      "role": "African enslaved by Dorantes; often went ahead and spoke with local people"
+    },
+    {
+      "name": "Andrés Dorantes de Carranza",
+      "role": "Captain, one of the four survivors"
+    },
+    {
+      "name": "Alonso del Castillo Maldonado",
+      "role": "Captain, one of the four survivors"
+    },
+    {
+      "name": "Don Teodoro",
+      "role": "Greek who made the pitch for the barges"
+    }
+  ],
+  "ships": [],
+  "startYear": 1527,
+  "endYear": 1537,
+  "regions": [
+    "north-america",
+    "atlantic"
+  ],
+  "summary": "Narváez set out from Spain to conquer the Gulf coast. In Florida his army fought the peoples whose towns it raided, then tried to escape in home-made barges, which were wrecked. After years among the peoples of the Texas coast, some of them as captives, Cabeza de Vaca, Andrés Dorantes, Alonso del Castillo and Estevanico, an African enslaved by Dorantes, walked west and south, often working as healers, until they met Spanish slave raiders. Their route is much debated.",
+  "outcome": "Only four of those who went inland are known to have reached Mexico City, in 1536. Cabeza de Vaca's account is an early record of many peoples of the region.",
+  "sources": [
+    {
+      "id": "bandelier",
+      "title": "The Journey of Álvar Núñez Cabeza de Vaca and his Companions from Florida to the Pacific, 1528-1536, translated by Fanny Bandelier",
+      "url": "https://archive.org/details/journeyofalvarn00nuoft",
+      "licence": "Public domain",
+      "author": "Álvar Núñez Cabeza de Vaca",
+      "year": 1905
+    },
+    {
+      "id": "wpn",
+      "title": "Wikipedia: Narváez expedition (facts only, no text copied)",
+      "url": "https://en.wikipedia.org/wiki/Narv%C3%A1ez_expedition",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "wpc",
+      "title": "Wikipedia: Álvar Núñez Cabeza de Vaca (facts only, no text copied)",
+      "url": "https://en.wikipedia.org/wiki/%C3%81lvar_N%C3%BA%C3%B1ez_Cabeza_de_Vaca",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "wikidata",
+      "title": "Wikidata, coordinate locations (P625)",
+      "url": "https://www.wikidata.org/",
+      "licence": "CC0 1.0"
+    }
+  ],
+  "legs": [
+    {
+      "id": "out",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "bandelier",
+      "waypoints": [
+        {
+          "lon": -6.354,
+          "lat": 36.779,
+          "basis": "gazetteer",
+          "place": "Sanlúcar de Barrameda",
+          "date": "1527-06-27",
+          "note": "Sailed with Narváez, five ships and about 600 people.",
+          "ref": "Bandelier 1905: chapter I",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -15.75,
+          "lat": 28,
+          "basis": "gazetteer",
+          "place": "Canary Islands",
+          "ref": "Narváez expedition",
+          "source": "wpn",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "unrecorded-indies",
+      "mode": "sea",
+      "certainty": "conjectural",
+      "source": "bandelier",
+      "waypoints": [
+        {
+          "lon": -15.75,
+          "lat": 28,
+          "basis": "gazetteer",
+          "place": "Canary Islands",
+          "ref": "Narváez expedition",
+          "source": "wpn",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -69.125,
+          "lat": 17.875,
+          "basis": "shaping"
+        },
+        {
+          "lon": -69.936,
+          "lat": 18.462,
+          "basis": "gazetteer",
+          "place": "Santo Domingo",
+          "ref": "Bandelier 1905: chapter I",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "indies",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "bandelier",
+      "waypoints": [
+        {
+          "lon": -69.936,
+          "lat": 18.462,
+          "basis": "gazetteer",
+          "place": "Santo Domingo",
+          "ref": "Bandelier 1905: chapter I",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -71.875,
+          "lat": 17.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": -74.875,
+          "lat": 18.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": -75.829,
+          "lat": 20.022,
+          "basis": "gazetteer",
+          "place": "Santiago de Cuba",
+          "ref": "Bandelier 1905: chapter I",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -78.125,
+          "lat": 19.625,
+          "basis": "shaping"
+        },
+        {
+          "lon": -79.967,
+          "lat": 21.8,
+          "basis": "gazetteer",
+          "place": "Trinidad",
+          "ref": "Bandelier 1905: chapter I",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -80.6,
+          "lat": 21.7,
+          "basis": "shaping"
+        },
+        {
+          "lon": -80.436,
+          "lat": 22.146,
+          "basis": "gazetteer",
+          "place": "Port of Xagua (Cienfuegos)",
+          "ref": "Bandelier 1905: chapter I, April 1528",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -83.125,
+          "lat": 21.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": -84.92,
+          "lat": 21.864,
+          "basis": "gazetteer",
+          "place": "Western end of Cuba, past Guaniguanico",
+          "ref": "Bandelier 1905: chapter I",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -83.375,
+          "lat": 23.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": -82.359,
+          "lat": 23.137,
+          "basis": "gazetteer",
+          "place": "Off Havana",
+          "note": "Storms drove the ships toward Florida from here.",
+          "ref": "Bandelier 1905: chapter I",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -82.546,
+          "lat": 27.762,
+          "basis": "gazetteer",
+          "place": "Coast of Florida (usually placed near Tampa Bay)",
+          "date": "1528-04-15",
+          "note": "The army landed and marched inland, losing touch with its ships.",
+          "ref": "Bandelier 1905: chapter II; place from modern studies",
+          "source": "wpn",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "florida",
+      "mode": "land",
+      "certainty": "conjectural",
+      "source": "wpn",
+      "waypoints": [
+        {
+          "lon": -82.546,
+          "lat": 27.762,
+          "basis": "gazetteer",
+          "place": "Near Tampa Bay",
+          "date": "1528-05",
+          "ref": "Narváez expedition",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -84.281,
+          "lat": 30.438,
+          "basis": "gazetteer",
+          "place": "Apalachen (near Tallahassee)",
+          "date": "1528-06",
+          "note": "Seized the town of the Apalachee, who attacked them again and again.",
+          "ref": "Bandelier 1905: chapters on Apalachen; location inferred",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -84.207,
+          "lat": 30.159,
+          "basis": "gazetteer",
+          "place": "Aute (near St Marks)",
+          "date": "1528-09",
+          "note": "Built barges here and ate their horses.",
+          "ref": "Bandelier 1905: chapters on Aute; location inferred",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "barges",
+      "mode": "sea",
+      "certainty": "conjectural",
+      "source": "bandelier",
+      "waypoints": [
+        {
+          "lon": -84.207,
+          "lat": 30.159,
+          "basis": "gazetteer",
+          "place": "Near St Marks",
+          "date": "1528-09-22",
+          "ref": "Bandelier 1905: barge voyage",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -85.375,
+          "lat": 29.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": -87.201,
+          "lat": 30.368,
+          "basis": "gazetteer",
+          "place": "Pensacola Bay",
+          "ref": "Where this was is inferred by later writers; the account gives no position.",
+          "source": "wpn",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -89.25,
+          "lat": 29.167,
+          "basis": "gazetteer",
+          "place": "Off the mouth of the Mississippi",
+          "ref": "Where this was is inferred by later writers; the account gives no position.",
+          "source": "wpn",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -94.875,
+          "lat": 29.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": -94.909,
+          "lat": 29.222,
+          "basis": "gazetteer",
+          "place": "Isle of Ill Fate (Galveston Island or nearby)",
+          "date": "1528-11-06",
+          "note": "The barge was wrecked and most of those who got ashore died that winter.",
+          "ref": "Bandelier 1905: 6 November landfall",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "texas",
+      "mode": "land",
+      "certainty": "conjectural",
+      "source": "wpc",
+      "waypoints": [
+        {
+          "lon": -94.909,
+          "lat": 29.222,
+          "basis": "gazetteer",
+          "place": "Near Galveston Island",
+          "date": "1529",
+          "ref": "Bandelier 1905: Ill Fate chapters",
+          "source": "bandelier",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -96.21,
+          "lat": 28.566,
+          "basis": "gazetteer",
+          "place": "Matagorda Bay",
+          "ref": "Where this was is inferred by later writers; the account gives no position.",
+          "source": "wpn",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -98.494,
+          "lat": 29.425,
+          "basis": "gazetteer",
+          "place": "Prickly pear country (perhaps near San Antonio)",
+          "note": "The four escaped their captors and went to live with the Avavares.",
+          "ref": "Bandelier 1905: chapters on the tunas; location inferred",
+          "source": "bandelier",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -104.366,
+          "lat": 29.561,
+          "basis": "gazetteer",
+          "place": "Town of houses on a great river (perhaps near Presidio)",
+          "ref": "Where this was is inferred by later writers; the account gives no position.",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -110.389,
+          "lat": 29.428,
+          "basis": "gazetteer",
+          "place": "Village of the Hearts (perhaps near Ures)",
+          "note": "People gave them hundreds of deer hearts.",
+          "ref": "Bandelier 1905: village of the hearts",
+          "source": "bandelier",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "mexico",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "bandelier",
+      "waypoints": [
+        {
+          "lon": -110.389,
+          "lat": 29.428,
+          "basis": "gazetteer",
+          "place": "Village of the Hearts",
+          "ref": "Bandelier 1905: village of the hearts",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -107.388,
+          "lat": 24.79,
+          "basis": "gazetteer",
+          "place": "San Miguel de Culiacán",
+          "date": "1536-05",
+          "note": "Met Spanish slave raiders, and objected when they moved to enslave the people travelling with them.",
+          "ref": "Bandelier 1905: p. 166 and Culiacán chapters",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -105.06,
+          "lat": 21.13,
+          "basis": "gazetteer",
+          "place": "Compostela",
+          "note": "The governor Nuño de Guzmán received them.",
+          "ref": "Bandelier 1905: p. 166",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -99.136,
+          "lat": 19.354,
+          "basis": "gazetteer",
+          "place": "Mexico City",
+          "date": "1536-07-23",
+          "note": "Received by the viceroy.",
+          "ref": "Bandelier 1905: p. 183",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "to-veracruz",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "bandelier",
+      "waypoints": [
+        {
+          "lon": -99.136,
+          "lat": 19.354,
+          "basis": "gazetteer",
+          "place": "Mexico City",
+          "date": "1537",
+          "ref": "Bandelier 1905: return chapter",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -96.153,
+          "lat": 19.19,
+          "basis": "gazetteer",
+          "place": "Veracruz",
+          "date": "1537",
+          "ref": "Bandelier 1905: return chapter",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "bandelier",
+      "waypoints": [
+        {
+          "lon": -96.153,
+          "lat": 19.19,
+          "basis": "gazetteer",
+          "place": "Veracruz",
+          "date": "1537",
+          "ref": "Bandelier 1905: return chapter",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -82.625,
+          "lat": 23.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": -82.359,
+          "lat": 23.137,
+          "basis": "gazetteer",
+          "place": "Havana",
+          "ref": "Bandelier 1905: return chapter",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -64.8,
+          "lat": 32.3,
+          "basis": "derived",
+          "place": "Latitude of Bermuda",
+          "note": "The account says they passed at the latitude of Bermuda; the longitude is approximate.",
+          "ref": "Bandelier 1905: p. 185"
+        },
+        {
+          "lon": -27.215,
+          "lat": 38.656,
+          "basis": "gazetteer",
+          "place": "Terceira, Azores",
+          "ref": "Bandelier 1905: p. 188",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -9.139,
+          "lat": 38.708,
+          "basis": "gazetteer",
+          "place": "Lisbon",
+          "date": "1537-08-09",
+          "note": "Cabeza de Vaca reached Europe again.",
+          "ref": "Bandelier 1905: p. 188",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    }
+  ]
+}

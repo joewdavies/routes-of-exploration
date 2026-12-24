@@ -1,0 +1,480 @@
+{
+  "id": "gama-india-1497",
+  "name": "Vasco da Gama's first voyage to India",
+  "leader": "Vasco da Gama",
+  "people": [
+    {
+      "name": "Malindi pilot",
+      "role": "Pilot from Gujarat provided by the ruler of Malindi; his name is uncertain"
+    },
+    {
+      "name": "Paulo da Gama",
+      "role": "Captain of the São Rafael, brother of Vasco; died in the Azores"
+    },
+    {
+      "name": "Nicolau Coelho",
+      "role": "Captain of the Berrio"
+    },
+    {
+      "name": "Pero de Alenquer",
+      "role": "Pilot of the flagship, earlier with Dias"
+    }
+  ],
+  "ships": [
+    "São Gabriel",
+    "São Rafael",
+    "Berrio",
+    "Store ship"
+  ],
+  "startYear": 1497,
+  "endYear": 1499,
+  "regions": [
+    "africa",
+    "atlantic",
+    "indian-ocean",
+    "asia"
+  ],
+  "summary": "Four ships sailed from Lisbon to reach India by way of southern Africa. After a wide swing through the South Atlantic they worked up the East African coast, where Arab and Swahili ports had long traded across the Indian Ocean. Quarrels at Mozambique and Mombasa turned violent. At Malindi the ruler gave them a pilot from Gujarat, who took them across to Calicut. The crossing home against the monsoon cost many lives to scurvy.",
+  "outcome": "It opened a sea route from Europe to India, which Portugal then enforced with armed fleets. Gama came home having lost a ship, his brother Paulo and many of his men.",
+  "sources": [
+    {
+      "id": "journal",
+      "title": "A Journal of the First Voyage of Vasco da Gama, 1497-1499, translated and edited by E. G. Ravenstein",
+      "url": "https://archive.org/details/bub_gb_13stAAAAMAAJ",
+      "licence": "Public domain",
+      "author": "Anonymous member of the crew (often thought to be Álvaro Velho)",
+      "year": 1898
+    },
+    {
+      "id": "wikidata",
+      "title": "Wikidata, coordinate locations (P625)",
+      "url": "https://www.wikidata.org/",
+      "licence": "CC0 1.0"
+    }
+  ],
+  "legs": [
+    {
+      "id": "islands",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "journal",
+      "waypoints": [
+        {
+          "lon": -9.139,
+          "lat": 38.708,
+          "basis": "gazetteer",
+          "place": "Lisbon (Restelo)",
+          "date": "1497-07-08",
+          "note": "Left with four ships.",
+          "ref": "Journal (Ravenstein), 8 July 1497",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -15.431,
+          "lat": 28.127,
+          "basis": "gazetteer",
+          "place": "Canary Islands",
+          "ref": "Journal (Ravenstein), 15 July",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -23.625,
+          "lat": 15.078,
+          "basis": "gazetteer",
+          "place": "Santiago, Cape Verde",
+          "date": "1497-07-27",
+          "ref": "Journal (Ravenstein), 27 July - 3 August",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "unrecorded-africa",
+      "mode": "sea",
+      "certainty": "conjectural",
+      "source": "journal",
+      "waypoints": [
+        {
+          "lon": -23.625,
+          "lat": 15.078,
+          "basis": "gazetteer",
+          "place": "Santiago, Cape Verde",
+          "date": "1497-07-27",
+          "ref": "Journal (Ravenstein), 27 July - 3 August",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 18.028,
+          "lat": -32.758,
+          "basis": "gazetteer",
+          "place": "St Helena Bay",
+          "date": "1497-11-08",
+          "ref": "Journal (Ravenstein), 4-8 November",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "africa",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "journal",
+      "waypoints": [
+        {
+          "lon": 18.028,
+          "lat": -32.758,
+          "basis": "gazetteer",
+          "place": "St Helena Bay",
+          "date": "1497-11-08",
+          "note": "Met Khoikhoi people here; a quarrel ended with Gama wounded by a spear.",
+          "ref": "Journal (Ravenstein), 4-8 November",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 18.472,
+          "lat": -34.358,
+          "basis": "gazetteer",
+          "place": "Cape of Good Hope",
+          "date": "1497-11-22",
+          "ref": "Journal (Ravenstein), 22 November",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 20.875,
+          "lat": -35.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": 22.133,
+          "lat": -34.183,
+          "basis": "gazetteer",
+          "place": "Bay of São Brás (Mossel Bay)",
+          "date": "1497-11-25",
+          "ref": "Journal (Ravenstein), 25 November",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 26.375,
+          "lat": -34.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": 27.131,
+          "lat": -33.493,
+          "basis": "gazetteer",
+          "place": "Rio do Infante, past Dias's last pillar",
+          "date": "1497-12-16",
+          "ref": "Journal (Ravenstein), 15-16 December",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 30.875,
+          "lat": -31.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": 37.125,
+          "lat": -21.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": 36.887,
+          "lat": -17.876,
+          "basis": "gazetteer",
+          "place": "River of Good Signs (Quelimane)",
+          "date": "1498-01-25",
+          "note": "Stayed a month to repair the ships while scurvy broke out.",
+          "ref": "Journal (Ravenstein), 25 January 1498",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 40.125,
+          "lat": -16.625,
+          "basis": "shaping"
+        },
+        {
+          "lon": 40.733,
+          "lat": -15.037,
+          "basis": "gazetteer",
+          "place": "Mozambique",
+          "date": "1498-03-02",
+          "note": "Trade turned to fighting, and the Portuguese bombarded the town and took captives.",
+          "ref": "Journal (Ravenstein), 2 March",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 40.625,
+          "lat": -9.875,
+          "basis": "shaping"
+        },
+        {
+          "lon": 39.875,
+          "lat": -4.625,
+          "basis": "shaping"
+        },
+        {
+          "lon": 39.667,
+          "lat": -4.05,
+          "basis": "gazetteer",
+          "place": "Mombasa",
+          "date": "1498-04-07",
+          "ref": "Journal (Ravenstein), 7 April",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 40.117,
+          "lat": -3.219,
+          "basis": "gazetteer",
+          "place": "Malindi",
+          "date": "1498-04-15",
+          "note": "The ruler welcomed them and supplied a pilot.",
+          "ref": "Journal (Ravenstein), 15-24 April",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "to-india",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "journal",
+      "waypoints": [
+        {
+          "lon": 40.117,
+          "lat": -3.219,
+          "basis": "gazetteer",
+          "place": "Malindi",
+          "date": "1498-04-24",
+          "ref": "Journal (Ravenstein), 24 April",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 75.78,
+          "lat": 11.248,
+          "basis": "gazetteer",
+          "place": "Calicut",
+          "date": "1498-05-20",
+          "note": "Reached India, where the Zamorin ruled a great spice port.",
+          "ref": "Journal (Ravenstein), 20 May",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "anjediva",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "journal",
+      "waypoints": [
+        {
+          "lon": 75.78,
+          "lat": 11.248,
+          "basis": "gazetteer",
+          "place": "Calicut",
+          "date": "1498-08-29",
+          "note": "Left after trade talks went badly, carrying off some local men.",
+          "ref": "Journal (Ravenstein), 29 August",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 74.375,
+          "lat": 13.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": 74.112,
+          "lat": 14.757,
+          "basis": "gazetteer",
+          "place": "Anjediva",
+          "date": "1498-09-20",
+          "ref": "Journal (Ravenstein), 20 September - 5 October",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 45.342,
+          "lat": 2.039,
+          "basis": "gazetteer",
+          "place": "Magadoxo (Mogadishu)",
+          "date": "1499-01-03",
+          "note": "Fired their guns at the town while passing after a long, deadly crossing.",
+          "ref": "Journal (Ravenstein), 2-3 January 1499",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 40.117,
+          "lat": -3.219,
+          "basis": "gazetteer",
+          "place": "Malindi",
+          "date": "1499-01-07",
+          "ref": "Journal (Ravenstein), 7 January",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 39.667,
+          "lat": -4.05,
+          "basis": "gazetteer",
+          "place": "Shoals of São Rafael, near Mombasa",
+          "date": "1499-01-13",
+          "note": "Burned one ship, having too few fit men to sail three.",
+          "ref": "Journal (Ravenstein), 13 January",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "south",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "journal",
+      "waypoints": [
+        {
+          "lon": 39.667,
+          "lat": -4.05,
+          "basis": "gazetteer",
+          "place": "Near Mombasa",
+          "date": "1499-01-27",
+          "ref": "Journal (Ravenstein), 27 January",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 39.3,
+          "lat": -5.9,
+          "basis": "gazetteer",
+          "place": "Zanzibar",
+          "date": "1499-01-28",
+          "ref": "Journal (Ravenstein), 28 January",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 40.875,
+          "lat": -11.875,
+          "basis": "shaping"
+        },
+        {
+          "lon": 40.733,
+          "lat": -15.037,
+          "basis": "gazetteer",
+          "place": "Island of São Jorge, off Mozambique",
+          "date": "1499-02-01",
+          "ref": "Journal (Ravenstein), 1-2 February",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 30.625,
+          "lat": -31.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": 25.125,
+          "lat": -34.625,
+          "basis": "shaping"
+        },
+        {
+          "lon": 22.133,
+          "lat": -34.183,
+          "basis": "gazetteer",
+          "place": "Bay of São Brás",
+          "date": "1499-03-03",
+          "ref": "Journal (Ravenstein), 3-12 March",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 19.125,
+          "lat": -35.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": 18.472,
+          "lat": -34.358,
+          "basis": "gazetteer",
+          "place": "Cape of Good Hope",
+          "date": "1499-03-20",
+          "ref": "Journal (Ravenstein), 20 March",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "unrecorded-home",
+      "mode": "sea",
+      "certainty": "conjectural",
+      "source": "journal",
+      "waypoints": [
+        {
+          "lon": 18.472,
+          "lat": -34.358,
+          "basis": "gazetteer",
+          "place": "Cape of Good Hope",
+          "date": "1499-03-20",
+          "ref": "Journal (Ravenstein), 20 March",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -16.083,
+          "lat": 11.25,
+          "basis": "gazetteer",
+          "place": "Off the Rio Grande shoals, Guinea",
+          "date": "1499-04-25",
+          "ref": "Journal (Ravenstein), 25 April",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "journal",
+      "waypoints": [
+        {
+          "lon": -16.083,
+          "lat": 11.25,
+          "basis": "gazetteer",
+          "place": "Off the Rio Grande shoals, Guinea",
+          "date": "1499-04-25",
+          "note": "The journal breaks off here.",
+          "ref": "Journal (Ravenstein), 25 April",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -23.625,
+          "lat": 15.078,
+          "basis": "gazetteer",
+          "place": "Santiago, Cape Verde",
+          "ref": "Journal (Ravenstein), pp. 93-94, editor's account",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -27.215,
+          "lat": 38.656,
+          "basis": "gazetteer",
+          "place": "Angra, Terceira",
+          "note": "Paulo da Gama died a day after landing.",
+          "ref": "Journal (Ravenstein), p. 94, editor's account",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -9.2,
+          "lat": 38.7,
+          "basis": "gazetteer",
+          "place": "Lisbon",
+          "date": "1499",
+          "note": "Arrived probably at the end of August or early September.",
+          "ref": "Journal (Ravenstein), pp. 94-95, editor's account",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    }
+  ]
+}

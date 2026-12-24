@@ -1,0 +1,314 @@
+{
+  "id": "dias-cape-of-good-hope-1487",
+  "name": "Dias rounds the Cape of Good Hope",
+  "leader": "Bartolomeu Dias",
+  "people": [
+    {
+      "name": "Pero de Alenquer",
+      "role": "Pilot"
+    },
+    {
+      "name": "João Infante",
+      "role": "Captain of the second caravel"
+    },
+    {
+      "name": "Diogo Dias",
+      "role": "Captain of the store ship, brother of Bartolomeu"
+    }
+  ],
+  "ships": [
+    "São Cristóvão",
+    "São Pantaleão"
+  ],
+  "startYear": 1487,
+  "endYear": 1488,
+  "regions": [
+    "africa",
+    "atlantic",
+    "indian-ocean"
+  ],
+  "summary": "Sent by John II of Portugal to find the end of Africa, Dias sailed down the west coast, lost sight of land and came back to it beyond the southern tip. Khoekhoe herders already lived at the bay where he landed. He carried Africans who had been taken from their homes on an earlier voyage, and put them ashore as messengers. No journal survives, so the account rests on later chronicles and old charts, and the course out at sea is unknown.",
+  "outcome": "Back in Lisbon in December 1488, Dias had shown that ships could round Africa into the Indian Ocean. His men killed a Khoekhoe man at Mossel Bay, and he is said to have bought enslaved people on the way home. Vasco da Gama followed in 1497.",
+  "sources": [
+    {
+      "id": "ravenstein",
+      "title": "E. G. Ravenstein, \"The Voyages of Diogo Cão and Bartholomeu Dias, 1482-88\", The Geographical Journal 16",
+      "url": "https://archive.org/details/in.ernet.dli.2015.104575",
+      "licence": "Public domain",
+      "author": "E. G. Ravenstein",
+      "year": 1900
+    },
+    {
+      "id": "wp",
+      "title": "Wikipedia: Bartolomeu Dias (facts only, no text copied)",
+      "url": "https://en.wikipedia.org/wiki/Bartolomeu_Dias",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "wikidata",
+      "title": "Wikidata, coordinate locations (P625)",
+      "url": "https://www.wikidata.org/",
+      "licence": "CC0 1.0"
+    }
+  ],
+  "legs": [
+    {
+      "id": "out",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "ravenstein",
+      "waypoints": [
+        {
+          "lon": -9.139,
+          "lat": 38.708,
+          "basis": "gazetteer",
+          "place": "Lisbon",
+          "date": "1487",
+          "note": "Left with two caravels and a store ship.",
+          "ref": "Ravenstein 1900, p. 644",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -17.625,
+          "lat": 20.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": -17.125,
+          "lat": 12.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": 10.625,
+          "lat": -16.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": 11.85,
+          "lat": -15.8,
+          "basis": "gazetteer",
+          "place": "Angra do Salto (Tombua)",
+          "note": "Two African men seized by Diogo Cão were returned here.",
+          "ref": "Ravenstein 1900, p. 644",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 11.375,
+          "lat": -20.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": 14.507,
+          "lat": -22.949,
+          "basis": "gazetteer",
+          "place": "Walvis Bay",
+          "date": "1487-12-08",
+          "ref": "Ravenstein 1900, p. 644",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 14.375,
+          "lat": -25.875,
+          "basis": "shaping"
+        },
+        {
+          "lon": 15.158,
+          "lat": -26.648,
+          "basis": "gazetteer",
+          "place": "Angra das Voltas (Lüderitz)",
+          "date": "1487-12",
+          "note": "The ships left this coast and soon lost sight of land.",
+          "ref": "Ravenstein 1900, p. 645",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "unrecorded-rounded",
+      "mode": "sea",
+      "certainty": "conjectural",
+      "source": "ravenstein",
+      "waypoints": [
+        {
+          "lon": 15.158,
+          "lat": -26.648,
+          "basis": "gazetteer",
+          "place": "Angra das Voltas (Lüderitz)",
+          "date": "1487-12",
+          "ref": "Ravenstein 1900, p. 645",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 16.875,
+          "lat": -33.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": 20.375,
+          "lat": -35.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": 22.133,
+          "lat": -34.183,
+          "basis": "gazetteer",
+          "place": "Mossel Bay",
+          "date": "1488-02-03",
+          "ref": "Ravenstein 1900, p. 645-646",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "rounded",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "ravenstein",
+      "waypoints": [
+        {
+          "lon": 22.133,
+          "lat": -34.183,
+          "basis": "gazetteer",
+          "place": "Mossel Bay",
+          "date": "1488-02-03",
+          "note": "Sailors met stone-throwing Khoekhoe at a watering place and killed one with a crossbow.",
+          "ref": "Ravenstein 1900, p. 645-646",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 25.375,
+          "lat": -34.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": 25.833,
+          "lat": -33.833,
+          "basis": "gazetteer",
+          "place": "Algoa Bay",
+          "ref": "Ravenstein 1900, p. 646",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 26.624,
+          "lat": -33.718,
+          "basis": "gazetteer",
+          "place": "Kwaaihoek, near Cape Padrone",
+          "date": "1488-03-12",
+          "note": "Set up a stone pillar as the crews began pressing to turn back.",
+          "ref": "Voyage around Africa",
+          "source": "wp",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 27.131,
+          "lat": -33.493,
+          "basis": "gazetteer",
+          "place": "Great Fish River (Rio do Infante)",
+          "note": "The farthest point reached before the officers voted to return.",
+          "ref": "Ravenstein 1900, p. 647",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "ravenstein",
+      "waypoints": [
+        {
+          "lon": 27.131,
+          "lat": -33.493,
+          "basis": "gazetteer",
+          "place": "Great Fish River",
+          "ref": "Ravenstein 1900, p. 647",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 22.375,
+          "lat": -34.875,
+          "basis": "shaping"
+        },
+        {
+          "lon": 20.003,
+          "lat": -34.833,
+          "basis": "gazetteer",
+          "place": "Cape Agulhas",
+          "note": "Probably named on 16 May.",
+          "ref": "Ravenstein 1900, p. 647",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 18.472,
+          "lat": -34.358,
+          "basis": "gazetteer",
+          "place": "Cape of Good Hope",
+          "note": "Saw the cape for the first time and raised a pillar.",
+          "ref": "Ravenstein 1900, p. 647-648",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "unrecorded-guinea",
+      "mode": "sea",
+      "certainty": "conjectural",
+      "source": "ravenstein",
+      "waypoints": [
+        {
+          "lon": 18.472,
+          "lat": -34.358,
+          "basis": "gazetteer",
+          "place": "Cape of Good Hope",
+          "ref": "Ravenstein 1900, p. 647-648",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 7.125,
+          "lat": -4.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": 7.4,
+          "lat": 1.617,
+          "basis": "gazetteer",
+          "place": "Príncipe",
+          "ref": "Ravenstein 1900, p. 648",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "guinea",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "ravenstein",
+      "waypoints": [
+        {
+          "lon": 7.4,
+          "lat": 1.617,
+          "basis": "gazetteer",
+          "place": "Príncipe",
+          "note": "Took aboard Duarte Pacheco and other shipwrecked men.",
+          "ref": "Ravenstein 1900, p. 648",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -1.348,
+          "lat": 5.083,
+          "basis": "gazetteer",
+          "place": "São Jorge da Mina (Elmina)",
+          "ref": "Ravenstein 1900, p. 648",
+          "coordSource": "wikidata"
+        }
+      ]
+    }
+  ]
+}

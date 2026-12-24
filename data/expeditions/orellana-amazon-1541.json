@@ -1,0 +1,240 @@
+{
+  "id": "orellana-amazon-1541",
+  "name": "Orellana's voyage down the Amazon",
+  "leader": "Francisco de Orellana",
+  "people": [
+    {
+      "name": "Gaspar de Carvajal",
+      "role": "Dominican friar who recorded the voyage and lost an eye to an arrow"
+    },
+    {
+      "name": "Aparia",
+      "role": "Leader on the upper river who supplied the Spaniards"
+    },
+    {
+      "name": "Machiparo",
+      "role": "Leader whose canoes pursued them for two days"
+    },
+    {
+      "name": "Gonzalo Pizarro",
+      "role": "Leader of the expedition Orellana left"
+    }
+  ],
+  "ships": [
+    "San Pedro",
+    "a second brigantine built on the river"
+  ],
+  "startYear": 1541,
+  "endYear": 1542,
+  "regions": [
+    "south-america",
+    "atlantic"
+  ],
+  "summary": "Orellana left Quito with Gonzalo Pizarro's expedition, then went ahead down river with about fifty men to find food and did not return. Some said he deserted, others that he could not get back against the current. His party followed the Napo into the Amazon, trading with some of the many peoples on its banks and seizing food from others. Friar Gaspar de Carvajal reported women fighting among their attackers, which gave the river its European name.",
+  "outcome": "Both boats reached Cubagua off Venezuela in September 1542, the first recorded descent of the river by Europeans. The account shows a river thickly settled before the epidemics and slaving that followed.",
+  "sources": [
+    {
+      "id": "markham",
+      "title": "Expeditions into the Valley of the Amazons, 1539, 1540, 1639: \"The Voyage of Francisco de Orellana\" from Herrera, translated by Clements R. Markham",
+      "url": "https://archive.org/details/expeditionsintov00markrich",
+      "licence": "Public domain",
+      "author": "Antonio de Herrera; ed. C. R. Markham",
+      "year": 1859
+    },
+    {
+      "id": "wp",
+      "title": "Wikipedia: Francisco de Orellana (facts only, no text copied)",
+      "url": "https://en.wikipedia.org/wiki/Francisco_de_Orellana",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "wikidata",
+      "title": "Wikidata, coordinate locations (P625)",
+      "url": "https://www.wikidata.org/",
+      "licence": "CC0 1.0"
+    }
+  ],
+  "legs": [
+    {
+      "id": "andes",
+      "mode": "land",
+      "certainty": "conjectural",
+      "source": "wp",
+      "waypoints": [
+        {
+          "lon": -78.513,
+          "lat": -0.22,
+          "basis": "gazetteer",
+          "place": "Quito",
+          "date": "1541-02",
+          "note": "Set out east with Gonzalo Pizarro, a few hundred Spaniards and thousands of Andean porters.",
+          "ref": "Life",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -76.984,
+          "lat": -0.463,
+          "basis": "gazetteer",
+          "place": "Junction of the Coca and the Napo",
+          "date": "1541-12-26",
+          "note": "Orellana's party went on ahead and never came back.",
+          "ref": "Life",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "napo",
+      "mode": "river",
+      "certainty": "approximate",
+      "source": "markham",
+      "waypoints": [
+        {
+          "lon": -76.984,
+          "lat": -0.463,
+          "basis": "gazetteer",
+          "place": "Junction of the Coca and the Napo",
+          "date": "1541-12",
+          "ref": "Markham 1859, pp. 23-24",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -73.25,
+          "lat": -3.733,
+          "basis": "gazetteer",
+          "place": "Near the mouth of the Napo (by Iquitos)",
+          "ref": "The place is inferred: the account gives no position.",
+          "source": "wp",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -67.94,
+          "lat": -3.102,
+          "basis": "gazetteer",
+          "place": "Country of Machiparo (perhaps near the Putumayo)",
+          "date": "1542-05-12",
+          "note": "Large fleets of war canoes drove them on downriver.",
+          "ref": "Markham 1859, p. 28 and note",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -64.711,
+          "lat": -3.354,
+          "basis": "gazetteer",
+          "place": "Below Machiparo's country",
+          "ref": "The place is inferred: the account gives no position.",
+          "source": "wp",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -60.022,
+          "lat": -3.119,
+          "basis": "gazetteer",
+          "place": "Mouth of the Rio Negro",
+          "date": "1542-06-03",
+          "note": "Passed a great river of black water.",
+          "ref": "Markham 1859, p. 31; identified by modern writers",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -55.518,
+          "lat": -1.918,
+          "basis": "gazetteer",
+          "place": "Near the Trombetas",
+          "date": "1542-06",
+          "note": "Fought a people among whom the Spaniards saw women leading in battle.",
+          "ref": "Markham 1859, p. 34 and note",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -54.708,
+          "lat": -2.443,
+          "basis": "gazetteer",
+          "place": "Near the Tapajós",
+          "note": "Poisoned arrows killed a man on the lower river.",
+          "ref": "The place is inferred: the account gives no position.",
+          "source": "wp",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -51.64,
+          "lat": -1.405,
+          "basis": "gazetteer",
+          "place": "Lower river among the islands",
+          "ref": "The place is inferred: the account gives no position.",
+          "source": "wp",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -51.065,
+          "lat": 0.033,
+          "basis": "gazetteer",
+          "place": "Mouth of the Amazon",
+          "date": "1542-08-26",
+          "note": "Put to sea with no pilot or compass.",
+          "ref": "Markham 1859, p. 39",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "coast",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "markham",
+      "waypoints": [
+        {
+          "lon": -51.065,
+          "lat": 0.033,
+          "basis": "gazetteer",
+          "place": "Mouth of the Amazon",
+          "date": "1542-08-26",
+          "ref": "Markham 1859, p. 39",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -49.625,
+          "lat": 1.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": -51.875,
+          "lat": 5.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": -62.35,
+          "lat": 10.383,
+          "basis": "gazetteer",
+          "place": "Gulf of Paria",
+          "date": "1542-09",
+          "note": "The larger boat was trapped here for days.",
+          "ref": "Markham 1859, p. 39",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -63.625,
+          "lat": 11.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": -64.193,
+          "lat": 10.812,
+          "basis": "gazetteer",
+          "place": "Cubagua",
+          "date": "1542-09-11",
+          "note": "Rejoined the other boat, which had arrived two days earlier.",
+          "ref": "Markham 1859, p. 40",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    }
+  ]
+}
