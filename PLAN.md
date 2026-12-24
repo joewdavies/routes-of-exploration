@@ -4,14 +4,12 @@ Single tracker for the project. Keep under a page; update at each handover.
 
 ## Status
 
-| Task | Owner | Status |
-|---|---|---|
-| 1. Foundation: schema, pipeline, polar rendering, Ross, Amundsen, Cook | lead | done, reviewed |
-| 2. Data: seven more expeditions, ten in all | data agents | done |
-| 2. Visual design, search, filters, selection, playback | lead | reviewed, 15 findings fixed |
-| 2. **Stop for Joe** with screenshots of the sample | lead | waiting for Joe |
-| 3. Scale to about 60 expeditions | - | waiting for Joe |
-| 4. Release: accessibility, SEO, copy, credits, deploy. **Ask before publishing** | - | - |
+| Task | Status |
+|---|---|
+| 1. Foundation: schema, pipeline, polar rendering | done, reviewed |
+| 2. Sample of ten, visual design, search, filters, playback | done, approved by Joe |
+| 3. Sixty expeditions | done, reviewed |
+| 4. Release: accessibility, SEO pages, credits, deploy workflow | done, reviewed; live on GitHub Pages |
 
 ## How it fits together
 
@@ -23,8 +21,7 @@ Single tracker for the project. Keep under a page; update at each handover.
 
 ## Decisions
 
-- **Working name: Routes of Exploration** (Joe). The Benford site already shows "Atlas of Exploration" on its page.
-  The folder keeps its old name until the data agents finish; rename it before creating a remote.
+- **Name: Routes of Exploration** (Joe). The Benford site already shows "Atlas of Exploration" on its page.
 - **Who draws what.** Native layers draw solid routes to 85.05 degrees on the globe, and everything on the flat map. On the globe
   `GlobeRoutes` (custom WebGL layer) draws the rest beyond 85.05 and *all* dashed and dotted legs. Native dashes are
   measured in Mercator units, so on the globe they shrink towards the poles (to a quarter at 78 degrees).
@@ -49,7 +46,11 @@ Single tracker for the project. Keep under a page; update at each handover.
 - **Long routes** (over about 57 degrees across) are framed on the middle of their stops, not on the whole line.
 - Lines run straight between sourced positions. Curving them would look smoother but suggest knowledge we lack.
 - **Retraced stretches are drawn once** (`src/geo/retrace.ts`); two overlapping dashed lines would look solid.
-- **Ocean crossings without an open track** may be joined end to end if marked approximate (Hōkūleʻa).
+- **Unrecorded stretches** are joined end to end with a dotted leg, never given invented midpoints. `scripts/sea-route.ts`
+  takes sea legs the shortest way round the land.
+- **Points between waypoints every 2 degrees**: own code and data stay under the 200 KB budget (about 187 KB gzipped).
+- **Static pages** come from a Vite plugin, `scripts/pages.ts`. The site address is set once, in `.env`.
+- **`party` on a leg** heads its stops where an expedition split up.
 - TypeScript 6.0, because typescript-eslint does not support 7 yet.
 - Browser tests use installed Chrome for real GPU timings. Playwright's full Chromium does not start on this machine.
 
@@ -61,6 +62,9 @@ Single tracker for the project. Keep under a page; update at each handover.
   6 degrees too far west. Lewis and Clark: straight lines between camps, not river bends.
 - Ibn Battuta follows an abridged 1829 translation: the order of places is not always a true itinerary. Several medieval
   place names are only partly matched to modern ones. Zheng He's detached squadrons rest on Dreyer as cited by Wikipedia.
+- Weakest routes: Hanno, Nearchus and Leif Erikson (places disputed); Ibn Fadlan, Hasekura, Shirase, Norge and Kon-Tiki (Wikipedia
+  only); Magellan's Pacific longitudes are our dead reckoning; Peary's and Scott's ice marches use an assumed meridian.
+- No licence chosen for the code and data. No physical phone or screen reader tested.
 - Gaps are left open where a source names no stations (Dunhuang to Chang'an, Ibn Battuta's Sumatra to China).
 - Ross and Amundsen were checked against OCR text, not page scans.
 - MapLibre zoom rises with latitude, so the same zoom shows a far bigger globe at the poles: fit views by size.

@@ -1,3 +1,4 @@
+import type { Certainty } from './types.ts';
 import type { Expedition } from './types.ts';
 
 const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
@@ -12,3 +13,12 @@ export function formatDate(date: string): string {
 
 export const formatYears = ({ startYear, endYear }: Pick<Expedition, 'startYear' | 'endYear'>): string =>
   startYear === endYear ? formatYear(startYear) : `${endYear < 0 ? -startYear : formatYear(startYear)}–${formatYear(endYear)}`;
+
+/** What the dashed and dotted lines of this route mean; empty if it has none. */
+export function uncertainty({ legs }: { legs: { certainty: Certainty }[] }): string {
+  const has = (certainty: Certainty) => legs.some((l) => l.certainty === certainty);
+  return [
+    has('approximate') && 'Dashed parts are approximate.',
+    has('conjectural') && 'Dotted parts are conjecture: our sources do not record the exact route.',
+  ].filter(Boolean).join(' ');
+}

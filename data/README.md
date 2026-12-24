@@ -10,7 +10,9 @@ One JSON file per expedition in `expeditions/`, named after its `id`. The schema
   source with coordinates from Wikidata, GeoNames or similar is `gazetteer`, with `coordSource` set.
 - `shaping` points only keep a sea leg off the land. Use as few as possible: a
   `documented` leg may contain at most 30%, and each must lie within 600 km of a neighbour. They must not stand
-  in for an unknown course across open sea: anchor that with `derived` points explained in a note, or leave a gap.
+  in for an unknown course across open sea. Join the two ends with a `conjectural` leg instead (`scripts/sea-route.ts`
+  adds the points that round the capes), or leave a gap.
+- `party` on a leg names the group that travelled it, where an expedition split up; it heads their stops.
 - `ref` must let a reader find the statement: journal date, chapter or page.
 - `documented`: the source gives positions or an unbroken chain of named places. `approximate`: the course is
   known only in outline. `conjectural`: inferred, disputed, or after the last confirmed evidence.

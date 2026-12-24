@@ -92,6 +92,8 @@ export function seaRouter(isLand: (p: Position) => boolean) {
 
     const path = [centre(goal)];
     for (let cell = previous.get(goal); cell !== undefined; cell = previous.get(cell)) path.unshift(centre(cell));
+    // Costs above include the coast allowance, so the real length is only known now.
+    if (path.reduce((km, p, i) => km + (i > 0 ? distanceKm(path[i - 1], p) : 0), 0) > limit) return undefined;
     const all = [a, ...path, b];
     const kept: Position[] = [];
     for (let i = 0; i < all.length - 1; ) {

@@ -263,6 +263,22 @@
         },
         {
           "lon": -69.958,
+          "lat": 86.633,
+          "basis": "derived",
+          "place": "Camp Abruzzi",
+          "note": "Latitude as Peary printed it; longitude taken as the meridian of Cape Columbia, which Peary says they marched by. ",
+          "ref": "The North Pole, return march"
+        },
+        {
+          "lon": -69.958,
+          "lat": 85.8,
+          "basis": "derived",
+          "place": "Camp at 85° 48′ N",
+          "note": "Latitude as Peary printed it; longitude taken as the meridian of Cape Columbia, which Peary says they marched by. ",
+          "ref": "The North Pole, return march"
+        },
+        {
+          "lon": -69.958,
           "lat": 83.111,
           "basis": "gazetteer",
           "place": "Cape Columbia",

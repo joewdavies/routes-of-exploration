@@ -62,6 +62,7 @@
       "mode": "sea",
       "certainty": "conjectural",
       "source": "south",
+      "party": "Weddell Sea party, under Shackleton",
       "waypoints": [
         {
           "lon": -4.142,
@@ -120,6 +121,7 @@
       "mode": "sea",
       "certainty": "documented",
       "source": "south",
+      "party": "Weddell Sea party, under Shackleton",
       "waypoints": [
         {
           "lon": -36.508,
@@ -209,6 +211,7 @@
       "mode": "ice",
       "certainty": "approximate",
       "source": "south",
+      "party": "Weddell Sea party, under Shackleton",
       "waypoints": [
         {
           "lon": -51.5,
@@ -232,6 +235,7 @@
       "mode": "sea",
       "certainty": "conjectural",
       "source": "south",
+      "party": "Weddell Sea party, under Shackleton",
       "waypoints": [
         {
           "lon": -52.3,
@@ -258,6 +262,7 @@
       "mode": "sea",
       "certainty": "approximate",
       "source": "south",
+      "party": "Weddell Sea party, under Shackleton",
       "waypoints": [
         {
           "lon": -55.12,
@@ -287,6 +292,7 @@
       "mode": "land",
       "certainty": "approximate",
       "source": "south",
+      "party": "Weddell Sea party, under Shackleton",
       "waypoints": [
         {
           "lon": -37.317,
@@ -314,6 +320,7 @@
       "mode": "sea",
       "certainty": "conjectural",
       "source": "south",
+      "party": "Weddell Sea party, under Shackleton",
       "waypoints": [
         {
           "lon": -36.683,
@@ -365,6 +372,7 @@
       "mode": "sea",
       "certainty": "approximate",
       "source": "south",
+      "party": "Weddell Sea party, under Shackleton",
       "waypoints": [
         {
           "lon": -70.908,
@@ -419,6 +427,7 @@
       "mode": "sea",
       "certainty": "approximate",
       "source": "south",
+      "party": "Ross Sea party, in Aurora",
       "waypoints": [
         {
           "lon": 147.317,

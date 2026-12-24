@@ -206,6 +206,7 @@
       "mode": "ice",
       "certainty": "approximate",
       "source": "wpx",
+      "party": "Sledge party, under Shirase",
       "waypoints": [
         {
           "lon": -164.333,
@@ -242,6 +243,7 @@
       "mode": "sea",
       "certainty": "approximate",
       "source": "wpx",
+      "party": "Kainan Maru",
       "waypoints": [
         {
           "lon": -164.333,
@@ -278,6 +280,7 @@
       "mode": "sea",
       "certainty": "conjectural",
       "source": "wpx",
+      "party": "Together again",
       "waypoints": [
         {
           "lon": -164.333,

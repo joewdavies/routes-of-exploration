@@ -52,6 +52,8 @@ const leg = z.strictObject({
   mode: z.enum(MODES),
   certainty: z.enum(CERTAINTIES),
   source: slug,
+  /** Heading for the stops of one party, where an expedition split up. */
+  party: z.string().min(1).optional(),
   waypoints: z.array(waypoint).min(2),
 });
 

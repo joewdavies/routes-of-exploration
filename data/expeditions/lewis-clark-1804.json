@@ -683,6 +683,7 @@
       "mode": "land",
       "certainty": "documented",
       "source": "journals",
+      "party": "Lewis's party",
       "waypoints": [
         {
           "lon": -114.0806,
@@ -750,6 +751,7 @@
       "mode": "river",
       "certainty": "documented",
       "source": "journals",
+      "party": "Lewis's party",
       "waypoints": [
         {
           "lon": -110.4997,
@@ -803,6 +805,7 @@
       "mode": "land",
       "certainty": "documented",
       "source": "journals",
+      "party": "Clark's party",
       "waypoints": [
         {
           "lon": -114.0806,
@@ -840,6 +843,7 @@
       "mode": "river",
       "certainty": "documented",
       "source": "journals",
+      "party": "Clark's party",
       "waypoints": [
         {
           "lon": -112.857,
@@ -866,6 +870,7 @@
       "mode": "land",
       "certainty": "documented",
       "source": "journals",
+      "party": "Clark's party",
       "waypoints": [
         {
           "lon": -111.498,
@@ -913,6 +918,7 @@
       "mode": "river",
       "certainty": "documented",
       "source": "journals",
+      "party": "Clark's party",
       "waypoints": [
         {
           "lon": -108.715,
@@ -968,6 +974,7 @@
       "mode": "river",
       "certainty": "documented",
       "source": "journals",
+      "party": "Together again",
       "waypoints": [
         {
           "lon": -101.3858,

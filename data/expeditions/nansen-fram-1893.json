@@ -1,945 +1,951 @@
 {
- "id": "nansen-fram-1893",
- "name": "Nansen's Fram expedition",
- "leader": "Fridtjof Nansen",
- "people": [
-  {
-   "name": "Otto Sverdrup",
-   "role": "captain of Fram"
-  },
-  {
-   "name": "Hjalmar Johansen",
-   "role": "stoker and dog driver; Nansen's sledge companion"
-  },
-  {
-   "name": "Sigurd Scott-Hansen",
-   "role": "meteorological and astronomical observer"
-  },
-  {
-   "name": "Henrik Greve Blessing",
-   "role": "doctor and botanist"
-  },
-  {
-   "name": "Alexander Trontheim",
-   "role": "brought the sledge dogs to Yugor Strait"
-  }
- ],
- "ships": [
-  "Fram"
- ],
- "startYear": 1893,
- "endYear": 1896,
- "regions": [
-  "arctic",
-  "europe",
-  "asia"
- ],
- "summary": "Nansen had Fram built to be squeezed upwards by sea ice rather than crushed, froze her into the pack north of Siberia and let the drift carry her across the Arctic Ocean. In March 1895 he and Hjalmar Johansen left the ship to ski and sledge north, turned at 86°13.6′ N, and wintered in a hut in Franz Josef Land. Sverdrup meanwhile took Fram on across the Arctic Ocean, to nearly 86° N, and brought her out of the ice north of Spitsbergen. The two parties reached Norway a week apart.",
- "outcome": "All aboard came home in 1896. The drift and soundings showed a deep, ice-covered ocean where some had expected land.",
- "sources": [
-  {
-   "id": "nansen1",
-   "title": "Farthest North, Vol. I",
-   "author": "Fridtjof Nansen",
-   "year": 1897,
-   "url": "https://www.gutenberg.org/ebooks/30197",
-   "licence": "Public domain"
-  },
-  {
-   "id": "nansen2",
-   "title": "Farthest North, Vol. II",
-   "author": "Fridtjof Nansen",
-   "year": 1897,
-   "url": "https://www.gutenberg.org/ebooks/34120",
-   "licence": "Public domain"
-  },
-  {
-   "id": "wikidata",
-   "title": "Wikidata, coordinate locations (P625)",
-   "url": "https://www.wikidata.org/",
-   "licence": "CC0 1.0"
-  }
- ],
- "legs": [
-  {
-   "id": "outward-siberia",
-   "mode": "sea",
-   "certainty": "approximate",
-   "source": "nansen1",
-   "waypoints": [
+  "id": "nansen-fram-1893",
+  "name": "Nansen's Fram expedition",
+  "leader": "Fridtjof Nansen",
+  "people": [
     {
-     "lon": 10.739,
-     "lat": 59.913,
-     "basis": "gazetteer",
-     "date": "1893-06-24",
-     "place": "Christiania (Oslo)",
-     "note": "Fram left Norway in midsummer 1893 to be frozen into the polar pack on purpose.",
-     "stop": true,
-     "ref": "Vol. I, ch. III; anniversary entry of 24 June 1894",
-     "coordSource": "wikidata"
+      "name": "Otto Sverdrup",
+      "role": "captain of Fram"
     },
     {
-     "lon": 10.6,
-     "lat": 59.7,
-     "basis": "shaping"
+      "name": "Hjalmar Johansen",
+      "role": "stoker and dog driver; Nansen's sledge companion"
     },
     {
-     "lon": 10.6,
-     "lat": 59.0,
-     "basis": "shaping"
+      "name": "Sigurd Scott-Hansen",
+      "role": "meteorological and astronomical observer"
     },
     {
-     "lon": 8.0,
-     "lat": 57.7,
-     "basis": "shaping"
+      "name": "Henrik Greve Blessing",
+      "role": "doctor and botanist"
     },
     {
-     "lon": 6.0,
-     "lat": 58.0,
-     "basis": "shaping"
-    },
-    {
-     "lon": 4.8,
-     "lat": 58.9,
-     "basis": "shaping"
-    },
-    {
-     "lon": 4.6,
-     "lat": 59.8,
-     "basis": "shaping"
-    },
-    {
-     "lon": 5.323,
-     "lat": 60.393,
-     "basis": "gazetteer",
-     "date": "1893-07-02",
-     "place": "Bergen",
-     "ref": "Vol. I, ch. III (left on the Sunday morning)",
-     "coordSource": "wikidata"
-    },
-    {
-     "lon": 4.7,
-     "lat": 60.6,
-     "basis": "shaping"
-    },
-    {
-     "lon": 4.2,
-     "lat": 61.5,
-     "basis": "shaping"
-    },
-    {
-     "lon": 4.5,
-     "lat": 62.5,
-     "basis": "shaping"
-    },
-    {
-     "lon": 8.0,
-     "lat": 64.3,
-     "basis": "shaping"
-    },
-    {
-     "lon": 10.5,
-     "lat": 66.0,
-     "basis": "shaping"
-    },
-    {
-     "lon": 11.5,
-     "lat": 67.7,
-     "basis": "shaping"
-    },
-    {
-     "lon": 14.5,
-     "lat": 69.2,
-     "basis": "shaping"
-    },
-    {
-     "lon": 17.5,
-     "lat": 70.1,
-     "basis": "shaping"
-    },
-    {
-     "lon": 18.956,
-     "lat": 69.652,
-     "basis": "gazetteer",
-     "date": "1893-07-12",
-     "place": "Tromsø",
-     "ref": "Vol. I, ch. III, 12 July",
-     "coordSource": "wikidata"
-    },
-    {
-     "lon": 18.8,
-     "lat": 70.2,
-     "basis": "shaping"
-    },
-    {
-     "lon": 20.5,
-     "lat": 70.45,
-     "basis": "shaping"
-    },
-    {
-     "lon": 23.5,
-     "lat": 71.25,
-     "basis": "shaping"
-    },
-    {
-     "lon": 26.0,
-     "lat": 71.4,
-     "basis": "shaping"
-    },
-    {
-     "lon": 30.0,
-     "lat": 71.0,
-     "basis": "shaping"
-    },
-    {
-     "lon": 31.11,
-     "lat": 70.371,
-     "basis": "gazetteer",
-     "date": "1893-07-21",
-     "place": "Vardø",
-     "note": "Last Norwegian port.",
-     "ref": "Vol. I, ch. III-IV; four days at sea before 25 July",
-     "coordSource": "wikidata"
-    },
-    {
-     "lon": 60.383,
-     "lat": 69.661,
-     "basis": "gazetteer",
-     "date": "1893-07-29",
-     "place": "Khabarovo, Yugor Strait",
-     "note": "Thirty-four sledge dogs, brought overland by Alexander Trontheim, came aboard here.",
-     "stop": true,
-     "ref": "Vol. I, ch. V, 29 July",
-     "coordSource": "wikidata"
-    },
-    {
-     "lon": 65.0,
-     "lat": 70.5,
-     "basis": "shaping"
-    },
-    {
-     "lon": 66.5,
-     "lat": 72.0,
-     "basis": "shaping"
-    },
-    {
-     "lon": 68.0,
-     "lat": 73.4,
-     "basis": "shaping"
-    },
-    {
-     "lon": 73.0,
-     "lat": 74.0,
-     "basis": "shaping"
-    },
-    {
-     "lon": 84.0,
-     "lat": 74.8,
-     "basis": "shaping"
-    },
-    {
-     "lon": 92.0,
-     "lat": 76.3,
-     "basis": "shaping"
-    },
-    {
-     "lon": 104.3,
-     "lat": 77.717,
-     "basis": "gazetteer",
-     "date": "1893-09-10",
-     "place": "Cape Chelyuskin",
-     "note": "The northernmost point of Asia, passed at about four in the morning.",
-     "stop": true,
-     "ref": "Vol. I, diary, 10 September",
-     "coordSource": "wikidata"
-    },
-    {
-     "lon": 106.5,
-     "lat": 77.95,
-     "basis": "shaping"
-    },
-    {
-     "lon": 111.0,
-     "lat": 77.4,
-     "basis": "shaping"
-    },
-    {
-     "lon": 114.5,
-     "lat": 76.4,
-     "basis": "shaping"
-    },
-    {
-     "lon": 115.8,
-     "lat": 75.3,
-     "basis": "shaping"
-    },
-    {
-     "lon": 118.0,
-     "lat": 74.3,
-     "basis": "derived",
-     "date": "1893-09-15",
-     "note": "Off the Siberian coast near the mouth of the Olenek, where Nansen chose not to put in; position estimated.",
-     "ref": "Vol. I, diary, 15 September"
-    },
-    {
-     "lon": 138.0,
-     "lat": 77.73,
-     "basis": "derived",
-     "date": "1893-09-20",
-     "note": "Latitude printed; longitude estimated by us.",
-     "ref": "Vol. I, diary, 20 September"
-    },
-    {
-     "lon": 134.0,
-     "lat": 78.717,
-     "basis": "derived",
-     "date": "1893-09-22",
-     "note": "Frozen in north of Kotelny Island at about 78°43′ N; longitude estimated by us.",
-     "stop": true,
-     "ref": "Vol. II, message of 19 May 1896"
+      "name": "Alexander Trontheim",
+      "role": "brought the sledge dogs to Yugor Strait"
     }
-   ]
-  },
-  {
-   "id": "drift-first",
-   "mode": "ice",
-   "certainty": "documented",
-   "source": "nansen1",
-   "waypoints": [
+  ],
+  "ships": [
+    "Fram"
+  ],
+  "startYear": 1893,
+  "endYear": 1896,
+  "regions": [
+    "arctic",
+    "europe",
+    "asia"
+  ],
+  "summary": "Nansen had Fram built to be squeezed upwards by sea ice rather than crushed, froze her into the pack north of Siberia and let the drift carry her across the Arctic Ocean. In March 1895 he and Hjalmar Johansen left the ship to ski and sledge north, turned at 86°13.6′ N, and wintered in a hut in Franz Josef Land. Sverdrup meanwhile took Fram on across the Arctic Ocean, to nearly 86° N, and brought her out of the ice north of Spitsbergen. The two parties reached Norway a week apart.",
+  "outcome": "All aboard came home in 1896. The drift and soundings showed a deep, ice-covered ocean where some had expected land.",
+  "sources": [
     {
-     "lon": 134.0,
-     "lat": 78.717,
-     "basis": "derived",
-     "date": "1893-09-22",
-     "note": "Frozen in north of Kotelny Island at about 78°43′ N; longitude estimated by us.",
-     "stop": true,
-     "ref": "Vol. II, message of 19 May 1896"
+      "id": "nansen1",
+      "title": "Farthest North, Vol. I",
+      "author": "Fridtjof Nansen",
+      "year": 1897,
+      "url": "https://www.gutenberg.org/ebooks/30197",
+      "licence": "Public domain"
     },
     {
-     "lon": 138.133,
-     "lat": 77.717,
-     "basis": "logged",
-     "date": "1893-11-07",
-     "ref": "Vol. I, diary, 8 November 1893"
+      "id": "nansen2",
+      "title": "Farthest North, Vol. II",
+      "author": "Fridtjof Nansen",
+      "year": 1897,
+      "url": "https://www.gutenberg.org/ebooks/34120",
+      "licence": "Public domain"
     },
     {
-     "lon": 139.383,
-     "lat": 78.45,
-     "basis": "logged",
-     "date": "1893-11-19",
-     "ref": "Vol. I, diary, 19 November 1893"
-    },
-    {
-     "lon": 137.517,
-     "lat": 79.317,
-     "basis": "logged",
-     "date": "1894-01-13",
-     "ref": "Vol. I, diary, 14 January 1894"
-    },
-    {
-     "lon": 135.483,
-     "lat": 79.683,
-     "basis": "logged",
-     "date": "1894-01-22",
-     "ref": "Vol. I, diary, 23 January 1894"
-    },
-    {
-     "lon": 133.383,
-     "lat": 79.833,
-     "basis": "logged",
-     "date": "1894-01-28",
-     "ref": "Vol. I, diary, 30 January 1894"
-    },
-    {
-     "lon": 132.167,
-     "lat": 80.167,
-     "basis": "logged",
-     "date": "1894-02-02",
-     "note": "The crew celebrated passing 80° north.",
-     "stop": true,
-     "ref": "Vol. I, diary, 2 February 1894"
-    },
-    {
-     "lon": 132.95,
-     "lat": 79.9,
-     "basis": "logged",
-     "date": "1894-02-24",
-     "ref": "Vol. I, diary, 24 February 1894"
-    },
-    {
-     "lon": 129.967,
-     "lat": 80.917,
-     "basis": "logged",
-     "date": "1894-05-08",
-     "ref": "Vol. I, diary, table of positions, 8 May 1894"
-    },
-    {
-     "lon": 125.75,
-     "lat": 81.333,
-     "basis": "logged",
-     "date": "1894-05-21",
-     "ref": "Vol. I, diary, table of positions, 21 May 1894"
-    },
-    {
-     "lon": 121.783,
-     "lat": 81.517,
-     "basis": "logged",
-     "date": "1894-06-02",
-     "ref": "Vol. I, diary, table of positions, 2 June 1894"
-    },
-    {
-     "lon": 126.085,
-     "lat": 81.033,
-     "basis": "logged",
-     "date": "1894-07-31",
-     "note": "A summer of northerly winds pushed the ship back.",
-     "ref": "Vol. I, diary, table of positions, 31 July 1894"
-    },
-    {
-     "lon": 127.633,
-     "lat": 81.083,
-     "basis": "logged",
-     "date": "1894-08-14",
-     "ref": "Vol. I, diary, table of positions, 14 August 1894"
-    },
-    {
-     "lon": 123.6,
-     "lat": 81.233,
-     "basis": "logged",
-     "date": "1894-09-05",
-     "ref": "Vol. I, diary, table of positions, 5 September 1894"
-    },
-    {
-     "lon": 118.467,
-     "lat": 81.536,
-     "basis": "logged",
-     "date": "1894-10-13",
-     "ref": "Vol. I, diary, 13 October 1894"
-    },
-    {
-     "lon": 114.15,
-     "lat": 82.003,
-     "basis": "logged",
-     "date": "1894-10-21",
-     "note": "The book prints this entry as Sunday 31 October, before Friday 26 October; 21 October, a Sunday, fits.",
-     "ref": "Vol. I, diary, entry printed as 31 October 1894"
-    },
-    {
-     "lon": 102.85,
-     "lat": 83.57,
-     "basis": "logged",
-     "date": "1895-01-06",
-     "ref": "Vol. II, diary, 7 January 1895"
-    },
-    {
-     "lon": 101.917,
-     "lat": 84.0,
-     "basis": "logged",
-     "date": "1895-03-13",
-     "ref": "Vol. II, diary, 13 March 1895"
-    },
-    {
-     "lon": 102.45,
-     "lat": 84.067,
-     "basis": "logged",
-     "date": "1895-03-14",
-     "place": "Fram's position when the sledge party left",
-     "note": "Nansen and Hjalmar Johansen left the ship with dogs, sledges and kayaks to try for the Pole.",
-     "stop": true,
-     "ref": "Vol. II, message of 19 May 1896 and Sverdrup's account"
+      "id": "wikidata",
+      "title": "Wikidata, coordinate locations (P625)",
+      "url": "https://www.wikidata.org/",
+      "licence": "CC0 1.0"
     }
-   ]
-  },
-  {
-   "id": "drift-sverdrup",
-   "mode": "ice",
-   "certainty": "documented",
-   "source": "nansen2",
-   "waypoints": [
+  ],
+  "legs": [
     {
-     "lon": 102.45,
-     "lat": 84.067,
-     "basis": "logged",
-     "date": "1895-03-14",
-     "place": "Fram's position when the sledge party left",
-     "note": "Nansen and Hjalmar Johansen left the ship with dogs, sledges and kayaks to try for the Pole.",
-     "stop": true,
-     "ref": "Vol. II, message of 19 May 1896 and Sverdrup's account"
+      "id": "outward-siberia",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "nansen1",
+      "waypoints": [
+        {
+          "lon": 10.739,
+          "lat": 59.913,
+          "basis": "gazetteer",
+          "date": "1893-06-24",
+          "place": "Christiania (Oslo)",
+          "note": "Fram left Norway in midsummer 1893 to be frozen into the polar pack on purpose.",
+          "stop": true,
+          "ref": "Vol. I, ch. III; anniversary entry of 24 June 1894",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 10.6,
+          "lat": 59.7,
+          "basis": "shaping"
+        },
+        {
+          "lon": 10.6,
+          "lat": 59.0,
+          "basis": "shaping"
+        },
+        {
+          "lon": 8.0,
+          "lat": 57.7,
+          "basis": "shaping"
+        },
+        {
+          "lon": 6.0,
+          "lat": 58.0,
+          "basis": "shaping"
+        },
+        {
+          "lon": 4.8,
+          "lat": 58.9,
+          "basis": "shaping"
+        },
+        {
+          "lon": 4.6,
+          "lat": 59.8,
+          "basis": "shaping"
+        },
+        {
+          "lon": 5.323,
+          "lat": 60.393,
+          "basis": "gazetteer",
+          "date": "1893-07-02",
+          "place": "Bergen",
+          "ref": "Vol. I, ch. III (left on the Sunday morning)",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 4.7,
+          "lat": 60.6,
+          "basis": "shaping"
+        },
+        {
+          "lon": 4.2,
+          "lat": 61.5,
+          "basis": "shaping"
+        },
+        {
+          "lon": 4.5,
+          "lat": 62.5,
+          "basis": "shaping"
+        },
+        {
+          "lon": 8.0,
+          "lat": 64.3,
+          "basis": "shaping"
+        },
+        {
+          "lon": 10.5,
+          "lat": 66.0,
+          "basis": "shaping"
+        },
+        {
+          "lon": 11.5,
+          "lat": 67.7,
+          "basis": "shaping"
+        },
+        {
+          "lon": 14.5,
+          "lat": 69.2,
+          "basis": "shaping"
+        },
+        {
+          "lon": 17.5,
+          "lat": 70.1,
+          "basis": "shaping"
+        },
+        {
+          "lon": 18.956,
+          "lat": 69.652,
+          "basis": "gazetteer",
+          "date": "1893-07-12",
+          "place": "Tromsø",
+          "ref": "Vol. I, ch. III, 12 July",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 18.8,
+          "lat": 70.2,
+          "basis": "shaping"
+        },
+        {
+          "lon": 20.5,
+          "lat": 70.45,
+          "basis": "shaping"
+        },
+        {
+          "lon": 23.5,
+          "lat": 71.25,
+          "basis": "shaping"
+        },
+        {
+          "lon": 26.0,
+          "lat": 71.4,
+          "basis": "shaping"
+        },
+        {
+          "lon": 30.0,
+          "lat": 71.0,
+          "basis": "shaping"
+        },
+        {
+          "lon": 31.11,
+          "lat": 70.371,
+          "basis": "gazetteer",
+          "date": "1893-07-21",
+          "place": "Vardø",
+          "note": "Last Norwegian port.",
+          "ref": "Vol. I, ch. III-IV; four days at sea before 25 July",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 60.383,
+          "lat": 69.661,
+          "basis": "gazetteer",
+          "date": "1893-07-29",
+          "place": "Khabarovo, Yugor Strait",
+          "note": "Thirty-four sledge dogs, brought overland by Alexander Trontheim, came aboard here.",
+          "stop": true,
+          "ref": "Vol. I, ch. V, 29 July",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 65.0,
+          "lat": 70.5,
+          "basis": "shaping"
+        },
+        {
+          "lon": 66.5,
+          "lat": 72.0,
+          "basis": "shaping"
+        },
+        {
+          "lon": 68.0,
+          "lat": 73.4,
+          "basis": "shaping"
+        },
+        {
+          "lon": 73.0,
+          "lat": 74.0,
+          "basis": "shaping"
+        },
+        {
+          "lon": 84.0,
+          "lat": 74.8,
+          "basis": "shaping"
+        },
+        {
+          "lon": 92.0,
+          "lat": 76.3,
+          "basis": "shaping"
+        },
+        {
+          "lon": 104.3,
+          "lat": 77.717,
+          "basis": "gazetteer",
+          "date": "1893-09-10",
+          "place": "Cape Chelyuskin",
+          "note": "The northernmost point of Asia, passed at about four in the morning.",
+          "stop": true,
+          "ref": "Vol. I, diary, 10 September",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 106.5,
+          "lat": 77.95,
+          "basis": "shaping"
+        },
+        {
+          "lon": 111.0,
+          "lat": 77.4,
+          "basis": "shaping"
+        },
+        {
+          "lon": 114.5,
+          "lat": 76.4,
+          "basis": "shaping"
+        },
+        {
+          "lon": 115.8,
+          "lat": 75.3,
+          "basis": "shaping"
+        },
+        {
+          "lon": 118.0,
+          "lat": 74.3,
+          "basis": "derived",
+          "date": "1893-09-15",
+          "note": "Off the Siberian coast near the mouth of the Olenek, where Nansen chose not to put in; position estimated.",
+          "ref": "Vol. I, diary, 15 September"
+        },
+        {
+          "lon": 138.0,
+          "lat": 77.73,
+          "basis": "derived",
+          "date": "1893-09-20",
+          "note": "Latitude printed; longitude estimated by us.",
+          "ref": "Vol. I, diary, 20 September"
+        },
+        {
+          "lon": 134.0,
+          "lat": 78.717,
+          "basis": "derived",
+          "date": "1893-09-22",
+          "note": "Frozen in north of Kotelny Island at about 78°43′ N; longitude estimated by us.",
+          "stop": true,
+          "ref": "Vol. II, message of 19 May 1896"
+        }
+      ]
     },
     {
-     "lon": 80.967,
-     "lat": 84.533,
-     "basis": "logged",
-     "date": "1895-06-22",
-     "ref": "Vol. II, Sverdrup's account, table of positions, 22 June 1895"
+      "id": "drift-first",
+      "mode": "ice",
+      "certainty": "documented",
+      "source": "nansen1",
+      "waypoints": [
+        {
+          "lon": 134.0,
+          "lat": 78.717,
+          "basis": "derived",
+          "date": "1893-09-22",
+          "note": "Frozen in north of Kotelny Island at about 78°43′ N; longitude estimated by us.",
+          "stop": true,
+          "ref": "Vol. II, message of 19 May 1896"
+        },
+        {
+          "lon": 138.133,
+          "lat": 77.717,
+          "basis": "logged",
+          "date": "1893-11-07",
+          "ref": "Vol. I, diary, 8 November 1893"
+        },
+        {
+          "lon": 139.383,
+          "lat": 78.45,
+          "basis": "logged",
+          "date": "1893-11-19",
+          "ref": "Vol. I, diary, 19 November 1893"
+        },
+        {
+          "lon": 137.517,
+          "lat": 79.317,
+          "basis": "logged",
+          "date": "1894-01-13",
+          "ref": "Vol. I, diary, 14 January 1894"
+        },
+        {
+          "lon": 135.483,
+          "lat": 79.683,
+          "basis": "logged",
+          "date": "1894-01-22",
+          "ref": "Vol. I, diary, 23 January 1894"
+        },
+        {
+          "lon": 133.383,
+          "lat": 79.833,
+          "basis": "logged",
+          "date": "1894-01-28",
+          "ref": "Vol. I, diary, 30 January 1894"
+        },
+        {
+          "lon": 132.167,
+          "lat": 80.167,
+          "basis": "logged",
+          "date": "1894-02-02",
+          "note": "The crew celebrated passing 80° north.",
+          "stop": true,
+          "ref": "Vol. I, diary, 2 February 1894"
+        },
+        {
+          "lon": 132.95,
+          "lat": 79.9,
+          "basis": "logged",
+          "date": "1894-02-24",
+          "ref": "Vol. I, diary, 24 February 1894"
+        },
+        {
+          "lon": 129.967,
+          "lat": 80.917,
+          "basis": "logged",
+          "date": "1894-05-08",
+          "ref": "Vol. I, diary, table of positions, 8 May 1894"
+        },
+        {
+          "lon": 125.75,
+          "lat": 81.333,
+          "basis": "logged",
+          "date": "1894-05-21",
+          "ref": "Vol. I, diary, table of positions, 21 May 1894"
+        },
+        {
+          "lon": 121.783,
+          "lat": 81.517,
+          "basis": "logged",
+          "date": "1894-06-02",
+          "ref": "Vol. I, diary, table of positions, 2 June 1894"
+        },
+        {
+          "lon": 126.085,
+          "lat": 81.033,
+          "basis": "logged",
+          "date": "1894-07-31",
+          "note": "A summer of northerly winds pushed the ship back.",
+          "ref": "Vol. I, diary, table of positions, 31 July 1894"
+        },
+        {
+          "lon": 127.633,
+          "lat": 81.083,
+          "basis": "logged",
+          "date": "1894-08-14",
+          "ref": "Vol. I, diary, table of positions, 14 August 1894"
+        },
+        {
+          "lon": 123.6,
+          "lat": 81.233,
+          "basis": "logged",
+          "date": "1894-09-05",
+          "ref": "Vol. I, diary, table of positions, 5 September 1894"
+        },
+        {
+          "lon": 118.467,
+          "lat": 81.536,
+          "basis": "logged",
+          "date": "1894-10-13",
+          "ref": "Vol. I, diary, 13 October 1894"
+        },
+        {
+          "lon": 114.15,
+          "lat": 82.003,
+          "basis": "logged",
+          "date": "1894-10-21",
+          "note": "The book prints this entry as Sunday 31 October, before Friday 26 October; 21 October, a Sunday, fits.",
+          "ref": "Vol. I, diary, entry printed as 31 October 1894"
+        },
+        {
+          "lon": 102.85,
+          "lat": 83.57,
+          "basis": "logged",
+          "date": "1895-01-06",
+          "ref": "Vol. II, diary, 7 January 1895"
+        },
+        {
+          "lon": 101.917,
+          "lat": 84.0,
+          "basis": "logged",
+          "date": "1895-03-13",
+          "ref": "Vol. II, diary, 13 March 1895"
+        },
+        {
+          "lon": 102.45,
+          "lat": 84.067,
+          "basis": "logged",
+          "date": "1895-03-14",
+          "place": "Fram's position when the sledge party left",
+          "note": "Nansen and Hjalmar Johansen left the ship with dogs, sledges and kayaks to try for the Pole.",
+          "stop": true,
+          "ref": "Vol. II, message of 19 May 1896 and Sverdrup's account"
+        }
+      ]
     },
     {
-     "lon": 72.933,
-     "lat": 84.6,
-     "basis": "logged",
-     "date": "1895-07-22",
-     "ref": "Vol. II, Sverdrup's account, table of positions, 22 July 1895"
+      "id": "drift-sverdrup",
+      "mode": "ice",
+      "certainty": "documented",
+      "source": "nansen2",
+      "party": "Fram, under Sverdrup",
+      "waypoints": [
+        {
+          "lon": 102.45,
+          "lat": 84.067,
+          "basis": "logged",
+          "date": "1895-03-14",
+          "place": "Fram's position when the sledge party left",
+          "note": "Nansen and Hjalmar Johansen left the ship with dogs, sledges and kayaks to try for the Pole.",
+          "stop": true,
+          "ref": "Vol. II, message of 19 May 1896 and Sverdrup's account"
+        },
+        {
+          "lon": 80.967,
+          "lat": 84.533,
+          "basis": "logged",
+          "date": "1895-06-22",
+          "ref": "Vol. II, Sverdrup's account, table of positions, 22 June 1895"
+        },
+        {
+          "lon": 72.933,
+          "lat": 84.6,
+          "basis": "logged",
+          "date": "1895-07-22",
+          "ref": "Vol. II, Sverdrup's account, table of positions, 22 July 1895"
+        },
+        {
+          "lon": 79.033,
+          "lat": 84.283,
+          "basis": "logged",
+          "date": "1895-08-25",
+          "ref": "Vol. II, Sverdrup's account, table of positions, 25 August 1895"
+        },
+        {
+          "lon": 82.083,
+          "lat": 85.033,
+          "basis": "logged",
+          "date": "1895-09-22",
+          "ref": "Vol. II, Sverdrup's account, table of positions, 22 September 1895"
+        },
+        {
+          "lon": 78.35,
+          "lat": 85.75,
+          "basis": "logged",
+          "date": "1895-10-19",
+          "ref": "Vol. II, Sverdrup's account, table of positions, 19 October 1895"
+        },
+        {
+          "lon": 70.833,
+          "lat": 85.767,
+          "basis": "logged",
+          "date": "1895-10-30",
+          "ref": "Vol. II, Sverdrup's account, table of positions, 30 October 1895"
+        },
+        {
+          "lon": 65.033,
+          "lat": 85.683,
+          "basis": "logged",
+          "date": "1895-11-08",
+          "ref": "Vol. II, Sverdrup's account, table of positions, 8 November 1895"
+        },
+        {
+          "lon": 66.517,
+          "lat": 85.925,
+          "basis": "logged",
+          "date": "1895-11-15",
+          "place": "Fram's farthest north",
+          "note": "The ship's highest latitude, 85°55.5′ N, under Otto Sverdrup.",
+          "stop": true,
+          "ref": "Vol. II, Sverdrup's account, table of positions, 15 November 1895"
+        },
+        {
+          "lon": 58.75,
+          "lat": 85.467,
+          "basis": "logged",
+          "date": "1895-12-01",
+          "ref": "Vol. II, Sverdrup's account, table of positions, 1 December 1895"
+        },
+        {
+          "lon": 50.033,
+          "lat": 85.4,
+          "basis": "logged",
+          "date": "1895-12-14",
+          "ref": "Vol. II, Sverdrup's account, table of positions, 14 December 1895"
+        },
+        {
+          "lon": 41.683,
+          "lat": 84.95,
+          "basis": "logged",
+          "date": "1896-01-09",
+          "ref": "Vol. II, Sverdrup's account, table of positions, 9 January 1896"
+        },
+        {
+          "lon": 23.467,
+          "lat": 84.333,
+          "basis": "logged",
+          "date": "1896-02-15",
+          "ref": "Vol. II, Sverdrup's account, 15 February 1896"
+        },
+        {
+          "lon": 12.833,
+          "lat": 83.75,
+          "basis": "logged",
+          "date": "1896-05-16",
+          "ref": "Vol. II, Sverdrup's account, 16 May 1896"
+        },
+        {
+          "lon": 13.683,
+          "lat": 81.433,
+          "basis": "logged",
+          "date": "1896-08-02",
+          "ref": "Vol. II, Sverdrup's account, 2 August 1896"
+        },
+        {
+          "lon": 12.5,
+          "lat": 81.8,
+          "basis": "derived",
+          "date": "1896-08-09",
+          "note": "Last latitude observation in the ice, 81°48′ N; longitude estimated by us.",
+          "ref": "Vol. II, Sverdrup's account, 9 August 1896"
+        }
+      ]
     },
     {
-     "lon": 79.033,
-     "lat": 84.283,
-     "basis": "logged",
-     "date": "1895-08-25",
-     "ref": "Vol. II, Sverdrup's account, table of positions, 25 August 1895"
+      "id": "fram-home",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "nansen2",
+      "party": "Fram, under Sverdrup",
+      "waypoints": [
+        {
+          "lon": 12.5,
+          "lat": 81.8,
+          "basis": "derived",
+          "date": "1896-08-09",
+          "note": "Last latitude observation in the ice, 81°48′ N; longitude estimated by us.",
+          "ref": "Vol. II, Sverdrup's account, 9 August 1896"
+        },
+        {
+          "lon": 10.9,
+          "lat": 79.667,
+          "basis": "gazetteer",
+          "date": "1896-08-14",
+          "place": "Danes Island, Spitsbergen",
+          "note": "Fram reached open water on 13 August and called on the balloonist S. A. Andrée.",
+          "ref": "Vol. II, Sverdrup's account",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 9.0,
+          "lat": 79.3,
+          "basis": "shaping"
+        },
+        {
+          "lon": 10.0,
+          "lat": 76.0,
+          "basis": "shaping"
+        },
+        {
+          "lon": 16.0,
+          "lat": 72.0,
+          "basis": "shaping"
+        },
+        {
+          "lon": 19.5,
+          "lat": 70.4,
+          "basis": "shaping"
+        },
+        {
+          "lon": 20.971,
+          "lat": 70.031,
+          "basis": "gazetteer",
+          "date": "1896-08-20",
+          "place": "Skjervøy",
+          "note": "Sverdrup telegraphed home and learned that Nansen and Johansen were safe.",
+          "stop": true,
+          "ref": "Vol. II, Sverdrup's account, 20 August",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 20.5,
+          "lat": 70.45,
+          "basis": "shaping"
+        },
+        {
+          "lon": 17.5,
+          "lat": 70.2,
+          "basis": "shaping"
+        },
+        {
+          "lon": 14.5,
+          "lat": 69.2,
+          "basis": "shaping"
+        },
+        {
+          "lon": 11.5,
+          "lat": 67.7,
+          "basis": "shaping"
+        },
+        {
+          "lon": 9.0,
+          "lat": 65.2,
+          "basis": "shaping"
+        },
+        {
+          "lon": 4.5,
+          "lat": 62.5,
+          "basis": "shaping"
+        },
+        {
+          "lon": 4.2,
+          "lat": 61.0,
+          "basis": "shaping"
+        },
+        {
+          "lon": 4.6,
+          "lat": 59.5,
+          "basis": "shaping"
+        },
+        {
+          "lon": 5.5,
+          "lat": 58.3,
+          "basis": "shaping"
+        },
+        {
+          "lon": 8.0,
+          "lat": 57.7,
+          "basis": "shaping"
+        },
+        {
+          "lon": 10.6,
+          "lat": 59.0,
+          "basis": "shaping"
+        },
+        {
+          "lon": 10.6,
+          "lat": 59.7,
+          "basis": "shaping"
+        },
+        {
+          "lon": 10.739,
+          "lat": 59.913,
+          "basis": "gazetteer",
+          "date": "1896-09-09",
+          "place": "Christiania (Oslo)",
+          "note": "Fram and her crew were welcomed up the fjord.",
+          "stop": true,
+          "ref": "Vol. II, final chapter, 9 September",
+          "coordSource": "wikidata"
+        }
+      ]
     },
     {
-     "lon": 82.083,
-     "lat": 85.033,
-     "basis": "logged",
-     "date": "1895-09-22",
-     "ref": "Vol. II, Sverdrup's account, table of positions, 22 September 1895"
+      "id": "sledge-north",
+      "mode": "ice",
+      "certainty": "documented",
+      "source": "nansen2",
+      "party": "Nansen and Johansen",
+      "waypoints": [
+        {
+          "lon": 102.45,
+          "lat": 84.067,
+          "basis": "logged",
+          "date": "1895-03-14",
+          "place": "Fram's position when the sledge party left",
+          "note": "Nansen and Hjalmar Johansen left the ship with dogs, sledges and kayaks to try for the Pole.",
+          "stop": true,
+          "ref": "Vol. II, message of 19 May 1896 and Sverdrup's account"
+        },
+        {
+          "lon": 101.5,
+          "lat": 85.5,
+          "basis": "derived",
+          "date": "1895-03-29",
+          "note": "Latitude printed; longitude estimated by us from the neighbouring observations.",
+          "ref": "Vol. II, diary, 29 March 1895"
+        },
+        {
+          "lon": 99.5,
+          "lat": 85.983,
+          "basis": "derived",
+          "date": "1895-04-02",
+          "note": "Latitude printed; longitude estimated by us from the neighbouring observations.",
+          "ref": "Vol. II, diary, 3 April 1895"
+        },
+        {
+          "lon": 98.783,
+          "lat": 86.047,
+          "basis": "logged",
+          "date": "1895-04-04",
+          "ref": "Vol. II, diary, 5 April 1895"
+        },
+        {
+          "lon": 95.0,
+          "lat": 86.227,
+          "basis": "logged",
+          "date": "1895-04-08",
+          "place": "Northernmost camp",
+          "note": "86°13.6′ N at about 95° E, the farthest north anyone had then recorded. Here they turned for Franz Josef Land.",
+          "stop": true,
+          "ref": "Vol. II, plate and note on the northernmost camp"
+        }
+      ]
     },
     {
-     "lon": 78.35,
-     "lat": 85.75,
-     "basis": "logged",
-     "date": "1895-10-19",
-     "ref": "Vol. II, Sverdrup's account, table of positions, 19 October 1895"
+      "id": "sledge-south",
+      "mode": "ice",
+      "certainty": "approximate",
+      "source": "nansen2",
+      "party": "Nansen and Johansen",
+      "waypoints": [
+        {
+          "lon": 95.0,
+          "lat": 86.227,
+          "basis": "logged",
+          "date": "1895-04-08",
+          "place": "Northernmost camp",
+          "note": "86°13.6′ N at about 95° E, the farthest north anyone had then recorded. Here they turned for Franz Josef Land.",
+          "stop": true,
+          "ref": "Vol. II, plate and note on the northernmost camp"
+        },
+        {
+          "lon": 79.433,
+          "lat": 85.63,
+          "basis": "logged",
+          "date": "1895-04-18",
+          "note": "Nansen later judged his longitudes from this stretch to be about 6° too far west; the printed value is kept.",
+          "ref": "Vol. II, diary, 19 April 1895"
+        },
+        {
+          "lon": 66.25,
+          "lat": 84.517,
+          "basis": "logged",
+          "date": "1895-05-05",
+          "note": "Nansen later judged his longitudes from this stretch to be about 6° too far west; the printed value is kept.",
+          "ref": "Vol. II, diary, 8 May 1895"
+        },
+        {
+          "lon": 59.917,
+          "lat": 83.6,
+          "basis": "logged",
+          "date": "1895-05-13",
+          "ref": "Vol. II, diary, 14 May 1895"
+        },
+        {
+          "lon": 61.0,
+          "lat": 82.867,
+          "basis": "derived",
+          "date": "1895-05-24",
+          "note": "Latitude printed; longitude estimated by us from the neighbouring observations.",
+          "ref": "Vol. II, diary, 24 May 1895"
+        },
+        {
+          "lon": 61.275,
+          "lat": 82.297,
+          "basis": "logged",
+          "date": "1895-06-04",
+          "ref": "Vol. II, diary, 5 June 1895"
+        },
+        {
+          "lon": 57.667,
+          "lat": 82.433,
+          "basis": "logged",
+          "date": "1895-06-15",
+          "ref": "Vol. II, diary, 15 June 1895"
+        },
+        {
+          "lon": 57.8,
+          "lat": 82.072,
+          "basis": "logged",
+          "date": "1895-06-23",
+          "ref": "Vol. II, diary, 23 June 1895"
+        },
+        {
+          "lon": 63.0,
+          "lat": 81.5,
+          "basis": "derived",
+          "date": "1895-08-06",
+          "place": "First land, Franz Josef Land",
+          "note": "Four glacier-covered islands at about 81°30′ N; the printed “about 7° E” cannot be a Greenwich longitude, so ours is estimated.",
+          "stop": true,
+          "ref": "Vol. II, message of 19 May 1896"
+        },
+        {
+          "lon": 56.333,
+          "lat": 81.217,
+          "basis": "gazetteer",
+          "date": "1895-08-26",
+          "place": "Winter hut, Jackson Island",
+          "note": "Nansen and Johansen wintered in a stone and walrus-hide hut, living on bear and walrus. The point marks the island, not the hut.",
+          "stop": true,
+          "ref": "Vol. II, message of 19 May 1896 (reached 26 August 1895)",
+          "coordSource": "wikidata"
+        }
+      ]
     },
     {
-     "lon": 70.833,
-     "lat": 85.767,
-     "basis": "logged",
-     "date": "1895-10-30",
-     "ref": "Vol. II, Sverdrup's account, table of positions, 30 October 1895"
+      "id": "spring-to-cape-flora",
+      "mode": "ice",
+      "certainty": "approximate",
+      "source": "nansen2",
+      "party": "Nansen and Johansen",
+      "waypoints": [
+        {
+          "lon": 56.333,
+          "lat": 81.217,
+          "basis": "gazetteer",
+          "date": "1895-08-26",
+          "place": "Winter hut, Jackson Island",
+          "note": "Nansen and Johansen wintered in a stone and walrus-hide hut, living on bear and walrus. The point marks the island, not the hut.",
+          "stop": true,
+          "ref": "Vol. II, message of 19 May 1896 (reached 26 August 1895)",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 50.09,
+          "lat": 79.948,
+          "basis": "gazetteer",
+          "date": "1896-06-17",
+          "place": "Cape Flora",
+          "note": "A chance meeting with Frederick George Jackson of the British Jackson–Harmsworth expedition. They left their hut on 19 May.",
+          "stop": true,
+          "ref": "Vol. II, diary, 17 June 1896",
+          "coordSource": "wikidata"
+        }
+      ]
     },
     {
-     "lon": 65.033,
-     "lat": 85.683,
-     "basis": "logged",
-     "date": "1895-11-08",
-     "ref": "Vol. II, Sverdrup's account, table of positions, 8 November 1895"
-    },
-    {
-     "lon": 66.517,
-     "lat": 85.925,
-     "basis": "logged",
-     "date": "1895-11-15",
-     "place": "Fram's farthest north",
-     "note": "The ship's highest latitude, 85°55.5′ N, under Otto Sverdrup.",
-     "stop": true,
-     "ref": "Vol. II, Sverdrup's account, table of positions, 15 November 1895"
-    },
-    {
-     "lon": 58.75,
-     "lat": 85.467,
-     "basis": "logged",
-     "date": "1895-12-01",
-     "ref": "Vol. II, Sverdrup's account, table of positions, 1 December 1895"
-    },
-    {
-     "lon": 50.033,
-     "lat": 85.4,
-     "basis": "logged",
-     "date": "1895-12-14",
-     "ref": "Vol. II, Sverdrup's account, table of positions, 14 December 1895"
-    },
-    {
-     "lon": 41.683,
-     "lat": 84.95,
-     "basis": "logged",
-     "date": "1896-01-09",
-     "ref": "Vol. II, Sverdrup's account, table of positions, 9 January 1896"
-    },
-    {
-     "lon": 23.467,
-     "lat": 84.333,
-     "basis": "logged",
-     "date": "1896-02-15",
-     "ref": "Vol. II, Sverdrup's account, 15 February 1896"
-    },
-    {
-     "lon": 12.833,
-     "lat": 83.75,
-     "basis": "logged",
-     "date": "1896-05-16",
-     "ref": "Vol. II, Sverdrup's account, 16 May 1896"
-    },
-    {
-     "lon": 13.683,
-     "lat": 81.433,
-     "basis": "logged",
-     "date": "1896-08-02",
-     "ref": "Vol. II, Sverdrup's account, 2 August 1896"
-    },
-    {
-     "lon": 12.5,
-     "lat": 81.8,
-     "basis": "derived",
-     "date": "1896-08-09",
-     "note": "Last latitude observation in the ice, 81°48′ N; longitude estimated by us.",
-     "ref": "Vol. II, Sverdrup's account, 9 August 1896"
+      "id": "windward-home",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "nansen2",
+      "party": "Nansen and Johansen",
+      "waypoints": [
+        {
+          "lon": 50.09,
+          "lat": 79.948,
+          "basis": "gazetteer",
+          "date": "1896-06-17",
+          "place": "Cape Flora",
+          "note": "A chance meeting with Frederick George Jackson of the British Jackson–Harmsworth expedition. They left their hut on 19 May.",
+          "stop": true,
+          "ref": "Vol. II, diary, 17 June 1896",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 52.0,
+          "lat": 79.3,
+          "basis": "shaping"
+        },
+        {
+          "lon": 50.0,
+          "lat": 75.0,
+          "basis": "shaping"
+        },
+        {
+          "lon": 36.0,
+          "lat": 71.3,
+          "basis": "shaping"
+        },
+        {
+          "lon": 31.11,
+          "lat": 70.371,
+          "basis": "gazetteer",
+          "date": "1896-08-13",
+          "place": "Vardø",
+          "note": "Nansen and Johansen landed from Jackson's supply ship Windward.",
+          "stop": true,
+          "ref": "Vol. II, Sverdrup's account (Nansen arrived 13 August)",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 29.0,
+          "lat": 71.3,
+          "basis": "shaping"
+        },
+        {
+          "lon": 25.5,
+          "lat": 71.3,
+          "basis": "shaping"
+        },
+        {
+          "lon": 23.682,
+          "lat": 70.663,
+          "basis": "gazetteer",
+          "date": "1896-08-21",
+          "place": "Hammerfest",
+          "ref": "Vol. II, final chapter, 21 August",
+          "coordSource": "wikidata"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "id": "fram-home",
-   "mode": "sea",
-   "certainty": "approximate",
-   "source": "nansen2",
-   "waypoints": [
-    {
-     "lon": 12.5,
-     "lat": 81.8,
-     "basis": "derived",
-     "date": "1896-08-09",
-     "note": "Last latitude observation in the ice, 81°48′ N; longitude estimated by us.",
-     "ref": "Vol. II, Sverdrup's account, 9 August 1896"
-    },
-    {
-     "lon": 10.9,
-     "lat": 79.667,
-     "basis": "gazetteer",
-     "date": "1896-08-14",
-     "place": "Danes Island, Spitsbergen",
-     "note": "Fram reached open water on 13 August and called on the balloonist S. A. Andrée.",
-     "ref": "Vol. II, Sverdrup's account",
-     "coordSource": "wikidata"
-    },
-    {
-     "lon": 9.0,
-     "lat": 79.3,
-     "basis": "shaping"
-    },
-    {
-     "lon": 10.0,
-     "lat": 76.0,
-     "basis": "shaping"
-    },
-    {
-     "lon": 16.0,
-     "lat": 72.0,
-     "basis": "shaping"
-    },
-    {
-     "lon": 19.5,
-     "lat": 70.4,
-     "basis": "shaping"
-    },
-    {
-     "lon": 20.971,
-     "lat": 70.031,
-     "basis": "gazetteer",
-     "date": "1896-08-20",
-     "place": "Skjervøy",
-     "note": "Sverdrup telegraphed home and learned that Nansen and Johansen were safe.",
-     "stop": true,
-     "ref": "Vol. II, Sverdrup's account, 20 August",
-     "coordSource": "wikidata"
-    },
-    {
-     "lon": 20.5,
-     "lat": 70.45,
-     "basis": "shaping"
-    },
-    {
-     "lon": 17.5,
-     "lat": 70.2,
-     "basis": "shaping"
-    },
-    {
-     "lon": 14.5,
-     "lat": 69.2,
-     "basis": "shaping"
-    },
-    {
-     "lon": 11.5,
-     "lat": 67.7,
-     "basis": "shaping"
-    },
-    {
-     "lon": 9.0,
-     "lat": 65.2,
-     "basis": "shaping"
-    },
-    {
-     "lon": 4.5,
-     "lat": 62.5,
-     "basis": "shaping"
-    },
-    {
-     "lon": 4.2,
-     "lat": 61.0,
-     "basis": "shaping"
-    },
-    {
-     "lon": 4.6,
-     "lat": 59.5,
-     "basis": "shaping"
-    },
-    {
-     "lon": 5.5,
-     "lat": 58.3,
-     "basis": "shaping"
-    },
-    {
-     "lon": 8.0,
-     "lat": 57.7,
-     "basis": "shaping"
-    },
-    {
-     "lon": 10.6,
-     "lat": 59.0,
-     "basis": "shaping"
-    },
-    {
-     "lon": 10.6,
-     "lat": 59.7,
-     "basis": "shaping"
-    },
-    {
-     "lon": 10.739,
-     "lat": 59.913,
-     "basis": "gazetteer",
-     "date": "1896-09-09",
-     "place": "Christiania (Oslo)",
-     "note": "Fram and her crew were welcomed up the fjord.",
-     "stop": true,
-     "ref": "Vol. II, final chapter, 9 September",
-     "coordSource": "wikidata"
-    }
-   ]
-  },
-  {
-   "id": "sledge-north",
-   "mode": "ice",
-   "certainty": "documented",
-   "source": "nansen2",
-   "waypoints": [
-    {
-     "lon": 102.45,
-     "lat": 84.067,
-     "basis": "logged",
-     "date": "1895-03-14",
-     "place": "Fram's position when the sledge party left",
-     "note": "Nansen and Hjalmar Johansen left the ship with dogs, sledges and kayaks to try for the Pole.",
-     "stop": true,
-     "ref": "Vol. II, message of 19 May 1896 and Sverdrup's account"
-    },
-    {
-     "lon": 101.5,
-     "lat": 85.5,
-     "basis": "derived",
-     "date": "1895-03-29",
-     "note": "Latitude printed; longitude estimated by us from the neighbouring observations.",
-     "ref": "Vol. II, diary, 29 March 1895"
-    },
-    {
-     "lon": 99.5,
-     "lat": 85.983,
-     "basis": "derived",
-     "date": "1895-04-02",
-     "note": "Latitude printed; longitude estimated by us from the neighbouring observations.",
-     "ref": "Vol. II, diary, 3 April 1895"
-    },
-    {
-     "lon": 98.783,
-     "lat": 86.047,
-     "basis": "logged",
-     "date": "1895-04-04",
-     "ref": "Vol. II, diary, 5 April 1895"
-    },
-    {
-     "lon": 95.0,
-     "lat": 86.227,
-     "basis": "logged",
-     "date": "1895-04-08",
-     "place": "Northernmost camp",
-     "note": "86°13.6′ N at about 95° E, the farthest north anyone had then recorded. Here they turned for Franz Josef Land.",
-     "stop": true,
-     "ref": "Vol. II, plate and note on the northernmost camp"
-    }
-   ]
-  },
-  {
-   "id": "sledge-south",
-   "mode": "ice",
-   "certainty": "approximate",
-   "source": "nansen2",
-   "waypoints": [
-    {
-     "lon": 95.0,
-     "lat": 86.227,
-     "basis": "logged",
-     "date": "1895-04-08",
-     "place": "Northernmost camp",
-     "note": "86°13.6′ N at about 95° E, the farthest north anyone had then recorded. Here they turned for Franz Josef Land.",
-     "stop": true,
-     "ref": "Vol. II, plate and note on the northernmost camp"
-    },
-    {
-     "lon": 79.433,
-     "lat": 85.63,
-     "basis": "logged",
-     "date": "1895-04-18",
-     "note": "Nansen later judged his longitudes from this stretch to be about 6° too far west; the printed value is kept.",
-     "ref": "Vol. II, diary, 19 April 1895"
-    },
-    {
-     "lon": 66.25,
-     "lat": 84.517,
-     "basis": "logged",
-     "date": "1895-05-05",
-     "note": "Nansen later judged his longitudes from this stretch to be about 6° too far west; the printed value is kept.",
-     "ref": "Vol. II, diary, 8 May 1895"
-    },
-    {
-     "lon": 59.917,
-     "lat": 83.6,
-     "basis": "logged",
-     "date": "1895-05-13",
-     "ref": "Vol. II, diary, 14 May 1895"
-    },
-    {
-     "lon": 61.0,
-     "lat": 82.867,
-     "basis": "derived",
-     "date": "1895-05-24",
-     "note": "Latitude printed; longitude estimated by us from the neighbouring observations.",
-     "ref": "Vol. II, diary, 24 May 1895"
-    },
-    {
-     "lon": 61.275,
-     "lat": 82.297,
-     "basis": "logged",
-     "date": "1895-06-04",
-     "ref": "Vol. II, diary, 5 June 1895"
-    },
-    {
-     "lon": 57.667,
-     "lat": 82.433,
-     "basis": "logged",
-     "date": "1895-06-15",
-     "ref": "Vol. II, diary, 15 June 1895"
-    },
-    {
-     "lon": 57.8,
-     "lat": 82.072,
-     "basis": "logged",
-     "date": "1895-06-23",
-     "ref": "Vol. II, diary, 23 June 1895"
-    },
-    {
-     "lon": 63.0,
-     "lat": 81.5,
-     "basis": "derived",
-     "date": "1895-08-06",
-     "place": "First land, Franz Josef Land",
-     "note": "Four glacier-covered islands at about 81°30′ N; the printed “about 7° E” cannot be a Greenwich longitude, so ours is estimated.",
-     "stop": true,
-     "ref": "Vol. II, message of 19 May 1896"
-    },
-    {
-     "lon": 56.333,
-     "lat": 81.217,
-     "basis": "gazetteer",
-     "date": "1895-08-26",
-     "place": "Winter hut, Jackson Island",
-     "note": "Nansen and Johansen wintered in a stone and walrus-hide hut, living on bear and walrus. The point marks the island, not the hut.",
-     "stop": true,
-     "ref": "Vol. II, message of 19 May 1896 (reached 26 August 1895)",
-     "coordSource": "wikidata"
-    }
-   ]
-  },
-  {
-   "id": "spring-to-cape-flora",
-   "mode": "ice",
-   "certainty": "approximate",
-   "source": "nansen2",
-   "waypoints": [
-    {
-     "lon": 56.333,
-     "lat": 81.217,
-     "basis": "gazetteer",
-     "date": "1895-08-26",
-     "place": "Winter hut, Jackson Island",
-     "note": "Nansen and Johansen wintered in a stone and walrus-hide hut, living on bear and walrus. The point marks the island, not the hut.",
-     "stop": true,
-     "ref": "Vol. II, message of 19 May 1896 (reached 26 August 1895)",
-     "coordSource": "wikidata"
-    },
-    {
-     "lon": 50.09,
-     "lat": 79.948,
-     "basis": "gazetteer",
-     "date": "1896-06-17",
-     "place": "Cape Flora",
-     "note": "A chance meeting with Frederick George Jackson of the British Jackson–Harmsworth expedition. They left their hut on 19 May.",
-     "stop": true,
-     "ref": "Vol. II, diary, 17 June 1896",
-     "coordSource": "wikidata"
-    }
-   ]
-  },
-  {
-   "id": "windward-home",
-   "mode": "sea",
-   "certainty": "approximate",
-   "source": "nansen2",
-   "waypoints": [
-    {
-     "lon": 50.09,
-     "lat": 79.948,
-     "basis": "gazetteer",
-     "date": "1896-06-17",
-     "place": "Cape Flora",
-     "note": "A chance meeting with Frederick George Jackson of the British Jackson–Harmsworth expedition. They left their hut on 19 May.",
-     "stop": true,
-     "ref": "Vol. II, diary, 17 June 1896",
-     "coordSource": "wikidata"
-    },
-    {
-     "lon": 52.0,
-     "lat": 79.3,
-     "basis": "shaping"
-    },
-    {
-     "lon": 50.0,
-     "lat": 75.0,
-     "basis": "shaping"
-    },
-    {
-     "lon": 36.0,
-     "lat": 71.3,
-     "basis": "shaping"
-    },
-    {
-     "lon": 31.11,
-     "lat": 70.371,
-     "basis": "gazetteer",
-     "date": "1896-08-13",
-     "place": "Vardø",
-     "note": "Nansen and Johansen landed from Jackson's supply ship Windward.",
-     "stop": true,
-     "ref": "Vol. II, Sverdrup's account (Nansen arrived 13 August)",
-     "coordSource": "wikidata"
-    },
-    {
-     "lon": 29.0,
-     "lat": 71.3,
-     "basis": "shaping"
-    },
-    {
-     "lon": 25.5,
-     "lat": 71.3,
-     "basis": "shaping"
-    },
-    {
-     "lon": 23.682,
-     "lat": 70.663,
-     "basis": "gazetteer",
-     "date": "1896-08-21",
-     "place": "Hammerfest",
-     "ref": "Vol. II, final chapter, 21 August",
-     "coordSource": "wikidata"
-    }
-   ]
-  }
- ]
+  ]
 }

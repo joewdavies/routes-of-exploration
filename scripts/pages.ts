@@ -1,10 +1,13 @@
 import { readFileSync, readdirSync } from 'node:fs';
 import type { Plugin } from 'vite';
 import { eraOf } from '../src/data/eras.ts';
-import { formatDate, formatYears } from '../src/data/format.ts';
+import { formatDate, formatYears, uncertainty } from '../src/data/format.ts';
+import { stopsByParty } from '../src/data/stops.ts';
 import type { Expedition } from './schema.ts';
 
 const DIR = 'data/expeditions';
+/** Letters such as the macrons in Polynesian and Japanese names; the browser fetches that font file only if a page has them. */
+const LATIN_EXT = 'U+0100-02BA,U+02BD-02C5,U+0304,U+0308,U+0329,U+1E00-1E9F,U+1EF2-1EFF';
 
 /** Values are escaped; arrays and `raw` are HTML already. */
 type Html = { html: string };
@@ -25,12 +28,10 @@ interface Page {
   data?: object;
 }
 
-function render(page: Page, site: string, fontFile: string | undefined): string {
+function render(page: Page, site: string, fonts: string[]): string {
   const root = '../'.repeat(page.path.split('/').length - 1);
   const css = ['src/tokens.css', 'src/page.css'].map((f) => readFileSync(f, 'utf8')).join('');
-  const font = fontFile
-    ? `@font-face{font-family:'Familjen Grotesk Variable';font-weight:400 700;font-display:swap;src:url(${root}${fontFile}) format('woff2')}`
-    : '';
+  const font = fonts.map((f) => `@font-face{font-family:'Familjen Grotesk Variable';font-weight:400 700;font-display:swap;src:url(${root}${f}) format('woff2')${f.includes('latin-ext') ? `;unicode-range:${LATIN_EXT}` : ''}}`).join('');
   return html`<!doctype html>
 <html lang="en-GB">
 <head>
@@ -66,11 +67,7 @@ function sourceItem(s: Expedition['sources'][number]): Html {
 
 function expeditionPage(e: Expedition, site: string): Page {
   const path = `expeditions/${e.id}/`;
-  const listed = new Set<string>();
-  const stops = e.legs.flatMap((l) => l.waypoints).filter((w) => {
-    const key = `${w.place} ${w.date}`;
-    return w.stop && !listed.has(key) && listed.add(key);
-  });
+  const note = uncertainty(e);
   const sentence = e.summary.match(/^.*?[.!?](?= [A-Z]|$)/)?.[0] ?? e.summary;
   const description = `${e.name}, ${formatYears(e)}: route, stops and sources. ${sentence}`;
   return {
@@ -86,7 +83,7 @@ function expeditionPage(e: Expedition, site: string): Page {
       url: `${site}${path}`,
       image: `${site}social.png`,
       inLanguage: 'en-GB',
-      about: { '@type': 'Event', name: e.name, startDate: isoYear(e.startYear), endDate: isoYear(e.endYear), performer: { '@type': 'Person', name: e.leader } },
+      about: { '@type': 'Event', name: e.name, startDate: isoYear(e.startYear), endDate: isoYear(e.endYear), performer: e.leader.split(/, | and /).map((name) => ({ '@type': 'Person', name })) },
       isPartOf: { '@type': 'WebSite', name: 'Routes of Exploration', url: site },
       citation: e.sources.map((s) => ({ '@type': 'CreativeWork', name: s.title, url: s.url })),
     },
@@ -94,9 +91,10 @@ function expeditionPage(e: Expedition, site: string): Page {
 <p class="byline" style="--era:${eraOf(e.startYear).color}">${e.leader}, ${formatYears(e)}</p>
 <p>${e.summary}</p><p>${e.outcome}</p>
 <p><a class="button" href="../../?expedition=${e.id}">See the route on the map</a></p>
+${note ? html`<p class="quiet">On the map, some of the route is uncertain. ${note}</p>` : raw('')}
 ${e.ships.length > 0 ? html`<p><strong>${e.ships.length > 1 ? 'Ships' : 'Ship'}</strong> ${e.ships.join(', ')}</p>` : raw('')}
 <h2>Stops</h2>
-<ol class="stops">${stops.map((w) => html`<li><strong>${w.place ?? 'At sea'}</strong>${w.date ? html`, ${formatDate(w.date)}` : raw('')}${w.note ? html`<p>${w.note}</p>` : raw('')}</li>`)}</ol>
+${stopsByParty(e).map(({ party, stops }) => html`${party ? html`<h3>${party}</h3>` : raw('')}<ol class="stops">${stops.map((w) => html`<li><strong>${w.place ?? 'At sea'}</strong>${w.date ? html`, ${formatDate(w.date)}` : raw('')}${w.note ? html`<p>${w.note}</p>` : raw('')}</li>`)}</ol>`)}
 ${people(e)}
 <h2>Sources</h2>
 <ul>${e.sources.map(sourceItem)}</ul>
@@ -132,7 +130,7 @@ function aboutPage(all: Expedition[]): Page {
 <li><strong>Dotted</strong> lines are conjecture: inferred, disputed, or after the last evidence.</li>
 </ul>
 <p>Lines run straight between known positions, or the shortest way round the land where a ship must have sailed. They are not exact tracks. A gap means the sources do not say how the travellers got from one place to the next.</p>
-<p>Positions were printed in the source or looked up from the places it names. Dates are as the source gives them, so older ones follow the Julian calendar.</p>
+<p>Most positions were printed in the source or looked up from the places it names. Some were worked out from distances, bearings or a latitude alone, and their notes say so. Extra points that only take a line round a coast are never listed as stops. Dates follow the source, so many before the 20th century are in the Julian calendar; dates in the Chinese and Islamic calendars were converted.</p>
 <h2>The flat map</h2>
 <p>The flat map uses an equidistant cylindrical projection. Distances from north to south are true, and so are distances along 40° north and south. East–west distances stretch towards the poles, so the globe is the better guide there.</p>
 <h2>Credits</h2>
@@ -162,15 +160,15 @@ export function pages(): Plugin {
     configureServer: (server) => {
       server.middlewares.use((request, response, next) => {
         const page = /^\/(about|expeditions)\//.test(request.url ?? '') && all().find((p) => `/${p.path}` === request.url);
-        if (page) response.setHeader('content-type', 'text/html; charset=utf-8').end(render(page, site, undefined));
+        if (page) response.setHeader('content-type', 'text/html; charset=utf-8').end(render(page, site, []));
         else next();
       });
     },
     generateBundle(_, bundle) {
-      const font = Object.keys(bundle).find((f) => /familjen-grotesk-latin-wght.*woff2$/.test(f));
-      if (!font) this.error('font file not found in the bundle');
+      const fonts = Object.keys(bundle).filter((f) => /familjen-grotesk-latin-(ext-)?wght.*woff2$/.test(f));
+      if (fonts.length !== 2) this.error('font files not found in the bundle');
       const list = all();
-      for (const page of list) this.emitFile({ type: 'asset', fileName: `${page.path}index.html`, source: render(page, site, font) });
+      for (const page of list) this.emitFile({ type: 'asset', fileName: `${page.path}index.html`, source: render(page, site, fonts) });
       const urls = ['', ...list.map((p) => p.path)].map((p) => `<url><loc>${site}${p}</loc></url>`);
       this.emitFile({
         type: 'asset',

@@ -1,634 +1,640 @@
 {
- "id": "franklin-northwest-passage-1845",
- "name": "Franklin's last expedition",
- "leader": "John Franklin",
- "people": [
-  {
-   "name": "Francis Crozier",
-   "role": "captain of HMS Terror; led the survivors after Franklin's death"
-  },
-  {
-   "name": "James Fitzjames",
-   "role": "commander of HMS Erebus"
-  },
-  {
-   "name": "Graham Gore",
-   "role": "lieutenant, HMS Erebus"
-  },
-  {
-   "name": "Ahlangyah",
-   "role": "Netsilik witness who met survivors at Washington Bay"
-  },
-  {
-   "name": "Louie Kamookak",
-   "role": "Inuk historian who later collected oral accounts"
-  },
-  {
-   "name": "Sammy Kogvik",
-   "role": "Inuk Ranger whose account led to Terror"
-  }
- ],
- "ships": [
-  "HMS Erebus",
-  "HMS Terror"
- ],
- "startYear": 1845,
- "endYear": 1848,
- "regions": [
-  "arctic",
-  "north-america",
-  "atlantic",
-  "europe"
- ],
- "summary": "The Royal Navy sent Franklin in Erebus and Terror to complete a Northwest Passage. After a winter at Beechey Island the ships were trapped off King William Island in 1846 and abandoned in April 1848. A single note records this much. What followed is pieced together from Inuit testimony, searchers' finds and the wrecks, so the later routes here are conjecture. Inuit who saw the survivors and the ships gave searchers much of the evidence.",
- "outcome": "None of the men came back. Erebus was found in 2014 and Terror in 2016, far south of where the note says they were left.",
- "sources": [
-  {
-   "id": "mcclintock",
-   "title": "The Voyage of the 'Fox' in the Arctic Seas",
-   "url": "https://archive.org/details/voyageoffoxinarc59mccl",
-   "licence": "Public domain",
-   "author": "F. L. McClintock",
-   "year": 1859
-  },
-  {
-   "id": "rae",
-   "title": "The melancholy fate of Sir John Franklin and his party, as disclosed in Dr. Rae's report",
-   "url": "https://archive.org/details/cu31924029879867",
-   "licence": "Public domain",
-   "author": "John Rae and others",
-   "year": 1854
-  },
-  {
-   "id": "gilder",
-   "title": "The Search for Franklin: A Narrative of the American Expedition under Lieutenant Schwatka",
-   "url": "https://archive.org/details/searchforfrankl00gildgoog",
-   "licence": "Public domain",
-   "author": "William H. Gilder",
-   "year": 1882
-  },
-  {
-   "id": "wiki-lost",
-   "title": "Wikipedia, Franklin's lost expedition",
-   "url": "https://en.wikipedia.org/wiki/Franklin%27s_lost_expedition",
-   "licence": "CC BY-SA 4.0 (facts only)"
-  },
-  {
-   "id": "wiki-erebus",
-   "title": "Wikipedia, HMS Erebus (1826)",
-   "url": "https://en.wikipedia.org/wiki/HMS_Erebus_(1826)",
-   "licence": "CC BY-SA 4.0 (facts only)"
-  },
-  {
-   "id": "wiki-terror",
-   "title": "Wikipedia, HMS Terror (1813)",
-   "url": "https://en.wikipedia.org/wiki/HMS_Terror_(1813)",
-   "licence": "CC BY-SA 4.0 (facts only)"
-  },
-  {
-   "id": "wikidata",
-   "title": "Wikidata, coordinate locations (P625)",
-   "url": "https://www.wikidata.org/",
-   "licence": "CC0 1.0"
-  }
- ],
- "legs": [
-  {
-   "id": "outward",
-   "mode": "sea",
-   "certainty": "approximate",
-   "source": "mcclintock",
-   "waypoints": [
+  "id": "franklin-northwest-passage-1845",
+  "name": "Franklin's last expedition",
+  "leader": "John Franklin",
+  "people": [
     {
-     "lon": 0.282,
-     "lat": 51.45,
-     "basis": "gazetteer",
-     "date": "1845-05-19",
-     "place": "Greenhithe",
-     "note": "Erebus and Terror sailed from the Thames with about two years of work ahead and provisions for longer.",
-     "stop": true,
-     "ref": "Wikipedia, Franklin's lost expedition",
-     "source": "wiki-lost",
-     "coordSource": "wikidata"
+      "name": "Francis Crozier",
+      "role": "captain of HMS Terror; led the survivors after Franklin's death"
     },
     {
-     "lon": 1.0,
-     "lat": 51.55,
-     "basis": "shaping"
+      "name": "James Fitzjames",
+      "role": "commander of HMS Erebus"
     },
     {
-     "lon": 2.0,
-     "lat": 52.0,
-     "basis": "shaping"
+      "name": "Graham Gore",
+      "role": "lieutenant, HMS Erebus"
     },
     {
-     "lon": 2.0,
-     "lat": 53.5,
-     "basis": "shaping"
+      "name": "Ahlangyah",
+      "role": "Netsilik witness who met survivors at Washington Bay"
     },
     {
-     "lon": -1.0,
-     "lat": 57.5,
-     "basis": "shaping"
+      "name": "Louie Kamookak",
+      "role": "Inuk historian who later collected oral accounts"
     },
     {
-     "lon": -3.299,
-     "lat": 58.961,
-     "basis": "gazetteer",
-     "date": "1845-05-31",
-     "place": "Stromness, Orkney",
-     "note": "Took on water and sent letters home.",
-     "ref": "Wikipedia, Franklin's lost expedition",
-     "source": "wiki-lost",
-     "coordSource": "wikidata"
-    },
-    {
-     "lon": -5.5,
-     "lat": 59.3,
-     "basis": "shaping"
-    },
-    {
-     "lon": -43.923,
-     "lat": 59.773,
-     "basis": "gazetteer",
-     "date": "1845-06",
-     "place": "Cape Farewell",
-     "ref": "Gilder, introduction (course set for Cape Farewell)",
-     "source": "gilder",
-     "coordSource": "wikidata"
-    },
-    {
-     "lon": -54.0,
-     "lat": 61.0,
-     "basis": "shaping"
-    },
-    {
-     "lon": -56.0,
-     "lat": 66.0,
-     "basis": "shaping"
-    },
-    {
-     "lon": -54.3,
-     "lat": 68.5,
-     "basis": "shaping"
-    },
-    {
-     "lon": -52.0,
-     "lat": 69.0,
-     "basis": "gazetteer",
-     "date": "1845-07-04",
-     "place": "Whalefish Islands, Disko Bay",
-     "note": "Stores were transferred and the last letters sent home. The point is that of Disko Bay, where the islets lie.",
-     "stop": true,
-     "ref": "Wikipedia, Franklin's lost expedition",
-     "source": "wiki-lost",
-     "coordSource": "wikidata"
-    },
-    {
-     "lon": -54.5,
-     "lat": 68.75,
-     "basis": "shaping"
-    },
-    {
-     "lon": -56.5,
-     "lat": 70.2,
-     "basis": "shaping"
-    },
-    {
-     "lon": -60.0,
-     "lat": 73.0,
-     "basis": "shaping"
-    },
-    {
-     "lon": -61.0,
-     "lat": 75.75,
-     "basis": "gazetteer",
-     "date": "1845-07",
-     "place": "Melville Bay",
-     "note": "Whalers who met the ships in late July 1845 were the last Europeans known to see them.",
-     "stop": true,
-     "ref": "McClintock, ch. XV (last intelligence, from whalers in Melville Bay)",
-     "source": "mcclintock",
-     "coordSource": "wikidata"
+      "name": "Sammy Kogvik",
+      "role": "Inuk Ranger whose account led to Terror"
     }
-   ]
-  },
-  {
-   "id": "cornwallis-circuit",
-   "mode": "sea",
-   "certainty": "approximate",
-   "source": "mcclintock",
-   "waypoints": [
+  ],
+  "ships": [
+    "HMS Erebus",
+    "HMS Terror"
+  ],
+  "startYear": 1845,
+  "endYear": 1848,
+  "regions": [
+    "arctic",
+    "north-america",
+    "atlantic",
+    "europe"
+  ],
+  "summary": "The Royal Navy sent Franklin in Erebus and Terror to complete a Northwest Passage. After a winter at Beechey Island the ships were trapped off King William Island in 1846 and abandoned in April 1848. A single note records this much. What followed is pieced together from Inuit testimony, searchers' finds and the wrecks, so the later routes here are conjecture. Inuit who saw the survivors and the ships gave searchers much of the evidence.",
+  "outcome": "None of the men came back. Erebus was found in 2014 and Terror in 2016, far south of where the note says they were left.",
+  "sources": [
     {
-     "lon": -61.0,
-     "lat": 75.75,
-     "basis": "gazetteer",
-     "date": "1845-07",
-     "place": "Melville Bay",
-     "note": "Whalers who met the ships in late July 1845 were the last Europeans known to see them.",
-     "stop": true,
-     "ref": "McClintock, ch. XV (last intelligence, from whalers in Melville Bay)",
-     "source": "mcclintock",
-     "coordSource": "wikidata"
+      "id": "mcclintock",
+      "title": "The Voyage of the 'Fox' in the Arctic Seas",
+      "url": "https://archive.org/details/voyageoffoxinarc59mccl",
+      "licence": "Public domain",
+      "author": "F. L. McClintock",
+      "year": 1859
     },
     {
-     "lon": -72.0,
-     "lat": 74.5,
-     "basis": "shaping"
+      "id": "rae",
+      "title": "The melancholy fate of Sir John Franklin and his party, as disclosed in Dr. Rae's report",
+      "url": "https://archive.org/details/cu31924029879867",
+      "licence": "Public domain",
+      "author": "John Rae and others",
+      "year": 1854
     },
     {
-     "lon": -84.0,
-     "lat": 74.217,
-     "basis": "gazetteer",
-     "date": "1845",
-     "place": "Lancaster Sound",
-     "ref": "McClintock, ch. XV",
-     "source": "mcclintock",
-     "coordSource": "wikidata"
+      "id": "gilder",
+      "title": "The Search for Franklin: A Narrative of the American Expedition under Lieutenant Schwatka",
+      "url": "https://archive.org/details/searchforfrankl00gildgoog",
+      "licence": "Public domain",
+      "author": "William H. Gilder",
+      "year": 1882
     },
     {
-     "lon": -89.0,
-     "lat": 74.3,
-     "basis": "shaping"
+      "id": "wiki-lost",
+      "title": "Wikipedia, Franklin's lost expedition",
+      "url": "https://en.wikipedia.org/wiki/Franklin%27s_lost_expedition",
+      "licence": "CC BY-SA 4.0 (facts only)"
     },
     {
-     "lon": -92.3,
-     "lat": 74.45,
-     "basis": "shaping"
+      "id": "wiki-erebus",
+      "title": "Wikipedia, HMS Erebus (1826)",
+      "url": "https://en.wikipedia.org/wiki/HMS_Erebus_(1826)",
+      "licence": "CC BY-SA 4.0 (facts only)"
     },
     {
-     "lon": -93.0,
-     "lat": 75.0,
-     "basis": "gazetteer",
-     "date": "1845",
-     "place": "Wellington Channel",
-     "note": "Franklin took the ships up this channel.",
-     "ref": "Victory Point record, McClintock ch. XV",
-     "source": "mcclintock",
-     "coordSource": "wikidata"
+      "id": "wiki-terror",
+      "title": "Wikipedia, HMS Terror (1813)",
+      "url": "https://en.wikipedia.org/wiki/HMS_Terror_(1813)",
+      "licence": "CC BY-SA 4.0 (facts only)"
     },
     {
-     "lon": -92.7,
-     "lat": 75.7,
-     "basis": "shaping"
-    },
-    {
-     "lon": -93.5,
-     "lat": 76.4,
-     "basis": "shaping"
-    },
-    {
-     "lon": -95.0,
-     "lat": 77.0,
-     "basis": "derived",
-     "date": "1845",
-     "note": "The record gives only latitude 77° N; longitude estimated in the channel north of Cornwallis Island.",
-     "ref": "Victory Point record, McClintock ch. XV"
-    },
-    {
-     "lon": -96.9,
-     "lat": 75.6,
-     "basis": "derived",
-     "date": "1845",
-     "note": "“Returned by the west side of Cornwallis Island”: position estimated between Cornwallis and Bathurst islands.",
-     "ref": "Victory Point record, McClintock ch. XV"
-    },
-    {
-     "lon": -96.3,
-     "lat": 74.6,
-     "basis": "shaping"
-    },
-    {
-     "lon": -94.5,
-     "lat": 74.45,
-     "basis": "shaping"
-    },
-    {
-     "lon": -92.3,
-     "lat": 74.5,
-     "basis": "shaping"
-    },
-    {
-     "lon": -91.654,
-     "lat": 74.724,
-     "basis": "logged",
-     "date": "1846",
-     "place": "Beechey Island",
-     "note": "First winter, 1845–46. The record misprints the years as 1846–47; McClintock points out the slip. Three men died and were buried here.",
-     "stop": true,
-     "ref": "Victory Point record, McClintock ch. XV, 74°43′28″ N, 91°39′15″ W"
+      "id": "wikidata",
+      "title": "Wikidata, coordinate locations (P625)",
+      "url": "https://www.wikidata.org/",
+      "licence": "CC0 1.0"
     }
-   ]
-  },
-  {
-   "id": "south-to-the-ice",
-   "mode": "sea",
-   "certainty": "conjectural",
-   "source": "mcclintock",
-   "waypoints": [
+  ],
+  "legs": [
     {
-     "lon": -91.654,
-     "lat": 74.724,
-     "basis": "logged",
-     "date": "1846",
-     "place": "Beechey Island",
-     "note": "First winter, 1845–46. The record misprints the years as 1846–47; McClintock points out the slip. Three men died and were buried here.",
-     "stop": true,
-     "ref": "Victory Point record, McClintock ch. XV, 74°43′28″ N, 91°39′15″ W"
+      "id": "outward",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "mcclintock",
+      "waypoints": [
+        {
+          "lon": 0.282,
+          "lat": 51.45,
+          "basis": "gazetteer",
+          "date": "1845-05-19",
+          "place": "Greenhithe",
+          "note": "Erebus and Terror sailed from the Thames with about two years of work ahead and provisions for longer.",
+          "stop": true,
+          "ref": "Wikipedia, Franklin's lost expedition",
+          "source": "wiki-lost",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 1.0,
+          "lat": 51.55,
+          "basis": "shaping"
+        },
+        {
+          "lon": 2.0,
+          "lat": 52.0,
+          "basis": "shaping"
+        },
+        {
+          "lon": 2.0,
+          "lat": 53.5,
+          "basis": "shaping"
+        },
+        {
+          "lon": -1.0,
+          "lat": 57.5,
+          "basis": "shaping"
+        },
+        {
+          "lon": -3.299,
+          "lat": 58.961,
+          "basis": "gazetteer",
+          "date": "1845-05-31",
+          "place": "Stromness, Orkney",
+          "note": "Took on water and sent letters home.",
+          "ref": "Wikipedia, Franklin's lost expedition",
+          "source": "wiki-lost",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -5.5,
+          "lat": 59.3,
+          "basis": "shaping"
+        },
+        {
+          "lon": -43.923,
+          "lat": 59.773,
+          "basis": "gazetteer",
+          "date": "1845-06",
+          "place": "Cape Farewell",
+          "ref": "Gilder, introduction (course set for Cape Farewell)",
+          "source": "gilder",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -54.0,
+          "lat": 61.0,
+          "basis": "shaping"
+        },
+        {
+          "lon": -56.0,
+          "lat": 66.0,
+          "basis": "shaping"
+        },
+        {
+          "lon": -54.3,
+          "lat": 68.5,
+          "basis": "shaping"
+        },
+        {
+          "lon": -52.0,
+          "lat": 69.0,
+          "basis": "gazetteer",
+          "date": "1845-07-04",
+          "place": "Whalefish Islands, Disko Bay",
+          "note": "Stores were transferred and the last letters sent home. The point is that of Disko Bay, where the islets lie.",
+          "stop": true,
+          "ref": "Wikipedia, Franklin's lost expedition",
+          "source": "wiki-lost",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -54.5,
+          "lat": 68.75,
+          "basis": "shaping"
+        },
+        {
+          "lon": -56.5,
+          "lat": 70.2,
+          "basis": "shaping"
+        },
+        {
+          "lon": -60.0,
+          "lat": 73.0,
+          "basis": "shaping"
+        },
+        {
+          "lon": -61.0,
+          "lat": 75.75,
+          "basis": "gazetteer",
+          "date": "1845-07",
+          "place": "Melville Bay",
+          "note": "Whalers who met the ships in late July 1845 were the last Europeans known to see them.",
+          "stop": true,
+          "ref": "McClintock, ch. XV (last intelligence, from whalers in Melville Bay)",
+          "source": "mcclintock",
+          "coordSource": "wikidata"
+        }
+      ]
     },
     {
-     "lon": -96.0,
-     "lat": 74.2,
-     "basis": "derived",
-     "date": "1846",
-     "note": "Course after Beechey Island is not recorded; inferred through Barrow Strait.",
-     "ref": "McClintock, ch. XV"
+      "id": "cornwallis-circuit",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "mcclintock",
+      "waypoints": [
+        {
+          "lon": -61.0,
+          "lat": 75.75,
+          "basis": "gazetteer",
+          "date": "1845-07",
+          "place": "Melville Bay",
+          "note": "Whalers who met the ships in late July 1845 were the last Europeans known to see them.",
+          "stop": true,
+          "ref": "McClintock, ch. XV (last intelligence, from whalers in Melville Bay)",
+          "source": "mcclintock",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -72.0,
+          "lat": 74.5,
+          "basis": "shaping"
+        },
+        {
+          "lon": -84.0,
+          "lat": 74.217,
+          "basis": "gazetteer",
+          "date": "1845",
+          "place": "Lancaster Sound",
+          "ref": "McClintock, ch. XV",
+          "source": "mcclintock",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -89.0,
+          "lat": 74.3,
+          "basis": "shaping"
+        },
+        {
+          "lon": -92.3,
+          "lat": 74.45,
+          "basis": "shaping"
+        },
+        {
+          "lon": -93.0,
+          "lat": 75.0,
+          "basis": "gazetteer",
+          "date": "1845",
+          "place": "Wellington Channel",
+          "note": "Franklin took the ships up this channel.",
+          "ref": "Victory Point record, McClintock ch. XV",
+          "source": "mcclintock",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -92.7,
+          "lat": 75.7,
+          "basis": "shaping"
+        },
+        {
+          "lon": -93.5,
+          "lat": 76.4,
+          "basis": "shaping"
+        },
+        {
+          "lon": -95.0,
+          "lat": 77.0,
+          "basis": "derived",
+          "date": "1845",
+          "note": "The record gives only latitude 77° N; longitude estimated in the channel north of Cornwallis Island.",
+          "ref": "Victory Point record, McClintock ch. XV"
+        },
+        {
+          "lon": -96.9,
+          "lat": 75.6,
+          "basis": "derived",
+          "date": "1845",
+          "note": "“Returned by the west side of Cornwallis Island”: position estimated between Cornwallis and Bathurst islands.",
+          "ref": "Victory Point record, McClintock ch. XV"
+        },
+        {
+          "lon": -96.3,
+          "lat": 74.6,
+          "basis": "shaping"
+        },
+        {
+          "lon": -94.5,
+          "lat": 74.45,
+          "basis": "shaping"
+        },
+        {
+          "lon": -92.3,
+          "lat": 74.5,
+          "basis": "shaping"
+        },
+        {
+          "lon": -91.654,
+          "lat": 74.724,
+          "basis": "logged",
+          "date": "1846",
+          "place": "Beechey Island",
+          "note": "First winter, 1845–46. The record misprints the years as 1846–47; McClintock points out the slip. Three men died and were buried here.",
+          "stop": true,
+          "ref": "Victory Point record, McClintock ch. XV, 74°43′28″ N, 91°39′15″ W"
+        }
+      ]
     },
     {
-     "lon": -96.5,
-     "lat": 73.0,
-     "basis": "gazetteer",
-     "date": "1846",
-     "place": "Peel Sound",
-     "note": "No record says which way the ships went. Peel Sound is the usual inference.",
-     "ref": "McClintock, ch. XV (route inferred)",
-     "source": "mcclintock",
-     "coordSource": "wikidata"
+      "id": "south-to-the-ice",
+      "mode": "sea",
+      "certainty": "conjectural",
+      "source": "mcclintock",
+      "waypoints": [
+        {
+          "lon": -91.654,
+          "lat": 74.724,
+          "basis": "logged",
+          "date": "1846",
+          "place": "Beechey Island",
+          "note": "First winter, 1845–46. The record misprints the years as 1846–47; McClintock points out the slip. Three men died and were buried here.",
+          "stop": true,
+          "ref": "Victory Point record, McClintock ch. XV, 74°43′28″ N, 91°39′15″ W"
+        },
+        {
+          "lon": -96.0,
+          "lat": 74.2,
+          "basis": "derived",
+          "date": "1846",
+          "note": "Course after Beechey Island is not recorded; inferred through Barrow Strait.",
+          "ref": "McClintock, ch. XV"
+        },
+        {
+          "lon": -96.5,
+          "lat": 73.0,
+          "basis": "gazetteer",
+          "date": "1846",
+          "place": "Peel Sound",
+          "note": "No record says which way the ships went. Peel Sound is the usual inference.",
+          "ref": "McClintock, ch. XV (route inferred)",
+          "source": "mcclintock",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -96.5,
+          "lat": 71.5,
+          "basis": "gazetteer",
+          "date": "1846",
+          "place": "Franklin Strait",
+          "ref": "McClintock, ch. XV (route inferred)",
+          "source": "mcclintock",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -98.383,
+          "lat": 70.083,
+          "basis": "logged",
+          "date": "1846-09-12",
+          "place": "Beset off King William Island",
+          "note": "Held in the ice from 12 September 1846; the record gives this as the 1846–47 winter position.",
+          "stop": true,
+          "ref": "Victory Point record, McClintock ch. XV, 70°05′ N, 98°23′ W"
+        }
+      ]
     },
     {
-     "lon": -96.5,
-     "lat": 71.5,
-     "basis": "gazetteer",
-     "date": "1846",
-     "place": "Franklin Strait",
-     "ref": "McClintock, ch. XV (route inferred)",
-     "source": "mcclintock",
-     "coordSource": "wikidata"
+      "id": "gore-party",
+      "mode": "ice",
+      "certainty": "approximate",
+      "source": "mcclintock",
+      "party": "Gore's sledge party",
+      "waypoints": [
+        {
+          "lon": -98.383,
+          "lat": 70.083,
+          "basis": "logged",
+          "date": "1847-05-24",
+          "place": "Beset off King William Island",
+          "note": "Gore's party set out from the ships. Their position that day is taken as the winter position.",
+          "ref": "Victory Point record, McClintock ch. XV (party left the ships 24 May 1847)"
+        },
+        {
+          "lon": -98.301,
+          "lat": 69.668,
+          "basis": "gazetteer",
+          "date": "1847-05-28",
+          "place": "Point Victory",
+          "note": "Lieutenant Graham Gore left the ships on 24 May with six men and deposited a note reporting all well. Franklin died on 11 June.",
+          "stop": true,
+          "ref": "Victory Point record, McClintock ch. XV",
+          "source": "mcclintock",
+          "coordSource": "wikidata"
+        }
+      ]
     },
     {
-     "lon": -98.383,
-     "lat": 70.083,
-     "basis": "logged",
-     "date": "1846-09-12",
-     "place": "Beset off King William Island",
-     "note": "Held in the ice from 12 September 1846; the record gives this as the 1846–47 winter position.",
-     "stop": true,
-     "ref": "Victory Point record, McClintock ch. XV, 70°05′ N, 98°23′ W"
+      "id": "beset-drift",
+      "mode": "ice",
+      "certainty": "approximate",
+      "source": "mcclintock",
+      "party": "The ships and the crews",
+      "waypoints": [
+        {
+          "lon": -98.383,
+          "lat": 70.083,
+          "basis": "logged",
+          "date": "1846-09-12",
+          "place": "Beset off King William Island",
+          "note": "Held in the ice from 12 September 1846; the record gives this as the 1846–47 winter position.",
+          "stop": true,
+          "ref": "Victory Point record, McClintock ch. XV, 70°05′ N, 98°23′ W"
+        },
+        {
+          "lon": -98.96,
+          "lat": 69.86,
+          "basis": "derived",
+          "date": "1848-04-22",
+          "place": "Ships deserted",
+          "note": "Five leagues NNW of the landing place, as the record puts it.",
+          "stop": true,
+          "ref": "Victory Point record, McClintock ch. XV"
+        }
+      ]
+    },
+    {
+      "id": "landing",
+      "mode": "ice",
+      "certainty": "documented",
+      "source": "mcclintock",
+      "party": "The ships and the crews",
+      "waypoints": [
+        {
+          "lon": -98.96,
+          "lat": 69.86,
+          "basis": "derived",
+          "date": "1848-04-22",
+          "place": "Ships deserted",
+          "note": "Five leagues NNW of the landing place, as the record puts it.",
+          "stop": true,
+          "ref": "Victory Point record, McClintock ch. XV"
+        },
+        {
+          "lon": -98.683,
+          "lat": 69.628,
+          "basis": "logged",
+          "date": "1848-04-25",
+          "place": "Crozier's landing",
+          "note": "105 men under Francis Crozier landed here. Nine officers and 15 men had already died. They meant to start next day for Back's Fish River.",
+          "stop": true,
+          "ref": "Victory Point record, McClintock ch. XV, 69°37′42″ N, 98°41′ W"
+        }
+      ]
+    },
+    {
+      "id": "march-south",
+      "mode": "land",
+      "certainty": "conjectural",
+      "source": "mcclintock",
+      "party": "The ships and the crews",
+      "waypoints": [
+        {
+          "lon": -98.683,
+          "lat": 69.628,
+          "basis": "logged",
+          "date": "1848-04-26",
+          "place": "Crozier's landing",
+          "note": "105 men under Francis Crozier landed here. Nine officers and 15 men had already died. They meant to start next day for Back's Fish River.",
+          "ref": "Victory Point record, McClintock ch. XV (start on the 26th for Back's Fish River)"
+        },
+        {
+          "lon": -99.412,
+          "lat": 69.145,
+          "basis": "logged",
+          "place": "Boat and sledge, Erebus Bay",
+          "note": "Found by Hobson and McClintock in 1859 with two skeletons. It pointed back towards the ships.",
+          "stop": true,
+          "ref": "McClintock, list of relics, boat at 69°08′43″ N, 99°24′42″ W",
+          "source": "mcclintock"
+        },
+        {
+          "lon": -98.95,
+          "lat": 68.9,
+          "basis": "gazetteer",
+          "place": "Terror Bay",
+          "note": "Ahlangyah, a Netsilik woman, told Schwatka's party in 1879 of a tent with many dead at the head of this bay.",
+          "ref": "Gilder, account of Ahlangyah",
+          "source": "gilder",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -98.334,
+          "lat": 68.801,
+          "basis": "gazetteer",
+          "place": "Washington Bay",
+          "note": "Ahlangyah recalled meeting ten men here hauling a boat on a sledge; her party camped beside them for five days and shared seal meat.",
+          "stop": true,
+          "ref": "Gilder, account of Ahlangyah",
+          "source": "gilder",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -96.6,
+          "lat": 68.2,
+          "basis": "gazetteer",
+          "place": "Starvation Cove",
+          "note": "Netsilik people told of a boat with skeletons and of records that were destroyed.",
+          "stop": true,
+          "ref": "Gilder, Schwatka's report",
+          "source": "gilder",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -95.877,
+          "lat": 68.3,
+          "basis": "gazetteer",
+          "place": "Point Ogle",
+          "note": "Inuit told John Rae in 1854 of about thirty bodies on the mainland and signs of cannibalism, near a great river.",
+          "ref": "Rae's report, 1854",
+          "source": "rae",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -96.083,
+          "lat": 67.817,
+          "basis": "gazetteer",
+          "place": "Montreal Island",
+          "note": "Relics of the expedition were traced to the mouth of the Great Fish (Back) River.",
+          "stop": true,
+          "ref": "Rae's report, 1854; McClintock ch. XIV",
+          "source": "rae",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "terror-to-wreck",
+      "mode": "sea",
+      "certainty": "conjectural",
+      "source": "wiki-terror",
+      "party": "The ships after they were deserted",
+      "waypoints": [
+        {
+          "lon": -98.96,
+          "lat": 69.86,
+          "basis": "derived",
+          "date": "1848-04-22",
+          "place": "Ships deserted",
+          "note": "Five leagues NNW of the landing place, as the record puts it.",
+          "stop": true,
+          "ref": "Victory Point record, McClintock ch. XV"
+        },
+        {
+          "lon": -99.9,
+          "lat": 69.7,
+          "basis": "shaping"
+        },
+        {
+          "lon": -100.0,
+          "lat": 69.0,
+          "basis": "shaping"
+        },
+        {
+          "lon": -99.5,
+          "lat": 68.75,
+          "basis": "shaping"
+        },
+        {
+          "lon": -98.95,
+          "lat": 68.9,
+          "basis": "gazetteer",
+          "place": "Wreck of HMS Terror, Terror Bay",
+          "note": "Found in 2016 after Sammy Kogvik, an Inuk Canadian Ranger, described a mast he had seen in the ice. Approximate position; the site is restricted. How and when she got there is unknown.",
+          "stop": true,
+          "ref": "Wikipedia, HMS Terror (1813); found September 2016",
+          "source": "wiki-terror",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "erebus-to-wreck",
+      "mode": "sea",
+      "certainty": "conjectural",
+      "source": "wiki-erebus",
+      "party": "The ships after they were deserted",
+      "waypoints": [
+        {
+          "lon": -98.96,
+          "lat": 69.86,
+          "basis": "derived",
+          "date": "1848-04-22",
+          "place": "Ships deserted",
+          "note": "Five leagues NNW of the landing place, as the record puts it.",
+          "stop": true,
+          "ref": "Victory Point record, McClintock ch. XV"
+        },
+        {
+          "lon": -100.1,
+          "lat": 69.6,
+          "basis": "shaping"
+        },
+        {
+          "lon": -101.0,
+          "lat": 69.0,
+          "basis": "shaping"
+        },
+        {
+          "lon": -100.2,
+          "lat": 68.4,
+          "basis": "shaping"
+        },
+        {
+          "lon": -98.751,
+          "lat": 68.184,
+          "basis": "gazetteer",
+          "place": "Wreck of HMS Erebus, Wilmot and Crampton Bay",
+          "note": "Found in 2014 where Inuit testimony, later gathered by historian Louie Kamookak and others, placed a ship. Approximate position; the site is restricted.",
+          "stop": true,
+          "ref": "Wikipedia, HMS Erebus (1826); found September 2014",
+          "source": "wiki-erebus",
+          "coordSource": "wikidata"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "id": "gore-party",
-   "mode": "ice",
-   "certainty": "approximate",
-   "source": "mcclintock",
-   "waypoints": [
-    {
-     "lon": -98.383,
-     "lat": 70.083,
-     "basis": "logged",
-     "date": "1847-05-24",
-     "place": "Beset off King William Island",
-     "note": "Gore's party set out from the ships. Their position that day is taken as the winter position.",
-     "ref": "Victory Point record, McClintock ch. XV (party left the ships 24 May 1847)"
-    },
-    {
-     "lon": -98.301,
-     "lat": 69.668,
-     "basis": "gazetteer",
-     "date": "1847-05-28",
-     "place": "Point Victory",
-     "note": "Lieutenant Graham Gore left the ships on 24 May with six men and deposited a note reporting all well. Franklin died on 11 June.",
-     "stop": true,
-     "ref": "Victory Point record, McClintock ch. XV",
-     "source": "mcclintock",
-     "coordSource": "wikidata"
-    }
-   ]
-  },
-  {
-   "id": "beset-drift",
-   "mode": "ice",
-   "certainty": "approximate",
-   "source": "mcclintock",
-   "waypoints": [
-    {
-     "lon": -98.383,
-     "lat": 70.083,
-     "basis": "logged",
-     "date": "1846-09-12",
-     "place": "Beset off King William Island",
-     "note": "Held in the ice from 12 September 1846; the record gives this as the 1846–47 winter position.",
-     "stop": true,
-     "ref": "Victory Point record, McClintock ch. XV, 70°05′ N, 98°23′ W"
-    },
-    {
-     "lon": -98.96,
-     "lat": 69.86,
-     "basis": "derived",
-     "date": "1848-04-22",
-     "place": "Ships deserted",
-     "note": "Five leagues NNW of the landing place, as the record puts it.",
-     "stop": true,
-     "ref": "Victory Point record, McClintock ch. XV"
-    }
-   ]
-  },
-  {
-   "id": "landing",
-   "mode": "ice",
-   "certainty": "documented",
-   "source": "mcclintock",
-   "waypoints": [
-    {
-     "lon": -98.96,
-     "lat": 69.86,
-     "basis": "derived",
-     "date": "1848-04-22",
-     "place": "Ships deserted",
-     "note": "Five leagues NNW of the landing place, as the record puts it.",
-     "stop": true,
-     "ref": "Victory Point record, McClintock ch. XV"
-    },
-    {
-     "lon": -98.683,
-     "lat": 69.628,
-     "basis": "logged",
-     "date": "1848-04-25",
-     "place": "Crozier's landing",
-     "note": "105 men under Francis Crozier landed here. Nine officers and 15 men had already died. They meant to start next day for Back's Fish River.",
-     "stop": true,
-     "ref": "Victory Point record, McClintock ch. XV, 69°37′42″ N, 98°41′ W"
-    }
-   ]
-  },
-  {
-   "id": "march-south",
-   "mode": "land",
-   "certainty": "conjectural",
-   "source": "mcclintock",
-   "waypoints": [
-    {
-     "lon": -98.683,
-     "lat": 69.628,
-     "basis": "logged",
-     "date": "1848-04-26",
-     "place": "Crozier's landing",
-     "note": "105 men under Francis Crozier landed here. Nine officers and 15 men had already died. They meant to start next day for Back's Fish River.",
-     "ref": "Victory Point record, McClintock ch. XV (start on the 26th for Back's Fish River)"
-    },
-    {
-     "lon": -99.412,
-     "lat": 69.145,
-     "basis": "logged",
-     "place": "Boat and sledge, Erebus Bay",
-     "note": "Found by Hobson and McClintock in 1859 with two skeletons. It pointed back towards the ships.",
-     "stop": true,
-     "ref": "McClintock, list of relics, boat at 69°08′43″ N, 99°24′42″ W",
-     "source": "mcclintock"
-    },
-    {
-     "lon": -98.95,
-     "lat": 68.9,
-     "basis": "gazetteer",
-     "place": "Terror Bay",
-     "note": "Ahlangyah, a Netsilik woman, told Schwatka's party in 1879 of a tent with many dead at the head of this bay.",
-     "ref": "Gilder, account of Ahlangyah",
-     "source": "gilder",
-     "coordSource": "wikidata"
-    },
-    {
-     "lon": -98.334,
-     "lat": 68.801,
-     "basis": "gazetteer",
-     "place": "Washington Bay",
-     "note": "Ahlangyah recalled meeting ten men here hauling a boat on a sledge; her party camped beside them for five days and shared seal meat.",
-     "stop": true,
-     "ref": "Gilder, account of Ahlangyah",
-     "source": "gilder",
-     "coordSource": "wikidata"
-    },
-    {
-     "lon": -96.6,
-     "lat": 68.2,
-     "basis": "gazetteer",
-     "place": "Starvation Cove",
-     "note": "Netsilik people told of a boat with skeletons and of records that were destroyed.",
-     "stop": true,
-     "ref": "Gilder, Schwatka's report",
-     "source": "gilder",
-     "coordSource": "wikidata"
-    },
-    {
-     "lon": -95.877,
-     "lat": 68.3,
-     "basis": "gazetteer",
-     "place": "Point Ogle",
-     "note": "Inuit told John Rae in 1854 of about thirty bodies on the mainland and signs of cannibalism, near a great river.",
-     "ref": "Rae's report, 1854",
-     "source": "rae",
-     "coordSource": "wikidata"
-    },
-    {
-     "lon": -96.083,
-     "lat": 67.817,
-     "basis": "gazetteer",
-     "place": "Montreal Island",
-     "note": "Relics of the expedition were traced to the mouth of the Great Fish (Back) River.",
-     "stop": true,
-     "ref": "Rae's report, 1854; McClintock ch. XIV",
-     "source": "rae",
-     "coordSource": "wikidata"
-    }
-   ]
-  },
-  {
-   "id": "terror-to-wreck",
-   "mode": "sea",
-   "certainty": "conjectural",
-   "source": "wiki-terror",
-   "waypoints": [
-    {
-     "lon": -98.96,
-     "lat": 69.86,
-     "basis": "derived",
-     "date": "1848-04-22",
-     "place": "Ships deserted",
-     "note": "Five leagues NNW of the landing place, as the record puts it.",
-     "stop": true,
-     "ref": "Victory Point record, McClintock ch. XV"
-    },
-    {
-     "lon": -99.9,
-     "lat": 69.7,
-     "basis": "shaping"
-    },
-    {
-     "lon": -100.0,
-     "lat": 69.0,
-     "basis": "shaping"
-    },
-    {
-     "lon": -99.5,
-     "lat": 68.75,
-     "basis": "shaping"
-    },
-    {
-     "lon": -98.95,
-     "lat": 68.9,
-     "basis": "gazetteer",
-     "place": "Wreck of HMS Terror, Terror Bay",
-     "note": "Found in 2016 after Sammy Kogvik, an Inuk Canadian Ranger, described a mast he had seen in the ice. Approximate position; the site is restricted. How and when she got there is unknown.",
-     "stop": true,
-     "ref": "Wikipedia, HMS Terror (1813); found September 2016",
-     "source": "wiki-terror",
-     "coordSource": "wikidata"
-    }
-   ]
-  },
-  {
-   "id": "erebus-to-wreck",
-   "mode": "sea",
-   "certainty": "conjectural",
-   "source": "wiki-erebus",
-   "waypoints": [
-    {
-     "lon": -98.96,
-     "lat": 69.86,
-     "basis": "derived",
-     "date": "1848-04-22",
-     "place": "Ships deserted",
-     "note": "Five leagues NNW of the landing place, as the record puts it.",
-     "stop": true,
-     "ref": "Victory Point record, McClintock ch. XV"
-    },
-    {
-     "lon": -100.1,
-     "lat": 69.6,
-     "basis": "shaping"
-    },
-    {
-     "lon": -101.0,
-     "lat": 69.0,
-     "basis": "shaping"
-    },
-    {
-     "lon": -100.2,
-     "lat": 68.4,
-     "basis": "shaping"
-    },
-    {
-     "lon": -98.751,
-     "lat": 68.184,
-     "basis": "gazetteer",
-     "place": "Wreck of HMS Erebus, Wilmot and Crampton Bay",
-     "note": "Found in 2014 where Inuit testimony, later gathered by historian Louie Kamookak and others, placed a ship. Approximate position; the site is restricted.",
-     "stop": true,
-     "ref": "Wikipedia, HMS Erebus (1826); found September 2014",
-     "source": "wiki-erebus",
-     "coordSource": "wikidata"
-    }
-   ]
-  }
- ]
+  ]
 }

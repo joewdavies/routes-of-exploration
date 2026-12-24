@@ -6,6 +6,7 @@
   "scripts": {
     "data": "node scripts/build-data.ts",
     "basemap": "node scripts/build-basemap.ts",
+    "social": "node scripts/social.ts",
     "dev": "npm run data && vite",
     "build": "npm run data && tsc && vite build",
     "preview": "vite preview",

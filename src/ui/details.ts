@@ -1,5 +1,6 @@
 import { eraOf } from '../data/eras.ts';
-import { formatDate } from '../data/format.ts';
+import { formatDate, uncertainty } from '../data/format.ts';
+import { stopsByParty } from '../data/stops.ts';
 import type { Expedition, ExpeditionSummary } from '../data/types.ts';
 import { byline, h, swatch } from './dom.ts';
 
@@ -44,27 +45,22 @@ export class Details {
   show(story: Expedition): void {
     this.playButton.setAttribute('data-needs-map', '');
     this.playButton.disabled = !this.hasMap;
-    const certainties = new Set(story.legs.map((l) => l.certainty));
-    // Parties that split up start from the same stop; list it once.
-    const listed = new Set<string>();
-    const stops = story.legs.flatMap((l) => l.waypoints).filter((w) => {
-      const key = `${w.place} ${w.date}`;
-      return w.stop && !listed.has(key) && listed.add(key);
-    });
+    const note = uncertainty(story);
     this.body.replaceChildren(
       h('p', { class: 'story' }, story.summary),
       h('p', { class: 'story' }, story.outcome),
-      certainties.size > 1 || !certainties.has('documented')
-        ? h('p', { class: 'quiet' }, uncertainty(certainties))
-        : '',
+      note ? h('p', { class: 'quiet' }, note) : '',
       story.ships.length > 0 ? h('p', {}, h('strong', {}, story.ships.length > 1 ? 'Ships ' : 'Ship '), story.ships.join(', ')) : '',
       h('h3', {}, 'Stops'),
-      h('ol', { class: 'stops' }, ...stops.map((w) =>
-        h('li', {},
-          h('button', { type: 'button', 'data-needs-map': true, disabled: !this.hasMap, onclick: () => this.actions.goTo(w.lon, w.lat) },
-            h('span', { class: 'place' }, w.place ?? 'At sea'),
-            w.date && h('span', { class: 'date' }, formatDate(w.date))),
-          w.note && h('p', {}, w.note)))),
+      ...stopsByParty(story).flatMap(({ party, stops }) => [
+        party ? h('h4', {}, party) : '',
+        h('ol', { class: 'stops' }, ...stops.map((w) =>
+          h('li', {},
+            h('button', { type: 'button', 'data-needs-map': true, disabled: !this.hasMap, onclick: () => this.actions.goTo(w.lon, w.lat) },
+              h('span', { class: 'place' }, w.place ?? 'At sea'),
+              w.date && h('span', { class: 'date' }, formatDate(w.date))),
+            w.note && h('p', {}, w.note)))),
+      ]),
       story.people.length > 0 ? h('h3', {}, 'People') : '',
       story.people.length > 0 ? h('ul', { class: 'people' }, ...story.people.map((p) => h('li', {}, h('strong', {}, p.name), `, ${p.role}`))) : '',
       h('h3', {}, 'Sources'),
@@ -91,14 +87,6 @@ export class Details {
     this.playButton.textContent = playing ? 'Stop' : 'Play journey';
     if (this.caption.textContent !== caption) this.caption.textContent = caption;
   }
-}
-
-function uncertainty(certainties: Set<string>): string {
-  const parts = [
-    certainties.has('approximate') && 'Dashed parts are approximate.',
-    certainties.has('conjectural') && 'Dotted parts are conjecture: our sources do not record the exact route.',
-  ];
-  return parts.filter(Boolean).join(' ');
 }
 
 function chevron(): SVGSVGElement {

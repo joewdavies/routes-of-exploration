@@ -20,13 +20,15 @@ npm run dev
 | `npm run e2e` | Browser tests in Chrome and WebKit; build first |
 | `npm run data` | Checks and compiles the expedition files |
 | `npm run basemap` | Rebuilds the land from Natural Earth |
+| `npm run social` | Redraws the preview image for shared links; run `npm run dev` first |
 
 Pushing to `main` builds the site and deploys it to GitHub Pages.
 
 ## Data
 
 One JSON file per expedition in [`data/expeditions`](data/expeditions), each with its sources and their licences. The rules are in
-[`data/README.md`](data/README.md): no coordinate from memory, a source for every point, and conjecture marked as such.
+[`data/README.md`](data/README.md): no coordinate from memory, a source for every place and position, and conjecture marked as such.
+Points that only take a line round a coast are ours and are marked `shaping`.
 
 To add one, write the file, run `node scripts/sea-route.ts <id>` to keep sea legs off the land, then
 `node scripts/build-data.ts --check <id>`.

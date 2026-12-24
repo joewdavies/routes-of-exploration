@@ -7,7 +7,7 @@
 *, ::before, ::after { box-sizing: border-box; }
 [hidden] { display: none !important; }
 body { margin: 0; height: 100dvh; overflow: hidden; }
-h1, h2, h3, p, ul, ol, fieldset { margin: 0; padding: 0; border: 0; }
+h1, h2, h3, h4, p, ul, ol, fieldset { margin: 0; padding: 0; border: 0; }
 ul, ol { list-style: none; }
 button, input { font: inherit; color: inherit; }
 button { padding: 0; border: 0; background: none; text-align: left; cursor: pointer; touch-action: manipulation; }
@@ -119,6 +119,7 @@ canvas:focus-visible { outline-offset: -4px; }
 .story { max-width: 62ch; margin-bottom: 12px; }
 .quiet { margin-bottom: 12px; color: var(--quiet); font-size: 15px; }
 .details h3 { margin: 22px 0 6px; font-size: 17px; }
+.details h4 { margin: 14px 0 4px; font-size: 16px; color: var(--quiet); }
 .stops li { position: relative; padding-left: 22px; }
 .stops li::before { content: ''; position: absolute; top: 18px; left: 1px; width: 9px; height: 9px; border-radius: 50%; background: var(--text); }
 .stops li:not(:last-child)::after { content: ''; position: absolute; top: 32px; bottom: -14px; left: 5px; border-left: 1px solid var(--line); }
