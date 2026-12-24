@@ -7,8 +7,10 @@ Single tracker for the project. Keep under a page; update at each handover.
 | Task | Owner | Status |
 |---|---|---|
 | 1. Foundation: schema, pipeline, polar rendering, Ross, Amundsen, Cook | lead | done, reviewed |
-| 2. Data: Franklin, Nansen, Zheng He, Ibn Battuta, Xuanzang, Lewis and Clark, Hokule'a | data agents | in progress |
-| 2. Sample: 10 expeditions, visual design, search, filters, selection. **Stop for Joe** | lead | next |
+| 2. Data: Franklin, Nansen, Lewis and Clark, Hōkūleʻa | data agents | done |
+| 2. Data: Zheng He, Ibn Battuta, Xuanzang | data agent | in progress |
+| 2. Visual design, search, filters, selection, playback | lead | built, in review |
+| 2. **Stop for Joe** with screenshots of the sample | lead | next |
 | 3. Scale to about 60 expeditions | - | waiting for Joe |
 | 4. Release: accessibility, SEO, copy, credits, deploy. **Ask before publishing** | - | - |
 
@@ -16,7 +18,8 @@ Single tracker for the project. Keep under a page; update at each handover.
 
 - `data/expeditions/*.json` -> `scripts/build-data.ts` (schema, checks, compile) -> `public/data` (not committed).
 - `public/data/land.json` is committed; rebuild with `npm run basemap`.
-- `src/geo` pure geometry. `src/map` all MapLibre code. `src/data/types.ts` the contract between build and app.
+- `src/geo` pure geometry. `src/map` all MapLibre code. `src/state` search, filters and URL. `src/ui` the interface.
+  `src/data/types.ts` is the contract between build and app; `src/main.ts` joins everything.
 - `npm run dev`, `npm run check` (lint, tests, types, build), `npm run e2e` (needs a build first).
 
 ## Decisions
@@ -34,7 +37,16 @@ Single tracker for the project. Keep under a page; update at each handover.
 - **Max zoom 9.** MapLibre's globe turns into Mercator at 11 to 12, and the data does not justify going closer.
 - **Pole marker** is an HTML button on the flat map, one per expedition and pole.
 - `basis` on every waypoint records how its coordinate was obtained; `shaping` points are never shown as stops.
-- Glyphs and labels wait for milestone 2, because the font is a design choice. Colours are placeholders until then.
+- **Look: deep water.** One petrol hue for space, sea, land and panel, so only the routes have colour. Era runs from ember
+  to ice (`src/data/eras.ts`); the five colours pass the colour-blind check in all pairs and 3:1 on sea, land and panel.
+- **Wordmark**: the name underlined with a solid, a dashed and a dotted line, the map's own code for certainty.
+- **Type**: Familjen Grotesk (OFL), one family, self-hosted. MapLibre draws its labels from the same files
+  (`font-faces`), so there are no glyph PBFs to build.
+- **Stop names are HTML** with their own placement (`src/geo/labels.ts`): symbol layers end at 85 degrees, so names on
+  either side of the limit could not avoid each other. Names along routes still use MapLibre's collision handling.
+- **Long routes** (over about 57 degrees across) are framed on the middle of their stops, not on the whole line.
+- Lines run straight between sourced positions. Curving them would look smoother but suggest knowledge we lack.
+- **Ocean crossings without an open track** may be joined end to end if marked approximate (Hōkūleʻa).
 - TypeScript 6.0, because typescript-eslint does not support 7 yet.
 - Browser tests use installed Chrome for real GPU timings. Playwright's full Chromium does not start on this machine.
 
@@ -42,5 +54,7 @@ Single tracker for the project. Keep under a page; update at each handover.
 
 - Amundsen's longitudes on the polar march are Framheim's meridian; the book prints only latitudes. Fram's course
   from Gough Island to 150 E is conjectural.
+- Franklin: Stromness and Whalefish dates are weakly sourced. Nansen's spring 1895 longitudes are kept as printed, about
+  6 degrees too far west. Lewis and Clark: straight lines between camps, not river bends.
 - Ross and Amundsen were checked against OCR text, not page scans.
 - MapLibre zoom rises with latitude, so the same zoom shows a far bigger globe at the poles: fit views by size.
