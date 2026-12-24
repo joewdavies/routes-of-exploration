@@ -1806,6 +1806,33 @@
           "stop": true
         },
         {
+          "lon": -124.17,
+          "lat": 53.076,
+          "basis": "derived",
+          "place": "Noon observation on the trail",
+          "date": "1793-07-10",
+          "note": "Latitude observed by Mackenzie; longitude estimated from his daily courses and distances between the West Road River and Bella Coola.",
+          "ref": "Mackenzie, Voyages from Montreal, vol. 2, 10 July 1793, latitude 53°4′32″N"
+        },
+        {
+          "lon": -125.3,
+          "lat": 52.983,
+          "basis": "derived",
+          "place": "Noon observation, 13 July",
+          "date": "1793-07-13",
+          "note": "Latitude observed by Mackenzie; longitude estimated from his daily courses and distances between the West Road River and Bella Coola.",
+          "ref": "Mackenzie, Voyages from Montreal, vol. 2, 13 July 1793, latitude 52°58′58″N"
+        },
+        {
+          "lon": -126.12,
+          "lat": 52.431,
+          "basis": "derived",
+          "place": "Friendly Village",
+          "date": "1793-07-18",
+          "note": "Latitude observed by Mackenzie; longitude is that of the Bella Coola valley at this latitude.",
+          "ref": "Mackenzie, Voyages from Montreal, vol. 2, 18 July 1793, latitude 52°25′52″N"
+        },
+        {
           "lon": -126.75,
           "lat": 52.367,
           "basis": "gazetteer",
@@ -1869,6 +1896,30 @@
           "date": "1793-07",
           "ref": "Mackenzie, Voyages from Montreal, vol. 2, ch. XI",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": -126.12,
+          "lat": 52.431,
+          "basis": "derived",
+          "place": "Friendly Village",
+          "note": "Latitude observed by Mackenzie; longitude is that of the Bella Coola valley at this latitude.",
+          "ref": "Mackenzie, Voyages from Montreal, vol. 2, 18 July 1793, latitude 52°25′52″N"
+        },
+        {
+          "lon": -125.3,
+          "lat": 52.983,
+          "basis": "derived",
+          "place": "Noon observation, 13 July",
+          "note": "Latitude observed by Mackenzie; longitude estimated from his daily courses and distances between the West Road River and Bella Coola.",
+          "ref": "Mackenzie, Voyages from Montreal, vol. 2, 13 July 1793, latitude 52°58′58″N"
+        },
+        {
+          "lon": -124.17,
+          "lat": 53.076,
+          "basis": "derived",
+          "place": "Noon observation on the trail",
+          "note": "Latitude observed by Mackenzie; longitude estimated from his daily courses and distances between the West Road River and Bella Coola.",
+          "ref": "Mackenzie, Voyages from Montreal, vol. 2, 10 July 1793, latitude 53°4′32″N"
         },
         {
           "lon": -122.867,

@@ -67,6 +67,347 @@
           "basis": "logged",
           "place": "Sesheke",
           "ref": "Missionary Travels, chapter 9, position of Sesheke"
+        }
+      ]
+    },
+    {
+      "id": "to-west-zambezi",
+      "mode": "river",
+      "certainty": "documented",
+      "source": "book",
+      "waypoints": [
+        {
+          "lon": 25.217,
+          "lat": -17.527,
+          "basis": "logged",
+          "place": "Sesheke",
+          "ref": "Missionary Travels, chapter 9, position of Sesheke"
+        },
+        {
+          "lon": 25.04,
+          "lat": -17.584,
+          "basis": "river"
+        },
+        {
+          "lon": 24.998,
+          "lat": -17.588,
+          "basis": "river"
+        },
+        {
+          "lon": 24.958,
+          "lat": -17.552,
+          "basis": "river"
+        },
+        {
+          "lon": 24.937,
+          "lat": -17.561,
+          "basis": "river"
+        },
+        {
+          "lon": 24.898,
+          "lat": -17.531,
+          "basis": "river"
+        },
+        {
+          "lon": 24.684,
+          "lat": -17.492,
+          "basis": "river"
+        },
+        {
+          "lon": 24.629,
+          "lat": -17.495,
+          "basis": "river"
+        },
+        {
+          "lon": 24.58,
+          "lat": -17.533,
+          "basis": "river"
+        },
+        {
+          "lon": 24.531,
+          "lat": -17.513,
+          "basis": "river"
+        },
+        {
+          "lon": 24.55,
+          "lat": -17.487,
+          "basis": "logged",
+          "place": "Sekhosi's town, Katonga",
+          "ref": "Missionary Travels, chapter 9, Sekhosi's village at Katonga, latitude 17°29′13″S, longitude 24°33′"
+        },
+        {
+          "lon": 24.523,
+          "lat": -17.508,
+          "basis": "river"
+        },
+        {
+          "lon": 24.388,
+          "lat": -17.471,
+          "basis": "river"
+        },
+        {
+          "lon": 24.321,
+          "lat": -17.489,
+          "basis": "river"
+        },
+        {
+          "lon": 24.238,
+          "lat": -17.478,
+          "basis": "river"
+        },
+        {
+          "lon": 24.23,
+          "lat": -17.435,
+          "basis": "river"
+        },
+        {
+          "lon": 24.161,
+          "lat": -17.357,
+          "basis": "river"
+        },
+        {
+          "lon": 24.149,
+          "lat": -17.266,
+          "basis": "river"
+        },
+        {
+          "lon": 24.152,
+          "lat": -17.288,
+          "basis": "derived",
+          "place": "Cataract of Nambwe",
+          "note": "Latitude printed in Livingstone's table of positions; longitude read off the mapped river at that latitude.",
+          "ref": "Missionary Travels, appendix table of positions: Cataract of Nambwe"
+        },
+        {
+          "lon": 24.149,
+          "lat": -17.266,
+          "basis": "river"
+        },
+        {
+          "lon": 24.098,
+          "lat": -17.2,
+          "basis": "river"
+        },
+        {
+          "lon": 24.023,
+          "lat": -17.028,
+          "basis": "river"
+        },
+        {
+          "lon": 23.992,
+          "lat": -17.014,
+          "basis": "river"
+        },
+        {
+          "lon": 23.971,
+          "lat": -16.971,
+          "basis": "river"
+        },
+        {
+          "lon": 23.922,
+          "lat": -16.945,
+          "basis": "river"
+        },
+        {
+          "lon": 23.924,
+          "lat": -16.942,
+          "basis": "derived",
+          "place": "Cataract of Bombwe",
+          "note": "Latitude printed in Livingstone's table of positions; longitude read off the mapped river at that latitude.",
+          "ref": "Missionary Travels, appendix table of positions: Cataract of Bombwe"
+        },
+        {
+          "lon": 23.922,
+          "lat": -16.945,
+          "basis": "river"
+        },
+        {
+          "lon": 23.788,
+          "lat": -16.819,
+          "basis": "river"
+        },
+        {
+          "lon": 23.808,
+          "lat": -16.831,
+          "basis": "derived",
+          "place": "Kale cataract",
+          "note": "Latitude printed in Livingstone's table of positions; longitude read off the mapped river at that latitude.",
+          "ref": "Missionary Travels, appendix table of positions: Kale cataract"
+        },
+        {
+          "lon": 23.788,
+          "lat": -16.819,
+          "basis": "river"
+        },
+        {
+          "lon": 23.621,
+          "lat": -16.67,
+          "basis": "river"
+        },
+        {
+          "lon": 23.58,
+          "lat": -16.67,
+          "basis": "river"
+        },
+        {
+          "lon": 23.553,
+          "lat": -16.637,
+          "basis": "river"
+        },
+        {
+          "lon": 23.55,
+          "lat": -16.647,
+          "basis": "derived",
+          "place": "Falls of Gonye",
+          "note": "Latitude printed; the printed longitude (23°55′E) lies about 35 km east of the river, so longitude is read off the mapped river.",
+          "ref": "Missionary Travels, appendix table of positions: Falls of Gonye"
+        },
+        {
+          "lon": 23.553,
+          "lat": -16.637,
+          "basis": "river"
+        },
+        {
+          "lon": 23.488,
+          "lat": -16.588,
+          "basis": "river"
+        },
+        {
+          "lon": 23.355,
+          "lat": -16.401,
+          "basis": "river"
+        },
+        {
+          "lon": 23.315,
+          "lat": -16.389,
+          "basis": "river"
+        },
+        {
+          "lon": 23.308,
+          "lat": -16.352,
+          "basis": "river"
+        },
+        {
+          "lon": 23.276,
+          "lat": -16.303,
+          "basis": "river"
+        },
+        {
+          "lon": 23.276,
+          "lat": -16.164,
+          "basis": "river"
+        },
+        {
+          "lon": 23.282,
+          "lat": -16.203,
+          "basis": "derived",
+          "place": "Nameta",
+          "note": "Latitude printed in Livingstone's table of positions; longitude read off the mapped river at that latitude.",
+          "ref": "Missionary Travels, appendix table of positions: Nameta"
+        },
+        {
+          "lon": 23.276,
+          "lat": -16.164,
+          "basis": "river"
+        },
+        {
+          "lon": 23.285,
+          "lat": -16.098,
+          "basis": "river"
+        },
+        {
+          "lon": 23.23,
+          "lat": -16.011,
+          "basis": "river"
+        },
+        {
+          "lon": 23.231,
+          "lat": -16.009,
+          "basis": "derived",
+          "place": "Seori sa Mei, the Island of Water",
+          "note": "Latitude printed in Livingstone's table of positions; longitude read off the mapped river at that latitude.",
+          "ref": "Missionary Travels, appendix table of positions: Seori sa Mei, the Island of Water"
+        },
+        {
+          "lon": 23.223,
+          "lat": -15.917,
+          "basis": "derived",
+          "place": "Town on Litofe island",
+          "note": "Latitude printed in Livingstone's table of positions; longitude read off the mapped river at that latitude.",
+          "ref": "Missionary Travels, appendix table of positions: Town on Litofe island"
+        },
+        {
+          "lon": 23.23,
+          "lat": -15.915,
+          "basis": "river"
+        },
+        {
+          "lon": 23.207,
+          "lat": -15.859,
+          "basis": "river"
+        },
+        {
+          "lon": 23.162,
+          "lat": -15.82,
+          "basis": "river"
+        },
+        {
+          "lon": 23.166,
+          "lat": -15.799,
+          "basis": "river"
+        },
+        {
+          "lon": 23.121,
+          "lat": -15.692,
+          "basis": "river"
+        },
+        {
+          "lon": 23.112,
+          "lat": -15.68,
+          "basis": "river"
+        },
+        {
+          "lon": 23.109,
+          "lat": -15.697,
+          "basis": "river"
+        },
+        {
+          "lon": 23.085,
+          "lat": -15.687,
+          "basis": "river"
+        },
+        {
+          "lon": 23.142,
+          "lat": -15.604,
+          "basis": "river"
+        },
+        {
+          "lon": 23.121,
+          "lat": -15.565,
+          "basis": "river"
+        },
+        {
+          "lon": 23.135,
+          "lat": -15.56,
+          "basis": "river"
+        },
+        {
+          "lon": 23.115,
+          "lat": -15.5,
+          "basis": "river"
+        },
+        {
+          "lon": 23.119,
+          "lat": -15.453,
+          "basis": "river"
+        },
+        {
+          "lon": 23.115,
+          "lat": -15.458,
+          "basis": "derived",
+          "place": "Loyela island, town of Mamochisane",
+          "note": "Latitude printed in Livingstone's table of positions; longitude read off the mapped river at that latitude.",
+          "ref": "Missionary Travels, appendix table of positions: Loyela island, town of Mamochisane"
         },
         {
           "lon": 23.098,
@@ -76,12 +417,330 @@
           "ref": "Missionary Travels, chapter 9, position of Naliele"
         },
         {
-          "lon": 23.594,
+          "lon": 23.064,
+          "lat": -15.411,
+          "basis": "river"
+        },
+        {
+          "lon": 23.039,
+          "lat": -15.389,
+          "basis": "river"
+        },
+        {
+          "lon": 23.039,
+          "lat": -15.368,
+          "basis": "river"
+        },
+        {
+          "lon": 22.998,
+          "lat": -15.347,
+          "basis": "river"
+        },
+        {
+          "lon": 22.969,
+          "lat": -15.313,
+          "basis": "river"
+        },
+        {
+          "lon": 22.998,
+          "lat": -15.306,
+          "basis": "river"
+        },
+        {
+          "lon": 22.965,
+          "lat": -15.243,
+          "basis": "river"
+        },
+        {
+          "lon": 22.936,
+          "lat": -15.224,
+          "basis": "river"
+        },
+        {
+          "lon": 22.928,
+          "lat": -15.186,
+          "basis": "river"
+        },
+        {
+          "lon": 22.964,
+          "lat": -15.108,
+          "basis": "river"
+        },
+        {
+          "lon": 22.943,
+          "lat": -15.039,
+          "basis": "river"
+        },
+        {
+          "lon": 22.954,
+          "lat": -14.988,
+          "basis": "river"
+        },
+        {
+          "lon": 22.954,
+          "lat": -14.983,
+          "basis": "derived",
+          "place": "Town of Libonta",
+          "note": "Latitude printed in Livingstone's table of positions; longitude read off the mapped river at that latitude.",
+          "ref": "Missionary Travels, appendix table of positions: Town of Libonta"
+        },
+        {
+          "lon": 22.954,
+          "lat": -14.988,
+          "basis": "river"
+        },
+        {
+          "lon": 22.977,
+          "lat": -14.898,
+          "basis": "river"
+        },
+        {
+          "lon": 23.019,
+          "lat": -14.861,
+          "basis": "river"
+        },
+        {
+          "lon": 23.012,
+          "lat": -14.816,
+          "basis": "river"
+        },
+        {
+          "lon": 23.068,
+          "lat": -14.693,
+          "basis": "river"
+        },
+        {
+          "lon": 23.066,
+          "lat": -14.638,
+          "basis": "river"
+        },
+        {
+          "lon": 23.068,
+          "lat": -14.635,
+          "basis": "derived",
+          "place": "Island of Tongane",
+          "note": "Latitude printed in Livingstone's table of positions; longitude read off the mapped river at that latitude.",
+          "ref": "Missionary Travels, appendix table of positions: Island of Tongane"
+        },
+        {
+          "lon": 23.066,
+          "lat": -14.638,
+          "basis": "river"
+        },
+        {
+          "lon": 23.158,
+          "lat": -14.501,
+          "basis": "river"
+        },
+        {
+          "lon": 23.167,
+          "lat": -14.441,
+          "basis": "river"
+        },
+        {
+          "lon": 23.223,
+          "lat": -14.395,
+          "basis": "river"
+        },
+        {
+          "lon": 23.223,
+          "lat": -14.332,
+          "basis": "river"
+        },
+        {
+          "lon": 23.218,
+          "lat": -14.335,
+          "basis": "derived",
+          "place": "Cowrie Island",
+          "note": "Latitude printed in Livingstone's table of positions; longitude read off the mapped river at that latitude.",
+          "ref": "Missionary Travels, appendix table of positions: Cowrie Island"
+        },
+        {
+          "lon": 23.213,
+          "lat": -14.316,
+          "basis": "derived",
+          "place": "Junction of the Loeti",
+          "note": "Latitude printed in Livingstone's table of positions; longitude read off the mapped river at that latitude.",
+          "ref": "Missionary Travels, appendix table of positions: Junction of the Loeti"
+        },
+        {
+          "lon": 23.204,
+          "lat": -14.291,
+          "basis": "river"
+        },
+        {
+          "lon": 23.183,
+          "lat": -14.208,
+          "basis": "river"
+        },
+        {
+          "lon": 23.2,
           "lat": -14.181,
-          "basis": "logged",
+          "basis": "derived",
           "place": "Confluence of the Leeba and Zambezi",
-          "date": "1853-12-27",
-          "ref": "Missionary Travels, 27 December, confluence of the Leeba and Leeambye"
+          "ref": "Missionary Travels, 27 December, confluence of the Leeba and Leeambye",
+          "note": "Latitude printed; the printed longitude (23°35′40″E) lies off the river, so longitude is read off the mapped river.",
+          "date": "1853-12-27"
+        },
+        {
+          "lon": 23.183,
+          "lat": -14.163,
+          "basis": "river"
+        },
+        {
+          "lon": 23.196,
+          "lat": -14.114,
+          "basis": "river"
+        },
+        {
+          "lon": 23.237,
+          "lat": -14.058,
+          "basis": "river"
+        },
+        {
+          "lon": 23.223,
+          "lat": -13.912,
+          "basis": "river"
+        },
+        {
+          "lon": 23.196,
+          "lat": -13.868,
+          "basis": "river"
+        },
+        {
+          "lon": 23.217,
+          "lat": -13.781,
+          "basis": "river"
+        },
+        {
+          "lon": 23.239,
+          "lat": -13.757,
+          "basis": "river"
+        },
+        {
+          "lon": 23.168,
+          "lat": -13.716,
+          "basis": "river"
+        },
+        {
+          "lon": 23.18,
+          "lat": -13.692,
+          "basis": "river"
+        },
+        {
+          "lon": 23.134,
+          "lat": -13.651,
+          "basis": "river"
+        },
+        {
+          "lon": 23.11,
+          "lat": -13.553,
+          "basis": "river"
+        },
+        {
+          "lon": 23.073,
+          "lat": -13.495,
+          "basis": "river"
+        },
+        {
+          "lon": 23.049,
+          "lat": -13.404,
+          "basis": "river"
+        },
+        {
+          "lon": 23.043,
+          "lat": -13.387,
+          "basis": "derived",
+          "place": "Makondo stream, entering the Leeba",
+          "note": "Latitude printed in Livingstone's table of positions; longitude read off the mapped river at that latitude.",
+          "ref": "Missionary Travels, appendix table of positions: Makondo stream, entering the Leeba"
+        },
+        {
+          "lon": 23.043,
+          "lat": -13.372,
+          "basis": "river"
+        },
+        {
+          "lon": 22.994,
+          "lat": -13.325,
+          "basis": "river"
+        },
+        {
+          "lon": 22.956,
+          "lat": -13.319,
+          "basis": "river"
+        },
+        {
+          "lon": 22.964,
+          "lat": -13.305,
+          "basis": "river"
+        },
+        {
+          "lon": 22.946,
+          "lat": -13.276,
+          "basis": "river"
+        },
+        {
+          "lon": 22.9,
+          "lat": -13.251,
+          "basis": "river"
+        },
+        {
+          "lon": 22.836,
+          "lat": -13.187,
+          "basis": "river"
+        },
+        {
+          "lon": 22.771,
+          "lat": -13.161,
+          "basis": "river"
+        },
+        {
+          "lon": 22.738,
+          "lat": -13.119,
+          "basis": "river"
+        },
+        {
+          "lon": 22.716,
+          "lat": -13.134,
+          "basis": "river"
+        },
+        {
+          "lon": 22.676,
+          "lat": -13.04,
+          "basis": "river"
+        },
+        {
+          "lon": 22.699,
+          "lat": -13.01,
+          "basis": "river"
+        },
+        {
+          "lon": 22.703,
+          "lat": -12.928,
+          "basis": "river"
+        },
+        {
+          "lon": 22.817,
+          "lat": -12.876,
+          "basis": "logged",
+          "place": "Nyamoana's village, where the Lofuje joins the Leeba",
+          "ref": "Missionary Travels, appendix table of positions: Nyamoana village"
+        }
+      ]
+    },
+    {
+      "id": "to-west-overland",
+      "mode": "land",
+      "certainty": "documented",
+      "source": "book",
+      "waypoints": [
+        {
+          "lon": 22.817,
+          "lat": -12.876,
+          "basis": "logged",
+          "place": "Nyamoana's village, where the Lofuje joins the Leeba",
+          "ref": "Missionary Travels, appendix table of positions: Nyamoana village"
         },
         {
           "lon": 22.783,
@@ -94,6 +753,39 @@
           "stop": true
         },
         {
+          "lon": 22.95,
+          "lat": -12.102,
+          "basis": "logged",
+          "place": "Village below the hill Peeri",
+          "date": "1854-02-01",
+          "ref": "Missionary Travels, appendix table of positions: village 2 miles N.W. of the Leeba"
+        },
+        {
+          "lon": 22.7,
+          "lat": -11.823,
+          "basis": "logged",
+          "place": "Soana Molopo's village",
+          "date": "1854-02-07",
+          "ref": "Missionary Travels, appendix table of positions: Soana Molopo"
+        },
+        {
+          "lon": 22.55,
+          "lat": -11.688,
+          "basis": "derived",
+          "place": "Quendende's village",
+          "date": "1854-02-11",
+          "ref": "Missionary Travels, appendix table of positions: Quendende",
+          "note": "Latitude printed in the table; longitude estimated between the villages before and after."
+        },
+        {
+          "lon": 22.45,
+          "lat": -11.597,
+          "basis": "logged",
+          "place": "Katema's town",
+          "ref": "Missionary Travels, Katema's town, latitude 11°35′49″S",
+          "date": "1854-02-17"
+        },
+        {
           "lon": 22.05,
           "lat": -11.517,
           "basis": "gazetteer",
@@ -102,11 +794,12 @@
           "coordSource": "wikidata"
         },
         {
-          "lon": 22.45,
-          "lat": -11.597,
+          "lon": 20.417,
+          "lat": -10.958,
           "basis": "logged",
-          "place": "Katema's town",
-          "ref": "Missionary Travels, Katema's town, latitude 11°35′49″S"
+          "place": "Banks of the Chihune",
+          "date": "1854-03-08",
+          "ref": "Missionary Travels, appendix table of positions: Chihune stream (longitude as corrected in the edition’s footnote)"
         },
         {
           "lon": 20.25,
@@ -133,11 +826,25 @@
           "stop": true
         },
         {
-          "lon": 15.5,
-          "lat": -9.704,
+          "lon": 17.45,
+          "lat": -9.71,
           "basis": "logged",
-          "place": "Pungo Andongo",
-          "ref": "Missionary Travels, Pungo Andongo, latitude 9°42′14″S"
+          "place": "Tala Mungongo",
+          "ref": "Missionary Travels, appendix table of positions: Tala Mungongo"
+        },
+        {
+          "lon": 16.983,
+          "lat": -9.629,
+          "basis": "logged",
+          "place": "Sanza, on the Quize",
+          "ref": "Missionary Travels, appendix table of positions: Sanza"
+        },
+        {
+          "lon": 15.383,
+          "lat": -9.276,
+          "basis": "logged",
+          "place": "Ambaca",
+          "ref": "Missionary Travels, appendix table of positions: Ambaca"
         },
         {
           "lon": 14.767,
@@ -177,18 +884,102 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 14.767,
+          "lat": -9.133,
+          "basis": "gazetteer",
+          "place": "Golungo Alto",
+          "ref": "Missionary Travels, left 24 May",
+          "coordSource": "wikidata",
+          "date": "1854-10"
+        },
+        {
+          "lon": 14.27,
+          "lat": -9.629,
+          "basis": "derived",
+          "place": "Massangano, a side trip to the meeting of the Lucalla and Cuanza",
+          "date": "1854-10-11",
+          "ref": "Missionary Travels, appendix table of positions: Massangano (latitude only)",
+          "note": "Latitude printed in the table; longitude estimated from the places around it."
+        },
+        {
+          "lon": 14.767,
+          "lat": -9.133,
+          "basis": "gazetteer",
+          "place": "Golungo Alto",
+          "ref": "Missionary Travels, left 24 May",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 15.383,
+          "lat": -9.276,
+          "basis": "logged",
+          "place": "Ambaca",
+          "date": "1854-12-06",
+          "ref": "Missionary Travels, appendix table of positions: Ambaca"
+        },
+        {
           "lon": 15.5,
           "lat": -9.704,
           "basis": "logged",
           "place": "Pungo Andongo",
-          "ref": "Missionary Travels, Pungo Andongo"
+          "ref": "Missionary Travels, Pungo Andongo, latitude 9°42′14″S",
+          "date": "1854-12-11"
+        },
+        {
+          "lon": 15.75,
+          "lat": -9.713,
+          "basis": "derived",
+          "place": "Candumba, on the Cuanza",
+          "date": "1855-01-02",
+          "ref": "Missionary Travels, appendix table of positions: Candumba, 15 miles E. of Pungo Andongo",
+          "note": "Latitude printed in the table; longitude estimated from the places around it."
+        },
+        {
+          "lon": 16.983,
+          "lat": -9.629,
+          "basis": "logged",
+          "place": "Sanza, on the Quize",
+          "date": "1855-01-07",
+          "ref": "Missionary Travels, appendix table of positions: Sanza"
+        },
+        {
+          "lon": 17.417,
+          "lat": -9.71,
+          "basis": "logged",
+          "place": "Source of the Quize",
+          "date": "1855-01-10",
+          "ref": "Missionary Travels, appendix table of positions: Banks of the Quize"
+        },
+        {
+          "lon": 17.45,
+          "lat": -9.71,
+          "basis": "logged",
+          "place": "Tala Mungongo",
+          "date": "1855-01-11",
+          "ref": "Missionary Travels, appendix table of positions: Tala Mungongo"
         },
         {
           "lon": 17.817,
           "lat": -9.625,
           "basis": "logged",
           "place": "Cassange",
-          "ref": "Missionary Travels, Cassange"
+          "ref": "Missionary Travels, Cassange, latitude 9°37′30″S"
+        },
+        {
+          "lon": 19.7,
+          "lat": -10.167,
+          "basis": "logged",
+          "place": "River Chikapa",
+          "date": "1855-03-25",
+          "ref": "Missionary Travels, chapter 23, River Chikapa, latitude 10°10′S, longitude 19°42′E"
+        },
+        {
+          "lon": 20.226,
+          "lat": -9.633,
+          "basis": "logged",
+          "place": "River Moamba",
+          "date": "1855-05-07",
+          "ref": "Missionary Travels, chapter 23, River Moamba, latitude 9°38′S, longitude 20°13′34″E"
         },
         {
           "lon": 20.522,
@@ -211,23 +1002,556 @@
           "lat": -11.517,
           "basis": "gazetteer",
           "place": "Lake Dilolo",
-          "ref": "Missionary Travels, chapter 24",
-          "coordSource": "wikidata"
+          "ref": "Missionary Travels, chapter 17",
+          "coordSource": "wikidata",
+          "date": "1855-06-13"
+        },
+        {
+          "lon": 22.3,
+          "lat": -11.682,
+          "basis": "logged",
+          "place": "Banks of the Lovoa",
+          "date": "1855-06-20",
+          "ref": "Missionary Travels, appendix table of positions: Banks of the Lovoa (latitude only)"
         },
         {
           "lon": 22.783,
           "lat": -12.626,
-          "basis": "logged",
+          "basis": "derived",
           "place": "Shinte's town",
-          "date": "1855",
-          "ref": "Missionary Travels, Shinte's town"
+          "ref": "Missionary Travels, Shinte's town, latitude 12°37′35″S, longitude 22°47′E",
+          "date": "1855-07-03",
+          "note": "Latitude printed in the table; longitude estimated from the places around it."
         },
         {
-          "lon": 23.594,
-          "lat": -14.181,
+          "lon": 22.817,
+          "lat": -12.876,
           "basis": "logged",
+          "place": "Nyamoana's village, where the Lofuje joins the Leeba",
+          "ref": "Missionary Travels, appendix table of positions: Nyamoana village",
+          "date": "1855-07-07"
+        }
+      ]
+    },
+    {
+      "id": "return-zambezi",
+      "mode": "river",
+      "certainty": "documented",
+      "source": "book",
+      "waypoints": [
+        {
+          "lon": 22.817,
+          "lat": -12.876,
+          "basis": "logged",
+          "place": "Nyamoana's village, where the Lofuje joins the Leeba",
+          "ref": "Missionary Travels, appendix table of positions: Nyamoana village",
+          "date": "1855-07-07"
+        },
+        {
+          "lon": 22.703,
+          "lat": -12.928,
+          "basis": "river"
+        },
+        {
+          "lon": 22.699,
+          "lat": -13.01,
+          "basis": "river"
+        },
+        {
+          "lon": 22.676,
+          "lat": -13.04,
+          "basis": "river"
+        },
+        {
+          "lon": 22.7,
+          "lat": -13.112,
+          "basis": "river"
+        },
+        {
+          "lon": 22.716,
+          "lat": -13.134,
+          "basis": "river"
+        },
+        {
+          "lon": 22.738,
+          "lat": -13.119,
+          "basis": "river"
+        },
+        {
+          "lon": 22.751,
+          "lat": -13.126,
+          "basis": "river"
+        },
+        {
+          "lon": 22.771,
+          "lat": -13.161,
+          "basis": "river"
+        },
+        {
+          "lon": 22.836,
+          "lat": -13.187,
+          "basis": "river"
+        },
+        {
+          "lon": 22.9,
+          "lat": -13.251,
+          "basis": "river"
+        },
+        {
+          "lon": 22.946,
+          "lat": -13.276,
+          "basis": "river"
+        },
+        {
+          "lon": 22.964,
+          "lat": -13.305,
+          "basis": "river"
+        },
+        {
+          "lon": 22.956,
+          "lat": -13.319,
+          "basis": "river"
+        },
+        {
+          "lon": 22.994,
+          "lat": -13.325,
+          "basis": "river"
+        },
+        {
+          "lon": 23.034,
+          "lat": -13.359,
+          "basis": "river"
+        },
+        {
+          "lon": 23.134,
+          "lat": -13.651,
+          "basis": "river"
+        },
+        {
+          "lon": 23.177,
+          "lat": -13.684,
+          "basis": "river"
+        },
+        {
+          "lon": 23.168,
+          "lat": -13.716,
+          "basis": "river"
+        },
+        {
+          "lon": 23.239,
+          "lat": -13.757,
+          "basis": "river"
+        },
+        {
+          "lon": 23.217,
+          "lat": -13.781,
+          "basis": "river"
+        },
+        {
+          "lon": 23.196,
+          "lat": -13.868,
+          "basis": "river"
+        },
+        {
+          "lon": 23.223,
+          "lat": -13.912,
+          "basis": "river"
+        },
+        {
+          "lon": 23.237,
+          "lat": -14.058,
+          "basis": "river"
+        },
+        {
+          "lon": 23.196,
+          "lat": -14.114,
+          "basis": "river"
+        },
+        {
+          "lon": 23.183,
+          "lat": -14.163,
+          "basis": "river"
+        },
+        {
+          "lon": 23.2,
+          "lat": -14.181,
+          "basis": "derived",
           "place": "Confluence of the Leeba and Zambezi",
-          "ref": "Missionary Travels, confluence of the Leeba"
+          "ref": "Missionary Travels, 27 December, confluence of the Leeba and Leeambye",
+          "note": "Latitude printed; the printed longitude (23°35′40″E) lies off the river, so longitude is read off the mapped river."
+        },
+        {
+          "lon": 23.183,
+          "lat": -14.208,
+          "basis": "river"
+        },
+        {
+          "lon": 23.23,
+          "lat": -14.378,
+          "basis": "river"
+        },
+        {
+          "lon": 23.167,
+          "lat": -14.441,
+          "basis": "river"
+        },
+        {
+          "lon": 23.158,
+          "lat": -14.501,
+          "basis": "river"
+        },
+        {
+          "lon": 23.066,
+          "lat": -14.638,
+          "basis": "river"
+        },
+        {
+          "lon": 23.068,
+          "lat": -14.693,
+          "basis": "river"
+        },
+        {
+          "lon": 23.012,
+          "lat": -14.816,
+          "basis": "river"
+        },
+        {
+          "lon": 23.019,
+          "lat": -14.861,
+          "basis": "river"
+        },
+        {
+          "lon": 22.977,
+          "lat": -14.898,
+          "basis": "river"
+        },
+        {
+          "lon": 22.944,
+          "lat": -15.019,
+          "basis": "river"
+        },
+        {
+          "lon": 22.964,
+          "lat": -15.108,
+          "basis": "river"
+        },
+        {
+          "lon": 22.928,
+          "lat": -15.186,
+          "basis": "river"
+        },
+        {
+          "lon": 22.936,
+          "lat": -15.224,
+          "basis": "river"
+        },
+        {
+          "lon": 22.965,
+          "lat": -15.243,
+          "basis": "river"
+        },
+        {
+          "lon": 22.998,
+          "lat": -15.306,
+          "basis": "river"
+        },
+        {
+          "lon": 22.969,
+          "lat": -15.313,
+          "basis": "river"
+        },
+        {
+          "lon": 22.998,
+          "lat": -15.347,
+          "basis": "river"
+        },
+        {
+          "lon": 23.039,
+          "lat": -15.368,
+          "basis": "river"
+        },
+        {
+          "lon": 23.039,
+          "lat": -15.389,
+          "basis": "river"
+        },
+        {
+          "lon": 23.064,
+          "lat": -15.411,
+          "basis": "river"
+        },
+        {
+          "lon": 23.098,
+          "lat": -15.405,
+          "basis": "logged",
+          "place": "Naliele, Barotse valley",
+          "ref": "Missionary Travels, chapter 9, position of Naliele"
+        },
+        {
+          "lon": 23.111,
+          "lat": -15.436,
+          "basis": "river"
+        },
+        {
+          "lon": 23.135,
+          "lat": -15.56,
+          "basis": "river"
+        },
+        {
+          "lon": 23.121,
+          "lat": -15.565,
+          "basis": "river"
+        },
+        {
+          "lon": 23.142,
+          "lat": -15.604,
+          "basis": "river"
+        },
+        {
+          "lon": 23.085,
+          "lat": -15.687,
+          "basis": "river"
+        },
+        {
+          "lon": 23.109,
+          "lat": -15.697,
+          "basis": "river"
+        },
+        {
+          "lon": 23.112,
+          "lat": -15.68,
+          "basis": "river"
+        },
+        {
+          "lon": 23.121,
+          "lat": -15.692,
+          "basis": "river"
+        },
+        {
+          "lon": 23.166,
+          "lat": -15.799,
+          "basis": "river"
+        },
+        {
+          "lon": 23.162,
+          "lat": -15.82,
+          "basis": "river"
+        },
+        {
+          "lon": 23.224,
+          "lat": -15.888,
+          "basis": "river"
+        },
+        {
+          "lon": 23.223,
+          "lat": -15.943,
+          "basis": "river"
+        },
+        {
+          "lon": 23.245,
+          "lat": -15.982,
+          "basis": "river"
+        },
+        {
+          "lon": 23.23,
+          "lat": -16.011,
+          "basis": "river"
+        },
+        {
+          "lon": 23.285,
+          "lat": -16.098,
+          "basis": "river"
+        },
+        {
+          "lon": 23.278,
+          "lat": -16.313,
+          "basis": "river"
+        },
+        {
+          "lon": 23.308,
+          "lat": -16.352,
+          "basis": "river"
+        },
+        {
+          "lon": 23.315,
+          "lat": -16.389,
+          "basis": "river"
+        },
+        {
+          "lon": 23.355,
+          "lat": -16.401,
+          "basis": "river"
+        },
+        {
+          "lon": 23.488,
+          "lat": -16.588,
+          "basis": "river"
+        },
+        {
+          "lon": 23.553,
+          "lat": -16.637,
+          "basis": "river"
+        },
+        {
+          "lon": 23.55,
+          "lat": -16.647,
+          "basis": "derived",
+          "place": "Falls of Gonye",
+          "note": "Latitude printed; the printed longitude (23°55′E) lies about 35 km east of the river, so longitude is read off the mapped river.",
+          "ref": "Missionary Travels, appendix table of positions: Falls of Gonye",
+          "date": "1855-08-19"
+        },
+        {
+          "lon": 23.553,
+          "lat": -16.637,
+          "basis": "river"
+        },
+        {
+          "lon": 23.58,
+          "lat": -16.67,
+          "basis": "river"
+        },
+        {
+          "lon": 23.621,
+          "lat": -16.67,
+          "basis": "river"
+        },
+        {
+          "lon": 23.649,
+          "lat": -16.706,
+          "basis": "river"
+        },
+        {
+          "lon": 23.771,
+          "lat": -16.792,
+          "basis": "river"
+        },
+        {
+          "lon": 23.906,
+          "lat": -16.933,
+          "basis": "river"
+        },
+        {
+          "lon": 23.971,
+          "lat": -16.971,
+          "basis": "river"
+        },
+        {
+          "lon": 23.992,
+          "lat": -17.014,
+          "basis": "river"
+        },
+        {
+          "lon": 24.035,
+          "lat": -17.047,
+          "basis": "river"
+        },
+        {
+          "lon": 24.067,
+          "lat": -17.125,
+          "basis": "derived",
+          "place": "Meeting of the Njoko and Zambezi",
+          "date": "1855-08-22",
+          "note": "Latitude printed in Livingstone's table of positions; longitude read off the mapped river at that latitude.",
+          "ref": "Missionary Travels, appendix table of positions: Njoko confluence"
+        },
+        {
+          "lon": 24.098,
+          "lat": -17.2,
+          "basis": "river"
+        },
+        {
+          "lon": 24.149,
+          "lat": -17.266,
+          "basis": "river"
+        },
+        {
+          "lon": 24.161,
+          "lat": -17.357,
+          "basis": "river"
+        },
+        {
+          "lon": 24.23,
+          "lat": -17.435,
+          "basis": "river"
+        },
+        {
+          "lon": 24.238,
+          "lat": -17.478,
+          "basis": "river"
+        },
+        {
+          "lon": 24.321,
+          "lat": -17.489,
+          "basis": "river"
+        },
+        {
+          "lon": 24.388,
+          "lat": -17.471,
+          "basis": "river"
+        },
+        {
+          "lon": 24.571,
+          "lat": -17.533,
+          "basis": "river"
+        },
+        {
+          "lon": 24.629,
+          "lat": -17.495,
+          "basis": "river"
+        },
+        {
+          "lon": 24.684,
+          "lat": -17.492,
+          "basis": "river"
+        },
+        {
+          "lon": 24.898,
+          "lat": -17.531,
+          "basis": "river"
+        },
+        {
+          "lon": 24.937,
+          "lat": -17.561,
+          "basis": "river"
+        },
+        {
+          "lon": 24.958,
+          "lat": -17.552,
+          "basis": "river"
+        },
+        {
+          "lon": 24.998,
+          "lat": -17.588,
+          "basis": "river"
+        },
+        {
+          "lon": 25.04,
+          "lat": -17.584,
+          "basis": "river"
+        },
+        {
+          "lon": 25.217,
+          "lat": -17.527,
+          "basis": "logged",
+          "place": "Sesheke",
+          "ref": "Missionary Travels, chapter 9, position of Sesheke",
+          "date": "1855-08-31"
+        }
+      ]
+    },
+    {
+      "id": "return-linyanti",
+      "mode": "land",
+      "certainty": "documented",
+      "source": "book",
+      "waypoints": [
+        {
+          "lon": 25.217,
+          "lat": -17.527,
+          "basis": "logged",
+          "place": "Sesheke",
+          "ref": "Missionary Travels, chapter 9, position of Sesheke"
         },
         {
           "lon": 23.836,
@@ -256,6 +1580,101 @@
           "ref": "Missionary Travels, left 3 November 1855"
         },
         {
+          "lon": 25.217,
+          "lat": -17.527,
+          "basis": "logged",
+          "place": "Sesheke",
+          "ref": "Missionary Travels, chapter 9, position of Sesheke",
+          "date": "1855-11"
+        }
+      ]
+    },
+    {
+      "id": "to-east-zambezi",
+      "mode": "river",
+      "certainty": "documented",
+      "source": "book",
+      "waypoints": [
+        {
+          "lon": 25.217,
+          "lat": -17.527,
+          "basis": "logged",
+          "place": "Sesheke",
+          "ref": "Missionary Travels, chapter 9, position of Sesheke",
+          "date": "1855-11-13"
+        },
+        {
+          "lon": 25.138,
+          "lat": -17.686,
+          "basis": "river"
+        },
+        {
+          "lon": 25.161,
+          "lat": -17.729,
+          "basis": "river"
+        },
+        {
+          "lon": 25.214,
+          "lat": -17.759,
+          "basis": "river"
+        },
+        {
+          "lon": 25.223,
+          "lat": -17.783,
+          "basis": "gazetteer",
+          "place": "Mparia, the island at the Chobe confluence",
+          "ref": "Missionary Travels, chapter 26",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 25.242,
+          "lat": -17.77,
+          "basis": "river"
+        },
+        {
+          "lon": 25.315,
+          "lat": -17.832,
+          "basis": "river"
+        },
+        {
+          "lon": 25.42,
+          "lat": -17.855,
+          "basis": "river"
+        },
+        {
+          "lon": 25.516,
+          "lat": -17.862,
+          "basis": "river"
+        },
+        {
+          "lon": 25.657,
+          "lat": -17.814,
+          "basis": "river"
+        },
+        {
+          "lon": 25.683,
+          "lat": -17.865,
+          "basis": "logged",
+          "place": "Kalai island, above the falls",
+          "date": "1855-11-18",
+          "ref": "Missionary Travels, appendix table of positions: Kalai"
+        }
+      ]
+    },
+    {
+      "id": "to-east-overland",
+      "mode": "land",
+      "certainty": "documented",
+      "source": "book",
+      "waypoints": [
+        {
+          "lon": 25.683,
+          "lat": -17.865,
+          "basis": "logged",
+          "place": "Kalai island, above the falls",
+          "ref": "Missionary Travels, appendix table of positions: Kalai"
+        },
+        {
           "lon": 25.858,
           "lat": -17.925,
           "basis": "gazetteer",
@@ -267,11 +1686,78 @@
           "stop": true
         },
         {
+          "lon": 25.917,
+          "lat": -17.752,
+          "basis": "logged",
+          "place": "Lekone rivulet",
+          "date": "1855-11-20",
+          "ref": "Missionary Travels, appendix table of positions: Lekone"
+        },
+        {
+          "lon": 26.75,
+          "lat": -16.933,
+          "basis": "logged",
+          "place": "Dela rivulet, called Mozuma",
+          "date": "1855-12-02",
+          "ref": "Missionary Travels, appendix table of positions: Dela"
+        },
+        {
+          "lon": 27.3,
+          "lat": -16.456,
+          "basis": "derived",
+          "place": "Kise Kise hills",
+          "date": "1855-12-03",
+          "ref": "Missionary Travels, appendix table of positions: Kise Kise Hills (latitude only)",
+          "note": "Latitude printed in the table; longitude estimated along the route."
+        },
+        {
+          "lon": 27.7,
+          "lat": -16.19,
+          "basis": "derived",
+          "place": "Nakachinto rivulet",
+          "date": "1855-12-11",
+          "ref": "Missionary Travels, appendix table of positions: Nakachinto (latitude only)",
+          "note": "Latitude printed in the table; longitude estimated along the route."
+        },
+        {
+          "lon": 28.167,
+          "lat": -16.05,
+          "basis": "logged",
+          "place": "Elephant's Grave",
+          "date": "1855-12-14",
+          "ref": "Missionary Travels, appendix table of positions: Elephant’s Grave (printed as doubtful)"
+        },
+        {
           "lon": 28.367,
           "lat": -15.805,
           "basis": "logged",
           "place": "Semalembue's",
           "ref": "Missionary Travels, gorge beside Semalembue, latitude 15°48′19″S"
+        },
+        {
+          "lon": 28.933,
+          "lat": -15.817,
+          "basis": "logged",
+          "place": "Kambare rivulet",
+          "date": "1855-12-29",
+          "ref": "Missionary Travels, appendix table of positions: Kambare (longitude as corrected in the footnote)"
+        },
+        {
+          "lon": 29.05,
+          "lat": -15.847,
+          "basis": "derived",
+          "place": "Zambezi below the Kafue confluence",
+          "date": "1855-12-30",
+          "ref": "Missionary Travels, appendix table of positions: banks of Zambesi below confluence (latitude only)",
+          "note": "Latitude printed in the table; longitude estimated along the route."
+        },
+        {
+          "lon": 30.367,
+          "lat": -15.616,
+          "basis": "logged",
+          "place": "Ma-Mburuma's village",
+          "date": "1856-01-12",
+          "ref": "Missionary Travels, appendix table of positions: Ma-Mburuma"
         },
         {
           "lon": 30.539,
@@ -280,6 +1766,37 @@
           "place": "Zumbo",
           "date": "1856-01",
           "ref": "Missionary Travels, ruined church at Zumbo"
+        },
+        {
+          "lon": 30.867,
+          "lat": -15.643,
+          "basis": "logged",
+          "place": "Chilonda's village",
+          "date": "1856-01-20",
+          "ref": "Missionary Travels, appendix table of positions: Chilonda"
+        },
+        {
+          "lon": 31.017,
+          "lat": -15.643,
+          "basis": "logged",
+          "place": "Zingesi sand-river",
+          "ref": "Missionary Travels, chapter 30, the Zingesi, latitude 15°38′34″S, longitude 31°1′E"
+        },
+        {
+          "lon": 31.775,
+          "lat": -15.653,
+          "basis": "logged",
+          "place": "Opposite the hill Pinkwe",
+          "date": "1856-02-07",
+          "ref": "Missionary Travels, appendix table of positions: Pinkwe (longitude as corrected in the footnote)"
+        },
+        {
+          "lon": 31.933,
+          "lat": -15.759,
+          "basis": "logged",
+          "place": "Moshua rivulet",
+          "date": "1856-02-09",
+          "ref": "Missionary Travels, appendix table of positions: Moshua (longitude as corrected in the footnote)"
         },
         {
           "lon": 32.533,
@@ -298,6 +1815,105 @@
           "note": "He left most of the Kololo here, promising to come back for them.",
           "ref": "Missionary Travels, commandant's house at Tete, March 1856",
           "stop": true
+        }
+      ]
+    },
+    {
+      "id": "to-east-lower",
+      "mode": "river",
+      "certainty": "documented",
+      "source": "book",
+      "waypoints": [
+        {
+          "lon": 33.467,
+          "lat": -16.151,
+          "basis": "logged",
+          "place": "Tete",
+          "ref": "Missionary Travels, commandant's house at Tete, March 1856",
+          "date": "1856-04-22"
+        },
+        {
+          "lon": 33.511,
+          "lat": -16.134,
+          "basis": "river"
+        },
+        {
+          "lon": 33.589,
+          "lat": -16.159,
+          "basis": "river"
+        },
+        {
+          "lon": 33.935,
+          "lat": -16.57,
+          "basis": "river"
+        },
+        {
+          "lon": 33.95,
+          "lat": -16.579,
+          "basis": "derived",
+          "place": "Island of Mozambique in the Zambezi",
+          "date": "1856-04-23",
+          "ref": "Missionary Travels, appendix table of positions: island of Mozambique (latitude only)",
+          "note": "Latitude printed in Livingstone's table of positions; longitude read off the mapped river at that latitude."
+        },
+        {
+          "lon": 33.96,
+          "lat": -16.583,
+          "basis": "river"
+        },
+        {
+          "lon": 34.001,
+          "lat": -16.592,
+          "basis": "river"
+        },
+        {
+          "lon": 34.017,
+          "lat": -16.629,
+          "basis": "river"
+        },
+        {
+          "lon": 34.128,
+          "lat": -16.637,
+          "basis": "river"
+        },
+        {
+          "lon": 34.22,
+          "lat": -16.699,
+          "basis": "river"
+        },
+        {
+          "lon": 34.408,
+          "lat": -16.731,
+          "basis": "river"
+        },
+        {
+          "lon": 34.671,
+          "lat": -16.87,
+          "basis": "river"
+        },
+        {
+          "lon": 34.67,
+          "lat": -17.018,
+          "basis": "derived",
+          "place": "Island of Nkuesa",
+          "date": "1856-04-25",
+          "ref": "Missionary Travels, appendix table of positions: Nkuesa (latitude only)",
+          "note": "Latitude printed in Livingstone's table of positions; longitude read off the mapped river at that latitude."
+        },
+        {
+          "lon": 34.861,
+          "lat": -16.975,
+          "basis": "river"
+        },
+        {
+          "lon": 34.908,
+          "lat": -17.115,
+          "basis": "river"
+        },
+        {
+          "lon": 35.08,
+          "lat": -17.484,
+          "basis": "river"
         },
         {
           "lon": 35.167,
@@ -306,6 +1922,88 @@
           "place": "Sena",
           "date": "1856-04",
           "ref": "Missionary Travels, Senna, commandant's house"
+        },
+        {
+          "lon": 35.085,
+          "lat": -17.492,
+          "basis": "river"
+        },
+        {
+          "lon": 35.101,
+          "lat": -17.559,
+          "basis": "river"
+        },
+        {
+          "lon": 35.135,
+          "lat": -17.601,
+          "basis": "river"
+        },
+        {
+          "lon": 35.332,
+          "lat": -17.731,
+          "basis": "river"
+        },
+        {
+          "lon": 35.429,
+          "lat": -17.837,
+          "basis": "river"
+        },
+        {
+          "lon": 35.5,
+          "lat": -17.861,
+          "basis": "derived",
+          "place": "Islet of Shupanga",
+          "date": "1856-05-12",
+          "ref": "Missionary Travels, appendix table of positions: Shupanga (latitude only)",
+          "note": "Latitude printed in Livingstone's table of positions; longitude read off the mapped river at that latitude."
+        },
+        {
+          "lon": 35.485,
+          "lat": -17.919,
+          "basis": "river"
+        },
+        {
+          "lon": 35.526,
+          "lat": -17.98,
+          "basis": "river"
+        },
+        {
+          "lon": 35.593,
+          "lat": -18.028,
+          "basis": "river"
+        },
+        {
+          "lon": 35.655,
+          "lat": -18.026,
+          "basis": "river"
+        },
+        {
+          "lon": 35.745,
+          "lat": -18.062,
+          "basis": "river"
+        },
+        {
+          "lon": 35.767,
+          "lat": -18.06,
+          "basis": "logged",
+          "place": "Mazaro, where the Quelimane river leaves the Zambezi",
+          "date": "1856-05-14",
+          "ref": "Missionary Travels, appendix table of positions: Mazaro"
+        }
+      ]
+    },
+    {
+      "id": "to-east-coast",
+      "mode": "land",
+      "certainty": "documented",
+      "source": "book",
+      "waypoints": [
+        {
+          "lon": 35.767,
+          "lat": -18.06,
+          "basis": "logged",
+          "place": "Mazaro, where the Quelimane river leaves the Zambezi",
+          "ref": "Missionary Travels, appendix table of positions: Mazaro"
         },
         {
           "lon": 36.667,

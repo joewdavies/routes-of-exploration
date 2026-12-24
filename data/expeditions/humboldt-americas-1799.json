@@ -61,6 +61,21 @@
       "title": "Wikidata, coordinate locations (P625)",
       "url": "https://www.wikidata.org/",
       "licence": "CC0 1.0"
+    },
+    {
+      "id": "pn3",
+      "title": "Personal Narrative of Travels to the Equinoctial Regions of America, volume 3",
+      "url": "https://www.gutenberg.org/ebooks/7254",
+      "licence": "Public domain",
+      "author": "Alexander von Humboldt and Aimé Bonpland"
+    },
+    {
+      "id": "bruhns",
+      "title": "Life of Alexander von Humboldt, volume 1",
+      "url": "https://archive.org/details/lifeofalexanderv01bruhrich",
+      "licence": "Public domain",
+      "author": "Karl Bruhns and others, translated by J. and C. Lassell",
+      "year": 1873
     }
   ],
   "legs": [
@@ -137,18 +152,80 @@
       ]
     },
     {
-      "id": "coast",
-      "mode": "land",
-      "certainty": "approximate",
-      "source": "wph",
+      "id": "araya",
+      "mode": "sea",
+      "certainty": "documented",
+      "source": "pn1",
       "waypoints": [
         {
           "lon": -64.167,
           "lat": 10.45,
           "basis": "gazetteer",
           "place": "Cumaná",
-          "date": "1799-09",
           "ref": "Wikipedia: Alexander von Humboldt, Venezuela section",
+          "coordSource": "wikidata",
+          "date": "1799-08-19"
+        },
+        {
+          "lon": -64.258,
+          "lat": 10.573,
+          "basis": "gazetteer",
+          "place": "Point of Araya",
+          "date": "1799-08-19",
+          "ref": "Personal Narrative, vol. 1, Point of Araya",
+          "source": "pn1",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -64.167,
+          "lat": 10.45,
+          "basis": "gazetteer",
+          "place": "Cumaná",
+          "ref": "Wikipedia: Alexander von Humboldt, Venezuela section",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "coast",
+      "mode": "land",
+      "certainty": "documented",
+      "source": "pn1",
+      "waypoints": [
+        {
+          "lon": -64.167,
+          "lat": 10.45,
+          "basis": "gazetteer",
+          "place": "Cumaná",
+          "date": "1799-09-04",
+          "ref": "Wikipedia: Alexander von Humboldt, Venezuela section",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -63.92,
+          "lat": 10.251,
+          "basis": "gazetteer",
+          "place": "Cumanacoa",
+          "ref": "Personal Narrative, vol. 1, Cumanacoa",
+          "source": "pn1",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -63.727,
+          "lat": 10.121,
+          "basis": "gazetteer",
+          "place": "Mission of San Antonio",
+          "ref": "Personal Narrative, vol. 1, Mission of San Antonio",
+          "source": "pn1",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -63.611,
+          "lat": 10.078,
+          "basis": "gazetteer",
+          "place": "Mission of Guanaguana",
+          "ref": "Personal Narrative, vol. 1, Mission of Guanaguana",
+          "source": "pn1",
           "coordSource": "wikidata"
         },
         {
@@ -157,7 +234,110 @@
           "basis": "gazetteer",
           "place": "Caripe mission",
           "date": "1799-09",
+          "ref": "Personal Narrative, vol. 1, Caripe convent",
+          "coordSource": "wikidata",
+          "source": "pn1"
+        },
+        {
+          "lon": -63.462,
+          "lat": 10.376,
+          "basis": "gazetteer",
+          "place": "Catuaro",
+          "ref": "Personal Narrative, vol. 1, Catuaro",
+          "source": "pn1",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -63.553,
+          "lat": 10.495,
+          "basis": "gazetteer",
+          "place": "Cariaco",
+          "ref": "Personal Narrative, vol. 1, Cariaco",
+          "source": "pn1",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -64.167,
+          "lat": 10.45,
+          "basis": "gazetteer",
+          "place": "Cumaná",
           "ref": "Wikipedia: Alexander von Humboldt, Venezuela section",
+          "coordSource": "wikidata",
+          "date": "1799-09"
+        }
+      ]
+    },
+    {
+      "id": "to-caracas",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "pn1",
+      "waypoints": [
+        {
+          "lon": -64.167,
+          "lat": 10.45,
+          "basis": "gazetteer",
+          "place": "Cumaná",
+          "ref": "Wikipedia: Alexander von Humboldt, Venezuela section",
+          "coordSource": "wikidata",
+          "date": "1799-11-19"
+        },
+        {
+          "lon": -64.683,
+          "lat": 10.133,
+          "basis": "gazetteer",
+          "place": "Road of New Barcelona",
+          "date": "1799-11-19",
+          "ref": "Personal Narrative, vol. 1, Road of New Barcelona",
+          "source": "pn1",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -65.95,
+          "lat": 10.72,
+          "basis": "shaping"
+        },
+        {
+          "lon": -66.1,
+          "lat": 10.483,
+          "basis": "gazetteer",
+          "place": "Bay of Higuerote",
+          "date": "1799-11-20",
+          "ref": "Personal Narrative, vol. 1, Bay of Higuerote",
+          "source": "pn1",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -66.05,
+          "lat": 10.68,
+          "basis": "shaping"
+        },
+        {
+          "lon": -66.933,
+          "lat": 10.6,
+          "basis": "gazetteer",
+          "place": "La Guaira",
+          "date": "1799-11-21",
+          "ref": "Personal Narrative, vol. 1, La Guaira",
+          "source": "pn1",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "llanos",
+      "mode": "land",
+      "certainty": "documented",
+      "source": "pn2",
+      "waypoints": [
+        {
+          "lon": -66.933,
+          "lat": 10.6,
+          "basis": "gazetteer",
+          "place": "La Guaira",
+          "date": "1799-11-21",
+          "ref": "Personal Narrative, vol. 1, La Guaira",
+          "source": "pn1",
           "coordSource": "wikidata"
         },
         {
@@ -165,9 +345,159 @@
           "lat": 10.506,
           "basis": "gazetteer",
           "place": "Caracas",
-          "date": "1799-11",
+          "date": "1799-11-21",
           "note": "They stayed about two months.",
-          "ref": "Wikipedia: Alexander von Humboldt, Venezuela section",
+          "ref": "Personal Narrative, vol. 1, arrival, 21 November",
+          "coordSource": "wikidata",
+          "source": "pn1"
+        },
+        {
+          "lon": -66.967,
+          "lat": 10.467,
+          "basis": "gazetteer",
+          "place": "Antímano",
+          "date": "1800-02",
+          "ref": "Personal Narrative, vol. 1, Antímano",
+          "source": "pn1",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -67.086,
+          "lat": 10.367,
+          "basis": "gazetteer",
+          "place": "San Pedro",
+          "ref": "Personal Narrative, vol. 1, San Pedro",
+          "source": "pn1",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -67.273,
+          "lat": 10.239,
+          "basis": "gazetteer",
+          "place": "Mamón (El Consejo)",
+          "date": "1800-02-11",
+          "ref": "Personal Narrative, vol. 1, Mamón (El Consejo)",
+          "source": "pn1",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -67.334,
+          "lat": 10.228,
+          "basis": "gazetteer",
+          "place": "La Victoria",
+          "ref": "Personal Narrative, vol. 1, La Victoria",
+          "source": "pn1",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -67.422,
+          "lat": 10.213,
+          "basis": "gazetteer",
+          "place": "San Mateo",
+          "ref": "Personal Narrative, vol. 1, San Mateo",
+          "source": "pn1",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -67.475,
+          "lat": 10.228,
+          "basis": "gazetteer",
+          "place": "Turmero",
+          "ref": "Personal Narrative, vol. 1, Turmero",
+          "source": "pn1",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -67.596,
+          "lat": 10.247,
+          "basis": "gazetteer",
+          "place": "Maracay",
+          "ref": "Personal Narrative, vol. 1, Maracay",
+          "source": "pn1",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -67.883,
+          "lat": 10.233,
+          "basis": "gazetteer",
+          "place": "Guacara",
+          "date": "1800-02-21",
+          "ref": "Personal Narrative, vol. 2, Guacara",
+          "source": "pn2",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -68,
+          "lat": 10.167,
+          "basis": "gazetteer",
+          "place": "Nueva Valencia",
+          "ref": "Personal Narrative, vol. 2, Nueva Valencia",
+          "source": "pn2",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -68.017,
+          "lat": 10.467,
+          "basis": "gazetteer",
+          "place": "Porto Cabello",
+          "date": "1800-03-01",
+          "ref": "Personal Narrative, vol. 2, Porto Cabello",
+          "source": "pn2",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -68,
+          "lat": 10.167,
+          "basis": "gazetteer",
+          "place": "Nueva Valencia",
+          "ref": "Personal Narrative, vol. 2, return from Porto Cabello",
+          "source": "pn2",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -67.783,
+          "lat": 10.083,
+          "basis": "gazetteer",
+          "place": "Güigüe",
+          "date": "1800-03-06",
+          "ref": "Personal Narrative, vol. 2, Güigüe",
+          "source": "pn2",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -67.489,
+          "lat": 10.039,
+          "basis": "gazetteer",
+          "place": "Villa de Cura",
+          "ref": "Personal Narrative, vol. 2, Villa de Cura",
+          "source": "pn2",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -67.345,
+          "lat": 9.886,
+          "basis": "gazetteer",
+          "place": "San Juan",
+          "ref": "Personal Narrative, vol. 2, San Juan",
+          "source": "pn2",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -67.287,
+          "lat": 9.704,
+          "basis": "gazetteer",
+          "place": "Parapara",
+          "ref": "Personal Narrative, vol. 2, Parapara",
+          "source": "pn2",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -67.287,
+          "lat": 9.614,
+          "basis": "gazetteer",
+          "place": "Ortiz",
+          "ref": "Personal Narrative, vol. 2, Ortiz",
+          "source": "pn2",
           "coordSource": "wikidata"
         },
         {
@@ -187,15 +517,15 @@
           "place": "San Fernando de Apure",
           "date": "1800-03",
           "ref": "Personal Narrative, vol. 2",
-          "source": "pn2",
-          "coordSource": "wikidata"
+          "coordSource": "wikidata",
+          "source": "pn2"
         }
       ]
     },
     {
       "id": "orinoco",
       "mode": "river",
-      "certainty": "approximate",
+      "certainty": "documented",
       "source": "pn2",
       "waypoints": [
         {
@@ -320,8 +650,13 @@
           "basis": "river"
         },
         {
-          "lon": -66.615,
-          "lat": 7.323,
+          "lon": -66.596,
+          "lat": 7.339,
+          "basis": "river"
+        },
+        {
+          "lon": -66.634,
+          "lat": 7.314,
           "basis": "river"
         },
         {
@@ -345,6 +680,20 @@
           "basis": "river"
         },
         {
+          "lon": -66.935,
+          "lat": 7.135,
+          "basis": "gazetteer",
+          "place": "Mission of Uruana",
+          "ref": "Personal Narrative, vol. 2, Mission of Uruana",
+          "source": "pn2",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -66.953,
+          "lat": 7.162,
+          "basis": "river"
+        },
+        {
           "lon": -66.995,
           "lat": 7.157,
           "basis": "river"
@@ -360,13 +709,13 @@
           "basis": "river"
         },
         {
-          "lon": -67.082,
-          "lat": 7.023,
+          "lon": -67.066,
+          "lat": 6.98,
           "basis": "river"
         },
         {
-          "lon": -67.035,
-          "lat": 6.913,
+          "lon": -67.037,
+          "lat": 6.935,
           "basis": "river"
         },
         {
@@ -420,8 +769,28 @@
           "basis": "river"
         },
         {
-          "lon": -67.337,
-          "lat": 6.254,
+          "lon": -67.322,
+          "lat": 6.272,
+          "basis": "river"
+        },
+        {
+          "lon": -67.356,
+          "lat": 6.243,
+          "basis": "river"
+        },
+        {
+          "lon": -67.356,
+          "lat": 6.253,
+          "basis": "gazetteer",
+          "place": "Carichana",
+          "date": "1800-04",
+          "ref": "Personal Narrative, vol. 2, Carichana",
+          "source": "pn2",
+          "coordSource": "osm"
+        },
+        {
+          "lon": -67.356,
+          "lat": 6.243,
           "basis": "river"
         },
         {
@@ -474,10 +843,9 @@
           "lat": 5.663,
           "basis": "gazetteer",
           "place": "Great Cataracts at Atures",
-          "date": "1800-04-17",
-          "note": "Boats had to be got past the rapids.",
           "ref": "Personal Narrative, vol. 2, 17 April 1800",
-          "coordSource": "wikidata"
+          "coordSource": "wikidata",
+          "date": "1800-04-17"
         },
         {
           "lon": -67.65,
@@ -485,23 +853,28 @@
           "basis": "river"
         },
         {
-          "lon": -67.637,
-          "lat": 5.578,
+          "lon": -67.618,
+          "lat": 5.542,
           "basis": "river"
         },
         {
-          "lon": -67.615,
-          "lat": 5.554,
+          "lon": -67.653,
+          "lat": 5.478,
           "basis": "river"
         },
         {
-          "lon": -67.648,
-          "lat": 5.484,
+          "lon": -67.753,
+          "lat": 5.41,
           "basis": "river"
         },
         {
-          "lon": -67.811,
-          "lat": 5.379,
+          "lon": -67.773,
+          "lat": 5.41,
+          "basis": "river"
+        },
+        {
+          "lon": -67.835,
+          "lat": 5.339,
           "basis": "river"
         },
         {
@@ -515,8 +888,22 @@
           "basis": "river"
         },
         {
-          "lon": -67.825,
-          "lat": 5.111,
+          "lon": -67.834,
+          "lat": 5.2,
+          "basis": "gazetteer",
+          "place": "Maipures",
+          "ref": "Personal Narrative, vol. 2, Maipures",
+          "source": "pn2",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -67.814,
+          "lat": 5.187,
+          "basis": "river"
+        },
+        {
+          "lon": -67.827,
+          "lat": 5.121,
           "basis": "river"
         },
         {
@@ -531,12 +918,7 @@
         },
         {
           "lon": -67.814,
-          "lat": 4.841,
-          "basis": "river"
-        },
-        {
-          "lon": -67.824,
-          "lat": 4.744,
+          "lat": 4.807,
           "basis": "river"
         },
         {
@@ -609,418 +991,167 @@
           "lat": 4.05,
           "basis": "gazetteer",
           "place": "San Fernando de Atabapo",
-          "date": "1800-04",
           "ref": "Personal Narrative, vol. 2",
+          "coordSource": "wikidata",
+          "date": "1800-04"
+        }
+      ]
+    },
+    {
+      "id": "atabapo",
+      "mode": "river",
+      "certainty": "documented",
+      "source": "pn2",
+      "waypoints": [
+        {
+          "lon": -67.7,
+          "lat": 4.05,
+          "basis": "gazetteer",
+          "place": "San Fernando de Atabapo",
+          "ref": "Personal Narrative, vol. 2",
+          "coordSource": "wikidata",
+          "date": "1800-04-26"
+        },
+        {
+          "lon": -67.435,
+          "lat": 2.922,
+          "basis": "gazetteer",
+          "place": "Mission of Javita",
+          "ref": "Personal Narrative, vol. 2, Mission of Javita",
+          "source": "pn2",
+          "coordSource": "osm"
+        }
+      ]
+    },
+    {
+      "id": "portage",
+      "mode": "land",
+      "certainty": "documented",
+      "source": "pn2",
+      "waypoints": [
+        {
+          "lon": -67.435,
+          "lat": 2.922,
+          "basis": "gazetteer",
+          "place": "Mission of Javita",
+          "ref": "Personal Narrative, vol. 2, Mission of Javita",
+          "source": "pn2",
+          "coordSource": "osm"
+        },
+        {
+          "lon": -67.561,
+          "lat": 2.942,
+          "basis": "gazetteer",
+          "place": "Caño Pimichín, end of the portage",
+          "ref": "Personal Narrative, vol. 2, Caño Pimichín, end of the portage",
+          "source": "pn2",
+          "coordSource": "osm"
+        }
+      ]
+    },
+    {
+      "id": "rio-negro",
+      "mode": "river",
+      "certainty": "documented",
+      "source": "pn2",
+      "waypoints": [
+        {
+          "lon": -67.561,
+          "lat": 2.942,
+          "basis": "gazetteer",
+          "place": "Caño Pimichín, end of the portage",
+          "ref": "Personal Narrative, vol. 2, Caño Pimichín, end of the portage",
+          "source": "pn2",
+          "coordSource": "osm",
+          "date": "1800-05"
+        },
+        {
+          "lon": -67.609,
+          "lat": 2.799,
+          "basis": "river"
+        },
+        {
+          "lon": -67.588,
+          "lat": 2.758,
+          "basis": "river"
+        },
+        {
+          "lon": -67.562,
+          "lat": 2.736,
+          "basis": "gazetteer",
+          "place": "Maroa",
+          "ref": "Personal Narrative, vol. 2, Río Negro, mission of Maroa",
+          "source": "pn2",
           "coordSource": "wikidata"
         },
         {
-          "lon": -67.701,
-          "lat": 4.071,
+          "lon": -67.582,
+          "lat": 2.713,
           "basis": "river"
         },
         {
-          "lon": -67.638,
-          "lat": 4.028,
-          "basis": "river"
-        },
-        {
-          "lon": -67.506,
-          "lat": 4.017,
-          "basis": "river"
-        },
-        {
-          "lon": -67.479,
-          "lat": 4.005,
-          "basis": "river"
-        },
-        {
-          "lon": -67.45,
-          "lat": 3.963,
-          "basis": "river"
-        },
-        {
-          "lon": -67.395,
-          "lat": 3.945,
-          "basis": "river"
-        },
-        {
-          "lon": -67.253,
-          "lat": 3.957,
-          "basis": "river"
-        },
-        {
-          "lon": -67.202,
-          "lat": 3.943,
-          "basis": "river"
-        },
-        {
-          "lon": -67.063,
-          "lat": 3.958,
-          "basis": "river"
-        },
-        {
-          "lon": -67.022,
-          "lat": 3.949,
-          "basis": "river"
-        },
-        {
-          "lon": -66.985,
-          "lat": 3.911,
-          "basis": "river"
-        },
-        {
-          "lon": -67.02,
-          "lat": 3.806,
-          "basis": "river"
-        },
-        {
-          "lon": -66.995,
-          "lat": 3.739,
-          "basis": "river"
-        },
-        {
-          "lon": -66.927,
-          "lat": 3.67,
-          "basis": "river"
-        },
-        {
-          "lon": -66.772,
-          "lat": 3.584,
-          "basis": "river"
-        },
-        {
-          "lon": -66.666,
-          "lat": 3.414,
-          "basis": "river"
-        },
-        {
-          "lon": -66.594,
-          "lat": 3.358,
-          "basis": "river"
-        },
-        {
-          "lon": -66.543,
-          "lat": 3.196,
-          "basis": "river"
-        },
-        {
-          "lon": -66.505,
-          "lat": 3.155,
-          "basis": "river"
-        },
-        {
-          "lon": -66.464,
-          "lat": 3.148,
-          "basis": "river"
-        },
-        {
-          "lon": -66.427,
-          "lat": 3.123,
-          "basis": "river"
-        },
-        {
-          "lon": -66.37,
-          "lat": 3.056,
-          "basis": "river"
-        },
-        {
-          "lon": -66.328,
-          "lat": 3.038,
-          "basis": "river"
-        },
-        {
-          "lon": -66.156,
-          "lat": 3.038,
-          "basis": "river"
-        },
-        {
-          "lon": -66.048,
-          "lat": 3.013,
-          "basis": "river"
-        },
-        {
-          "lon": -66.019,
-          "lat": 3.032,
-          "basis": "river"
-        },
-        {
-          "lon": -66.025,
-          "lat": 3.151,
-          "basis": "river"
-        },
-        {
-          "lon": -65.999,
-          "lat": 3.169,
-          "basis": "river"
-        },
-        {
-          "lon": -65.926,
-          "lat": 3.142,
-          "basis": "river"
-        },
-        {
-          "lon": -65.875,
-          "lat": 3.175,
-          "basis": "river"
-        },
-        {
-          "lon": -65.829,
-          "lat": 3.146,
-          "basis": "river"
-        },
-        {
-          "lon": -65.838,
-          "lat": 3.15,
-          "basis": "river"
-        },
-        {
-          "lon": -65.848,
-          "lat": 3.093,
-          "basis": "river"
-        },
-        {
-          "lon": -65.872,
-          "lat": 3.088,
-          "basis": "river"
-        },
-        {
-          "lon": -65.893,
-          "lat": 3.042,
-          "basis": "river"
-        },
-        {
-          "lon": -65.935,
-          "lat": 3.01,
-          "basis": "river"
-        },
-        {
-          "lon": -65.951,
-          "lat": 2.967,
-          "basis": "river"
-        },
-        {
-          "lon": -65.917,
-          "lat": 2.881,
-          "basis": "river"
-        },
-        {
-          "lon": -65.892,
-          "lat": 2.875,
-          "basis": "river"
-        },
-        {
-          "lon": -65.875,
-          "lat": 2.827,
-          "basis": "river"
-        },
-        {
-          "lon": -65.898,
-          "lat": 2.792,
-          "basis": "river"
-        },
-        {
-          "lon": -65.96,
-          "lat": 2.766,
-          "basis": "river"
-        },
-        {
-          "lon": -66.026,
-          "lat": 2.792,
-          "basis": "river"
-        },
-        {
-          "lon": -66.095,
-          "lat": 2.733,
-          "basis": "river"
-        },
-        {
-          "lon": -66.135,
-          "lat": 2.728,
-          "basis": "river"
-        },
-        {
-          "lon": -66.128,
+          "lon": -67.564,
           "lat": 2.682,
           "basis": "river"
         },
         {
-          "lon": -66.142,
+          "lon": -67.52,
+          "lat": 2.681,
+          "basis": "river"
+        },
+        {
+          "lon": -67.486,
           "lat": 2.662,
           "basis": "river"
         },
         {
-          "lon": -66.128,
-          "lat": 2.626,
+          "lon": -67.472,
+          "lat": 2.627,
           "basis": "river"
         },
         {
-          "lon": -66.139,
-          "lat": 2.62,
+          "lon": -67.341,
+          "lat": 2.511,
           "basis": "river"
         },
         {
-          "lon": -66.166,
-          "lat": 2.618,
+          "lon": -67.326,
+          "lat": 2.475,
           "basis": "river"
         },
         {
-          "lon": -66.183,
-          "lat": 2.655,
+          "lon": -67.19,
+          "lat": 2.395,
           "basis": "river"
         },
         {
-          "lon": -66.216,
-          "lat": 2.612,
+          "lon": -67.174,
+          "lat": 2.337,
           "basis": "river"
         },
         {
-          "lon": -66.248,
-          "lat": 2.614,
+          "lon": -67.218,
+          "lat": 2.285,
           "basis": "river"
         },
         {
-          "lon": -66.26,
-          "lat": 2.597,
+          "lon": -67.218,
+          "lat": 2.266,
           "basis": "river"
         },
         {
-          "lon": -66.434,
-          "lat": 2.552,
+          "lon": -67.17,
+          "lat": 2.141,
           "basis": "river"
         },
         {
-          "lon": -66.464,
-          "lat": 2.53,
+          "lon": -67.122,
+          "lat": 2.119,
           "basis": "river"
         },
         {
-          "lon": -66.472,
-          "lat": 2.498,
-          "basis": "river"
-        },
-        {
-          "lon": -66.424,
-          "lat": 2.451,
-          "basis": "river"
-        },
-        {
-          "lon": -66.42,
-          "lat": 2.39,
-          "basis": "river"
-        },
-        {
-          "lon": -66.451,
-          "lat": 2.374,
-          "basis": "river"
-        },
-        {
-          "lon": -66.506,
-          "lat": 2.383,
-          "basis": "river"
-        },
-        {
-          "lon": -66.521,
-          "lat": 2.342,
-          "basis": "river"
-        },
-        {
-          "lon": -66.566,
-          "lat": 2.334,
-          "basis": "river"
-        },
-        {
-          "lon": -66.584,
-          "lat": 2.296,
-          "basis": "river"
-        },
-        {
-          "lon": -66.577,
-          "lat": 2.282,
-          "basis": "river"
-        },
-        {
-          "lon": -66.533,
-          "lat": 2.268,
-          "basis": "river"
-        },
-        {
-          "lon": -66.54,
-          "lat": 2.244,
-          "basis": "river"
-        },
-        {
-          "lon": -66.521,
-          "lat": 2.228,
-          "basis": "river"
-        },
-        {
-          "lon": -66.462,
-          "lat": 2.215,
-          "basis": "river"
-        },
-        {
-          "lon": -66.432,
-          "lat": 2.153,
-          "basis": "river"
-        },
-        {
-          "lon": -66.431,
-          "lat": 2.106,
-          "basis": "river"
-        },
-        {
-          "lon": -66.456,
-          "lat": 2.064,
-          "basis": "river"
-        },
-        {
-          "lon": -66.531,
+          "lon": -67.112,
           "lat": 2.049,
-          "basis": "river"
-        },
-        {
-          "lon": -66.54,
-          "lat": 1.983,
-          "basis": "river"
-        },
-        {
-          "lon": -66.562,
-          "lat": 1.939,
-          "basis": "river"
-        },
-        {
-          "lon": -66.595,
-          "lat": 1.914,
-          "basis": "river"
-        },
-        {
-          "lon": -66.635,
-          "lat": 1.91,
-          "basis": "river"
-        },
-        {
-          "lon": -66.677,
-          "lat": 1.929,
-          "basis": "river"
-        },
-        {
-          "lon": -66.736,
-          "lat": 1.997,
-          "basis": "river"
-        },
-        {
-          "lon": -66.932,
-          "lat": 1.982,
-          "basis": "river"
-        },
-        {
-          "lon": -66.974,
-          "lat": 2.048,
-          "basis": "river"
-        },
-        {
-          "lon": -67.002,
-          "lat": 2.052,
           "basis": "river"
         },
         {
@@ -1038,9 +1169,26 @@
           "lat": 1.92,
           "basis": "gazetteer",
           "place": "San Carlos de Río Negro",
-          "date": "1800-05",
           "ref": "Personal Narrative, vol. 2, May 1800",
-          "coordSource": "wikidata"
+          "coordSource": "wikidata",
+          "date": "1800-05"
+        }
+      ]
+    },
+    {
+      "id": "casiquiare",
+      "mode": "river",
+      "certainty": "documented",
+      "source": "pn2",
+      "waypoints": [
+        {
+          "lon": -67.061,
+          "lat": 1.92,
+          "basis": "gazetteer",
+          "place": "San Carlos de Río Negro",
+          "ref": "Personal Narrative, vol. 2, May 1800",
+          "coordSource": "wikidata",
+          "date": "1800-05-10"
         },
         {
           "lon": -67.086,
@@ -1048,23 +1196,48 @@
           "basis": "river"
         },
         {
-          "lon": -67.136,
-          "lat": 2.003,
+          "lon": -67.133,
+          "lat": 1.991,
           "basis": "river"
         },
         {
-          "lon": -67.002,
+          "lon": -67.128,
+          "lat": 2.012,
+          "basis": "river"
+        },
+        {
+          "lon": -66.98,
           "lat": 2.052,
           "basis": "river"
         },
         {
-          "lon": -66.974,
-          "lat": 2.048,
+          "lon": -66.944,
+          "lat": 1.997,
           "basis": "river"
         },
         {
-          "lon": -66.932,
-          "lat": 1.982,
+          "lon": -66.952,
+          "lat": 1.999,
+          "basis": "gazetteer",
+          "place": "San Francisco Solano",
+          "date": "1800-05",
+          "ref": "Personal Narrative, vol. 2, San Francisco Solano",
+          "source": "pn2",
+          "coordSource": "osm"
+        },
+        {
+          "lon": -66.944,
+          "lat": 1.997,
+          "basis": "river"
+        },
+        {
+          "lon": -66.906,
+          "lat": 1.976,
+          "basis": "river"
+        },
+        {
+          "lon": -66.821,
+          "lat": 1.997,
           "basis": "river"
         },
         {
@@ -1345,7 +1518,24 @@
           "place": "Esmeralda",
           "ref": "Personal Narrative, vol. 2, May 1800",
           "coordSource": "osm",
-          "date": "1800-05"
+          "date": "1800-05-21"
+        }
+      ]
+    },
+    {
+      "id": "orinoco-down",
+      "mode": "river",
+      "certainty": "documented",
+      "source": "pn2",
+      "waypoints": [
+        {
+          "lon": -65.543,
+          "lat": 3.177,
+          "basis": "gazetteer",
+          "place": "Esmeralda",
+          "ref": "Personal Narrative, vol. 2, May 1800",
+          "coordSource": "osm",
+          "date": "1800-05-23"
         },
         {
           "lon": -65.56,
@@ -1473,13 +1663,32 @@
           "basis": "river"
         },
         {
-          "lon": -67.022,
-          "lat": 3.949,
+          "lon": -67,
+          "lat": 3.931,
           "basis": "river"
         },
         {
-          "lon": -67.063,
-          "lat": 3.958,
+          "lon": -67.04,
+          "lat": 3.957,
+          "basis": "river"
+        },
+        {
+          "lon": -67.117,
+          "lat": 3.946,
+          "basis": "river"
+        },
+        {
+          "lon": -67.112,
+          "lat": 3.949,
+          "basis": "gazetteer",
+          "place": "Santa Bárbara",
+          "ref": "Personal Narrative, vol. 2, Santa Bárbara",
+          "source": "pn2",
+          "coordSource": "osm"
+        },
+        {
+          "lon": -67.117,
+          "lat": 3.946,
           "basis": "river"
         },
         {
@@ -1518,8 +1727,21 @@
           "basis": "river"
         },
         {
-          "lon": -67.732,
-          "lat": 4.086,
+          "lon": -67.701,
+          "lat": 4.071,
+          "basis": "river"
+        },
+        {
+          "lon": -67.7,
+          "lat": 4.05,
+          "basis": "gazetteer",
+          "place": "San Fernando de Atabapo",
+          "ref": "Personal Narrative, vol. 2",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -67.715,
+          "lat": 4.057,
           "basis": "river"
         },
         {
@@ -1603,13 +1825,13 @@
           "basis": "river"
         },
         {
-          "lon": -67.827,
-          "lat": 5.121,
+          "lon": -67.825,
+          "lat": 5.111,
           "basis": "river"
         },
         {
-          "lon": -67.814,
-          "lat": 5.187,
+          "lon": -67.816,
+          "lat": 5.21,
           "basis": "river"
         },
         {
@@ -1618,18 +1840,8 @@
           "basis": "river"
         },
         {
-          "lon": -67.835,
-          "lat": 5.339,
-          "basis": "river"
-        },
-        {
-          "lon": -67.773,
-          "lat": 5.41,
-          "basis": "river"
-        },
-        {
-          "lon": -67.753,
-          "lat": 5.41,
+          "lon": -67.811,
+          "lat": 5.379,
           "basis": "river"
         },
         {
@@ -1654,7 +1866,25 @@
         },
         {
           "lon": -67.626,
-          "lat": 5.785,
+          "lat": 5.663,
+          "basis": "gazetteer",
+          "place": "Great Cataracts at Atures",
+          "ref": "Personal Narrative, vol. 2, 17 April 1800",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -67.65,
+          "lat": 5.656,
+          "basis": "river"
+        },
+        {
+          "lon": -67.642,
+          "lat": 5.745,
+          "basis": "river"
+        },
+        {
+          "lon": -67.602,
+          "lat": 5.821,
           "basis": "river"
         },
         {
@@ -1743,13 +1973,13 @@
           "basis": "river"
         },
         {
-          "lon": -67.035,
-          "lat": 6.913,
+          "lon": -67.037,
+          "lat": 6.935,
           "basis": "river"
         },
         {
-          "lon": -67.082,
-          "lat": 7.023,
+          "lon": -67.066,
+          "lat": 6.98,
           "basis": "river"
         },
         {
@@ -1766,6 +1996,21 @@
           "lon": -66.995,
           "lat": 7.157,
           "basis": "river"
+        },
+        {
+          "lon": -66.953,
+          "lat": 7.162,
+          "basis": "river"
+        },
+        {
+          "lon": -66.935,
+          "lat": 7.135,
+          "basis": "gazetteer",
+          "place": "Mission of Uruana",
+          "date": "1800-06",
+          "ref": "Personal Narrative, vol. 2, Mission of Uruana",
+          "source": "pn2",
+          "coordSource": "wikidata"
         },
         {
           "lon": -66.931,
@@ -1803,8 +2048,23 @@
           "basis": "river"
         },
         {
-          "lon": -66.236,
-          "lat": 7.636,
+          "lon": -66.216,
+          "lat": 7.641,
+          "basis": "river"
+        },
+        {
+          "lon": -66.161,
+          "lat": 7.625,
+          "basis": "gazetteer",
+          "place": "Caicara",
+          "date": "1800-06",
+          "ref": "Personal Narrative, vol. 2, Caicara",
+          "source": "pn2",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -66.176,
+          "lat": 7.667,
           "basis": "river"
         },
         {
@@ -1813,8 +2073,13 @@
           "basis": "river"
         },
         {
-          "lon": -65.96,
-          "lat": 7.671,
+          "lon": -65.984,
+          "lat": 7.669,
+          "basis": "river"
+        },
+        {
+          "lon": -65.94,
+          "lat": 7.679,
           "basis": "river"
         },
         {
@@ -1996,19 +2261,47 @@
       ]
     },
     {
-      "id": "unrecorded-to-cuba",
+      "id": "llanos-return",
       "mode": "land",
-      "certainty": "conjectural",
-      "source": "wph",
+      "certainty": "approximate",
+      "source": "pn3",
       "waypoints": [
         {
           "lon": -63.547,
           "lat": 8.103,
           "basis": "gazetteer",
           "place": "Angostura (Ciudad Bolívar)",
-          "date": "1800-06",
           "ref": "Personal Narrative, vol. 2, June 1800",
-          "coordSource": "wikidata"
+          "coordSource": "wikidata",
+          "date": "1800-07"
+        },
+        {
+          "lon": -64.628,
+          "lat": 8.789,
+          "basis": "gazetteer",
+          "place": "Villa del Pao",
+          "ref": "Personal Narrative, vol. 3, Villa del Pao",
+          "source": "pn3",
+          "coordSource": "osm"
+        },
+        {
+          "lon": -64.633,
+          "lat": 8.969,
+          "basis": "gazetteer",
+          "place": "Cachipo",
+          "date": "1800-07-16",
+          "ref": "Personal Narrative, vol. 3, Santa Cruz de Cachipo",
+          "source": "pn3",
+          "coordSource": "osm"
+        },
+        {
+          "lon": -64.574,
+          "lat": 9.953,
+          "basis": "gazetteer",
+          "place": "Curataquiche",
+          "ref": "Personal Narrative, vol. 3, Curataquiche",
+          "source": "pn3",
+          "coordSource": "osm"
         },
         {
           "lon": -64.683,
@@ -2061,20 +2354,107 @@
           "ref": "Wikipedia: Alexander von Humboldt, Cuba section",
           "coordSource": "wikidata",
           "stop": true
-        },
+        }
+      ]
+    },
+    {
+      "id": "cuba-overland",
+      "mode": "land",
+      "certainty": "documented",
+      "source": "pn3",
+      "waypoints": [
         {
           "lon": -82.359,
           "lat": 23.137,
           "basis": "gazetteer",
           "place": "Havana",
-          "date": "1801-03-05",
           "ref": "Wikipedia: Alexander von Humboldt, Cuba section",
+          "coordSource": "wikidata",
+          "date": "1801-03-06"
+        },
+        {
+          "lon": -82.024,
+          "lat": 22.848,
+          "basis": "gazetteer",
+          "place": "Güines",
+          "ref": "Personal Narrative, vol. 3, Güines",
+          "source": "pn3",
           "coordSource": "wikidata"
         },
         {
-          "lon": -75.625,
-          "lat": 10.375,
-          "basis": "shaping"
+          "lon": -82.283,
+          "lat": 22.717,
+          "basis": "gazetteer",
+          "place": "Batabanó",
+          "date": "1801-03-09",
+          "ref": "Personal Narrative, vol. 3, Batabanó",
+          "source": "pn3",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "to-cartagena",
+      "mode": "sea",
+      "certainty": "documented",
+      "source": "pn3",
+      "waypoints": [
+        {
+          "lon": -82.283,
+          "lat": 22.717,
+          "basis": "gazetteer",
+          "place": "Batabanó",
+          "date": "1801-03-09",
+          "ref": "Personal Narrative, vol. 3, Batabanó",
+          "source": "pn3",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -81.574,
+          "lat": 21.994,
+          "basis": "derived",
+          "place": "Cayo Flamenco",
+          "date": "1801-03-11",
+          "note": "Latitude printed (21°59′39″N); longitude from the Wikidata position of the cay.",
+          "ref": "Personal Narrative, vol. 3, Cayo Flamenco, 11 March"
+        },
+        {
+          "lon": -81.119,
+          "lat": 21.98,
+          "basis": "gazetteer",
+          "place": "Cayo de Piedras",
+          "date": "1801-03-12",
+          "ref": "Personal Narrative, vol. 3, Cayo de Piedras",
+          "source": "pn3",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -80.45,
+          "lat": 21.833,
+          "basis": "derived",
+          "place": "Off the bay of Jagua",
+          "note": "Latitude printed (21°50′N); longitude is that of the entrance to the bay of Jagua.",
+          "ref": "Personal Narrative, vol. 3, 12 March"
+        },
+        {
+          "lon": -79.967,
+          "lat": 21.8,
+          "basis": "gazetteer",
+          "place": "Trinidad",
+          "date": "1801-03-14",
+          "ref": "Personal Narrative, vol. 3, Trinidad",
+          "source": "pn3",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -75.776,
+          "lat": 9.399,
+          "basis": "gazetteer",
+          "place": "Mouth of the Sinú river (Punta del Zapote)",
+          "date": "1801-03",
+          "ref": "Personal Narrative, vol. 3, Mouth of the Sinú river (Punta del Zapote)",
+          "source": "pn3",
+          "coordSource": "osm"
         },
         {
           "lon": -75.525,
@@ -2090,8 +2470,8 @@
     {
       "id": "andes",
       "mode": "land",
-      "certainty": "approximate",
-      "source": "wph",
+      "certainty": "documented",
+      "source": "bruhns",
       "waypoints": [
         {
           "lon": -75.525,
@@ -2102,6 +2482,532 @@
           "ref": "Wikipedia: Alexander von Humboldt, Andes section",
           "coordSource": "wikidata"
         },
+        {
+          "lon": -75.414,
+          "lat": 10.332,
+          "basis": "gazetteer",
+          "place": "Turbaco",
+          "date": "1801-04-19",
+          "ref": "Bruhns, Life of Humboldt, vol. 1, near p. 297",
+          "source": "bruhns",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -74.916,
+          "lat": 10.25,
+          "basis": "derived",
+          "place": "Barrancas Nuevas",
+          "date": "1801-04-21",
+          "note": "Barrancas Nuevas lay on the Magdalena by Calamar, whose position is used.",
+          "ref": "Bruhns, Life of Humboldt, vol. 1, near p. 297",
+          "source": "bruhns"
+        }
+      ]
+    },
+    {
+      "id": "magdalena",
+      "mode": "river",
+      "certainty": "documented",
+      "source": "bruhns",
+      "waypoints": [
+        {
+          "lon": -74.916,
+          "lat": 10.25,
+          "basis": "derived",
+          "place": "Barrancas Nuevas",
+          "date": "1801-04-21",
+          "note": "Barrancas Nuevas lay on the Magdalena by Calamar, whose position is used.",
+          "ref": "Bruhns, Life of Humboldt, vol. 1, near p. 297",
+          "source": "bruhns"
+        },
+        {
+          "lon": -74.924,
+          "lat": 10.254,
+          "basis": "river"
+        },
+        {
+          "lon": -74.944,
+          "lat": 10.137,
+          "basis": "river"
+        },
+        {
+          "lon": -74.853,
+          "lat": 10.093,
+          "basis": "river"
+        },
+        {
+          "lon": -74.805,
+          "lat": 10.025,
+          "basis": "river"
+        },
+        {
+          "lon": -74.812,
+          "lat": 9.985,
+          "basis": "river"
+        },
+        {
+          "lon": -74.871,
+          "lat": 9.951,
+          "basis": "river"
+        },
+        {
+          "lon": -74.879,
+          "lat": 9.915,
+          "basis": "river"
+        },
+        {
+          "lon": -74.874,
+          "lat": 9.849,
+          "basis": "river"
+        },
+        {
+          "lon": -74.815,
+          "lat": 9.769,
+          "basis": "river"
+        },
+        {
+          "lon": -74.829,
+          "lat": 9.686,
+          "basis": "river"
+        },
+        {
+          "lon": -74.781,
+          "lat": 9.631,
+          "basis": "river"
+        },
+        {
+          "lon": -74.806,
+          "lat": 9.487,
+          "basis": "river"
+        },
+        {
+          "lon": -74.8,
+          "lat": 9.449,
+          "basis": "river"
+        },
+        {
+          "lon": -74.77,
+          "lat": 9.453,
+          "basis": "river"
+        },
+        {
+          "lon": -74.742,
+          "lat": 9.418,
+          "basis": "river"
+        },
+        {
+          "lon": -74.703,
+          "lat": 9.43,
+          "basis": "river"
+        },
+        {
+          "lon": -74.677,
+          "lat": 9.395,
+          "basis": "river"
+        },
+        {
+          "lon": -74.637,
+          "lat": 9.382,
+          "basis": "river"
+        },
+        {
+          "lon": -74.613,
+          "lat": 9.337,
+          "basis": "river"
+        },
+        {
+          "lon": -74.557,
+          "lat": 9.292,
+          "basis": "river"
+        },
+        {
+          "lon": -74.533,
+          "lat": 9.243,
+          "basis": "river"
+        },
+        {
+          "lon": -74.512,
+          "lat": 9.241,
+          "basis": "river"
+        },
+        {
+          "lon": -74.479,
+          "lat": 9.269,
+          "basis": "river"
+        },
+        {
+          "lon": -74.431,
+          "lat": 9.267,
+          "basis": "river"
+        },
+        {
+          "lon": -74.413,
+          "lat": 9.226,
+          "basis": "river"
+        },
+        {
+          "lon": -74.354,
+          "lat": 9.231,
+          "basis": "river"
+        },
+        {
+          "lon": -74.312,
+          "lat": 9.214,
+          "basis": "river"
+        },
+        {
+          "lon": -74.295,
+          "lat": 9.166,
+          "basis": "river"
+        },
+        {
+          "lon": -74.238,
+          "lat": 9.154,
+          "basis": "river"
+        },
+        {
+          "lon": -74.197,
+          "lat": 9.093,
+          "basis": "river"
+        },
+        {
+          "lon": -74.142,
+          "lat": 9.058,
+          "basis": "river"
+        },
+        {
+          "lon": -74.153,
+          "lat": 9.049,
+          "basis": "river"
+        },
+        {
+          "lon": -74.091,
+          "lat": 9.029,
+          "basis": "river"
+        },
+        {
+          "lon": -74.061,
+          "lat": 9.032,
+          "basis": "river"
+        },
+        {
+          "lon": -74.044,
+          "lat": 9.055,
+          "basis": "river"
+        },
+        {
+          "lon": -74.011,
+          "lat": 9.023,
+          "basis": "river"
+        },
+        {
+          "lon": -74.016,
+          "lat": 9.007,
+          "basis": "river"
+        },
+        {
+          "lon": -73.984,
+          "lat": 8.989,
+          "basis": "river"
+        },
+        {
+          "lon": -73.872,
+          "lat": 8.973,
+          "basis": "river"
+        },
+        {
+          "lon": -73.883,
+          "lat": 8.914,
+          "basis": "river"
+        },
+        {
+          "lon": -73.808,
+          "lat": 8.817,
+          "basis": "river"
+        },
+        {
+          "lon": -73.808,
+          "lat": 8.767,
+          "basis": "river"
+        },
+        {
+          "lon": -73.831,
+          "lat": 8.709,
+          "basis": "river"
+        },
+        {
+          "lon": -73.83,
+          "lat": 8.644,
+          "basis": "river"
+        },
+        {
+          "lon": -73.796,
+          "lat": 8.579,
+          "basis": "river"
+        },
+        {
+          "lon": -73.755,
+          "lat": 8.389,
+          "basis": "river"
+        },
+        {
+          "lon": -73.767,
+          "lat": 8.359,
+          "basis": "river"
+        },
+        {
+          "lon": -73.756,
+          "lat": 8.329,
+          "basis": "river"
+        },
+        {
+          "lon": -73.796,
+          "lat": 8.213,
+          "basis": "river"
+        },
+        {
+          "lon": -73.786,
+          "lat": 8.161,
+          "basis": "river"
+        },
+        {
+          "lon": -73.855,
+          "lat": 8.105,
+          "basis": "river"
+        },
+        {
+          "lon": -73.872,
+          "lat": 8.045,
+          "basis": "river"
+        },
+        {
+          "lon": -73.816,
+          "lat": 7.779,
+          "basis": "river"
+        },
+        {
+          "lon": -73.836,
+          "lat": 7.695,
+          "basis": "river"
+        },
+        {
+          "lon": -73.823,
+          "lat": 7.672,
+          "basis": "river"
+        },
+        {
+          "lon": -73.835,
+          "lat": 7.595,
+          "basis": "river"
+        },
+        {
+          "lon": -73.913,
+          "lat": 7.495,
+          "basis": "river"
+        },
+        {
+          "lon": -73.9,
+          "lat": 7.421,
+          "basis": "river"
+        },
+        {
+          "lon": -73.937,
+          "lat": 7.254,
+          "basis": "river"
+        },
+        {
+          "lon": -73.927,
+          "lat": 7.126,
+          "basis": "river"
+        },
+        {
+          "lon": -73.893,
+          "lat": 7.061,
+          "basis": "river"
+        },
+        {
+          "lon": -73.888,
+          "lat": 7.02,
+          "basis": "river"
+        },
+        {
+          "lon": -73.925,
+          "lat": 6.974,
+          "basis": "river"
+        },
+        {
+          "lon": -74.016,
+          "lat": 6.928,
+          "basis": "river"
+        },
+        {
+          "lon": -74.109,
+          "lat": 6.79,
+          "basis": "river"
+        },
+        {
+          "lon": -74.293,
+          "lat": 6.654,
+          "basis": "river"
+        },
+        {
+          "lon": -74.387,
+          "lat": 6.626,
+          "basis": "river"
+        },
+        {
+          "lon": -74.409,
+          "lat": 6.567,
+          "basis": "river"
+        },
+        {
+          "lon": -74.406,
+          "lat": 6.475,
+          "basis": "river"
+        },
+        {
+          "lon": -74.381,
+          "lat": 6.434,
+          "basis": "river"
+        },
+        {
+          "lon": -74.384,
+          "lat": 6.411,
+          "basis": "river"
+        },
+        {
+          "lon": -74.413,
+          "lat": 6.404,
+          "basis": "river"
+        },
+        {
+          "lon": -74.46,
+          "lat": 6.333,
+          "basis": "river"
+        },
+        {
+          "lon": -74.567,
+          "lat": 6.241,
+          "basis": "river"
+        },
+        {
+          "lon": -74.605,
+          "lat": 6.136,
+          "basis": "river"
+        },
+        {
+          "lon": -74.578,
+          "lat": 6.079,
+          "basis": "river"
+        },
+        {
+          "lon": -74.574,
+          "lat": 6.002,
+          "basis": "river"
+        },
+        {
+          "lon": -74.605,
+          "lat": 5.978,
+          "basis": "river"
+        },
+        {
+          "lon": -74.591,
+          "lat": 5.918,
+          "basis": "river"
+        },
+        {
+          "lon": -74.64,
+          "lat": 5.862,
+          "basis": "river"
+        },
+        {
+          "lon": -74.663,
+          "lat": 5.772,
+          "basis": "river"
+        },
+        {
+          "lon": -74.632,
+          "lat": 5.703,
+          "basis": "river"
+        },
+        {
+          "lon": -74.652,
+          "lat": 5.66,
+          "basis": "river"
+        },
+        {
+          "lon": -74.638,
+          "lat": 5.644,
+          "basis": "river"
+        },
+        {
+          "lon": -74.66,
+          "lat": 5.574,
+          "basis": "river"
+        },
+        {
+          "lon": -74.641,
+          "lat": 5.563,
+          "basis": "river"
+        },
+        {
+          "lon": -74.678,
+          "lat": 5.549,
+          "basis": "river"
+        },
+        {
+          "lon": -74.66,
+          "lat": 5.526,
+          "basis": "river"
+        },
+        {
+          "lon": -74.66,
+          "lat": 5.458,
+          "basis": "river"
+        },
+        {
+          "lon": -74.675,
+          "lat": 5.456,
+          "basis": "river"
+        },
+        {
+          "lon": -74.673,
+          "lat": 5.427,
+          "basis": "river"
+        },
+        {
+          "lon": -74.722,
+          "lat": 5.33,
+          "basis": "river"
+        },
+        {
+          "lon": -74.751,
+          "lat": 5.302,
+          "basis": "river"
+        },
+        {
+          "lon": -74.742,
+          "lat": 5.27,
+          "basis": "river"
+        },
+        {
+          "lon": -74.737,
+          "lat": 5.207,
+          "basis": "gazetteer",
+          "place": "Honda, on the Magdalena",
+          "date": "1801",
+          "ref": "Bruhns, Life of Humboldt, vol. 1, near p. 297",
+          "coordSource": "wikidata",
+          "source": "bruhns"
+        }
+      ]
+    },
+    {
+      "id": "andes-south",
+      "mode": "land",
+      "certainty": "documented",
+      "source": "bruhns",
+      "waypoints": [
         {
           "lon": -74.737,
           "lat": 5.207,
@@ -2118,7 +3024,92 @@
           "place": "Bogotá",
           "date": "1801-07-06",
           "note": "They studied the botanist Mutis's collections.",
-          "ref": "Wikipedia: Alexander von Humboldt, Andes section",
+          "ref": "Bruhns, Life of Humboldt, vol. 1, near p. 299",
+          "coordSource": "wikidata",
+          "source": "bruhns"
+        },
+        {
+          "lon": -75.201,
+          "lat": 4.438,
+          "basis": "gazetteer",
+          "place": "Ibagué",
+          "date": "1801-09",
+          "ref": "Bruhns, Life of Humboldt, vol. 1, near p. 301",
+          "source": "bruhns",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -75.555,
+          "lat": 4.472,
+          "basis": "gazetteer",
+          "place": "Quindío pass",
+          "ref": "Bruhns, Life of Humboldt, vol. 1, near p. 301",
+          "source": "bruhns",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -75.912,
+          "lat": 4.747,
+          "basis": "gazetteer",
+          "place": "Cartago",
+          "ref": "Bruhns, Life of Humboldt, vol. 1, near p. 302",
+          "source": "bruhns",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -76.302,
+          "lat": 3.9,
+          "basis": "gazetteer",
+          "place": "Buga",
+          "ref": "Bruhns, Life of Humboldt, vol. 1, near p. 302",
+          "source": "bruhns",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -76.609,
+          "lat": 2.454,
+          "basis": "gazetteer",
+          "place": "Popayán",
+          "date": "1801-11",
+          "ref": "Bruhns, Life of Humboldt, vol. 1, near p. 303",
+          "source": "bruhns",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -76.856,
+          "lat": 1.913,
+          "basis": "gazetteer",
+          "place": "Almaguer",
+          "ref": "Bruhns, Life of Humboldt, vol. 1, near p. 303",
+          "source": "bruhns",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -77.275,
+          "lat": 1.21,
+          "basis": "gazetteer",
+          "place": "Pasto",
+          "date": "1801-12",
+          "ref": "Bruhns, Life of Humboldt, vol. 1, near p. 303",
+          "source": "bruhns",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -77.619,
+          "lat": 1.087,
+          "basis": "gazetteer",
+          "place": "Túquerres",
+          "ref": "Bruhns, Life of Humboldt, vol. 1, near p. 303",
+          "source": "bruhns",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -78.13,
+          "lat": 0.363,
+          "basis": "gazetteer",
+          "place": "Ibarra",
+          "ref": "Bruhns, Life of Humboldt, vol. 1, near p. 304",
+          "source": "bruhns",
           "coordSource": "wikidata"
         },
         {
@@ -2127,8 +3118,9 @@
           "basis": "gazetteer",
           "place": "Quito",
           "date": "1802-01-06",
-          "ref": "Wikipedia: Alexander von Humboldt, Andes section",
-          "coordSource": "wikidata"
+          "ref": "Bruhns, Life of Humboldt, vol. 1, near p. 304",
+          "coordSource": "wikidata",
+          "source": "bruhns"
         },
         {
           "lon": -78.817,
@@ -2137,9 +3129,93 @@
           "place": "Chimborazo",
           "date": "1802",
           "note": "They climbed to about 5,878 metres, short of the summit.",
-          "ref": "Wikipedia: Alexander von Humboldt, Andes section",
+          "ref": "Bruhns, Life of Humboldt, vol. 1, chapter 6",
           "coordSource": "wikidata",
-          "stop": true
+          "stop": true,
+          "source": "bruhns"
+        }
+      ]
+    },
+    {
+      "id": "peru",
+      "mode": "land",
+      "certainty": "documented",
+      "source": "bruhns",
+      "waypoints": [
+        {
+          "lon": -78.817,
+          "lat": -1.469,
+          "basis": "gazetteer",
+          "place": "Chimborazo",
+          "date": "1802",
+          "ref": "Wikipedia: Alexander von Humboldt, Andes section",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -79.004,
+          "lat": -2.897,
+          "basis": "gazetteer",
+          "place": "Cuenca",
+          "ref": "Bruhns, Life of Humboldt, vol. 1, near p. 323",
+          "source": "bruhns",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -79.205,
+          "lat": -3.991,
+          "basis": "gazetteer",
+          "place": "Loja",
+          "ref": "Bruhns, Life of Humboldt, vol. 1, near p. 324",
+          "source": "bruhns",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -78.801,
+          "lat": -5.699,
+          "basis": "gazetteer",
+          "place": "Jaén de Bracamoros",
+          "ref": "Bruhns, Life of Humboldt, vol. 1, near p. 324",
+          "source": "bruhns",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -78.517,
+          "lat": -7.157,
+          "basis": "gazetteer",
+          "place": "Cajamarca",
+          "ref": "Bruhns, Life of Humboldt, vol. 1, near p. 325",
+          "source": "bruhns",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -78.818,
+          "lat": -7.48,
+          "basis": "gazetteer",
+          "place": "Cascas",
+          "ref": "Bruhns, Life of Humboldt, vol. 1, near p. 325",
+          "source": "bruhns",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -79.029,
+          "lat": -8.112,
+          "basis": "gazetteer",
+          "place": "Trujillo",
+          "ref": "Bruhns, Life of Humboldt, vol. 1, near p. 325",
+          "source": "bruhns",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -77.037,
+          "lat": -12.06,
+          "basis": "gazetteer",
+          "place": "Lima and Callao",
+          "date": "1802-10-23",
+          "note": "At Callao, Humboldt observed the transit of Mercury.",
+          "ref": "Bruhns, Life of Humboldt, vol. 1, near p. 325",
+          "coordSource": "wikidata",
+          "stop": true,
+          "source": "bruhns"
         }
       ]
     },
@@ -2155,10 +3231,8 @@
           "basis": "gazetteer",
           "place": "Lima and Callao",
           "date": "1802-11",
-          "note": "At Callao, Humboldt observed the transit of Mercury.",
           "ref": "Wikipedia: Alexander von Humboldt, Andes section",
-          "coordSource": "wikidata",
-          "stop": true
+          "coordSource": "wikidata"
         },
         {
           "lon": -81.625,
@@ -2200,8 +3274,8 @@
     {
       "id": "mexico",
       "mode": "land",
-      "certainty": "approximate",
-      "source": "wph",
+      "certainty": "documented",
+      "source": "bruhns",
       "waypoints": [
         {
           "lon": -99.887,
@@ -2213,15 +3287,197 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": -99.501,
+          "lat": 17.552,
+          "basis": "gazetteer",
+          "place": "Chilpancingo",
+          "date": "1803",
+          "ref": "Bruhns, Life of Humboldt, vol. 1, near p. 329",
+          "source": "bruhns",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -99.606,
+          "lat": 18.555,
+          "basis": "gazetteer",
+          "place": "Taxco",
+          "date": "1803",
+          "ref": "Bruhns, Life of Humboldt, vol. 1, near p. 329",
+          "source": "bruhns",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -99.234,
+          "lat": 18.919,
+          "basis": "gazetteer",
+          "place": "Cuernavaca",
+          "date": "1803",
+          "ref": "Bruhns, Life of Humboldt, vol. 1, near p. 329",
+          "source": "bruhns",
+          "coordSource": "wikidata"
+        },
+        {
           "lon": -99.136,
           "lat": 19.354,
           "basis": "gazetteer",
           "place": "Mexico City",
-          "date": "1803",
+          "date": "1803-04",
           "note": "Humboldt gathered maps, records and measurements.",
-          "ref": "Wikipedia: Alexander von Humboldt, New Spain section",
+          "ref": "Bruhns, Life of Humboldt, vol. 1, near p. 329",
           "coordSource": "wikidata",
-          "stop": true
+          "stop": true,
+          "source": "bruhns"
+        },
+        {
+          "lon": -98.672,
+          "lat": 20.139,
+          "basis": "gazetteer",
+          "place": "Real del Monte mines",
+          "date": "1803",
+          "ref": "Bruhns, Life of Humboldt, vol. 1, near p. 330",
+          "source": "bruhns",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -99.136,
+          "lat": 19.354,
+          "basis": "gazetteer",
+          "place": "Mexico City",
+          "date": "1803-07",
+          "ref": "Wikipedia: Alexander von Humboldt, New Spain section",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -99.258,
+          "lat": 19.82,
+          "basis": "gazetteer",
+          "place": "Huehuetoca canal",
+          "date": "1803-07",
+          "ref": "Bruhns, Life of Humboldt, vol. 1, near p. 330",
+          "source": "bruhns",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -100.388,
+          "lat": 20.588,
+          "basis": "gazetteer",
+          "place": "Querétaro",
+          "ref": "Bruhns, Life of Humboldt, vol. 1, near p. 330",
+          "source": "bruhns",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -101.2,
+          "lat": 20.569,
+          "basis": "gazetteer",
+          "place": "Salamanca",
+          "ref": "Bruhns, Life of Humboldt, vol. 1, near p. 330",
+          "source": "bruhns",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -101.347,
+          "lat": 20.674,
+          "basis": "gazetteer",
+          "place": "Irapuato",
+          "ref": "Bruhns, Life of Humboldt, vol. 1, near p. 330",
+          "source": "bruhns",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -101.257,
+          "lat": 21.018,
+          "basis": "gazetteer",
+          "place": "Guanajuato",
+          "date": "1803-08",
+          "ref": "Bruhns, Life of Humboldt, vol. 1, near p. 330",
+          "source": "bruhns",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -101.192,
+          "lat": 19.703,
+          "basis": "gazetteer",
+          "place": "Valladolid (Morelia)",
+          "ref": "Bruhns, Life of Humboldt, vol. 1, near p. 330",
+          "source": "bruhns",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -101.61,
+          "lat": 19.516,
+          "basis": "gazetteer",
+          "place": "Pátzcuaro",
+          "ref": "Bruhns, Life of Humboldt, vol. 1, near p. 330",
+          "source": "bruhns",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -101.718,
+          "lat": 18.972,
+          "basis": "gazetteer",
+          "place": "Jorullo volcano",
+          "date": "1803-09-19",
+          "ref": "Bruhns, Life of Humboldt, vol. 1, near p. 330",
+          "source": "bruhns",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -99.654,
+          "lat": 19.292,
+          "basis": "gazetteer",
+          "place": "Toluca",
+          "date": "1803-09-29",
+          "ref": "Bruhns, Life of Humboldt, vol. 1, near p. 331",
+          "source": "bruhns",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -99.136,
+          "lat": 19.354,
+          "basis": "gazetteer",
+          "place": "Mexico City",
+          "date": "1804-01",
+          "ref": "Wikipedia: Alexander von Humboldt, New Spain section",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -98.308,
+          "lat": 19.062,
+          "basis": "gazetteer",
+          "place": "Cholula",
+          "date": "1804-01",
+          "ref": "Bruhns, Life of Humboldt, vol. 1, near p. 335",
+          "source": "bruhns",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -98.218,
+          "lat": 19.051,
+          "basis": "gazetteer",
+          "place": "Puebla",
+          "ref": "Bruhns, Life of Humboldt, vol. 1, near p. 335",
+          "source": "bruhns",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -97.242,
+          "lat": 19.562,
+          "basis": "gazetteer",
+          "place": "Perote",
+          "date": "1804-02",
+          "ref": "Bruhns, Life of Humboldt, vol. 1, near p. 336",
+          "source": "bruhns",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -96.916,
+          "lat": 19.531,
+          "basis": "gazetteer",
+          "place": "Jalapa",
+          "ref": "Bruhns, Life of Humboldt, vol. 1, near p. 336",
+          "source": "bruhns",
+          "coordSource": "wikidata"
         },
         {
           "lon": -96.153,
@@ -2229,8 +3485,9 @@
           "basis": "gazetteer",
           "place": "Veracruz",
           "date": "1804",
-          "ref": "Wikipedia: Alexander von Humboldt, New Spain section",
-          "coordSource": "wikidata"
+          "ref": "Bruhns, Life of Humboldt, vol. 1, near p. 336",
+          "coordSource": "wikidata",
+          "source": "bruhns"
         }
       ]
     },

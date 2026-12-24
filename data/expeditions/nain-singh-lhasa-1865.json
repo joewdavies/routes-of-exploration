@@ -38,6 +38,12 @@
       "title": "Wikidata, coordinate locations (P625)",
       "url": "https://www.wikidata.org/",
       "licence": "CC0 1.0"
+    },
+    {
+      "id": "osm",
+      "title": "OpenStreetMap place data, searched through Nominatim",
+      "url": "https://www.openstreetmap.org/copyright",
+      "licence": "ODbL 1.0"
     }
   ],
   "legs": [
@@ -85,6 +91,25 @@
           "stop": true
         },
         {
+          "lon": 85.336,
+          "lat": 28.164,
+          "basis": "gazetteer",
+          "place": "Shabru",
+          "date": "1865-06-20",
+          "ref": "Montgomerie 1868, reached Shabru, 20 June 1865",
+          "source": "jrgs",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 85.378,
+          "lat": 28.278,
+          "basis": "gazetteer",
+          "place": "Raswagarhi, frontier fort",
+          "ref": "Montgomerie 1868, latitude observations, Raswagarhi",
+          "source": "jrgs",
+          "coordSource": "wikidata"
+        },
+        {
           "lon": 85.327,
           "lat": 28.397,
           "basis": "gazetteer",
@@ -105,6 +130,34 @@
           "ref": "Montgomerie 1868, 6 September 1865, pace calculation"
         },
         {
+          "lon": 85.231,
+          "lat": 29.337,
+          "basis": "gazetteer",
+          "place": "Sarkajong (Saga)",
+          "ref": "Montgomerie 1868, list of the twenty-two tarjums between Gartokh and Lhasa: Sarka Jong Tarjum",
+          "source": "jrgs",
+          "coordSource": "wikidata",
+          "date": "1865-10-08"
+        },
+        {
+          "lon": 85.796,
+          "lat": 29.419,
+          "basis": "gazetteer",
+          "place": "Raka Tarjum",
+          "ref": "Montgomerie 1868, list of the twenty-two tarjums between Gartokh and Lhasa: Raka Thazang Tarjum",
+          "source": "jrgs",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 86.724,
+          "lat": 29.42,
+          "basis": "gazetteer",
+          "place": "Sang Sang Tarjum",
+          "ref": "Montgomerie 1868, list of the twenty-two tarjums between Gartokh and Lhasa: Sang Sang Tarjum",
+          "source": "jrgs",
+          "coordSource": "wikidata"
+        },
+        {
           "lon": 87.692,
           "lat": 29.155,
           "basis": "gazetteer",
@@ -112,6 +165,15 @@
           "date": "1865-10-22",
           "ref": "Montgomerie 1868, 22 October",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 88.003,
+          "lat": 29.379,
+          "basis": "gazetteer",
+          "place": "Phuncholing",
+          "ref": "Montgomerie 1868, list of the twenty-two tarjums between Gartokh and Lhasa: Phuncholing Tarjum",
+          "source": "jrgs",
+          "coordSource": "osm"
         },
         {
           "lon": 88.883,
@@ -125,6 +187,15 @@
           "stop": true
         },
         {
+          "lon": 89.26,
+          "lat": 29.109,
+          "basis": "gazetteer",
+          "place": "Pena Jong (Bainang)",
+          "ref": "Montgomerie 1868, list of the twenty-two tarjums between Gartokh and Lhasa: Pena Jong Tarjum",
+          "source": "jrgs",
+          "coordSource": "osm"
+        },
+        {
           "lon": 89.6,
           "lat": 28.92,
           "basis": "gazetteer",
@@ -132,6 +203,33 @@
           "date": "1865-12-25",
           "ref": "Montgomerie 1868, 25 December",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 90.4,
+          "lat": 28.973,
+          "basis": "gazetteer",
+          "place": "Nanganche Jong (Nagarze)",
+          "ref": "Montgomerie 1868, list of the twenty-two tarjums between Gartokh and Lhasa: Nanganche Jong Tarjum",
+          "source": "jrgs",
+          "coordSource": "osm"
+        },
+        {
+          "lon": 90.353,
+          "lat": 29.116,
+          "basis": "gazetteer",
+          "place": "Pyahte Jong, on the Yamdok lake",
+          "ref": "Montgomerie 1868, list of the twenty-two tarjums between Gartokh and Lhasa: Pyahte Jong Tarjum",
+          "source": "jrgs",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 90.741,
+          "lat": 29.352,
+          "basis": "gazetteer",
+          "place": "Chushul, on the Brahmaputra",
+          "ref": "Montgomerie 1868, list of the twenty-two tarjums between Gartokh and Lhasa: Chushul Tarjum",
+          "source": "jrgs",
+          "coordSource": "osm"
         },
         {
           "lon": 90.995,
@@ -160,12 +258,93 @@
           "ref": "Montgomerie 1868, left 21 April 1866"
         },
         {
+          "lon": 90.741,
+          "lat": 29.352,
+          "basis": "gazetteer",
+          "place": "Chushul, on the Brahmaputra",
+          "ref": "Montgomerie 1868, list of the twenty-two tarjums between Gartokh and Lhasa: Chushul Tarjum",
+          "source": "jrgs",
+          "coordSource": "osm"
+        },
+        {
+          "lon": 90.353,
+          "lat": 29.116,
+          "basis": "gazetteer",
+          "place": "Pyahte Jong, on the Yamdok lake",
+          "ref": "Montgomerie 1868, list of the twenty-two tarjums between Gartokh and Lhasa: Pyahte Jong Tarjum",
+          "source": "jrgs",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 90.4,
+          "lat": 28.973,
+          "basis": "gazetteer",
+          "place": "Nanganche Jong (Nagarze)",
+          "ref": "Montgomerie 1868, list of the twenty-two tarjums between Gartokh and Lhasa: Nanganche Jong Tarjum",
+          "source": "jrgs",
+          "coordSource": "osm"
+        },
+        {
+          "lon": 89.6,
+          "lat": 28.92,
+          "basis": "gazetteer",
+          "place": "Gyangze",
+          "ref": "Montgomerie 1868, list of the twenty-two tarjums between Gartokh and Lhasa: Gyangze Tarjum",
+          "source": "jrgs",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 89.26,
+          "lat": 29.109,
+          "basis": "gazetteer",
+          "place": "Pena Jong (Bainang)",
+          "ref": "Montgomerie 1868, list of the twenty-two tarjums between Gartokh and Lhasa: Pena Jong Tarjum",
+          "source": "jrgs",
+          "coordSource": "osm"
+        },
+        {
           "lon": 88.883,
           "lat": 29.25,
           "basis": "gazetteer",
           "place": "Shigatze",
           "date": "1866-05-01",
           "ref": "Montgomerie 1868, diary, 1 May",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 88.003,
+          "lat": 29.379,
+          "basis": "gazetteer",
+          "place": "Phuncholing",
+          "ref": "Montgomerie 1868, list of the twenty-two tarjums between Gartokh and Lhasa: Phuncholing Tarjum",
+          "source": "jrgs",
+          "coordSource": "osm"
+        },
+        {
+          "lon": 86.724,
+          "lat": 29.42,
+          "basis": "gazetteer",
+          "place": "Sang Sang Tarjum",
+          "ref": "Montgomerie 1868, list of the twenty-two tarjums between Gartokh and Lhasa: Sang Sang Tarjum",
+          "source": "jrgs",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 85.796,
+          "lat": 29.419,
+          "basis": "gazetteer",
+          "place": "Raka Tarjum",
+          "ref": "Montgomerie 1868, list of the twenty-two tarjums between Gartokh and Lhasa: Raka Thazang Tarjum",
+          "source": "jrgs",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 85.231,
+          "lat": 29.337,
+          "basis": "gazetteer",
+          "place": "Sarkajong (Saga)",
+          "ref": "Montgomerie 1868, list of the twenty-two tarjums between Gartokh and Lhasa: Sarka Jong Tarjum",
+          "source": "jrgs",
           "coordSource": "wikidata"
         },
         {

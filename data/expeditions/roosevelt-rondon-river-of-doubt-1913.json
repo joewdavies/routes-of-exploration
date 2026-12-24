@@ -60,6 +60,12 @@
       "title": "Wikidata, coordinate locations (P625)",
       "url": "https://www.wikidata.org/",
       "licence": "CC0 1.0"
+    },
+    {
+      "id": "osm",
+      "title": "OpenStreetMap, course of the Rio Roosevelt (Overpass API)",
+      "url": "https://www.openstreetmap.org/copyright",
+      "licence": "ODbL 1.0"
     }
   ],
   "legs": [
@@ -879,6 +885,15 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": -58.282,
+          "lat": -13.026,
+          "basis": "gazetteer",
+          "place": "Utiarity falls and telegraph station",
+          "ref": "Through the Brazilian Wilderness, Utiarity",
+          "source": "book",
+          "coordSource": "osm"
+        },
+        {
           "lon": -60.146,
           "lat": -12.741,
           "basis": "gazetteer",
@@ -935,6 +950,239 @@
           "place": "Junction with the Cardozo",
           "note": "Latitude 10° 58′ S as observed; longitude of the start, since the book says they were nearly north of it.",
           "ref": "Through the Brazilian Wilderness, ch. IX"
+        },
+        {
+          "lon": -60.599,
+          "lat": -10.4,
+          "basis": "derived",
+          "place": "Rubber-gatherers' houses",
+          "note": "Latitude printed in the book; longitude is that of the Roosevelt River at this latitude in OpenStreetMap.",
+          "ref": "Through the Brazilian Wilderness, latitude 10° 24′ S",
+          "source": "book"
+        },
+        {
+          "lon": -60.651,
+          "lat": -9.633,
+          "basis": "derived",
+          "place": "Mouth of the Rio Branco",
+          "note": "Latitude printed in the book; longitude is that of the Roosevelt River at this latitude in OpenStreetMap.",
+          "ref": "Through the Brazilian Wilderness, latitude 9° 38′ S",
+          "source": "book"
+        },
+        {
+          "lon": -60.518,
+          "lat": -9.453,
+          "basis": "river"
+        },
+        {
+          "lon": -60.545,
+          "lat": -9.378,
+          "basis": "river"
+        },
+        {
+          "lon": -60.575,
+          "lat": -9.346,
+          "basis": "river"
+        },
+        {
+          "lon": -60.645,
+          "lat": -9.211,
+          "basis": "river"
+        },
+        {
+          "lon": -60.643,
+          "lat": -9.187,
+          "basis": "river"
+        },
+        {
+          "lon": -60.585,
+          "lat": -9.112,
+          "basis": "river"
+        },
+        {
+          "lon": -60.613,
+          "lat": -9.066,
+          "basis": "river"
+        },
+        {
+          "lon": -60.614,
+          "lat": -9.02,
+          "basis": "river"
+        },
+        {
+          "lon": -60.633,
+          "lat": -9.013,
+          "basis": "river"
+        },
+        {
+          "lon": -60.659,
+          "lat": -9.045,
+          "basis": "river"
+        },
+        {
+          "lon": -60.667,
+          "lat": -8.986,
+          "basis": "river"
+        },
+        {
+          "lon": -60.717,
+          "lat": -8.937,
+          "basis": "river"
+        },
+        {
+          "lon": -60.732,
+          "lat": -8.862,
+          "basis": "river"
+        },
+        {
+          "lon": -60.841,
+          "lat": -8.817,
+          "basis": "derived",
+          "place": "Camp of 20 April",
+          "date": "1914-04-20",
+          "note": "Latitude printed in the book; longitude is that of the Roosevelt River at this latitude in OpenStreetMap.",
+          "ref": "Through the Brazilian Wilderness, latitude 8° 49′ S",
+          "source": "book"
+        },
+        {
+          "lon": -60.772,
+          "lat": -8.673,
+          "basis": "river"
+        },
+        {
+          "lon": -60.782,
+          "lat": -8.648,
+          "basis": "river"
+        },
+        {
+          "lon": -60.756,
+          "lat": -8.568,
+          "basis": "river"
+        },
+        {
+          "lon": -60.77,
+          "lat": -8.507,
+          "basis": "river"
+        },
+        {
+          "lon": -60.791,
+          "lat": -8.486,
+          "basis": "river"
+        },
+        {
+          "lon": -60.74,
+          "lat": -8.441,
+          "basis": "river"
+        },
+        {
+          "lon": -60.759,
+          "lat": -8.421,
+          "basis": "river"
+        },
+        {
+          "lon": -60.786,
+          "lat": -8.42,
+          "basis": "river"
+        },
+        {
+          "lon": -60.809,
+          "lat": -8.391,
+          "basis": "river"
+        },
+        {
+          "lon": -60.975,
+          "lat": -8.317,
+          "basis": "derived",
+          "place": "Inferno rapids",
+          "date": "1914-04-21",
+          "note": "Latitude printed in the book; longitude is that of the Roosevelt River at this latitude in OpenStreetMap.",
+          "ref": "Through the Brazilian Wilderness, latitude 8° 19′ S",
+          "source": "book"
+        },
+        {
+          "lon": -60.965,
+          "lat": -8.195,
+          "basis": "river"
+        },
+        {
+          "lon": -61.03,
+          "lat": -8.163,
+          "basis": "river"
+        },
+        {
+          "lon": -61.059,
+          "lat": -8.048,
+          "basis": "river"
+        },
+        {
+          "lon": -61.033,
+          "lat": -7.965,
+          "basis": "river"
+        },
+        {
+          "lon": -60.967,
+          "lat": -7.879,
+          "basis": "river"
+        },
+        {
+          "lon": -60.983,
+          "lat": -7.809,
+          "basis": "river"
+        },
+        {
+          "lon": -60.968,
+          "lat": -7.787,
+          "basis": "river"
+        },
+        {
+          "lon": -60.967,
+          "lat": -7.783,
+          "basis": "derived",
+          "place": "Carupanan rapids",
+          "date": "1914-04-24",
+          "note": "Latitude printed in the book; longitude is that of the Roosevelt River at this latitude in OpenStreetMap.",
+          "ref": "Through the Brazilian Wilderness, latitude 7° 47′ S",
+          "source": "book"
+        },
+        {
+          "lon": -60.968,
+          "lat": -7.787,
+          "basis": "river"
+        },
+        {
+          "lon": -60.924,
+          "lat": -7.806,
+          "basis": "river"
+        },
+        {
+          "lon": -60.927,
+          "lat": -7.766,
+          "basis": "river"
+        },
+        {
+          "lon": -60.882,
+          "lat": -7.672,
+          "basis": "river"
+        },
+        {
+          "lon": -60.742,
+          "lat": -7.611,
+          "basis": "river"
+        },
+        {
+          "lon": -60.689,
+          "lat": -7.564,
+          "basis": "river"
+        },
+        {
+          "lon": -60.672,
+          "lat": -7.573,
+          "basis": "derived",
+          "place": "São João, meeting of the Castanho and the Aripuanã",
+          "date": "1914-04-27",
+          "note": "São João stood where the river meets the Aripuanã; the position is the lower end of the Rio Roosevelt in OpenStreetMap.",
+          "ref": "Through the Brazilian Wilderness, São João, 27 April",
+          "source": "book"
         }
       ]
     },
@@ -944,6 +1192,145 @@
       "certainty": "approximate",
       "source": "book",
       "waypoints": [
+        {
+          "lon": -60.672,
+          "lat": -7.573,
+          "basis": "derived",
+          "place": "São João, meeting of the Castanho and the Aripuanã",
+          "note": "São João stood where the river meets the Aripuanã; the position is the lower end of the Rio Roosevelt in OpenStreetMap.",
+          "ref": "Through the Brazilian Wilderness, São João, 27 April",
+          "source": "book"
+        },
+        {
+          "lon": -60.689,
+          "lat": -7.564,
+          "basis": "river"
+        },
+        {
+          "lon": -60.659,
+          "lat": -7.478,
+          "basis": "river"
+        },
+        {
+          "lon": -60.662,
+          "lat": -7.396,
+          "basis": "river"
+        },
+        {
+          "lon": -60.642,
+          "lat": -7.352,
+          "basis": "river"
+        },
+        {
+          "lon": -60.672,
+          "lat": -7.19,
+          "basis": "river"
+        },
+        {
+          "lon": -60.755,
+          "lat": -7.124,
+          "basis": "river"
+        },
+        {
+          "lon": -60.758,
+          "lat": -7.064,
+          "basis": "river"
+        },
+        {
+          "lon": -60.698,
+          "lat": -7.002,
+          "basis": "river"
+        },
+        {
+          "lon": -60.574,
+          "lat": -6.98,
+          "basis": "river"
+        },
+        {
+          "lon": -60.498,
+          "lat": -6.851,
+          "basis": "river"
+        },
+        {
+          "lon": -60.417,
+          "lat": -6.785,
+          "basis": "river"
+        },
+        {
+          "lon": -60.404,
+          "lat": -6.741,
+          "basis": "river"
+        },
+        {
+          "lon": -60.435,
+          "lat": -6.618,
+          "basis": "river"
+        },
+        {
+          "lon": -60.42,
+          "lat": -6.538,
+          "basis": "river"
+        },
+        {
+          "lon": -60.338,
+          "lat": -6.38,
+          "basis": "river"
+        },
+        {
+          "lon": -60.323,
+          "lat": -6.263,
+          "basis": "river"
+        },
+        {
+          "lon": -60.201,
+          "lat": -6.133,
+          "basis": "river"
+        },
+        {
+          "lon": -60.185,
+          "lat": -6.041,
+          "basis": "river"
+        },
+        {
+          "lon": -60.21,
+          "lat": -5.924,
+          "basis": "river"
+        },
+        {
+          "lon": -60.245,
+          "lat": -5.869,
+          "basis": "river"
+        },
+        {
+          "lon": -60.265,
+          "lat": -5.724,
+          "basis": "river"
+        },
+        {
+          "lon": -60.405,
+          "lat": -5.535,
+          "basis": "river"
+        },
+        {
+          "lon": -60.398,
+          "lat": -5.48,
+          "basis": "river"
+        },
+        {
+          "lon": -60.417,
+          "lat": -5.423,
+          "basis": "river"
+        },
+        {
+          "lon": -60.377,
+          "lat": -5.201,
+          "basis": "river"
+        },
+        {
+          "lon": -60.394,
+          "lat": -5.148,
+          "basis": "river"
+        },
         {
           "lon": -60.382,
           "lat": -5.119,

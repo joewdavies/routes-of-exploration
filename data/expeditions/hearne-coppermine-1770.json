@@ -88,6 +88,16 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": -103,
+          "lat": 60.667,
+          "basis": "gazetteer",
+          "place": "The-whole-kyed (Snowbird) Lake",
+          "date": "1771-02-21",
+          "ref": "Hearne, Journey (Tyrrell ed. 1911), ch. IV, 21 February 1771 and footnote 52",
+          "source": "hearne",
+          "coordSource": "wikidata"
+        },
+        {
           "lon": -104.167,
           "lat": 60.717,
           "basis": "gazetteer",
@@ -177,6 +187,16 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": -110.251,
+          "lat": 63.784,
+          "basis": "gazetteer",
+          "place": "Anaw'd Whoie, the Indian Lake (Lake of the Enemy)",
+          "date": "1771-11-20",
+          "ref": "Hearne, Journey (Tyrrell ed. 1911), ch. VII, 20 November 1771 and footnote 91",
+          "source": "hearne",
+          "coordSource": "wikidata"
+        },
+        {
           "lon": -114,
           "lat": 61.667,
           "basis": "gazetteer",
@@ -203,6 +223,26 @@
           "place": "A Naw-nee-tha'd Whoie (Wholdaia Lake)",
           "date": "1772-05-21",
           "ref": "Hearne, Journey (Tyrrell ed. 1911), ch. VIII and Tyrrell's footnote 117",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -102.006,
+          "lat": 60.283,
+          "basis": "gazetteer",
+          "place": "Cathawhachaga (Kazan) River",
+          "date": "1772-05-30",
+          "ref": "Hearne, Journey (Tyrrell ed. 1911), ch. VIII, 30 May 1772",
+          "source": "hearne",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -94.799,
+          "lat": 59.072,
+          "basis": "gazetteer",
+          "place": "Seal River",
+          "date": "1772-06-26",
+          "ref": "Hearne, Journey (Tyrrell ed. 1911), ch. VIII, 26 June 1772",
+          "source": "hearne",
           "coordSource": "wikidata"
         },
         {

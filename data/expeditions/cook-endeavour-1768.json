@@ -1958,6 +1958,16 @@
           "ref": "Journal, 11 May 1770"
         },
         {
+          "lon": 152.35,
+          "lat": -32.75,
+          "basis": "shaping"
+        },
+        {
+          "lon": 152.68,
+          "lat": -32.35,
+          "basis": "shaping"
+        },
+        {
           "lon": 152.567,
           "lat": -32.2,
           "basis": "gazetteer",
@@ -2092,6 +2102,16 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 149.05,
+          "lat": -20.2,
+          "basis": "shaping"
+        },
+        {
+          "lon": 148.65,
+          "lat": -19.95,
+          "basis": "shaping"
+        },
+        {
           "lon": 148.45,
           "lat": -20.067,
           "basis": "gazetteer",
@@ -2155,6 +2175,16 @@
           "date": "1770-06-11",
           "ref": "Journal, 11 June 1770",
           "note": "Endeavour strikes a reef off this coast and is badly holed."
+        },
+        {
+          "lon": 145.6,
+          "lat": -15.95,
+          "basis": "shaping"
+        },
+        {
+          "lon": 145.42,
+          "lat": -15.47,
+          "basis": "shaping"
         },
         {
           "lon": 145.233,

@@ -44,6 +44,12 @@
       "title": "Wikidata, coordinate locations (P625)",
       "url": "https://www.wikidata.org/",
       "licence": "CC0 1.0"
+    },
+    {
+      "id": "osm",
+      "title": "OpenStreetMap place data, searched through Nominatim",
+      "url": "https://www.openstreetmap.org/copyright",
+      "licence": "ODbL 1.0"
     }
   ],
   "legs": [
@@ -86,6 +92,15 @@
           "source": "wp",
           "coordSource": "wikidata",
           "stop": true
+        },
+        {
+          "lon": -7.561,
+          "lat": 9.818,
+          "basis": "gazetteer",
+          "place": "Sambatikila (Samatiguila)",
+          "ref": "Caillié, Travels (1830), volume 1, road by way of Sambatikila",
+          "source": "book",
+          "coordSource": "osm"
         },
         {
           "lon": -7.333,
@@ -564,6 +579,15 @@
           "ref": "Caillié, Travels (1830), volume 2, Ghourland, 23 July",
           "coordSource": "wikidata",
           "stop": true
+        },
+        {
+          "lon": -4.833,
+          "lat": 33.825,
+          "basis": "gazetteer",
+          "place": "Soforo (Sefrou)",
+          "ref": "Caillié, Travels (1830), volume 2, August 1828",
+          "source": "book2",
+          "coordSource": "osm"
         },
         {
           "lon": -5.003,

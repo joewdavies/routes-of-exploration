@@ -97,12 +97,57 @@
           "stop": true
         },
         {
+          "lon": 144.912,
+          "lat": -37.749,
+          "basis": "gazetteer",
+          "place": "Essendon, Camp 1",
+          "ref": "Wikipedia: List of places associated with the Burke and Wills expedition, Camp 1",
+          "source": "wplist",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 144.803,
+          "lat": -37.637,
+          "basis": "gazetteer",
+          "place": "Bulla, Camp 3",
+          "ref": "Wikipedia: List of places associated with the Burke and Wills expedition, Camp 3",
+          "source": "wplist",
+          "coordSource": "wikidata"
+        },
+        {
           "lon": 144.717,
           "lat": -37.267,
           "basis": "gazetteer",
           "place": "Lancefield",
           "date": "1860-08-23",
           "ref": "Wikipedia, 23 August",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 144.667,
+          "lat": -37.133,
+          "basis": "gazetteer",
+          "place": "Baynton, Camp 5",
+          "ref": "Wikipedia: List of places associated with the Burke and Wills expedition, Camp 5",
+          "source": "wplist",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 144.733,
+          "lat": -37,
+          "basis": "gazetteer",
+          "place": "Mia Mia, Camp 6",
+          "ref": "Wikipedia: List of places associated with the Burke and Wills expedition, Camp 6",
+          "source": "wplist",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 143.917,
+          "lat": -35.717,
+          "basis": "gazetteer",
+          "place": "Kerang, Camp 12",
+          "ref": "Wikipedia: List of places associated with the Burke and Wills expedition, Camp 12",
+          "source": "wplist",
           "coordSource": "wikidata"
         },
         {
@@ -115,12 +160,30 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 143.533,
+          "lat": -34.889,
+          "basis": "gazetteer",
+          "place": "Kyalite, Camp 18",
+          "ref": "Wikipedia: List of places associated with the Burke and Wills expedition, Camp 18",
+          "source": "wplist",
+          "coordSource": "wikidata"
+        },
+        {
           "lon": 143.56,
           "lat": -34.638,
           "basis": "gazetteer",
           "place": "Balranald",
           "date": "1860-09-15",
           "ref": "Wikipedia, 15 September",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 142.568,
+          "lat": -33.382,
+          "basis": "gazetteer",
+          "place": "Pooncarie, Camp 30",
+          "ref": "Wikipedia: List of places associated with the Burke and Wills expedition, Camp 30",
+          "source": "wplist",
           "coordSource": "wikidata"
         },
         {
@@ -135,11 +198,46 @@
           "stop": true
         },
         {
+          "lon": 142.381,
+          "lat": -31.147,
+          "basis": "gazetteer",
+          "place": "Mutawintji ranges, Camp 40",
+          "ref": "Wikipedia: List of places associated with the Burke and Wills expedition, Camp 40",
+          "source": "wplist",
+          "coordSource": "wikidata"
+        },
+        {
           "lon": 142.6,
           "lat": -30.025,
           "basis": "logged",
           "place": "Torowoto Swamp",
           "ref": "Successful Exploration (Wills), Wright's report, Torowoto Swamp, 30°1′30″S 142°36′E",
+          "source": "wills"
+        },
+        {
+          "lon": 143.3,
+          "lat": -28.278,
+          "basis": "logged",
+          "place": "Camp 53, Wright's Creek",
+          "ref": "Successful Exploration (Wills), third report, Camp 53: 28°16′40″S, longitude by account 143°18′E",
+          "source": "wills"
+        },
+        {
+          "lon": 142.667,
+          "lat": -27.85,
+          "basis": "logged",
+          "place": "Waterholes west of the ranges",
+          "date": "1860-11-10",
+          "ref": "Successful Exploration (Wills), third report, waterholes at 27°51′S, 142°40′E",
+          "source": "wills"
+        },
+        {
+          "lon": 142.333,
+          "lat": -27.817,
+          "basis": "logged",
+          "place": "Cooper's Creek, first met",
+          "date": "1860-11-11",
+          "ref": "Successful Exploration (Wills), third report, first met Cooper's Creek at 27°49′S, 142°20′E",
           "source": "wills"
         },
         {

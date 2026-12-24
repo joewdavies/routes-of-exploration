@@ -155,6 +155,36 @@
           "stop": true
         },
         {
+          "lon": -13.766,
+          "lat": 13.509,
+          "basis": "gazetteer",
+          "place": "Kolor (Koular)",
+          "date": "1795-12-08",
+          "ref": "Park, Travels, vol. 1, 8 December 1795",
+          "source": "v1",
+          "coordSource": "osm"
+        },
+        {
+          "lon": -13.667,
+          "lat": 13.769,
+          "basis": "gazetteer",
+          "place": "Tambacunda",
+          "date": "1795-12-09",
+          "ref": "Park, Travels, vol. 1, 9 December 1795",
+          "source": "v1",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -11.437,
+          "lat": 14.45,
+          "basis": "gazetteer",
+          "place": "Kayee, ferry over the Senegal",
+          "date": "1795-12-28",
+          "ref": "Park, Travels, vol. 1, 28 December 1795",
+          "source": "v1",
+          "coordSource": "wikidata"
+        },
+        {
           "lon": -10.9,
           "lat": 14.578,
           "basis": "gazetteer",
@@ -173,6 +203,16 @@
           "date": "1796-02",
           "note": "Moors under Ali took him prisoner near here and held him for months.",
           "stop": true
+        },
+        {
+          "lon": -7.469,
+          "lat": 14.474,
+          "basis": "gazetteer",
+          "place": "Moorja",
+          "date": "1796-07-14",
+          "ref": "Park, Travels, vol. 1, 14 July 1796",
+          "source": "v1",
+          "coordSource": "wikidata"
         },
         {
           "lon": -6.267,
@@ -214,6 +254,15 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": -6.983,
+          "lat": 13.313,
+          "basis": "gazetteer",
+          "place": "Yamina",
+          "ref": "Park, Travels, vol. 2, return journey",
+          "source": "v2",
+          "coordSource": "wikidata"
+        },
+        {
           "lon": -7.567,
           "lat": 12.867,
           "basis": "gazetteer",
@@ -229,6 +278,35 @@
           "place": "Bammakoo (Bamako)",
           "date": "1796-08",
           "ref": "Park, Travels, vol. 2, August 1796",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -8.337,
+          "lat": 12.375,
+          "basis": "gazetteer",
+          "place": "Sibidooloo (Siby)",
+          "ref": "Park, Travels, vol. 2, Sibidooloo",
+          "source": "v2",
+          "coordSource": "osm"
+        },
+        {
+          "lon": -12.873,
+          "lat": 13.829,
+          "basis": "gazetteer",
+          "place": "Baniserile (Bani Israël)",
+          "date": "1797-05-13",
+          "ref": "Park, Travels, vol. 2, 13 May 1797",
+          "source": "v2",
+          "coordSource": "osm"
+        },
+        {
+          "lon": -13.667,
+          "lat": 13.769,
+          "basis": "gazetteer",
+          "place": "Tambacunda",
+          "date": "1797-05",
+          "ref": "Park, Travels, vol. 2, on the way to the Gambia",
+          "source": "v2",
           "coordSource": "wikidata"
         },
         {

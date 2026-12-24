@@ -142,7 +142,7 @@ function aboutPage(all: Expedition[]): Page {
 <li>Handwriting: <a href="https://github.com/googlefonts/caveat">Caveat</a>, SIL Open Font Licence 1.1</li>
 </ul>
 <h2>Reuse</h2>
-<p>You may reuse the expedition data and texts under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, and the code under the MIT licence, both from <a href="https://github.com/joewdavies/routes-of-exploration">GitHub</a>. Please credit Routes of Exploration with a link. Three positions, named in the data licence, are © OpenStreetMap contributors and stay under the <a href="https://www.openstreetmap.org/copyright">ODbL</a>.</p>
+<p>You may reuse the expedition data and texts under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, and the code under the MIT licence, both from <a href="https://github.com/joewdavies/routes-of-exploration">GitHub</a>. Please credit Routes of Exploration with a link. The positions of 28 places, named in the data licence, are © OpenStreetMap contributors and stay under the <a href="https://www.openstreetmap.org/copyright">ODbL</a>.</p>
 <p>This site has no connection with the books or websites called “Atlas of Exploration”.</p>
 <h2>Every source</h2>
 <p>Facts and positions were taken from these; the texts are our own.</p>
