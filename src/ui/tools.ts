@@ -15,7 +15,7 @@ export function buildTools(container: HTMLElement, onProjection: () => void): { 
         h('li', {}, swatch('approximate'), 'Approximate'),
         h('li', {}, swatch('conjectural'), 'Conjectural'))));
   const flatNote = h('p', { class: 'note' }, 'On this flat map, north–south distances are true. East–west distances stretch towards the poles.');
-  key.querySelector('div')!.append(flatNote);
+  key.querySelector('div')!.append(flatNote, h('a', { class: 'link', href: './about/' }, 'About, sources and credits'));
   container.append(projection, key);
   return {
     setFlat: (flat) => {

@@ -70,6 +70,7 @@ export class Details {
       h('h3', {}, 'Sources'),
       h('ul', { class: 'sources' }, ...story.sources.map((s) =>
         h('li', {}, h('a', { href: s.url, target: '_blank', rel: 'noopener' }, s.title), [s.author && `, ${s.author}`, s.year && `, ${s.year}`, `. ${s.licence}.`].filter(Boolean).join('')))),
+      h('a', { class: 'link page-link', href: `./expeditions/${story.id}/` }, 'Read this as a page'),
     );
     this.body.scrollTop = 0;
   }

@@ -1,16 +1,7 @@
+@import './tokens.css';
+
 :root {
-  --space: #08232a;
-  --deep: #0d2e36;
-  --sea: #123a43;
-  --raised: #1a4751;
-  --line: #34707b;
-  --text: #eaf4f3;
-  --quiet: #a9c6c8;
   --edge: 16px;
-  color-scheme: dark;
-  color: var(--text);
-  background: var(--space);
-  font: 16px/1.45 'Familjen Grotesk Variable', 'Trebuchet MS', sans-serif;
 }
 
 *, ::before, ::after { box-sizing: border-box; }
@@ -50,8 +41,8 @@ canvas:focus-visible { outline-offset: -4px; }
 .key > div { position: absolute; top: 44px; right: 8px; width: 250px; max-height: calc(100dvh - 60px); overflow-y: auto; padding: 14px 16px; border-radius: 6px; background: var(--deep); font-size: 15px; }
 .key p { color: var(--quiet); }
 .key ul { margin: 6px 0 14px; }
-.key ul:last-child { margin-bottom: 0; }
 .key .note { margin-top: 14px; }
+.key .link { display: flex; align-items: center; margin: 8px 0 -8px; }
 .key li { display: flex; align-items: center; gap: 12px; line-height: 1.7; }
 
 .swatch { flex: none; display: inline-block; width: 26px; height: 0; border-top: 3px solid; }
@@ -136,6 +127,8 @@ canvas:focus-visible { outline-offset: -4px; }
 .stops .date { font-size: 15px; color: var(--quiet); }
 .stops p { padding-bottom: 8px; font-size: 15px; }
 .people li, .sources li { padding: 3px 0; font-size: 15px; overflow-wrap: anywhere; }
+
+.page-link { display: inline-flex; align-items: center; margin-top: 14px; }
 
 .tip, .chooser { position: fixed; z-index: 4; border-radius: 6px; background: var(--deep); }
 .tip { padding: 6px 10px; font-size: 15px; pointer-events: none; }

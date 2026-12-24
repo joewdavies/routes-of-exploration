@@ -63,6 +63,7 @@ describe('labels', () => {
     expect(formatDate('1911-12')).toBe('December 1911');
     expect(formatDate('-0325')).toBe('325 BCE');
     expect(formatYears({ startYear: 1839, endYear: 1843 })).toBe('1839–1843');
+    expect(formatYears({ startYear: -326, endYear: -324 })).toBe('326–324 BCE');
     expect(formatYears({ startYear: 1976, endYear: 1976 })).toBe('1976');
   });
   it('puts years in eras', () => {

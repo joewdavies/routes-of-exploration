@@ -1,0 +1,182 @@
+import { readFileSync, readdirSync } from 'node:fs';
+import type { Plugin } from 'vite';
+import { eraOf } from '../src/data/eras.ts';
+import { formatDate, formatYears } from '../src/data/format.ts';
+import type { Expedition } from './schema.ts';
+
+const DIR = 'data/expeditions';
+
+/** Values are escaped; arrays and `raw` are HTML already. */
+type Html = { html: string };
+const raw = (html: string): Html => ({ html });
+const escape = (text: string) => text.replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
+function html(strings: TemplateStringsArray, ...values: (string | number | Html | Html[])[]): Html {
+  const text = values.map((v) => (typeof v === 'object' ? [v].flat().map((x) => x.html).join('') : escape(String(v))));
+  return raw(String.raw({ raw: strings }, ...text));
+}
+
+interface Page {
+  /** Folder below the site root, with a trailing slash. */
+  path: string;
+  title: string;
+  description: string;
+  body: Html;
+  type?: string;
+  data?: object;
+}
+
+function render(page: Page, site: string, fontFile: string | undefined): string {
+  const root = '../'.repeat(page.path.split('/').length - 1);
+  const css = ['src/tokens.css', 'src/page.css'].map((f) => readFileSync(f, 'utf8')).join('');
+  const font = fontFile
+    ? `@font-face{font-family:'Familjen Grotesk Variable';font-weight:400 700;font-display:swap;src:url(${root}${fontFile}) format('woff2')}`
+    : '';
+  return html`<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>${page.title} | Routes of Exploration</title>
+<meta name="description" content="${page.description}">
+<link rel="canonical" href="${site}${page.path}">
+<meta property="og:type" content="${page.type ?? 'website'}">
+<meta property="og:url" content="${site}${page.path}">
+<meta property="og:title" content="${page.title}">
+<meta property="og:description" content="${page.description}">
+<meta property="og:image" content="${site}social.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#08232a">
+<style>${raw(font + css)}</style>
+${page.data ? html`<script type="application/ld+json">${raw(JSON.stringify(page.data).replaceAll('<', '\\u003c'))}</script>` : raw('')}
+</head>
+<body>
+<nav><a class="home" href="${root}">Routes of Exploration</a></nav>
+<main>${page.body}</main>
+</body>
+</html>
+`.html;
+}
+
+const people = (e: Expedition) =>
+  e.people.length === 0 ? raw('') : html`<h2>People</h2><ul>${e.people.map((p) => html`<li><strong>${p.name}</strong>, ${p.role}</li>`)}</ul>`;
+
+function sourceItem(s: Expedition['sources'][number]): Html {
+  return html`<li><a href="${s.url}">${s.title}</a>${[s.author, s.year].filter(Boolean).map((x) => html`, ${x!}`)}. ${s.licence}.</li>`;
+}
+
+function expeditionPage(e: Expedition, site: string): Page {
+  const path = `expeditions/${e.id}/`;
+  const listed = new Set<string>();
+  const stops = e.legs.flatMap((l) => l.waypoints).filter((w) => {
+    const key = `${w.place} ${w.date}`;
+    return w.stop && !listed.has(key) && listed.add(key);
+  });
+  const sentence = e.summary.match(/^.*?[.!?](?= [A-Z]|$)/)?.[0] ?? e.summary;
+  const description = `${e.name}, ${formatYears(e)}: route, stops and sources. ${sentence}`;
+  return {
+    path,
+    title: `${e.name}, ${formatYears(e)}`,
+    description: description.length > 300 ? `${description.slice(0, 297).replace(/\s+\S*$/, '')}…` : description,
+    type: 'article',
+    data: {
+      '@context': 'https://schema.org',
+      '@type': 'Article',
+      headline: e.name,
+      description: sentence,
+      url: `${site}${path}`,
+      image: `${site}social.png`,
+      inLanguage: 'en-GB',
+      about: { '@type': 'Event', name: e.name, startDate: isoYear(e.startYear), endDate: isoYear(e.endYear), performer: { '@type': 'Person', name: e.leader } },
+      isPartOf: { '@type': 'WebSite', name: 'Routes of Exploration', url: site },
+      citation: e.sources.map((s) => ({ '@type': 'CreativeWork', name: s.title, url: s.url })),
+    },
+    body: html`<h1>${e.name}</h1>
+<p class="byline" style="--era:${eraOf(e.startYear).color}">${e.leader}, ${formatYears(e)}</p>
+<p>${e.summary}</p><p>${e.outcome}</p>
+<p><a class="button" href="../../?expedition=${e.id}">See the route on the map</a></p>
+${e.ships.length > 0 ? html`<p><strong>${e.ships.length > 1 ? 'Ships' : 'Ship'}</strong> ${e.ships.join(', ')}</p>` : raw('')}
+<h2>Stops</h2>
+<ol class="stops">${stops.map((w) => html`<li><strong>${w.place ?? 'At sea'}</strong>${w.date ? html`, ${formatDate(w.date)}` : raw('')}${w.note ? html`<p>${w.note}</p>` : raw('')}</li>`)}</ol>
+${people(e)}
+<h2>Sources</h2>
+<ul>${e.sources.map(sourceItem)}</ul>
+<p><a href="../">All expeditions</a></p>`,
+  };
+}
+
+/** Schema.org dates follow ISO 8601, where the year 0 is 1 BCE. */
+const isoYear = (year: number) => (year < 0 ? `-${String(-year - 1).padStart(6, '0')}` : String(year).padStart(4, '0'));
+
+const listPage = (all: Expedition[]): Page => ({
+  path: 'expeditions/',
+  title: 'All expeditions',
+  description: `${all.length} expeditions from the history of exploration, oldest first, each with its story, stops and sources.`,
+  body: html`<h1>All expeditions</h1>
+<p>${all.length} journeys, oldest first. Each page has the story, the stops and the sources.</p>
+<ul class="index">${all.map((e) => html`<li><a href="${e.id}/">${e.name}</a> <span class="quiet">${e.leader}, ${formatYears(e)}</span></li>`)}</ul>`,
+});
+
+function aboutPage(all: Expedition[]): Page {
+  const sources = new Map(all.flatMap((e) => e.sources).map((s) => [s.url, s]));
+  return {
+    path: 'about/',
+    title: 'About, sources and credits',
+    description: 'How the routes on Routes of Exploration were researched, what the line styles mean, and every source and licence.',
+    body: html`<h1>About this map</h1>
+<p>Routes of Exploration shows the journeys of ${all.length} expeditions on one map. It includes travellers from many parts of the world, and names the guides, interpreters and companions the sources record.</p>
+<p><a class="button" href="../">Open the map</a></p>
+<h2>How far to trust a line</h2>
+<ul>
+<li><strong>Solid</strong> lines are documented: the source gives positions, or an unbroken chain of named places.</li>
+<li><strong>Dashed</strong> lines are approximate: the course is known only in outline.</li>
+<li><strong>Dotted</strong> lines are conjecture: inferred, disputed, or after the last evidence.</li>
+</ul>
+<p>Lines run straight between known positions, or the shortest way round the land where a ship must have sailed. They are not exact tracks. A gap means the sources do not say how the travellers got from one place to the next.</p>
+<p>Positions were printed in the source or looked up from the places it names. Dates are as the source gives them, so older ones follow the Julian calendar.</p>
+<h2>The flat map</h2>
+<p>The flat map uses an equidistant cylindrical projection. Distances from north to south are true, and so are distances along 40° north and south. East–west distances stretch towards the poles, so the globe is the better guide there.</p>
+<h2>Credits</h2>
+<ul>
+<li>Land and ice shelves: <a href="https://www.naturalearthdata.com/">Natural Earth</a>, public domain</li>
+<li>Map drawing: <a href="https://maplibre.org/">MapLibre GL JS</a>, BSD 3-Clause licence</li>
+<li>Typeface: <a href="https://github.com/Familjen-Sthlm/Familjen-Grotesk">Familjen Grotesk</a>, SIL Open Font Licence 1.1</li>
+</ul>
+<p>This site has no connection with the books or websites called “Atlas of Exploration”.</p>
+<h2>Every source</h2>
+<p>Facts and positions were taken from these; the texts are our own.</p>
+<ul>${[...sources.values()].sort((a, b) => a.title.localeCompare(b.title)).map(sourceItem)}</ul>`,
+  };
+}
+
+/** Light pages without scripts, for readers and search engines: one per expedition, a list, and the credits. */
+export function pages(): Plugin {
+  let site = '';
+  const all = () => {
+    const records = readdirSync(DIR).map((f): Expedition => JSON.parse(readFileSync(`${DIR}/${f}`, 'utf8')));
+    records.sort((a, b) => a.startYear - b.startYear);
+    return [...records.map((e) => expeditionPage(e, site)), listPage(records), aboutPage(records)];
+  };
+  return {
+    name: 'pages',
+    configResolved: (config) => void (site = config.env.VITE_SITE),
+    configureServer: (server) => {
+      server.middlewares.use((request, response, next) => {
+        const page = /^\/(about|expeditions)\//.test(request.url ?? '') && all().find((p) => `/${p.path}` === request.url);
+        if (page) response.setHeader('content-type', 'text/html; charset=utf-8').end(render(page, site, undefined));
+        else next();
+      });
+    },
+    generateBundle(_, bundle) {
+      const font = Object.keys(bundle).find((f) => /familjen-grotesk-latin-wght.*woff2$/.test(f));
+      if (!font) this.error('font file not found in the bundle');
+      const list = all();
+      for (const page of list) this.emitFile({ type: 'asset', fileName: `${page.path}index.html`, source: render(page, site, font) });
+      const urls = ['', ...list.map((p) => p.path)].map((p) => `<url><loc>${site}${p}</loc></url>`);
+      this.emitFile({
+        type: 'asset',
+        fileName: 'sitemap.xml',
+        source: `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.join('\n')}\n</urlset>\n`,
+      });
+    },
+  };
+}

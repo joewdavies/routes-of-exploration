@@ -11,4 +11,4 @@ export function formatDate(date: string): string {
 }
 
 export const formatYears = ({ startYear, endYear }: Pick<Expedition, 'startYear' | 'endYear'>): string =>
-  startYear === endYear ? formatYear(startYear) : `${formatYear(startYear)}–${formatYear(endYear)}`;
+  startYear === endYear ? formatYear(startYear) : `${endYear < 0 ? -startYear : formatYear(startYear)}–${formatYear(endYear)}`;

@@ -22,7 +22,7 @@ for (const [name, viewport] of [['phone', PHONE], ['desktop', DESKTOP]] as const
       await expect(page).toHaveURL(/q=erebus/);
       await page.getByRole('button', { name: /^Filters/ }).click();
       await page.getByRole('button', { name: 'Antarctic', exact: true }).click();
-      expect(await titles(page)).toEqual(["Ross's Antarctic Expedition"]);
+      expect(await titles(page)).toEqual(["Ross's Antarctic expedition"]);
       await page.reload();
       await expect(page.locator('.count')).toHaveText(`1 of ${all.length} expeditions`);
       await page.getByRole('searchbox').fill('zzz');
@@ -35,10 +35,10 @@ for (const [name, viewport] of [['phone', PHONE], ['desktop', DESKTOP]] as const
       await visit(page);
       await page.getByRole('searchbox').focus();
       await page.getByRole('button', { name: /Ross's Antarctic/ }).click();
-      await expect(page.getByRole('heading', { name: "Ross's Antarctic Expedition" })).toBeFocused();
+      await expect(page.getByRole('heading', { name: "Ross's Antarctic expedition" })).toBeFocused();
       await expect(page.getByRole('heading', { name: 'Sources' })).toBeAttached();
       await expect(page).toHaveURL(/expedition=ross/);
-      await expect(page).toHaveTitle(/^Ross's Antarctic Expedition/);
+      await expect(page).toHaveTitle(/^Ross's Antarctic expedition/);
       await page.goBack();
       await expect(page.getByRole('searchbox')).toBeVisible();
       await page.goForward();
@@ -199,7 +199,7 @@ test.describe('state', () => {
     await page.keyboard.type('erebus');
     await expect(page.locator('.list li')).toHaveCount(2);
     // The shorter list may have moved a match under the mouse, which is then rightly shown.
-    expect(await highlighted()).not.toContain("Amundsen's South Pole Expedition");
+    expect(await highlighted()).not.toContain("Amundsen's South Pole expedition");
   });
 
   test('the story is not reloaded when the map arrives after it', async ({ page }) => {
