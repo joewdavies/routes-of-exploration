@@ -1,0 +1,604 @@
+{
+  "id": "nordenskiold-vega-1878",
+  "name": "Nordenskiöld's Vega through the Northeast Passage",
+  "leader": "Adolf Erik Nordenskiöld",
+  "people": [
+    {
+      "name": "Louis Palander",
+      "role": "Captain of Vega"
+    },
+    {
+      "name": "Oscar Nordqvist",
+      "role": "Officer who learned the Chukchi language"
+    },
+    {
+      "name": "Vassili Menka",
+      "role": "Chukchi man who carried the party's letters towards Russian posts"
+    }
+  ],
+  "ships": [
+    "Vega",
+    "Lena"
+  ],
+  "startYear": 1878,
+  "endYear": 1880,
+  "regions": [
+    "arctic",
+    "asia",
+    "europe",
+    "pacific",
+    "indian-ocean"
+  ],
+  "summary": "Nordenskiöld, a Finnish-born scientist living in Sweden, set out in the steamer Vega, commanded by Louis Palander, to sail from Europe along the north coast of Siberia to the Pacific. Ice stopped the ship only a short way from Bering Strait, and the party wintered beside Chukchi villages, whose people visited daily and whose way of life the scientists studied.",
+  "outcome": "Vega became the first ship to complete the Northeast Passage and returned by way of Japan, Ceylon and Suez, reaching Stockholm in April 1880.",
+  "sources": [
+    {
+      "id": "book",
+      "title": "The Voyage of the Vega round Asia and Europe",
+      "url": "https://www.gutenberg.org/ebooks/24365",
+      "licence": "Public domain",
+      "author": "A. E. Nordenskiöld",
+      "year": 1881
+    },
+    {
+      "id": "wikidata",
+      "title": "Wikidata, coordinate locations (P625)",
+      "url": "https://www.wikidata.org/",
+      "licence": "CC0 1.0"
+    }
+  ],
+  "legs": [
+    {
+      "id": "passage",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "book",
+      "waypoints": [
+        {
+          "lon": 15.631,
+          "lat": 56.192,
+          "basis": "gazetteer",
+          "place": "Karlskrona",
+          "date": "1878-06-22",
+          "note": "Vega left the naval dockyard where it had been fitted out.",
+          "ref": "Voyage of the Vega, table of distances and dates",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 13.625,
+          "lat": 55.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": 12.569,
+          "lat": 55.676,
+          "basis": "gazetteer",
+          "place": "Copenhagen",
+          "date": "1878-06-26",
+          "ref": "Voyage of the Vega, table of distances and dates",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 11.967,
+          "lat": 57.708,
+          "basis": "gazetteer",
+          "place": "Gothenburg",
+          "date": "1878-07-04",
+          "ref": "Voyage of the Vega, table of distances and dates",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 5.875,
+          "lat": 57.875,
+          "basis": "shaping"
+        },
+        {
+          "lon": 4.375,
+          "lat": 60.875,
+          "basis": "shaping"
+        },
+        {
+          "lon": 13.875,
+          "lat": 69.875,
+          "basis": "shaping"
+        },
+        {
+          "lon": 18.956,
+          "lat": 69.652,
+          "basis": "gazetteer",
+          "place": "Tromsø",
+          "date": "1878-07-21",
+          "note": "Nordenskiöld joined, and the ships headed east.",
+          "ref": "Voyage of the Vega, table of distances and dates",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 28.625,
+          "lat": 71.625,
+          "basis": "shaping"
+        },
+        {
+          "lon": 60.5,
+          "lat": 69.75,
+          "basis": "gazetteer",
+          "place": "Khabarova, Yugor Strait",
+          "date": "1878-07-30",
+          "ref": "Voyage of the Vega, table of distances and dates",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 71.875,
+          "lat": 73.875,
+          "basis": "shaping"
+        },
+        {
+          "lon": 80.524,
+          "lat": 73.508,
+          "basis": "gazetteer",
+          "place": "Port Dickson",
+          "date": "1878-08-06",
+          "ref": "Voyage of the Vega, table of distances and dates",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 103.287,
+          "lat": 77.613,
+          "basis": "logged",
+          "place": "Cape Chelyuskin",
+          "date": "1878-08-19",
+          "note": "They anchored off the northernmost point of Asia and fired a salute.",
+          "ref": "Voyage of the Vega, position of Cape Chelyuskin",
+          "stop": true
+        },
+        {
+          "lon": 109.2,
+          "lat": 77.417,
+          "basis": "logged",
+          "date": "1878-08-21",
+          "ref": "Voyage of the Vega, noon, 21 August"
+        },
+        {
+          "lon": 116.15,
+          "lat": 76.55,
+          "basis": "logged",
+          "date": "1878-08-22",
+          "ref": "Voyage of the Vega, noon, 22 August"
+        },
+        {
+          "lon": 158.375,
+          "lat": 74.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": 161.5,
+          "lat": 70.75,
+          "basis": "gazetteer",
+          "place": "Bear Islands",
+          "ref": "Voyage of the Vega, voyage from the Lena delta to Cape North",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 170.6,
+          "lat": 70.1,
+          "basis": "gazetteer",
+          "place": "Cape Shelagsky",
+          "ref": "Voyage of the Vega, first meeting with the Chukchi",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -179.625,
+          "lat": 69.625,
+          "basis": "shaping"
+        },
+        {
+          "lon": -179.453,
+          "lat": 68.921,
+          "basis": "gazetteer",
+          "place": "Irkaipij (Cape North)",
+          "date": "1878-09-12",
+          "ref": "Voyage of the Vega, table of distances and dates",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -173.384,
+          "lat": 67.08,
+          "basis": "logged",
+          "place": "Pitlekaj winter haven",
+          "date": "1878-09-28",
+          "note": "Frozen in for nearly ten months, they traded with and learned from their Chukchi neighbours.",
+          "ref": "Voyage of the Vega, winter haven, 67°4′49″N, 173°23′2″W",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "to-japan",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "book",
+      "waypoints": [
+        {
+          "lon": -173.384,
+          "lat": 67.08,
+          "basis": "logged",
+          "place": "Pitlekaj winter haven",
+          "date": "1879-07-18",
+          "ref": "Voyage of the Vega, left the winter haven, 18 July 1879"
+        },
+        {
+          "lon": -169.625,
+          "lat": 66.625,
+          "basis": "shaping"
+        },
+        {
+          "lon": -170.989,
+          "lat": 65.584,
+          "basis": "gazetteer",
+          "place": "St Lawrence Bay",
+          "date": "1879-07-20",
+          "note": "Passing Bering Strait, they completed the passage.",
+          "ref": "Voyage of the Vega, table of distances and dates",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -166.852,
+          "lat": 65.266,
+          "basis": "gazetteer",
+          "place": "Port Clarence",
+          "date": "1879-07-22",
+          "ref": "Voyage of the Vega, table of distances and dates",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -172.817,
+          "lat": 64.817,
+          "basis": "gazetteer",
+          "place": "Konyam Bay",
+          "date": "1879-07-28",
+          "ref": "Voyage of the Vega, table of distances and dates",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -170.447,
+          "lat": 63.503,
+          "basis": "gazetteer",
+          "place": "St Lawrence Island",
+          "date": "1879-07-31",
+          "ref": "Voyage of the Vega, table of distances and dates",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 166.25,
+          "lat": 55,
+          "basis": "gazetteer",
+          "place": "Bering Island",
+          "date": "1879-08-14",
+          "ref": "Voyage of the Vega, table of distances and dates",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 139.875,
+          "lat": 34.625,
+          "basis": "shaping"
+        },
+        {
+          "lon": 139.634,
+          "lat": 35.45,
+          "basis": "gazetteer",
+          "place": "Yokohama",
+          "date": "1879-09-02",
+          "note": "News of the passage could now be sent by telegraph.",
+          "ref": "Voyage of the Vega, table of distances and dates",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "book",
+      "waypoints": [
+        {
+          "lon": 139.634,
+          "lat": 35.45,
+          "basis": "gazetteer",
+          "place": "Yokohama",
+          "date": "1879-10-11",
+          "ref": "Voyage of the Vega, table of distances and dates",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 135.625,
+          "lat": 33.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": 134.875,
+          "lat": 34.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": 135.195,
+          "lat": 34.69,
+          "basis": "gazetteer",
+          "place": "Kobe",
+          "date": "1879-10-13",
+          "ref": "Voyage of the Vega, table of distances and dates",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 134.125,
+          "lat": 32.875,
+          "basis": "shaping"
+        },
+        {
+          "lon": 130.625,
+          "lat": 30.875,
+          "basis": "shaping"
+        },
+        {
+          "lon": 129.625,
+          "lat": 32.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": 129.88,
+          "lat": 32.75,
+          "basis": "gazetteer",
+          "place": "Nagasaki",
+          "date": "1879-10-21",
+          "ref": "Voyage of the Vega, table of distances and dates",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 115.875,
+          "lat": 22.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": 114.159,
+          "lat": 22.278,
+          "basis": "gazetteer",
+          "place": "Hong Kong",
+          "date": "1879-11-02",
+          "ref": "Voyage of the Vega, table of distances and dates",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 115.22,
+          "lat": 5.3,
+          "basis": "gazetteer",
+          "place": "Labuan",
+          "date": "1879-11-17",
+          "ref": "Voyage of the Vega, table of distances and dates",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 103.8,
+          "lat": 1.3,
+          "basis": "gazetteer",
+          "place": "Singapore",
+          "date": "1879-11-28",
+          "ref": "Voyage of the Vega, table of distances and dates",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 100.625,
+          "lat": 2.875,
+          "basis": "shaping"
+        },
+        {
+          "lon": 96.625,
+          "lat": 5.875,
+          "basis": "shaping"
+        },
+        {
+          "lon": 80.216,
+          "lat": 6.033,
+          "basis": "gazetteer",
+          "place": "Point de Galle",
+          "date": "1879-12-15",
+          "ref": "Voyage of the Vega, table of distances and dates",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 45.033,
+          "lat": 12.8,
+          "basis": "gazetteer",
+          "place": "Aden",
+          "date": "1880-01-07",
+          "ref": "Voyage of the Vega, table of distances and dates",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 43.875,
+          "lat": 12.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": 42.625,
+          "lat": 13.875,
+          "basis": "shaping"
+        },
+        {
+          "lon": 32.375,
+          "lat": 29.625,
+          "basis": "shaping"
+        },
+        {
+          "lon": 32.533,
+          "lat": 29.967,
+          "basis": "gazetteer",
+          "place": "Suez",
+          "date": "1880-01-27",
+          "ref": "Voyage of the Vega, table of distances and dates",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "canal",
+      "mode": "river",
+      "certainty": "approximate",
+      "source": "book",
+      "waypoints": [
+        {
+          "lon": 32.533,
+          "lat": 29.967,
+          "basis": "gazetteer",
+          "place": "Suez",
+          "date": "1880-02-03",
+          "ref": "Voyage of the Vega, table of distances and dates",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 32.306,
+          "lat": 31.262,
+          "basis": "gazetteer",
+          "place": "Port Said",
+          "ref": "Voyage of the Vega, passage of the Suez Canal",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "europe",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "book",
+      "waypoints": [
+        {
+          "lon": 32.306,
+          "lat": 31.262,
+          "basis": "gazetteer",
+          "place": "Port Said",
+          "ref": "Voyage of the Vega, passage of the Suez Canal",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 15.875,
+          "lat": 37.875,
+          "basis": "shaping"
+        },
+        {
+          "lon": 15.625,
+          "lat": 38.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": 14.249,
+          "lat": 40.836,
+          "basis": "gazetteer",
+          "place": "Naples",
+          "date": "1880-02-14",
+          "note": "Italy greeted them with the first of many public celebrations.",
+          "ref": "Voyage of the Vega, table of distances and dates",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 8.125,
+          "lat": 38.625,
+          "basis": "shaping"
+        },
+        {
+          "lon": -5.875,
+          "lat": 35.875,
+          "basis": "shaping"
+        },
+        {
+          "lon": -9.375,
+          "lat": 37.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": -9.139,
+          "lat": 38.708,
+          "basis": "gazetteer",
+          "place": "Lisbon",
+          "date": "1880-03-11",
+          "ref": "Voyage of the Vega, table of distances and dates",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -9.875,
+          "lat": 43.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": -5.067,
+          "lat": 50.15,
+          "basis": "gazetteer",
+          "place": "Falmouth",
+          "date": "1880-03-25",
+          "ref": "Voyage of the Vega, table of distances and dates",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 0.875,
+          "lat": 50.625,
+          "basis": "shaping"
+        },
+        {
+          "lon": 3.375,
+          "lat": 51.625,
+          "basis": "shaping"
+        },
+        {
+          "lon": 3.583,
+          "lat": 51.45,
+          "basis": "gazetteer",
+          "place": "Vlissingen",
+          "date": "1880-04-08",
+          "ref": "Voyage of the Vega, table of distances and dates",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 9.625,
+          "lat": 58.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": 12.875,
+          "lat": 55.625,
+          "basis": "shaping"
+        },
+        {
+          "lon": 12.569,
+          "lat": 55.676,
+          "basis": "gazetteer",
+          "place": "Copenhagen",
+          "date": "1880-04-16",
+          "ref": "Voyage of the Vega, table of distances and dates",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 14.125,
+          "lat": 55.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": 17.375,
+          "lat": 56.875,
+          "basis": "shaping"
+        },
+        {
+          "lon": 18.069,
+          "lat": 59.329,
+          "basis": "gazetteer",
+          "place": "Stockholm",
+          "date": "1880-04-24",
+          "note": "Crowds welcomed the ship home.",
+          "ref": "Voyage of the Vega, table of distances and dates",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    }
+  ]
+}

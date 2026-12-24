@@ -1,0 +1,776 @@
+{
+  "id": "challenger-expedition-1872",
+  "name": "HMS Challenger's ocean science voyage",
+  "leader": "George Nares",
+  "people": [
+    {
+      "name": "Charles Wyville Thomson",
+      "role": "Leader of the scientific staff"
+    },
+    {
+      "name": "John Murray",
+      "role": "Naturalist"
+    },
+    {
+      "name": "Henry Moseley",
+      "role": "Naturalist"
+    },
+    {
+      "name": "John James Wild",
+      "role": "Artist and secretary"
+    },
+    {
+      "name": "Frank Tourle Thomson",
+      "role": "Captain from Hong Kong"
+    }
+  ],
+  "ships": [
+    "Challenger"
+  ],
+  "startYear": 1872,
+  "endYear": 1876,
+  "regions": [
+    "atlantic",
+    "pacific",
+    "indian-ocean",
+    "antarctic",
+    "oceania"
+  ],
+  "summary": "The Royal Navy corvette Challenger was fitted out with laboratories to study the deep ocean. Over three and a half years its officers and a team of scientists led by Charles Wyville Thomson sounded, dredged and took temperatures across the Atlantic, the far south and the Pacific, calling at ports and islands on the way. Frank Thomson replaced Nares as captain at Hong Kong.",
+  "outcome": "The ship returned in May 1876. Fifty volumes of reports described thousands of new kinds of marine life and helped found modern oceanography.",
+  "sources": [
+    {
+      "id": "nar",
+      "title": "Report on the Scientific Results of the Voyage of H.M.S. Challenger, Narrative, volume 2",
+      "url": "https://archive.org/details/india.history.resource.99998",
+      "licence": "Public domain",
+      "author": "G. S. Nares and others",
+      "year": 1882
+    },
+    {
+      "id": "wp",
+      "title": "Wikipedia: Challenger expedition (facts only, no text copied)",
+      "url": "https://en.wikipedia.org/wiki/Challenger_expedition",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "wikidata",
+      "title": "Wikidata, coordinate locations (P625)",
+      "url": "https://www.wikidata.org/",
+      "licence": "CC0 1.0"
+    }
+  ],
+  "legs": [
+    {
+      "id": "atlantic",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "nar",
+      "waypoints": [
+        {
+          "lon": -1.087,
+          "lat": 50.806,
+          "basis": "gazetteer",
+          "place": "Portsmouth",
+          "date": "1872-12-21",
+          "note": "Challenger left refitted with laboratories and dredging gear.",
+          "ref": "Wikipedia, sailed 21 December 1872",
+          "source": "wp",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -6.375,
+          "lat": 47.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": -9.875,
+          "lat": 42.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": -9.138,
+          "lat": 38.72,
+          "basis": "logged",
+          "place": "Lisbon",
+          "date": "1873-01-06",
+          "ref": "Narrative vol. 2, magnetic observations, Lisbon Magnetic Observatory",
+          "source": "nar"
+        },
+        {
+          "lon": -16.925,
+          "lat": 32.633,
+          "basis": "logged",
+          "place": "Madeira",
+          "date": "1873-02-04",
+          "ref": "Narrative vol. 2, magnetic observations, Madeira",
+          "source": "nar"
+        },
+        {
+          "lon": -16.245,
+          "lat": 28.475,
+          "basis": "logged",
+          "place": "Santa Cruz de Tenerife",
+          "date": "1873-02-13",
+          "note": "The ocean crossing with its regular deep-sea stations began here.",
+          "ref": "Narrative vol. 2, magnetic observations, Santa Cruz, Tenerife",
+          "source": "nar",
+          "stop": true
+        },
+        {
+          "lon": -40.617,
+          "lat": 22.75,
+          "basis": "logged",
+          "date": "1873-03-01",
+          "ref": "Narrative vol. 2, magnetic observations, 1873-03-01",
+          "source": "nar"
+        },
+        {
+          "lon": -64.917,
+          "lat": 18.333,
+          "basis": "logged",
+          "place": "St Thomas",
+          "date": "1873-03-19",
+          "ref": "Narrative vol. 2, magnetic observations, St Thomas",
+          "source": "nar"
+        },
+        {
+          "lon": -64.833,
+          "lat": 32.3,
+          "basis": "logged",
+          "place": "Bermuda",
+          "date": "1873-04-07",
+          "ref": "Narrative vol. 2, magnetic observations, Bermuda",
+          "source": "nar"
+        },
+        {
+          "lon": -63.571,
+          "lat": 44.648,
+          "basis": "gazetteer",
+          "place": "Halifax",
+          "date": "1873-05",
+          "ref": "Narrative vol. 2, magnetic observations, May 1873",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -25.67,
+          "lat": 37.74,
+          "basis": "gazetteer",
+          "place": "São Miguel, Azores",
+          "date": "1873-07",
+          "ref": "Narrative vol. 2, magnetic observations, July 1873, St Michaels",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -32.417,
+          "lat": -3.845,
+          "basis": "logged",
+          "place": "Fernando de Noronha",
+          "date": "1873-09",
+          "ref": "Narrative vol. 2, magnetic observations, September 1873, Fernando de Noronha",
+          "source": "nar"
+        },
+        {
+          "lon": -36.875,
+          "lat": -12.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": -38.517,
+          "lat": -12.988,
+          "basis": "logged",
+          "place": "Bahia (Salvador)",
+          "date": "1873-09",
+          "ref": "Narrative vol. 2, magnetic observations, September 1873, Bahia",
+          "source": "nar"
+        }
+      ]
+    },
+    {
+      "id": "southern",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "nar",
+      "waypoints": [
+        {
+          "lon": -38.517,
+          "lat": -12.988,
+          "basis": "logged",
+          "place": "Bahia (Salvador)",
+          "date": "1873-09",
+          "ref": "Narrative vol. 2, magnetic observations, September 1873, Bahia",
+          "source": "nar"
+        },
+        {
+          "lon": -12.3,
+          "lat": -37.15,
+          "basis": "gazetteer",
+          "place": "Tristan da Cunha",
+          "date": "1873-10",
+          "ref": "Narrative vol. 2, magnetic observations, October 1873",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 18.424,
+          "lat": -33.925,
+          "basis": "gazetteer",
+          "place": "Cape of Good Hope",
+          "date": "1873-11",
+          "ref": "Narrative vol. 2, magnetic observations, November 1873, Cape Town observatory",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 37.817,
+          "lat": -46.833,
+          "basis": "logged",
+          "place": "Marion Island",
+          "date": "1873-12-26",
+          "ref": "Narrative vol. 2, magnetic observations, 1873-12-26",
+          "source": "nar"
+        },
+        {
+          "lon": 69.05,
+          "lat": -48.683,
+          "basis": "logged",
+          "place": "Christmas Harbour, Kerguelen",
+          "date": "1874-01-07",
+          "note": "The scientists surveyed this remote island before heading for the ice.",
+          "ref": "Narrative vol. 2, magnetic observations, Christmas Harbour, Kerguelen, 7 January 1874",
+          "source": "nar",
+          "stop": true
+        },
+        {
+          "lon": 70.192,
+          "lat": -49.137,
+          "basis": "logged",
+          "place": "Betsy Cove, Kerguelen",
+          "date": "1874-01-13",
+          "ref": "Narrative vol. 2, magnetic observations, 13 January 1874, Betsy Cove",
+          "source": "nar"
+        },
+        {
+          "lon": 80.333,
+          "lat": -64.433,
+          "basis": "logged",
+          "date": "1874-02",
+          "ref": "Narrative vol. 2, magnetic observations, February 1874, approaching the ice",
+          "source": "nar"
+        },
+        {
+          "lon": 78.4,
+          "lat": -66.517,
+          "basis": "logged",
+          "place": "Antarctic Circle",
+          "date": "1874-02-16",
+          "note": "The ship crossed the Antarctic Circle among icebergs and pack ice.",
+          "ref": "Narrative vol. 2, magnetic observations, 1874-02-16",
+          "source": "nar",
+          "stop": true
+        },
+        {
+          "lon": 87.667,
+          "lat": -64,
+          "basis": "logged",
+          "date": "1874-02-20",
+          "ref": "Narrative vol. 2, magnetic observations, 1874-02-20",
+          "source": "nar"
+        },
+        {
+          "lon": 144.978,
+          "lat": -37.833,
+          "basis": "logged",
+          "place": "Melbourne",
+          "date": "1874-03",
+          "ref": "Narrative vol. 2, magnetic observations, Melbourne Magnetic Observatory, March 1874",
+          "source": "nar"
+        }
+      ]
+    },
+    {
+      "id": "west-pacific",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "nar",
+      "waypoints": [
+        {
+          "lon": 144.978,
+          "lat": -37.833,
+          "basis": "logged",
+          "place": "Melbourne",
+          "date": "1874-03",
+          "ref": "Narrative vol. 2, magnetic observations, Melbourne, March 1874",
+          "source": "nar"
+        },
+        {
+          "lon": 146.125,
+          "lat": -39.625,
+          "basis": "shaping"
+        },
+        {
+          "lon": 151.375,
+          "lat": -36.625,
+          "basis": "shaping"
+        },
+        {
+          "lon": 151.21,
+          "lat": -33.868,
+          "basis": "gazetteer",
+          "place": "Sydney",
+          "date": "1874-04",
+          "ref": "Narrative vol. 2, magnetic observations, Garden Island, Sydney, 1874",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 174.375,
+          "lat": -40.875,
+          "basis": "shaping"
+        },
+        {
+          "lon": 174.849,
+          "lat": -41.359,
+          "basis": "gazetteer",
+          "place": "Wellington",
+          "date": "1874-07",
+          "ref": "Narrative vol. 2, magnetic observations, Armourer's Bay, 1874",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 176.375,
+          "lat": -41.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": -175.125,
+          "lat": -26.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": -175.153,
+          "lat": -21.211,
+          "basis": "gazetteer",
+          "place": "Tongatapu",
+          "date": "1874-07",
+          "ref": "Narrative vol. 2, magnetic observations, Tongatabu, July 1874",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 178.817,
+          "lat": -17.683,
+          "basis": "logged",
+          "place": "Levuka, Fiji",
+          "date": "1874-07-31",
+          "ref": "Narrative vol. 2, magnetic observations, 1874-07-31",
+          "source": "nar"
+        },
+        {
+          "lon": 177.125,
+          "lat": -16.875,
+          "basis": "shaping"
+        },
+        {
+          "lon": 142.608,
+          "lat": -10.73,
+          "basis": "logged",
+          "place": "Cape York",
+          "date": "1874-09-03",
+          "ref": "Narrative vol. 2, magnetic observations, 1874-09-03",
+          "source": "nar"
+        },
+        {
+          "lon": 130.125,
+          "lat": -4.875,
+          "basis": "shaping"
+        },
+        {
+          "lon": 129.897,
+          "lat": -4.555,
+          "basis": "logged",
+          "place": "Banda",
+          "date": "1874-10",
+          "ref": "Narrative vol. 2, magnetic observations, 1–2 October 1874, Banda Island",
+          "source": "nar"
+        },
+        {
+          "lon": 126.625,
+          "lat": -2.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": 123.875,
+          "lat": 5.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": 122.068,
+          "lat": 6.917,
+          "basis": "logged",
+          "place": "Zamboanga",
+          "date": "1874-10",
+          "ref": "Narrative vol. 2, magnetic observations, 25 October 1874, Samboangan",
+          "source": "nar"
+        },
+        {
+          "lon": 120.125,
+          "lat": 13.875,
+          "basis": "shaping"
+        },
+        {
+          "lon": 120.97,
+          "lat": 14.59,
+          "basis": "logged",
+          "place": "Manila",
+          "date": "1874-11-09",
+          "ref": "Narrative vol. 2, magnetic observations, 9 November 1874, Manila",
+          "source": "nar"
+        },
+        {
+          "lon": 119.625,
+          "lat": 14.875,
+          "basis": "shaping"
+        },
+        {
+          "lon": 114.159,
+          "lat": 22.278,
+          "basis": "gazetteer",
+          "place": "Hong Kong",
+          "date": "1874-12",
+          "ref": "Wikipedia, reached December 1874",
+          "source": "wp",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 122.068,
+          "lat": 6.917,
+          "basis": "logged",
+          "place": "Zamboanga",
+          "date": "1875-02",
+          "ref": "Narrative vol. 2, magnetic observations, February 1875, Samboangan",
+          "source": "nar"
+        },
+        {
+          "lon": 138.4,
+          "lat": -0.133,
+          "basis": "logged",
+          "date": "1875-02-21",
+          "ref": "Narrative vol. 2, magnetic observations, 1875-02-21",
+          "source": "nar"
+        },
+        {
+          "lon": 146.667,
+          "lat": -1.917,
+          "basis": "logged",
+          "place": "Admiralty Islands",
+          "date": "1875-03-08",
+          "note": "The ship called here on the way to Japan, and its scientists met the islanders.",
+          "ref": "Narrative vol. 2, magnetic observations, 1875-03-08",
+          "source": "nar",
+          "stop": true
+        },
+        {
+          "lon": 140.467,
+          "lat": 22.017,
+          "basis": "logged",
+          "date": "1875-04-01",
+          "ref": "Narrative vol. 2, magnetic observations, 1875-04-01",
+          "source": "nar"
+        },
+        {
+          "lon": 139.65,
+          "lat": 35.433,
+          "basis": "logged",
+          "place": "Yokohama",
+          "date": "1875-05-08",
+          "ref": "Narrative vol. 2, magnetic observations, 1875-05-08",
+          "source": "nar"
+        }
+      ]
+    },
+    {
+      "id": "central-pacific",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "nar",
+      "waypoints": [
+        {
+          "lon": 139.65,
+          "lat": 35.433,
+          "basis": "logged",
+          "place": "Yokohama",
+          "date": "1875-05-08",
+          "ref": "Narrative vol. 2, magnetic observations, May 1875, Yokohama",
+          "source": "nar"
+        },
+        {
+          "lon": 175.375,
+          "lat": 36.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": 176.133,
+          "lat": 36.167,
+          "basis": "logged",
+          "date": "1875-07-01",
+          "ref": "Narrative vol. 2, magnetic observations, 1875-07-01",
+          "source": "nar"
+        },
+        {
+          "lon": -160.283,
+          "lat": 37.867,
+          "basis": "logged",
+          "date": "1875-07-12",
+          "ref": "Narrative vol. 2, magnetic observations, 1875-07-12",
+          "source": "nar"
+        },
+        {
+          "lon": -157.85,
+          "lat": 21.3,
+          "basis": "logged",
+          "place": "Honolulu",
+          "date": "1875-07-31",
+          "ref": "Narrative vol. 2, magnetic observations, 1875-07-31",
+          "source": "nar"
+        },
+        {
+          "lon": -149.558,
+          "lat": -17.525,
+          "basis": "logged",
+          "place": "Tahiti",
+          "date": "1875-09-29",
+          "note": "Challenger called at Papeete before turning for South America.",
+          "ref": "Narrative vol. 2, magnetic observations, 1875-09-29",
+          "source": "nar",
+          "stop": true
+        },
+        {
+          "lon": -133.383,
+          "lat": -38.783,
+          "basis": "logged",
+          "date": "1875-10-20",
+          "ref": "Narrative vol. 2, magnetic observations, 1875-10-20",
+          "source": "nar"
+        },
+        {
+          "lon": -78.883,
+          "lat": -33.627,
+          "basis": "logged",
+          "place": "Juan Fernández",
+          "date": "1875-11-15",
+          "ref": "Narrative vol. 2, magnetic observations, 15 November 1875, Juan Fernandez",
+          "source": "nar"
+        },
+        {
+          "lon": -71.642,
+          "lat": -33.025,
+          "basis": "logged",
+          "place": "Valparaíso",
+          "date": "1875-12-04",
+          "note": "The ship refitted here before passing through the Patagonian channels.",
+          "ref": "Narrative vol. 2, magnetic observations, 1875-12-04",
+          "source": "nar",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "nar",
+      "waypoints": [
+        {
+          "lon": -71.642,
+          "lat": -33.025,
+          "basis": "logged",
+          "place": "Valparaíso",
+          "date": "1875-12-04",
+          "ref": "Narrative vol. 2, magnetic observations, 1875-12-04",
+          "source": "nar"
+        },
+        {
+          "lon": -79.667,
+          "lat": -43.45,
+          "basis": "logged",
+          "date": "1875-12-29",
+          "ref": "Narrative vol. 2, magnetic observations, 1875-12-29",
+          "source": "nar"
+        }
+      ]
+    },
+    {
+      "id": "unrecorded-channels",
+      "mode": "sea",
+      "certainty": "conjectural",
+      "source": "nar",
+      "waypoints": [
+        {
+          "lon": -79.667,
+          "lat": -43.45,
+          "basis": "logged",
+          "date": "1875-12-29",
+          "ref": "Narrative vol. 2, magnetic observations, 1875-12-29",
+          "source": "nar"
+        },
+        {
+          "lon": -75.375,
+          "lat": -49.875,
+          "basis": "shaping"
+        },
+        {
+          "lon": -74.375,
+          "lat": -49.875,
+          "basis": "shaping"
+        },
+        {
+          "lon": -74.333,
+          "lat": -48.917,
+          "basis": "logged",
+          "place": "Messier Channel",
+          "date": "1876-01-03",
+          "ref": "Narrative vol. 2, magnetic observations, 1876-01-03",
+          "source": "nar"
+        }
+      ]
+    },
+    {
+      "id": "channels",
+      "mode": "river",
+      "certainty": "approximate",
+      "source": "nar",
+      "waypoints": [
+        {
+          "lon": -74.333,
+          "lat": -48.917,
+          "basis": "logged",
+          "place": "Messier Channel",
+          "date": "1876-01-03",
+          "ref": "Narrative vol. 2, magnetic observations, 1876-01-03",
+          "source": "nar"
+        },
+        {
+          "lon": -73.608,
+          "lat": -52.167,
+          "basis": "logged",
+          "date": "1876-01-10",
+          "ref": "Narrative vol. 2, magnetic observations, 1876-01-10",
+          "source": "nar"
+        },
+        {
+          "lon": -71.333,
+          "lat": -53.9,
+          "basis": "logged",
+          "date": "1876-01-13",
+          "ref": "Narrative vol. 2, magnetic observations, 1876-01-13",
+          "source": "nar"
+        },
+        {
+          "lon": -70.908,
+          "lat": -53.163,
+          "basis": "gazetteer",
+          "place": "Sandy Point (Punta Arenas)",
+          "date": "1876-01",
+          "ref": "Narrative vol. 2, magnetic observations, Sandy Point, January 1876",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -67.65,
+          "lat": -52.35,
+          "basis": "logged",
+          "date": "1876-01-20",
+          "ref": "Narrative vol. 2, magnetic observations, 1876-01-20",
+          "source": "nar"
+        }
+      ]
+    },
+    {
+      "id": "atlantic-home",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "nar",
+      "waypoints": [
+        {
+          "lon": -67.65,
+          "lat": -52.35,
+          "basis": "logged",
+          "date": "1876-01-20",
+          "ref": "Narrative vol. 2, magnetic observations, 1876-01-20",
+          "source": "nar"
+        },
+        {
+          "lon": -58.125,
+          "lat": -52.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": -57.853,
+          "lat": -51.678,
+          "basis": "logged",
+          "place": "Off the Falklands",
+          "date": "1876-01-26",
+          "ref": "Narrative vol. 2, magnetic observations, 1876-01-26",
+          "source": "nar"
+        },
+        {
+          "lon": -56.191,
+          "lat": -34.906,
+          "basis": "gazetteer",
+          "place": "Montevideo",
+          "date": "1876-02",
+          "ref": "Narrative vol. 2, magnetic observations, February 1876",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -33.4,
+          "lat": -37.733,
+          "basis": "logged",
+          "date": "1876-03-08",
+          "ref": "Narrative vol. 2, magnetic observations, 1876-03-08",
+          "source": "nar"
+        },
+        {
+          "lon": -13.083,
+          "lat": -32.333,
+          "basis": "logged",
+          "date": "1876-03-16",
+          "ref": "Narrative vol. 2, magnetic observations, 1876-03-16",
+          "source": "nar"
+        },
+        {
+          "lon": -14.425,
+          "lat": -7.928,
+          "basis": "logged",
+          "place": "Ascension",
+          "date": "1876-03-29",
+          "ref": "Narrative vol. 2, magnetic observations, 29 March 1876, George Town, Ascension",
+          "source": "nar"
+        },
+        {
+          "lon": -25.083,
+          "lat": 16.9,
+          "basis": "logged",
+          "place": "St Vincent, Cape Verde",
+          "date": "1876-04-19",
+          "ref": "Narrative vol. 2, magnetic observations, 19 April 1876, St Vincent",
+          "source": "nar"
+        },
+        {
+          "lon": -3.125,
+          "lat": 50.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": -1.087,
+          "lat": 50.806,
+          "basis": "gazetteer",
+          "place": "Spithead, Portsmouth",
+          "date": "1876-05-24",
+          "note": "The voyage ended after 713 days at sea.",
+          "ref": "Wikipedia, returned 24 May 1876",
+          "source": "wp",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    }
+  ]
+}

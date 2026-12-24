@@ -1,0 +1,323 @@
+{
+  "id": "livingstone-across-africa-1853",
+  "name": "Livingstone's crossing of Africa",
+  "leader": "David Livingstone",
+  "people": [
+    {
+      "name": "Sekeletu",
+      "role": "Ruler of the Kololo, who supplied men, oxen and goods"
+    },
+    {
+      "name": "Pitsane",
+      "role": "Leader among the Kololo companions"
+    },
+    {
+      "name": "Mashauana",
+      "role": "Companion and head boatman"
+    },
+    {
+      "name": "Sekwebu",
+      "role": "Guide and interpreter on the way to the east coast"
+    }
+  ],
+  "ships": [],
+  "startYear": 1853,
+  "endYear": 1856,
+  "regions": [
+    "africa"
+  ],
+  "summary": "David Livingstone, a Scottish missionary, set out from Linyanti in the Kololo kingdom to find a trade route to the coast. With men lent by the Kololo ruler Sekeletu he walked, rode oxen and paddled to Luanda, returned, and then followed the Zambezi to the Indian Ocean. The journey depended on those companions and on the peoples whose lands they crossed.",
+  "outcome": "He reached Quelimane in May 1856, having crossed the continent from coast to coast. His book made him famous in Britain.",
+  "sources": [
+    {
+      "id": "book",
+      "title": "Missionary Travels and Researches in South Africa",
+      "url": "https://www.gutenberg.org/ebooks/1039",
+      "licence": "Public domain",
+      "author": "David Livingstone",
+      "year": 1857
+    },
+    {
+      "id": "wikidata",
+      "title": "Wikidata, coordinate locations (P625)",
+      "url": "https://www.wikidata.org/",
+      "licence": "CC0 1.0"
+    }
+  ],
+  "legs": [
+    {
+      "id": "to-west",
+      "mode": "land",
+      "certainty": "documented",
+      "source": "book",
+      "waypoints": [
+        {
+          "lon": 23.836,
+          "lat": -18.289,
+          "basis": "logged",
+          "place": "Linyanti",
+          "date": "1853-11-11",
+          "note": "He set out for the west coast with twenty-seven men chosen by Sekeletu.",
+          "ref": "Missionary Travels, chapter 8, latitude 18°17′20″S, longitude 23°50′9″E; left 11 November 1853",
+          "stop": true
+        },
+        {
+          "lon": 25.217,
+          "lat": -17.527,
+          "basis": "logged",
+          "place": "Sesheke",
+          "ref": "Missionary Travels, chapter 9, position of Sesheke"
+        },
+        {
+          "lon": 23.098,
+          "lat": -15.405,
+          "basis": "logged",
+          "place": "Naliele, Barotse valley",
+          "ref": "Missionary Travels, chapter 9, position of Naliele"
+        },
+        {
+          "lon": 23.594,
+          "lat": -14.181,
+          "basis": "logged",
+          "place": "Confluence of the Leeba and Zambezi",
+          "date": "1853-12-27",
+          "ref": "Missionary Travels, 27 December, confluence of the Leeba and Leeambye"
+        },
+        {
+          "lon": 22.783,
+          "lat": -12.626,
+          "basis": "logged",
+          "place": "Shinte's town",
+          "date": "1854-01",
+          "note": "The Lunda chief Shinte received them and lent them a guide.",
+          "ref": "Missionary Travels, Shinte's town, latitude 12°37′35″S, longitude 22°47′E",
+          "stop": true
+        },
+        {
+          "lon": 22.05,
+          "lat": -11.517,
+          "basis": "gazetteer",
+          "place": "Lake Dilolo",
+          "ref": "Missionary Travels, chapter 17",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 22.45,
+          "lat": -11.597,
+          "basis": "logged",
+          "place": "Katema's town",
+          "ref": "Missionary Travels, Katema's town, latitude 11°35′49″S"
+        },
+        {
+          "lon": 20.25,
+          "lat": -10.417,
+          "basis": "logged",
+          "place": "Ionga Panza's village",
+          "ref": "Missionary Travels, village of Ionga Panza"
+        },
+        {
+          "lon": 18.617,
+          "lat": -9.883,
+          "basis": "logged",
+          "place": "River Kwango",
+          "ref": "Missionary Travels, River Quango, latitude 9°53′S"
+        },
+        {
+          "lon": 17.817,
+          "lat": -9.625,
+          "basis": "logged",
+          "place": "Cassange",
+          "date": "1854-04",
+          "note": "After a hungry, fever-ridden march they reached the first Portuguese station.",
+          "ref": "Missionary Travels, Cassange, latitude 9°37′30″S",
+          "stop": true
+        },
+        {
+          "lon": 15.5,
+          "lat": -9.704,
+          "basis": "logged",
+          "place": "Pungo Andongo",
+          "ref": "Missionary Travels, Pungo Andongo, latitude 9°42′14″S"
+        },
+        {
+          "lon": 14.767,
+          "lat": -9.133,
+          "basis": "gazetteer",
+          "place": "Golungo Alto",
+          "date": "1854-05-24",
+          "ref": "Missionary Travels, left 24 May",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 13.23,
+          "lat": -8.815,
+          "basis": "gazetteer",
+          "place": "Luanda",
+          "date": "1854-05-31",
+          "note": "Worn out by fever, he rested here for months before taking his companions home.",
+          "ref": "Missionary Travels, 31 May 1854",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "return",
+      "mode": "land",
+      "certainty": "documented",
+      "source": "book",
+      "waypoints": [
+        {
+          "lon": 13.23,
+          "lat": -8.815,
+          "basis": "gazetteer",
+          "place": "Luanda",
+          "date": "1854-09-20",
+          "ref": "Missionary Travels, left 20 September 1854",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 15.5,
+          "lat": -9.704,
+          "basis": "logged",
+          "place": "Pungo Andongo",
+          "ref": "Missionary Travels, Pungo Andongo"
+        },
+        {
+          "lon": 17.817,
+          "lat": -9.625,
+          "basis": "logged",
+          "place": "Cassange",
+          "ref": "Missionary Travels, Cassange"
+        },
+        {
+          "lon": 20.522,
+          "lat": -9.517,
+          "basis": "logged",
+          "place": "Cabango",
+          "date": "1855",
+          "ref": "Missionary Travels, Cabango, latitude 9°31′S"
+        },
+        {
+          "lon": 20.967,
+          "lat": -12.381,
+          "basis": "logged",
+          "place": "Bango's village",
+          "date": "1855",
+          "ref": "Missionary Travels, chief Bango's village, latitude 12°22′53″S"
+        },
+        {
+          "lon": 22.05,
+          "lat": -11.517,
+          "basis": "gazetteer",
+          "place": "Lake Dilolo",
+          "ref": "Missionary Travels, chapter 24",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 22.783,
+          "lat": -12.626,
+          "basis": "logged",
+          "place": "Shinte's town",
+          "date": "1855",
+          "ref": "Missionary Travels, Shinte's town"
+        },
+        {
+          "lon": 23.594,
+          "lat": -14.181,
+          "basis": "logged",
+          "place": "Confluence of the Leeba and Zambezi",
+          "ref": "Missionary Travels, confluence of the Leeba"
+        },
+        {
+          "lon": 23.836,
+          "lat": -18.289,
+          "basis": "logged",
+          "place": "Linyanti",
+          "date": "1855-09",
+          "note": "Back among the Kololo, he prepared to try the road east.",
+          "ref": "Missionary Travels, return to Linyanti, 1855",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "to-east",
+      "mode": "land",
+      "certainty": "documented",
+      "source": "book",
+      "waypoints": [
+        {
+          "lon": 23.836,
+          "lat": -18.289,
+          "basis": "logged",
+          "place": "Linyanti",
+          "date": "1855-11-03",
+          "ref": "Missionary Travels, left 3 November 1855"
+        },
+        {
+          "lon": 25.858,
+          "lat": -17.925,
+          "basis": "gazetteer",
+          "place": "Mosi-oa-Tunya (Victoria Falls)",
+          "date": "1855-11",
+          "note": "Sekeletu's party took him to see the great falls, long known to local people.",
+          "ref": "Missionary Travels, chapter 26",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 28.367,
+          "lat": -15.805,
+          "basis": "logged",
+          "place": "Semalembue's",
+          "ref": "Missionary Travels, gorge beside Semalembue, latitude 15°48′19″S"
+        },
+        {
+          "lon": 30.539,
+          "lat": -15.623,
+          "basis": "logged",
+          "place": "Zumbo",
+          "date": "1856-01",
+          "ref": "Missionary Travels, ruined church at Zumbo"
+        },
+        {
+          "lon": 32.533,
+          "lat": -16.227,
+          "basis": "logged",
+          "place": "Monina's village",
+          "date": "1856-02",
+          "ref": "Missionary Travels, Monina's village, latitude 16°13′38″S"
+        },
+        {
+          "lon": 33.467,
+          "lat": -16.151,
+          "basis": "logged",
+          "place": "Tete",
+          "date": "1856-03",
+          "note": "He left most of the Kololo here, promising to come back for them.",
+          "ref": "Missionary Travels, commandant's house at Tete, March 1856",
+          "stop": true
+        },
+        {
+          "lon": 35.167,
+          "lat": -17.45,
+          "basis": "logged",
+          "place": "Sena",
+          "date": "1856-04",
+          "ref": "Missionary Travels, Senna, commandant's house"
+        },
+        {
+          "lon": 36.667,
+          "lat": -17.886,
+          "basis": "logged",
+          "place": "Quelimane",
+          "date": "1856-05-20",
+          "note": "He reached the Indian Ocean and later sailed for England.",
+          "ref": "Missionary Travels, 20 May 1856, latitude 17°53′8″S",
+          "stop": true
+        }
+      ]
+    }
+  ]
+}

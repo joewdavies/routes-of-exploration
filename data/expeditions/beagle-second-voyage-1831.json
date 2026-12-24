@@ -1,0 +1,799 @@
+{
+  "id": "beagle-second-voyage-1831",
+  "name": "Darwin and FitzRoy's voyage in HMS Beagle",
+  "leader": "Robert FitzRoy",
+  "people": [
+    {
+      "name": "Charles Darwin",
+      "role": "Naturalist"
+    },
+    {
+      "name": "Orundellico (Jemmy Button)",
+      "role": "Fuegian man returning home"
+    },
+    {
+      "name": "Yokcushlu (Fuegia Basket)",
+      "role": "Fuegian girl returning home"
+    },
+    {
+      "name": "Elleparu (York Minster)",
+      "role": "Fuegian man returning home"
+    },
+    {
+      "name": "Syms Covington",
+      "role": "Fiddler who became Darwin's assistant"
+    }
+  ],
+  "ships": [
+    "Beagle"
+  ],
+  "startYear": 1831,
+  "endYear": 1836,
+  "regions": [
+    "south-america",
+    "atlantic",
+    "pacific",
+    "indian-ocean",
+    "oceania"
+  ],
+  "summary": "The Admiralty sent FitzRoy to finish surveying the coasts of southern South America and to fix longitudes round the world, with the young naturalist Charles Darwin aboard. FitzRoy was also returning three Fuegians, Orundellico (called Jemmy Button), Yokcushlu (Fuegia Basket) and Elleparu (York Minster), whom he had carried off to England on the previous voyage.",
+  "outcome": "Beagle came home in 1836 with detailed charts. Darwin's collections and notes later fed into his theory of evolution by natural selection.",
+  "sources": [
+    {
+      "id": "darwin",
+      "title": "The Voyage of the Beagle",
+      "url": "https://www.gutenberg.org/ebooks/944",
+      "licence": "Public domain",
+      "author": "Charles Darwin",
+      "year": 1845
+    },
+    {
+      "id": "wp",
+      "title": "Wikipedia: Second voyage of HMS Beagle (facts only, no text copied)",
+      "url": "https://en.wikipedia.org/wiki/Second_voyage_of_HMS_Beagle",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "wikidata",
+      "title": "Wikidata, coordinate locations (P625)",
+      "url": "https://www.wikidata.org/",
+      "licence": "CC0 1.0"
+    }
+  ],
+  "legs": [
+    {
+      "id": "out",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "darwin",
+      "waypoints": [
+        {
+          "lon": -4.142,
+          "lat": 50.371,
+          "basis": "gazetteer",
+          "place": "Plymouth",
+          "date": "1831-12-27",
+          "note": "Beagle sailed to survey South America and measure longitudes round the world.",
+          "ref": "Wikipedia, 27 December 1831",
+          "source": "wp",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -23.625,
+          "lat": 14.875,
+          "basis": "shaping"
+        },
+        {
+          "lon": -23.509,
+          "lat": 14.918,
+          "basis": "gazetteer",
+          "place": "Porto Praya, St Jago",
+          "date": "1832-01-16",
+          "ref": "Voyage of the Beagle, chapter 1, 16 January 1832",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -36.625,
+          "lat": -11.875,
+          "basis": "shaping"
+        },
+        {
+          "lon": -38.493,
+          "lat": -12.983,
+          "basis": "gazetteer",
+          "place": "Bahia (Salvador)",
+          "date": "1832-02-28",
+          "ref": "Wikipedia, 28 February",
+          "source": "wp",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -39.625,
+          "lat": -21.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": -42.625,
+          "lat": -23.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": -43.206,
+          "lat": -22.911,
+          "basis": "gazetteer",
+          "place": "Rio de Janeiro",
+          "date": "1832-04-04",
+          "ref": "Wikipedia, 4 April",
+          "source": "wp",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -54.875,
+          "lat": -35.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": -56.191,
+          "lat": -34.906,
+          "basis": "gazetteer",
+          "place": "Montevideo",
+          "date": "1832-07-26",
+          "ref": "Voyage of the Beagle, chapter 3, 26 July",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "atlantic-coasts",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "darwin",
+      "waypoints": [
+        {
+          "lon": -56.191,
+          "lat": -34.906,
+          "basis": "gazetteer",
+          "place": "Montevideo",
+          "date": "1832-07-26",
+          "ref": "Voyage of the Beagle, chapter 3",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -56.875,
+          "lat": -38.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": -61.625,
+          "lat": -39.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": -62.267,
+          "lat": -38.718,
+          "basis": "gazetteer",
+          "place": "Bahia Blanca",
+          "date": "1832-09-07",
+          "ref": "Voyage of the Beagle, chapter 5, 7 September 1832",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -61.625,
+          "lat": -42.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": -65.263,
+          "lat": -54.8,
+          "basis": "gazetteer",
+          "place": "Good Success Bay",
+          "date": "1832-12",
+          "ref": "Voyage of the Beagle, chapter 10, first arrival in Tierra del Fuego",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -68.125,
+          "lat": -55.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": -68.149,
+          "lat": -55.048,
+          "basis": "gazetteer",
+          "place": "Woollya (Wulaia)",
+          "date": "1833-01",
+          "note": "The three Fuegians were landed here with a missionary, who soon had to be taken off again.",
+          "ref": "Voyage of the Beagle, chapter 10, January and February 1833",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "unrecorded-falklands-and-patagonia",
+      "mode": "sea",
+      "certainty": "conjectural",
+      "source": "darwin",
+      "waypoints": [
+        {
+          "lon": -68.149,
+          "lat": -55.048,
+          "basis": "gazetteer",
+          "place": "Woollya (Wulaia)",
+          "date": "1833-01",
+          "ref": "Voyage of the Beagle, chapter 10, January and February 1833",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -60.625,
+          "lat": -54.625,
+          "basis": "shaping"
+        },
+        {
+          "lon": -57.935,
+          "lat": -51.569,
+          "basis": "gazetteer",
+          "place": "Berkeley Sound, East Falkland",
+          "date": "1833-03-01",
+          "ref": "Voyage of the Beagle, chapter 9, 1 March 1833",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "falklands-and-patagonia",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "darwin",
+      "waypoints": [
+        {
+          "lon": -57.935,
+          "lat": -51.569,
+          "basis": "gazetteer",
+          "place": "Berkeley Sound, East Falkland",
+          "date": "1833-03-01",
+          "ref": "Voyage of the Beagle, chapter 9, 1 March 1833",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -62.967,
+          "lat": -40.783,
+          "basis": "gazetteer",
+          "place": "Mouth of the Rio Negro",
+          "date": "1833-08-03",
+          "ref": "Voyage of the Beagle, chapter 4, 3 August 1833",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -65.625,
+          "lat": -47.875,
+          "basis": "shaping"
+        },
+        {
+          "lon": -65.917,
+          "lat": -47.75,
+          "basis": "gazetteer",
+          "place": "Port Desire",
+          "date": "1833-12-23",
+          "ref": "Voyage of the Beagle, chapter 8, 23 December 1833",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -67.375,
+          "lat": -49.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": -67.73,
+          "lat": -49.307,
+          "basis": "gazetteer",
+          "place": "Port St Julian",
+          "date": "1834-01-09",
+          "ref": "Voyage of the Beagle, chapter 8, 9 January 1834",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -65.125,
+          "lat": -54.875,
+          "basis": "shaping"
+        },
+        {
+          "lon": -68.125,
+          "lat": -55.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": -68.149,
+          "lat": -55.048,
+          "basis": "gazetteer",
+          "place": "Woollya (Wulaia)",
+          "date": "1834-03-05",
+          "note": "Orundellico was found again, thin and undressed, and chose to stay.",
+          "ref": "Voyage of the Beagle, chapter 10, 5 March 1834",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "unrecorded-strait-of-magellan",
+      "mode": "sea",
+      "certainty": "conjectural",
+      "source": "darwin",
+      "waypoints": [
+        {
+          "lon": -68.149,
+          "lat": -55.048,
+          "basis": "gazetteer",
+          "place": "Woollya (Wulaia)",
+          "date": "1834-03-05",
+          "ref": "Voyage of the Beagle, chapter 10, 5 March 1834",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -65.375,
+          "lat": -55.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": -65.125,
+          "lat": -54.625,
+          "basis": "shaping"
+        },
+        {
+          "lon": -68.523,
+          "lat": -50.019,
+          "basis": "gazetteer",
+          "place": "Santa Cruz river",
+          "date": "1834-04",
+          "ref": "Voyage of the Beagle, chapter 9, April 1834",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "strait-of-magellan",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "darwin",
+      "waypoints": [
+        {
+          "lon": -68.523,
+          "lat": -50.019,
+          "basis": "gazetteer",
+          "place": "Santa Cruz river",
+          "date": "1834-04",
+          "ref": "Voyage of the Beagle, chapter 9, April 1834",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -65.125,
+          "lat": -54.875,
+          "basis": "shaping"
+        },
+        {
+          "lon": -71.125,
+          "lat": -55.875,
+          "basis": "shaping"
+        },
+        {
+          "lon": -71.625,
+          "lat": -54.625,
+          "basis": "shaping"
+        },
+        {
+          "lon": -70.934,
+          "lat": -53.607,
+          "basis": "gazetteer",
+          "place": "Port Famine, Strait of Magellan",
+          "date": "1834-06-01",
+          "ref": "Voyage of the Beagle, chapter 11, 1 June",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -71.875,
+          "lat": -53.875,
+          "basis": "shaping"
+        },
+        {
+          "lon": -76.125,
+          "lat": -51.625,
+          "basis": "shaping"
+        },
+        {
+          "lon": -75.375,
+          "lat": -45.625,
+          "basis": "shaping"
+        },
+        {
+          "lon": -74.125,
+          "lat": -42.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": -73.829,
+          "lat": -41.868,
+          "basis": "gazetteer",
+          "place": "San Carlos, Chiloé",
+          "date": "1834-06",
+          "ref": "Voyage of the Beagle, chapter 13",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -74.125,
+          "lat": -40.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": -73.625,
+          "lat": -36.625,
+          "basis": "shaping"
+        },
+        {
+          "lon": -71.62,
+          "lat": -33.046,
+          "basis": "gazetteer",
+          "place": "Valparaíso",
+          "date": "1834-07-23",
+          "ref": "Voyage of the Beagle, chapter 12, 23 July 1834",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -74.125,
+          "lat": -38.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": -74.125,
+          "lat": -42.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": -73.829,
+          "lat": -41.868,
+          "basis": "gazetteer",
+          "place": "San Carlos, Chiloé",
+          "date": "1834-11-21",
+          "ref": "Voyage of the Beagle, chapter 13, 21 November",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -74.125,
+          "lat": -40.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": -73.246,
+          "lat": -39.814,
+          "basis": "gazetteer",
+          "place": "Valdivia",
+          "date": "1835-02",
+          "note": "A great earthquake struck while Darwin was ashore.",
+          "ref": "Voyage of the Beagle, chapter 14, February 1835",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -73.875,
+          "lat": -36.875,
+          "basis": "shaping"
+        },
+        {
+          "lon": -73.05,
+          "lat": -36.827,
+          "basis": "gazetteer",
+          "place": "Concepcion",
+          "date": "1835-03-04",
+          "ref": "Voyage of the Beagle, chapter 14, 4 March",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -72.125,
+          "lat": -33.625,
+          "basis": "shaping"
+        },
+        {
+          "lon": -71.62,
+          "lat": -33.046,
+          "basis": "gazetteer",
+          "place": "Valparaíso",
+          "date": "1835-03-11",
+          "ref": "Voyage of the Beagle, chapter 15, 11 March",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -71.875,
+          "lat": -28.625,
+          "basis": "shaping"
+        },
+        {
+          "lon": -70.152,
+          "lat": -20.214,
+          "basis": "gazetteer",
+          "place": "Iquique",
+          "date": "1835-07-12",
+          "ref": "Voyage of the Beagle, chapter 16, 12 July",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -77.125,
+          "lat": -13.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": -77.139,
+          "lat": -12.052,
+          "basis": "gazetteer",
+          "place": "Callao",
+          "date": "1835-07-19",
+          "ref": "Voyage of the Beagle, chapter 16, 19 July",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "across-pacific",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "darwin",
+      "waypoints": [
+        {
+          "lon": -77.139,
+          "lat": -12.052,
+          "basis": "gazetteer",
+          "place": "Callao",
+          "date": "1835-09",
+          "ref": "Voyage of the Beagle, chapter 16",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -89.4,
+          "lat": -0.8,
+          "basis": "gazetteer",
+          "place": "Chatham Island, Galápagos",
+          "date": "1835-09",
+          "note": "Darwin began collecting on islands whose wildlife differed from the mainland's.",
+          "ref": "Voyage of the Beagle, chapter 17, September 1835",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -90.7,
+          "lat": -0.25,
+          "basis": "gazetteer",
+          "place": "James Island, Galápagos",
+          "date": "1835-10-08",
+          "ref": "Voyage of the Beagle, chapter 17, 8 October",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "open-pacific",
+      "mode": "sea",
+      "certainty": "conjectural",
+      "source": "darwin",
+      "waypoints": [
+        {
+          "lon": -90.7,
+          "lat": -0.25,
+          "basis": "gazetteer",
+          "place": "James Island, Galápagos",
+          "date": "1835-10",
+          "ref": "Voyage of the Beagle, chapter 17, October 1835",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -149.5,
+          "lat": -17.5,
+          "basis": "gazetteer",
+          "place": "Matavai Bay, Tahiti",
+          "date": "1835-11",
+          "ref": "Voyage of the Beagle, chapter 18, November 1835",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "to-australia",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "darwin",
+      "waypoints": [
+        {
+          "lon": -149.5,
+          "lat": -17.5,
+          "basis": "gazetteer",
+          "place": "Matavai Bay, Tahiti",
+          "date": "1835-11",
+          "note": "Tahitians in canoes surrounded the ship as it anchored.",
+          "ref": "Voyage of the Beagle, chapter 18, November 1835",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 174.331,
+          "lat": -35.172,
+          "basis": "gazetteer",
+          "place": "Bay of Islands, New Zealand",
+          "date": "1835-12-21",
+          "ref": "Voyage of the Beagle, chapter 18, 21 December",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 170.375,
+          "lat": -34.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": 151.21,
+          "lat": -33.868,
+          "basis": "gazetteer",
+          "place": "Sydney",
+          "date": "1836-01-12",
+          "ref": "Voyage of the Beagle, chapter 19, 12 January 1836",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 147.875,
+          "lat": -43.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": 147.317,
+          "lat": -42.883,
+          "basis": "gazetteer",
+          "place": "Hobart",
+          "date": "1836-02-05",
+          "ref": "Voyage of the Beagle, chapter 19, 5 February",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 146.875,
+          "lat": -43.875,
+          "basis": "shaping"
+        },
+        {
+          "lon": 117.89,
+          "lat": -35.052,
+          "basis": "gazetteer",
+          "place": "King George's Sound",
+          "date": "1836-03-06",
+          "ref": "Voyage of the Beagle, chapter 19, 6 March",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "darwin",
+      "waypoints": [
+        {
+          "lon": 117.89,
+          "lat": -35.052,
+          "basis": "gazetteer",
+          "place": "King George's Sound",
+          "date": "1836-03-14",
+          "ref": "Voyage of the Beagle, chapter 19, left 14 March",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 115.375,
+          "lat": -35.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": 96.895,
+          "lat": -12.117,
+          "basis": "gazetteer",
+          "place": "Keeling Islands",
+          "date": "1836-04-01",
+          "note": "FitzRoy surveyed the coral atoll while Darwin studied how its reef had grown.",
+          "ref": "Voyage of the Beagle, chapter 20, 1 April",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 57.499,
+          "lat": -20.162,
+          "basis": "gazetteer",
+          "place": "Port Louis, Mauritius",
+          "date": "1836-04-29",
+          "ref": "Voyage of the Beagle, chapter 21, 29 April",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 25.125,
+          "lat": -35.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": 18.875,
+          "lat": -34.875,
+          "basis": "shaping"
+        },
+        {
+          "lon": 18.424,
+          "lat": -33.925,
+          "basis": "gazetteer",
+          "place": "Cape of Good Hope",
+          "date": "1836-05-31",
+          "ref": "Wikipedia, 31 May",
+          "source": "wp",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -5.718,
+          "lat": -15.925,
+          "basis": "gazetteer",
+          "place": "St Helena",
+          "date": "1836-07-08",
+          "ref": "Voyage of the Beagle, chapter 21, 8 July",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -14.412,
+          "lat": -7.929,
+          "basis": "gazetteer",
+          "place": "Ascension",
+          "date": "1836-07-19",
+          "ref": "Voyage of the Beagle, chapter 21, 19 July",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -38.493,
+          "lat": -12.983,
+          "basis": "gazetteer",
+          "place": "Bahia (Salvador)",
+          "date": "1836-08-01",
+          "ref": "Voyage of the Beagle, chapter 21, 1 August",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -34.625,
+          "lat": -9.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": -34.881,
+          "lat": -8.054,
+          "basis": "gazetteer",
+          "place": "Pernambuco (Recife)",
+          "date": "1836-08-12",
+          "ref": "Voyage of the Beagle, chapter 21, 12 August",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -23.509,
+          "lat": 14.918,
+          "basis": "gazetteer",
+          "place": "Porto Praya",
+          "ref": "Voyage of the Beagle, chapter 21",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -27.215,
+          "lat": 38.656,
+          "basis": "gazetteer",
+          "place": "Azores",
+          "ref": "Voyage of the Beagle, chapter 21",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -5.067,
+          "lat": 50.15,
+          "basis": "gazetteer",
+          "place": "Falmouth",
+          "date": "1836-10-02",
+          "note": "Darwin left the ship after nearly five years.",
+          "ref": "Voyage of the Beagle, chapter 21, 2 October",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    }
+  ]
+}

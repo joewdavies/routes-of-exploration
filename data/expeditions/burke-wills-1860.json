@@ -1,0 +1,263 @@
+{
+  "id": "burke-wills-1860",
+  "name": "Burke and Wills expedition",
+  "leader": "Robert O'Hara Burke",
+  "people": [
+    {
+      "name": "William John Wills",
+      "role": "Surveyor and second in command"
+    },
+    {
+      "name": "John King",
+      "role": "Soldier turned assistant and camel handler, the only survivor of the Gulf party"
+    },
+    {
+      "name": "Charles Gray",
+      "role": "Member of the Gulf party"
+    },
+    {
+      "name": "Dost Mahomet",
+      "role": "Cameleer from Ghazni"
+    },
+    {
+      "name": "Esau Khan",
+      "role": "Cameleer from Kalat"
+    },
+    {
+      "name": "Belooch Khan",
+      "role": "Cameleer"
+    },
+    {
+      "name": "Samla",
+      "role": "Camel driver from India"
+    },
+    {
+      "name": "Dick",
+      "role": "Paakantyi guide from Menindee"
+    }
+  ],
+  "ships": [],
+  "startYear": 1860,
+  "endYear": 1861,
+  "regions": [
+    "oceania"
+  ],
+  "summary": "The colony of Victoria sent Burke to cross Australia from Melbourne to the Gulf of Carpentaria with camels, horses and wagons. William Wills was surveyor, and cameleers including Dost Mahomet, Esau Khan, Belooch Khan and Samla came to work the camels. Burke split the party again and again and pushed north in summer with only Wills, John King and Charles Gray. The country belonged to many Aboriginal peoples.",
+  "outcome": "The four reached the tidal edge of the Gulf, but Gray, Burke and Wills died on the way back. King survived because Yandruwandha people took him in.",
+  "sources": [
+    {
+      "id": "wills",
+      "title": "A Successful Exploration Through the Interior of Australia",
+      "url": "https://www.gutenberg.org/ebooks/5816",
+      "licence": "Public domain",
+      "author": "William John Wills, edited by William Wills",
+      "year": 1863
+    },
+    {
+      "id": "wp",
+      "title": "Wikipedia: Burke and Wills expedition (facts only, no text copied)",
+      "url": "https://en.wikipedia.org/wiki/Burke_and_Wills_expedition",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "wplist",
+      "title": "Wikipedia: List of places associated with the Burke and Wills expedition (facts only, no text copied)",
+      "url": "https://en.wikipedia.org/wiki/List_of_places_associated_with_the_Burke_and_Wills_expedition",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "wp119",
+      "title": "Wikipedia: Burke and Wills Camp B/CXIX (facts only, no text copied)",
+      "url": "https://en.wikipedia.org/wiki/Burke_and_Wills_Camp_B/CXIX",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "wikidata",
+      "title": "Wikidata, coordinate locations (P625)",
+      "url": "https://www.wikidata.org/",
+      "licence": "CC0 1.0"
+    }
+  ],
+  "legs": [
+    {
+      "id": "to-cooper",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "wp",
+      "waypoints": [
+        {
+          "lon": 144.951,
+          "lat": -37.79,
+          "basis": "gazetteer",
+          "place": "Royal Park, Melbourne",
+          "date": "1860-08-20",
+          "note": "Crowds watched the heavily loaded party set off.",
+          "ref": "Wikipedia, departure, 20 August 1860",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 144.717,
+          "lat": -37.267,
+          "basis": "gazetteer",
+          "place": "Lancefield",
+          "date": "1860-08-23",
+          "ref": "Wikipedia, 23 August",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 143.55,
+          "lat": -35.333,
+          "basis": "gazetteer",
+          "place": "Swan Hill",
+          "date": "1860-09-06",
+          "ref": "Wikipedia, 6 September",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 143.56,
+          "lat": -34.638,
+          "basis": "gazetteer",
+          "place": "Balranald",
+          "date": "1860-09-15",
+          "ref": "Wikipedia, 15 September",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 142.418,
+          "lat": -32.392,
+          "basis": "gazetteer",
+          "place": "Menindee",
+          "date": "1860-10-12",
+          "note": "Burke left part of the party and stores behind and hurried on.",
+          "ref": "Wikipedia, 12 October; left 19 October",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 142.6,
+          "lat": -30.025,
+          "basis": "logged",
+          "place": "Torowoto Swamp",
+          "ref": "Successful Exploration (Wills), Wright's report, Torowoto Swamp, 30°1′30″S 142°36′E",
+          "source": "wills"
+        },
+        {
+          "lon": 141.5,
+          "lat": -27.604,
+          "basis": "logged",
+          "place": "Cooper Creek depot, Camp 63",
+          "date": "1860-11-11",
+          "note": "They set up a depot on the creek and waited through the growing heat.",
+          "ref": "Successful Exploration (Wills), report of Camp 63, 27°36′15″S 141°30′E",
+          "source": "wills",
+          "stop": true
+        },
+        {
+          "lon": 141.1,
+          "lat": -27.619,
+          "basis": "logged",
+          "place": "Cooper Creek depot, Camp 65",
+          "date": "1860-12-06",
+          "ref": "Successful Exploration (Wills), report giving Camp 65 as 27°37′8″S 141°6′E",
+          "source": "wills"
+        }
+      ]
+    },
+    {
+      "id": "to-gulf",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "wills",
+      "waypoints": [
+        {
+          "lon": 141.1,
+          "lat": -27.619,
+          "basis": "logged",
+          "place": "Cooper Creek depot, Camp 65",
+          "date": "1860-12-16",
+          "ref": "Successful Exploration (Wills), left 16 December 1860; position of Camp 65"
+        },
+        {
+          "lon": 139.9,
+          "lat": -22.9,
+          "basis": "gazetteer",
+          "place": "Burke River near Boulia",
+          "ref": "Wikipedia, Camp 89, Boulia",
+          "source": "wplist",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 140.827,
+          "lat": -17.876,
+          "basis": "gazetteer",
+          "place": "Camp 119, Bynoe River",
+          "date": "1861-02-11",
+          "note": "Burke and Wills reached tidal salt water but never got a view of the open sea.",
+          "ref": "Wikipedia, camp of 11 February 1861",
+          "source": "wp119",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "back",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "wp",
+      "waypoints": [
+        {
+          "lon": 140.827,
+          "lat": -17.876,
+          "basis": "gazetteer",
+          "place": "Camp 119, Bynoe River",
+          "date": "1861-02-13",
+          "ref": "Wikipedia, 13 February",
+          "source": "wp",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 139.9,
+          "lat": -22.9,
+          "basis": "gazetteer",
+          "place": "Burke River near Boulia",
+          "date": "1861-03-25",
+          "ref": "Wikipedia, 25 March, Gray's punishment",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 139.352,
+          "lat": -25.899,
+          "basis": "gazetteer",
+          "place": "Diamantina River near Birdsville",
+          "date": "1861-04-10",
+          "ref": "Wikipedia, 10 April, horse shot south of Birdsville",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 141.076,
+          "lat": -27.624,
+          "basis": "gazetteer",
+          "place": "Cooper Creek depot (Dig Tree)",
+          "date": "1861-04-21",
+          "note": "They arrived hours after the depot party had left, leaving buried stores.",
+          "ref": "Wikipedia, 21 April",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 140.738,
+          "lat": -27.746,
+          "basis": "gazetteer",
+          "place": "Cooper Creek near Innamincka",
+          "date": "1861-09-15",
+          "note": "A relief party found King living with the Yandruwandha.",
+          "ref": "Wikipedia, King found 15 September 1861",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    }
+  ]
+}

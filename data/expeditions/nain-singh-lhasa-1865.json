@@ -1,0 +1,205 @@
+{
+  "id": "nain-singh-lhasa-1865",
+  "name": "Nain Singh's survey to Lhasa",
+  "leader": "Nain Singh Rawat",
+  "people": [
+    {
+      "name": "Mani Singh",
+      "role": "His cousin and fellow surveyor, who turned back in western Nepal"
+    },
+    {
+      "name": "Chiring Nirpal",
+      "role": "Head man of a Ladakhi merchant, who took him on from Tradom"
+    },
+    {
+      "name": "Dawa Nangal",
+      "role": "Trader whose family helped him get into Tibet"
+    }
+  ],
+  "ships": [],
+  "startYear": 1865,
+  "endYear": 1866,
+  "regions": [
+    "asia"
+  ],
+  "summary": "Tibet was closed to the British, so the Survey of India trained Nain Singh, a Bhotiya from the Johar valley who knew Tibetan, to survey it secretly. Travelling as a trader, he counted his paces on a doctored rosary, took star sights for latitude and boiled water to judge heights, on the way through Nepal to Lhasa and back along the upper Brahmaputra.",
+  "outcome": "His work fixed the position and height of Lhasa far better than before and mapped hundreds of miles of the great river of southern Tibet.",
+  "sources": [
+    {
+      "id": "jrgs",
+      "title": "Report of a Route-Survey made by Pundit from Nepal to Lhasa (Journal of the Royal Geographical Society 38)",
+      "url": "https://archive.org/details/jstor-1798572",
+      "licence": "Public domain",
+      "author": "T. G. Montgomerie",
+      "year": 1868
+    },
+    {
+      "id": "wikidata",
+      "title": "Wikidata, coordinate locations (P625)",
+      "url": "https://www.wikidata.org/",
+      "licence": "CC0 1.0"
+    }
+  ],
+  "legs": [
+    {
+      "id": "to-kathmandu",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "jrgs",
+      "waypoints": [
+        {
+          "lon": 79.415,
+          "lat": 28.364,
+          "basis": "gazetteer",
+          "place": "Bareilly",
+          "date": "1865-01-23",
+          "note": "The two Pundits began counting paces here.",
+          "ref": "Montgomerie 1868, left Bareilly after 23 January 1865",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 85.296,
+          "lat": 27.708,
+          "basis": "logged",
+          "place": "Kathmandu",
+          "date": "1865-03-07",
+          "ref": "Montgomerie 1868, 7 March 1865; Kathmandu given as 27°42½′N, 85°17′45″E"
+        }
+      ]
+    },
+    {
+      "id": "to-lhasa",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "jrgs",
+      "waypoints": [
+        {
+          "lon": 85.296,
+          "lat": 27.708,
+          "basis": "logged",
+          "place": "Kathmandu",
+          "date": "1865-06-03",
+          "note": "After a first try failed, he set out again for Tibet, now without his cousin.",
+          "ref": "Montgomerie 1868, diary, left 3 June 1865",
+          "stop": true
+        },
+        {
+          "lon": 85.327,
+          "lat": 28.397,
+          "basis": "gazetteer",
+          "place": "Kirong",
+          "date": "1865-07",
+          "note": "Officials held him here for weeks and nearly sent him back.",
+          "ref": "Montgomerie 1868, July to August 1865",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 84.046,
+          "lat": 29.675,
+          "basis": "derived",
+          "place": "Tradom (Tadum) monastery",
+          "date": "1865-09-06",
+          "note": "Worked out from the report: 118 minutes of latitude north and 75 minutes of longitude west of Kathmandu.",
+          "ref": "Montgomerie 1868, 6 September 1865, pace calculation"
+        },
+        {
+          "lon": 87.692,
+          "lat": 29.155,
+          "basis": "gazetteer",
+          "place": "Janglache (Lhatse)",
+          "date": "1865-10-22",
+          "ref": "Montgomerie 1868, 22 October",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 88.883,
+          "lat": 29.25,
+          "basis": "gazetteer",
+          "place": "Shigatze",
+          "date": "1865-10-29",
+          "note": "He waited here for the Ladakhi caravan leader and met the young Panchen Lama.",
+          "ref": "Montgomerie 1868, 29 October to 22 December",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 89.6,
+          "lat": 28.92,
+          "basis": "gazetteer",
+          "place": "Gyangze",
+          "date": "1865-12-25",
+          "ref": "Montgomerie 1868, 25 December",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 90.995,
+          "lat": 29.655,
+          "basis": "logged",
+          "place": "Lhasa",
+          "date": "1866-01-10",
+          "note": "He stayed three months, earning money by teaching accounts while taking observations.",
+          "ref": "Montgomerie 1868, 10 January 1866; position 29°39′17″N, 90°59′43″E",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "return",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "jrgs",
+      "waypoints": [
+        {
+          "lon": 90.995,
+          "lat": 29.655,
+          "basis": "logged",
+          "place": "Lhasa",
+          "date": "1866-04-21",
+          "ref": "Montgomerie 1868, left 21 April 1866"
+        },
+        {
+          "lon": 88.883,
+          "lat": 29.25,
+          "basis": "gazetteer",
+          "place": "Shigatze",
+          "date": "1866-05-01",
+          "ref": "Montgomerie 1868, diary, 1 May",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 84.046,
+          "lat": 29.675,
+          "basis": "derived",
+          "place": "Tradom (Tadum) monastery",
+          "date": "1866-06-01",
+          "note": "Worked out as on the way out.",
+          "ref": "Montgomerie 1868, 1 June 1866"
+        },
+        {
+          "lon": 81.287,
+          "lat": 30.976,
+          "basis": "gazetteer",
+          "place": "Darchan, below Mount Kailas",
+          "date": "1866-06-17",
+          "note": "He parted from the Ladakhis and turned for the passes into British India.",
+          "ref": "Montgomerie 1868, 17 June",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 78.029,
+          "lat": 30.318,
+          "basis": "gazetteer",
+          "place": "Survey headquarters, Dehra Dun",
+          "date": "1866-10-27",
+          "note": "He reported to Montgomerie with his notes and observations.",
+          "ref": "Montgomerie 1868, 27 October 1866",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    }
+  ]
+}

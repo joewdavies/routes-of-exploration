@@ -1,0 +1,277 @@
+{
+  "id": "caillie-timbuktu-1827",
+  "name": "Caillié's journey to Timbuktu",
+  "leader": "René Caillié",
+  "people": [
+    {
+      "name": "Sidi Abdallahi Chebir",
+      "role": "His host in Timbuktu"
+    }
+  ],
+  "ships": [],
+  "startYear": 1827,
+  "endYear": 1828,
+  "regions": [
+    "africa"
+  ],
+  "summary": "René Caillié, a French baker's son who had learned Arabic and Muslim customs, travelled from the Guinea coast to Timbuktu disguised as an Egyptian returning home. He joined trading caravans and river boats, was held up for months by illness, and crossed the Sahara to Morocco with a great caravan that also carried enslaved people.",
+  "outcome": "He reached Tangier in September 1828 and won the Paris Geographical Society's prize as the first European to come back from Timbuktu.",
+  "sources": [
+    {
+      "id": "book",
+      "title": "Travels through Central Africa to Timbuctoo, volume 1",
+      "url": "https://archive.org/details/india.history.resource.71284",
+      "licence": "Public domain",
+      "author": "René Caillié",
+      "year": 1830
+    },
+    {
+      "id": "book2",
+      "title": "Travels through Central Africa to Timbuctoo, volume 2",
+      "url": "https://archive.org/details/india.history.resource.71285",
+      "licence": "Public domain",
+      "author": "René Caillié",
+      "year": 1830
+    },
+    {
+      "id": "wp",
+      "title": "Wikipedia: René Caillié (facts only, no text copied)",
+      "url": "https://en.wikipedia.org/wiki/Ren%C3%A9_Cailli%C3%A9",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "wikidata",
+      "title": "Wikidata, coordinate locations (P625)",
+      "url": "https://www.wikidata.org/",
+      "licence": "CC0 1.0"
+    }
+  ],
+  "legs": [
+    {
+      "id": "inland",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "book",
+      "waypoints": [
+        {
+          "lon": -14.289,
+          "lat": 10.931,
+          "basis": "gazetteer",
+          "place": "Kakondy, near Boké",
+          "date": "1827-04-19",
+          "note": "He set out inland with a small party of Mandingo traders.",
+          "ref": "Caillié, Travels (1830), volume 2 report: set out 19 April 1827",
+          "source": "book2",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -9.883,
+          "lat": 10.65,
+          "basis": "gazetteer",
+          "place": "Kouroussa, on the upper Niger",
+          "date": "1827-06",
+          "ref": "Caillié, Travels (1830), Wikipedia, Journey to Timbuktu (Kurussa)",
+          "source": "wp",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -9.3,
+          "lat": 10.383,
+          "basis": "gazetteer",
+          "place": "Kankan",
+          "date": "1827-06-17",
+          "note": "He waited a month in this market town for a caravan going east.",
+          "ref": "Caillié, Travels (1830), 17 June 1827",
+          "source": "wp",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -7.333,
+          "lat": 9.533,
+          "basis": "gazetteer",
+          "place": "Timé",
+          "date": "1827-08-03",
+          "note": "Scurvy and a foot wound kept him here for five months, nursed by an old woman.",
+          "ref": "Caillié, Travels (1830), volume 1, stay at Timé; Wikipedia, 3 August 1827",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -6.407,
+          "lat": 10.481,
+          "basis": "gazetteer",
+          "place": "Tangrera",
+          "ref": "Caillié, Travels (1830), volume 1, 9 January 1828",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -4.55,
+          "lat": 13.9,
+          "basis": "gazetteer",
+          "place": "Jenné",
+          "date": "1828-03-11",
+          "note": "In this trading town he found a canoe going down to Timbuktu.",
+          "ref": "Caillié, Travels (1830), volume 1, March 1828",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "niger",
+      "mode": "river",
+      "certainty": "approximate",
+      "source": "book2",
+      "waypoints": [
+        {
+          "lon": -4.55,
+          "lat": 13.9,
+          "basis": "gazetteer",
+          "place": "Jenné",
+          "date": "1828-03-23",
+          "ref": "Caillié, Travels (1830), volume 2, leaving Jenné",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -4.196,
+          "lat": 15.344,
+          "basis": "gazetteer",
+          "place": "Lake Debo",
+          "ref": "Caillié, Travels (1830), volume 2, Lake Debo",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -2.985,
+          "lat": 16.707,
+          "basis": "gazetteer",
+          "place": "Cabra",
+          "date": "1828-04-19",
+          "ref": "Caillié, Travels (1830), volume 2 report: arrived 19 April",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -2.999,
+          "lat": 16.773,
+          "basis": "gazetteer",
+          "place": "Timbuktu",
+          "date": "1828-04-20",
+          "note": "He stayed a fortnight and found a far plainer town than its reputation.",
+          "ref": "Caillié, Travels (1830), volume 2, 20 April 1828",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "to-arawan",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "book2",
+      "waypoints": [
+        {
+          "lon": -2.999,
+          "lat": 16.773,
+          "basis": "gazetteer",
+          "place": "Timbuktu",
+          "date": "1828-05-04",
+          "ref": "Caillié, Travels (1830), volume 2, left 4 May 1828",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -3.528,
+          "lat": 18.905,
+          "basis": "gazetteer",
+          "place": "El-Arawan",
+          "date": "1828-05-10",
+          "note": "The caravan grew here to about 1,400 camels before facing the open desert.",
+          "ref": "Caillié, Travels (1830), volume 2, six days later",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "unrecorded-morocco",
+      "mode": "land",
+      "certainty": "conjectural",
+      "source": "book2",
+      "waypoints": [
+        {
+          "lon": -3.528,
+          "lat": 18.905,
+          "basis": "gazetteer",
+          "place": "El-Arawan",
+          "date": "1828-05-10",
+          "ref": "Caillié, Travels (1830), volume 2, six days later",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -4.264,
+          "lat": 31.284,
+          "basis": "gazetteer",
+          "place": "Tafilet",
+          "date": "1828-07-23",
+          "ref": "Caillié, Travels (1830), volume 2, Ghourland, 23 July",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "morocco",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "book2",
+      "waypoints": [
+        {
+          "lon": -4.264,
+          "lat": 31.284,
+          "basis": "gazetteer",
+          "place": "Tafilet",
+          "date": "1828-07-23",
+          "note": "He reached the oasis after more than two months of thirst and ill-treatment.",
+          "ref": "Caillié, Travels (1830), volume 2, Ghourland, 23 July",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -5.003,
+          "lat": 34.043,
+          "basis": "gazetteer",
+          "place": "Fez",
+          "date": "1828-08-12",
+          "ref": "Caillié, Travels (1830), volume 2, 12 August",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -5.55,
+          "lat": 33.883,
+          "basis": "gazetteer",
+          "place": "Meknes",
+          "ref": "Caillié, Travels (1830), volume 2, Mequinez",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -6.841,
+          "lat": 34.021,
+          "basis": "gazetteer",
+          "place": "Rabat",
+          "ref": "Caillié, Travels (1830), volume 2, Rabat",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -5.804,
+          "lat": 35.769,
+          "basis": "gazetteer",
+          "place": "Tangier",
+          "date": "1828-09",
+          "note": "The French consul hid him and sent him home by ship.",
+          "ref": "Caillié, Travels (1830), volume 2, September 1828",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    }
+  ]
+}

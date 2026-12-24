@@ -271,6 +271,32 @@
       ]
     },
     {
+      "id": "unrecorded-to-cuba",
+      "mode": "land",
+      "certainty": "conjectural",
+      "source": "wph",
+      "waypoints": [
+        {
+          "lon": -63.547,
+          "lat": 8.103,
+          "basis": "gazetteer",
+          "place": "Angostura (Ciudad Bolívar)",
+          "date": "1800-06",
+          "ref": "Personal Narrative, vol. 2, June 1800",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -64.683,
+          "lat": 10.133,
+          "basis": "gazetteer",
+          "place": "Nueva Barcelona",
+          "date": "1800-11-24",
+          "ref": "Wikipedia: Alexander von Humboldt, Cuba section",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
       "id": "to-cuba",
       "mode": "sea",
       "certainty": "approximate",

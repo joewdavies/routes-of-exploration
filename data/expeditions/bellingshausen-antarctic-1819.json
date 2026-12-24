@@ -1,0 +1,581 @@
+{
+  "id": "bellingshausen-antarctic-1819",
+  "name": "Bellingshausen and Lazarev's Antarctic voyage",
+  "leader": "Fabian Gottlieb von Bellingshausen",
+  "people": [
+    {
+      "name": "Mikhail Lazarev",
+      "role": "Commander of Mirny and second in command"
+    },
+    {
+      "name": "Ivan Simonov",
+      "role": "Astronomer"
+    },
+    {
+      "name": "Pavel Mikhailov",
+      "role": "Artist"
+    }
+  ],
+  "ships": [
+    "Vostok",
+    "Mirny"
+  ],
+  "startYear": 1819,
+  "endYear": 1821,
+  "regions": [
+    "antarctic",
+    "atlantic",
+    "pacific",
+    "indian-ocean"
+  ],
+  "summary": "Two Russian naval sloops, Vostok under Bellingshausen and Mirny under Mikhail Lazarev, were sent to explore the far south. They sailed round Antarctica in high latitudes, sighted its ice edge in January 1820, spent the southern winter in the Pacific among islands whose people had long lived there, and then returned to the ice. Dates here are in the Julian calendar used in Russia, 12 days behind the Western one.",
+  "outcome": "The ships came home in July 1821 having charted Peter I Island and Alexander Coast. Who first sighted the Antarctic mainland is still argued over.",
+  "sources": [
+    {
+      "id": "book",
+      "title": "Двукратные изыскания в Южном Ледовитом океане и плавание вокруг света (Russian original)",
+      "url": "https://archive.org/details/dvukratnyeizyskanijavjuzhnomledovitomoke34",
+      "licence": "Public domain",
+      "author": "F. F. Bellingshausen",
+      "year": 1831
+    },
+    {
+      "id": "book2",
+      "title": "Двукратные изыскания, second scanned volume",
+      "url": "https://archive.org/details/dvukratnyeizyskanijavjuzhnomledovitomoke89",
+      "licence": "Public domain",
+      "author": "F. F. Bellingshausen",
+      "year": 1831
+    },
+    {
+      "id": "wp",
+      "title": "Wikipedia: First Russian Antarctic Expedition (facts only, no text copied)",
+      "url": "https://en.wikipedia.org/wiki/First_Russian_Antarctic_Expedition",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "wikidata",
+      "title": "Wikidata, coordinate locations (P625)",
+      "url": "https://www.wikidata.org/",
+      "licence": "CC0 1.0"
+    }
+  ],
+  "legs": [
+    {
+      "id": "to-rio",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "wp",
+      "waypoints": [
+        {
+          "lon": 29.775,
+          "lat": 59.991,
+          "basis": "gazetteer",
+          "place": "Kronstadt",
+          "date": "1819-07-04",
+          "note": "Vostok and Mirny sailed under Bellingshausen and Lazarev.",
+          "ref": "Wikipedia, sailed 4 July 1819",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 21.125,
+          "lat": 59.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": 18.125,
+          "lat": 56.625,
+          "basis": "shaping"
+        },
+        {
+          "lon": 13.125,
+          "lat": 55.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": 12.569,
+          "lat": 55.676,
+          "basis": "gazetteer",
+          "place": "Copenhagen",
+          "ref": "Wikipedia, July 1819",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 9.875,
+          "lat": 58.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": 0.625,
+          "lat": 50.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": -1.087,
+          "lat": 50.806,
+          "basis": "gazetteer",
+          "place": "Portsmouth",
+          "ref": "Wikipedia, Kronstadt, Copenhagen, Portsmouth",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -6.375,
+          "lat": 47.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": -15.875,
+          "lat": 29.625,
+          "basis": "shaping"
+        },
+        {
+          "lon": -16.25,
+          "lat": 28.467,
+          "basis": "gazetteer",
+          "place": "Santa Cruz de Tenerife",
+          "date": "1819-09-15",
+          "ref": "Wikipedia, 15 September",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -19.317,
+          "lat": 5.167,
+          "basis": "logged",
+          "date": "1819-10-14",
+          "ref": "Bellingshausen 1831, part 1, noon position for 14 October 1819 (5°10′N, 19°19′W)",
+          "source": "book"
+        },
+        {
+          "lon": -42.375,
+          "lat": -23.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": -43.206,
+          "lat": -22.911,
+          "basis": "gazetteer",
+          "place": "Rio de Janeiro",
+          "date": "1819-11-02",
+          "ref": "Wikipedia, 2 November",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "first-ice",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "book",
+      "waypoints": [
+        {
+          "lon": -43.206,
+          "lat": -22.911,
+          "basis": "gazetteer",
+          "place": "Rio de Janeiro",
+          "date": "1819-11-22",
+          "ref": "Wikipedia, left 22 November",
+          "source": "wp",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -37.083,
+          "lat": -54.483,
+          "basis": "gazetteer",
+          "place": "Annenkov Island, South Georgia",
+          "date": "1819-12-15",
+          "ref": "Wikipedia, 15 December",
+          "source": "wp",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -29.125,
+          "lat": -56.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": -27.58,
+          "lat": -56.3,
+          "basis": "gazetteer",
+          "place": "Zavodovski Island",
+          "date": "1819-12-23",
+          "ref": "Wikipedia, December 1819",
+          "source": "wp",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -2.247,
+          "lat": -69.358,
+          "basis": "logged",
+          "place": "Ice edge off Queen Maud Land",
+          "date": "1820-01-16",
+          "note": "Through falling snow they saw a wall of ice reaching across the horizon.",
+          "ref": "Bellingshausen 1831, part 1, noon position for 16 January 1820 (69°21′28″S, 2°14′50″W), also quoted by Wikipedia",
+          "stop": true
+        },
+        {
+          "lon": -1.183,
+          "lat": -69.417,
+          "basis": "logged",
+          "date": "1820-01-21",
+          "ref": "Bellingshausen 1831, part 1, noon position for 21 January 1820 (69°25′S, 1°11′W)"
+        },
+        {
+          "lon": 15.864,
+          "lat": -69.107,
+          "basis": "derived",
+          "place": "Ice off Queen Maud Land",
+          "date": "1820-02",
+          "note": "Printed as 69°6′24″S, 15°51′45″ west; read as east, since the positions that follow are printed east.",
+          "ref": "Bellingshausen 1831, part 1, early February 1820",
+          "stop": true
+        },
+        {
+          "lon": 41.098,
+          "lat": -65.089,
+          "basis": "logged",
+          "date": "1820-02-17",
+          "ref": "Bellingshausen 1831, part 1, noon position for 17 February 1820 (65°5′20″S, 41°E)"
+        },
+        {
+          "lon": 86.101,
+          "lat": -60.349,
+          "basis": "logged",
+          "date": "1820-03",
+          "ref": "Bellingshausen 1831, part 1, noon position, March 1820 (60°20′55″S, 86°6′5″E)"
+        },
+        {
+          "lon": 124.169,
+          "lat": -56.694,
+          "basis": "logged",
+          "date": "1820-03",
+          "ref": "Bellingshausen 1831, part 1, noon position, March 1820 (56°41′40″S, 124°10′7″E)"
+        },
+        {
+          "lon": 145.267,
+          "lat": -45.833,
+          "basis": "logged",
+          "date": "1820-03",
+          "ref": "Bellingshausen 1831, part 1, noon position, March 1820 (45°50′S, 145°16′E)"
+        },
+        {
+          "lon": 151.625,
+          "lat": -37.875,
+          "basis": "shaping"
+        },
+        {
+          "lon": 151.233,
+          "lat": -33.858,
+          "basis": "gazetteer",
+          "place": "Port Jackson (Sydney)",
+          "date": "1820-03-30",
+          "note": "Vostok anchored to refit, and Mirny followed a week later.",
+          "ref": "Wikipedia, first arrival in Australia",
+          "source": "wp",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "pacific",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "wp",
+      "waypoints": [
+        {
+          "lon": 151.233,
+          "lat": -33.858,
+          "basis": "gazetteer",
+          "place": "Port Jackson (Sydney)",
+          "date": "1820-05-07",
+          "ref": "Wikipedia, left 7 May",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 174.375,
+          "lat": -40.875,
+          "basis": "shaping"
+        },
+        {
+          "lon": 174.016,
+          "lat": -41.25,
+          "basis": "gazetteer",
+          "place": "Queen Charlotte Sound",
+          "date": "1820-05-24",
+          "note": "The crews met and traded with Māori living around the sound.",
+          "ref": "Wikipedia, 24 May",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 177.875,
+          "lat": -41.875,
+          "basis": "shaping"
+        },
+        {
+          "lon": -145.625,
+          "lat": -16.31,
+          "basis": "gazetteer",
+          "place": "Fakarava, Tuamotu Islands",
+          "date": "1820-07-17",
+          "ref": "Wikipedia, 17 July",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -149.5,
+          "lat": -17.5,
+          "basis": "gazetteer",
+          "place": "Matavai Bay, Tahiti",
+          "date": "1820-07-22",
+          "note": "Tahitians supplied fruit and pigs, and the captains met King Pōmare II.",
+          "ref": "Wikipedia, Tahiti, July 1820",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -161.083,
+          "lat": -10.033,
+          "basis": "gazetteer",
+          "place": "Rakahanga",
+          "date": "1820-08-08",
+          "ref": "Wikipedia, 8 August",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -173.984,
+          "lat": -18.651,
+          "basis": "gazetteer",
+          "place": "Vavaʻu, Tonga",
+          "date": "1820-08-16",
+          "ref": "Wikipedia, 16 August",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 151.233,
+          "lat": -33.858,
+          "basis": "gazetteer",
+          "place": "Port Jackson (Sydney)",
+          "date": "1820-09-10",
+          "ref": "Wikipedia, 10 September",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "second-ice",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "book2",
+      "waypoints": [
+        {
+          "lon": 151.233,
+          "lat": -33.858,
+          "basis": "gazetteer",
+          "place": "Port Jackson (Sydney)",
+          "date": "1820-10-31",
+          "ref": "Wikipedia, left 31 October",
+          "source": "wp",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 158.86,
+          "lat": -54.63,
+          "basis": "gazetteer",
+          "place": "Macquarie Island",
+          "date": "1820-11-17",
+          "ref": "Wikipedia, 17 November",
+          "source": "wp",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -98.033,
+          "lat": -68.238,
+          "basis": "logged",
+          "date": "1821-01",
+          "ref": "Bellingshausen 1831, part 2, noon position for early January 1821 (68°14′17″S, 98°1′58″W)"
+        },
+        {
+          "lon": -92.969,
+          "lat": -69.528,
+          "basis": "logged",
+          "place": "Off Peter I Island",
+          "date": "1821-01-10",
+          "note": "The crews sighted the island they named after Peter I but could not land for ice.",
+          "ref": "Bellingshausen 1831, part 2, noon position for 10 January 1821 (69°31′42″S, 92°58′7″W)",
+          "stop": true
+        },
+        {
+          "lon": -80.781,
+          "lat": -68.839,
+          "basis": "logged",
+          "date": "1821-01",
+          "ref": "Bellingshausen 1831, part 2, noon position for mid January 1821 (68°50′19″S, 80°46′51″W)"
+        },
+        {
+          "lon": -75.673,
+          "lat": -68.334,
+          "basis": "logged",
+          "place": "Off Alexander Coast",
+          "date": "1821-01-17",
+          "note": "They saw a mountainous coast beyond the ice and named it for Alexander I.",
+          "ref": "Bellingshausen 1831, part 2, noon position for 17 January 1821 (68°20′2″S, 75°40′21″W)",
+          "stop": true
+        },
+        {
+          "lon": -76.345,
+          "lat": -67.047,
+          "basis": "logged",
+          "date": "1821-01",
+          "ref": "Bellingshausen 1831, part 2, noon position for about 19 January 1821 (67°2′50″S, 76°20′42″W)"
+        },
+        {
+          "lon": -62.5,
+          "lat": -62.983,
+          "basis": "gazetteer",
+          "place": "Smith Island, South Shetlands",
+          "date": "1821-01-24",
+          "note": "Sailing along the South Shetlands, they met the American sealer Nathaniel Palmer.",
+          "ref": "Wikipedia, 24 January",
+          "source": "wp",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -43.206,
+          "lat": -22.911,
+          "basis": "gazetteer",
+          "place": "Rio de Janeiro",
+          "date": "1821-02-27",
+          "ref": "Wikipedia, 27 February",
+          "source": "wp",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "wp",
+      "waypoints": [
+        {
+          "lon": -43.206,
+          "lat": -22.911,
+          "basis": "gazetteer",
+          "place": "Rio de Janeiro",
+          "date": "1821-04-23",
+          "ref": "Wikipedia, left 23 April",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -40.875,
+          "lat": -23.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": -30.238,
+          "lat": -12.253,
+          "basis": "logged",
+          "date": "1821-05",
+          "ref": "Bellingshausen 1831, part 2, noon position, early May 1821 (12°15′S, 30°14′W)",
+          "source": "book2"
+        },
+        {
+          "lon": -37.125,
+          "lat": -2.875,
+          "basis": "shaping"
+        },
+        {
+          "lon": -51.266,
+          "lat": 12.133,
+          "basis": "logged",
+          "date": "1821-05-19",
+          "ref": "Bellingshausen 1831, part 2, noon position for 19 May 1821 (12°8′N, 51°16′W)",
+          "source": "book2"
+        },
+        {
+          "lon": -57.847,
+          "lat": 27.766,
+          "basis": "logged",
+          "date": "1821-05",
+          "ref": "Bellingshausen 1831, part 2, noon position, late May 1821 (27°45′56″N, 57°50′50″W)",
+          "source": "book2"
+        },
+        {
+          "lon": -25.095,
+          "lat": 36.973,
+          "basis": "gazetteer",
+          "place": "Santa Maria, Azores",
+          "date": "1821-06-10",
+          "ref": "Wikipedia, 10 June",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -9.139,
+          "lat": 38.708,
+          "basis": "gazetteer",
+          "place": "Lisbon",
+          "date": "1821-06-17",
+          "ref": "Wikipedia, anchored 17 June",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -9.875,
+          "lat": 43.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": -2.875,
+          "lat": 50.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": 1.125,
+          "lat": 50.875,
+          "basis": "shaping"
+        },
+        {
+          "lon": 10.125,
+          "lat": 58.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": 12.569,
+          "lat": 55.676,
+          "basis": "gazetteer",
+          "place": "Copenhagen",
+          "date": "1821-07-17",
+          "ref": "Wikipedia, 17 July",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 14.125,
+          "lat": 55.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": 19.625,
+          "lat": 57.625,
+          "basis": "shaping"
+        },
+        {
+          "lon": 23.875,
+          "lat": 59.625,
+          "basis": "shaping"
+        },
+        {
+          "lon": 29.775,
+          "lat": 59.991,
+          "basis": "gazetteer",
+          "place": "Kronstadt",
+          "date": "1821-07-24",
+          "note": "The ships returned after 751 days away.",
+          "ref": "Wikipedia, 24 July 1821",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    }
+  ]
+}

@@ -212,6 +212,31 @@
       ]
     },
     {
+      "id": "unrecorded-west",
+      "mode": "ice",
+      "certainty": "conjectural",
+      "source": "book",
+      "waypoints": [
+        {
+          "lon": -96.021,
+          "lat": 64.319,
+          "basis": "gazetteer",
+          "place": "Baker Lake",
+          "date": "1922-05-12",
+          "ref": "Across Arctic America, ch. IV, 12 May 1922",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -85.833,
+          "lat": 65.9,
+          "basis": "logged",
+          "place": "Danish Island",
+          "date": "1923-03",
+          "ref": "Across Arctic America, ch. XII, about 10 March 1923"
+        }
+      ]
+    },
+    {
       "id": "west",
       "mode": "ice",
       "certainty": "approximate",
