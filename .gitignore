@@ -1,0 +1,9 @@
+node_modules
+dist
+.cache
+public/data/index.json
+public/data/stories
+test-results
+playwright-report
+shots
+public/data/routes.json

@@ -1,0 +1,20 @@
+# Expedition data
+
+One JSON file per expedition in `expeditions/`, named after its `id`. The schema, with comments, is
+`scripts/schema.ts`. Validate with `node scripts/build-data.ts --check <id>`.
+
+## Rules
+
+- Never write a coordinate from memory. Read it in a source, or look the named place up in a gazetteer.
+- `basis` says where each coordinate came from. Printed latitude and longitude is `logged`. A place named in the
+  source with coordinates from Wikidata, GeoNames or similar is `gazetteer`, with `coordSource` set.
+- `shaping` points only keep a sea leg off the land. Use as few as possible.
+- `ref` must let a reader find the statement: journal date, chapter or page.
+- `documented`: the source gives positions or an unbroken chain of named places. `approximate`: the course is
+  known only in outline. `conjectural`: inferred, disputed, or after the last confirmed evidence.
+- Longitudes in old sources may use another prime meridian (Paris, Ferro) or be in error. Say so in `note`.
+- Dates as printed in the source; ships crossing the 180th meridian often did not change date.
+- Only use sources that are public domain or openly licensed. If a licence is unclear, follow it to its primary
+  source and use that. Record the licence in `sources`.
+- Write `summary` and `outcome` in your own words, plainly. Do not say "discovered" of inhabited places. Name
+  Indigenous guides and companions where the sources document them.

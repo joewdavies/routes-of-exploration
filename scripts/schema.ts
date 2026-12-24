@@ -1,0 +1,75 @@
+import { z } from 'zod';
+
+export const MODES = ['sea', 'land', 'ice', 'river', 'air'] as const;
+export const CERTAINTIES = ['documented', 'approximate', 'conjectural'] as const;
+export const REGIONS = [
+  'arctic', 'antarctic', 'north-america', 'south-america', 'africa', 'europe',
+  'asia', 'oceania', 'atlantic', 'pacific', 'indian-ocean',
+] as const;
+
+/**
+ * How a waypoint got its coordinates:
+ * - logged: latitude and longitude printed in the source
+ * - gazetteer: the source names the place; coordinates come from `coordSource`
+ * - chart: read off a published chart or track map
+ * - derived: computed from the source (e.g. logged latitude on a stated meridian); explain in `note`
+ * - shaping: only keeps the line in open water; no evidence the expedition was exactly there
+ */
+export const BASES = ['logged', 'gazetteer', 'chart', 'derived', 'shaping'] as const;
+
+const slug = z.string().regex(/^[a-z0-9]+(-[a-z0-9]+)*$/);
+/** YYYY, YYYY-MM or YYYY-MM-DD; a leading minus marks BCE. */
+const date = z.string().regex(/^-?\d{4}(-(0[1-9]|1[0-2])(-(0[1-9]|[12]\d|3[01]))?)?$/);
+
+const waypoint = z.strictObject({
+  lon: z.number().min(-180).max(180),
+  lat: z.number().min(-90).max(90),
+  basis: z.enum(BASES),
+  date: date.optional(),
+  place: z.string().min(1).optional(),
+  note: z.string().min(1).optional(),
+  /** Key stop: labelled on the map and listed in the story. */
+  stop: z.boolean().optional(),
+  /** Page, chapter or journal date inside the source. */
+  ref: z.string().min(1).optional(),
+  /** Overrides the leg's source for this point. */
+  source: slug.optional(),
+  /** Source of the coordinates when the main source only names the place. */
+  coordSource: slug.optional(),
+});
+
+const leg = z.strictObject({
+  id: slug,
+  mode: z.enum(MODES),
+  certainty: z.enum(CERTAINTIES),
+  source: slug,
+  waypoints: z.array(waypoint).min(2),
+});
+
+const source = z.strictObject({
+  id: slug,
+  title: z.string().min(1),
+  author: z.string().min(1).optional(),
+  year: z.number().int().optional(),
+  url: z.url(),
+  licence: z.string().min(1),
+});
+
+export const expeditionSchema = z.strictObject({
+  id: slug,
+  name: z.string().min(1),
+  leader: z.string().min(1),
+  people: z.array(z.strictObject({ name: z.string().min(1), role: z.string().min(1) })),
+  ships: z.array(z.string().min(1)),
+  startYear: z.number().int(),
+  endYear: z.number().int(),
+  regions: z.array(z.enum(REGIONS)).min(1),
+  summary: z.string().min(80).max(900),
+  outcome: z.string().min(20).max(400),
+  sources: z.array(source).min(1),
+  legs: z.array(leg).min(1),
+});
+
+export type Expedition = z.infer<typeof expeditionSchema>;
+export type Leg = Expedition['legs'][number];
+export type Waypoint = Leg['waypoints'][number];
