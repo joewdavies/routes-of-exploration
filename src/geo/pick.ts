@@ -10,11 +10,6 @@ export interface GlobeView {
   height: number;
 }
 
-export interface Pickable {
-  id: number;
-  lines: Vec3[][];
-}
-
 /** Pixel position of a point on the globe, or undefined when it is behind the horizon. */
 export function toScreen(view: GlobeView, [x, y, z]: Vec3): [number, number] | undefined {
   const [a, b, c, d] = view.clippingPlane;
@@ -26,15 +21,36 @@ export function toScreen(view: GlobeView, [x, y, z]: Vec3): [number, number] | u
   return [((cx + 1) / 2) * view.width, ((1 - cy) / 2) * view.height];
 }
 
+/** What the flat map needs to turn Mercator coordinates (0 to 1 across the world) into pixels. */
+export interface FlatView {
+  centre: [number, number];
+  /** Where the centre is drawn, in pixels. */
+  origin: [number, number];
+  /** Width of one world in pixels. */
+  worldSize: number;
+  bearing: number;
+}
+
+export function flatToScreen({ centre, origin, worldSize, bearing }: FlatView, [x, y]: [number, number]): [number, number] {
+  const [dx, dy] = [(x - centre[0]) * worldSize, (y - centre[1]) * worldSize];
+  const [sin, cos] = [Math.sin((bearing * Math.PI) / 180), Math.cos((bearing * Math.PI) / 180)];
+  return [origin[0] + dx * cos + dy * sin, origin[1] - dx * sin + dy * cos];
+}
+
+export interface Pickable<P> {
+  id: number;
+  lines: P[][];
+}
+
 /** Ids of all features passing within `radius` pixels of the point, nearest first. */
-export function pickOnGlobe(view: GlobeView, features: Pickable[], [px, py]: [number, number], radius: number): number[] {
+export function pick<P>(project: (p: P) => [number, number] | undefined, features: Pickable<P>[], [px, py]: [number, number], radius: number): number[] {
   const hits: { id: number; distance: number }[] = [];
   for (const { id, lines } of features) {
     let nearest = Infinity;
     for (const line of lines) {
       let previous: [number, number] | undefined;
       for (const point of line) {
-        const current = toScreen(view, point);
+        const current = project(point);
         if (previous && current) nearest = Math.min(nearest, distanceToSegment(px, py, previous, current));
         previous = current;
       }

@@ -1,5 +1,5 @@
 import type { CustomLayerInterface, CustomRenderMethodInput, Map as MapLibreMap } from 'maplibre-gl';
-import type { Certainty, Routes } from '../data/types.ts';
+import { MERCATOR_LIMIT, type Certainty, type Routes } from '../data/types.ts';
 import { buildRibbon, FLOATS_PER_VERTEX, type Ribbon } from '../geo/ribbon.ts';
 import type { GlobeView } from '../geo/pick.ts';
 import { CASING_COLOR, CASING_WIDTH, DASH, eraColor, OPACITY, WIDTH, type Status } from './route-style.ts';
@@ -77,6 +77,8 @@ const UNIFORMS = [
   'u_pixel_ratio', 'u_width', 'u_dash', 'u_dash_radians_per_pixel',
 ] as const;
 
+type Pass = 'routes' | 'casing' | 'selected';
+
 interface Drawable {
   leg: number;
   certainty: Certainty;
@@ -114,8 +116,11 @@ export class GlobeRoutes {
     }
   }
 
-  /** Selected legs get their own layer so they can sit above every other route. */
-  layer(id: string, selected: boolean): CustomLayerInterface {
+  /**
+   * `routes` holds everything not selected. A selected expedition has its casing and stroke in separate
+   * layers, so that the casing of its dashed legs does not cover its native solid ones.
+   */
+  layer(id: string, pass: Pass): CustomLayerInterface {
     let gpu: Program | undefined;
     let map: MapLibreMap | undefined;
     return {
@@ -134,7 +139,7 @@ export class GlobeRoutes {
       },
       render: (gl, args) => {
         if (gpu && map && args.shaderData.variantName === 'globe') {
-          this.draw(gl as WebGL2RenderingContext, gpu, map, args, selected);
+          this.draw(gl as WebGL2RenderingContext, gpu, map, args, pass);
         } else {
           this.view = undefined;
         }
@@ -177,7 +182,7 @@ export class GlobeRoutes {
     return { program, vao, buffers: [vertices, indices], uniforms };
   }
 
-  private draw(gl: WebGL2RenderingContext, gpu: Program, map: MapLibreMap, args: CustomRenderMethodInput, selected: boolean): void {
+  private draw(gl: WebGL2RenderingContext, gpu: Program, map: MapLibreMap, args: CustomRenderMethodInput, pass: Pass): void {
     const { mainMatrix, clippingPlane } = args.defaultProjectionData;
     const { clientWidth: width, clientHeight: height } = map.getCanvas();
     const plane = [...clippingPlane] as [number, number, number, number];
@@ -185,7 +190,9 @@ export class GlobeRoutes {
 
     const { uniforms } = gpu;
     const pixelRatio = map.getPixelRatio();
-    const radiansPerPixel = (2 * Math.PI * Math.cos((map.getCenter().lat * Math.PI) / 180)) / (512 * 2 ** map.getZoom());
+    // MapLibre stops scaling the globe with latitude at the Mercator limit, so this has to as well.
+    const latitude = Math.min(Math.abs(map.getCenter().lat), MERCATOR_LIMIT);
+    const radiansPerPixel = (2 * Math.PI * Math.cos((latitude * Math.PI) / 180)) / (512 * 2 ** map.getZoom());
 
     gl.useProgram(gpu.program);
     gl.bindVertexArray(gpu.vao);
@@ -209,14 +216,11 @@ export class GlobeRoutes {
       gl.uniform4f(uniforms.u_color, ...premultiplied(color, opacity));
       gl.drawElements(gl.TRIANGLES, d.indexCount, gl.UNSIGNED_INT, d.firstIndex * 4);
     };
-    const shown = this.drawables.filter((d) => {
+    for (const d of this.drawables) {
       const status = this.statusOf(d.leg);
-      return status !== 'hidden' && (status === 'selected') === selected;
-    });
-    if (selected) for (const d of shown) stroke(d, CASING_WIDTH, CASING_COLOR, 1, DASH.documented);
-    for (const d of shown) {
-      const status = this.statusOf(d.leg);
-      stroke(d, WIDTH[status], d.color, OPACITY[status], DASH[d.certainty]);
+      if (status === 'hidden' || (status === 'selected') === (pass === 'routes')) continue;
+      if (pass === 'casing') stroke(d, CASING_WIDTH, CASING_COLOR, 1, DASH.documented);
+      else stroke(d, WIDTH[status], d.color, OPACITY[status], DASH[d.certainty]);
     }
     gl.bindVertexArray(null);
   }

@@ -6,9 +6,9 @@ Single tracker for the project. Keep under a page; update at each handover.
 
 | Task | Owner | Status |
 |---|---|---|
-| 1. Foundation: schema, pipeline, basemap, polar rendering spike | lead | done, in review |
-| 1. Data: Ross, Amundsen, Cook's Endeavour | data agents | in progress |
-| 2. Sample: 10 expeditions, visual design, search, filters, selection. **Stop for Joe** | - | next |
+| 1. Foundation: schema, pipeline, polar rendering, Ross, Amundsen, Cook | lead | done, reviewed |
+| 2. Data: Franklin, Nansen, Zheng He, Ibn Battuta, Xuanzang, Lewis and Clark, Hokule'a | data agents | in progress |
+| 2. Sample: 10 expeditions, visual design, search, filters, selection. **Stop for Joe** | lead | next |
 | 3. Scale to about 60 expeditions | - | waiting for Joe |
 | 4. Release: accessibility, SEO, copy, credits, deploy. **Ask before publishing** | - | - |
 
@@ -25,7 +25,10 @@ Single tracker for the project. Keep under a page; update at each handover.
   `GlobeRoutes` (custom WebGL layer) draws the rest beyond 85.05 and *all* dashed and dotted legs. Native dashes are
   measured in Mercator units, so on the globe they shrink towards the poles (to a quarter at 78 degrees).
 - **Style lives in one place**, `route-style.ts`, read by both renderers. The seam is tested pixel by pixel.
-- **Picking** on the globe is done on the CPU against the drawn camera, for all routes; the flat map queries MapLibre.
+- **Picking** is done on the CPU for both projections, nearest route first (`src/geo/pick.ts`).
+- **Style setup runs on every `style.load`**, because MapLibre drops custom layers and feature state when a WebGL
+  context is lost and restored. `setProjection` and `setStatuses` are safe to call at any time.
+- **Shaping points** only round coasts. The checks reject them in open sea and cap their share of documented legs.
 - **Max zoom 9.** MapLibre's globe turns into Mercator at 11 to 12, and the data does not justify going closer.
 - **Pole marker** is an HTML button on the flat map, one per expedition and pole.
 - `basis` on every waypoint records how its coordinate was obtained; `shaping` points are never shown as stops.
@@ -35,4 +38,8 @@ Single tracker for the project. Keep under a page; update at each handover.
 
 ## Open
 
+- Amundsen's longitudes on the polar march are Framheim's meridian; the book prints only latitudes. Fram's course
+  from Gough Island to 150 E is conjectural.
+- Ross and Amundsen were checked against OCR text, not page scans.
+- MapLibre zoom rises with latitude, so the same zoom shows a far bigger globe at the poles: fit views by size.
 - The Benford site shows "Atlas of Exploration" as its own on-page title. Joe to decide if we keep the name.

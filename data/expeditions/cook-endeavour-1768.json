@@ -1,0 +1,1635 @@
+{
+ "id": "cook-endeavour-1768",
+ "name": "Cook's first Pacific voyage",
+ "leader": "James Cook",
+ "people": [
+  {
+   "name": "Tupaia",
+   "role": "Priest and navigator from Raiatea; guide and interpreter, who died at Batavia"
+  },
+  {
+   "name": "Taiata",
+   "role": "Tupaia's young servant, who boarded with him at Tahiti and died at Batavia"
+  },
+  {
+   "name": "Joseph Banks",
+   "role": "Gentleman naturalist who sailed with his own party"
+  },
+  {
+   "name": "Daniel Solander",
+   "role": "Swedish naturalist"
+  },
+  {
+   "name": "Charles Green",
+   "role": "Astronomer, who died on the voyage home"
+  },
+  {
+   "name": "Sydney Parkinson",
+   "role": "Artist, who died on the voyage home"
+  },
+  {
+   "name": "Alexander Buchan",
+   "role": "Artist, who died at Tahiti"
+  },
+  {
+   "name": "Herman Sporing",
+   "role": "Civilian aboard, who died on the voyage home"
+  },
+  {
+   "name": "Zachary Hicks",
+   "role": "Lieutenant, who died on the voyage home"
+  }
+ ],
+ "ships": [
+  "HMS Endeavour"
+ ],
+ "startYear": 1768,
+ "endYear": 1771,
+ "regions": [
+  "europe",
+  "atlantic",
+  "south-america",
+  "pacific",
+  "oceania",
+  "asia",
+  "indian-ocean",
+  "africa"
+ ],
+ "summary": "Lieutenant James Cook took HMS Endeavour to Tahiti to observe the transit of Venus, then searched south and west. With Tupaia, a priest and navigator from Raiatea, as guide and interpreter, he charted the coasts of New Zealand and eastern Australia, lands long inhabited. Encounters there included violence, beginning with fatal shootings at the first landing at Tūranganui-a-Kiwa.",
+ "outcome": "Endeavour reached England in July 1771 with charts and large natural history collections. Disease at Batavia and on the way home killed many aboard, including Tupaia and Taiata.",
+ "sources": [
+  {
+   "id": "journal",
+   "title": "Captain Cook's Journal during his First Voyage Round the World, ed. W. J. L. Wharton",
+   "author": "James Cook",
+   "year": 1893,
+   "url": "https://www.gutenberg.org/ebooks/8106",
+   "licence": "Public domain"
+  },
+  {
+   "id": "wikidata",
+   "title": "Wikidata: coordinates (P625) and the forms Tupaia, Raiatea, Tūranganui-a-Kiwa, Tōtaranui and Kamay",
+   "url": "https://www.wikidata.org/",
+   "licence": "CC0 1.0"
+  },
+  {
+   "id": "wikipedia-kidnappers",
+   "title": "Wikipedia, Cape Kidnappers (the form Taiata, and his seizure)",
+   "url": "https://en.wikipedia.org/wiki/Cape_Kidnappers",
+   "licence": "CC BY-SA 4.0"
+  },
+  {
+   "id": "wikipedia-tupaia",
+   "title": "Wikipedia, Tupaia (navigator)",
+   "url": "https://en.wikipedia.org/wiki/Tupaia_(navigator)",
+   "licence": "CC BY-SA 4.0"
+  }
+ ],
+ "legs": [
+  {
+   "id": "plymouth-to-rio",
+   "mode": "sea",
+   "certainty": "documented",
+   "source": "journal",
+   "waypoints": [
+    {
+     "lon": -4.142,
+     "lat": 50.371,
+     "basis": "gazetteer",
+     "place": "Plymouth",
+     "coordSource": "wikidata",
+     "date": "1768-08-26",
+     "ref": "Journal, 26 August 1768",
+     "stop": true,
+     "note": "Endeavour sails from Plymouth."
+    },
+    {
+     "lon": -9.43,
+     "lat": 43.88,
+     "basis": "logged",
+     "date": "1768-09-02",
+     "ref": "Journal, 2 September 1768"
+    },
+    {
+     "lon": -13.47,
+     "lat": 35.33,
+     "basis": "logged",
+     "date": "1768-09-10",
+     "ref": "Journal, 10 September 1768"
+    },
+    {
+     "lon": -16.917,
+     "lat": 32.65,
+     "basis": "gazetteer",
+     "place": "Funchal, Madeira",
+     "coordSource": "wikidata",
+     "date": "1768-09-13",
+     "ref": "Journal, 13 September 1768",
+     "stop": true,
+     "note": "Takes on wine and supplies at Madeira."
+    },
+    {
+     "lon": -15.52,
+     "lat": 29.67,
+     "basis": "logged",
+     "date": "1768-09-22",
+     "ref": "Journal, 22 September 1768"
+    },
+    {
+     "lon": -22.17,
+     "lat": 14.1,
+     "basis": "logged",
+     "date": "1768-09-30",
+     "ref": "Journal, 30 September 1768"
+    },
+    {
+     "lon": -22.47,
+     "lat": 9.67,
+     "basis": "logged",
+     "date": "1768-10-06",
+     "ref": "Journal, 6 October 1768"
+    },
+    {
+     "lon": -26.33,
+     "lat": 3.27,
+     "basis": "logged",
+     "date": "1768-10-20",
+     "ref": "Journal, 20 October 1768"
+    },
+    {
+     "lon": -29.5,
+     "lat": -0.25,
+     "basis": "logged",
+     "date": "1768-10-25",
+     "ref": "Journal, 25 October 1768"
+    },
+    {
+     "lon": -33.27,
+     "lat": -9.02,
+     "basis": "logged",
+     "date": "1768-10-31",
+     "ref": "Journal, 31 October 1768"
+    },
+    {
+     "lon": -34.83,
+     "lat": -18.37,
+     "basis": "logged",
+     "date": "1768-11-05",
+     "ref": "Journal, 5 November 1768"
+    },
+    {
+     "lon": -37.58,
+     "lat": -21.27,
+     "basis": "logged",
+     "date": "1768-11-08",
+     "ref": "Journal, 8 November 1768"
+    },
+    {
+     "lon": -37.82,
+     "lat": -23.62,
+     "basis": "logged",
+     "date": "1768-11-11",
+     "ref": "Journal, 11 November 1768"
+    },
+    {
+     "lon": -43.206,
+     "lat": -22.911,
+     "basis": "gazetteer",
+     "place": "Rio de Janeiro",
+     "coordSource": "wikidata",
+     "date": "1768-11-13",
+     "ref": "Journal, 13 November 1768",
+     "stop": true,
+     "note": "Weeks at Rio, where the Portuguese viceroy treats the expedition with suspicion."
+    }
+   ]
+  },
+  {
+   "id": "rio-to-tahiti",
+   "mode": "sea",
+   "certainty": "documented",
+   "source": "journal",
+   "waypoints": [
+    {
+     "lon": -43.206,
+     "lat": -22.911,
+     "basis": "gazetteer",
+     "place": "Rio de Janeiro",
+     "coordSource": "wikidata",
+     "date": "1768-12-07",
+     "ref": "Journal, 7 December 1768"
+    },
+    {
+     "lon": -42.27,
+     "lat": -24.77,
+     "basis": "logged",
+     "date": "1768-12-09",
+     "ref": "Journal, 9 December 1768"
+    },
+    {
+     "lon": -42.53,
+     "lat": -31.35,
+     "basis": "logged",
+     "date": "1768-12-16",
+     "ref": "Journal, 16 December 1768"
+    },
+    {
+     "lon": -49.02,
+     "lat": -37.13,
+     "basis": "logged",
+     "date": "1768-12-22",
+     "ref": "Journal, 22 December 1768"
+    },
+    {
+     "lon": -58.48,
+     "lat": -40.82,
+     "basis": "logged",
+     "date": "1768-12-28",
+     "ref": "Journal, 28 December 1768"
+    },
+    {
+     "lon": -61.48,
+     "lat": -47.28,
+     "basis": "logged",
+     "date": "1769-01-03",
+     "ref": "Journal, 3 January 1769"
+    },
+    {
+     "lon": -62.83,
+     "lat": -51.27,
+     "basis": "logged",
+     "date": "1769-01-08",
+     "ref": "Journal, 8 January 1769"
+    },
+    {
+     "lon": -65.263,
+     "lat": -54.8,
+     "basis": "gazetteer",
+     "place": "Bay of Good Success",
+     "coordSource": "wikidata",
+     "date": "1769-01-15",
+     "ref": "Journal, 15 January 1769",
+     "stop": true,
+     "note": "Wood and water in Tierra del Fuego. Two of Banks's servants die of cold on an excursion ashore."
+    },
+    {
+     "lon": -70.02,
+     "lat": -58.07,
+     "basis": "logged",
+     "date": "1769-01-28",
+     "ref": "Journal, 28 January 1769"
+    },
+    {
+     "lon": -74.17,
+     "lat": -60.07,
+     "basis": "logged",
+     "date": "1769-01-30",
+     "ref": "Journal, 30 January 1769"
+    },
+    {
+     "lon": -83.32,
+     "lat": -53.6,
+     "basis": "logged",
+     "date": "1769-02-08",
+     "ref": "Journal, 8 February 1769"
+    },
+    {
+     "lon": -91.2,
+     "lat": -49.1,
+     "basis": "logged",
+     "date": "1769-02-14",
+     "ref": "Journal, 14 February 1769"
+    },
+    {
+     "lon": -100.35,
+     "lat": -43.35,
+     "basis": "logged",
+     "date": "1769-02-19",
+     "ref": "Journal, 19 February 1769"
+    },
+    {
+     "lon": -112.08,
+     "lat": -37.27,
+     "basis": "logged",
+     "date": "1769-03-02",
+     "ref": "Journal, 2 March 1769"
+    },
+    {
+     "lon": -117.68,
+     "lat": -37.4,
+     "basis": "logged",
+     "date": "1769-03-08",
+     "ref": "Journal, 8 March 1769"
+    },
+    {
+     "lon": -126.17,
+     "lat": -30.28,
+     "basis": "logged",
+     "date": "1769-03-14",
+     "ref": "Journal, 14 March 1769"
+    },
+    {
+     "lon": -127.92,
+     "lat": -22.18,
+     "basis": "logged",
+     "date": "1769-03-25",
+     "ref": "Journal, 25 March 1769"
+    },
+    {
+     "lon": -129.45,
+     "lat": -20.23,
+     "basis": "logged",
+     "date": "1769-03-29",
+     "ref": "Journal, 29 March 1769"
+    },
+    {
+     "lon": -139.48,
+     "lat": -18.7,
+     "basis": "logged",
+     "date": "1769-04-04",
+     "ref": "Journal, 4 April 1769"
+    },
+    {
+     "lon": -146.67,
+     "lat": -17.7,
+     "basis": "logged",
+     "date": "1769-04-09",
+     "ref": "Journal, 9 April 1769"
+    },
+    {
+     "lon": -149.5,
+     "lat": -17.5,
+     "basis": "gazetteer",
+     "place": "Matavai Bay, Tahiti",
+     "coordSource": "wikidata",
+     "date": "1769-04-13",
+     "ref": "Journal, 13 April 1769",
+     "stop": true,
+     "note": "Three months at Tahiti, including observation of the transit of Venus on 3 June."
+    }
+   ]
+  },
+  {
+   "id": "society-islands-to-new-zealand",
+   "mode": "sea",
+   "certainty": "documented",
+   "source": "journal",
+   "waypoints": [
+    {
+     "lon": -149.5,
+     "lat": -17.5,
+     "basis": "gazetteer",
+     "place": "Matavai Bay, Tahiti",
+     "coordSource": "wikidata",
+     "date": "1769-07-13",
+     "ref": "Journal, 13 July 1769",
+     "note": "Leaves Tahiti with Tupaia and Taiata aboard."
+    },
+    {
+     "lon": -151.033,
+     "lat": -16.733,
+     "basis": "gazetteer",
+     "place": "Huahine",
+     "coordSource": "wikidata",
+     "date": "1769-07-16",
+     "ref": "Journal, 16 July 1769"
+    },
+    {
+     "lon": -151.44,
+     "lat": -16.82,
+     "basis": "gazetteer",
+     "place": "Raiatea",
+     "coordSource": "wikidata",
+     "date": "1769-07-20",
+     "ref": "Journal, 20 July 1769",
+     "stop": true,
+     "note": "Tupaia's home island, where the ship anchors."
+    },
+    {
+     "lon": -151.15,
+     "lat": -21.78,
+     "basis": "logged",
+     "date": "1769-08-13",
+     "ref": "Journal, 13 August 1769"
+    },
+    {
+     "lon": -149.1,
+     "lat": -27.67,
+     "basis": "logged",
+     "date": "1769-08-19",
+     "ref": "Journal, 19 August 1769"
+    },
+    {
+     "lon": -146.48,
+     "lat": -40.2,
+     "basis": "logged",
+     "date": "1769-08-31",
+     "ref": "Journal, 31 August 1769"
+    },
+    {
+     "lon": -149.2,
+     "lat": -36.32,
+     "basis": "logged",
+     "date": "1769-09-09",
+     "ref": "Journal, 9 September 1769"
+    },
+    {
+     "lon": -159.42,
+     "lat": -29.0,
+     "basis": "logged",
+     "date": "1769-09-19",
+     "ref": "Journal, 19 September 1769"
+    },
+    {
+     "lon": -162.73,
+     "lat": -31.98,
+     "basis": "logged",
+     "date": "1769-09-23",
+     "ref": "Journal, 23 September 1769"
+    },
+    {
+     "lon": -172.6,
+     "lat": -37.75,
+     "basis": "logged",
+     "date": "1769-09-30",
+     "ref": "Journal, 30 September 1769"
+    },
+    {
+     "lon": -175.0,
+     "lat": -37.72,
+     "basis": "logged",
+     "date": "1769-10-04",
+     "ref": "Journal, 4 October 1769"
+    },
+    {
+     "lon": -177.9,
+     "lat": -38.95,
+     "basis": "logged",
+     "date": "1769-10-07",
+     "ref": "Journal, 7 October 1769"
+    },
+    {
+     "lon": 177.991,
+     "lat": -38.716,
+     "basis": "gazetteer",
+     "place": "Tūranganui-a-Kiwa (Poverty Bay)",
+     "coordSource": "wikidata",
+     "date": "1769-10-09",
+     "ref": "Journal, 9 October 1769",
+     "stop": true,
+     "note": "First landing in Aotearoa. Cook's party shoots and kills several Māori; Tupaia finds he can speak with them."
+    }
+   ]
+  },
+  {
+   "id": "new-zealand-north-island",
+   "mode": "sea",
+   "certainty": "documented",
+   "source": "journal",
+   "waypoints": [
+    {
+     "lon": 177.991,
+     "lat": -38.716,
+     "basis": "gazetteer",
+     "place": "Tūranganui-a-Kiwa (Poverty Bay)",
+     "coordSource": "wikidata",
+     "date": "1769-10-11",
+     "ref": "Journal, 11 October 1769"
+    },
+    {
+     "lon": 177.096,
+     "lat": -39.643,
+     "basis": "gazetteer",
+     "place": "Cape Kidnappers",
+     "coordSource": "wikidata",
+     "date": "1769-10-15",
+     "ref": "Journal, 15 October 1769",
+     "note": "Māori seize Taiata from alongside; he escapes after the ship opens fire."
+    },
+    {
+     "lon": 176.618,
+     "lat": -40.49,
+     "basis": "gazetteer",
+     "place": "Cape Turnagain",
+     "coordSource": "wikidata",
+     "date": "1769-10-17",
+     "ref": "Journal, 17 October 1769"
+    },
+    {
+     "lon": 178.2,
+     "lat": -39.5,
+     "basis": "shaping"
+    },
+    {
+     "lon": 178.7,
+     "lat": -38.8,
+     "basis": "shaping"
+    },
+    {
+     "lon": 178.3,
+     "lat": -38.371,
+     "basis": "gazetteer",
+     "place": "Tolaga Bay",
+     "coordSource": "wikidata",
+     "date": "1769-10-23",
+     "ref": "Journal, 23 October 1769"
+    },
+    {
+     "lon": 178.55,
+     "lat": -37.691,
+     "basis": "gazetteer",
+     "place": "East Cape",
+     "coordSource": "wikidata",
+     "date": "1769-10-31",
+     "ref": "Journal, 31 October 1769"
+    },
+    {
+     "lon": 178.17,
+     "lat": -37.53,
+     "basis": "logged",
+     "date": "1769-10-31",
+     "ref": "Journal, 31 October 1769",
+     "place": "Cape Runaway"
+    },
+    {
+     "lon": 176.5,
+     "lat": -37.65,
+     "basis": "logged",
+     "date": "1769-11-02",
+     "ref": "Journal, 2 November 1769"
+    },
+    {
+     "lon": 175.743,
+     "lat": -36.81,
+     "basis": "gazetteer",
+     "place": "Mercury Bay",
+     "coordSource": "wikidata",
+     "date": "1769-11-04",
+     "ref": "Journal, 4 November 1769",
+     "stop": true,
+     "note": "Observes a transit of Mercury here and studies a fortified village."
+    },
+    {
+     "lon": 175.345,
+     "lat": -36.47,
+     "basis": "gazetteer",
+     "place": "Cape Colville",
+     "coordSource": "wikidata",
+     "date": "1769-11-18",
+     "ref": "Journal, 18 November 1769"
+    },
+    {
+     "lon": 175.03,
+     "lat": -36.25,
+     "basis": "logged",
+     "date": "1769-11-24",
+     "ref": "Journal, 24 November 1769",
+     "place": "Point Rodney"
+    },
+    {
+     "lon": 174.167,
+     "lat": -35.2,
+     "basis": "gazetteer",
+     "place": "Bay of Islands",
+     "coordSource": "wikidata",
+     "date": "1769-11-30",
+     "ref": "Journal, 30 November 1769"
+    },
+    {
+     "lon": 176.25,
+     "lat": -34.17,
+     "basis": "logged",
+     "date": "1769-12-15",
+     "ref": "Journal, 15 December 1769"
+    },
+    {
+     "lon": 173.052,
+     "lat": -34.416,
+     "basis": "gazetteer",
+     "place": "North Cape",
+     "coordSource": "wikidata",
+     "date": "1769-12-19",
+     "ref": "Journal, 19 December 1769",
+     "note": "Named by Cook while beating against gales."
+    },
+    {
+     "lon": 171.92,
+     "lat": -34.2,
+     "basis": "logged",
+     "date": "1769-12-25",
+     "ref": "Journal, 25 December 1769"
+    },
+    {
+     "lon": 171.52,
+     "lat": -35.32,
+     "basis": "logged",
+     "date": "1769-12-27",
+     "ref": "Journal, 27 December 1769"
+    },
+    {
+     "lon": 174.17,
+     "lat": -36.52,
+     "basis": "logged",
+     "date": "1770-01-04",
+     "ref": "Journal, 4 January 1770"
+    },
+    {
+     "lon": 173.753,
+     "lat": -39.276,
+     "basis": "gazetteer",
+     "place": "Cape Egmont",
+     "coordSource": "wikidata",
+     "date": "1770-01-13",
+     "ref": "Journal, 13 January 1770"
+    },
+    {
+     "lon": 174.016,
+     "lat": -41.25,
+     "basis": "gazetteer",
+     "place": "Tōtaranui (Queen Charlotte Sound)",
+     "coordSource": "wikidata",
+     "date": "1770-01-16",
+     "ref": "Journal, 16 January 1770",
+     "stop": true,
+     "note": "Careens and waters the ship. Cook sees the strait that now bears his name."
+    },
+    {
+     "lon": 174.5,
+     "lat": -41.45,
+     "basis": "shaping"
+    },
+    {
+     "lon": 175.273,
+     "lat": -41.612,
+     "basis": "gazetteer",
+     "place": "Cape Palliser",
+     "coordSource": "wikidata",
+     "date": "1770-02-08",
+     "ref": "Journal, 8 February 1770"
+    },
+    {
+     "lon": 176.4,
+     "lat": -41.3,
+     "basis": "shaping"
+    },
+    {
+     "lon": 176.618,
+     "lat": -40.49,
+     "basis": "gazetteer",
+     "place": "Cape Turnagain",
+     "coordSource": "wikidata",
+     "date": "1770-02-09",
+     "ref": "Journal, 9 February 1770",
+     "note": "Completes the circuit of the North Island."
+    }
+   ]
+  },
+  {
+   "id": "new-zealand-south-island",
+   "mode": "sea",
+   "certainty": "documented",
+   "source": "journal",
+   "waypoints": [
+    {
+     "lon": 176.618,
+     "lat": -40.49,
+     "basis": "gazetteer",
+     "place": "Cape Turnagain",
+     "coordSource": "wikidata",
+     "date": "1770-02-09",
+     "ref": "Journal, 9 February 1770"
+    },
+    {
+     "lon": 176.4,
+     "lat": -41.3,
+     "basis": "shaping"
+    },
+    {
+     "lon": 175.273,
+     "lat": -41.612,
+     "basis": "gazetteer",
+     "place": "Cape Palliser",
+     "coordSource": "wikidata",
+     "date": "1770-02-10",
+     "ref": "Journal, 10 February 1770"
+    },
+    {
+     "lon": 172.85,
+     "lat": -44.12,
+     "basis": "derived",
+     "date": "1770-02-17",
+     "ref": "Journal, 17 February 1770",
+     "note": "Logged noon latitude, with Banks Peninsula bearing north; longitude of the peninsula from Wikidata.",
+     "coordSource": "wikidata"
+    },
+    {
+     "lon": 171.33,
+     "lat": -44.67,
+     "basis": "derived",
+     "date": "1770-02-23",
+     "ref": "Journal, 23 February 1770",
+     "note": "Logged noon latitude and longitude west of Banks Peninsula, applied to its Wikidata longitude.",
+     "coordSource": "wikidata"
+    },
+    {
+     "lon": 170.74,
+     "lat": -46.0,
+     "basis": "derived",
+     "date": "1770-02-25",
+     "ref": "Journal, 25 February 1770",
+     "note": "Latitude by log, with Cape Saunders bearing north-north-west; longitude of the cape from Wikidata.",
+     "coordSource": "wikidata"
+    },
+    {
+     "lon": 171.87,
+     "lat": -47.87,
+     "basis": "derived",
+     "date": "1770-02-28",
+     "ref": "Journal, 28 February 1770",
+     "note": "Logged noon latitude and longitude east of Cape Saunders, applied to its Wikidata longitude.",
+     "coordSource": "wikidata"
+    },
+    {
+     "lon": 168.81,
+     "lat": -46.83,
+     "basis": "derived",
+     "date": "1770-03-05",
+     "ref": "Journal, 5 March 1770",
+     "note": "Logged noon latitude and longitude west of Cape Saunders, applied to its Wikidata longitude.",
+     "coordSource": "wikidata"
+    },
+    {
+     "lon": 167.67,
+     "lat": -47.43,
+     "basis": "derived",
+     "date": "1770-03-09",
+     "ref": "Journal, 9 March 1770",
+     "note": "Logged noon latitude and longitude west of Cape Saunders, applied to its Wikidata longitude.",
+     "coordSource": "wikidata"
+    },
+    {
+     "lon": 167.8,
+     "lat": -47.32,
+     "basis": "logged",
+     "date": "1770-03-10",
+     "ref": "Journal, 10 March 1770",
+     "place": "South Cape of New Zealand"
+    },
+    {
+     "lon": 167.18,
+     "lat": -46.4,
+     "basis": "logged",
+     "date": "1770-03-11",
+     "ref": "Journal, 11 March 1770"
+    },
+    {
+     "lon": 166.17,
+     "lat": -47.67,
+     "basis": "logged",
+     "date": "1770-03-12",
+     "ref": "Journal, 12 March 1770"
+    },
+    {
+     "lon": 166.593,
+     "lat": -45.766,
+     "basis": "gazetteer",
+     "place": "Dusky Sound (Cook's Dusky Bay)",
+     "coordSource": "wikidata",
+     "date": "1770-03-14",
+     "ref": "Journal, 14 March 1770"
+    },
+    {
+     "lon": 167.0,
+     "lat": -44.9,
+     "basis": "shaping"
+    },
+    {
+     "lon": 168.367,
+     "lat": -44.009,
+     "basis": "gazetteer",
+     "place": "Cascade Point",
+     "coordSource": "wikidata",
+     "date": "1770-03-17",
+     "ref": "Journal, 17 March 1770"
+    },
+    {
+     "lon": 171.0,
+     "lat": -41.8,
+     "basis": "shaping"
+    },
+    {
+     "lon": 172.685,
+     "lat": -40.498,
+     "basis": "gazetteer",
+     "place": "Cape Farewell",
+     "coordSource": "wikidata",
+     "date": "1770-03-23",
+     "ref": "Journal, 23 March 1770"
+    },
+    {
+     "lon": 173.857,
+     "lat": -40.962,
+     "basis": "gazetteer",
+     "place": "Admiralty Bay",
+     "coordSource": "wikidata",
+     "date": "1770-03-27",
+     "ref": "Journal, 27 March 1770",
+     "note": "Last anchorage in New Zealand after circling both main islands."
+    }
+   ]
+  },
+  {
+   "id": "tasman-to-australia",
+   "mode": "sea",
+   "certainty": "documented",
+   "source": "journal",
+   "waypoints": [
+    {
+     "lon": 173.857,
+     "lat": -40.962,
+     "basis": "gazetteer",
+     "place": "Admiralty Bay",
+     "coordSource": "wikidata",
+     "date": "1770-03-31",
+     "ref": "Journal, 31 March 1770"
+    },
+    {
+     "lon": 173.9,
+     "lat": -40.6,
+     "basis": "shaping"
+    },
+    {
+     "lon": 173.0,
+     "lat": -40.35,
+     "basis": "shaping"
+    },
+    {
+     "lon": 157.28,
+     "lat": -38.85,
+     "basis": "logged",
+     "date": "1770-04-10",
+     "ref": "Journal, 10 April 1770"
+    },
+    {
+     "lon": 148.883,
+     "lat": -38.0,
+     "basis": "gazetteer",
+     "place": "Point Hicks",
+     "coordSource": "wikidata",
+     "date": "1770-04-19",
+     "ref": "Journal, 19 April 1770",
+     "note": "First sight of south-eastern Australia."
+    },
+    {
+     "lon": 149.967,
+     "lat": -37.5,
+     "basis": "gazetteer",
+     "place": "Cape Howe",
+     "coordSource": "wikidata",
+     "date": "1770-04-20",
+     "ref": "Journal, 20 April 1770"
+    },
+    {
+     "lon": 150.12,
+     "lat": -36.85,
+     "basis": "logged",
+     "date": "1770-04-20",
+     "ref": "Journal, 20 April 1770"
+    },
+    {
+     "lon": 150.08,
+     "lat": -36.3,
+     "basis": "logged",
+     "date": "1770-04-21",
+     "ref": "Journal, 21 April 1770",
+     "place": "Mount Dromedary"
+    },
+    {
+     "lon": 151.4,
+     "lat": -34.37,
+     "basis": "logged",
+     "date": "1770-04-25",
+     "ref": "Journal, 25 April 1770"
+    },
+    {
+     "lon": 151.183,
+     "lat": -33.983,
+     "basis": "gazetteer",
+     "place": "Kamay (Botany Bay)",
+     "coordSource": "wikidata",
+     "date": "1770-04-29",
+     "ref": "Journal, 29 April 1770",
+     "stop": true,
+     "note": "Two men oppose the landing; Cook's party fires on them. Banks and Solander collect plants."
+    },
+    {
+     "lon": 151.233,
+     "lat": -33.858,
+     "basis": "gazetteer",
+     "place": "Port Jackson",
+     "coordSource": "wikidata",
+     "date": "1770-05-06",
+     "ref": "Journal, 6 May 1770"
+    },
+    {
+     "lon": 151.333,
+     "lat": -33.546,
+     "basis": "gazetteer",
+     "place": "Broken Bay",
+     "coordSource": "wikidata",
+     "date": "1770-05-07",
+     "ref": "Journal, 7 May 1770"
+    },
+    {
+     "lon": 152.0,
+     "lat": -32.88,
+     "basis": "logged",
+     "date": "1770-05-10",
+     "ref": "Journal, 10 May 1770"
+    },
+    {
+     "lon": 152.124,
+     "lat": -32.699,
+     "basis": "gazetteer",
+     "place": "Port Stephens",
+     "coordSource": "wikidata",
+     "date": "1770-05-11",
+     "ref": "Journal, 11 May 1770"
+    },
+    {
+     "lon": 152.6,
+     "lat": -32.6,
+     "basis": "shaping"
+    },
+    {
+     "lon": 152.567,
+     "lat": -32.2,
+     "basis": "gazetteer",
+     "place": "Cape Hawke",
+     "coordSource": "wikidata",
+     "date": "1770-05-11",
+     "ref": "Journal, 11 May 1770"
+    },
+    {
+     "lon": 153.2,
+     "lat": -31.2,
+     "basis": "shaping"
+    },
+    {
+     "lon": 153.638,
+     "lat": -28.633,
+     "basis": "gazetteer",
+     "place": "Cape Byron",
+     "coordSource": "wikidata",
+     "date": "1770-05-15",
+     "ref": "Journal, 15 May 1770"
+    },
+    {
+     "lon": 153.4,
+     "lat": -27.167,
+     "basis": "gazetteer",
+     "place": "Moreton Island",
+     "coordSource": "wikidata",
+     "date": "1770-05-17",
+     "ref": "Journal, 17 May 1770"
+    },
+    {
+     "lon": 153.183,
+     "lat": -25.933,
+     "basis": "gazetteer",
+     "place": "Double Island Point",
+     "coordSource": "wikidata",
+     "date": "1770-05-18",
+     "ref": "Journal, 18 May 1770"
+    },
+    {
+     "lon": 153.25,
+     "lat": -25.57,
+     "basis": "logged",
+     "date": "1770-05-18",
+     "ref": "Journal, 18 May 1770"
+    },
+    {
+     "lon": 153.26,
+     "lat": -24.7,
+     "basis": "gazetteer",
+     "place": "Sandy Cape",
+     "coordSource": "wikidata",
+     "date": "1770-05-20",
+     "ref": "Journal, 20 May 1770"
+    },
+    {
+     "lon": 151.882,
+     "lat": -24.169,
+     "basis": "gazetteer",
+     "place": "Bustard Bay (Seventeen Seventy)",
+     "coordSource": "wikidata",
+     "date": "1770-05-23",
+     "ref": "Journal, 23 May 1770"
+    },
+    {
+     "lon": 151.236,
+     "lat": -23.486,
+     "basis": "gazetteer",
+     "place": "Cape Capricorn",
+     "coordSource": "wikidata",
+     "date": "1770-05-25",
+     "ref": "Journal, 25 May 1770"
+    },
+    {
+     "lon": 150.833,
+     "lat": -22.683,
+     "basis": "gazetteer",
+     "place": "Cape Manifold",
+     "coordSource": "wikidata",
+     "date": "1770-05-27",
+     "ref": "Journal, 27 May 1770"
+    },
+    {
+     "lon": 150.2,
+     "lat": -22.22,
+     "basis": "logged",
+     "date": "1770-05-28",
+     "ref": "Journal, 28 May 1770",
+     "place": "Cape Townshend"
+    },
+    {
+     "lon": 149.6,
+     "lat": -22.08,
+     "basis": "logged",
+     "date": "1770-05-30",
+     "ref": "Journal, 30 May 1770",
+     "place": "Thirsty Sound"
+    },
+    {
+     "lon": 149.8,
+     "lat": -21.4,
+     "basis": "shaping"
+    },
+    {
+     "lon": 149.05,
+     "lat": -21.45,
+     "basis": "logged",
+     "date": "1770-05-31",
+     "ref": "Journal, 31 May 1770",
+     "place": "Cape Palmerston"
+    },
+    {
+     "lon": 149.4,
+     "lat": -20.6,
+     "basis": "shaping"
+    },
+    {
+     "lon": 148.53,
+     "lat": -20.5,
+     "basis": "logged",
+     "date": "1770-06-03",
+     "ref": "Journal, 3 June 1770",
+     "place": "Cape Conway"
+    },
+    {
+     "lon": 148.9,
+     "lat": -19.9,
+     "basis": "shaping"
+    },
+    {
+     "lon": 148.1,
+     "lat": -19.7,
+     "basis": "shaping"
+    },
+    {
+     "lon": 147.47,
+     "lat": -19.65,
+     "basis": "logged",
+     "date": "1770-06-05",
+     "ref": "Journal, 5 June 1770",
+     "place": "Cape Upstart"
+    },
+    {
+     "lon": 145.916,
+     "lat": -16.865,
+     "basis": "gazetteer",
+     "place": "Cape Grafton",
+     "coordSource": "wikidata",
+     "date": "1770-06-09",
+     "ref": "Journal, 9 June 1770"
+    },
+    {
+     "lon": 145.467,
+     "lat": -16.067,
+     "basis": "gazetteer",
+     "place": "Cape Tribulation",
+     "coordSource": "wikidata",
+     "date": "1770-06-11",
+     "ref": "Journal, 11 June 1770",
+     "note": "Endeavour strikes a reef off this coast and is badly holed."
+    },
+    {
+     "lon": 145.5,
+     "lat": -15.65,
+     "basis": "shaping"
+    },
+    {
+     "lon": 145.233,
+     "lat": -15.458,
+     "basis": "gazetteer",
+     "place": "Endeavour River (Cooktown)",
+     "coordSource": "wikidata",
+     "date": "1770-06-18",
+     "ref": "Journal, 18 June 1770",
+     "stop": true,
+     "note": "Seven weeks repairing the hull."
+    },
+    {
+     "lon": 145.351,
+     "lat": -14.983,
+     "basis": "gazetteer",
+     "place": "Cape Flattery",
+     "coordSource": "wikidata",
+     "date": "1770-08-10",
+     "ref": "Journal, 10 August 1770"
+    },
+    {
+     "lon": 145.464,
+     "lat": -14.663,
+     "basis": "gazetteer",
+     "place": "Lizard Island",
+     "coordSource": "wikidata",
+     "date": "1770-08-12",
+     "ref": "Journal, 12 August 1770"
+    },
+    {
+     "lon": 144.0,
+     "lat": -13.03,
+     "basis": "logged",
+     "date": "1770-08-15",
+     "ref": "Journal, 15 August 1770"
+    },
+    {
+     "lon": 143.25,
+     "lat": -12.63,
+     "basis": "logged",
+     "date": "1770-08-17",
+     "ref": "Journal, 17 August 1770"
+    },
+    {
+     "lon": 143.25,
+     "lat": -11.967,
+     "basis": "gazetteer",
+     "place": "Cape Grenville",
+     "coordSource": "wikidata",
+     "date": "1770-08-19",
+     "ref": "Journal, 19 August 1770"
+    },
+    {
+     "lon": 143.0,
+     "lat": -10.8,
+     "basis": "shaping"
+    },
+    {
+     "lon": 142.397,
+     "lat": -10.727,
+     "basis": "gazetteer",
+     "place": "Possession Island",
+     "coordSource": "wikidata",
+     "date": "1770-08-22",
+     "ref": "Journal, 22 August 1770",
+     "stop": true,
+     "note": "Cook claims the east coast for Britain without the consent of its people."
+    }
+   ]
+  },
+  {
+   "id": "torres-strait-to-batavia",
+   "mode": "sea",
+   "certainty": "documented",
+   "source": "journal",
+   "waypoints": [
+    {
+     "lon": 142.397,
+     "lat": -10.727,
+     "basis": "gazetteer",
+     "place": "Possession Island",
+     "coordSource": "wikidata",
+     "date": "1770-08-23",
+     "ref": "Journal, 23 August 1770"
+    },
+    {
+     "lon": 138.55,
+     "lat": -8.87,
+     "basis": "logged",
+     "date": "1770-08-28",
+     "ref": "Journal, 28 August 1770"
+    },
+    {
+     "lon": 137.08,
+     "lat": -8.4,
+     "basis": "logged",
+     "date": "1770-08-31",
+     "ref": "Journal, 31 August 1770",
+     "place": "Walsche Caep (False Cape)"
+    },
+    {
+     "lon": 136.15,
+     "lat": -6.73,
+     "basis": "logged",
+     "date": "1770-09-04",
+     "ref": "Journal, 4 September 1770"
+    },
+    {
+     "lon": 128.72,
+     "lat": -9.6,
+     "basis": "logged",
+     "date": "1770-09-08",
+     "ref": "Journal, 8 September 1770"
+    },
+    {
+     "lon": 126.1,
+     "lat": -9.62,
+     "basis": "logged",
+     "date": "1770-09-11",
+     "ref": "Journal, 11 September 1770"
+    },
+    {
+     "lon": 125.8,
+     "lat": -9.75,
+     "basis": "logged",
+     "date": "1770-09-13",
+     "ref": "Journal, 13 September 1770"
+    },
+    {
+     "lon": 123.92,
+     "lat": -10.38,
+     "basis": "logged",
+     "date": "1770-09-16",
+     "ref": "Journal, 16 September 1770"
+    },
+    {
+     "lon": 121.847,
+     "lat": -10.542,
+     "basis": "gazetteer",
+     "place": "Savu",
+     "coordSource": "wikidata",
+     "date": "1770-09-18",
+     "ref": "Journal, 18 September 1770",
+     "note": "Buys fresh food on Savu."
+    },
+    {
+     "lon": 109.85,
+     "lat": -10.85,
+     "basis": "logged",
+     "date": "1770-09-28",
+     "ref": "Journal, 28 September 1770"
+    },
+    {
+     "lon": 105.219,
+     "lat": -6.754,
+     "basis": "gazetteer",
+     "place": "Java Head",
+     "coordSource": "wikidata",
+     "date": "1770-10-01",
+     "ref": "Journal, 1 October 1770"
+    },
+    {
+     "lon": 105.3,
+     "lat": -6.2,
+     "basis": "shaping"
+    },
+    {
+     "lon": 105.85,
+     "lat": -5.88,
+     "basis": "shaping"
+    },
+    {
+     "lon": 106.5,
+     "lat": -5.9,
+     "basis": "shaping"
+    },
+    {
+     "lon": 106.827,
+     "lat": -6.175,
+     "basis": "gazetteer",
+     "place": "Batavia (Jakarta)",
+     "coordSource": "wikidata",
+     "date": "1770-10-10",
+     "ref": "Journal, 10 October 1770",
+     "stop": true,
+     "note": "Ship repaired at Batavia. Disease takes hold; Tupaia and Taiata are among those who die."
+    }
+   ]
+  },
+  {
+   "id": "batavia-to-cape",
+   "mode": "sea",
+   "certainty": "documented",
+   "source": "journal",
+   "waypoints": [
+    {
+     "lon": 106.827,
+     "lat": -6.175,
+     "basis": "gazetteer",
+     "place": "Batavia (Jakarta)",
+     "coordSource": "wikidata",
+     "date": "1770-12-26",
+     "ref": "Journal, 26 December 1770"
+    },
+    {
+     "lon": 106.4,
+     "lat": -5.9,
+     "basis": "shaping"
+    },
+    {
+     "lon": 105.85,
+     "lat": -5.88,
+     "basis": "shaping"
+    },
+    {
+     "lon": 105.209,
+     "lat": -6.591,
+     "basis": "gazetteer",
+     "place": "Panaitan (Princes Island)",
+     "coordSource": "wikidata",
+     "date": "1771-01-06",
+     "ref": "Journal, 6 January 1771"
+    },
+    {
+     "lon": 104.42,
+     "lat": -7.53,
+     "basis": "logged",
+     "date": "1771-01-17",
+     "ref": "Journal, 17 January 1771"
+    },
+    {
+     "lon": 102.87,
+     "lat": -9.48,
+     "basis": "logged",
+     "date": "1771-01-22",
+     "ref": "Journal, 22 January 1771"
+    },
+    {
+     "lon": 98.33,
+     "lat": -14.73,
+     "basis": "logged",
+     "date": "1771-01-31",
+     "ref": "Journal, 31 January 1771"
+    },
+    {
+     "lon": 87.53,
+     "lat": -18.5,
+     "basis": "logged",
+     "date": "1771-02-06",
+     "ref": "Journal, 6 February 1771"
+    },
+    {
+     "lon": 78.8,
+     "lat": -20.47,
+     "basis": "logged",
+     "date": "1771-02-10",
+     "ref": "Journal, 10 February 1771"
+    },
+    {
+     "lon": 73.75,
+     "lat": -21.85,
+     "basis": "logged",
+     "date": "1771-02-13",
+     "ref": "Journal, 13 February 1771"
+    },
+    {
+     "lon": 67.67,
+     "lat": -22.87,
+     "basis": "logged",
+     "date": "1771-02-16",
+     "ref": "Journal, 16 February 1771"
+    },
+    {
+     "lon": 57.65,
+     "lat": -24.95,
+     "basis": "logged",
+     "date": "1771-02-20",
+     "ref": "Journal, 20 February 1771"
+    },
+    {
+     "lon": 48.88,
+     "lat": -27.75,
+     "basis": "logged",
+     "date": "1771-02-24",
+     "ref": "Journal, 24 February 1771"
+    },
+    {
+     "lon": 39.57,
+     "lat": -29.68,
+     "basis": "logged",
+     "date": "1771-02-28",
+     "ref": "Journal, 28 February 1771"
+    },
+    {
+     "lon": 35.4,
+     "lat": -31.9,
+     "basis": "logged",
+     "date": "1771-03-04",
+     "ref": "Journal, 4 March 1771"
+    },
+    {
+     "lon": 26.68,
+     "lat": -34.3,
+     "basis": "logged",
+     "date": "1771-03-08",
+     "ref": "Journal, 8 March 1771"
+    },
+    {
+     "lon": 21.2,
+     "lat": -34.75,
+     "basis": "logged",
+     "date": "1771-03-11",
+     "ref": "Journal, 11 March 1771"
+    },
+    {
+     "lon": 20.0,
+     "lat": -35.1,
+     "basis": "shaping"
+    },
+    {
+     "lon": 18.2,
+     "lat": -34.45,
+     "basis": "shaping"
+    },
+    {
+     "lon": 18.1,
+     "lat": -34.0,
+     "basis": "shaping"
+    },
+    {
+     "lon": 18.424,
+     "lat": -33.925,
+     "basis": "gazetteer",
+     "place": "Cape Town",
+     "coordSource": "wikidata",
+     "date": "1771-03-14",
+     "ref": "Journal, 14 March 1771",
+     "stop": true,
+     "note": "A month at the Cape while the sick are cared for ashore."
+    }
+   ]
+  },
+  {
+   "id": "cape-to-england",
+   "mode": "sea",
+   "certainty": "documented",
+   "source": "journal",
+   "waypoints": [
+    {
+     "lon": 18.424,
+     "lat": -33.925,
+     "basis": "gazetteer",
+     "place": "Cape Town",
+     "coordSource": "wikidata",
+     "date": "1771-04-15",
+     "ref": "Journal, 15 April 1771"
+    },
+    {
+     "lon": 14.45,
+     "lat": -31.23,
+     "basis": "logged",
+     "date": "1771-04-19",
+     "ref": "Journal, 19 April 1771"
+    },
+    {
+     "lon": 8.73,
+     "lat": -25.1,
+     "basis": "logged",
+     "date": "1771-04-24",
+     "ref": "Journal, 24 April 1771"
+    },
+    {
+     "lon": -5.718,
+     "lat": -15.925,
+     "basis": "gazetteer",
+     "place": "Jamestown, St Helena",
+     "coordSource": "wikidata",
+     "date": "1771-05-01",
+     "ref": "Journal, 1 May 1771",
+     "note": "Joins a convoy of Indiamen at St Helena."
+    },
+    {
+     "lon": -6.77,
+     "lat": -15.08,
+     "basis": "logged",
+     "date": "1771-05-05",
+     "ref": "Journal, 5 May 1771"
+    },
+    {
+     "lon": -10.15,
+     "lat": -12.08,
+     "basis": "logged",
+     "date": "1771-05-07",
+     "ref": "Journal, 7 May 1771"
+    },
+    {
+     "lon": -14.35,
+     "lat": -7.95,
+     "basis": "gazetteer",
+     "place": "Ascension Island",
+     "coordSource": "wikidata",
+     "date": "1771-05-10",
+     "ref": "Journal, 10 May 1771"
+    },
+    {
+     "lon": -19.72,
+     "lat": -0.23,
+     "basis": "logged",
+     "date": "1771-05-15",
+     "ref": "Journal, 15 May 1771"
+    },
+    {
+     "lon": -25.63,
+     "lat": 6.97,
+     "basis": "logged",
+     "date": "1771-05-22",
+     "ref": "Journal, 22 May 1771"
+    },
+    {
+     "lon": -33.03,
+     "lat": 15.32,
+     "basis": "logged",
+     "date": "1771-05-29",
+     "ref": "Journal, 29 May 1771"
+    },
+    {
+     "lon": -41.18,
+     "lat": 24.52,
+     "basis": "logged",
+     "date": "1771-06-05",
+     "ref": "Journal, 5 June 1771"
+    },
+    {
+     "lon": -44.88,
+     "lat": 33.13,
+     "basis": "logged",
+     "date": "1771-06-12",
+     "ref": "Journal, 12 June 1771"
+    },
+    {
+     "lon": -36.98,
+     "lat": 39.87,
+     "basis": "logged",
+     "date": "1771-06-18",
+     "ref": "Journal, 18 June 1771"
+    },
+    {
+     "lon": -24.82,
+     "lat": 40.57,
+     "basis": "logged",
+     "date": "1771-06-24",
+     "ref": "Journal, 24 June 1771"
+    },
+    {
+     "lon": -13.98,
+     "lat": 44.9,
+     "basis": "logged",
+     "date": "1771-06-30",
+     "ref": "Journal, 30 June 1771"
+    },
+    {
+     "lon": -9.65,
+     "lat": 46.27,
+     "basis": "logged",
+     "date": "1771-07-07",
+     "ref": "Journal, 7 July 1771"
+    },
+    {
+     "lon": -6.3,
+     "lat": 49.48,
+     "basis": "logged",
+     "date": "1771-07-10",
+     "ref": "Journal, 10 July 1771"
+    },
+    {
+     "lon": -4.0,
+     "lat": 49.9,
+     "basis": "shaping"
+    },
+    {
+     "lon": 0.2,
+     "lat": 50.55,
+     "basis": "shaping"
+    },
+    {
+     "lon": 1.4,
+     "lat": 50.95,
+     "basis": "shaping"
+    },
+    {
+     "lon": 1.49,
+     "lat": 51.186,
+     "basis": "gazetteer",
+     "place": "The Downs",
+     "coordSource": "wikidata",
+     "date": "1771-07-13",
+     "ref": "Journal, 13 July 1771",
+     "stop": true,
+     "note": "Anchors in the Downs; Cook lands and leaves for London."
+    }
+   ]
+  }
+ ]
+}

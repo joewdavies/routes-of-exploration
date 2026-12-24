@@ -1,6 +1,6 @@
 /**
  * Compiles data/expeditions/*.json into public/data. Pass ids to validate only those files:
- *   node scripts/build-data.ts --check cook-endeavour
+ *   node scripts/build-data.ts --check cook-endeavour-1768
  */
 import { mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { gzipSync } from 'node:zlib';
@@ -16,8 +16,11 @@ const only = args.slice(1);
 
 const isLand = loadLandTest();
 const expeditions: Expedition[] = [];
-let failed = false;
-for (const file of readdirSync(DIR).filter((f) => f.endsWith('.json')).sort()) {
+const files = readdirSync(DIR).filter((f) => f.endsWith('.json')).sort();
+const missing = only.filter((id) => !files.includes(`${id}.json`));
+for (const id of missing) console.error(`${id}: no such file in ${DIR}`);
+let failed = missing.length > 0;
+for (const file of files) {
   const id = file.replace('.json', '');
   if (only.length > 0 && !only.includes(id)) continue;
   const report = checkExpedition(JSON.parse(readFileSync(`${DIR}/${file}`, 'utf8')), isLand);

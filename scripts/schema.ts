@@ -19,7 +19,16 @@ export const BASES = ['logged', 'gazetteer', 'chart', 'derived', 'shaping'] as c
 
 const slug = z.string().regex(/^[a-z0-9]+(-[a-z0-9]+)*$/);
 /** YYYY, YYYY-MM or YYYY-MM-DD; a leading minus marks BCE. */
-const date = z.string().regex(/^-?\d{4}(-(0[1-9]|1[0-2])(-(0[1-9]|[12]\d|3[01]))?)?$/);
+const date = z
+  .string()
+  .regex(/^-?\d{4}(-(0[1-9]|1[0-2])(-(0[1-9]|[12]\d|3[01]))?)?$/)
+  .refine((text) => {
+    const [, year, month, day] = text.match(/^(-?\d+)-(\d\d)-(\d\d)$/) ?? [];
+    if (!day) return true;
+    // Every fourth year is a leap year, as in the Julian calendar older sources use.
+    const february = Number(year) % 4 === 0 ? 29 : 28;
+    return Number(day) <= [31, february, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31][Number(month) - 1];
+  }, 'no such day');
 
 const waypoint = z.strictObject({
   lon: z.number().min(-180).max(180),

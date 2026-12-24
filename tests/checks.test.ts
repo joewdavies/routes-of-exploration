@@ -23,9 +23,31 @@ describe('checkExpedition', () => {
     ['impossible speed', [at(0, 0, { date: '1900-01-01' }), at(20, 0, { date: '1900-01-02' })], /km\/day/],
     ['unknown sources', [at(0, 0, { source: 'nope' }), at(1, 0)], /unknown source/],
     ['logged points without a reference', [at(0, 0, { ref: undefined }), at(1, 0)], /need a ref/],
+    ['days that do not exist', [at(0, 0, { date: '1901-02-30' }), at(1, 0)], /no such day/],
+    ['disorder hidden behind a coarse date', [at(0, 0, { date: '1901-06-15' }), at(1, 0, { date: '1901' }), at(2, 0, { date: '1901-03-01' })], /is before 1901-06-15/],
+    ['shaping points across open sea', [at(0, 0), { lon: 10, lat: 0, basis: 'shaping' }, at(20, 0), at(21, 0), at(22, 0)], /shaping point/],
     ['out-of-range coordinates', [at(0, 95), at(1, 0)], /lat/],
   ])('rejects %s', (_, waypoints, message) => {
     expect(errors(make(waypoints))).toMatch(message);
+  });
+  it('notices a continent crossed in small steps', () => {
+    expect(errors(make(Array.from({ length: 20 }, (_, i) => at(i / 5, 0))), () => true)).toMatch(/crosses/);
+  });
+  it('accepts a repeated day when sailing east across the date line, but not elsewhere', () => {
+    const dates = ['1901-01-02', '1901-01-01'];
+    expect(errors(make([at(179, 0, { date: dates[0] }), at(-179, 0, { date: dates[1] })]))).toBe('');
+    expect(errors(make([at(-179, 0, { date: dates[0] }), at(179, 0, { date: dates[1] })]))).toMatch(/is before/);
+  });
+  it('accepts parties travelling at the same time', () => {
+    const e = make([at(0, 0, { date: '1901-01' }), at(1, 0, { date: '1901-06-01' })]);
+    e.legs.push({ ...e.legs[0], id: 'second', waypoints: [at(1, 0, { date: '1901-02-01' }), at(2, 0, { date: '1901-03' })] });
+    expect(errors(e)).toBe('');
+  });
+  it('rejects documented legs that are mostly shaping', () => {
+    const shaping: Waypoint = { lon: 1, lat: 0, basis: 'shaping' };
+    const points = [at(0, 0), shaping, at(2, 0)];
+    expect(errors(make(points))).toMatch(/are shaping/);
+    expect(errors(make(points, { certainty: 'approximate' }))).toBe('');
   });
   it('rejects sea legs over land but allows land legs', () => {
     const points = [at(0, 0), at(5, 0)];

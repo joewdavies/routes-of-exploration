@@ -8,7 +8,9 @@ One JSON file per expedition in `expeditions/`, named after its `id`. The schema
 - Never write a coordinate from memory. Read it in a source, or look the named place up in a gazetteer.
 - `basis` says where each coordinate came from. Printed latitude and longitude is `logged`. A place named in the
   source with coordinates from Wikidata, GeoNames or similar is `gazetteer`, with `coordSource` set.
-- `shaping` points only keep a sea leg off the land. Use as few as possible.
+- `shaping` points only keep a sea leg off the land. Use as few as possible: a
+  `documented` leg may contain at most 30%, and each must lie within 600 km of a neighbour. They must not stand
+  in for an unknown course across open sea: anchor that with `derived` points explained in a note, or leave a gap.
 - `ref` must let a reader find the statement: journal date, chapter or page.
 - `documented`: the source gives positions or an unbroken chain of named places. `approximate`: the course is
   known only in outline. `conjectural`: inferred, disputed, or after the last confirmed evidence.

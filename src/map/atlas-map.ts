@@ -1,11 +1,11 @@
-import { Map as MapLibreMap, Marker, setWorkerUrl, type LineLayerSpecification, type StyleSpecification } from 'maplibre-gl';
+import { Map as MapLibreMap, Marker, MercatorCoordinate, setWorkerUrl, type LineLayerSpecification, type StyleSpecification } from 'maplibre-gl';
 import workerUrl from 'maplibre-gl/dist/maplibre-gl-worker.mjs?worker&url';
 import 'maplibre-gl/dist/maplibre-gl.css';
 import type { Feature, FeatureCollection, MultiLineString, Polygon } from 'geojson';
-import type { Routes } from '../data/types.ts';
-import { pickOnGlobe, type Pickable } from '../geo/pick.ts';
+import { MERCATOR_LIMIT, type Routes } from '../data/types.ts';
+import { flatToScreen, pick, toScreen, type FlatView, type Pickable } from '../geo/pick.ts';
 import { coastline, decodeRing } from '../geo/rings.ts';
-import { toVec } from '../geo/sphere.ts';
+import { toVec, type Vec3 } from '../geo/sphere.ts';
 import { GlobeRoutes } from './globe-routes.ts';
 import { byStatus, CASING_COLOR, CASING_WIDTH, colorExpression, dashExpression, OPACITY, WIDTH, type Status } from './route-style.ts';
 
@@ -21,6 +21,7 @@ export type Projection = 'globe' | 'mercator';
 const HIT_RADIUS = 22;
 /** MapLibre's globe starts turning into flat Mercator at zoom 11; the routes need nothing closer than this. */
 const MAX_ZOOM = 9;
+const WORLD_COPIES = [-2, -1, 0, 1, 2];
 
 const only = (values: Partial<Record<Status, number>>) => byStatus({ normal: 0, selected: 0, faded: 0, hidden: 0, ...values });
 
@@ -31,7 +32,11 @@ export class AtlasMap {
   onProjection: (projection: Projection) => void = () => {};
   private readonly statuses = new Map<number, Status>();
   private readonly globeRoutes: GlobeRoutes;
-  private readonly pickables: Pickable[];
+  private readonly onGlobe: Pickable<Vec3>[];
+  private readonly onFlat: Pickable<[number, number]>[];
+  private wanted: Projection = 'globe';
+  /** False until the style has loaded, and again after the WebGL context is lost. */
+  private ready = false;
   private poleMarkers: Marker[] = [];
 
   constructor(
@@ -39,7 +44,14 @@ export class AtlasMap {
     land: LandFile,
     private readonly routes: Routes,
   ) {
-    this.pickables = routes.features.map((f) => ({ id: Number(f.id), lines: f.geometry.coordinates.map((line) => line.map(toVec)) }));
+    this.onGlobe = routes.features.map((f) => ({ id: Number(f.id), lines: f.geometry.coordinates.map((line) => line.map(toVec)) }));
+    this.onFlat = withoutPoles(routes).features.map((f) => ({
+      id: Number(f.id),
+      lines: f.geometry.coordinates.map((line) => line.map(([lng, lat]) => {
+        const { x, y } = MercatorCoordinate.fromLngLat({ lng, lat });
+        return [x, y];
+      })),
+    }));
     this.globeRoutes = new GlobeRoutes(routes, (leg) => this.statusOf(leg));
     this.map = new MapLibreMap({
       container,
@@ -50,42 +62,65 @@ export class AtlasMap {
       maxPitch: 0,
       attributionControl: false,
     });
-    this.map.on('load', () => {
-      this.map.addLayer(this.globeRoutes.layer('globe-routes', false), 'selected-casing');
-      this.map.addLayer(this.globeRoutes.layer('globe-selected', true));
+    // Also fires after a lost WebGL context is restored, when MapLibre has dropped the custom layers and all feature state.
+    this.map.on('style.load', () => {
+      this.map.addLayer(this.globeRoutes.layer('globe-routes', 'routes'), 'selected-casing');
+      this.map.addLayer(this.globeRoutes.layer('globe-casing', 'casing'), 'selected-solid');
+      this.map.addLayer(this.globeRoutes.layer('globe-selected', 'selected'));
+      this.ready = true;
+      this.applyProjection();
       this.applyStatuses();
+    });
+    this.map.on('webglcontextlost', () => {
+      this.ready = false;
+      this.globeRoutes.view = undefined;
     });
     this.map.on('click', (e) => this.onPick(this.pick(e.point.x, e.point.y)));
   }
 
   get projection(): Projection {
-    return this.map.getProjection()?.type === 'mercator' ? 'mercator' : 'globe';
+    return this.wanted;
   }
 
   setProjection(projection: Projection): void {
-    this.map.setProjection({ type: projection });
-    // On the globe GlobeRoutes draws these; see there for why.
-    const visibility = projection === 'mercator' ? 'visible' : 'none';
-    for (const id of ['routes-broken', 'selected-broken']) this.map.setLayoutProperty(id, 'visibility', visibility);
-    this.updatePoleMarkers();
+    this.wanted = projection;
+    if (this.ready) this.applyProjection();
     this.onProjection(projection);
   }
 
   /** Status per expedition index; unlisted expeditions are normal. */
   setStatuses(statusOf: (expedition: number) => Status): void {
     for (const f of this.routes.features) this.statuses.set(Number(f.id), statusOf(f.properties.expedition));
-    if (this.map.getSource('routes')) this.applyStatuses();
+    if (this.ready) this.applyStatuses();
   }
 
   pick(x: number, y: number): number[] {
-    const view = this.projection === 'globe' ? this.globeRoutes.view : undefined;
-    const legs = view
-      ? pickOnGlobe(view, this.pickables, [x, y], HIT_RADIUS)
-      : this.map
-          .queryRenderedFeatures([[x - HIT_RADIUS, y - HIT_RADIUS], [x + HIT_RADIUS, y + HIT_RADIUS]], { layers: ['routes-solid', 'routes-broken'] })
-          .map((f) => Number(f.id));
+    const legs = this.projection === 'globe' ? this.pickGlobe(x, y) : this.pickFlat(x, y);
     const visible = legs.filter((leg) => this.statusOf(leg) !== 'hidden');
     return [...new Set(visible.map((leg) => this.routes.features[leg].properties.expedition))];
+  }
+
+  private pickGlobe(x: number, y: number): number[] {
+    const { view } = this.globeRoutes;
+    return view ? pick((p) => toScreen(view, p), this.onGlobe, [x, y], HIT_RADIUS) : [];
+  }
+
+  private pickFlat(x: number, y: number): number[] {
+    const center = this.map.getCenter();
+    const centre = MercatorCoordinate.fromLngLat(center);
+    const origin = this.map.project(center);
+    const view: FlatView = { centre: [centre.x, centre.y], origin: [origin.x, origin.y], worldSize: 512 * 2 ** this.map.getZoom(), bearing: this.map.getBearing() };
+    // The flat map repeats sideways; look for the copy of the route that was tapped.
+    const copies = this.onFlat.flatMap(({ id, lines }) => WORLD_COPIES.map((shift) => ({ id, lines: lines.map((line) => line.map(([px, py]): [number, number] => [px + shift, py])) })));
+    return pick((p) => flatToScreen(view, p), copies, [x, y], HIT_RADIUS);
+  }
+
+  private applyProjection(): void {
+    this.map.setProjection({ type: this.wanted });
+    // On the globe GlobeRoutes draws these; see there for why.
+    const visibility = this.wanted === 'mercator' ? 'visible' : 'none';
+    for (const id of ['routes-broken', 'selected-broken']) this.map.setLayoutProperty(id, 'visibility', visibility);
+    this.updatePoleMarkers();
   }
 
   private statusOf(leg: number): Status {
@@ -105,31 +140,46 @@ export class AtlasMap {
   private updatePoleMarkers(): void {
     for (const marker of this.poleMarkers) marker.remove();
     this.poleMarkers = [];
-    if (this.projection === 'globe') return;
-    const marked = new Set<string>();
+    if (this.wanted === 'globe') return;
+    // One marker per expedition and hemisphere, however often it crosses the limit.
+    const exits = new Map<string, { lon: number; south: boolean; furthest: number }>();
     for (const { id, properties, geometry } of this.routes.features) {
       if (this.statusOf(Number(id)) === 'hidden') continue;
       for (const i of properties.beyond) {
-        const [lon = 0, lat = 0] = geometry.coordinates[i].find((p) => Math.abs(p[1]) < 86) ?? [];
-        const pole = lat > 0 ? 'North' : 'South';
-        const key = `${properties.expedition}-${pole}`;
-        if (marked.has(key)) continue;
-        marked.add(key);
-        const element = document.createElement('button');
-        element.className = 'pole-marker';
-        element.textContent = 'Continues to the pole';
-        element.setAttribute('aria-label', `Route continues to the ${pole} Pole. Show it on the globe`);
-        element.addEventListener('click', (event) => {
-          event.stopPropagation();
-          this.setProjection('globe');
-          this.map.easeTo({ center: [lon, Math.sign(lat) * 80], zoom: 0.5 });
-        });
-        const anchor = lat > 0 ? 'top' : 'bottom';
-        this.poleMarkers.push(new Marker({ element, anchor }).setLngLat([lon, lat]).addTo(this.map));
+        const line = geometry.coordinates[i];
+        const cut = line.find((p) => Math.abs(p[1]) === MERCATOR_LIMIT) ?? line[0];
+        const south = cut[1] < 0;
+        const key = `${properties.expedition}-${south}`;
+        const furthest = Math.max(exits.get(key)?.furthest ?? 0, ...line.map((p) => Math.abs(p[1])));
+        exits.set(key, { lon: exits.get(key)?.lon ?? cut[0], south, furthest });
       }
+    }
+    for (const { lon, south, furthest } of exits.values()) {
+      const reachesPole = furthest > 89.9;
+      const element = document.createElement('button');
+      element.className = 'pole-marker';
+      element.textContent = reachesPole ? 'Continues to the pole' : 'Continues on the globe';
+      const where = reachesPole ? `to the ${south ? 'South' : 'North'} Pole` : `further into the ${south ? 'Antarctic' : 'Arctic'}`;
+      element.setAttribute('aria-label', `${element.textContent}: this route goes ${where}. Show the globe`);
+      element.addEventListener('click', (event) => {
+        event.stopPropagation();
+        this.setProjection('globe');
+        this.map.easeTo({ center: [lon, south ? -80 : 80], zoom: 0.5 });
+      });
+      this.poleMarkers.push(
+        new Marker({ element, anchor: south ? 'bottom' : 'top' }).setLngLat([lon, south ? -MERCATOR_LIMIT : MERCATOR_LIMIT]).addTo(this.map),
+      );
     }
   }
 }
+
+const withoutPoles = (routes: Routes): Routes => ({
+  ...routes,
+  features: routes.features.map((f) => ({
+    ...f,
+    geometry: { ...f.geometry, coordinates: f.geometry.coordinates.filter((_, i) => !f.properties.beyond.includes(i)) },
+  })),
+});
 
 function buildStyle(file: LandFile, routes: Routes): StyleSpecification {
   const fills = (polygons: number[][][]): FeatureCollection<Polygon> => ({
@@ -141,14 +191,6 @@ function buildStyle(file: LandFile, routes: Routes): StyleSpecification {
     properties: {},
     geometry: { type: 'MultiLineString', coordinates: file.land.flat().flatMap((ring) => coastline(decodeRing(ring))) },
   };
-  const inside: Routes = {
-    ...routes,
-    features: routes.features.map((f) => ({
-      ...f,
-      geometry: { ...f.geometry, coordinates: f.geometry.coordinates.filter((_, i) => !f.properties.beyond.includes(i)) },
-    })),
-  };
-
   const line = (id: string, kind: 'solid' | 'broken', paint: LineLayerSpecification['paint']): LineLayerSpecification => ({
     id,
     type: 'line',
@@ -171,7 +213,7 @@ function buildStyle(file: LandFile, routes: Routes): StyleSpecification {
       land: { type: 'geojson', data: fills(file.land) },
       ice: { type: 'geojson', data: fills(file.iceShelves) },
       coast: { type: 'geojson', data: coast },
-      routes: { type: 'geojson', data: inside, tolerance: 0.1 },
+      routes: { type: 'geojson', data: withoutPoles(routes), tolerance: 0.1 },
     },
     layers: [
       { id: 'sea', type: 'background', paint: { 'background-color': '#dfe6e8' } },

@@ -1,0 +1,849 @@
+{
+ "id": "amundsen-south-pole-1910",
+ "name": "Amundsen's South Pole Expedition",
+ "leader": "Roald Amundsen",
+ "people": [
+  {
+   "name": "Thorvald Nilsen",
+   "role": "captain of Fram"
+  },
+  {
+   "name": "Olav Bjaaland",
+   "role": "polar party, ski and carpentry"
+  },
+  {
+   "name": "Helmer Hanssen",
+   "role": "polar party, dog driver and navigator"
+  },
+  {
+   "name": "Sverre Hassel",
+   "role": "polar party, dog driver"
+  },
+  {
+   "name": "Oscar Wisting",
+   "role": "polar party, dog driver"
+  },
+  {
+   "name": "Kristian Prestrud",
+   "role": "leader of the eastern sledge party"
+  },
+  {
+   "name": "Hjalmar Johansen",
+   "role": "eastern sledge party"
+  },
+  {
+   "name": "Jørgen Stubberud",
+   "role": "carpenter, eastern sledge party"
+  },
+  {
+   "name": "Adolf Lindstrøm",
+   "role": "cook at Framheim"
+  }
+ ],
+ "ships": [
+  "Fram"
+ ],
+ "startYear": 1910,
+ "endYear": 1912,
+ "regions": [
+  "antarctic",
+  "atlantic",
+  "indian-ocean",
+  "oceania"
+ ],
+ "summary": "A Norwegian expedition that sailed in Fram as if bound for the Arctic and turned south. From a hut called Framheim on the Ross Ice Shelf the party laid supply depots in the autumn of 1911, then set out with skis and dog sledges in October. They climbed the Axel Heiberg Glacier to the polar plateau and reached the South Pole in December, returning to Framheim in January 1912.",
+ "outcome": "Amundsen, Bjaaland, Hanssen, Hassel and Wisting were the first people known to reach the South Pole, on 14 December 1911. All five returned safely.",
+ "sources": [
+  {
+   "id": "south-pole",
+   "title": "The South Pole, translated by A. G. Chater",
+   "author": "Roald Amundsen",
+   "year": 1912,
+   "url": "https://www.gutenberg.org/ebooks/4229",
+   "licence": "Public domain"
+  },
+  {
+   "id": "wikidata",
+   "title": "Wikidata, coordinate locations (P625)",
+   "url": "https://www.wikidata.org/",
+   "licence": "CC0 1.0"
+  }
+ ],
+ "legs": [
+  {
+   "id": "fram-north-atlantic-cruise",
+   "mode": "sea",
+   "certainty": "approximate",
+   "source": "south-pole",
+   "waypoints": [
+    {
+     "lon": 10.739,
+     "lat": 59.913,
+     "basis": "gazetteer",
+     "date": "1910-06-03",
+     "place": "Christiania (Oslo)",
+     "coordSource": "wikidata",
+     "stop": true,
+     "note": "Fram left to fetch the winter hut from Bundefjord and make an oceanographic cruise before the final departure.",
+     "ref": "ch. III"
+    },
+    {
+     "lon": 10.6,
+     "lat": 59.3,
+     "basis": "shaping"
+    },
+    {
+     "lon": 10.3,
+     "lat": 58.8,
+     "basis": "shaping"
+    },
+    {
+     "lon": 6.5,
+     "lat": 57.5,
+     "basis": "shaping"
+    },
+    {
+     "lon": 3.5,
+     "lat": 54.0,
+     "basis": "shaping"
+    },
+    {
+     "lon": 1.6,
+     "lat": 51.1,
+     "basis": "shaping"
+    },
+    {
+     "lon": -4.5,
+     "lat": 49.6,
+     "basis": "shaping"
+    },
+    {
+     "lon": -10.25,
+     "lat": 50.833,
+     "basis": "logged",
+     "date": "1910-06-20",
+     "ref": "Appendix V, oceanography: station 1, 50 50 N 10 15 W"
+    },
+    {
+     "lon": -17.833,
+     "lat": 58.267,
+     "basis": "logged",
+     "date": "1910-06-27",
+     "ref": "Appendix V, oceanography: 58 16 N 17 50 W"
+    },
+    {
+     "lon": -15.133,
+     "lat": 57.983,
+     "basis": "logged",
+     "ref": "Appendix V, oceanography: 57 59 N 15 8 W"
+    },
+    {
+     "lon": -4.0,
+     "lat": 59.8,
+     "basis": "shaping"
+    },
+    {
+     "lon": 5.323,
+     "lat": 60.392,
+     "basis": "gazetteer",
+     "place": "Bergen",
+     "coordSource": "wikidata",
+     "ref": "ch. XVI"
+    },
+    {
+     "lon": 4.6,
+     "lat": 60.3,
+     "basis": "shaping"
+    },
+    {
+     "lon": 4.7,
+     "lat": 58.6,
+     "basis": "shaping"
+    },
+    {
+     "lon": 7.0,
+     "lat": 57.8,
+     "basis": "shaping"
+    },
+    {
+     "lon": 7.996,
+     "lat": 58.147,
+     "basis": "gazetteer",
+     "place": "Christiansand",
+     "coordSource": "wikidata",
+     "note": "Dogs and last stores taken on board.",
+     "ref": "ch. XVI"
+    }
+   ]
+  },
+  {
+   "id": "fram-to-madeira",
+   "mode": "sea",
+   "certainty": "approximate",
+   "source": "south-pole",
+   "waypoints": [
+    {
+     "lon": 7.996,
+     "lat": 58.147,
+     "basis": "gazetteer",
+     "date": "1910-08-09",
+     "place": "Christiansand",
+     "coordSource": "wikidata",
+     "ref": "ch. XVI, 9 August 1910"
+    },
+    {
+     "lon": 6.5,
+     "lat": 57.6,
+     "basis": "shaping"
+    },
+    {
+     "lon": 1.6,
+     "lat": 51.1,
+     "basis": "shaping"
+    },
+    {
+     "lon": -4.5,
+     "lat": 49.6,
+     "basis": "shaping"
+    },
+    {
+     "lon": -7.5,
+     "lat": 48.5,
+     "basis": "shaping"
+    },
+    {
+     "lon": -16.917,
+     "lat": 32.65,
+     "basis": "gazetteer",
+     "date": "1910-09-06",
+     "place": "Funchal, Madeira",
+     "coordSource": "wikidata",
+     "stop": true,
+     "note": "On 9 September Amundsen told the crew that they were bound for the South Pole, not straight to the Arctic.",
+     "ref": "ch. III-IV"
+    }
+   ]
+  },
+  {
+   "id": "fram-down-the-atlantic",
+   "mode": "sea",
+   "certainty": "approximate",
+   "source": "south-pole",
+   "waypoints": [
+    {
+     "lon": -16.917,
+     "lat": 32.65,
+     "basis": "gazetteer",
+     "date": "1910-09-09",
+     "place": "Funchal, Madeira",
+     "coordSource": "wikidata",
+     "ref": "ch. XVI, 9 September 1910"
+    },
+    {
+     "lon": -22.0,
+     "lat": 11.0,
+     "basis": "derived",
+     "note": "Printed: the north-east trade was lost at about 11 N. Longitude estimated between Madeira and South Trindade.",
+     "ref": "ch. XVI"
+    },
+    {
+     "lon": -24.5,
+     "lat": 0.0,
+     "basis": "derived",
+     "date": "1910-10-04",
+     "note": "Printed: the equator was crossed on 4 October. Longitude estimated between Madeira and South Trindade.",
+     "ref": "ch. IV, 4 October 1910"
+    },
+    {
+     "lon": -29.326,
+     "lat": -20.508,
+     "basis": "derived",
+     "date": "1910-10-16",
+     "note": "Printed: in the vicinity of South Trinidad at noon. Point is the island's Wikidata position.",
+     "place": "Off South Trindade",
+     "coordSource": "wikidata",
+     "ref": "ch. IV, 16 October 1910"
+    },
+    {
+     "lon": -9.94,
+     "lat": -40.32,
+     "basis": "derived",
+     "note": "Printed: a call at Gough Island was abandoned because of the sea. Point is the island's Wikidata position; the distance off is not given.",
+     "place": "Off Gough Island",
+     "coordSource": "wikidata",
+     "ref": "ch. IV"
+    }
+   ]
+  },
+  {
+   "id": "fram-across-the-southern-ocean",
+   "mode": "sea",
+   "certainty": "conjectural",
+   "source": "south-pole",
+   "waypoints": [
+    {
+     "lon": -9.94,
+     "lat": -40.32,
+     "basis": "derived",
+     "note": "Printed: a call at Gough Island was abandoned because of the sea. Point is the island's Wikidata position; the distance off is not given.",
+     "place": "Off Gough Island",
+     "coordSource": "wikidata",
+     "ref": "ch. IV"
+    },
+    {
+     "lon": 18.472,
+     "lat": -45.0,
+     "basis": "derived",
+     "note": "Printed: passed the meridian of the Cape, running east between the 40th and 50th parallels. Latitude estimated as mid-belt; longitude is that of the Cape of Good Hope (Wikidata).",
+     "coordSource": "wikidata",
+     "ref": "ch. IV"
+    },
+    {
+     "lon": 44.0,
+     "lat": -46.5,
+     "basis": "derived",
+     "note": "No position printed between the Cape meridian and Kerguelen; point estimated halfway, only to shape the eastward run in the 40s and 50s.",
+     "ref": "ch. IV"
+    },
+    {
+     "lon": 69.0,
+     "lat": -48.4,
+     "basis": "derived",
+     "date": "1910-11-28",
+     "note": "Printed: sighted what was taken to be Bligh's Cap, a few miles north of Kerguelen. Coordinates estimated from the Wikidata position of Christmas Harbour, northern Kerguelen.",
+     "place": "Off Bligh's Cap, Kerguelen",
+     "coordSource": "wikidata",
+     "ref": "ch. IV, 28 November 1910"
+    },
+    {
+     "lon": 110.0,
+     "lat": -52.0,
+     "basis": "derived",
+     "date": "1910-12",
+     "note": "Printed: by the middle of December half the distance from Kerguelen to the goal was covered. Position estimated.",
+     "ref": "ch. IV"
+    },
+    {
+     "lon": 150.0,
+     "lat": -56.0,
+     "basis": "logged",
+     "date": "1910-12",
+     "ref": "ch. IV: by about Christmas, nearly the 150th meridian in lat. 56 S"
+    }
+   ]
+  },
+  {
+   "id": "fram-across-the-ross-sea",
+   "mode": "sea",
+   "certainty": "documented",
+   "source": "south-pole",
+   "waypoints": [
+    {
+     "lon": 150.0,
+     "lat": -56.0,
+     "basis": "logged",
+     "date": "1910-12",
+     "ref": "ch. IV: by about Christmas, nearly the 150th meridian in lat. 56 S"
+    },
+    {
+     "lon": 170.0,
+     "lat": -60.0,
+     "basis": "logged",
+     "date": "1910-12-30",
+     "ref": "ch. IV, 30 December 1910"
+    },
+    {
+     "lon": 176.0,
+     "lat": -66.5,
+     "basis": "logged",
+     "date": "1911-01-02",
+     "note": "Entered the pack ice.",
+     "ref": "ch. IV, 2 January 1911"
+    },
+    {
+     "lon": 180.0,
+     "lat": -70.0,
+     "basis": "logged",
+     "date": "1911-01-06",
+     "note": "Clear of the pack.",
+     "ref": "ch. IV, 6 January 1911"
+    },
+    {
+     "lon": -171.0,
+     "lat": -77.8,
+     "basis": "shaping"
+    },
+    {
+     "lon": -164.333,
+     "lat": -78.5,
+     "basis": "gazetteer",
+     "date": "1911-01-14",
+     "place": "Bay of Whales",
+     "coordSource": "wikidata",
+     "stop": true,
+     "note": "Fram moored in the inlet in the Ross Ice Shelf; the hut was built nearby.",
+     "ref": "ch. IV and XVI"
+    }
+   ]
+  },
+  {
+   "id": "autumn-depot-journeys",
+   "mode": "ice",
+   "certainty": "documented",
+   "source": "south-pole",
+   "waypoints": [
+    {
+     "lon": -163.617,
+     "lat": -78.633,
+     "basis": "logged",
+     "date": "1911-02-10",
+     "place": "Framheim",
+     "note": "First depot party sets out.",
+     "ref": "Meteorological record from Framheim: 78 38 S, 163 37 W"
+    },
+    {
+     "lon": -163.617,
+     "lat": -80.0,
+     "basis": "derived",
+     "date": "1911-02-14",
+     "note": "Latitude from the text; longitude taken from Framheim (163 37 W), the meridian the party steered along.",
+     "place": "Depot at 80 S",
+     "stop": true,
+     "ref": "ch. VII, 14 February"
+    },
+    {
+     "lon": -163.617,
+     "lat": -78.633,
+     "basis": "logged",
+     "place": "Framheim",
+     "ref": "Meteorological record from Framheim: 78 38 S, 163 37 W"
+    },
+    {
+     "lon": -163.617,
+     "lat": -80.0,
+     "basis": "derived",
+     "date": "1911-02-27",
+     "note": "Latitude from the text; longitude taken from Framheim (163 37 W), the meridian the party steered along.",
+     "place": "Depot at 80 S",
+     "ref": "ch. VII, 27 February"
+    },
+    {
+     "lon": -163.617,
+     "lat": -81.0,
+     "basis": "derived",
+     "date": "1911-03-03",
+     "note": "Latitude from the text; longitude taken from Framheim (163 37 W), the meridian the party steered along.",
+     "place": "Depot at 81 S",
+     "ref": "ch. VII, 3 March"
+    },
+    {
+     "lon": -163.617,
+     "lat": -82.0,
+     "basis": "derived",
+     "date": "1911-03-08",
+     "note": "Farthest south of the autumn. Latitude from the text; longitude taken from Framheim (163 37 W), the meridian the party steered along.",
+     "place": "Depot at 82 S",
+     "stop": true,
+     "ref": "ch. VII, 8 March"
+    },
+    {
+     "lon": -163.617,
+     "lat": -81.0,
+     "basis": "derived",
+     "date": "1911-03-12",
+     "note": "Latitude from the text; longitude taken from Framheim (163 37 W), the meridian the party steered along.",
+     "place": "Depot at 81 S",
+     "ref": "ch. VII, 12 March"
+    },
+    {
+     "lon": -163.617,
+     "lat": -80.0,
+     "basis": "derived",
+     "note": "Latitude from the text; longitude taken from Framheim (163 37 W), the meridian the party steered along.",
+     "place": "Depot at 80 S",
+     "ref": "ch. VII, March 1911"
+    },
+    {
+     "lon": -163.617,
+     "lat": -78.633,
+     "basis": "logged",
+     "place": "Framheim",
+     "ref": "Meteorological record from Framheim: 78 38 S, 163 37 W"
+    }
+   ]
+  },
+  {
+   "id": "barrier-march-south",
+   "mode": "ice",
+   "certainty": "documented",
+   "source": "south-pole",
+   "waypoints": [
+    {
+     "lon": -163.617,
+     "lat": -78.633,
+     "basis": "logged",
+     "date": "1911-10-19",
+     "place": "Framheim",
+     "stop": true,
+     "note": "Five men, four sledges and 52 dogs start for the Pole. Another passage in the book gives 20 October.",
+     "ref": "Meteorological record from Framheim: 78 38 S, 163 37 W"
+    },
+    {
+     "lon": -163.617,
+     "lat": -80.0,
+     "basis": "derived",
+     "note": "Latitude from the text; longitude taken from Framheim (163 37 W), the meridian the party steered along.",
+     "place": "Depot at 80 S",
+     "ref": "ch. X"
+    },
+    {
+     "lon": -163.617,
+     "lat": -81.0,
+     "basis": "derived",
+     "date": "1911-10-29",
+     "note": "Latitude from the text; longitude taken from Framheim (163 37 W), the meridian the party steered along.",
+     "place": "Depot at 81 S",
+     "ref": "ch. X, 29 October"
+    },
+    {
+     "lon": -163.617,
+     "lat": -82.0,
+     "basis": "derived",
+     "date": "1911-11-04",
+     "note": "Latitude from the text; longitude taken from Framheim (163 37 W), the meridian the party steered along.",
+     "place": "Depot at 82 S",
+     "ref": "ch. X, November"
+    },
+    {
+     "lon": -163.617,
+     "lat": -83.017,
+     "basis": "derived",
+     "date": "1911-11-09",
+     "note": "Latitude from the text; longitude taken from Framheim (163 37 W), the meridian the party steered along.",
+     "place": "Depot at 83 S",
+     "ref": "ch. X, 9 November"
+    },
+    {
+     "lon": -163.617,
+     "lat": -84.0,
+     "basis": "derived",
+     "date": "1911-11-12",
+     "note": "Latitude from the text; longitude taken from Framheim (163 37 W), the meridian the party steered along.",
+     "place": "Depot at 84 S",
+     "ref": "ch. X, 12 November"
+    },
+    {
+     "lon": -163.617,
+     "lat": -85.083,
+     "basis": "derived",
+     "date": "1911-11-17",
+     "note": "Main depot at the foot of the mountains. Latitude from the text; longitude taken from Framheim (163 37 W), the meridian the party steered along.",
+     "place": "Depot at 85 5' S",
+     "stop": true,
+     "ref": "ch. X-XI"
+    }
+   ]
+  },
+  {
+   "id": "climb-and-plateau",
+   "mode": "ice",
+   "certainty": "approximate",
+   "source": "south-pole",
+   "waypoints": [
+    {
+     "lon": -163.617,
+     "lat": -85.083,
+     "basis": "derived",
+     "date": "1911-11-17",
+     "note": "Latitude from the text; longitude taken from Framheim (163 37 W), the meridian the party steered along.",
+     "place": "Depot at 85 5' S",
+     "ref": "ch. XI, 17 November"
+    },
+    {
+     "lon": -163.0,
+     "lat": -85.417,
+     "basis": "gazetteer",
+     "place": "Axel Heiberg Glacier",
+     "coordSource": "wikidata",
+     "note": "The way up to the plateau; point is the gazetteer position of the glacier.",
+     "ref": "ch. XI"
+    },
+    {
+     "lon": -163.617,
+     "lat": -85.6,
+     "basis": "derived",
+     "date": "1911-11-20",
+     "note": "24 dogs were killed here for food. Latitude observed; longitude assumed.",
+     "place": "Butcher's Shop",
+     "stop": true,
+     "ref": "ch. XI"
+    },
+    {
+     "lon": -163.617,
+     "lat": -86.35,
+     "basis": "derived",
+     "date": "1911-11-28",
+     "note": "Latitude from the text; longitude taken from Framheim (163 37 W), the meridian the party steered along.",
+     "place": "Depot at the Devil's Glacier",
+     "ref": "ch. XI"
+    },
+    {
+     "lon": -163.617,
+     "lat": -87.0,
+     "basis": "derived",
+     "date": "1911-12-04",
+     "note": "Latitude from the text; longitude taken from Framheim (163 37 W), the meridian the party steered along.",
+     "ref": "ch. XII, 4 December"
+    },
+    {
+     "lon": -163.617,
+     "lat": -88.15,
+     "basis": "derived",
+     "date": "1911-12-06",
+     "note": "Latitude from the text; longitude taken from Framheim (163 37 W), the meridian the party steered along.",
+     "ref": "ch. XII, 6 December"
+    },
+    {
+     "lon": -163.617,
+     "lat": -88.417,
+     "basis": "derived",
+     "date": "1911-12-07",
+     "note": "Latitude from the text; longitude taken from Framheim (163 37 W), the meridian the party steered along.",
+     "place": "Last depot, 88 25' S",
+     "ref": "ch. XII, 7 December"
+    },
+    {
+     "lon": -163.617,
+     "lat": -89.25,
+     "basis": "derived",
+     "note": "Latitude from the text; longitude taken from Framheim (163 37 W), the meridian the party steered along.",
+     "ref": "ch. XII"
+    },
+    {
+     "lon": -163.617,
+     "lat": -90.0,
+     "basis": "derived",
+     "date": "1911-12-14",
+     "place": "South Pole",
+     "stop": true,
+     "note": "Reached by reckoning on 14 December; observations and ski runs around the spot lasted until 17 December. Longitude is that of the approach meridian, as every meridian meets here.",
+     "ref": "ch. XII, 14 December"
+    }
+   ]
+  },
+  {
+   "id": "plateau-return",
+   "mode": "ice",
+   "certainty": "approximate",
+   "source": "south-pole",
+   "waypoints": [
+    {
+     "lon": -163.617,
+     "lat": -90.0,
+     "basis": "derived",
+     "date": "1911-12-17",
+     "place": "South Pole",
+     "note": "Start of the return. Longitude as for the arrival.",
+     "ref": "ch. XIII"
+    },
+    {
+     "lon": -163.617,
+     "lat": -88.417,
+     "basis": "derived",
+     "date": "1911-12-24",
+     "note": "Latitude from the text; longitude taken from Framheim (163 37 W), the meridian the party steered along.",
+     "place": "Last depot, 88 25' S",
+     "ref": "ch. XIII, Christmas Eve"
+    },
+    {
+     "lon": -163.617,
+     "lat": -88.0,
+     "basis": "derived",
+     "date": "1911-12-26",
+     "note": "Latitude from the text; longitude taken from Framheim (163 37 W), the meridian the party steered along.",
+     "ref": "ch. XIII, 26 December"
+    },
+    {
+     "lon": -163.617,
+     "lat": -87.0,
+     "basis": "derived",
+     "date": "1911-12-30",
+     "note": "Latitude from the text; longitude taken from Framheim (163 37 W), the meridian the party steered along.",
+     "ref": "ch. XIII, 30 December"
+    },
+    {
+     "lon": -163.617,
+     "lat": -85.6,
+     "basis": "derived",
+     "date": "1912-01-04",
+     "note": "Latitude from the text; longitude taken from Framheim (163 37 W), the meridian the party steered along.",
+     "place": "Butcher's Shop",
+     "ref": "ch. XIII, 4 January"
+    },
+    {
+     "lon": -163.0,
+     "lat": -85.417,
+     "basis": "gazetteer",
+     "place": "Axel Heiberg Glacier",
+     "coordSource": "wikidata",
+     "ref": "ch. XIII"
+    },
+    {
+     "lon": -163.617,
+     "lat": -85.083,
+     "basis": "derived",
+     "date": "1912-01-06",
+     "note": "Latitude from the text; longitude taken from Framheim (163 37 W), the meridian the party steered along.",
+     "place": "Depot at 85 5' S",
+     "ref": "ch. XIII, 6 January"
+    }
+   ]
+  },
+  {
+   "id": "barrier-return",
+   "mode": "ice",
+   "certainty": "documented",
+   "source": "south-pole",
+   "waypoints": [
+    {
+     "lon": -163.617,
+     "lat": -85.083,
+     "basis": "derived",
+     "date": "1912-01-06",
+     "note": "Latitude from the text; longitude taken from Framheim (163 37 W), the meridian the party steered along.",
+     "place": "Depot at 85 5' S",
+     "ref": "ch. XIII, 6 January"
+    },
+    {
+     "lon": -163.617,
+     "lat": -84.25,
+     "basis": "derived",
+     "note": "Latitude from the text; longitude taken from Framheim (163 37 W), the meridian the party steered along.",
+     "ref": "ch. XIII"
+    },
+    {
+     "lon": -163.617,
+     "lat": -83.0,
+     "basis": "derived",
+     "date": "1912-01-13",
+     "note": "Latitude from the text; longitude taken from Framheim (163 37 W), the meridian the party steered along.",
+     "place": "Depot at 83 S",
+     "ref": "ch. XIII, 13 January"
+    },
+    {
+     "lon": -163.617,
+     "lat": -82.0,
+     "basis": "derived",
+     "date": "1912-01-16",
+     "note": "Latitude from the text; longitude taken from Framheim (163 37 W), the meridian the party steered along.",
+     "place": "Depot at 82 S",
+     "ref": "ch. XIII, 16 January"
+    },
+    {
+     "lon": -163.617,
+     "lat": -80.0,
+     "basis": "derived",
+     "date": "1912-01-21",
+     "note": "Latitude from the text; longitude taken from Framheim (163 37 W), the meridian the party steered along.",
+     "place": "Depot at 80 S",
+     "ref": "ch. XIII, 21 January"
+    },
+    {
+     "lon": -163.617,
+     "lat": -78.633,
+     "basis": "logged",
+     "date": "1912-01-25",
+     "place": "Framheim",
+     "stop": true,
+     "note": "Back with two sledges and eleven dogs.",
+     "ref": "Meteorological record from Framheim: 78 38 S, 163 37 W"
+    }
+   ]
+  },
+  {
+   "id": "fram-to-hobart",
+   "mode": "sea",
+   "certainty": "approximate",
+   "source": "south-pole",
+   "waypoints": [
+    {
+     "lon": -164.333,
+     "lat": -78.5,
+     "basis": "gazetteer",
+     "date": "1912-01-30",
+     "place": "Bay of Whales",
+     "coordSource": "wikidata",
+     "ref": "ch. IV and XVI"
+    },
+    {
+     "lon": -179.0,
+     "lat": -75.0,
+     "basis": "derived",
+     "note": "Printed: the pack ice lay in about 75 S. Longitude estimated between the Bay of Whales and Cape Adare.",
+     "ref": "Nilsen's account, voyage to Hobart"
+    },
+    {
+     "lon": 171.0,
+     "lat": -69.5,
+     "basis": "derived",
+     "date": "1912-02-07",
+     "note": "Printed: on 7 February well to the north of Cape Adare. Distance not given; position estimated.",
+     "place": "North of Cape Adare",
+     "coordSource": "wikidata",
+     "ref": "ch. XVI, 7 February 1912"
+    },
+    {
+     "lon": 165.0,
+     "lat": -66.917,
+     "basis": "derived",
+     "note": "Printed: passed the Balleny Islands. Point set just east of their Wikidata position; distance not given.",
+     "place": "Off the Balleny Islands",
+     "coordSource": "wikidata",
+     "ref": "ch. XVI"
+    },
+    {
+     "lon": 156.5,
+     "lat": -54.6,
+     "basis": "derived",
+     "note": "Printed: passed to windward of the Macquarie group. Point set west of the island's Wikidata position; distance not given.",
+     "place": "West of Macquarie Island",
+     "coordSource": "wikidata",
+     "ref": "ch. XVI"
+    },
+    {
+     "lon": 154.0,
+     "lat": -52.5,
+     "basis": "derived",
+     "date": "1912-02-27",
+     "note": "Printed: diary of 27 February, still between 52 and 53 S. Longitude estimated.",
+     "ref": "Nilsen's account, 27 February 1912"
+    },
+    {
+     "lon": 148.1,
+     "lat": -43.35,
+     "basis": "derived",
+     "note": "Printed: off Tasman Island, having mistaken it for Tasman Head. Point set just to seaward of its Wikidata position.",
+     "place": "Off Tasman Island",
+     "coordSource": "wikidata",
+     "ref": "ch. XVI, March 1912"
+    },
+    {
+     "lon": 147.6,
+     "lat": -43.25,
+     "basis": "shaping"
+    },
+    {
+     "lon": 147.317,
+     "lat": -42.883,
+     "basis": "gazetteer",
+     "date": "1912-03-07",
+     "place": "Hobart",
+     "coordSource": "wikidata",
+     "stop": true,
+     "note": "News of the Pole was cabled from here.",
+     "ref": "ch. XVI and appendix"
+    }
+   ]
+  }
+ ]
+}

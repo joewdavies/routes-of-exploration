@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { pickOnGlobe, toScreen, type GlobeView } from '../src/geo/pick.ts';
+import { flatToScreen, pick, toScreen, type GlobeView } from '../src/geo/pick.ts';
 import { buildRibbon, FLOATS_PER_VERTEX } from '../src/geo/ribbon.ts';
 import { coastline, decodeRing, encodeRing, simplify } from '../src/geo/rings.ts';
 import { angle, distanceKm, greatCircle, splitAtLatitude, toLonLat, toVec, unwrap } from '../src/geo/sphere.ts';
@@ -101,6 +101,13 @@ describe('picking', () => {
     const near = line(1, [-10, 1], [10, 1]);
     const nearer = line(2, [-10, 0], [10, 0]);
     const far = line(3, [170, 0], [-170, 0]);
-    expect(pickOnGlobe(view, [near, nearer, far], [100, 100], 22)).toEqual([2, 1]);
+    expect(pick((p) => toScreen(view, p), [near, nearer, far], [100, 100], 22)).toEqual([2, 1]);
+  });
+
+  it('rotates the flat map with its bearing', () => {
+    // Bearing 90 puts east at the top.
+    const [x, y] = flatToScreen({ centre: [0.5, 0.5], origin: [100, 100], worldSize: 1000, bearing: 90 }, [0.51, 0.5]);
+    expect(x).toBeCloseTo(100);
+    expect(y).toBeCloseTo(90);
   });
 });

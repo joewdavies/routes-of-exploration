@@ -1,0 +1,1008 @@
+{
+ "id": "ross-antarctic-1839",
+ "name": "Ross's Antarctic Expedition",
+ "leader": "James Clark Ross",
+ "people": [
+  {
+   "name": "Francis Crozier",
+   "role": "commander of HMS Terror"
+  },
+  {
+   "name": "Edward Joseph Bird",
+   "role": "first lieutenant of HMS Erebus"
+  },
+  {
+   "name": "Robert McCormick",
+   "role": "surgeon and naturalist, HMS Erebus"
+  },
+  {
+   "name": "Joseph Dalton Hooker",
+   "role": "assistant surgeon and botanist, HMS Erebus"
+  }
+ ],
+ "ships": [
+  "HMS Erebus",
+  "HMS Terror"
+ ],
+ "startYear": 1839,
+ "endYear": 1843,
+ "regions": [
+  "antarctic",
+  "atlantic",
+  "indian-ocean",
+  "pacific",
+  "oceania"
+ ],
+ "summary": "A Royal Navy voyage to make magnetic observations in the far south. Over three summers Erebus and Terror pushed through the Antarctic pack ice, charted the coast of Victoria Land, followed the great ice cliff now called the Ross Ice Shelf and tried the Weddell Sea. The same two ships later sailed to the Arctic with Sir John Franklin and were lost there.",
+ "outcome": "Both ships returned to England in September 1843, having reached about 78 degrees south and brought back extensive magnetic and natural history records.",
+ "sources": [
+  {
+   "id": "ross1",
+   "title": "A Voyage of Discovery and Research in the Southern and Antarctic Regions, during the Years 1839-43, Vol. I",
+   "author": "James Clark Ross",
+   "year": 1847,
+   "url": "https://archive.org/details/voyageofdiscove01ross",
+   "licence": "Public domain"
+  },
+  {
+   "id": "ross2",
+   "title": "A Voyage of Discovery and Research in the Southern and Antarctic Regions, during the Years 1839-43, Vol. II",
+   "author": "James Clark Ross",
+   "year": 1847,
+   "url": "https://archive.org/details/voyageofdiscover02rossuoft",
+   "licence": "Public domain"
+  },
+  {
+   "id": "wikidata",
+   "title": "Wikidata, coordinate locations (P625)",
+   "url": "https://www.wikidata.org/",
+   "licence": "CC0 1.0"
+  }
+ ],
+ "legs": [
+  {
+   "id": "outward-atlantic",
+   "mode": "sea",
+   "certainty": "documented",
+   "source": "ross1",
+   "waypoints": [
+    {
+     "lon": 1.384,
+     "lat": 51.385,
+     "basis": "gazetteer",
+     "date": "1839-09-30",
+     "place": "Margate Roads",
+     "stop": true,
+     "note": "Sailed on the evening of 30 September 1839 after waiting out westerly winds.",
+     "ref": "Vol. I, ch. I",
+     "coordSource": "wikidata"
+    },
+    {
+     "lon": 1.4,
+     "lat": 50.9,
+     "basis": "shaping"
+    },
+    {
+     "lon": -2.0,
+     "lat": 50.0,
+     "basis": "shaping"
+    },
+    {
+     "lon": -7.0,
+     "lat": 48.8,
+     "basis": "shaping"
+    },
+    {
+     "lon": -16.917,
+     "lat": 32.65,
+     "basis": "gazetteer",
+     "date": "1839-10-20",
+     "place": "Funchal, Madeira",
+     "ref": "Vol. I, ch. I, 20 October 1839",
+     "coordSource": "wikidata"
+    },
+    {
+     "lon": -23.509,
+     "lat": 14.918,
+     "basis": "gazetteer",
+     "date": "1839-11-14",
+     "place": "Porto Praia, Cape Verde",
+     "ref": "Vol. I, ch. I, 14 November 1839",
+     "coordSource": "wikidata"
+    },
+    {
+     "lon": -29.333,
+     "lat": 0.933,
+     "basis": "logged",
+     "place": "St Paul's Rocks",
+     "ref": "Vol. I, ch. I, St Paul's Rocks"
+    },
+    {
+     "lon": -30.683,
+     "lat": -13.75,
+     "basis": "logged",
+     "ref": "Vol. I, ch. I, magnetic equator crossing"
+    },
+    {
+     "lon": -17.483,
+     "lat": -27.433,
+     "basis": "logged",
+     "date": "1840-01-03",
+     "ref": "Vol. I, ch. II, 3 January 1840"
+    },
+    {
+     "lon": -15.5,
+     "lat": -21.0,
+     "basis": "logged",
+     "date": "1840-01-08",
+     "ref": "Vol. I, ch. II, 8 January 1840"
+    },
+    {
+     "lon": -5.718,
+     "lat": -15.925,
+     "basis": "gazetteer",
+     "date": "1840-01-31",
+     "place": "Jamestown, St Helena",
+     "stop": true,
+     "note": "Set up the St Helena magnetic observatory; sailed on 9 February.",
+     "ref": "Vol. I, ch. II",
+     "coordSource": "wikidata"
+    },
+    {
+     "lon": -12.833,
+     "lat": -26.167,
+     "basis": "logged",
+     "ref": "Vol. I, ch. II, February 1840"
+    },
+    {
+     "lon": 0.0,
+     "lat": -31.333,
+     "basis": "logged",
+     "date": "1840-02-27",
+     "note": "Crossed the Greenwich meridian.",
+     "ref": "Vol. I, ch. II, 27 February 1840"
+    },
+    {
+     "lon": 9.0,
+     "lat": -33.35,
+     "basis": "logged",
+     "date": "1840-03-03",
+     "ref": "Vol. I, ch. II, 3 March 1840"
+    },
+    {
+     "lon": 18.436,
+     "lat": -34.193,
+     "basis": "gazetteer",
+     "date": "1840-03-17",
+     "place": "Simon's Bay, Cape of Good Hope",
+     "stop": true,
+     "ref": "Vol. I, ch. II, 17 March 1840",
+     "coordSource": "wikidata"
+    }
+   ]
+  },
+  {
+   "id": "southern-indian-ocean",
+   "mode": "sea",
+   "certainty": "documented",
+   "source": "ross1",
+   "waypoints": [
+    {
+     "lon": 18.436,
+     "lat": -34.193,
+     "basis": "gazetteer",
+     "place": "Simon's Bay, Cape of Good Hope",
+     "ref": "Vol. I, ch. III",
+     "coordSource": "wikidata"
+    },
+    {
+     "lon": 25.0,
+     "lat": -41.4,
+     "basis": "logged",
+     "date": "1840-04-16",
+     "ref": "Vol. I, ch. III, 16 April 1840"
+    },
+    {
+     "lon": 58.833,
+     "lat": -47.283,
+     "basis": "logged",
+     "date": "1840-05-03",
+     "note": "First iceberg fragment seen.",
+     "ref": "Vol. I, ch. III, 3 May 1840"
+    },
+    {
+     "lon": 69.055,
+     "lat": -48.687,
+     "basis": "gazetteer",
+     "date": "1840-05-12",
+     "place": "Christmas Harbour, Kerguelen",
+     "stop": true,
+     "note": "Magnetic and survey work at Kerguelen until July.",
+     "ref": "Vol. I, ch. III-IV",
+     "coordSource": "wikidata"
+    },
+    {
+     "lon": 70.5,
+     "lat": -48.5,
+     "basis": "shaping"
+    },
+    {
+     "lon": 100.0,
+     "lat": -47.0,
+     "basis": "derived",
+     "note": "Ross kept close to the 47th parallel towards 140 E; longitude interpolated.",
+     "ref": "Vol. I, ch. V, August 1840"
+    },
+    {
+     "lon": 128.433,
+     "lat": -46.733,
+     "basis": "logged",
+     "date": "1840-08-06",
+     "ref": "Vol. I, ch. V, 6 August 1840"
+    },
+    {
+     "lon": 134.5,
+     "lat": -46.0,
+     "basis": "logged",
+     "date": "1840-08-08",
+     "ref": "Vol. I, ch. V, 8 August 1840"
+    },
+    {
+     "lon": 146.4,
+     "lat": -44.0,
+     "basis": "shaping"
+    },
+    {
+     "lon": 147.2,
+     "lat": -43.6,
+     "basis": "shaping"
+    },
+    {
+     "lon": 147.317,
+     "lat": -42.883,
+     "basis": "gazetteer",
+     "date": "1840-08-16",
+     "place": "Hobart",
+     "stop": true,
+     "note": "Refit in Van Diemen's Land while Sir John Franklin, the governor, helped build the Rossbank observatory.",
+     "ref": "Vol. I, ch. V, 16 August 1840",
+     "coordSource": "wikidata"
+    }
+   ]
+  },
+  {
+   "id": "first-antarctic-season",
+   "mode": "sea",
+   "certainty": "documented",
+   "source": "ross1",
+   "waypoints": [
+    {
+     "lon": 147.317,
+     "lat": -42.883,
+     "basis": "gazetteer",
+     "date": "1840-11-12",
+     "place": "Hobart",
+     "ref": "Vol. I, ch. VI",
+     "coordSource": "wikidata"
+    },
+    {
+     "lon": 147.8,
+     "lat": -43.6,
+     "basis": "shaping"
+    },
+    {
+     "lon": 152.75,
+     "lat": -45.55,
+     "basis": "logged",
+     "ref": "Vol. I, ch. VI, November 1840"
+    },
+    {
+     "lon": 166.227,
+     "lat": -50.545,
+     "basis": "gazetteer",
+     "place": "Port Ross, Auckland Islands",
+     "note": "Observations on the islands until 12 December.",
+     "ref": "Vol. I, ch. VI",
+     "coordSource": "wikidata"
+    },
+    {
+     "lon": 169.204,
+     "lat": -52.553,
+     "basis": "gazetteer",
+     "place": "Perseverance Harbour, Campbell Island",
+     "ref": "Vol. I, ch. VI",
+     "coordSource": "wikidata"
+    },
+    {
+     "lon": 170.4,
+     "lat": -62.167,
+     "basis": "logged",
+     "ref": "Vol. I, ch. VII, December 1840"
+    },
+    {
+     "lon": 169.75,
+     "lat": -66.533,
+     "basis": "logged",
+     "date": "1841-01-01",
+     "note": "Entering the pack ice.",
+     "ref": "Vol. I, ch. VII, 1 January 1841"
+    },
+    {
+     "lon": 176.517,
+     "lat": -68.467,
+     "basis": "logged",
+     "date": "1841-01-08",
+     "ref": "Vol. I, ch. VII, January 1841"
+    },
+    {
+     "lon": 174.833,
+     "lat": -70.383,
+     "basis": "logged",
+     "date": "1841-01-10",
+     "ref": "Vol. I, ch. VII, January 1841"
+    },
+    {
+     "lon": 171.117,
+     "lat": -71.933,
+     "basis": "logged",
+     "date": "1841-01-12",
+     "place": "Possession Island",
+     "stop": true,
+     "note": "Ross landed and claimed Victoria Land for the Crown.",
+     "ref": "Vol. I, ch. VII, 12 January 1841"
+    },
+    {
+     "lon": 168.2,
+     "lat": -76.133,
+     "basis": "logged",
+     "date": "1841-01-27",
+     "place": "Franklin Island",
+     "stop": true,
+     "note": "Landing on Franklin Island; the volcano named Mount Erebus was sighted next.",
+     "ref": "Vol. I, ch. VIII, 27 January 1841"
+    },
+    {
+     "lon": 169.5,
+     "lat": -76.8,
+     "basis": "shaping"
+    },
+    {
+     "lon": 176.717,
+     "lat": -77.783,
+     "basis": "logged",
+     "date": "1841-01-29",
+     "place": "Great Ice Barrier",
+     "stop": true,
+     "note": "Running east along the ice cliff now called the Ross Ice Shelf.",
+     "ref": "Vol. I, ch. VIII, 29 January 1841"
+    },
+    {
+     "lon": -171.55,
+     "lat": -77.083,
+     "basis": "logged",
+     "date": "1841-02-01",
+     "note": "Printed as 188 deg 27 min E.",
+     "ref": "Vol. I, ch. VIII, 1 February 1841"
+    },
+    {
+     "lon": -167.0,
+     "lat": -77.3,
+     "basis": "logged",
+     "note": "Printed as 193 deg E.",
+     "ref": "Vol. I, ch. VIII, February 1841"
+    },
+    {
+     "lon": -169.75,
+     "lat": -77.933,
+     "basis": "logged",
+     "note": "Printed as 190 deg 15 min E.",
+     "ref": "Vol. I, ch. VIII, February 1841"
+    },
+    {
+     "lon": 178.267,
+     "lat": -76.367,
+     "basis": "logged",
+     "ref": "Vol. I, ch. VIII, February 1841"
+    },
+    {
+     "lon": 164.0,
+     "lat": -76.2,
+     "basis": "logged",
+     "note": "Closest approach towards the south magnetic pole, on the Victoria Land side.",
+     "ref": "Vol. I, ch. VIII, February 1841"
+    },
+    {
+     "lon": 171.433,
+     "lat": -73.167,
+     "basis": "logged",
+     "ref": "Vol. I, ch. VIII, February 1841"
+    },
+    {
+     "lon": 171.9,
+     "lat": -71.3,
+     "basis": "shaping"
+    },
+    {
+     "lon": 167.533,
+     "lat": -70.45,
+     "basis": "logged",
+     "ref": "Vol. I, ch. VIII, February 1841"
+    },
+    {
+     "lon": 164.75,
+     "lat": -64.85,
+     "basis": "logged",
+     "ref": "Vol. I, ch. IX, March 1841"
+    },
+    {
+     "lon": 140.367,
+     "lat": -64.117,
+     "basis": "logged",
+     "date": "1841-03-21",
+     "ref": "Vol. I, ch. IX, 21 March 1841"
+    },
+    {
+     "lon": 140.6,
+     "lat": -46.567,
+     "basis": "logged",
+     "ref": "Vol. I, ch. X, April 1841"
+    },
+    {
+     "lon": 147.6,
+     "lat": -44.3,
+     "basis": "shaping"
+    },
+    {
+     "lon": 147.317,
+     "lat": -42.883,
+     "basis": "gazetteer",
+     "date": "1841-04-07",
+     "place": "Hobart",
+     "ref": "Vol. I, ch. X",
+     "coordSource": "wikidata"
+    }
+   ]
+  },
+  {
+   "id": "australia-new-zealand",
+   "mode": "sea",
+   "certainty": "documented",
+   "source": "ross2",
+   "waypoints": [
+    {
+     "lon": 147.317,
+     "lat": -42.883,
+     "basis": "gazetteer",
+     "date": "1841-07-07",
+     "place": "Hobart",
+     "ref": "Vol. II, ch. I-II",
+     "coordSource": "wikidata"
+    },
+    {
+     "lon": 148.4,
+     "lat": -43.4,
+     "basis": "shaping"
+    },
+    {
+     "lon": 151.233,
+     "lat": -33.858,
+     "basis": "gazetteer",
+     "date": "1841-07-14",
+     "place": "Port Jackson, Sydney",
+     "ref": "Vol. II, ch. II, 14 July 1841",
+     "coordSource": "wikidata"
+    },
+    {
+     "lon": 164.3,
+     "lat": -33.667,
+     "basis": "logged",
+     "date": "1841-08-09",
+     "ref": "Vol. II, ch. II, 9 August 1841"
+    },
+    {
+     "lon": 172.0,
+     "lat": -34.0,
+     "basis": "logged",
+     "note": "Off the Three Kings.",
+     "ref": "Vol. II, ch. II, August 1841"
+    },
+    {
+     "lon": 173.2,
+     "lat": -34.2,
+     "basis": "shaping"
+    },
+    {
+     "lon": 174.45,
+     "lat": -35.172,
+     "basis": "derived",
+     "place": "Off Cape Brett",
+     "note": "Ross names the cape as his mark for entering the bay; point set just to seaward of its Wikidata position.",
+     "ref": "Vol. II, ch. II, August 1841",
+     "coordSource": "wikidata"
+    },
+    {
+     "lon": 174.122,
+     "lat": -35.261,
+     "basis": "gazetteer",
+     "place": "Kororareka, Bay of Islands",
+     "stop": true,
+     "note": "In New Zealand until late November 1841.",
+     "ref": "Vol. II, ch. II",
+     "coordSource": "wikidata"
+    }
+   ]
+  },
+  {
+   "id": "second-antarctic-season",
+   "mode": "sea",
+   "certainty": "documented",
+   "source": "ross2",
+   "waypoints": [
+    {
+     "lon": 174.122,
+     "lat": -35.261,
+     "basis": "gazetteer",
+     "date": "1841-11-23",
+     "place": "Kororareka, Bay of Islands",
+     "ref": "Vol. II, ch. V",
+     "coordSource": "wikidata"
+    },
+    {
+     "lon": 177.567,
+     "lat": -36.45,
+     "basis": "logged",
+     "date": "1841-11-24",
+     "ref": "Vol. II, ch. V, 24 November 1841"
+    },
+    {
+     "lon": 179.85,
+     "lat": -38.283,
+     "basis": "logged",
+     "date": "1841-11-25",
+     "ref": "Vol. II, ch. V, 25 November 1841"
+    },
+    {
+     "lon": -176.683,
+     "lat": -45.667,
+     "basis": "logged",
+     "date": "1841-12-01",
+     "ref": "Vol. II, ch. V, 1 December 1841"
+    },
+    {
+     "lon": -146.05,
+     "lat": -61.05,
+     "basis": "logged",
+     "ref": "Vol. II, ch. V, December 1841"
+    },
+    {
+     "lon": -156.233,
+     "lat": -66.0,
+     "basis": "logged",
+     "date": "1841-12-25",
+     "note": "Christmas in the pack ice.",
+     "ref": "Vol. II, ch. V, 25 December 1841"
+    },
+    {
+     "lon": -156.467,
+     "lat": -67.467,
+     "basis": "logged",
+     "date": "1842-01-27",
+     "note": "Weeks beset in the pack.",
+     "ref": "Vol. II, ch. VI, 27 January 1842"
+    },
+    {
+     "lon": -174.517,
+     "lat": -70.65,
+     "basis": "logged",
+     "ref": "Vol. II, ch. VI, February 1842"
+    },
+    {
+     "lon": -178.0,
+     "lat": -76.867,
+     "basis": "logged",
+     "ref": "Vol. II, ch. VII, February 1842"
+    },
+    {
+     "lon": -162.6,
+     "lat": -77.817,
+     "basis": "logged",
+     "date": "1842-02-23",
+     "ref": "Vol. II, ch. VII, 23 February 1842"
+    },
+    {
+     "lon": -161.45,
+     "lat": -78.158,
+     "basis": "logged",
+     "date": "1842-02-23",
+     "place": "Farthest south",
+     "stop": true,
+     "note": "Mean of the two ships' latitudes; the farthest south of the expedition.",
+     "ref": "Vol. II, ch. VII, 23 February 1842"
+    },
+    {
+     "lon": -175.6,
+     "lat": -70.9,
+     "basis": "logged",
+     "date": "1842-02-28",
+     "ref": "Vol. II, ch. VII, 28 February 1842"
+    },
+    {
+     "lon": -174.45,
+     "lat": -67.467,
+     "basis": "logged",
+     "date": "1842-03-04",
+     "ref": "Vol. II, ch. VII, March 1842"
+    },
+    {
+     "lon": -125.0,
+     "lat": -60.0,
+     "basis": "logged",
+     "date": "1842-03-18",
+     "ref": "Vol. II, ch. VII, 18 March 1842"
+    },
+    {
+     "lon": -104.667,
+     "lat": -58.6,
+     "basis": "logged",
+     "date": "1842-03-23",
+     "ref": "Vol. II, ch. VII, 23 March 1842"
+    },
+    {
+     "lon": -67.6,
+     "lat": -57.417,
+     "basis": "logged",
+     "note": "Off the Diego Ramirez rocks, rounding Cape Horn.",
+     "ref": "Vol. II, ch. VIII, April 1842"
+    },
+    {
+     "lon": -57.4,
+     "lat": -52.0,
+     "basis": "shaping"
+    },
+    {
+     "lon": -58.132,
+     "lat": -51.533,
+     "basis": "gazetteer",
+     "date": "1842-04-06",
+     "place": "Port Louis, Falkland Islands",
+     "stop": true,
+     "note": "Winter quarters in the Falklands.",
+     "ref": "Vol. II, ch. VIII, 6 April 1842",
+     "coordSource": "wikidata"
+    }
+   ]
+  },
+  {
+   "id": "cape-horn",
+   "mode": "sea",
+   "certainty": "documented",
+   "source": "ross2",
+   "waypoints": [
+    {
+     "lon": -58.132,
+     "lat": -51.533,
+     "basis": "gazetteer",
+     "date": "1842-09-08",
+     "place": "Port Louis, Falkland Islands",
+     "ref": "Vol. II, ch. X",
+     "coordSource": "wikidata"
+    },
+    {
+     "lon": -55.2,
+     "lat": -54.683,
+     "basis": "logged",
+     "date": "1842-09-16",
+     "ref": "Vol. II, ch. X, 16 September 1842"
+    },
+    {
+     "lon": -63.133,
+     "lat": -55.667,
+     "basis": "logged",
+     "date": "1842-09-18",
+     "ref": "Vol. II, ch. X, 18 September 1842"
+    },
+    {
+     "lon": -67.417,
+     "lat": -55.833,
+     "basis": "gazetteer",
+     "date": "1842-09-20",
+     "place": "St Martin's Cove, Hermite Island",
+     "stop": true,
+     "note": "Observations near Cape Horn until 7 November; the ships' people met local Fuegians.",
+     "ref": "Vol. II, ch. X",
+     "coordSource": "wikidata"
+    },
+    {
+     "lon": -57.4,
+     "lat": -52.0,
+     "basis": "shaping"
+    },
+    {
+     "lon": -58.132,
+     "lat": -51.533,
+     "basis": "gazetteer",
+     "date": "1842-11-13",
+     "place": "Port Louis, Falkland Islands",
+     "ref": "Vol. II, ch. XI",
+     "coordSource": "wikidata"
+    }
+   ]
+  },
+  {
+   "id": "third-antarctic-season",
+   "mode": "sea",
+   "certainty": "documented",
+   "source": "ross2",
+   "waypoints": [
+    {
+     "lon": -58.132,
+     "lat": -51.533,
+     "basis": "gazetteer",
+     "date": "1842-12-17",
+     "place": "Port Louis, Falkland Islands",
+     "ref": "Vol. II, ch. XII, 17 December 1842",
+     "coordSource": "wikidata"
+    },
+    {
+     "lon": -57.5,
+     "lat": -51.5,
+     "basis": "shaping"
+    },
+    {
+     "lon": -54.667,
+     "lat": -55.8,
+     "basis": "logged",
+     "date": "1842-12-20",
+     "ref": "Vol. II, ch. XII, 20 December 1842"
+    },
+    {
+     "lon": -54.55,
+     "lat": -63.6,
+     "basis": "logged",
+     "ref": "Vol. II, ch. XII, December 1842"
+    },
+    {
+     "lon": -55.9,
+     "lat": -64.233,
+     "basis": "logged",
+     "date": "1843-01-01",
+     "ref": "Vol. II, ch. XII, 1 January 1843"
+    },
+    {
+     "lon": -57.4,
+     "lat": -64.65,
+     "basis": "logged",
+     "note": "Surveying the ice-bound coast around Snow Hill and Cockburn Island.",
+     "ref": "Vol. II, ch. XII, January 1843"
+    },
+    {
+     "lon": -55.183,
+     "lat": -64.4,
+     "basis": "logged",
+     "date": "1843-01-24",
+     "ref": "Vol. II, ch. XII, 24 January 1843"
+    },
+    {
+     "lon": -52.617,
+     "lat": -63.767,
+     "basis": "logged",
+     "date": "1843-02-06",
+     "ref": "Vol. II, ch. XIII, 6 February 1843"
+    },
+    {
+     "lon": -12.0,
+     "lat": -64.633,
+     "basis": "logged",
+     "date": "1843-02-26",
+     "ref": "Vol. II, ch. XIII, 26 February 1843"
+    },
+    {
+     "lon": -12.333,
+     "lat": -68.233,
+     "basis": "logged",
+     "ref": "Vol. II, ch. XIII, March 1843"
+    },
+    {
+     "lon": -14.85,
+     "lat": -71.5,
+     "basis": "logged",
+     "date": "1843-03-05",
+     "place": "Weddell Sea farthest south",
+     "stop": true,
+     "note": "The pack stopped the ships; a cask with a signed paper was put overboard.",
+     "ref": "Vol. II, ch. XIII, March 1843"
+    },
+    {
+     "lon": 6.0,
+     "lat": -54.183,
+     "basis": "logged",
+     "note": "Searching for Bouvet Island.",
+     "ref": "Vol. II, ch. XIII, March 1843"
+    },
+    {
+     "lon": 10.85,
+     "lat": -47.667,
+     "basis": "logged",
+     "date": "1843-03-25",
+     "ref": "Vol. II, ch. XIII, 25 March 1843"
+    },
+    {
+     "lon": 18.436,
+     "lat": -34.193,
+     "basis": "gazetteer",
+     "date": "1843-04-04",
+     "place": "Simon's Bay, Cape of Good Hope",
+     "ref": "Vol. II, ch. XIII, 4 April 1843",
+     "coordSource": "wikidata"
+    }
+   ]
+  },
+  {
+   "id": "homeward",
+   "mode": "sea",
+   "certainty": "documented",
+   "source": "ross2",
+   "waypoints": [
+    {
+     "lon": 18.436,
+     "lat": -34.193,
+     "basis": "gazetteer",
+     "date": "1843-04-30",
+     "place": "Simon's Bay, Cape of Good Hope",
+     "ref": "Vol. II, ch. XIII, 30 April 1843",
+     "coordSource": "wikidata"
+    },
+    {
+     "lon": 18.0,
+     "lat": -35.0,
+     "basis": "shaping"
+    },
+    {
+     "lon": 9.95,
+     "lat": -28.65,
+     "basis": "logged",
+     "date": "1843-05-05",
+     "ref": "Vol. II, Appendix VIII, noon position 1843-05-05"
+    },
+    {
+     "lon": 1.167,
+     "lat": -21.717,
+     "basis": "logged",
+     "date": "1843-05-09",
+     "ref": "Vol. II, Appendix VIII, noon position 1843-05-09"
+    },
+    {
+     "lon": -5.718,
+     "lat": -15.925,
+     "basis": "gazetteer",
+     "date": "1843-05-13",
+     "place": "Jamestown, St Helena",
+     "ref": "Vol. II, ch. XIII, 13 May 1843",
+     "coordSource": "wikidata"
+    },
+    {
+     "lon": -14.412,
+     "lat": -7.929,
+     "basis": "gazetteer",
+     "date": "1843-05-25",
+     "place": "Georgetown, Ascension Island",
+     "ref": "Vol. II, ch. XIII",
+     "coordSource": "wikidata"
+    },
+    {
+     "lon": -23.233,
+     "lat": -15.05,
+     "basis": "logged",
+     "date": "1843-06-03",
+     "ref": "Vol. II, Appendix VIII, noon position 1843-06-03"
+    },
+    {
+     "lon": -32.883,
+     "lat": -22.4,
+     "basis": "logged",
+     "date": "1843-06-09",
+     "ref": "Vol. II, Appendix VIII, noon position 1843-06-09"
+    },
+    {
+     "lon": -43.0,
+     "lat": -23.15,
+     "basis": "shaping"
+    },
+    {
+     "lon": -43.206,
+     "lat": -22.911,
+     "basis": "gazetteer",
+     "date": "1843-06-18",
+     "place": "Rio de Janeiro",
+     "ref": "Vol. II, ch. XIII, 18 June 1843",
+     "coordSource": "wikidata"
+    },
+    {
+     "lon": -42.0,
+     "lat": -23.4,
+     "basis": "shaping"
+    },
+    {
+     "lon": -33.417,
+     "lat": -19.533,
+     "basis": "logged",
+     "date": "1843-06-30",
+     "ref": "Vol. II, Appendix VIII, noon position 1843-06-30"
+    },
+    {
+     "lon": -28.783,
+     "lat": -14.7,
+     "basis": "logged",
+     "date": "1843-07-03",
+     "ref": "Vol. II, Appendix VIII, noon position 1843-07-03"
+    },
+    {
+     "lon": -26.0,
+     "lat": -0.317,
+     "basis": "logged",
+     "date": "1843-07-10",
+     "ref": "Vol. II, Appendix VIII, noon position 1843-07-10"
+    },
+    {
+     "lon": -25.583,
+     "lat": 12.6,
+     "basis": "logged",
+     "date": "1843-07-22",
+     "ref": "Vol. II, Appendix VIII, noon position 1843-07-22"
+    },
+    {
+     "lon": -36.167,
+     "lat": 31.083,
+     "basis": "logged",
+     "date": "1843-08-05",
+     "ref": "Vol. II, Appendix VIII, noon position 1843-08-05"
+    },
+    {
+     "lon": -31.105,
+     "lat": 39.697,
+     "basis": "gazetteer",
+     "date": "1843-08-19",
+     "place": "Corvo, Azores",
+     "note": "Passed within a mile of the island.",
+     "ref": "Vol. II, ch. XIII, 19 August 1843",
+     "coordSource": "wikidata"
+    },
+    {
+     "lon": -19.017,
+     "lat": 44.95,
+     "basis": "logged",
+     "date": "1843-08-25",
+     "ref": "Vol. II, Appendix VIII, noon position 1843-08-25"
+    },
+    {
+     "lon": -7.317,
+     "lat": 49.5,
+     "basis": "logged",
+     "date": "1843-08-29",
+     "ref": "Vol. II, Appendix VIII, noon position 1843-08-29"
+    },
+    {
+     "lon": -3.0,
+     "lat": 49.9,
+     "basis": "shaping"
+    },
+    {
+     "lon": 0.3,
+     "lat": 50.6,
+     "basis": "shaping"
+    },
+    {
+     "lon": 1.179,
+     "lat": 51.079,
+     "basis": "gazetteer",
+     "date": "1843-09-04",
+     "place": "Folkestone",
+     "stop": true,
+     "note": "Anchored off Folkestone; the ships were later paid off at Woolwich.",
+     "ref": "Vol. II, ch. XIII, 4 September 1843",
+     "coordSource": "wikidata"
+    }
+   ]
+  }
+ ]
+}

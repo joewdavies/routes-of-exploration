@@ -94,7 +94,7 @@ test('dashes keep their length from the equator to the pole', async ({ page }) =
 test('the flat map stops at the limit and offers the globe', async ({ page }) => {
   await openWith(page, [{ points: [[90, -70], [90, -90], [100, -70]] }]);
   await look(page, [90, -75], 1.5, 'mercator');
-  const marker = page.getByRole('button', { name: /continues to the South Pole/ });
+  const marker = page.getByRole('button', { name: /goes to the South Pole/ });
   await expect(marker).toHaveCount(1);
   expect((await marker.boundingBox())!.height).toBeGreaterThanOrEqual(44);
   await marker.click();
