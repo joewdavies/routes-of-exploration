@@ -47,6 +47,16 @@
   ],
   "summary": "The British Admiralty sent Cook to settle whether a great southern continent existed. Resolution and Adventure sailed far south from the Cape, made the first recorded crossings of the Antarctic Circle and wintered among Pacific islands whose people had long settled them. Mahine of Raiatea sailed aboard Resolution for some months, and Mai left Huahine for England on Adventure.",
   "outcome": "Cook showed that no large temperate southern continent existed. He mapped many islands, and the trial of a copy of Harrison's sea watch proved its worth for finding longitude.",
+  "photo": {
+    "kind": "painting",
+    "caption": "The Resolution and Adventure in Matavai Bay, Tahiti, painted in 1776 by the voyage’s artist.",
+    "by": "William Hodges",
+    "licence": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Hodges,_Resolution_and_Adventure_in_Matavai_Bay.jpg",
+    "width": 960,
+    "height": 680,
+    "focus": 62
+  },
   "sources": [
     {
       "id": "v1",

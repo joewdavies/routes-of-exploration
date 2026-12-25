@@ -134,9 +134,12 @@
 "Pause": "Pause",
 "Resume": "Reprendre",
 "Speed: {speed}": "Vitesse : {speed}",
-"Photo": "Photo",
 "Photo: {by}.": "Photo : {by}.",
-"Show the photo: {caption}": "Afficher la photo : {caption}",
 "Close": "Fermer",
-"Each photograph is credited where it is shown, and keeps its own licence.": "Chaque photographie est créditée là où elle apparaît et conserve sa propre licence."
+"Painting: {by}.": "Peinture : {by}.",
+"Drawing: {by}.": "Dessin : {by}.",
+"Engraving: {by}.": "Gravure : {by}.",
+"Picture": "Image",
+"Show the picture: {caption}": "Afficher l’image : {caption}",
+"Each picture is credited where it is shown, and keeps its own licence.": "Chaque image est créditée là où elle apparaît et conserve sa propre licence."
 }

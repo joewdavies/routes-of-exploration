@@ -57,6 +57,16 @@
   ],
   "summary": "Lieutenant James Cook took HMS Endeavour to Tahiti to observe the transit of Venus, then searched south and west. With Tupaia, a priest and navigator from Raiatea, as guide and interpreter, he charted the coasts of New Zealand and eastern Australia, lands long inhabited. Encounters there included violence, beginning with fatal shootings at the first landing at Tūranganui-a-Kiwa.",
   "outcome": "Endeavour reached England in July 1771 with charts and large natural history collections. Disease at Batavia and on the way home killed many aboard, including Tupaia and Taiata.",
+  "photo": {
+    "kind": "drawing",
+    "caption": "A Māori man trades a crayfish with an English officer, 1769, drawn by Tupaia, the Raiatean navigator aboard.",
+    "by": "Tupaia",
+    "licence": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:A_Maori_man_and_Joseph_Banks_exchanging_a_crayfish_for_a_piece_of_cloth,_c._1769.jpg",
+    "width": 960,
+    "height": 645,
+    "focus": 40
+  },
   "sources": [
     {
       "id": "journal",

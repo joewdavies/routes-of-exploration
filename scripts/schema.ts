@@ -67,10 +67,12 @@ const source = z.strictObject({
   licence: z.string().min(1),
 });
 
-/** Taken on the expedition or of its people at the time; the picture is public/photos/<id>.webp. */
+/** A photograph, or a picture made by someone on the voyage or in its time; it is public/photos/<id>.webp. */
 const photo = z.strictObject({
+  /** Left out for a photograph. */
+  kind: z.enum(['painting', 'drawing', 'engraving']).optional(),
   caption: z.string().min(1),
-  /** The photographer, or where the picture was published. */
+  /** The photographer or artist, or where the picture was published. */
   by: z.string().min(1),
   licence: z.string().min(1),
   url: z.url(),

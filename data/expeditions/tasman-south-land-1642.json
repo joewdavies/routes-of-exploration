@@ -25,6 +25,16 @@
   ],
   "summary": "The Dutch East India Company sent Tasman with two ships to look for a great southern land and a passage towards Chile. Sailing from Batavia by Mauritius, they reached Tasmania, then Aotearoa New Zealand, home of Māori communities, and returned past Tonga, Fiji and New Guinea.",
   "outcome": "At Golden Bay, Ngāti Tūmatakōkiri canoes attacked a boat and four Dutch sailors died; the ships fired and left without landing. The voyage showed that Australia was bounded by sea to the south, but found no trade for the Company.",
+  "photo": {
+    "kind": "drawing",
+    "caption": "Ngāti Tūmatakōkiri canoes and Tasman’s two ships in Golden Bay, December 1642, drawn by a member of the expedition.",
+    "by": "Isaac Gilsemans",
+    "licence": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Gilsemans_1642.jpg",
+    "width": 960,
+    "height": 624,
+    "focus": 62
+  },
   "sources": [
     {
       "id": "burney",

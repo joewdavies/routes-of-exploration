@@ -21,6 +21,16 @@
   ],
   "summary": "The Hudson's Bay Company sent Hearne overland to find the source of the copper that northern people brought to its fort. He travelled as the only European with Dene (Chipewyan) companions led by Matonabbee, whose wives hauled loads and worked the camps. Following their routes and hunting, they reached the Coppermine River and the Arctic coast, where Dene and Copper people killed an Inuit camp at Bloody Falls.",
   "outcome": "Hearne found little copper. He showed that no strait cut westwards across the land he had crossed. His latitudes near the coast were several degrees too far north.",
+  "photo": {
+    "kind": "drawing",
+    "caption": "Canoe building at Lake Clowey, from Hearne’s own book, 1795.",
+    "by": "Samuel Hearne",
+    "licence": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Illustration_of_canoe_building_at_Lake_Clowey_1795.jpg",
+    "width": 423,
+    "height": 470,
+    "focus": 58
+  },
   "sources": [
     {
       "id": "hearne",

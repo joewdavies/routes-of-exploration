@@ -98,7 +98,7 @@ test.describe('map', () => {
   test('a photo opens in full and closes again, leaving the story open', async ({ page }) => {
     await page.setViewportSize(PHONE);
     await visit(page, '?expedition=peary-henson-north-pole-1908');
-    const strip = page.getByRole('button', { name: /^Show the photo: Ooqueah, Ootah, Matthew Henson/ });
+    const strip = page.getByRole('button', { name: /^Show the picture: Ooqueah, Ootah, Matthew Henson/ });
     await strip.click();
     const dialog = page.getByRole('dialog');
     await expect(dialog.getByRole('link', { name: 'Public domain' })).toBeInViewport({ ratio: 1 });

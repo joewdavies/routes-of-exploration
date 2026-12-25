@@ -30,3 +30,10 @@ export function uncertainty({ legs }: { legs: { certainty: Certainty }[] }, t: T
     has('conjectural') && t('Dotted parts are conjecture: our sources do not record the exact route.'),
   ].filter(Boolean).join(' ');
 }
+
+export function credit({ kind, by }: NonNullable<Expedition['photo']>, t: Translate): string {
+  if (kind === 'painting') return t('Painting: {by}.', { by });
+  if (kind === 'drawing') return t('Drawing: {by}.', { by });
+  if (kind === 'engraving') return t('Engraving: {by}.', { by });
+  return t('Photo: {by}.', { by });
+}

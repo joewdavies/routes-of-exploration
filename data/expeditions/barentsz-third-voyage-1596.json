@@ -25,6 +25,16 @@
   ],
   "summary": "Two Dutch ships set out to reach Asia by the north. They sighted Bear Island and Spitsbergen, then separated. Barentsz, sailing as pilot with Jacob van Heemskerck, rounded the north end of Novaya Zemlya, where ice trapped the ship. The crew built a timber house and lived through the polar winter there.",
   "outcome": "The survivors left in two open boats in June 1597. Barentsz died on the way. The rest reached Kola with help from Russian and Sami people met along the coast, and came home on a ship captained by Jan Cornelisz Rijp.",
+  "photo": {
+    "kind": "engraving",
+    "caption": "The ship in the ice, from an early edition of Gerrit de Veer’s account. De Veer was on the voyage; the engraver was not.",
+    "by": "Probably Joannes or Baptista van Doetecum",
+    "licence": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Barents%27_ship_among_the_arctic_ice.jpg",
+    "width": 960,
+    "height": 638,
+    "focus": 45
+  },
   "sources": [
     {
       "id": "veer",

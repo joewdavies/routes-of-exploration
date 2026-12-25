@@ -38,6 +38,16 @@
   ],
   "summary": "The Admiralty sent FitzRoy to finish surveying the coasts of southern South America and to fix longitudes round the world, with the young naturalist Charles Darwin aboard. FitzRoy was also returning three Fuegians, Orundellico (called Jemmy Button), Yokcushlu (Fuegia Basket) and Elleparu (York Minster), whom he had carried off to England on the previous voyage.",
   "outcome": "Beagle came home in 1836 with detailed charts. Darwin's collections and notes later fed into his theory of evolution by natural selection.",
+  "photo": {
+    "kind": "painting",
+    "caption": "HMS Beagle in Tierra del Fuego, painted by the ship’s artist.",
+    "by": "Conrad Martens",
+    "licence": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:HMS_Beagle_by_Conrad_Martens.jpg",
+    "width": 960,
+    "height": 638,
+    "focus": 60
+  },
   "sources": [
     {
       "id": "darwin",

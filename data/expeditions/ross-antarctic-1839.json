@@ -35,6 +35,16 @@
   ],
   "summary": "A Royal Navy voyage to make magnetic observations in the far south. Over three summers Erebus and Terror pushed through the Antarctic pack ice, charted the coast of Victoria Land, followed the great ice cliff now called the Ross Ice Shelf and tried the Weddell Sea. The same two ships later sailed to the Arctic with Sir John Franklin and were lost there.",
   "outcome": "Both ships returned to England in September 1843, having reached about 78 degrees south and brought back extensive magnetic and natural history records.",
+  "photo": {
+    "kind": "drawing",
+    "caption": "Beaufort Island and Mount Erebus, January 1841, drawn by the Terror’s second master.",
+    "by": "John Edward Davis",
+    "licence": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:P313_Voyage_of_Discovery_Ross_Vol_1.jpg",
+    "width": 960,
+    "height": 588,
+    "focus": 62
+  },
   "sources": [
     {
       "id": "ross1",

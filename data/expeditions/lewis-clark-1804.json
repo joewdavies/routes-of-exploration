@@ -44,6 +44,16 @@
   ],
   "summary": "A United States government expedition up the Missouri, over the Rocky Mountains to the Pacific and back. It crossed the homelands of many nations, among them the Otoe, Arikara, Mandan, Hidatsa, Lemhi Shoshone, Salish, Nez Perce, Walla Walla, Chinook and Clatsop, and depended on their food, horses and directions. Sacagawea, a Lemhi Shoshone woman, travelled with it. On the way home Lewis and Clark took separate routes.",
   "outcome": "The party reached St Louis in September 1806 with journals, maps and notes on plants, animals and peoples. One member, Charles Floyd, had died in 1804.",
+  "photo": {
+    "kind": "drawing",
+    "caption": "Clark’s map of the Great Falls of the Missouri, from his journal, July 1805.",
+    "by": "William Clark, Missouri History Museum (cropped)",
+    "licence": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Clark_Family_Collection-_Volume_1._Voorhis_Journal_No._1,_page_137,_July_2,_1805.jpg",
+    "width": 643,
+    "height": 735,
+    "focus": 62
+  },
   "sources": [
     {
       "id": "journals",

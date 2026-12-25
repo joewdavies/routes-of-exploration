@@ -33,6 +33,16 @@
   ],
   "summary": "A North West Company fur trader, Mackenzie looked for a way from Lake Athabasca to the Pacific. With Alexander Mackay, six voyageurs and two Indigenous hunters and interpreters, he wintered on the Peace River, crossed the Rockies and followed directions from local people, who advised him to leave the Fraser River and walk west. Nuxalk villagers fed and lodged the party on the Bella Coola River.",
   "outcome": "He reached salt water in July 1793 and was back at Fort Chipewyan in August. His was the first recorded crossing of North America north of Mexico.",
+  "photo": {
+    "kind": "painting",
+    "caption": "Alexander Mackenzie about 1800, some years after the journey.",
+    "by": "Thomas Lawrence",
+    "licence": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Alexander_MacKenzie_by_Thomas_Lawrence_(c.1800).jpg",
+    "width": 529,
+    "height": 640,
+    "focus": 22
+  },
   "sources": [
     {
       "id": "mack",

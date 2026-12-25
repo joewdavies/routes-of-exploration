@@ -30,6 +30,16 @@
   ],
   "summary": "Two Russian naval sloops, Vostok under Bellingshausen and Mirny under Mikhail Lazarev, were sent to explore the far south. They sailed round Antarctica in high latitudes, sighted its ice edge in January 1820, spent the southern winter in the Pacific among islands whose people had long lived there, and then returned to the ice. Dates here are in the Julian calendar used in Russia, 12 days behind the Western one.",
   "outcome": "The ships came home in July 1821 having charted Peter I Island and Alexander Coast. Who first sighted the Antarctic mainland is still argued over.",
+  "photo": {
+    "kind": "painting",
+    "caption": "Ice islands, painted about 1820 by the expedition’s artist.",
+    "by": "Pavel Mikhailov",
+    "licence": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B8%D1%85%D0%B0%D0%B9%D0%BB%D0%BE%D0%B2_%D0%9F%D0%B0%D0%B2%D0%B5%D0%BB_%D0%9D%D0%B8%D0%BA%D0%BE%D0%BB%D0%B0%D0%B5%D0%B2%D0%B8%D1%87_-_%D0%92%D0%B8%D0%B4_%D0%BB%D0%B5%D0%B4%D1%8F%D0%BD%D1%8B%D1%85_%D0%BE%D1%81%D1%82%D1%80%D0%BE%D0%B2%D0%BE%D0%B2_(1820).jpg",
+    "width": 800,
+    "height": 460,
+    "focus": 75
+  },
   "sources": [
     {
       "id": "book",
