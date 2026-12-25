@@ -96,22 +96,20 @@ export class Panel {
   }
 
   /**
-   * A finger can pull the sheet from anywhere on it. Text scrolls once the sheet is as tall as it goes,
-   * and pulling down at the top of the text shrinks the sheet again.
+   * A finger can pull the sheet by anything above the text. The text itself only scrolls,
+   * so it can be read with the map in view.
    */
   private listenForDrags(): void {
-    let start: { x: number; y: number; scroller: Element | null } | undefined;
+    let start: { x: number; y: number } | undefined;
     let drag: ((y: number, time: number) => void) | undefined;
     this.element.addEventListener('touchstart', (e) => {
       const [{ clientX: x, clientY: y, target }] = e.touches;
-      start = e.touches.length === 1 && !WIDE.matches ? { x, y, scroller: (target as Element).closest('.scroll') } : undefined;
+      start = e.touches.length === 1 && !WIDE.matches && !(target as Element).closest('.scroll') ? { x, y } : undefined;
     }, { passive: true });
     this.element.addEventListener('touchmove', (e) => {
       const { clientX, clientY } = e.touches[0];
       if (start) {
-        const [across, down] = [clientX - start.x, clientY - start.y];
-        const scrolls = start.scroller && (down < 0 ? this.size === 'full' : start.scroller.scrollTop > 0);
-        if (Math.abs(down) > Math.abs(across) && !scrolls) drag = this.startDrag(start.y);
+        if (Math.abs(clientY - start.y) > Math.abs(clientX - start.x)) drag = this.startDrag(start.y);
         start = undefined;
       }
       if (!drag) return;

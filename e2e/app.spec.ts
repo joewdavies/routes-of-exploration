@@ -270,7 +270,7 @@ test.describe('touch', () => {
     await page.mouse.up();
   });
 
-  test('the text pulls the panel up, then scrolls, then pulls it down', async ({ page, browserName }) => {
+  test('the text scrolls with the map in view, and only the top of the panel resizes it', async ({ page, browserName }) => {
     test.skip(browserName !== 'chromium', 'only Chrome can be sent real touches');
     await visit(page, '?expedition=ross-antarctic-1839');
     await expect(page.getByRole('heading', { name: 'Stops' })).toBeAttached();
@@ -287,14 +287,19 @@ test.describe('touch', () => {
       return { size: panel.className, height: panel.offsetHeight, scrolled: document.querySelector('.details .scroll')!.scrollTop > 0 };
     });
     expect(await sheet()).toMatchObject({ size: 'panel open', scrolled: false });
-    await swipe(600, 250);
+    await swipe(650, 500);
+    expect(await sheet()).toMatchObject({ size: 'panel open', scrolled: true });
+    // More than the way back: at the top of the text a further pull must not move the panel.
+    await swipe(450, 720);
+    await swipe(450, 720);
+    expect(await sheet()).toMatchObject({ size: 'panel open', scrolled: false });
+    await swipe(400, 100);
     expect(await sheet()).toEqual({ size: 'panel open full', height: PHONE.height - 46, scrolled: false });
     await swipe(600, 450);
     expect(await sheet()).toMatchObject({ size: 'panel open full', scrolled: true });
-    await page.evaluate(() => (document.querySelector('.details .scroll')!.scrollTop = 0));
-    await swipe(200, 480);
+    await swipe(90, 380);
     expect((await sheet()).size).toBe('panel open');
-    await swipe(420, 720);
+    await swipe(400, 720);
     expect((await sheet()).size).toBe('panel');
   });
 
