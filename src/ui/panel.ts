@@ -35,7 +35,13 @@ export class Panel {
     this.listenForDrags();
     browse.onFiltersShown = () => this.setOpen(true);
     // The keyboard covers the lower half, where the results would be.
-    browse.element.querySelector('input')!.addEventListener('focus', () => this.setSize('full'));
+    browse.element.querySelector('input')!.addEventListener('focus', () => {
+      // At once: a phone would otherwise move the whole page up, to keep the box where it was clear of the keyboard.
+      element.style.transition = 'none';
+      this.setSize('full');
+      element.getBoundingClientRect();
+      element.style.transition = '';
+    });
     browse.isCollapsed = () => !WIDE.matches && !this.isOpen;
     const observer = new ResizeObserver(() => this.measure());
     for (const head of element.querySelectorAll('.search, .summary, .head')) observer.observe(head);

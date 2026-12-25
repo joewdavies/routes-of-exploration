@@ -90,6 +90,8 @@ canvas:focus-visible { outline-offset: -4px; }
   display: flex;
   flex-direction: column;
   overflow: hidden;
+  /* A hidden overflow can still be scrolled by focusing something inside it, which would cut off the top. */
+  overflow: clip;
   border-radius: 14px 14px 0 0;
   background: var(--deep);
   transition: height 0.28s cubic-bezier(0.2, 0.8, 0.2, 1);

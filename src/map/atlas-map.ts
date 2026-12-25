@@ -110,12 +110,13 @@ export class AtlasMap {
       if (!this.map.hasImage('town')) this.map.addImage('town', drawTown(), { pixelRatio: 2 });
       this.addOceanLayers();
       this.places.add();
-      this.addRelief();
       this.ready = true;
       this.applyProjection();
       this.applyStatuses();
       this.firstView?.();
       this.firstView = undefined;
+      // Last, so that a phone without room for the picture still shows which route is selected.
+      this.addRelief();
     });
     this.stops = new StopLabels(this.map.getContainer());
     this.places = new PlaceNames(this.map, loadPlaces);

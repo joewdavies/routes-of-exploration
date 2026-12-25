@@ -453,6 +453,24 @@ test.describe('state', () => {
     await expect(page).not.toHaveURL(/names/);
   });
 
+  test('a route is still highlighted when the graphics come back without room for the relief', async ({ page }) => {
+    await page.goto('/?relief=on#test');
+    await page.waitForFunction(() => window.atlas?.map.getLayer('relief') && window.atlas.map.loaded());
+    await page.evaluate(async () => {
+      const real = WebGL2RenderingContext.prototype.getProgramParameter;
+      WebGL2RenderingContext.prototype.getProgramParameter = function (program, name) {
+        return this.getUniformLocation(program, 'u_strength') ? false : real.call(this, program, name);
+      };
+      const context = window.atlas.map.getCanvas().getContext('webgl2')!.getExtension('WEBGL_lose_context')!;
+      context.loseContext();
+      await new Promise((resolve) => setTimeout(resolve, 200));
+      context.restoreContext();
+    });
+    await page.waitForTimeout(1500);
+    await page.locator('.list button', { hasText: 'Challenger' }).click();
+    await expect.poll(() => page.evaluate(() => window.atlas.map.queryRenderedFeatures({ layers: ['selected-solid'] }).some((f) => f.state.status === 'selected'))).toBe(true);
+  });
+
   test('says so when the relief cannot be downloaded', async ({ page }) => {
     await page.route('**/relief.webp', (r) => r.abort());
     await visit(page, '?relief=on');
@@ -548,6 +566,22 @@ test.describe('touch', () => {
     await page.mouse.move(120, 200, { steps: 4 });
     await expect(choice(page)).toHaveCount(0);
     await page.mouse.up();
+  });
+
+  test('nothing pushes the top of the panel out of sight', async ({ page }) => {
+    await page.setViewportSize(PHONE);
+    await page.goto('/?expedition=challenger-expedition-1872');
+    const panel = page.locator('#panel');
+    await expect(panel).toHaveClass('panel open');
+    await page.locator('.handle').click();
+    await page.locator('.handle').click();
+    await expect(panel).toHaveClass('panel');
+    // Going back puts the focus on a line below the edge of the closed panel.
+    await page.locator('.back').click();
+    await expect(page.locator('.count')).toBeFocused();
+    expect(await panel.evaluate((e) => [e.scrollTop, (e.scrollTop = 20, e.scrollTop)])).toEqual([0, 0]);
+    // The search box has to be at the top before the keyboard comes.
+    expect(await page.locator('#search').evaluate((e) => (e.focus(), document.querySelector('#panel')!.getBoundingClientRect().top))).toBe(46);
   });
 
   test('the text scrolls with the map in view, and only the top of the panel resizes it', async ({ page, browserName }) => {
