@@ -216,8 +216,8 @@
           "lon": -22.17,
           "lat": 14.1,
           "basis": "logged",
-          "date": "1768-09-30",
-          "ref": "Journal, 30 September 1768"
+          "date": "1768-10-01",
+          "ref": "Journal, 1 October 1768"
         },
         {
           "lon": -22.17,
@@ -1746,8 +1746,8 @@
           "lon": 171.87,
           "lat": -47.87,
           "basis": "derived",
-          "date": "1770-02-28",
-          "ref": "Journal, 28 February 1770",
+          "date": "1770-03-01",
+          "ref": "Journal, 1 March 1770",
           "note": "Logged noon latitude and longitude east of Cape Saunders, applied to its Wikidata longitude.",
           "coordSource": "wikidata"
         },

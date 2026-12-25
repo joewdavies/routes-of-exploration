@@ -635,7 +635,7 @@
         },
         {
           "lon": -155.988,
-          "lat": 52.1,
+          "lat": 52.267,
           "basis": "derived",
           "date": "1741-08-22",
           "note": "Latitude as printed in the St Paul journal. Its longitude is dead reckoning east of the Vaua lighthouse at Avacha, which fell behind by up to 12 degrees; corrected here by interpolating the error between landfalls.",
@@ -643,7 +643,7 @@
         },
         {
           "lon": -156.202,
-          "lat": 52.083,
+          "lat": 52.25,
           "basis": "derived",
           "date": "1741-08-23",
           "note": "Latitude as printed in the St Paul journal. Its longitude is dead reckoning east of the Vaua lighthouse at Avacha, which fell behind by up to 12 degrees; corrected here by interpolating the error between landfalls.",

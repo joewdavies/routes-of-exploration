@@ -569,8 +569,8 @@
           "lat": -42.86,
           "basis": "gazetteer",
           "place": "Blackman Bay",
-          "date": "1642-12-05",
-          "ref": "Tasman's journal in Burney (1813), 5 December",
+          "date": "1642-12-04",
+          "ref": "Journal (Heeres 1898), 4 December 1642",
           "coordSource": "wikidata"
         },
         {
@@ -1308,12 +1308,31 @@
         },
         {
           "lon": 146.45,
-          "lat": -4.5,
+          "lat": -5.067,
           "basis": "derived",
           "place": "North coast of New Guinea",
           "date": "1643-04-20",
           "note": "Position converted from the journal, which counts longitude east from the Peak of Tenerife (16 degrees 46 minutes west of Greenwich); it is dead reckoning and can be some degrees out.",
           "ref": "Tasman's journal in Burney (1813), 20 April"
+        },
+        {
+          "lon": 146.0,
+          "lat": -4.875,
+          "basis": "shaping"
+        },
+        {
+          "lon": 145.5,
+          "lat": -4.5,
+          "basis": "derived",
+          "date": "1643-04-21",
+          "note": "Latitude as printed in Tasman's journal. Longitude from the same entry: the mainland 1½ Dutch miles to the south-west and Schouten's high island (Manam) 8 miles to the north-west.",
+          "ref": "Journal (Heeres 1898), 21 April 1643",
+          "source": "heeres"
+        },
+        {
+          "lon": 144.75,
+          "lat": -3.75,
+          "basis": "shaping"
         },
         {
           "lon": 143.841,
@@ -1334,7 +1353,7 @@
           "source": "heeres"
         },
         {
-          "lon": 140.016,
+          "lon": 139.05,
           "lat": -2.183,
           "basis": "derived",
           "place": "Moa and Jamna",

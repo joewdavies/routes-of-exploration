@@ -398,13 +398,18 @@
           "coordSource": "wikidata"
         },
         {
-          "lon": 39.667,
-          "lat": -4.05,
+          "lon": 40.125,
+          "lat": -4.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": 39.083,
+          "lat": -5.217,
           "basis": "gazetteer",
-          "place": "Shoals of São Rafael, near Mombasa",
+          "place": "Shoals of São Rafael, off Mtangata",
           "date": "1499-01-13",
           "note": "Burned one ship, having too few fit men to sail three.",
-          "ref": "Journal (Ravenstein), 13 January",
+          "ref": "Journal (Ravenstein), 13 January, and note 2 on p. 33",
           "coordSource": "wikidata",
           "stop": true
         }
@@ -417,10 +422,10 @@
       "source": "journal",
       "waypoints": [
         {
-          "lon": 39.667,
-          "lat": -4.05,
+          "lon": 39.083,
+          "lat": -5.217,
           "basis": "gazetteer",
-          "place": "Near Mombasa",
+          "place": "Off Mtangata",
           "date": "1499-01-27",
           "ref": "Journal (Ravenstein), 27 January",
           "coordSource": "wikidata"

@@ -394,16 +394,15 @@
           "ref": "Victory Point record, McClintock ch. XV (party left the ships 24 May 1847)"
         },
         {
-          "lon": -98.301,
-          "lat": 69.668,
-          "basis": "gazetteer",
+          "lon": -98.683,
+          "lat": 69.695,
+          "basis": "derived",
           "date": "1847-05-28",
           "place": "Point Victory",
           "note": "Lieutenant Graham Gore left the ships on 24 May with six men and deposited a note reporting all well. Franklin died on 11 June.",
           "stop": true,
-          "ref": "Victory Point record, McClintock ch. XV",
-          "source": "mcclintock",
-          "coordSource": "wikidata"
+          "ref": "McClintock ch. XV: 4 miles north of the cairn at 69°37′42″ N, 98°41′ W",
+          "source": "mcclintock"
         }
       ]
     },

@@ -2567,7 +2567,7 @@
           "lat": 22.278,
           "basis": "gazetteer",
           "place": "Hong Kong",
-          "date": "1874-12",
+          "date": "1874-11-16",
           "ref": "Wikipedia, reached December 1874",
           "source": "wp",
           "coordSource": "wikidata"
@@ -4670,14 +4670,6 @@
           "lon": -6.875,
           "lat": 43.875,
           "basis": "shaping"
-        },
-        {
-          "lon": -6.63,
-          "lat": 43.57,
-          "basis": "logged",
-          "date": "1876-05-21",
-          "ref": "Noon position in the transcribed log",
-          "source": "log"
         },
         {
           "lon": -9.38,

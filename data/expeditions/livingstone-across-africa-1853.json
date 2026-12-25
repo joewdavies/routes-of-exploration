@@ -888,7 +888,7 @@
           "lat": -9.133,
           "basis": "gazetteer",
           "place": "Golungo Alto",
-          "ref": "Missionary Travels, left 24 May",
+          "ref": "Missionary Travels, return through Golungo Alto, October 1854",
           "coordSource": "wikidata",
           "date": "1854-10"
         },
@@ -906,7 +906,7 @@
           "lat": -9.133,
           "basis": "gazetteer",
           "place": "Golungo Alto",
-          "ref": "Missionary Travels, left 24 May",
+          "ref": "Missionary Travels, return through Golungo Alto, October 1854",
           "coordSource": "wikidata"
         },
         {
@@ -991,7 +991,7 @@
         },
         {
           "lon": 20.967,
-          "lat": -12.381,
+          "lat": -10.381,
           "basis": "logged",
           "place": "Bango's village",
           "date": "1855",
@@ -2006,7 +2006,7 @@
           "ref": "Missionary Travels, appendix table of positions: Mazaro"
         },
         {
-          "lon": 36.667,
+          "lon": 36.936,
           "lat": -17.886,
           "basis": "logged",
           "place": "Quelimane",

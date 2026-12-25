@@ -1015,12 +1015,11 @@
           "ref": "Vol. II, diary, 29 March 1895"
         },
         {
-          "lon": 99.5,
+          "lon": 103.1,
           "lat": 85.983,
-          "basis": "derived",
+          "basis": "logged",
           "date": "1895-04-02",
-          "note": "Latitude printed; longitude estimated by us from the neighbouring observations.",
-          "ref": "Vol. II, diary, 3 April 1895"
+          "ref": "Vol. II, diary, 3 April 1895, and the note on 2 April"
         },
         {
           "lon": 98.783,

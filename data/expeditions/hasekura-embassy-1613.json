@@ -46,6 +46,12 @@
       "title": "Wikidata, coordinate locations (P625)",
       "url": "https://www.wikidata.org/",
       "licence": "CC0 1.0"
+    },
+    {
+      "id": "osm",
+      "title": "OpenStreetMap place data, searched through Nominatim",
+      "url": "https://www.openstreetmap.org/copyright",
+      "licence": "ODbL 1.0"
     }
   ],
   "legs": [
@@ -56,14 +62,14 @@
       "source": "wph",
       "waypoints": [
         {
-          "lon": 141.303,
-          "lat": 38.434,
+          "lon": 141.427,
+          "lat": 38.386,
           "basis": "gazetteer",
           "place": "Tsukinoura, near Ishinomaki",
           "date": "1613-10-28",
           "note": "About 180 people, Japanese and European, left in a new galleon.",
           "ref": "Wikipedia, Hasekura Tsunenaga, departure, 28 October 1613",
-          "coordSource": "wikidata",
+          "coordSource": "osm",
           "stop": true
         },
         {

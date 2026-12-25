@@ -1451,8 +1451,8 @@
           "basis": "shaping"
         },
         {
-          "lon": -62.967,
-          "lat": -40.783,
+          "lon": -62.783,
+          "lat": -41.032,
           "basis": "gazetteer",
           "place": "Mouth of the Rio Negro",
           "date": "1833-08-03",
@@ -2178,14 +2178,6 @@
           "lat": -33.2,
           "basis": "logged",
           "date": "1834-11-13",
-          "ref": "Noon position in the transcribed log",
-          "source": "log"
-        },
-        {
-          "lon": -76.52,
-          "lat": -31.9,
-          "basis": "logged",
-          "date": "1834-11-14",
           "ref": "Noon position in the transcribed log",
           "source": "log"
         },

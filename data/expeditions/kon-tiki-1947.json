@@ -186,14 +186,6 @@
           "source": "log"
         },
         {
-          "lon": -97.44,
-          "lat": -7.47,
-          "basis": "logged",
-          "date": "1947-05-26",
-          "ref": "Noon position in the transcribed log",
-          "source": "log"
-        },
-        {
           "lon": -96.5,
           "lat": -7.45,
           "basis": "logged",

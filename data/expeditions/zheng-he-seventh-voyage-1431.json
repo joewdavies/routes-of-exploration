@@ -144,7 +144,7 @@
           "lat": 25.963,
           "basis": "gazetteer",
           "place": "Changle",
-          "date": "1431-04-08",
+          "date": "1431-03-30",
           "note": "Waited months here for the winter monsoon.",
           "stop": true,
           "ref": "Qianwen ji, \"Xia Xiyang\"",
@@ -673,9 +673,9 @@
       ]
     },
     {
-      "id": "to-nanjing",
-      "mode": "river",
-      "certainty": "approximate",
+      "id": "to-beijing",
+      "mode": "land",
+      "certainty": "conjectural",
       "source": "zhu",
       "waypoints": [
         {
@@ -687,10 +687,10 @@
           "coordSource": "wikidata"
         },
         {
-          "lon": 118.779,
-          "lat": 32.061,
+          "lon": 116.408,
+          "lat": 39.904,
           "basis": "gazetteer",
-          "place": "Nanjing",
+          "place": "Beijing",
           "date": "1433-07-22",
           "note": "Reached the capital.",
           "stop": true,

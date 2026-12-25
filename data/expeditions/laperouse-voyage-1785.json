@@ -2323,260 +2323,243 @@
           "stop": true
         },
         {
-          "lon": -121.78,
+          "lon": -122.78,
           "lat": 35.74,
-          "basis": "derived",
+          "basis": "logged",
           "date": "1786-09-27",
-          "ref": "Noon position in the transcribed log",
-          "source": "log",
-          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
+          "source": "log"
         },
         {
-          "lon": -123.29,
+          "lon": -124.313,
           "lat": 34.2,
-          "basis": "derived",
+          "basis": "logged",
           "date": "1786-09-28",
-          "ref": "Noon position in the transcribed log",
-          "source": "log",
-          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
+          "source": "log"
         },
         {
-          "lon": -125.49,
+          "lon": -126.53,
           "lat": 32.73,
           "basis": "logged",
           "date": "1786-09-29",
-          "ref": "Noon position in the transcribed log",
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
           "source": "log"
         },
         {
-          "lon": -129.21,
+          "lon": -130.23,
           "lat": 29.4,
-          "basis": "derived",
+          "basis": "logged",
           "date": "1786-10-01",
-          "ref": "Noon position in the transcribed log",
-          "source": "log",
-          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
+          "source": "log"
         },
         {
-          "lon": -130.65,
+          "lon": -131.663,
           "lat": 28.65,
-          "basis": "derived",
+          "basis": "logged",
           "date": "1786-10-02",
-          "ref": "Noon position in the transcribed log",
-          "source": "log",
-          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
+          "source": "log"
         },
         {
-          "lon": -132.5,
+          "lon": -133.48,
           "lat": 27.9,
           "basis": "logged",
           "date": "1786-10-04",
-          "ref": "Noon position in the transcribed log",
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
           "source": "log"
         },
         {
-          "lon": -133.15,
+          "lon": -133.93,
           "lat": 27.48,
           "basis": "logged",
           "date": "1786-10-05",
-          "ref": "Noon position in the transcribed log",
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
           "source": "log"
         },
         {
-          "lon": -134.58,
+          "lon": -135.23,
           "lat": 27.58,
           "basis": "logged",
           "date": "1786-10-06",
-          "ref": "Noon position in the transcribed log",
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
           "source": "log"
         },
         {
-          "lon": -135.55,
+          "lon": -136.263,
           "lat": 27.92,
-          "basis": "derived",
+          "basis": "logged",
           "date": "1786-10-07",
-          "ref": "Noon position in the transcribed log",
-          "source": "log",
-          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
+          "source": "log"
         },
         {
-          "lon": -136.84,
+          "lon": -137.613,
           "lat": 28.05,
-          "basis": "derived",
+          "basis": "logged",
           "date": "1786-10-08",
-          "ref": "Noon position in the transcribed log",
-          "source": "log",
-          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
+          "source": "log"
         },
         {
-          "lon": -139.79,
+          "lon": -140.713,
           "lat": 28,
-          "basis": "derived",
+          "basis": "logged",
           "date": "1786-10-10",
-          "ref": "Noon position in the transcribed log",
-          "source": "log",
-          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
+          "source": "log"
         },
         {
-          "lon": -143.68,
+          "lon": -144.263,
           "lat": 27.74,
           "basis": "logged",
           "date": "1786-10-14",
-          "ref": "Noon position in the transcribed log",
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
           "source": "log"
         },
         {
-          "lon": -145.72,
+          "lon": -145.896,
           "lat": 27.87,
           "basis": "logged",
           "date": "1786-10-15",
-          "ref": "Noon position in the transcribed log",
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
           "source": "log"
         },
         {
-          "lon": -145.49,
+          "lon": -145.896,
           "lat": 27.91,
-          "basis": "derived",
+          "basis": "logged",
           "date": "1786-10-16",
-          "ref": "Noon position in the transcribed log",
-          "source": "log",
-          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
+          "source": "log"
         },
         {
-          "lon": -146.98,
+          "lon": -147.48,
           "lat": 27.74,
-          "basis": "derived",
+          "basis": "logged",
           "date": "1786-10-18",
-          "ref": "Noon position in the transcribed log",
-          "source": "log",
-          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
+          "source": "log"
         },
         {
-          "lon": -146.47,
+          "lon": -146.846,
           "lat": 28.03,
-          "basis": "derived",
+          "basis": "logged",
           "date": "1786-10-19",
-          "ref": "Noon position in the transcribed log",
-          "source": "log",
-          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
+          "source": "log"
         },
         {
-          "lon": -147.23,
+          "lon": -147.463,
           "lat": 27.62,
-          "basis": "derived",
+          "basis": "logged",
           "date": "1786-10-20",
-          "ref": "Noon position in the transcribed log",
-          "source": "log",
-          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
+          "source": "log"
         },
         {
-          "lon": -147.36,
+          "lon": -147.463,
           "lat": 27.74,
           "basis": "logged",
           "date": "1786-10-21",
-          "ref": "Noon position in the transcribed log",
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
           "source": "log"
         },
         {
-          "lon": -148.53,
+          "lon": -149.013,
           "lat": 28.12,
-          "basis": "derived",
+          "basis": "logged",
           "date": "1786-10-22",
-          "ref": "Noon position in the transcribed log",
-          "source": "log",
-          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
+          "source": "log"
         },
         {
-          "lon": -150.51,
+          "lon": -151.363,
           "lat": 27.77,
           "basis": "logged",
           "date": "1786-10-24",
-          "ref": "Noon position in the transcribed log",
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
           "source": "log"
         },
         {
-          "lon": -150.8,
+          "lon": -151.596,
           "lat": 27.46,
-          "basis": "derived",
+          "basis": "logged",
           "date": "1786-10-25",
-          "ref": "Noon position in the transcribed log",
-          "source": "log",
-          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
+          "source": "log"
         },
         {
-          "lon": -151.61,
+          "lon": -152.346,
           "lat": 27.4,
           "basis": "logged",
           "date": "1786-10-26",
-          "ref": "Noon position in the transcribed log",
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
           "source": "log"
         },
         {
-          "lon": -151.85,
+          "lon": -152.946,
           "lat": 27,
-          "basis": "derived",
+          "basis": "logged",
           "date": "1786-10-27",
-          "ref": "Noon position in the transcribed log",
-          "source": "log",
-          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
+          "source": "log"
         },
         {
-          "lon": -154.85,
+          "lon": -156.296,
           "lat": 26.87,
-          "basis": "derived",
+          "basis": "logged",
           "date": "1786-10-28",
-          "ref": "Noon position in the transcribed log",
-          "source": "log",
-          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
+          "source": "log"
         },
         {
-          "lon": -155.04,
+          "lon": -156.846,
           "lat": 27.15,
           "basis": "logged",
           "date": "1786-10-29",
-          "ref": "Noon position in the transcribed log",
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
           "source": "log"
         },
         {
-          "lon": -155.03,
+          "lon": -156.73,
           "lat": 26.33,
           "basis": "logged",
           "date": "1786-10-30",
-          "ref": "Noon position in the transcribed log",
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
           "source": "log"
         },
         {
-          "lon": -155.21,
+          "lon": -157.046,
           "lat": 26.45,
-          "basis": "derived",
+          "basis": "logged",
           "date": "1786-10-31",
-          "ref": "Noon position in the transcribed log",
-          "source": "log",
-          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
+          "source": "log"
         },
         {
-          "lon": -158.66,
+          "lon": -160.746,
           "lat": 24.5,
           "basis": "logged",
           "date": "1786-11-02",
-          "ref": "Noon position in the transcribed log",
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
           "source": "log"
         },
         {
-          "lon": -160.67,
+          "lon": -162.696,
           "lat": 24.07,
-          "basis": "derived",
+          "basis": "logged",
           "date": "1786-11-03",
-          "ref": "Noon position in the transcribed log",
-          "source": "log",
-          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
+          "source": "log"
         },
         {
-          "lon": -162.32,
+          "lon": -164.296,
           "lat": 23.48,
           "basis": "logged",
           "date": "1786-11-04",
-          "ref": "Noon position in the transcribed log",
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
           "source": "log"
         },
         {
@@ -2589,292 +2572,283 @@
           "coordSource": "wikidata"
         },
         {
-          "lon": -165.48,
+          "lon": -166.996,
           "lat": 23.56,
-          "basis": "derived",
+          "basis": "logged",
           "date": "1786-11-07",
-          "ref": "Noon position in the transcribed log",
-          "source": "log",
-          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
+          "source": "log"
         },
         {
-          "lon": -166.97,
+          "lon": -168.13,
           "lat": 22.87,
-          "basis": "derived",
+          "basis": "logged",
           "date": "1786-11-08",
-          "ref": "Noon position in the transcribed log",
-          "source": "log",
-          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
+          "source": "log"
         },
         {
-          "lon": -169.39,
+          "lon": -170.196,
           "lat": 21.52,
-          "basis": "derived",
+          "basis": "logged",
           "date": "1786-11-09",
-          "ref": "Noon position in the transcribed log",
-          "source": "log",
-          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
+          "source": "log"
         },
         {
-          "lon": -171.58,
+          "lon": -172.03,
           "lat": 21.18,
           "basis": "logged",
           "date": "1786-11-10",
-          "ref": "Noon position in the transcribed log",
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
           "source": "log"
         },
         {
-          "lon": -173.19,
+          "lon": -173.213,
           "lat": 21.11,
           "basis": "logged",
-          "date": "1786-11-12",
-          "ref": "Noon position in the transcribed log",
+          "date": "1786-11-11",
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
           "source": "log"
         },
         {
-          "lon": -172.93,
+          "lon": -173.646,
           "lat": 21.22,
-          "basis": "derived",
-          "date": "1786-11-13",
-          "ref": "Noon position in the transcribed log",
-          "source": "log",
-          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+          "basis": "logged",
+          "date": "1786-11-12",
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
+          "source": "log"
         },
         {
-          "lon": -174.14,
+          "lon": -175.546,
           "lat": 21.13,
           "basis": "logged",
-          "date": "1786-11-14",
-          "ref": "Noon position in the transcribed log",
+          "date": "1786-11-13",
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
           "source": "log"
         },
         {
-          "lon": -174.6,
+          "lon": -175.896,
           "lat": 20.78,
           "basis": "logged",
-          "date": "1786-11-15",
-          "ref": "Noon position in the transcribed log",
+          "date": "1786-11-14",
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
           "source": "log"
         },
         {
-          "lon": -175.84,
+          "lon": -176.196,
           "lat": 20.51,
           "basis": "logged",
-          "date": "1786-11-16",
-          "ref": "Noon position in the transcribed log",
+          "date": "1786-11-15",
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
           "source": "log"
         },
         {
-          "lon": -179.68,
+          "lon": -178.213,
           "lat": 20.22,
           "basis": "logged",
-          "date": "1786-11-17",
-          "ref": "Noon position in the transcribed log",
+          "date": "1786-11-16",
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
           "source": "log"
         },
         {
-          "lon": -179.08,
+          "lon": 179.187,
           "lat": 19.9,
           "basis": "logged",
           "date": "1786-11-18",
-          "ref": "Noon position in the transcribed log",
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
           "source": "log"
         },
         {
-          "lon": -179.66,
+          "lon": 178.537,
           "lat": 19.47,
           "basis": "logged",
           "date": "1786-11-19",
-          "ref": "Noon position in the transcribed log",
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
           "source": "log"
         },
         {
-          "lon": 179.27,
+          "lon": 177.587,
           "lat": 19.6,
           "basis": "logged",
           "date": "1786-11-20",
-          "ref": "Noon position in the transcribed log",
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
           "source": "log"
         },
         {
-          "lon": 178.41,
+          "lon": 176.637,
           "lat": 19.95,
           "basis": "logged",
           "date": "1786-11-21",
-          "ref": "Noon position in the transcribed log",
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
           "source": "log"
         },
         {
-          "lon": 177.52,
+          "lon": 175.937,
           "lat": 20.13,
           "basis": "logged",
           "date": "1786-11-22",
-          "ref": "Noon position in the transcribed log",
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
           "source": "log"
         },
         {
-          "lon": 176.52,
+          "lon": 175.037,
           "lat": 19.5,
           "basis": "logged",
           "date": "1786-11-23",
-          "ref": "Noon position in the transcribed log",
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
           "source": "log"
         },
         {
-          "lon": 175.88,
+          "lon": 174.387,
           "lat": 19.68,
-          "basis": "derived",
+          "basis": "logged",
           "date": "1786-11-24",
-          "ref": "Noon position in the transcribed log",
-          "source": "log",
-          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
+          "source": "log"
         },
         {
-          "lon": 174.87,
+          "lon": 173.37,
           "lat": 20.65,
           "basis": "logged",
           "date": "1786-11-25",
-          "ref": "Noon position in the transcribed log",
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
           "source": "log"
         },
         {
-          "lon": 173.84,
+          "lon": 172.304,
           "lat": 20.49,
           "basis": "logged",
           "date": "1786-11-26",
-          "ref": "Noon position in the transcribed log",
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
           "source": "log"
         },
         {
-          "lon": 172.36,
+          "lon": 170.637,
           "lat": 20.73,
           "basis": "logged",
           "date": "1786-11-27",
-          "ref": "Noon position in the transcribed log",
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
           "source": "log"
         },
         {
-          "lon": 170.49,
+          "lon": 168.97,
           "lat": 20.3,
           "basis": "logged",
           "date": "1786-11-28",
-          "ref": "Noon position in the transcribed log",
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
           "source": "log"
         },
         {
-          "lon": 168.81,
+          "lon": 167.404,
           "lat": 20.64,
           "basis": "logged",
           "date": "1786-11-29",
-          "ref": "Noon position in the transcribed log",
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
           "source": "log"
         },
         {
-          "lon": 167.37,
+          "lon": 166.02,
           "lat": 20.44,
           "basis": "logged",
           "date": "1786-11-30",
-          "ref": "Noon position in the transcribed log",
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
           "source": "log"
         },
         {
-          "lon": 166.76,
+          "lon": 165.354,
           "lat": 20.84,
           "basis": "logged",
           "date": "1786-12-01",
-          "ref": "Noon position in the transcribed log",
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
           "source": "log"
         },
         {
-          "lon": 166.24,
+          "lon": 164.804,
           "lat": 21.57,
-          "basis": "derived",
+          "basis": "logged",
           "date": "1786-12-02",
-          "ref": "Noon position in the transcribed log",
-          "source": "log",
-          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
+          "source": "log"
         },
         {
-          "lon": 165.83,
+          "lon": 164.354,
           "lat": 20.79,
-          "basis": "derived",
+          "basis": "logged",
           "date": "1786-12-03",
-          "ref": "Noon position in the transcribed log",
-          "source": "log",
-          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
+          "source": "log"
         },
         {
-          "lon": 164.24,
+          "lon": 162.737,
           "lat": 20.77,
           "basis": "logged",
           "date": "1786-12-04",
-          "ref": "Noon position in the transcribed log",
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
           "source": "log"
         },
         {
-          "lon": 162.18,
+          "lon": 160.654,
           "lat": 20.99,
           "basis": "logged",
           "date": "1786-12-05",
-          "ref": "Noon position in the transcribed log",
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
           "source": "log"
         },
         {
-          "lon": 160.42,
+          "lon": 158.737,
           "lat": 20.97,
           "basis": "logged",
           "date": "1786-12-06",
-          "ref": "Noon position in the transcribed log",
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
           "source": "log"
         },
         {
-          "lon": 159.66,
+          "lon": 158.237,
           "lat": 21.38,
-          "basis": "derived",
+          "basis": "logged",
           "date": "1786-12-07",
-          "ref": "Noon position in the transcribed log",
-          "source": "log",
-          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
+          "source": "log"
         },
         {
-          "lon": 158.19,
+          "lon": 157.037,
           "lat": 21.32,
           "basis": "logged",
           "date": "1786-12-08",
-          "ref": "Noon position in the transcribed log",
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
           "source": "log"
         },
         {
-          "lon": 155.94,
+          "lon": 155.004,
           "lat": 20.82,
           "basis": "logged",
           "date": "1786-12-09",
-          "ref": "Noon position in the transcribed log",
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
           "source": "log"
         },
         {
-          "lon": 154.18,
+          "lon": 153.154,
           "lat": 20.94,
-          "basis": "derived",
+          "basis": "logged",
           "date": "1786-12-10",
-          "ref": "Noon position in the transcribed log",
-          "source": "log",
-          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
+          "source": "log"
         },
         {
-          "lon": 150.5,
+          "lon": 149.42,
           "lat": 20.47,
           "basis": "logged",
           "date": "1786-12-12",
-          "ref": "Noon position in the transcribed log",
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
           "source": "log"
         },
         {
-          "lon": 147.61,
+          "lon": 146.887,
           "lat": 20.25,
           "basis": "logged",
           "date": "1786-12-14",
-          "ref": "Noon position in the transcribed log",
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
           "source": "log"
         },
         {
@@ -2887,113 +2861,100 @@
           "coordSource": "wikidata"
         },
         {
-          "lon": 143.31,
+          "lon": 141.904,
           "lat": 20.03,
           "basis": "logged",
           "date": "1786-12-18",
-          "ref": "Noon position in the transcribed log",
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
           "source": "log"
         },
         {
-          "lon": 142.8,
+          "lon": 141.37,
           "lat": 19.81,
           "basis": "logged",
           "date": "1786-12-19",
-          "ref": "Noon position in the transcribed log",
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
           "source": "log"
         },
         {
-          "lon": 139.96,
+          "lon": 138.604,
           "lat": 19.61,
           "basis": "logged",
           "date": "1786-12-21",
-          "ref": "Noon position in the transcribed log",
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
           "source": "log"
         },
         {
-          "lon": 138.66,
+          "lon": 137.054,
           "lat": 19.97,
           "basis": "logged",
           "date": "1786-12-22",
-          "ref": "Noon position in the transcribed log",
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
           "source": "log"
         },
         {
-          "lon": 136.98,
+          "lon": 135.454,
           "lat": 20.14,
-          "basis": "derived",
+          "basis": "logged",
           "date": "1786-12-23",
-          "ref": "Noon position in the transcribed log",
-          "source": "log",
-          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
+          "source": "log"
         },
         {
-          "lon": 134.21,
+          "lon": 132.77,
           "lat": 20.69,
-          "basis": "derived",
+          "basis": "logged",
           "date": "1786-12-24",
-          "ref": "Noon position in the transcribed log",
-          "source": "log",
-          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
+          "source": "log"
         },
         {
-          "lon": 129.38,
+          "lon": 127.87,
           "lat": 20.39,
-          "basis": "derived",
+          "basis": "logged",
           "date": "1786-12-26",
-          "ref": "Noon position in the transcribed log",
-          "source": "log",
-          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
+          "source": "log"
         },
         {
-          "lon": 127.41,
+          "lon": 125.754,
           "lat": 21.22,
           "basis": "logged",
           "date": "1786-12-27",
-          "ref": "Noon position in the transcribed log",
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
           "source": "log"
         },
         {
-          "lon": 125.14,
+          "lon": 123.87,
           "lat": 21.13,
           "basis": "logged",
           "date": "1786-12-28",
-          "ref": "Noon position in the transcribed log",
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
           "source": "log"
         },
         {
-          "lon": 122.76,
+          "lon": 121.004,
           "lat": 21.31,
           "basis": "logged",
           "date": "1786-12-30",
-          "ref": "Noon position in the transcribed log",
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
           "source": "log"
         },
         {
-          "lon": 120.54,
+          "lon": 118.654,
           "lat": 22.33,
-          "basis": "derived",
+          "basis": "logged",
           "date": "1786-12-31",
-          "ref": "Noon position in the transcribed log",
-          "source": "log",
-          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
+          "source": "log"
         },
         {
-          "lon": 118.26,
+          "lon": 116.237,
           "lat": 22.32,
           "basis": "logged",
           "date": "1787-01-01",
-          "ref": "Noon position in the transcribed log",
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
           "source": "log"
-        },
-        {
-          "lon": 116.39,
-          "lat": 22.11,
-          "basis": "derived",
-          "date": "1787-01-03",
-          "ref": "Noon position in the transcribed log",
-          "source": "log",
-          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
         },
         {
           "lon": 113.538,
@@ -3041,7 +3002,7 @@
           "lon": 120.25,
           "lat": 14.4,
           "basis": "derived",
-          "date": "1787-03-11",
+          "date": "1787-04-11",
           "ref": "Noon position in the transcribed log",
           "source": "log",
           "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
@@ -3055,7 +3016,7 @@
           "lon": 119.67,
           "lat": 16.38,
           "basis": "logged",
-          "date": "1787-03-13",
+          "date": "1787-04-13",
           "ref": "Noon position in the transcribed log",
           "source": "log"
         },
@@ -3063,7 +3024,7 @@
           "lon": 120.04,
           "lat": 16.78,
           "basis": "logged",
-          "date": "1787-03-14",
+          "date": "1787-04-14",
           "ref": "Noon position in the transcribed log",
           "source": "log"
         },
@@ -3071,7 +3032,7 @@
           "lon": 120.03,
           "lat": 17.02,
           "basis": "logged",
-          "date": "1787-03-15",
+          "date": "1787-04-15",
           "ref": "Noon position in the transcribed log",
           "source": "log"
         },
@@ -3079,7 +3040,7 @@
           "lon": 120.34,
           "lat": 17.47,
           "basis": "logged",
-          "date": "1787-03-16",
+          "date": "1787-04-16",
           "ref": "Noon position in the transcribed log",
           "source": "log"
         },
@@ -3087,7 +3048,7 @@
           "lon": 120.07,
           "lat": 18.15,
           "basis": "logged",
-          "date": "1787-03-17",
+          "date": "1787-04-17",
           "ref": "Noon position in the transcribed log",
           "source": "log"
         },
@@ -3095,7 +3056,7 @@
           "lon": 119.99,
           "lat": 20.98,
           "basis": "logged",
-          "date": "1787-03-19",
+          "date": "1787-04-19",
           "ref": "Noon position in the transcribed log",
           "source": "log"
         },
@@ -3103,7 +3064,7 @@
           "lon": 119.4,
           "lat": 21.63,
           "basis": "derived",
-          "date": "1787-03-21",
+          "date": "1787-04-21",
           "ref": "Noon position in the transcribed log",
           "source": "log",
           "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
@@ -3112,7 +3073,7 @@
           "lon": 119.58,
           "lat": 22.03,
           "basis": "logged",
-          "date": "1787-03-22",
+          "date": "1787-04-22",
           "ref": "Noon position in the transcribed log",
           "source": "log"
         },
@@ -3120,7 +3081,7 @@
           "lon": 119.93,
           "lat": 22.03,
           "basis": "derived",
-          "date": "1787-03-23",
+          "date": "1787-04-23",
           "ref": "Noon position in the transcribed log",
           "source": "log",
           "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
@@ -3129,7 +3090,7 @@
           "lon": 120.36,
           "lat": 22.4,
           "basis": "logged",
-          "date": "1787-03-24",
+          "date": "1787-04-24",
           "ref": "Noon position in the transcribed log",
           "source": "log"
         },
@@ -3137,7 +3098,7 @@
           "lon": 118.99,
           "lat": 22.93,
           "basis": "logged",
-          "date": "1787-03-26",
+          "date": "1787-04-26",
           "ref": "Noon position in the transcribed log",
           "source": "log"
         },
@@ -3145,7 +3106,7 @@
           "lon": 120.32,
           "lat": 22.53,
           "basis": "logged",
-          "date": "1787-03-27",
+          "date": "1787-04-27",
           "ref": "Noon position in the transcribed log",
           "source": "log"
         },
@@ -3153,7 +3114,7 @@
           "lon": 120.04,
           "lat": 22.87,
           "basis": "logged",
-          "date": "1787-03-28",
+          "date": "1787-04-28",
           "ref": "Noon position in the transcribed log",
           "source": "log"
         },
@@ -3161,7 +3122,7 @@
           "lon": 120.09,
           "lat": 23.4,
           "basis": "derived",
-          "date": "1787-03-29",
+          "date": "1787-04-29",
           "ref": "Noon position in the transcribed log",
           "source": "log",
           "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
@@ -3170,7 +3131,7 @@
           "lon": 120.14,
           "lat": 22.15,
           "basis": "derived",
-          "date": "1787-03-30",
+          "date": "1787-04-30",
           "ref": "Noon position in the transcribed log",
           "source": "log",
           "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
@@ -3780,423 +3741,388 @@
           "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
         },
         {
-          "lon": 159.34,
+          "lon": 159.337,
           "lat": 51.3,
           "basis": "logged",
           "date": "1787-10-01",
-          "ref": "Noon position in the transcribed log",
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
           "source": "log"
         },
         {
-          "lon": 160.06,
+          "lon": 160.054,
           "lat": 49.74,
           "basis": "logged",
           "date": "1787-10-02",
-          "ref": "Noon position in the transcribed log",
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
           "source": "log"
         },
         {
-          "lon": 160.12,
+          "lon": 160.104,
           "lat": 47.94,
           "basis": "logged",
           "date": "1787-10-03",
-          "ref": "Noon position in the transcribed log",
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
           "source": "log"
         },
         {
-          "lon": 160.87,
+          "lon": 161.166,
           "lat": 44.71,
           "basis": "logged",
           "date": "1787-10-05",
-          "ref": "Noon position in the transcribed log",
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
           "source": "log"
         },
         {
-          "lon": 162.02,
+          "lon": 161.945,
           "lat": 43.27,
           "basis": "logged",
           "date": "1787-10-06",
-          "ref": "Noon position in the transcribed log",
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
           "source": "log"
         },
         {
-          "lon": 164.26,
+          "lon": 164.123,
           "lat": 43.29,
           "basis": "logged",
           "date": "1787-10-08",
-          "ref": "Noon position in the transcribed log",
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
           "source": "log"
         },
         {
-          "lon": 165.01,
+          "lon": 164.84,
           "lat": 41.39,
           "basis": "logged",
           "date": "1787-10-09",
-          "ref": "Noon position in the transcribed log",
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
           "source": "log"
         },
         {
-          "lon": 165.03,
+          "lon": 164.812,
           "lat": 40.44,
           "basis": "logged",
           "date": "1787-10-10",
-          "ref": "Noon position in the transcribed log",
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
           "source": "log"
         },
         {
-          "lon": 165.93,
+          "lon": 165.604,
           "lat": 38.76,
           "basis": "logged",
           "date": "1787-10-12",
-          "ref": "Noon position in the transcribed log",
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
           "source": "log"
         },
         {
-          "lon": 166.97,
+          "lon": 166.637,
           "lat": 38.77,
           "basis": "logged",
           "date": "1787-10-13",
-          "ref": "Noon position in the transcribed log",
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
           "source": "log"
         },
         {
-          "lon": 167,
+          "lon": 166.574,
           "lat": 38.08,
           "basis": "logged",
           "date": "1787-10-14",
-          "ref": "Noon position in the transcribed log",
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
           "source": "log"
         },
         {
-          "lon": 168.66,
+          "lon": 168.187,
           "lat": 37.61,
           "basis": "logged",
           "date": "1787-10-15",
-          "ref": "Noon position in the transcribed log",
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
           "source": "log"
         },
         {
-          "lon": 176.12,
+          "lon": 175.443,
           "lat": 37.41,
           "basis": "logged",
           "date": "1787-10-19",
-          "ref": "Noon position in the transcribed log",
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
           "source": "log"
         },
         {
-          "lon": 178.59,
+          "lon": 177.886,
           "lat": 37.25,
           "basis": "logged",
           "date": "1787-10-20",
-          "ref": "Noon position in the transcribed log",
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
           "source": "log"
         },
         {
-          "lon": 179.86,
+          "lon": -179.996,
           "lat": 37.07,
           "basis": "logged",
-          "date": "1787-10-22",
-          "ref": "Noon position in the transcribed log",
+          "date": "1787-10-21",
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
           "source": "log"
         },
         {
-          "lon": -178.57,
+          "lon": -178.134,
           "lat": 37.32,
           "basis": "logged",
-          "date": "1787-10-23",
-          "ref": "Noon position in the transcribed log",
+          "date": "1787-10-22",
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
           "source": "log"
         },
         {
-          "lon": -177.45,
+          "lon": -178.295,
           "lat": 36.11,
           "basis": "logged",
-          "date": "1787-10-24",
-          "ref": "Noon position in the transcribed log",
+          "date": "1787-10-23",
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
           "source": "log"
         },
         {
-          "lon": -175.98,
+          "lon": -176.845,
           "lat": 35.75,
           "basis": "logged",
-          "date": "1787-10-25",
-          "ref": "Noon position in the transcribed log",
+          "date": "1787-10-24",
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
           "source": "log"
         },
         {
-          "lon": -175.11,
+          "lon": -175.998,
           "lat": 34.93,
-          "basis": "derived",
-          "date": "1787-10-26",
-          "ref": "Noon position in the transcribed log",
-          "source": "log",
-          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+          "basis": "logged",
+          "date": "1787-10-25",
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
+          "source": "log"
         },
         {
-          "lon": -172.9,
+          "lon": -173.807,
           "lat": 31.52,
           "basis": "logged",
-          "date": "1787-10-29",
-          "ref": "Noon position in the transcribed log",
+          "date": "1787-10-28",
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
           "source": "log"
         },
         {
-          "lon": -173.03,
+          "lon": -173.93,
           "lat": 29.62,
           "basis": "logged",
-          "date": "1787-10-30",
-          "ref": "Noon position in the transcribed log",
+          "date": "1787-10-29",
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
           "source": "log"
         },
         {
-          "lon": -173.81,
-          "lat": 27,
-          "basis": "logged",
-          "date": "1787-11-01",
-          "ref": "Noon position in the transcribed log",
-          "source": "log"
-        },
-        {
-          "lon": -172.38,
+          "lon": -173.3,
           "lat": 26.44,
           "basis": "logged",
-          "date": "1787-11-02",
-          "ref": "Noon position in the transcribed log",
+          "date": "1787-11-01",
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
           "source": "log"
         },
         {
-          "lon": -172.46,
+          "lon": -173.284,
           "lat": 26.36,
           "basis": "logged",
-          "date": "1787-11-03",
-          "ref": "Noon position in the transcribed log",
+          "date": "1787-11-02",
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
           "source": "log"
         },
         {
-          "lon": -172.43,
+          "lon": -173.363,
           "lat": 25.21,
           "basis": "logged",
-          "date": "1787-11-04",
-          "ref": "Noon position in the transcribed log",
+          "date": "1787-11-03",
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
           "source": "log"
         },
         {
-          "lon": -172.71,
+          "lon": -173.643,
           "lat": 23.67,
           "basis": "logged",
-          "date": "1787-11-05",
-          "ref": "Noon position in the transcribed log",
+          "date": "1787-11-04",
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
           "source": "log"
         },
         {
-          "lon": -172.88,
+          "lon": -173.826,
           "lat": 21.65,
-          "basis": "derived",
-          "date": "1787-11-06",
-          "ref": "Noon position in the transcribed log",
-          "source": "log",
-          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+          "basis": "logged",
+          "date": "1787-11-05",
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
+          "source": "log"
         },
         {
-          "lon": -172.75,
+          "lon": -173.702,
           "lat": 17.9,
           "basis": "logged",
-          "date": "1787-11-08",
-          "ref": "Noon position in the transcribed log",
+          "date": "1787-11-07",
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
           "source": "log"
         },
         {
-          "lon": -172.79,
+          "lon": -173.756,
           "lat": 12.93,
-          "basis": "derived",
-          "date": "1787-11-11",
-          "ref": "Noon position in the transcribed log",
-          "source": "log",
-          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
-        },
-        {
-          "lon": -172.12,
-          "lat": 7.63,
-          "basis": "derived",
-          "date": "1787-11-15",
-          "ref": "Noon position in the transcribed log",
-          "source": "log",
-          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
-        },
-        {
-          "lon": -171.9,
-          "lat": 4.52,
           "basis": "logged",
-          "date": "1787-11-17",
-          "ref": "Noon position in the transcribed log",
+          "date": "1787-11-10",
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
           "source": "log"
         },
         {
-          "lon": -171.62,
+          "lon": -173.117,
+          "lat": 7.63,
+          "basis": "logged",
+          "date": "1787-11-14",
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
+          "source": "log"
+        },
+        {
+          "lon": -172.915,
+          "lat": 4.52,
+          "basis": "derived",
+          "date": "1787-11-16",
+          "ref": "Table of the Boussole's route, printed latitude; longitude between the days before and after",
+          "source": "log",
+          "note": "Latitude as printed; longitude between the days before and after."
+        },
+        {
+          "lon": -172.814,
           "lat": 3.66,
           "basis": "logged",
-          "date": "1787-11-18",
-          "ref": "Noon position in the transcribed log",
+          "date": "1787-11-17",
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
           "source": "log"
         },
         {
-          "lon": -172.56,
+          "lon": -173.594,
           "lat": 3.15,
           "basis": "logged",
-          "date": "1787-11-19",
-          "ref": "Noon position in the transcribed log",
+          "date": "1787-11-18",
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
           "source": "log"
         },
         {
-          "lon": -172.98,
+          "lon": -174.027,
           "lat": 2.07,
           "basis": "logged",
-          "date": "1787-11-20",
-          "ref": "Noon position in the transcribed log",
+          "date": "1787-11-19",
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
           "source": "log"
         },
         {
-          "lon": -173.19,
+          "lon": -174.257,
           "lat": -0.57,
           "basis": "logged",
-          "date": "1787-11-22",
-          "ref": "Noon position in the transcribed log",
+          "date": "1787-11-21",
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
           "source": "log"
         },
         {
-          "lon": -172.41,
+          "lon": -173.504,
           "lat": -2.79,
           "basis": "logged",
-          "date": "1787-11-24",
-          "ref": "Noon position in the transcribed log",
+          "date": "1787-11-23",
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
           "source": "log"
         },
         {
-          "lon": -170.98,
+          "lon": -172.092,
           "lat": -3.78,
           "basis": "logged",
           "date": "1787-11-25",
-          "ref": "Noon position in the transcribed log",
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
           "source": "log"
         },
         {
-          "lon": -170.42,
+          "lon": -171.546,
           "lat": -3.87,
           "basis": "logged",
           "date": "1787-11-26",
-          "ref": "Noon position in the transcribed log",
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
           "source": "log"
         },
         {
-          "lon": -169.53,
+          "lon": -170.697,
           "lat": -5.42,
           "basis": "logged",
           "date": "1787-11-28",
-          "ref": "Noon position in the transcribed log",
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
           "source": "log"
         },
         {
-          "lon": -167.09,
+          "lon": -168.316,
           "lat": -8.98,
           "basis": "logged",
           "date": "1787-12-01",
-          "ref": "Noon position in the transcribed log",
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
           "source": "log"
         },
         {
-          "lon": -166.57,
+          "lon": -167.81,
           "lat": -10.44,
           "basis": "logged",
           "date": "1787-12-02",
-          "ref": "Noon position in the transcribed log",
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
           "source": "log"
         },
         {
-          "lon": -166.52,
+          "lon": -167.78,
           "lat": -11.58,
           "basis": "logged",
           "date": "1787-12-03",
-          "ref": "Noon position in the transcribed log",
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
           "source": "log"
         },
         {
-          "lon": -166.34,
+          "lon": -167.627,
           "lat": -12.17,
           "basis": "logged",
           "date": "1787-12-04",
-          "ref": "Noon position in the transcribed log",
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
           "source": "log"
         },
         {
-          "lon": -166.81,
+          "lon": -168.111,
           "lat": -12.7,
           "basis": "logged",
           "date": "1787-12-05",
-          "ref": "Noon position in the transcribed log",
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
           "source": "log"
         },
         {
-          "lon": -167.12,
+          "lon": -168.446,
           "lat": -13.32,
           "basis": "logged",
           "date": "1787-12-06",
-          "ref": "Noon position in the transcribed log",
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
           "source": "log"
         },
         {
-          "lon": -167.76,
+          "lon": -169.115,
           "lat": -14.12,
           "basis": "logged",
           "date": "1787-12-07",
-          "ref": "Noon position in the transcribed log",
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
           "source": "log"
         },
         {
-          "lon": -168.6,
+          "lon": -169.972,
           "lat": -13.98,
           "basis": "logged",
           "date": "1787-12-08",
-          "ref": "Noon position in the transcribed log",
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
           "source": "log"
         },
         {
-          "lon": -168.77,
+          "lon": -170.166,
           "lat": -14.21,
           "basis": "logged",
           "date": "1787-12-09",
-          "ref": "Noon position in the transcribed log",
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
           "source": "log"
         },
         {
-          "lon": -169,
+          "lon": -170.447,
           "lat": -14.28,
           "basis": "logged",
           "date": "1787-12-11",
-          "ref": "Noon position in the transcribed log",
-          "source": "log"
-        },
-        {
-          "lon": -169.93,
-          "lat": -13.56,
-          "basis": "logged",
-          "date": "1787-12-15",
-          "ref": "Noon position in the transcribed log",
-          "source": "log"
-        },
-        {
-          "lon": -170.39,
-          "lat": -13.34,
-          "basis": "logged",
-          "date": "1787-12-16",
-          "ref": "Noon position in the transcribed log",
-          "source": "log"
-        },
-        {
-          "lon": -170.89,
-          "lat": -13.41,
-          "basis": "logged",
-          "date": "1787-12-17",
-          "ref": "Noon position in the transcribed log",
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
           "source": "log"
         },
         {
@@ -4212,67 +4138,91 @@
           "stop": true
         },
         {
-          "lon": -171.77,
+          "lon": -171.474,
+          "lat": -13.56,
+          "basis": "logged",
+          "date": "1787-12-15",
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
+          "source": "log"
+        },
+        {
+          "lon": -171.958,
+          "lat": -13.34,
+          "basis": "logged",
+          "date": "1787-12-16",
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
+          "source": "log"
+        },
+        {
+          "lon": -172.482,
+          "lat": -13.41,
+          "basis": "logged",
+          "date": "1787-12-17",
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
+          "source": "log"
+        },
+        {
+          "lon": -173.451,
           "lat": -14.37,
           "basis": "logged",
-          "date": "1787-12-20",
-          "ref": "Noon position in the transcribed log",
+          "date": "1787-12-19",
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
           "source": "log"
         },
         {
-          "lon": -172.19,
+          "lon": -173.899,
           "lat": -14.8,
           "basis": "logged",
-          "date": "1787-12-21",
-          "ref": "Noon position in the transcribed log",
+          "date": "1787-12-20",
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
           "source": "log"
         },
         {
-          "lon": -172.4,
+          "lon": -174.145,
           "lat": -15.44,
           "basis": "logged",
-          "date": "1787-12-22",
-          "ref": "Noon position in the transcribed log",
+          "date": "1787-12-21",
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
           "source": "log"
         },
         {
-          "lon": -172.13,
+          "lon": -173.934,
           "lat": -16.06,
           "basis": "logged",
-          "date": "1787-12-24",
-          "ref": "Noon position in the transcribed log",
+          "date": "1787-12-23",
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
           "source": "log"
         },
         {
-          "lon": -171.19,
+          "lon": -173.027,
           "lat": -17.19,
           "basis": "logged",
-          "date": "1787-12-25",
-          "ref": "Noon position in the transcribed log",
+          "date": "1787-12-24",
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
           "source": "log"
         },
         {
-          "lon": -170.9,
+          "lon": -172.771,
           "lat": -18.18,
           "basis": "logged",
-          "date": "1787-12-26",
-          "ref": "Noon position in the transcribed log",
+          "date": "1787-12-25",
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
           "source": "log"
         },
         {
-          "lon": -171.5,
+          "lon": -173.431,
           "lat": -18.59,
           "basis": "logged",
-          "date": "1787-12-28",
-          "ref": "Noon position in the transcribed log",
+          "date": "1787-12-27",
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
           "source": "log"
         },
         {
-          "lon": -171.91,
+          "lon": -173.885,
           "lat": -18.42,
           "basis": "logged",
-          "date": "1787-12-29",
-          "ref": "Noon position in the transcribed log",
+          "date": "1787-12-28",
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
           "source": "log"
         },
         {
@@ -4285,101 +4235,100 @@
           "coordSource": "wikidata"
         },
         {
-          "lon": -173.05,
+          "lon": -175.092,
           "lat": -19.92,
           "basis": "logged",
-          "date": "1787-12-31",
-          "ref": "Noon position in the transcribed log",
+          "date": "1787-12-30",
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
           "source": "log"
         },
         {
-          "lon": -173.33,
+          "lon": -175.447,
           "lat": -21.64,
           "basis": "logged",
-          "date": "1788-01-02",
-          "ref": "Noon position in the transcribed log",
+          "date": "1788-01-01",
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
           "source": "log"
         },
         {
-          "lon": -173.33,
+          "lon": -175.469,
           "lat": -22.43,
           "basis": "logged",
-          "date": "1788-01-03",
-          "ref": "Noon position in the transcribed log",
+          "date": "1788-01-02",
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
           "source": "log"
         },
         {
-          "lon": -173.55,
+          "lon": -175.724,
           "lat": -22.6,
           "basis": "logged",
-          "date": "1788-01-04",
-          "ref": "Noon position in the transcribed log",
+          "date": "1788-01-03",
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
           "source": "log"
         },
         {
-          "lon": -174.21,
+          "lon": -176.419,
           "lat": -22.33,
           "basis": "logged",
-          "date": "1788-01-05",
-          "ref": "Noon position in the transcribed log",
+          "date": "1788-01-04",
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
           "source": "log"
         },
         {
-          "lon": -175.26,
+          "lon": -177.504,
           "lat": -22.68,
-          "basis": "derived",
-          "date": "1788-01-06",
-          "ref": "Noon position in the transcribed log",
-          "source": "log",
-          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+          "basis": "logged",
+          "date": "1788-01-05",
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
+          "source": "log"
         },
         {
-          "lon": -178.05,
+          "lon": -179.385,
           "lat": -23.36,
           "basis": "derived",
-          "date": "1788-01-07",
-          "ref": "Noon position in the transcribed log",
+          "date": "1788-01-06",
+          "ref": "Table of the Boussole's route, printed latitude; longitude between the days before and after",
           "source": "log",
-          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+          "note": "Latitude as printed; longitude between the days before and after."
         },
         {
-          "lon": 179.17,
+          "lon": 176.854,
           "lat": -25.01,
           "basis": "logged",
           "date": "1788-01-08",
-          "ref": "Noon position in the transcribed log",
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
           "source": "log"
         },
         {
-          "lon": 175.11,
+          "lon": 172.74,
           "lat": -26.71,
           "basis": "logged",
           "date": "1788-01-10",
-          "ref": "Noon position in the transcribed log",
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
           "source": "log"
         },
         {
-          "lon": 174.2,
+          "lon": 171.799,
           "lat": -28,
           "basis": "logged",
           "date": "1788-01-11",
-          "ref": "Noon position in the transcribed log",
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
           "source": "log"
         },
         {
-          "lon": 172.13,
+          "lon": 169.71,
           "lat": -28.96,
           "basis": "logged",
           "date": "1788-01-12",
-          "ref": "Noon position in the transcribed log",
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
           "source": "log"
         },
         {
-          "lon": 169.52,
+          "lon": 167.05,
           "lat": -29.12,
           "basis": "logged",
           "date": "1788-01-14",
-          "ref": "Noon position in the transcribed log",
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
           "source": "log"
         },
         {
@@ -4392,59 +4341,59 @@
           "coordSource": "wikidata"
         },
         {
-          "lon": 165.53,
+          "lon": 163.009,
           "lat": -30.43,
           "basis": "logged",
           "date": "1788-01-16",
-          "ref": "Noon position in the transcribed log",
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
           "source": "log"
         },
         {
-          "lon": 161.71,
+          "lon": 159.156,
           "lat": -32.29,
           "basis": "logged",
           "date": "1788-01-18",
-          "ref": "Noon position in the transcribed log",
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
           "source": "log"
         },
         {
-          "lon": 160.27,
+          "lon": 157.713,
           "lat": -32.81,
           "basis": "logged",
           "date": "1788-01-19",
-          "ref": "Noon position in the transcribed log",
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
           "source": "log"
         },
         {
-          "lon": 158.19,
+          "lon": 155.63,
           "lat": -33.28,
           "basis": "logged",
           "date": "1788-01-20",
-          "ref": "Noon position in the transcribed log",
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
           "source": "log"
         },
         {
-          "lon": 156.97,
+          "lon": 154.399,
           "lat": -34.03,
           "basis": "logged",
           "date": "1788-01-21",
-          "ref": "Noon position in the transcribed log",
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
           "source": "log"
         },
         {
-          "lon": 156.34,
+          "lon": 153.758,
           "lat": -34.14,
           "basis": "logged",
           "date": "1788-01-22",
-          "ref": "Noon position in the transcribed log",
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
           "source": "log"
         },
         {
-          "lon": 155,
+          "lon": 152.42,
           "lat": -33.72,
           "basis": "logged",
           "date": "1788-01-23",
-          "ref": "Noon position in the transcribed log",
+          "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
           "source": "log"
         },
         {
