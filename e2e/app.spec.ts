@@ -360,7 +360,13 @@ test.describe('state', () => {
 
     // Both come back after the browser has dropped the graphics context.
     await page.waitForFunction(() => window.atlas.map.loaded());
-    const before = await page.locator('#map canvas').screenshot();
+    // A map that has loaded may still be fading in.
+    let before: Buffer = Buffer.alloc(0);
+    await expect.poll(async () => {
+      const last = before;
+      before = await page.locator('#map canvas').screenshot();
+      return before.equals(last);
+    }).toBe(true);
     await page.evaluate(async () => {
       const context = window.atlas.map.getCanvas().getContext('webgl2')!.getExtension('WEBGL_lose_context')!;
       context.loseContext();
