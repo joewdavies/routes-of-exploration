@@ -71,12 +71,47 @@
           "stop": true
         },
         {
+          "lon": -9.262,
+          "lat": 38.688,
+          "basis": "shaping"
+        },
+        {
+          "lon": -15.437,
+          "lat": 28.162,
+          "basis": "shaping"
+        },
+        {
           "lon": -15.431,
           "lat": 28.127,
           "basis": "gazetteer",
           "place": "Canary Islands",
           "ref": "Journal (Ravenstein), 15 July",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": -15.412,
+          "lat": 28.162,
+          "basis": "shaping"
+        },
+        {
+          "lon": -15.363,
+          "lat": 28.138,
+          "basis": "shaping"
+        },
+        {
+          "lon": -15.363,
+          "lat": 27.862,
+          "basis": "shaping"
+        },
+        {
+          "lon": -23.562,
+          "lat": 15.188,
+          "basis": "shaping"
+        },
+        {
+          "lon": -23.562,
+          "lat": 15.138,
+          "basis": "shaping"
         },
         {
           "lon": -23.625,
@@ -103,6 +138,26 @@
           "date": "1497-07-27",
           "ref": "Journal (Ravenstein), 27 July - 3 August",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": -23.562,
+          "lat": 15.138,
+          "basis": "shaping"
+        },
+        {
+          "lon": -23.537,
+          "lat": 15.138,
+          "basis": "shaping"
+        },
+        {
+          "lon": -23.162,
+          "lat": 14.763,
+          "basis": "shaping"
+        },
+        {
+          "lon": 18.037,
+          "lat": -32.737,
+          "basis": "shaping"
         },
         {
           "lon": 18.028,
@@ -133,6 +188,21 @@
           "stop": true
         },
         {
+          "lon": 18.037,
+          "lat": -32.737,
+          "basis": "shaping"
+        },
+        {
+          "lon": 17.988,
+          "lat": -32.687,
+          "basis": "shaping"
+        },
+        {
+          "lon": 17.963,
+          "lat": -32.687,
+          "basis": "shaping"
+        },
+        {
           "lon": 17.6,
           "lat": -32.9,
           "basis": "shaping"
@@ -143,6 +213,11 @@
           "basis": "shaping"
         },
         {
+          "lon": 18.438,
+          "lat": -34.362,
+          "basis": "shaping"
+        },
+        {
           "lon": 18.472,
           "lat": -34.358,
           "basis": "gazetteer",
@@ -150,6 +225,11 @@
           "date": "1497-11-22",
           "ref": "Journal (Ravenstein), 22 November",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 20.137,
+          "lat": -34.937,
+          "basis": "shaping"
         },
         {
           "lon": 20.875,
@@ -178,6 +258,21 @@
           "date": "1497-12-16",
           "ref": "Journal (Ravenstein), 16 December and editor's note",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 26.637,
+          "lat": -33.737,
+          "basis": "shaping"
+        },
+        {
+          "lon": 27.088,
+          "lat": -33.562,
+          "basis": "shaping"
+        },
+        {
+          "lon": 27.137,
+          "lat": -33.512,
+          "basis": "shaping"
         },
         {
           "lon": 27.131,
@@ -229,6 +324,11 @@
           "ref": "Journal (Ravenstein), 11-16 January and editor's note"
         },
         {
+          "lon": 36.988,
+          "lat": -17.963,
+          "basis": "shaping"
+        },
+        {
           "lon": 36.887,
           "lat": -17.876,
           "basis": "gazetteer",
@@ -238,6 +338,11 @@
           "ref": "Journal (Ravenstein), 25 January 1498",
           "coordSource": "wikidata",
           "stop": true
+        },
+        {
+          "lon": 36.988,
+          "lat": -17.963,
+          "basis": "shaping"
         },
         {
           "lon": 39.4,
@@ -263,6 +368,16 @@
           "ref": "Journal (Ravenstein), 2 March",
           "coordSource": "wikidata",
           "stop": true
+        },
+        {
+          "lon": 40.887,
+          "lat": -14.787,
+          "basis": "shaping"
+        },
+        {
+          "lon": 40.863,
+          "lat": -14.487,
+          "basis": "shaping"
         },
         {
           "lon": 40.85,
@@ -292,8 +407,23 @@
           "ref": "Journal (Ravenstein), 4 April and editor's note"
         },
         {
+          "lon": 39.588,
+          "lat": -7.912,
+          "basis": "shaping"
+        },
+        {
+          "lon": 39.613,
+          "lat": -5.312,
+          "basis": "shaping"
+        },
+        {
           "lon": 39.625,
           "lat": -4.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": 39.713,
+          "lat": -4.062,
           "basis": "shaping"
         },
         {
@@ -304,6 +434,21 @@
           "date": "1498-04-07",
           "ref": "Journal (Ravenstein), 7 April",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 39.738,
+          "lat": -4.037,
+          "basis": "shaping"
+        },
+        {
+          "lon": 40.137,
+          "lat": -3.237,
+          "basis": "shaping"
+        },
+        {
+          "lon": 40.137,
+          "lat": -3.213,
+          "basis": "shaping"
         },
         {
           "lon": 40.117,
@@ -332,6 +477,11 @@
           "date": "1498-04-24",
           "ref": "Journal (Ravenstein), 24 April",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 75.762,
+          "lat": 11.213,
+          "basis": "shaping"
         },
         {
           "lon": 75.78,
@@ -364,6 +514,21 @@
           "stop": true
         },
         {
+          "lon": 75.762,
+          "lat": 11.213,
+          "basis": "shaping"
+        },
+        {
+          "lon": 75.738,
+          "lat": 11.213,
+          "basis": "shaping"
+        },
+        {
+          "lon": 75.613,
+          "lat": 11.463,
+          "basis": "shaping"
+        },
+        {
           "lon": 74.375,
           "lat": 13.125,
           "basis": "shaping"
@@ -389,6 +554,16 @@
           "stop": true
         },
         {
+          "lon": 40.162,
+          "lat": -3.213,
+          "basis": "shaping"
+        },
+        {
+          "lon": 40.137,
+          "lat": -3.213,
+          "basis": "shaping"
+        },
+        {
           "lon": 40.117,
           "lat": -3.219,
           "basis": "gazetteer",
@@ -396,6 +571,11 @@
           "date": "1499-01-07",
           "ref": "Journal (Ravenstein), 7 January",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 40.137,
+          "lat": -3.237,
+          "basis": "shaping"
         },
         {
           "lon": 40.125,
@@ -431,6 +611,21 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 39.387,
+          "lat": -5.812,
+          "basis": "shaping"
+        },
+        {
+          "lon": 39.387,
+          "lat": -5.862,
+          "basis": "shaping"
+        },
+        {
+          "lon": 39.363,
+          "lat": -5.888,
+          "basis": "shaping"
+        },
+        {
           "lon": 39.3,
           "lat": -5.9,
           "basis": "gazetteer",
@@ -440,8 +635,33 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 39.387,
+          "lat": -5.888,
+          "basis": "shaping"
+        },
+        {
+          "lon": 39.563,
+          "lat": -6.213,
+          "basis": "shaping"
+        },
+        {
+          "lon": 39.938,
+          "lat": -7.838,
+          "basis": "shaping"
+        },
+        {
+          "lon": 40.637,
+          "lat": -10.763,
+          "basis": "shaping"
+        },
+        {
           "lon": 40.875,
           "lat": -11.875,
+          "basis": "shaping"
+        },
+        {
+          "lon": 40.887,
+          "lat": -14.888,
           "basis": "shaping"
         },
         {
@@ -454,8 +674,18 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 40.563,
+          "lat": -15.713,
+          "basis": "shaping"
+        },
+        {
           "lon": 30.625,
           "lat": -31.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": 26.613,
+          "lat": -33.837,
           "basis": "shaping"
         },
         {
@@ -471,6 +701,11 @@
           "date": "1499-03-03",
           "ref": "Journal (Ravenstein), 3-12 March",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 21.537,
+          "lat": -34.587,
+          "basis": "shaping"
         },
         {
           "lon": 19.125,
@@ -504,6 +739,11 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 18.438,
+          "lat": -34.362,
+          "basis": "shaping"
+        },
+        {
           "lon": -16.083,
           "lat": 11.25,
           "basis": "gazetteer",
@@ -531,12 +771,27 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": -23.562,
+          "lat": 15.138,
+          "basis": "shaping"
+        },
+        {
           "lon": -23.625,
           "lat": 15.078,
           "basis": "gazetteer",
           "place": "Santiago, Cape Verde",
           "ref": "Journal (Ravenstein), pp. 93-94, editor's account",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": -23.562,
+          "lat": 15.138,
+          "basis": "shaping"
+        },
+        {
+          "lon": -27.213,
+          "lat": 38.637,
+          "basis": "shaping"
         },
         {
           "lon": -27.215,
@@ -547,6 +802,16 @@
           "ref": "Journal (Ravenstein), p. 94, editor's account",
           "coordSource": "wikidata",
           "stop": true
+        },
+        {
+          "lon": -27.162,
+          "lat": 38.613,
+          "basis": "shaping"
+        },
+        {
+          "lon": -9.262,
+          "lat": 38.688,
+          "basis": "shaping"
         },
         {
           "lon": -9.2,

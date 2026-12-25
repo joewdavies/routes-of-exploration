@@ -1445,6 +1445,16 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 48.463,
+          "lat": 45.912,
+          "basis": "shaping"
+        },
+        {
+          "lon": 48.313,
+          "lat": 42.063,
+          "basis": "shaping"
+        },
+        {
           "lon": 48.289,
           "lat": 42.058,
           "basis": "gazetteer",
@@ -1455,8 +1465,23 @@
           "stop": true
         },
         {
+          "lon": 48.537,
+          "lat": 42.012,
+          "basis": "shaping"
+        },
+        {
+          "lon": 50.613,
+          "lat": 40.162,
+          "basis": "shaping"
+        },
+        {
           "lon": 50.625,
           "lat": 40.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": 49.838,
+          "lat": 40.287,
           "basis": "shaping"
         },
         {
@@ -1482,6 +1507,21 @@
           "place": "Baku",
           "ref": "Life",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 49.963,
+          "lat": 40.188,
+          "basis": "shaping"
+        },
+        {
+          "lon": 52.912,
+          "lat": 36.787,
+          "basis": "shaping"
+        },
+        {
+          "lon": 52.912,
+          "lat": 36.738,
+          "basis": "shaping"
         },
         {
           "lon": 52.907,
@@ -1615,6 +1655,16 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 58.512,
+          "lat": 23.888,
+          "basis": "shaping"
+        },
+        {
+          "lon": 58.588,
+          "lat": 23.638,
+          "basis": "shaping"
+        },
+        {
           "lon": 58.592,
           "lat": 23.614,
           "basis": "gazetteer",
@@ -1623,13 +1673,38 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 58.613,
+          "lat": 23.638,
+          "basis": "shaping"
+        },
+        {
           "lon": 71.375,
           "lat": 20.375,
           "basis": "shaping"
         },
         {
+          "lon": 72.063,
+          "lat": 21.162,
+          "basis": "shaping"
+        },
+        {
           "lon": 72.375,
           "lat": 21.625,
+          "basis": "shaping"
+        },
+        {
+          "lon": 72.512,
+          "lat": 22.162,
+          "basis": "shaping"
+        },
+        {
+          "lon": 72.588,
+          "lat": 22.237,
+          "basis": "shaping"
+        },
+        {
+          "lon": 72.613,
+          "lat": 22.287,
           "basis": "shaping"
         },
         {
@@ -1639,6 +1714,21 @@
           "place": "Cambay",
           "ref": "Nikitin, Hakluyt 1857, p. 8",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 72.512,
+          "lat": 22.162,
+          "basis": "shaping"
+        },
+        {
+          "lon": 72.488,
+          "lat": 21.987,
+          "basis": "shaping"
+        },
+        {
+          "lon": 72.512,
+          "lat": 21.713,
+          "basis": "shaping"
         },
         {
           "lon": 72.625,
@@ -1744,6 +1834,11 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 58.588,
+          "lat": 23.638,
+          "basis": "shaping"
+        },
+        {
           "lon": 58.592,
           "lat": 23.614,
           "basis": "gazetteer",
@@ -1751,6 +1846,11 @@
           "note": "Before this the ship spent five days on a coast he calls Ethiopia, which cannot be placed; it is left off the line.",
           "ref": "Nikitin, Hakluyt 1857, p. 30",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 58.438,
+          "lat": 23.963,
+          "basis": "shaping"
         },
         {
           "lon": 56.46,

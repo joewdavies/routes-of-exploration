@@ -88,8 +88,28 @@
           "coordSource": "wikidata"
         },
         {
-          "lon": 10.6,
-          "lat": 59.7,
+          "lon": 10.588,
+          "lat": 59.738,
+          "basis": "shaping"
+        },
+        {
+          "lon": 10.588,
+          "lat": 59.713,
+          "basis": "shaping"
+        },
+        {
+          "lon": 10.563,
+          "lat": 59.688,
+          "basis": "shaping"
+        },
+        {
+          "lon": 10.563,
+          "lat": 59.662,
+          "basis": "shaping"
+        },
+        {
+          "lon": 10.588,
+          "lat": 59.637,
           "basis": "shaping"
         },
         {
@@ -118,6 +138,16 @@
           "basis": "shaping"
         },
         {
+          "lon": 5.137,
+          "lat": 60.213,
+          "basis": "shaping"
+        },
+        {
+          "lon": 5.137,
+          "lat": 60.387,
+          "basis": "shaping"
+        },
+        {
           "lon": 5.323,
           "lat": 60.393,
           "basis": "gazetteer",
@@ -125,6 +155,11 @@
           "place": "Bergen",
           "ref": "Vol. I, ch. III (left on the Sunday morning)",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 5.137,
+          "lat": 60.363,
+          "basis": "shaping"
         },
         {
           "lon": 4.7,
@@ -167,6 +202,21 @@
           "basis": "shaping"
         },
         {
+          "lon": 18.137,
+          "lat": 69.538,
+          "basis": "shaping"
+        },
+        {
+          "lon": 18.387,
+          "lat": 69.512,
+          "basis": "shaping"
+        },
+        {
+          "lon": 18.762,
+          "lat": 69.538,
+          "basis": "shaping"
+        },
+        {
           "lon": 18.956,
           "lat": 69.652,
           "basis": "gazetteer",
@@ -176,8 +226,43 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 19.213,
+          "lat": 69.762,
+          "basis": "shaping"
+        },
+        {
+          "lon": 19.387,
+          "lat": 69.813,
+          "basis": "shaping"
+        },
+        {
+          "lon": 19.613,
+          "lat": 69.963,
+          "basis": "shaping"
+        },
+        {
+          "lon": 19.637,
+          "lat": 69.988,
+          "basis": "shaping"
+        },
+        {
+          "lon": 19.613,
+          "lat": 70.038,
+          "basis": "shaping"
+        },
+        {
+          "lon": 19.213,
+          "lat": 70.262,
+          "basis": "shaping"
+        },
+        {
           "lon": 18.8,
           "lat": 70.2,
+          "basis": "shaping"
+        },
+        {
+          "lon": 20.488,
+          "lat": 70.463,
           "basis": "shaping"
         },
         {
@@ -211,6 +296,26 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 59.037,
+          "lat": 69.863,
+          "basis": "shaping"
+        },
+        {
+          "lon": 59.838,
+          "lat": 69.663,
+          "basis": "shaping"
+        },
+        {
+          "lon": 60.238,
+          "lat": 69.663,
+          "basis": "shaping"
+        },
+        {
+          "lon": 60.363,
+          "lat": 69.663,
+          "basis": "shaping"
+        },
+        {
           "lon": 60.383,
           "lat": 69.661,
           "basis": "gazetteer",
@@ -220,6 +325,16 @@
           "stop": true,
           "ref": "Vol. I, ch. V, 29 July",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 60.412,
+          "lat": 69.688,
+          "basis": "shaping"
+        },
+        {
+          "lon": 61.563,
+          "lat": 70.088,
+          "basis": "shaping"
         },
         {
           "lon": 65,
@@ -249,6 +364,16 @@
         {
           "lon": 92,
           "lat": 76.3,
+          "basis": "shaping"
+        },
+        {
+          "lon": 104.262,
+          "lat": 77.762,
+          "basis": "shaping"
+        },
+        {
+          "lon": 104.288,
+          "lat": 77.738,
           "basis": "shaping"
         },
         {
@@ -885,6 +1010,26 @@
           "ref": "Vol. II, Sverdrup's account, 9 August 1896"
         },
         {
+          "lon": 10.662,
+          "lat": 79.762,
+          "basis": "shaping"
+        },
+        {
+          "lon": 10.662,
+          "lat": 79.738,
+          "basis": "shaping"
+        },
+        {
+          "lon": 10.738,
+          "lat": 79.663,
+          "basis": "shaping"
+        },
+        {
+          "lon": 10.762,
+          "lat": 79.663,
+          "basis": "shaping"
+        },
+        {
           "lon": 10.9,
           "lat": 79.667,
           "basis": "gazetteer",
@@ -915,6 +1060,11 @@
           "basis": "shaping"
         },
         {
+          "lon": 20.637,
+          "lat": 70.038,
+          "basis": "shaping"
+        },
+        {
           "lon": 20.971,
           "lat": 70.031,
           "basis": "gazetteer",
@@ -924,6 +1074,11 @@
           "stop": true,
           "ref": "Vol. II, Sverdrup's account, 20 August",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 20.838,
+          "lat": 70.213,
+          "basis": "shaping"
         },
         {
           "lon": 20.5,
@@ -981,8 +1136,18 @@
           "basis": "shaping"
         },
         {
-          "lon": 10.6,
-          "lat": 59.7,
+          "lon": 10.588,
+          "lat": 59.662,
+          "basis": "shaping"
+        },
+        {
+          "lon": 10.563,
+          "lat": 59.688,
+          "basis": "shaping"
+        },
+        {
+          "lon": 10.688,
+          "lat": 59.863,
           "basis": "shaping"
         },
         {
@@ -1232,6 +1397,16 @@
         {
           "lon": 25.5,
           "lat": 71.3,
+          "basis": "shaping"
+        },
+        {
+          "lon": 23.688,
+          "lat": 70.738,
+          "basis": "shaping"
+        },
+        {
+          "lon": 23.613,
+          "lat": 70.663,
           "basis": "shaping"
         },
         {

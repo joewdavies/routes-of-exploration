@@ -32,7 +32,7 @@ Single tracker for the project. Keep under a page; update at each handover.
 - **Picking** is done on the CPU for both projections, nearest route first (`src/geo/pick.ts`).
 - **Style setup runs on every `style.load`**, because MapLibre drops custom layers and feature state when a WebGL
   context is lost and restored. `setProjection` and `setStatuses` are safe to call at any time.
-- **Shaping points** only round coasts. The checks reject them in open sea and cap their share of documented legs.
+- **Shaping points** only round coasts. The checks reject them in open sea and cap how much longer they make a documented leg.
 - **Max zoom 9.** MapLibre's globe turns into Mercator at 11 to 12, and the data does not justify going closer.
 - **Flat map: equidistant cylindrical, not Mercator** (Joe). North-south distances are true, as are east-west ones along
   40 degrees. It shows both poles, so no route is cut and the "continues to the pole" marker is gone. MapLibre can only draw
@@ -52,7 +52,9 @@ Single tracker for the project. Keep under a page; update at each handover.
 - Lines run straight between sourced positions. Curving them would look smoother but suggest knowledge we lack.
 - **Retraced stretches are drawn once** (`src/geo/retrace.ts`); two overlapping dashed lines would look solid.
 - **Unrecorded stretches** are joined end to end with a dotted leg, never given invented midpoints. `scripts/sea-route.ts`
-  takes sea legs the shortest way round the land.
+  takes sea legs the shortest way round the land; run it after any change to one. Lines still touch land where a sourced
+  point lies inside our simplified coast, as we never move those.
+- **Address** (Joe): keeps the place looked at (`at=lat,lon,zoom`) once the user has moved the map.
 - **Points between waypoints every 2 degrees**: own code and data stay under the 200 KB budget (about 187 KB gzipped).
 - **Static pages** come from a Vite plugin, `scripts/pages.ts`. The site address is set once, in `.env`.
 - **Languages** (Joe): French, German and Spanish, each with its own pages (`/fr/` and so on), so search engines find them.

@@ -80,6 +80,16 @@
           "stop": true
         },
         {
+          "lon": -6.387,
+          "lat": 36.787,
+          "basis": "shaping"
+        },
+        {
+          "lon": -15.787,
+          "lat": 28.088,
+          "basis": "shaping"
+        },
+        {
           "lon": -15.75,
           "lat": 28,
           "basis": "gazetteer",
@@ -106,8 +116,23 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": -15.787,
+          "lat": 28.037,
+          "basis": "shaping"
+        },
+        {
+          "lon": -16.387,
+          "lat": 28.013,
+          "basis": "shaping"
+        },
+        {
           "lon": -69.125,
           "lat": 17.875,
+          "basis": "shaping"
+        },
+        {
+          "lon": -69.937,
+          "lat": 18.388,
           "basis": "shaping"
         },
         {
@@ -135,13 +160,33 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": -69.937,
+          "lat": 18.362,
+          "basis": "shaping"
+        },
+        {
+          "lon": -70.187,
+          "lat": 18.213,
+          "basis": "shaping"
+        },
+        {
           "lon": -71.875,
           "lat": 17.375,
           "basis": "shaping"
         },
         {
+          "lon": -73.912,
+          "lat": 18.037,
+          "basis": "shaping"
+        },
+        {
           "lon": -74.875,
           "lat": 18.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": -75.837,
+          "lat": 19.963,
           "basis": "shaping"
         },
         {
@@ -153,8 +198,28 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": -75.862,
+          "lat": 19.963,
+          "basis": "shaping"
+        },
+        {
+          "lon": -75.887,
+          "lat": 19.938,
+          "basis": "shaping"
+        },
+        {
           "lon": -78.125,
           "lat": 19.625,
+          "basis": "shaping"
+        },
+        {
+          "lon": -79.987,
+          "lat": 21.763,
+          "basis": "shaping"
+        },
+        {
+          "lon": -79.987,
+          "lat": 21.787,
           "basis": "shaping"
         },
         {
@@ -166,8 +231,23 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": -80.012,
+          "lat": 21.763,
+          "basis": "shaping"
+        },
+        {
           "lon": -80.6,
           "lat": 21.7,
+          "basis": "shaping"
+        },
+        {
+          "lon": -80.487,
+          "lat": 22.088,
+          "basis": "shaping"
+        },
+        {
+          "lon": -80.487,
+          "lat": 22.112,
           "basis": "shaping"
         },
         {
@@ -179,8 +259,28 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": -80.487,
+          "lat": 22.112,
+          "basis": "shaping"
+        },
+        {
+          "lon": -80.462,
+          "lat": 22.063,
+          "basis": "shaping"
+        },
+        {
+          "lon": -80.512,
+          "lat": 22.013,
+          "basis": "shaping"
+        },
+        {
           "lon": -83.125,
           "lat": 21.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": -84.862,
+          "lat": 21.813,
           "basis": "shaping"
         },
         {
@@ -204,6 +304,11 @@
           "note": "Storms drove the ships toward Florida from here.",
           "ref": "Bandelier 1905: chapter I",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": -82.712,
+          "lat": 27.588,
+          "basis": "shaping"
         },
         {
           "lon": -82.546,
@@ -274,6 +379,31 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": -84.287,
+          "lat": 29.987,
+          "basis": "shaping"
+        },
+        {
+          "lon": -84.362,
+          "lat": 29.888,
+          "basis": "shaping"
+        },
+        {
+          "lon": -84.387,
+          "lat": 29.862,
+          "basis": "shaping"
+        },
+        {
+          "lon": -84.912,
+          "lat": 29.713,
+          "basis": "shaping"
+        },
+        {
+          "lon": -85.262,
+          "lat": 29.487,
+          "basis": "shaping"
+        },
+        {
           "lon": -85.375,
           "lat": 29.375,
           "basis": "shaping"
@@ -288,6 +418,26 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": -89.137,
+          "lat": 29.013,
+          "basis": "shaping"
+        },
+        {
+          "lon": -89.187,
+          "lat": 29.013,
+          "basis": "shaping"
+        },
+        {
+          "lon": -89.212,
+          "lat": 29.013,
+          "basis": "shaping"
+        },
+        {
+          "lon": -89.237,
+          "lat": 29.037,
+          "basis": "shaping"
+        },
+        {
           "lon": -89.25,
           "lat": 29.167,
           "basis": "gazetteer",
@@ -295,6 +445,21 @@
           "ref": "Where this was is inferred by later writers; the account gives no position.",
           "source": "wpn",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": -89.262,
+          "lat": 29.037,
+          "basis": "shaping"
+        },
+        {
+          "lon": -89.312,
+          "lat": 28.987,
+          "basis": "shaping"
+        },
+        {
+          "lon": -90.762,
+          "lat": 29.088,
+          "basis": "shaping"
         },
         {
           "lon": -94.875,
@@ -460,6 +625,11 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": -96.137,
+          "lat": 19.213,
+          "basis": "shaping"
+        },
+        {
           "lon": -82.625,
           "lat": 23.375,
           "basis": "shaping"
@@ -473,12 +643,32 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": -77.187,
+          "lat": 25.912,
+          "basis": "shaping"
+        },
+        {
+          "lon": -64.812,
+          "lat": 32.313,
+          "basis": "shaping"
+        },
+        {
           "lon": -64.8,
           "lat": 32.3,
           "basis": "derived",
           "place": "Latitude of Bermuda",
           "note": "The account says they passed at the latitude of Bermuda; the longitude is approximate.",
           "ref": "Bandelier 1905: p. 185"
+        },
+        {
+          "lon": -64.787,
+          "lat": 32.338,
+          "basis": "shaping"
+        },
+        {
+          "lon": -64.463,
+          "lat": 32.563,
+          "basis": "shaping"
         },
         {
           "lon": -31.105,
@@ -491,12 +681,32 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": -27.238,
+          "lat": 38.613,
+          "basis": "shaping"
+        },
+        {
+          "lon": -27.213,
+          "lat": 38.637,
+          "basis": "shaping"
+        },
+        {
           "lon": -27.215,
           "lat": 38.656,
           "basis": "gazetteer",
           "place": "Terceira, Azores",
           "ref": "Bandelier 1905: p. 188",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": -27.162,
+          "lat": 38.613,
+          "basis": "shaping"
+        },
+        {
+          "lon": -9.262,
+          "lat": 38.688,
+          "basis": "shaping"
         },
         {
           "lon": -9.139,

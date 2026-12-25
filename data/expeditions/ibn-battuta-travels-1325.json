@@ -1059,12 +1059,32 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 39.137,
+          "lat": 21.513,
+          "basis": "shaping"
+        },
+        {
+          "lon": 37.387,
+          "lat": 19.112,
+          "basis": "shaping"
+        },
+        {
           "lon": 37.33,
           "lat": 19.102,
           "basis": "gazetteer",
           "place": "Suakin",
           "ref": "Lee, ch. IX",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 37.363,
+          "lat": 19.112,
+          "basis": "shaping"
+        },
+        {
+          "lon": 37.463,
+          "lat": 19.112,
+          "basis": "shaping"
         },
         {
           "lon": 40,
@@ -1074,6 +1094,16 @@
         {
           "lon": 42,
           "lat": 15.5,
+          "basis": "shaping"
+        },
+        {
+          "lon": 43.088,
+          "lat": 14.188,
+          "basis": "shaping"
+        },
+        {
+          "lon": 43.137,
+          "lat": 14.213,
           "basis": "shaping"
         },
         {
@@ -1194,6 +1224,26 @@
           "basis": "shaping"
         },
         {
+          "lon": 45.887,
+          "lat": 2.338,
+          "basis": "shaping"
+        },
+        {
+          "lon": 45.637,
+          "lat": 2.188,
+          "basis": "shaping"
+        },
+        {
+          "lon": 45.387,
+          "lat": 2.037,
+          "basis": "shaping"
+        },
+        {
+          "lon": 45.363,
+          "lat": 2.037,
+          "basis": "shaping"
+        },
+        {
           "lon": 45.342,
           "lat": 2.039,
           "basis": "gazetteer",
@@ -1204,12 +1254,27 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 39.738,
+          "lat": -4.037,
+          "basis": "shaping"
+        },
+        {
           "lon": 39.667,
           "lat": -4.05,
           "basis": "gazetteer",
           "place": "Mombasa",
           "ref": "Lee, ch. IX",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 39.713,
+          "lat": -4.187,
+          "basis": "shaping"
+        },
+        {
+          "lon": 39.662,
+          "lat": -4.638,
+          "basis": "shaping"
         },
         {
           "lon": 39.517,
@@ -1303,6 +1368,11 @@
           "basis": "shaping"
         },
         {
+          "lon": 58.863,
+          "lat": 20.438,
+          "basis": "shaping"
+        },
+        {
           "lon": 58.815,
           "lat": 20.471,
           "basis": "gazetteer",
@@ -1310,6 +1380,16 @@
           "ref": "Defrémery & Sanguinetti, vol. 2, p. 219",
           "source": "defremery",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 58.863,
+          "lat": 20.438,
+          "basis": "shaping"
+        },
+        {
+          "lon": 58.912,
+          "lat": 20.438,
+          "basis": "shaping"
         },
         {
           "lon": 59.6,
@@ -1322,6 +1402,16 @@
           "basis": "shaping"
         },
         {
+          "lon": 59.637,
+          "lat": 22.612,
+          "basis": "shaping"
+        },
+        {
+          "lon": 59.563,
+          "lat": 22.612,
+          "basis": "shaping"
+        },
+        {
           "lon": 59.529,
           "lat": 22.567,
           "basis": "gazetteer",
@@ -1329,6 +1419,26 @@
           "ref": "Defrémery & Sanguinetti, vol. 2, p. 220",
           "source": "defremery",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 59.537,
+          "lat": 22.588,
+          "basis": "shaping"
+        },
+        {
+          "lon": 59.537,
+          "lat": 22.612,
+          "basis": "shaping"
+        },
+        {
+          "lon": 59.438,
+          "lat": 22.713,
+          "basis": "shaping"
+        },
+        {
+          "lon": 59.387,
+          "lat": 22.713,
+          "basis": "shaping"
         },
         {
           "lon": 59.37,
@@ -1464,6 +1574,11 @@
           "ref": "Defrémery & Sanguinetti, vol. 2, p. 250",
           "source": "defremery",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 36.512,
+          "lat": 22.338,
+          "basis": "shaping"
         },
         {
           "lon": 36.49,
@@ -1721,7 +1836,7 @@
           "basis": "shaping"
         },
         {
-          "lon": 32.0,
+          "lon": 32,
           "lat": 36.544,
           "basis": "gazetteer",
           "place": "Alanya",
@@ -1738,7 +1853,7 @@
       "source": "lee",
       "waypoints": [
         {
-          "lon": 32.0,
+          "lon": 32,
           "lat": 36.544,
           "basis": "gazetteer",
           "place": "Alanya",
@@ -2090,6 +2205,21 @@
           "place": "Sinop",
           "ref": "Lee, ch. XII",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 36.563,
+          "lat": 45.338,
+          "basis": "shaping"
+        },
+        {
+          "lon": 36.537,
+          "lat": 45.338,
+          "basis": "shaping"
+        },
+        {
+          "lon": 36.512,
+          "lat": 45.338,
+          "basis": "shaping"
         },
         {
           "lon": 36.468,
@@ -2483,7 +2613,7 @@
           "coordSource": "wikidata"
         },
         {
-          "lon": 55.0,
+          "lon": 55,
           "lat": 36.485,
           "basis": "gazetteer",
           "place": "Bastam",
@@ -2761,6 +2891,11 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 72.512,
+          "lat": 22.162,
+          "basis": "shaping"
+        },
+        {
           "lon": 72.28,
           "lat": 21.68,
           "basis": "gazetteer",
@@ -2802,6 +2937,16 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 73.813,
+          "lat": 15.438,
+          "basis": "shaping"
+        },
+        {
+          "lon": 73.613,
+          "lat": 15.162,
+          "basis": "shaping"
+        },
+        {
           "lon": 73.6,
           "lat": 15,
           "basis": "shaping"
@@ -2809,6 +2954,11 @@
         {
           "lon": 74,
           "lat": 14.3,
+          "basis": "shaping"
+        },
+        {
+          "lon": 74.413,
+          "lat": 14.287,
           "basis": "shaping"
         },
         {
@@ -2834,6 +2984,31 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 74.688,
+          "lat": 13.638,
+          "basis": "shaping"
+        },
+        {
+          "lon": 74.637,
+          "lat": 13.588,
+          "basis": "shaping"
+        },
+        {
+          "lon": 74.663,
+          "lat": 13.438,
+          "basis": "shaping"
+        },
+        {
+          "lon": 74.688,
+          "lat": 13.412,
+          "basis": "shaping"
+        },
+        {
+          "lon": 74.713,
+          "lat": 13.412,
+          "basis": "shaping"
+        },
+        {
           "lon": 74.75,
           "lat": 13.467,
           "basis": "gazetteer",
@@ -2843,8 +3018,18 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 74.713,
+          "lat": 13.412,
+          "basis": "shaping"
+        },
+        {
           "lon": 74.55,
           "lat": 13.1,
+          "basis": "shaping"
+        },
+        {
+          "lon": 74.813,
+          "lat": 12.862,
           "basis": "shaping"
         },
         {
@@ -2870,6 +3055,21 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 75.238,
+          "lat": 11.963,
+          "basis": "shaping"
+        },
+        {
+          "lon": 75.413,
+          "lat": 11.787,
+          "basis": "shaping"
+        },
+        {
+          "lon": 75.438,
+          "lat": 11.787,
+          "basis": "shaping"
+        },
+        {
           "lon": 75.471,
           "lat": 11.794,
           "basis": "gazetteer",
@@ -2884,6 +3084,11 @@
           "basis": "shaping"
         },
         {
+          "lon": 75.688,
+          "lat": 11.412,
+          "basis": "shaping"
+        },
+        {
           "lon": 75.7,
           "lat": 11.43,
           "basis": "gazetteer",
@@ -2891,6 +3096,26 @@
           "note": "Modern identification, not given by the source and not checked against a specialist study.",
           "ref": "Lee, ch. XVIII",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 75.688,
+          "lat": 11.313,
+          "basis": "shaping"
+        },
+        {
+          "lon": 75.713,
+          "lat": 11.237,
+          "basis": "shaping"
+        },
+        {
+          "lon": 75.738,
+          "lat": 11.213,
+          "basis": "shaping"
+        },
+        {
+          "lon": 75.762,
+          "lat": 11.213,
+          "basis": "shaping"
         },
         {
           "lon": 75.78,
@@ -2903,6 +3128,11 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 75.762,
+          "lat": 11.213,
+          "basis": "shaping"
+        },
+        {
           "lon": 75.6,
           "lat": 10.8,
           "basis": "shaping"
@@ -2910,6 +3140,16 @@
         {
           "lon": 75.9,
           "lat": 9.6,
+          "basis": "shaping"
+        },
+        {
+          "lon": 76.538,
+          "lat": 8.862,
+          "basis": "shaping"
+        },
+        {
+          "lon": 76.563,
+          "lat": 8.862,
           "basis": "shaping"
         },
         {
@@ -2938,6 +3178,16 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 76.563,
+          "lat": 8.862,
+          "basis": "shaping"
+        },
+        {
+          "lon": 76.538,
+          "lat": 8.862,
+          "basis": "shaping"
+        },
+        {
           "lon": 75.9,
           "lat": 9.6,
           "basis": "shaping"
@@ -2948,6 +3198,11 @@
           "basis": "shaping"
         },
         {
+          "lon": 75.762,
+          "lat": 11.213,
+          "basis": "shaping"
+        },
+        {
           "lon": 75.78,
           "lat": 11.248,
           "basis": "gazetteer",
@@ -2955,6 +3210,16 @@
           "ref": "Defrémery & Sanguinetti, vol. 4, p. 104",
           "source": "defremery",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 75.762,
+          "lat": 11.213,
+          "basis": "shaping"
+        },
+        {
+          "lon": 75.738,
+          "lat": 11.213,
+          "basis": "shaping"
         },
         {
           "lon": 75.2,
@@ -2995,6 +3260,11 @@
           "basis": "shaping"
         },
         {
+          "lon": 75.762,
+          "lat": 11.213,
+          "basis": "shaping"
+        },
+        {
           "lon": 75.78,
           "lat": 11.248,
           "basis": "gazetteer",
@@ -3002,6 +3272,11 @@
           "ref": "Defrémery & Sanguinetti, vol. 4, p. 109",
           "source": "defremery",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 73.538,
+          "lat": 4.188,
+          "basis": "shaping"
         },
         {
           "lon": 73.508,
@@ -3012,6 +3287,26 @@
           "stop": true,
           "ref": "Lee, ch. XIX",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 73.538,
+          "lat": 4.162,
+          "basis": "shaping"
+        },
+        {
+          "lon": 79.738,
+          "lat": 8.287,
+          "basis": "shaping"
+        },
+        {
+          "lon": 79.788,
+          "lat": 8.237,
+          "basis": "shaping"
+        },
+        {
+          "lon": 79.788,
+          "lat": 8.088,
+          "basis": "shaping"
         },
         {
           "lon": 79.835,
@@ -3132,6 +3427,16 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 76.563,
+          "lat": 8.862,
+          "basis": "shaping"
+        },
+        {
+          "lon": 76.538,
+          "lat": 8.862,
+          "basis": "shaping"
+        },
+        {
           "lon": 75.9,
           "lat": 9.6,
           "basis": "shaping"
@@ -3139,6 +3444,11 @@
         {
           "lon": 75.6,
           "lat": 10.8,
+          "basis": "shaping"
+        },
+        {
+          "lon": 75.762,
+          "lat": 11.213,
           "basis": "shaping"
         },
         {
@@ -3151,6 +3461,11 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 75.762,
+          "lat": 11.213,
+          "basis": "shaping"
+        },
+        {
           "lon": 75.4,
           "lat": 10,
           "basis": "shaping"
@@ -3161,6 +3476,11 @@
           "basis": "shaping"
         },
         {
+          "lon": 73.538,
+          "lat": 4.188,
+          "basis": "shaping"
+        },
+        {
           "lon": 73.508,
           "lat": 4.175,
           "basis": "gazetteer",
@@ -3168,6 +3488,11 @@
           "ref": "Defrémery & Sanguinetti, vol. 4, p. 207",
           "source": "defremery",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 73.538,
+          "lat": 4.162,
+          "basis": "shaping"
         },
         {
           "lon": 77,
@@ -3197,6 +3522,11 @@
         {
           "lon": 91,
           "lat": 21.3,
+          "basis": "shaping"
+        },
+        {
+          "lon": 91.837,
+          "lat": 22.313,
           "basis": "shaping"
         },
         {
@@ -3261,6 +3591,16 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 91.837,
+          "lat": 22.313,
+          "basis": "shaping"
+        },
+        {
+          "lon": 91.712,
+          "lat": 22.138,
+          "basis": "shaping"
+        },
+        {
           "lon": 91.5,
           "lat": 21,
           "basis": "shaping"
@@ -3278,6 +3618,16 @@
         {
           "lon": 95.5,
           "lat": 8,
+          "basis": "shaping"
+        },
+        {
+          "lon": 97.212,
+          "lat": 5.213,
+          "basis": "shaping"
+        },
+        {
+          "lon": 97.212,
+          "lat": 5.162,
           "basis": "shaping"
         },
         {
@@ -3307,6 +3657,11 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 118.762,
+          "lat": 24.737,
+          "basis": "shaping"
+        },
+        {
           "lon": 118.7,
           "lat": 24.3,
           "basis": "shaping"
@@ -3322,8 +3677,23 @@
           "basis": "shaping"
         },
         {
+          "lon": 113.863,
+          "lat": 22.188,
+          "basis": "shaping"
+        },
+        {
           "lon": 113.7,
           "lat": 22.3,
+          "basis": "shaping"
+        },
+        {
+          "lon": 113.538,
+          "lat": 22.987,
+          "basis": "shaping"
+        },
+        {
+          "lon": 113.387,
+          "lat": 23.138,
           "basis": "shaping"
         },
         {
@@ -3335,8 +3705,23 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 113.563,
+          "lat": 22.963,
+          "basis": "shaping"
+        },
+        {
           "lon": 113.7,
           "lat": 22.3,
+          "basis": "shaping"
+        },
+        {
+          "lon": 113.863,
+          "lat": 22.188,
+          "basis": "shaping"
+        },
+        {
+          "lon": 113.988,
+          "lat": 22.162,
           "basis": "shaping"
         },
         {
@@ -3352,6 +3737,16 @@
         {
           "lon": 118.7,
           "lat": 24.3,
+          "basis": "shaping"
+        },
+        {
+          "lon": 118.738,
+          "lat": 24.763,
+          "basis": "shaping"
+        },
+        {
+          "lon": 118.663,
+          "lat": 24.838,
           "basis": "shaping"
         },
         {
@@ -3469,6 +3864,16 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 118.762,
+          "lat": 24.737,
+          "basis": "shaping"
+        },
+        {
+          "lon": 118.688,
+          "lat": 24.612,
+          "basis": "shaping"
+        },
+        {
           "lon": 117.5,
           "lat": 22,
           "basis": "shaping"
@@ -3481,6 +3886,21 @@
         {
           "lon": 105,
           "lat": 2,
+          "basis": "shaping"
+        },
+        {
+          "lon": 104.262,
+          "lat": 1.362,
+          "basis": "shaping"
+        },
+        {
+          "lon": 104.188,
+          "lat": 1.338,
+          "basis": "shaping"
+        },
+        {
+          "lon": 103.813,
+          "lat": 1.237,
           "basis": "shaping"
         },
         {
@@ -3499,6 +3919,16 @@
           "basis": "shaping"
         },
         {
+          "lon": 97.212,
+          "lat": 5.213,
+          "basis": "shaping"
+        },
+        {
+          "lon": 97.212,
+          "lat": 5.162,
+          "basis": "shaping"
+        },
+        {
           "lon": 97.201,
           "lat": 5.134,
           "basis": "gazetteer",
@@ -3506,6 +3936,26 @@
           "ref": "Defrémery & Sanguinetti, vol. 4, p. 306",
           "source": "defremery",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 97.212,
+          "lat": 5.188,
+          "basis": "shaping"
+        },
+        {
+          "lon": 97.212,
+          "lat": 5.213,
+          "basis": "shaping"
+        },
+        {
+          "lon": 95.512,
+          "lat": 5.763,
+          "basis": "shaping"
+        },
+        {
+          "lon": 94.913,
+          "lat": 5.763,
+          "basis": "shaping"
         },
         {
           "lon": 94,
@@ -3523,6 +3973,16 @@
           "basis": "shaping"
         },
         {
+          "lon": 76.563,
+          "lat": 8.838,
+          "basis": "shaping"
+        },
+        {
+          "lon": 76.563,
+          "lat": 8.862,
+          "basis": "shaping"
+        },
+        {
           "lon": 76.586,
           "lat": 8.885,
           "basis": "gazetteer",
@@ -3532,6 +3992,16 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 76.563,
+          "lat": 8.862,
+          "basis": "shaping"
+        },
+        {
+          "lon": 76.538,
+          "lat": 8.862,
+          "basis": "shaping"
+        },
+        {
           "lon": 75.9,
           "lat": 9.6,
           "basis": "shaping"
@@ -3539,6 +4009,11 @@
         {
           "lon": 75.6,
           "lat": 10.8,
+          "basis": "shaping"
+        },
+        {
+          "lon": 75.762,
+          "lat": 11.213,
           "basis": "shaping"
         },
         {
@@ -3565,6 +4040,16 @@
           "place": "Calicut",
           "ref": "Lee, ch. XXIV",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 75.762,
+          "lat": 11.213,
+          "basis": "shaping"
+        },
+        {
+          "lon": 75.738,
+          "lat": 11.213,
+          "basis": "shaping"
         },
         {
           "lon": 54.135,
@@ -3617,12 +4102,22 @@
           "basis": "shaping"
         },
         {
+          "lon": 58.588,
+          "lat": 23.638,
+          "basis": "shaping"
+        },
+        {
           "lon": 58.592,
           "lat": 23.614,
           "basis": "gazetteer",
           "place": "Muscat",
           "ref": "Lee, ch. XXIV",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 58.438,
+          "lat": 23.963,
+          "basis": "shaping"
         },
         {
           "lon": 56.46,
@@ -3990,6 +4485,16 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 36.988,
+          "lat": 22.237,
+          "basis": "shaping"
+        },
+        {
+          "lon": 39.137,
+          "lat": 21.537,
+          "basis": "shaping"
+        },
+        {
           "lon": 39.161,
           "lat": 21.529,
           "basis": "gazetteer",
@@ -4110,6 +4615,11 @@
           "basis": "shaping"
         },
         {
+          "lon": 10.938,
+          "lat": 33.713,
+          "basis": "shaping"
+        },
+        {
           "lon": 10.883,
           "lat": 33.784,
           "basis": "gazetteer",
@@ -4118,12 +4628,42 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 10.938,
+          "lat": 33.713,
+          "basis": "shaping"
+        },
+        {
+          "lon": 10.938,
+          "lat": 33.688,
+          "basis": "shaping"
+        },
+        {
+          "lon": 10.912,
+          "lat": 33.662,
+          "basis": "shaping"
+        },
+        {
+          "lon": 10.813,
+          "lat": 33.662,
+          "basis": "shaping"
+        },
+        {
+          "lon": 10.137,
+          "lat": 33.912,
+          "basis": "shaping"
+        },
+        {
           "lon": 10.098,
           "lat": 33.881,
           "basis": "gazetteer",
           "place": "Gabes",
           "ref": "Lee, ch. XXIV",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 10.137,
+          "lat": 33.912,
+          "basis": "shaping"
         },
         {
           "lon": 10.76,
@@ -4177,6 +4717,21 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 10.287,
+          "lat": 36.813,
+          "basis": "shaping"
+        },
+        {
+          "lon": 10.313,
+          "lat": 36.813,
+          "basis": "shaping"
+        },
+        {
+          "lon": 10.338,
+          "lat": 36.813,
+          "basis": "shaping"
+        },
+        {
           "lon": 11.2,
           "lat": 37.3,
           "basis": "shaping"
@@ -4189,6 +4744,11 @@
         {
           "lon": 5,
           "lat": 37.6,
+          "basis": "shaping"
+        },
+        {
+          "lon": 1.313,
+          "lat": 36.537,
           "basis": "shaping"
         },
         {

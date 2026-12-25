@@ -212,6 +212,16 @@
           "source": "log"
         },
         {
+          "lon": -24.963,
+          "lat": 17.063,
+          "basis": "shaping"
+        },
+        {
+          "lon": -25.213,
+          "lat": 16.638,
+          "basis": "shaping"
+        },
+        {
           "lon": -25.62,
           "lat": 14.87,
           "basis": "logged",
@@ -460,8 +470,18 @@
           "source": "log"
         },
         {
+          "lon": -55.387,
+          "lat": -35.087,
+          "basis": "shaping"
+        },
+        {
           "lon": -56.625,
           "lat": -35.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": -58.362,
+          "lat": -34.562,
           "basis": "shaping"
         },
         {
@@ -474,8 +494,18 @@
           "date": "1914-10"
         },
         {
+          "lon": -58.362,
+          "lat": -34.562,
+          "basis": "shaping"
+        },
+        {
           "lon": -57.625,
           "lat": -34.875,
+          "basis": "shaping"
+        },
+        {
+          "lon": -57.262,
+          "lat": -35.187,
           "basis": "shaping"
         },
         {
@@ -540,6 +570,16 @@
           "source": "log"
         },
         {
+          "lon": -36.512,
+          "lat": -54.237,
+          "basis": "shaping"
+        },
+        {
+          "lon": -36.512,
+          "lat": -54.262,
+          "basis": "shaping"
+        },
+        {
           "lon": -36.508,
           "lat": -54.281,
           "basis": "gazetteer",
@@ -567,6 +607,31 @@
           "date": "1914-12-05",
           "ref": "South, 5 December 1914",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": -36.463,
+          "lat": -54.262,
+          "basis": "shaping"
+        },
+        {
+          "lon": -36.363,
+          "lat": -54.237,
+          "basis": "shaping"
+        },
+        {
+          "lon": -36.338,
+          "lat": -54.237,
+          "basis": "shaping"
+        },
+        {
+          "lon": -36.287,
+          "lat": -54.237,
+          "basis": "shaping"
+        },
+        {
+          "lon": -35.887,
+          "lat": -54.537,
+          "basis": "shaping"
         },
         {
           "lon": -33.16,
@@ -2174,6 +2239,21 @@
           "source": "log"
         },
         {
+          "lon": -54.787,
+          "lat": -61.062,
+          "basis": "shaping"
+        },
+        {
+          "lon": -55.088,
+          "lat": -61.062,
+          "basis": "shaping"
+        },
+        {
+          "lon": -55.112,
+          "lat": -61.087,
+          "basis": "shaping"
+        },
+        {
           "lon": -55.12,
           "lat": -61.14,
           "basis": "gazetteer",
@@ -2308,6 +2388,16 @@
           "source": "log"
         },
         {
+          "lon": -37.338,
+          "lat": -54.262,
+          "basis": "shaping"
+        },
+        {
+          "lon": -37.363,
+          "lat": -54.212,
+          "basis": "shaping"
+        },
+        {
           "lon": -37.317,
           "lat": -54.15,
           "basis": "gazetteer",
@@ -2380,13 +2470,28 @@
           "basis": "shaping"
         },
         {
-          "lon": -69.6,
-          "lat": -52.4,
+          "lon": -69.512,
+          "lat": -52.462,
+          "basis": "shaping"
+        },
+        {
+          "lon": -70.387,
+          "lat": -52.737,
+          "basis": "shaping"
+        },
+        {
+          "lon": -70.412,
+          "lat": -52.762,
           "basis": "shaping"
         },
         {
           "lon": -70.4,
           "lat": -52.8,
+          "basis": "shaping"
+        },
+        {
+          "lon": -70.887,
+          "lat": -53.162,
           "basis": "shaping"
         },
         {
@@ -2417,8 +2522,58 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": -70.887,
+          "lat": -53.187,
+          "basis": "shaping"
+        },
+        {
+          "lon": -70.962,
+          "lat": -54.237,
+          "basis": "shaping"
+        },
+        {
+          "lon": -71.112,
+          "lat": -54.387,
+          "basis": "shaping"
+        },
+        {
+          "lon": -71.262,
+          "lat": -54.387,
+          "basis": "shaping"
+        },
+        {
+          "lon": -71.287,
+          "lat": -54.362,
+          "basis": "shaping"
+        },
+        {
+          "lon": -71.837,
+          "lat": -54.412,
+          "basis": "shaping"
+        },
+        {
+          "lon": -71.962,
+          "lat": -54.537,
+          "basis": "shaping"
+        },
+        {
+          "lon": -71.962,
+          "lat": -54.562,
+          "basis": "shaping"
+        },
+        {
           "lon": -70.875,
           "lat": -55.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": -70.287,
+          "lat": -55.137,
+          "basis": "shaping"
+        },
+        {
+          "lon": -70.237,
+          "lat": -55.062,
           "basis": "shaping"
         },
         {
@@ -2428,6 +2583,11 @@
           "date": "1916-08-26",
           "ref": "Noon position in the transcribed log",
           "source": "log"
+        },
+        {
+          "lon": -68.487,
+          "lat": -56.162,
+          "basis": "shaping"
         },
         {
           "lon": -66.125,
@@ -2451,6 +2611,11 @@
           "source": "log"
         },
         {
+          "lon": -55.112,
+          "lat": -61.087,
+          "basis": "shaping"
+        },
+        {
           "lon": -55.12,
           "lat": -61.14,
           "basis": "gazetteer",
@@ -2460,6 +2625,11 @@
           "ref": "South, 30 August",
           "coordSource": "wikidata",
           "stop": true
+        },
+        {
+          "lon": -55.162,
+          "lat": -61.037,
+          "basis": "shaping"
         },
         {
           "lon": -59.22,
@@ -2478,18 +2648,68 @@
           "source": "log"
         },
         {
+          "lon": -67.437,
+          "lat": -55.587,
+          "basis": "shaping"
+        },
+        {
+          "lon": -68.237,
+          "lat": -55.662,
+          "basis": "shaping"
+        },
+        {
           "lon": -71.625,
           "lat": -55.375,
           "basis": "shaping"
         },
         {
-          "lon": -71.875,
-          "lat": -54.6,
+          "lon": -71.962,
+          "lat": -54.537,
+          "basis": "shaping"
+        },
+        {
+          "lon": -71.837,
+          "lat": -54.412,
+          "basis": "shaping"
+        },
+        {
+          "lon": -71.287,
+          "lat": -54.362,
+          "basis": "shaping"
+        },
+        {
+          "lon": -71.162,
+          "lat": -54.387,
+          "basis": "shaping"
+        },
+        {
+          "lon": -71.137,
+          "lat": -54.387,
+          "basis": "shaping"
+        },
+        {
+          "lon": -71.112,
+          "lat": -54.387,
+          "basis": "shaping"
+        },
+        {
+          "lon": -70.912,
+          "lat": -54.187,
+          "basis": "shaping"
+        },
+        {
+          "lon": -70.912,
+          "lat": -53.887,
           "basis": "shaping"
         },
         {
           "lon": -70.875,
           "lat": -53.625,
+          "basis": "shaping"
+        },
+        {
+          "lon": -70.862,
+          "lat": -53.162,
           "basis": "shaping"
         },
         {
@@ -2522,6 +2742,26 @@
           "ref": "Ross Sea party, sailing, 24 December 1914",
           "coordSource": "wikidata",
           "stop": true
+        },
+        {
+          "lon": 147.337,
+          "lat": -42.887,
+          "basis": "shaping"
+        },
+        {
+          "lon": 147.363,
+          "lat": -42.887,
+          "basis": "shaping"
+        },
+        {
+          "lon": 147.388,
+          "lat": -42.912,
+          "basis": "shaping"
+        },
+        {
+          "lon": 147.462,
+          "lat": -43.262,
+          "basis": "shaping"
         },
         {
           "lon": 147.46,
@@ -2634,6 +2874,31 @@
           "date": "1915-01-11",
           "ref": "Noon position in the transcribed log",
           "source": "log"
+        },
+        {
+          "lon": 166.388,
+          "lat": -77.237,
+          "basis": "shaping"
+        },
+        {
+          "lon": 166.212,
+          "lat": -77.537,
+          "basis": "shaping"
+        },
+        {
+          "lon": 166.313,
+          "lat": -77.637,
+          "basis": "shaping"
+        },
+        {
+          "lon": 166.363,
+          "lat": -77.637,
+          "basis": "shaping"
+        },
+        {
+          "lon": 166.388,
+          "lat": -77.637,
+          "basis": "shaping"
         },
         {
           "lon": 166.4,
@@ -2913,6 +3178,16 @@
         {
           "lon": 170.375,
           "lat": -46.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": 170.638,
+          "lat": -45.937,
+          "basis": "shaping"
+        },
+        {
+          "lon": 170.613,
+          "lat": -45.837,
           "basis": "shaping"
         },
         {

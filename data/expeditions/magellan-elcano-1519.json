@@ -169,12 +169,42 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": -6.512,
+          "lat": 36.763,
+          "basis": "shaping"
+        },
+        {
+          "lon": -16.162,
+          "lat": 28.463,
+          "basis": "shaping"
+        },
+        {
+          "lon": -16.213,
+          "lat": 28.463,
+          "basis": "shaping"
+        },
+        {
           "lon": -16.25,
           "lat": 28.467,
           "basis": "gazetteer",
           "place": "Tenerife",
           "ref": "Pigafetta, Stanley 1874, first book",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": -16.238,
+          "lat": 28.412,
+          "basis": "shaping"
+        },
+        {
+          "lon": -23.412,
+          "lat": 15.313,
+          "basis": "shaping"
+        },
+        {
+          "lon": -23.412,
+          "lat": 14.987,
+          "basis": "shaping"
         },
         {
           "lon": -34.6,
@@ -199,6 +229,11 @@
           "basis": "shaping"
         },
         {
+          "lon": -41.988,
+          "lat": -22.888,
+          "basis": "shaping"
+        },
+        {
           "lon": -42.019,
           "lat": -22.879,
           "basis": "gazetteer",
@@ -207,8 +242,18 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": -42.012,
+          "lat": -22.963,
+          "basis": "shaping"
+        },
+        {
           "lon": -43,
           "lat": -23.2,
+          "basis": "shaping"
+        },
+        {
+          "lon": -43.187,
+          "lat": -22.912,
           "basis": "shaping"
         },
         {
@@ -238,6 +283,16 @@
           "date": "1519-12-27",
           "ref": "Albo's log, Stanley 1874, 27 December",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": -43.162,
+          "lat": -22.963,
+          "basis": "shaping"
+        },
+        {
+          "lon": -54.213,
+          "lat": -34.812,
+          "basis": "shaping"
         },
         {
           "lon": -54.875,
@@ -273,8 +328,33 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": -63.588,
+          "lat": -42.312,
+          "basis": "shaping"
+        },
+        {
+          "lon": -63.562,
+          "lat": -42.387,
+          "basis": "shaping"
+        },
+        {
+          "lon": -63.562,
+          "lat": -42.712,
+          "basis": "shaping"
+        },
+        {
           "lon": -66.125,
           "lat": -48.875,
+          "basis": "shaping"
+        },
+        {
+          "lon": -67.662,
+          "lat": -49.312,
+          "basis": "shaping"
+        },
+        {
+          "lon": -67.687,
+          "lat": -49.312,
           "basis": "shaping"
         },
         {
@@ -289,8 +369,23 @@
           "stop": true
         },
         {
+          "lon": -67.637,
+          "lat": -49.312,
+          "basis": "shaping"
+        },
+        {
+          "lon": -67.612,
+          "lat": -49.337,
+          "basis": "shaping"
+        },
+        {
           "lon": -67.4,
           "lat": -49.9,
+          "basis": "shaping"
+        },
+        {
+          "lon": -68.337,
+          "lat": -50.137,
           "basis": "shaping"
         },
         {
@@ -303,6 +398,11 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": -68.387,
+          "lat": -50.162,
+          "basis": "shaping"
+        },
+        {
           "lon": -68.354,
           "lat": -52.333,
           "basis": "gazetteer",
@@ -312,6 +412,11 @@
           "ref": "Albo's log, Stanley 1874, 21 October",
           "coordSource": "wikidata",
           "stop": true
+        },
+        {
+          "lon": -68.687,
+          "lat": -52.462,
+          "basis": "shaping"
         },
         {
           "lon": -69.534,
@@ -330,12 +435,72 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": -70.362,
+          "lat": -52.712,
+          "basis": "shaping"
+        },
+        {
+          "lon": -70.412,
+          "lat": -52.762,
+          "basis": "shaping"
+        },
+        {
+          "lon": -70.987,
+          "lat": -53.787,
+          "basis": "shaping"
+        },
+        {
+          "lon": -71.112,
+          "lat": -53.887,
+          "basis": "shaping"
+        },
+        {
+          "lon": -71.237,
+          "lat": -53.887,
+          "basis": "shaping"
+        },
+        {
+          "lon": -71.262,
+          "lat": -53.887,
+          "basis": "shaping"
+        },
+        {
           "lon": -71.306,
           "lat": -53.893,
           "basis": "gazetteer",
           "place": "Southern part of the strait (Cape Froward)",
           "ref": "Albo's log, Stanley 1874, October-November",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": -72.212,
+          "lat": -53.787,
+          "basis": "shaping"
+        },
+        {
+          "lon": -72.362,
+          "lat": -53.637,
+          "basis": "shaping"
+        },
+        {
+          "lon": -72.462,
+          "lat": -53.562,
+          "basis": "shaping"
+        },
+        {
+          "lon": -73.062,
+          "lat": -53.362,
+          "basis": "shaping"
+        },
+        {
+          "lon": -73.262,
+          "lat": -53.387,
+          "basis": "shaping"
+        },
+        {
+          "lon": -74.637,
+          "lat": -53.087,
+          "basis": "shaping"
         },
         {
           "lon": -74.875,
@@ -530,6 +695,11 @@
           "ref": "Albo's log, Stanley 1874, 22 January"
         },
         {
+          "lon": -143.962,
+          "lat": -16.687,
+          "basis": "shaping"
+        },
+        {
           "lon": -146.87,
           "lat": -16.25,
           "basis": "derived",
@@ -650,6 +820,16 @@
           "ref": "Albo's log, Stanley 1874, 5 March"
         },
         {
+          "lon": 144.837,
+          "lat": 13.662,
+          "basis": "shaping"
+        },
+        {
+          "lon": 144.788,
+          "lat": 13.612,
+          "basis": "shaping"
+        },
+        {
           "lon": 144.8,
           "lat": 13.5,
           "basis": "gazetteer",
@@ -678,6 +858,11 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 144.263,
+          "lat": 13.513,
+          "basis": "shaping"
+        },
+        {
           "lon": 125.956,
           "lat": 10.764,
           "basis": "gazetteer",
@@ -687,12 +872,37 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 125.587,
+          "lat": 10.412,
+          "basis": "shaping"
+        },
+        {
+          "lon": 125.337,
+          "lat": 10.162,
+          "basis": "shaping"
+        },
+        {
+          "lon": 125.337,
+          "lat": 9.938,
+          "basis": "shaping"
+        },
+        {
+          "lon": 125.288,
+          "lat": 9.888,
+          "basis": "shaping"
+        },
+        {
           "lon": 125.075,
           "lat": 9.908,
           "basis": "gazetteer",
           "place": "Mazaba (usually taken as Limasawa)",
           "ref": "Albo's log, Stanley 1874, March",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 124.038,
+          "lat": 10.287,
+          "basis": "shaping"
         },
         {
           "lon": 123.902,
@@ -744,8 +954,23 @@
           "ref": "Albo's log, Stanley 1874, May"
         },
         {
+          "lon": 123.212,
+          "lat": 9.063,
+          "basis": "shaping"
+        },
+        {
+          "lon": 123.087,
+          "lat": 9.013,
+          "basis": "shaping"
+        },
+        {
           "lon": 122.875,
           "lat": 8.875,
+          "basis": "shaping"
+        },
+        {
+          "lon": 118.762,
+          "lat": 9.737,
           "basis": "shaping"
         },
         {
@@ -757,8 +982,38 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 118.762,
+          "lat": 9.713,
+          "basis": "shaping"
+        },
+        {
+          "lon": 118.762,
+          "lat": 9.688,
+          "basis": "shaping"
+        },
+        {
+          "lon": 118.538,
+          "lat": 9.362,
+          "basis": "shaping"
+        },
+        {
+          "lon": 118.488,
+          "lat": 9.287,
+          "basis": "shaping"
+        },
+        {
           "lon": 117.5,
           "lat": 7.8,
+          "basis": "shaping"
+        },
+        {
+          "lon": 114.887,
+          "lat": 4.987,
+          "basis": "shaping"
+        },
+        {
+          "lon": 114.887,
+          "lat": 4.963,
           "basis": "shaping"
         },
         {
@@ -771,8 +1026,23 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 114.887,
+          "lat": 4.963,
+          "basis": "shaping"
+        },
+        {
+          "lon": 114.887,
+          "lat": 4.987,
+          "basis": "shaping"
+        },
+        {
           "lon": 117.125,
           "lat": 7.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": 117.613,
+          "lat": 7.388,
           "basis": "shaping"
         },
         {
@@ -782,6 +1052,16 @@
           "place": "Sarangani",
           "ref": "Albo's log, Stanley 1874, October",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 127.438,
+          "lat": 0.713,
+          "basis": "shaping"
+        },
+        {
+          "lon": 127.438,
+          "lat": 0.688,
+          "basis": "shaping"
         },
         {
           "lon": 127.4,
@@ -813,12 +1093,27 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 127.438,
+          "lat": 0.662,
+          "basis": "shaping"
+        },
+        {
+          "lon": 127.438,
+          "lat": 0.638,
+          "basis": "shaping"
+        },
+        {
           "lon": 125.9,
           "lat": -3.4,
           "basis": "derived",
           "place": "Off Buru",
           "note": "Placed off the west end of Buru, which the log says they coasted.",
           "ref": "Albo's log, Stanley 1874, December"
+        },
+        {
+          "lon": 124.738,
+          "lat": -8.187,
+          "basis": "shaping"
         },
         {
           "lon": 124.739,
@@ -830,12 +1125,27 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 124.788,
+          "lat": -8.412,
+          "basis": "shaping"
+        },
+        {
           "lon": 123.9,
           "lat": -9.3,
           "basis": "derived",
           "date": "1522-02-05",
           "note": "Albo gives 9°24′S on the north coast of Timor; longitude estimated by us.",
           "ref": "Albo's log, Stanley 1874, 5 February 1522"
+        },
+        {
+          "lon": 123.663,
+          "lat": -9.612,
+          "basis": "shaping"
+        },
+        {
+          "lon": 123.563,
+          "lat": -9.963,
+          "basis": "shaping"
         },
         {
           "lon": 123.45,
@@ -860,6 +1170,16 @@
           "date": "1522-02-13",
           "note": "Albo gives 10°32′S off the western end of Timor, where they set course for the Cape; longitude estimated by us.",
           "ref": "Albo's log, Stanley 1874, 13 February 1522"
+        },
+        {
+          "lon": 123.462,
+          "lat": -10.638,
+          "basis": "shaping"
+        },
+        {
+          "lon": 122.887,
+          "lat": -11.213,
+          "basis": "shaping"
         },
         {
           "lon": 77.555,
@@ -936,6 +1256,26 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 18.387,
+          "lat": -34.362,
+          "basis": "shaping"
+        },
+        {
+          "lon": -23.488,
+          "lat": 15.088,
+          "basis": "shaping"
+        },
+        {
+          "lon": -23.537,
+          "lat": 15.138,
+          "basis": "shaping"
+        },
+        {
+          "lon": -23.562,
+          "lat": 15.138,
+          "basis": "shaping"
+        },
+        {
           "lon": -23.625,
           "lat": 15.078,
           "basis": "gazetteer",
@@ -964,6 +1304,21 @@
           "stop": true
         },
         {
+          "lon": -23.562,
+          "lat": 15.138,
+          "basis": "shaping"
+        },
+        {
+          "lon": -9.088,
+          "lat": 36.938,
+          "basis": "shaping"
+        },
+        {
+          "lon": -9.012,
+          "lat": 37.037,
+          "basis": "shaping"
+        },
+        {
           "lon": -8.994,
           "lat": 37.025,
           "basis": "gazetteer",
@@ -971,6 +1326,11 @@
           "date": "1522-09",
           "ref": "Albo's log, Stanley 1874, September",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": -8.963,
+          "lat": 37.013,
+          "basis": "shaping"
         },
         {
           "lon": -6.354,

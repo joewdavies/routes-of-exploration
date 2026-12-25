@@ -123,13 +123,38 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 12.613,
+          "lat": 56.063,
+          "basis": "shaping"
+        },
+        {
+          "lon": 10.238,
+          "lat": 58.063,
+          "basis": "shaping"
+        },
+        {
           "lon": 9.625,
           "lat": 58.125,
           "basis": "shaping"
         },
         {
+          "lon": 1.387,
+          "lat": 51.137,
+          "basis": "shaping"
+        },
+        {
           "lon": 0.625,
           "lat": 50.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": -2.437,
+          "lat": 49.512,
+          "basis": "shaping"
+        },
+        {
+          "lon": -2.562,
+          "lat": 49.387,
           "basis": "shaping"
         },
         {
@@ -153,8 +178,28 @@
           "basis": "shaping"
         },
         {
+          "lon": -2.338,
+          "lat": 36.713,
+          "basis": "shaping"
+        },
+        {
+          "lon": -2.162,
+          "lat": 36.713,
+          "basis": "shaping"
+        },
+        {
           "lon": -0.625,
           "lat": 37.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": 5.338,
+          "lat": 43.287,
+          "basis": "shaping"
+        },
+        {
+          "lon": 5.363,
+          "lat": 43.287,
           "basis": "shaping"
         },
         {
@@ -167,8 +212,23 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 5.363,
+          "lat": 43.238,
+          "basis": "shaping"
+        },
+        {
           "lon": 8.625,
           "lat": 38.625,
+          "basis": "shaping"
+        },
+        {
+          "lon": 14.463,
+          "lat": 35.988,
+          "basis": "shaping"
+        },
+        {
+          "lon": 14.537,
+          "lat": 35.912,
           "basis": "shaping"
         },
         {
@@ -181,8 +241,48 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 23.162,
+          "lat": 36.438,
+          "basis": "shaping"
+        },
+        {
           "lon": 24.625,
           "lat": 36.875,
+          "basis": "shaping"
+        },
+        {
+          "lon": 24.738,
+          "lat": 36.888,
+          "basis": "shaping"
+        },
+        {
+          "lon": 26.188,
+          "lat": 38.012,
+          "basis": "shaping"
+        },
+        {
+          "lon": 26.338,
+          "lat": 38.613,
+          "basis": "shaping"
+        },
+        {
+          "lon": 26.387,
+          "lat": 38.662,
+          "basis": "shaping"
+        },
+        {
+          "lon": 26.738,
+          "lat": 38.613,
+          "basis": "shaping"
+        },
+        {
+          "lon": 26.912,
+          "lat": 38.438,
+          "basis": "shaping"
+        },
+        {
+          "lon": 27.113,
+          "lat": 38.438,
           "basis": "shaping"
         },
         {
@@ -193,6 +293,16 @@
           "date": "1761-07-03",
           "ref": "Niebuhr, Travels (Heron 1792), vol. 1, 3 July",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 27.063,
+          "lat": 38.438,
+          "basis": "shaping"
+        },
+        {
+          "lon": 26.912,
+          "lat": 38.438,
+          "basis": "shaping"
         },
         {
           "lon": 26.75,
@@ -210,8 +320,43 @@
           "basis": "shaping"
         },
         {
+          "lon": 25.863,
+          "lat": 39.162,
+          "basis": "shaping"
+        },
+        {
+          "lon": 25.813,
+          "lat": 39.213,
+          "basis": "shaping"
+        },
+        {
           "lon": 26,
           "lat": 39.5,
+          "basis": "shaping"
+        },
+        {
+          "lon": 26.137,
+          "lat": 39.988,
+          "basis": "shaping"
+        },
+        {
+          "lon": 26.188,
+          "lat": 40.037,
+          "basis": "shaping"
+        },
+        {
+          "lon": 26.287,
+          "lat": 40.063,
+          "basis": "shaping"
+        },
+        {
+          "lon": 26.363,
+          "lat": 40.113,
+          "basis": "shaping"
+        },
+        {
+          "lon": 26.438,
+          "lat": 40.188,
           "basis": "shaping"
         },
         {
@@ -222,6 +367,36 @@
           "date": "1761-07",
           "ref": "Niebuhr, Travels (Heron 1792), vol. 1, July",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 26.438,
+          "lat": 40.188,
+          "basis": "shaping"
+        },
+        {
+          "lon": 26.463,
+          "lat": 40.188,
+          "basis": "shaping"
+        },
+        {
+          "lon": 26.613,
+          "lat": 40.338,
+          "basis": "shaping"
+        },
+        {
+          "lon": 26.637,
+          "lat": 40.338,
+          "basis": "shaping"
+        },
+        {
+          "lon": 26.762,
+          "lat": 40.463,
+          "basis": "shaping"
+        },
+        {
+          "lon": 28.963,
+          "lat": 40.988,
+          "basis": "shaping"
         },
         {
           "lon": 28.96,
@@ -233,6 +408,46 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 28.963,
+          "lat": 40.988,
+          "basis": "shaping"
+        },
+        {
+          "lon": 28.938,
+          "lat": 40.963,
+          "basis": "shaping"
+        },
+        {
+          "lon": 26.688,
+          "lat": 40.387,
+          "basis": "shaping"
+        },
+        {
+          "lon": 26.637,
+          "lat": 40.338,
+          "basis": "shaping"
+        },
+        {
+          "lon": 26.613,
+          "lat": 40.338,
+          "basis": "shaping"
+        },
+        {
+          "lon": 26.488,
+          "lat": 40.213,
+          "basis": "shaping"
+        },
+        {
+          "lon": 26.463,
+          "lat": 40.213,
+          "basis": "shaping"
+        },
+        {
+          "lon": 26.438,
+          "lat": 40.213,
+          "basis": "shaping"
+        },
+        {
           "lon": 26.4,
           "lat": 40.2,
           "basis": "gazetteer",
@@ -242,13 +457,63 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 26.412,
+          "lat": 40.162,
+          "basis": "shaping"
+        },
+        {
+          "lon": 26.338,
+          "lat": 40.088,
+          "basis": "shaping"
+        },
+        {
+          "lon": 26.162,
+          "lat": 40.037,
+          "basis": "shaping"
+        },
+        {
           "lon": 25.9,
           "lat": 39.8,
           "basis": "shaping"
         },
         {
+          "lon": 25.838,
+          "lat": 39.188,
+          "basis": "shaping"
+        },
+        {
           "lon": 25.9,
           "lat": 39,
+          "basis": "shaping"
+        },
+        {
+          "lon": 26.262,
+          "lat": 38.387,
+          "basis": "shaping"
+        },
+        {
+          "lon": 26.262,
+          "lat": 38.287,
+          "basis": "shaping"
+        },
+        {
+          "lon": 26.613,
+          "lat": 37.662,
+          "basis": "shaping"
+        },
+        {
+          "lon": 27.262,
+          "lat": 36.938,
+          "basis": "shaping"
+        },
+        {
+          "lon": 27.338,
+          "lat": 36.888,
+          "basis": "shaping"
+        },
+        {
+          "lon": 27.387,
+          "lat": 36.787,
           "basis": "shaping"
         },
         {
@@ -264,6 +529,16 @@
           "date": "1761-09-21",
           "ref": "Niebuhr, Travels (Heron 1792), vol. 1, 21 September",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 28.387,
+          "lat": 36.188,
+          "basis": "shaping"
+        },
+        {
+          "lon": 29.887,
+          "lat": 31.213,
+          "basis": "shaping"
         },
         {
           "lon": 29.892,
@@ -737,8 +1012,33 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 32.537,
+          "lat": 29.938,
+          "basis": "shaping"
+        },
+        {
+          "lon": 32.688,
+          "lat": 29.513,
+          "basis": "shaping"
+        },
+        {
+          "lon": 33.262,
+          "lat": 28.513,
+          "basis": "shaping"
+        },
+        {
           "lon": 33.375,
           "lat": 28.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": 33.563,
+          "lat": 28.213,
+          "basis": "shaping"
+        },
+        {
+          "lon": 33.588,
+          "lat": 28.213,
           "basis": "shaping"
         },
         {
@@ -752,6 +1052,16 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 33.588,
+          "lat": 28.213,
+          "basis": "shaping"
+        },
+        {
+          "lon": 33.563,
+          "lat": 28.213,
+          "basis": "shaping"
+        },
+        {
           "lon": 33.375,
           "lat": 28.375,
           "basis": "shaping"
@@ -759,6 +1069,11 @@
         {
           "lon": 37.875,
           "lat": 23.875,
+          "basis": "shaping"
+        },
+        {
+          "lon": 38.037,
+          "lat": 24.088,
           "basis": "shaping"
         },
         {
@@ -771,6 +1086,21 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 38.037,
+          "lat": 24.063,
+          "basis": "shaping"
+        },
+        {
+          "lon": 39.063,
+          "lat": 21.612,
+          "basis": "shaping"
+        },
+        {
+          "lon": 39.113,
+          "lat": 21.537,
+          "basis": "shaping"
+        },
+        {
           "lon": 39.161,
           "lat": 21.529,
           "basis": "gazetteer",
@@ -780,6 +1110,16 @@
           "ref": "Niebuhr, Travels (Heron 1792), vol. 1, 29 October to 13 December",
           "coordSource": "wikidata",
           "stop": true
+        },
+        {
+          "lon": 39.137,
+          "lat": 21.513,
+          "basis": "shaping"
+        },
+        {
+          "lon": 39.088,
+          "lat": 21.463,
+          "basis": "shaping"
         },
         {
           "lon": 38.8,
@@ -1069,8 +1409,48 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 43.238,
+          "lat": 13.338,
+          "basis": "shaping"
+        },
+        {
+          "lon": 43.213,
+          "lat": 13.338,
+          "basis": "shaping"
+        },
+        {
+          "lon": 43.188,
+          "lat": 13.313,
+          "basis": "shaping"
+        },
+        {
+          "lon": 43.438,
+          "lat": 12.737,
+          "basis": "shaping"
+        },
+        {
+          "lon": 43.488,
+          "lat": 12.688,
+          "basis": "shaping"
+        },
+        {
           "lon": 43.875,
           "lat": 12.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": 72.863,
+          "lat": 18.987,
+          "basis": "shaping"
+        },
+        {
+          "lon": 72.913,
+          "lat": 19.037,
+          "basis": "shaping"
+        },
+        {
+          "lon": 72.913,
+          "lat": 19.063,
           "basis": "shaping"
         },
         {
@@ -1085,8 +1465,38 @@
           "stop": true
         },
         {
+          "lon": 72.913,
+          "lat": 19.063,
+          "basis": "shaping"
+        },
+        {
+          "lon": 72.913,
+          "lat": 19.037,
+          "basis": "shaping"
+        },
+        {
+          "lon": 72.838,
+          "lat": 18.963,
+          "basis": "shaping"
+        },
+        {
+          "lon": 72.788,
+          "lat": 19.013,
+          "basis": "shaping"
+        },
+        {
+          "lon": 72.762,
+          "lat": 19.063,
+          "basis": "shaping"
+        },
+        {
           "lon": 72.375,
           "lat": 20.625,
+          "basis": "shaping"
+        },
+        {
+          "lon": 72.762,
+          "lat": 21.138,
           "basis": "shaping"
         },
         {
@@ -1100,8 +1510,28 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 72.762,
+          "lat": 21.138,
+          "basis": "shaping"
+        },
+        {
           "lon": 72.375,
           "lat": 19.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": 72.863,
+          "lat": 18.987,
+          "basis": "shaping"
+        },
+        {
+          "lon": 72.913,
+          "lat": 19.037,
+          "basis": "shaping"
+        },
+        {
+          "lon": 72.913,
+          "lat": 19.063,
           "basis": "shaping"
         },
         {
@@ -1115,6 +1545,26 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 72.913,
+          "lat": 19.063,
+          "basis": "shaping"
+        },
+        {
+          "lon": 72.913,
+          "lat": 19.037,
+          "basis": "shaping"
+        },
+        {
+          "lon": 72.838,
+          "lat": 18.963,
+          "basis": "shaping"
+        },
+        {
+          "lon": 58.588,
+          "lat": 23.638,
+          "basis": "shaping"
+        },
+        {
           "lon": 58.592,
           "lat": 23.614,
           "basis": "gazetteer",
@@ -1122,6 +1572,16 @@
           "ref": "Wikipedia, Carsten Niebuhr, return journey",
           "source": "wpn",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 58.588,
+          "lat": 23.638,
+          "basis": "shaping"
+        },
+        {
+          "lon": 56.387,
+          "lat": 26.362,
+          "basis": "shaping"
         },
         {
           "lon": 56.125,

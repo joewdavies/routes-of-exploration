@@ -81,8 +81,23 @@
           "stop": true
         },
         {
+          "lon": 0.713,
+          "lat": 51.488,
+          "basis": "shaping"
+        },
+        {
+          "lon": 0.887,
+          "lat": 51.537,
+          "basis": "shaping"
+        },
+        {
           "lon": 2.125,
           "lat": 52.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": 1.512,
+          "lat": 53.037,
           "basis": "shaping"
         },
         {
@@ -100,8 +115,23 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": -2.037,
+          "lat": 57.988,
+          "basis": "shaping"
+        },
+        {
           "lon": -2.625,
           "lat": 58.875,
+          "basis": "shaping"
+        },
+        {
+          "lon": -2.787,
+          "lat": 59.012,
+          "basis": "shaping"
+        },
+        {
+          "lon": -2.963,
+          "lat": 59.012,
           "basis": "shaping"
         },
         {
@@ -112,6 +142,21 @@
           "date": "1610-05",
           "ref": "Hudson's abstract journal in Asher (1860), May",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": -3.037,
+          "lat": 59.113,
+          "basis": "shaping"
+        },
+        {
+          "lon": -6.738,
+          "lat": 61.938,
+          "basis": "shaping"
+        },
+        {
+          "lon": -6.787,
+          "lat": 61.938,
+          "basis": "shaping"
         },
         {
           "lon": -6.844,
@@ -134,8 +179,23 @@
           "stop": true
         },
         {
+          "lon": -22.662,
+          "lat": 63.813,
+          "basis": "shaping"
+        },
+        {
           "lon": -23.625,
           "lat": 64.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": -24.062,
+          "lat": 64.887,
+          "basis": "shaping"
+        },
+        {
+          "lon": -24.488,
+          "lat": 65.538,
           "basis": "shaping"
         },
         {
@@ -187,6 +247,21 @@
           "ref": "Hudson's abstract journal in Asher (1860), 20 June"
         },
         {
+          "lon": -64.937,
+          "lat": 61.363,
+          "basis": "shaping"
+        },
+        {
+          "lon": -65.012,
+          "lat": 61.387,
+          "basis": "shaping"
+        },
+        {
+          "lon": -65.037,
+          "lat": 61.412,
+          "basis": "shaping"
+        },
+        {
           "lon": -65.008,
           "lat": 61.508,
           "basis": "gazetteer",
@@ -213,6 +288,16 @@
           "ref": "Hudson's abstract journal in Asher (1860), 8 July and editor's note"
         },
         {
+          "lon": -67.812,
+          "lat": 60.488,
+          "basis": "shaping"
+        },
+        {
+          "lon": -68.612,
+          "lat": 60.963,
+          "basis": "shaping"
+        },
+        {
           "lon": -70.42,
           "lat": 62.17,
           "basis": "derived",
@@ -222,12 +307,22 @@
           "ref": "Hudson's abstract journal in Asher (1860), 11 July and editor's note"
         },
         {
+          "lon": -69.062,
+          "lat": 60.563,
+          "basis": "shaping"
+        },
+        {
           "lon": -68.1,
           "lat": 58.833,
           "basis": "derived",
           "date": "1610-07-16",
           "note": "Latitude from Hudson's journal; he gives no longitude. Longitude placed by the ship's course in Ungava Bay as the editor reconstructs it, relative to Akpatok Island (Wikidata).",
           "ref": "Hudson's abstract journal in Asher (1860), 16 July and editor's note"
+        },
+        {
+          "lon": -69.437,
+          "lat": 61.012,
+          "basis": "shaping"
         },
         {
           "lon": -70.125,
@@ -284,6 +379,16 @@
           "ref": "Hudson's abstract journal in Asher (1860), 1 August"
         },
         {
+          "lon": -76.812,
+          "lat": 63.613,
+          "basis": "shaping"
+        },
+        {
+          "lon": -76.937,
+          "lat": 63.613,
+          "basis": "shaping"
+        },
+        {
           "lon": -77,
           "lat": 63.533,
           "basis": "gazetteer",
@@ -291,6 +396,11 @@
           "date": "1610-08-02",
           "ref": "Hudson's abstract journal in Asher (1860), 2 August",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": -77.312,
+          "lat": 63.162,
+          "basis": "shaping"
         },
         {
           "lon": -77.51,
@@ -321,8 +431,28 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": -78.037,
+          "lat": 62.412,
+          "basis": "shaping"
+        },
+        {
+          "lon": -78.412,
+          "lat": 62.012,
+          "basis": "shaping"
+        },
+        {
           "lon": -80.125,
           "lat": 58.875,
+          "basis": "shaping"
+        },
+        {
+          "lon": -80.112,
+          "lat": 56.188,
+          "basis": "shaping"
+        },
+        {
+          "lon": -79.287,
+          "lat": 52.012,
           "basis": "shaping"
         },
         {
@@ -340,6 +470,11 @@
           "ref": "Prickett's narrative in Asher (1860), 1 and 10 November; the exact site is not known, Rupert Bay is a traditional identification",
           "coordSource": "wikidata",
           "stop": true
+        },
+        {
+          "lon": -79.662,
+          "lat": 52.012,
+          "basis": "shaping"
         },
         {
           "lon": -80.583,
@@ -366,6 +501,31 @@
           "date": "1611-06",
           "note": "Mid James Bay stands in for the unknown spot.",
           "ref": "Prickett's narrative in Asher (1860), June 1611"
+        },
+        {
+          "lon": -80.087,
+          "lat": 56.463,
+          "basis": "shaping"
+        },
+        {
+          "lon": -79.662,
+          "lat": 56.887,
+          "basis": "shaping"
+        },
+        {
+          "lon": -78.612,
+          "lat": 61.012,
+          "basis": "shaping"
+        },
+        {
+          "lon": -78.137,
+          "lat": 62.313,
+          "basis": "shaping"
+        },
+        {
+          "lon": -77.862,
+          "lat": 62.588,
+          "basis": "shaping"
         },
         {
           "lon": -77.833,
@@ -396,8 +556,23 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": -77.012,
+          "lat": 62.613,
+          "basis": "shaping"
+        },
+        {
+          "lon": -72.437,
+          "lat": 62.412,
+          "basis": "shaping"
+        },
+        {
           "lon": -67.625,
           "lat": 61.875,
+          "basis": "shaping"
+        },
+        {
+          "lon": -65.037,
+          "lat": 61.438,
           "basis": "shaping"
         },
         {
@@ -410,8 +585,48 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": -65.037,
+          "lat": 61.412,
+          "basis": "shaping"
+        },
+        {
+          "lon": -65.012,
+          "lat": 61.387,
+          "basis": "shaping"
+        },
+        {
+          "lon": -64.812,
+          "lat": 61.338,
+          "basis": "shaping"
+        },
+        {
+          "lon": -43.887,
+          "lat": 59.787,
+          "basis": "shaping"
+        },
+        {
           "lon": -41.125,
           "lat": 59.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": -9.963,
+          "lat": 51.588,
+          "basis": "shaping"
+        },
+        {
+          "lon": -9.912,
+          "lat": 51.588,
+          "basis": "shaping"
+        },
+        {
+          "lon": -9.887,
+          "lat": 51.613,
+          "basis": "shaping"
+        },
+        {
+          "lon": -9.887,
+          "lat": 51.637,
           "basis": "shaping"
         },
         {
@@ -426,6 +641,21 @@
           "stop": true
         },
         {
+          "lon": -9.863,
+          "lat": 51.613,
+          "basis": "shaping"
+        },
+        {
+          "lon": -9.863,
+          "lat": 51.488,
+          "basis": "shaping"
+        },
+        {
+          "lon": -9.812,
+          "lat": 51.438,
+          "basis": "shaping"
+        },
+        {
           "lon": -4.875,
           "lat": 49.625,
           "basis": "shaping"
@@ -433,6 +663,41 @@
         {
           "lon": 0.375,
           "lat": 50.625,
+          "basis": "shaping"
+        },
+        {
+          "lon": 1.012,
+          "lat": 50.938,
+          "basis": "shaping"
+        },
+        {
+          "lon": 1.412,
+          "lat": 51.162,
+          "basis": "shaping"
+        },
+        {
+          "lon": 1.438,
+          "lat": 51.188,
+          "basis": "shaping"
+        },
+        {
+          "lon": 1.438,
+          "lat": 51.338,
+          "basis": "shaping"
+        },
+        {
+          "lon": 1.287,
+          "lat": 51.463,
+          "basis": "shaping"
+        },
+        {
+          "lon": 0.563,
+          "lat": 51.488,
+          "basis": "shaping"
+        },
+        {
+          "lon": 0.512,
+          "lat": 51.488,
           "basis": "shaping"
         },
         {

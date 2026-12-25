@@ -10,13 +10,13 @@ const MAX_UNRECORDED_LAND_JUMP_KM = 2500;
 const MAX_UNRECORDED_SEA_JUMP_KM = { documented: MAX_JUMP_KM.sea, approximate: 5000, conjectural: 15000 };
 /** Coastline and logged positions are both imprecise, so a leg may clip this much land in one go. */
 const LAND_TOLERANCE_KM = 80;
-/** A leg whose line is mostly our own shaping cannot claim to be documented. */
-const MAX_SHAPING_SHARE = 0.3;
+/** A leg that our own shaping makes this much longer than its sourced points do cannot claim to be documented. */
+const MAX_SHAPING_DETOUR = 0.3;
 /** Shaping rounds a coast, so land or one neighbour is always near. Otherwise it is inventing a course across open sea,
  *  which only a conjectural leg may do, and then only along the shortest way. */
 const MAX_SHAPING_KM = 600;
 const MAX_OPEN_SEA_BEND = 1.1;
-const COAST_DEGREES = [0.4, 0.8, 1.2, 1.6];
+const COAST_DEGREES = [0.05, 0.1, 0.2, 0.4, 0.8, 1.2, 1.6];
 
 export interface Report {
   errors: string[];
@@ -40,9 +40,9 @@ export function checkExpedition(raw: unknown, isLand: (p: Position) => boolean):
   let lastEnd: Position | undefined;
   for (const leg of data.legs) {
     const at = (i: number) => `leg ${leg.id} [${i}] ${leg.waypoints[i].place ?? ''}`.trimEnd();
-    const shaping = leg.waypoints.filter((w) => w.basis === 'shaping').length;
-    if (leg.certainty === 'documented' && shaping / leg.waypoints.length > MAX_SHAPING_SHARE) {
-      errors.push(`leg ${leg.id}: documented, but ${shaping} of ${leg.waypoints.length} points are shaping`);
+    const detour = lengthKm(leg.waypoints) / lengthKm(leg.waypoints.filter((w) => w.basis !== 'shaping')) - 1;
+    if (leg.certainty === 'documented' && detour > MAX_SHAPING_DETOUR) {
+      errors.push(`leg ${leg.id}: documented, but shaping points make it ${Math.round(detour * 100)}% longer`);
     }
     if (!sources.has(leg.source)) errors.push(`leg ${leg.id}: unknown source "${leg.source}"`);
     const start: Position = [leg.waypoints[0].lon, leg.waypoints[0].lat];
@@ -111,6 +111,9 @@ export function checkExpedition(raw: unknown, isLand: (p: Position) => boolean):
   }
   return { data, errors, warnings };
 }
+
+const lengthKm = (points: { lon: number; lat: number }[]): number =>
+  points.reduce((km, p, i) => (i > 0 ? km + distanceKm([points[i - 1].lon, points[i - 1].lat], [p.lon, p.lat]) : 0), 0);
 
 function maxJump({ mode, certainty }: Leg): number {
   if (mode === 'sea') return MAX_UNRECORDED_SEA_JUMP_KM[certainty];

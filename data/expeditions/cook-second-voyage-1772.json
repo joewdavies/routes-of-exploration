@@ -187,6 +187,21 @@
           "source": "log"
         },
         {
+          "lon": -16.738,
+          "lat": 32.688,
+          "basis": "shaping"
+        },
+        {
+          "lon": -16.838,
+          "lat": 32.612,
+          "basis": "shaping"
+        },
+        {
+          "lon": -16.887,
+          "lat": 32.612,
+          "basis": "shaping"
+        },
+        {
           "lon": -16.917,
           "lat": 32.65,
           "basis": "gazetteer",
@@ -244,6 +259,11 @@
           "source": "log"
         },
         {
+          "lon": -23.137,
+          "lat": 16.438,
+          "basis": "shaping"
+        },
+        {
           "lon": -23.18,
           "lat": 16.17,
           "basis": "logged",
@@ -258,6 +278,26 @@
           "date": "1772-08-12",
           "ref": "Noon position in the transcribed log",
           "source": "log"
+        },
+        {
+          "lon": -23.687,
+          "lat": 15.313,
+          "basis": "shaping"
+        },
+        {
+          "lon": -23.412,
+          "lat": 15.037,
+          "basis": "shaping"
+        },
+        {
+          "lon": -23.412,
+          "lat": 14.987,
+          "basis": "shaping"
+        },
+        {
+          "lon": -23.488,
+          "lat": 14.912,
+          "basis": "shaping"
         },
         {
           "lon": -23.509,
@@ -598,7 +638,7 @@
         },
         {
           "lon": 2.47,
-          "lat": -35.0,
+          "lat": -35,
           "basis": "logged",
           "date": "1772-10-17",
           "ref": "Noon position in the transcribed log",
@@ -711,6 +751,21 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 18.387,
+          "lat": -33.887,
+          "basis": "shaping"
+        },
+        {
+          "lon": 18.363,
+          "lat": -33.887,
+          "basis": "shaping"
+        },
+        {
+          "lon": 18.313,
+          "lat": -33.937,
+          "basis": "shaping"
+        },
+        {
           "lon": 17.9,
           "lat": -35.42,
           "basis": "logged",
@@ -751,7 +806,7 @@
           "source": "log"
         },
         {
-          "lon": 17.0,
+          "lon": 17,
           "lat": -42.15,
           "basis": "logged",
           "date": "1772-11-29",
@@ -872,7 +927,7 @@
         },
         {
           "lon": 28.22,
-          "lat": -54.0,
+          "lat": -54,
           "basis": "logged",
           "date": "1772-12-20",
           "ref": "Noon position in the transcribed log",
@@ -991,7 +1046,7 @@
         },
         {
           "lon": 36.37,
-          "lat": -62.0,
+          "lat": -62,
           "basis": "logged",
           "date": "1773-01-10",
           "ref": "Noon position in the transcribed log",
@@ -1400,6 +1455,11 @@
           "source": "log"
         },
         {
+          "lon": 166.513,
+          "lat": -45.762,
+          "basis": "shaping"
+        },
+        {
           "lon": 166.593,
           "lat": -45.766,
           "basis": "gazetteer",
@@ -1428,13 +1488,78 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 166.513,
+          "lat": -45.762,
+          "basis": "shaping"
+        },
+        {
+          "lon": 166.462,
+          "lat": -45.812,
+          "basis": "shaping"
+        },
+        {
+          "lon": 166.462,
+          "lat": -45.962,
+          "basis": "shaping"
+        },
+        {
+          "lon": 167.013,
+          "lat": -46.512,
+          "basis": "shaping"
+        },
+        {
+          "lon": 168.038,
+          "lat": -46.512,
+          "basis": "shaping"
+        },
+        {
           "lon": 169.875,
           "lat": -47.375,
           "basis": "shaping"
         },
         {
+          "lon": 173.413,
+          "lat": -43.512,
+          "basis": "shaping"
+        },
+        {
           "lon": 174.625,
           "lat": -41.625,
+          "basis": "shaping"
+        },
+        {
+          "lon": 174.388,
+          "lat": -41.087,
+          "basis": "shaping"
+        },
+        {
+          "lon": 174.363,
+          "lat": -41.087,
+          "basis": "shaping"
+        },
+        {
+          "lon": 174.313,
+          "lat": -41.087,
+          "basis": "shaping"
+        },
+        {
+          "lon": 174.263,
+          "lat": -41.137,
+          "basis": "shaping"
+        },
+        {
+          "lon": 174.087,
+          "lat": -41.237,
+          "basis": "shaping"
+        },
+        {
+          "lon": 174.063,
+          "lat": -41.237,
+          "basis": "shaping"
+        },
+        {
+          "lon": 174.038,
+          "lat": -41.237,
           "basis": "shaping"
         },
         {
@@ -1447,6 +1572,36 @@
           "ref": "Cook, A Voyage towards the South Pole, vol. 1, ch. VI",
           "coordSource": "wikidata",
           "stop": true
+        },
+        {
+          "lon": 174.188,
+          "lat": -41.212,
+          "basis": "shaping"
+        },
+        {
+          "lon": 174.263,
+          "lat": -41.137,
+          "basis": "shaping"
+        },
+        {
+          "lon": 174.313,
+          "lat": -41.087,
+          "basis": "shaping"
+        },
+        {
+          "lon": 174.363,
+          "lat": -41.087,
+          "basis": "shaping"
+        },
+        {
+          "lon": 174.388,
+          "lat": -41.087,
+          "basis": "shaping"
+        },
+        {
+          "lon": 174.738,
+          "lat": -41.612,
+          "basis": "shaping"
         },
         {
           "lon": -176.68,
@@ -1465,7 +1620,7 @@
           "source": "log"
         },
         {
-          "lon": -173.0,
+          "lon": -173,
           "lat": -47.12,
           "basis": "logged",
           "date": "1773-06-16",
@@ -1545,7 +1700,7 @@
           "source": "log"
         },
         {
-          "lon": -155.0,
+          "lon": -155,
           "lat": -43.3,
           "basis": "logged",
           "date": "1773-07-03",
@@ -1802,6 +1957,21 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": -149.162,
+          "lat": -17.713,
+          "basis": "shaping"
+        },
+        {
+          "lon": -149.387,
+          "lat": -17.487,
+          "basis": "shaping"
+        },
+        {
+          "lon": -149.437,
+          "lat": -17.463,
+          "basis": "shaping"
+        },
+        {
           "lon": -151.033,
           "lat": -16.733,
           "basis": "gazetteer",
@@ -1810,6 +1980,11 @@
           "note": "Mai joined Adventure.",
           "ref": "Cook, A Voyage towards the South Pole, vol. 1, ch. XII",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": -151.412,
+          "lat": -16.787,
+          "basis": "shaping"
         },
         {
           "lon": -151.44,
@@ -1821,6 +1996,21 @@
           "ref": "Cook, A Voyage towards the South Pole, vol. 1, ch. XIII",
           "coordSource": "wikidata",
           "stop": true
+        },
+        {
+          "lon": -151.412,
+          "lat": -16.787,
+          "basis": "shaping"
+        },
+        {
+          "lon": -151.412,
+          "lat": -16.763,
+          "basis": "shaping"
+        },
+        {
+          "lon": -151.462,
+          "lat": -16.713,
+          "basis": "shaping"
         },
         {
           "lon": -154.35,
@@ -1911,6 +2101,11 @@
           "source": "log"
         },
         {
+          "lon": -175.137,
+          "lat": -21.237,
+          "basis": "shaping"
+        },
+        {
           "lon": -175.153,
           "lat": -21.211,
           "basis": "gazetteer",
@@ -1918,6 +2113,11 @@
           "date": "1773-10",
           "ref": "Cook, A Voyage towards the South Pole, vol. 1, book II, ch. II",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": -175.137,
+          "lat": -21.237,
+          "basis": "shaping"
         },
         {
           "lon": -174.93,
@@ -2064,6 +2264,46 @@
           "source": "log"
         },
         {
+          "lon": 174.813,
+          "lat": -41.512,
+          "basis": "shaping"
+        },
+        {
+          "lon": 174.388,
+          "lat": -41.087,
+          "basis": "shaping"
+        },
+        {
+          "lon": 174.363,
+          "lat": -41.087,
+          "basis": "shaping"
+        },
+        {
+          "lon": 174.313,
+          "lat": -41.087,
+          "basis": "shaping"
+        },
+        {
+          "lon": 174.263,
+          "lat": -41.137,
+          "basis": "shaping"
+        },
+        {
+          "lon": 174.087,
+          "lat": -41.237,
+          "basis": "shaping"
+        },
+        {
+          "lon": 174.063,
+          "lat": -41.237,
+          "basis": "shaping"
+        },
+        {
+          "lon": 174.038,
+          "lat": -41.237,
+          "basis": "shaping"
+        },
+        {
           "lon": 174.016,
           "lat": -41.25,
           "basis": "gazetteer",
@@ -2090,6 +2330,41 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 174.038,
+          "lat": -41.237,
+          "basis": "shaping"
+        },
+        {
+          "lon": 174.188,
+          "lat": -41.212,
+          "basis": "shaping"
+        },
+        {
+          "lon": 174.263,
+          "lat": -41.137,
+          "basis": "shaping"
+        },
+        {
+          "lon": 174.313,
+          "lat": -41.087,
+          "basis": "shaping"
+        },
+        {
+          "lon": 174.363,
+          "lat": -41.087,
+          "basis": "shaping"
+        },
+        {
+          "lon": 174.388,
+          "lat": -41.087,
+          "basis": "shaping"
+        },
+        {
+          "lon": 174.413,
+          "lat": -41.112,
+          "basis": "shaping"
+        },
+        {
           "lon": 175.98,
           "lat": -43.45,
           "basis": "logged",
@@ -2114,7 +2389,7 @@
           "source": "log"
         },
         {
-          "lon": 180.0,
+          "lon": 180,
           "lat": -51.53,
           "basis": "logged",
           "date": "1773-12-06",
@@ -2170,7 +2445,7 @@
           "source": "log"
         },
         {
-          "lon": -158.0,
+          "lon": -158,
           "lat": -64.27,
           "basis": "logged",
           "date": "1773-12-16",
@@ -2315,7 +2590,7 @@
         },
         {
           "lon": -135.53,
-          "lat": -52.0,
+          "lat": -52,
           "basis": "logged",
           "date": "1774-01-06",
           "ref": "Noon position in the transcribed log",
@@ -2402,7 +2677,7 @@
           "source": "log"
         },
         {
-          "lon": -117.0,
+          "lon": -117,
           "lat": -59.9,
           "basis": "logged",
           "date": "1774-01-18",
@@ -2468,7 +2743,7 @@
           "source": "log"
         },
         {
-          "lon": -105.0,
+          "lon": -105,
           "lat": -68.02,
           "basis": "logged",
           "date": "1774-02-01",
@@ -2533,7 +2808,7 @@
         },
         {
           "lon": -95.63,
-          "lat": -49.0,
+          "lat": -49,
           "basis": "logged",
           "date": "1774-02-15",
           "ref": "Noon position in the transcribed log",
@@ -2700,6 +2975,16 @@
           "source": "log"
         },
         {
+          "lon": -109.312,
+          "lat": -27.187,
+          "basis": "shaping"
+        },
+        {
+          "lon": -109.337,
+          "lat": -27.162,
+          "basis": "shaping"
+        },
+        {
           "lon": -109.35,
           "lat": -27.12,
           "basis": "gazetteer",
@@ -2743,7 +3028,7 @@
           "source": "log"
         },
         {
-          "lon": -117.0,
+          "lon": -117,
           "lat": -17.12,
           "basis": "logged",
           "date": "1774-03-24",
@@ -2815,6 +3100,16 @@
           "source": "log"
         },
         {
+          "lon": -138.862,
+          "lat": -9.812,
+          "basis": "shaping"
+        },
+        {
+          "lon": -139.062,
+          "lat": -9.937,
+          "basis": "shaping"
+        },
+        {
           "lon": -139.1,
           "lat": -9.933,
           "basis": "gazetteer",
@@ -2822,6 +3117,16 @@
           "date": "1774-04",
           "ref": "Cook, A Voyage towards the South Pole, vol. 1, ch. IX and X",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": -139.062,
+          "lat": -9.912,
+          "basis": "shaping"
+        },
+        {
+          "lon": -138.687,
+          "lat": -9.713,
+          "basis": "shaping"
         },
         {
           "lon": -138.28,
@@ -2914,6 +3219,11 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": -151.412,
+          "lat": -16.787,
+          "basis": "shaping"
+        },
+        {
           "lon": -151.44,
           "lat": -16.82,
           "basis": "gazetteer",
@@ -2939,6 +3249,21 @@
           "date": "1774-06",
           "ref": "Cook, A Voyage towards the South Pole, vol. 2, book III, ch. I",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": -151.412,
+          "lat": -16.787,
+          "basis": "shaping"
+        },
+        {
+          "lon": -151.412,
+          "lat": -16.763,
+          "basis": "shaping"
+        },
+        {
+          "lon": -151.462,
+          "lat": -16.713,
+          "basis": "shaping"
         },
         {
           "lon": -154.22,
@@ -3125,7 +3450,7 @@
           "source": "log"
         },
         {
-          "lon": 175.0,
+          "lon": 175,
           "lat": -18.43,
           "basis": "logged",
           "date": "1774-07-11",
@@ -3181,12 +3506,37 @@
           "source": "log"
         },
         {
+          "lon": 168.288,
+          "lat": -15.937,
+          "basis": "shaping"
+        },
+        {
+          "lon": 168.188,
+          "lat": -16.037,
+          "basis": "shaping"
+        },
+        {
+          "lon": 168.163,
+          "lat": -16.037,
+          "basis": "shaping"
+        },
+        {
+          "lon": 167.888,
+          "lat": -16.237,
+          "basis": "shaping"
+        },
+        {
           "lon": 167.956,
           "lat": -16.422,
           "basis": "logged",
           "place": "Port Sandwich, Malakula",
           "date": "1774-07",
           "ref": "Cook, A Voyage towards the South Pole, vol. 2, book III, ch. III"
+        },
+        {
+          "lon": 168.188,
+          "lat": -16.838,
+          "basis": "shaping"
         },
         {
           "lon": 168.45,
@@ -3214,7 +3564,7 @@
         },
         {
           "lon": 169.7,
-          "lat": -18.0,
+          "lat": -18,
           "basis": "logged",
           "date": "1774-07-27",
           "ref": "Noon position in the transcribed log",
@@ -3253,7 +3603,7 @@
           "source": "log"
         },
         {
-          "lon": 169.0,
+          "lon": 169,
           "lat": -18.54,
           "basis": "logged",
           "date": "1774-08-01",
@@ -3293,12 +3643,27 @@
           "source": "log"
         },
         {
-          "lon": 168.0,
+          "lon": 168.013,
+          "lat": -16.588,
+          "basis": "shaping"
+        },
+        {
+          "lon": 168,
           "lat": -16.39,
           "basis": "logged",
           "date": "1774-08-23",
           "ref": "Noon position in the transcribed log",
           "source": "log"
+        },
+        {
+          "lon": 167.888,
+          "lat": -16.237,
+          "basis": "shaping"
+        },
+        {
+          "lon": 167.962,
+          "lat": -15.687,
+          "basis": "shaping"
         },
         {
           "lon": 167.95,
@@ -3309,12 +3674,32 @@
           "source": "log"
         },
         {
+          "lon": 167.988,
+          "lat": -15.362,
+          "basis": "shaping"
+        },
+        {
+          "lon": 168.038,
+          "lat": -15.287,
+          "basis": "shaping"
+        },
+        {
           "lon": 167.51,
           "lat": -14.92,
           "basis": "logged",
           "date": "1774-08-25",
           "ref": "Noon position in the transcribed log",
           "source": "log"
+        },
+        {
+          "lon": 166.988,
+          "lat": -14.912,
+          "basis": "shaping"
+        },
+        {
+          "lon": 166.938,
+          "lat": -14.963,
+          "basis": "shaping"
         },
         {
           "lon": 166.84,
@@ -3339,6 +3724,21 @@
           "date": "1774-08-28",
           "ref": "Noon position in the transcribed log",
           "source": "log"
+        },
+        {
+          "lon": 166.587,
+          "lat": -14.612,
+          "basis": "shaping"
+        },
+        {
+          "lon": 166.513,
+          "lat": -14.687,
+          "basis": "shaping"
+        },
+        {
+          "lon": 166.488,
+          "lat": -14.912,
+          "basis": "shaping"
         },
         {
           "lon": 166.27,
@@ -3486,7 +3886,7 @@
           "source": "log"
         },
         {
-          "lon": 168.0,
+          "lon": 168,
           "lat": -22.74,
           "basis": "logged",
           "date": "1774-09-28",
@@ -3526,7 +3926,7 @@
           "source": "log"
         },
         {
-          "lon": 172.0,
+          "lon": 172,
           "lat": -26.88,
           "basis": "logged",
           "date": "1774-10-05",
@@ -3606,6 +4006,26 @@
           "source": "log"
         },
         {
+          "lon": 174.313,
+          "lat": -41.062,
+          "basis": "shaping"
+        },
+        {
+          "lon": 174.138,
+          "lat": -41.237,
+          "basis": "shaping"
+        },
+        {
+          "lon": 174.063,
+          "lat": -41.237,
+          "basis": "shaping"
+        },
+        {
+          "lon": 174.038,
+          "lat": -41.237,
+          "basis": "shaping"
+        },
+        {
           "lon": 174.016,
           "lat": -41.25,
           "basis": "gazetteer",
@@ -3630,6 +4050,41 @@
           "date": "1774-11",
           "ref": "Cook, A Voyage towards the South Pole, vol. 2, book IV, ch. I",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 174.038,
+          "lat": -41.237,
+          "basis": "shaping"
+        },
+        {
+          "lon": 174.188,
+          "lat": -41.212,
+          "basis": "shaping"
+        },
+        {
+          "lon": 174.263,
+          "lat": -41.137,
+          "basis": "shaping"
+        },
+        {
+          "lon": 174.313,
+          "lat": -41.087,
+          "basis": "shaping"
+        },
+        {
+          "lon": 174.363,
+          "lat": -41.087,
+          "basis": "shaping"
+        },
+        {
+          "lon": 174.388,
+          "lat": -41.087,
+          "basis": "shaping"
+        },
+        {
+          "lon": 174.413,
+          "lat": -41.112,
+          "basis": "shaping"
         },
         {
           "lon": -178.32,
@@ -3728,7 +4183,7 @@
           "source": "log"
         },
         {
-          "lon": -125.0,
+          "lon": -125,
           "lat": -54.93,
           "basis": "logged",
           "date": "1774-12-02",
@@ -3761,7 +4216,7 @@
         },
         {
           "lon": -102.12,
-          "lat": -54.0,
+          "lat": -54,
           "basis": "logged",
           "date": "1774-12-10",
           "ref": "Noon position in the transcribed log",
@@ -3790,6 +4245,16 @@
           "place": "Christmas Sound, Tierra del Fuego",
           "date": "1774-12",
           "ref": "Cook, A Voyage towards the South Pole, vol. 2, book IV, ch. II"
+        },
+        {
+          "lon": -67.937,
+          "lat": -55.662,
+          "basis": "shaping"
+        },
+        {
+          "lon": -67.162,
+          "lat": -55.562,
+          "basis": "shaping"
         },
         {
           "lon": -62.22,
@@ -3864,6 +4329,26 @@
           "source": "log"
         },
         {
+          "lon": -37.887,
+          "lat": -53.962,
+          "basis": "shaping"
+        },
+        {
+          "lon": -37.387,
+          "lat": -53.937,
+          "basis": "shaping"
+        },
+        {
+          "lon": -37.287,
+          "lat": -53.987,
+          "basis": "shaping"
+        },
+        {
+          "lon": -37.262,
+          "lat": -54.012,
+          "basis": "shaping"
+        },
+        {
           "lon": -37.3,
           "lat": -54.083,
           "basis": "logged",
@@ -3874,8 +4359,38 @@
           "stop": true
         },
         {
+          "lon": -37.262,
+          "lat": -54.037,
+          "basis": "shaping"
+        },
+        {
+          "lon": -37.262,
+          "lat": -54.012,
+          "basis": "shaping"
+        },
+        {
+          "lon": -37.287,
+          "lat": -53.987,
+          "basis": "shaping"
+        },
+        {
+          "lon": -37.412,
+          "lat": -53.937,
+          "basis": "shaping"
+        },
+        {
+          "lon": -37.963,
+          "lat": -53.962,
+          "basis": "shaping"
+        },
+        {
+          "lon": -38.012,
+          "lat": -54.012,
+          "basis": "shaping"
+        },
+        {
           "lon": -30.67,
-          "lat": -60.0,
+          "lat": -60,
           "basis": "logged",
           "date": "1775-01-27",
           "ref": "Noon position in the transcribed log",
@@ -3906,7 +4421,7 @@
           "ref": "Cook, A Voyage towards the South Pole, vol. 2, book IV, ch. VI"
         },
         {
-          "lon": -27.0,
+          "lon": -27,
           "lat": -57.68,
           "basis": "logged",
           "date": "1775-02-02",
@@ -4159,6 +4674,26 @@
           "basis": "shaping"
         },
         {
+          "lon": 18.313,
+          "lat": -34.212,
+          "basis": "shaping"
+        },
+        {
+          "lon": 18.313,
+          "lat": -33.937,
+          "basis": "shaping"
+        },
+        {
+          "lon": 18.363,
+          "lat": -33.887,
+          "basis": "shaping"
+        },
+        {
+          "lon": 18.387,
+          "lat": -33.887,
+          "basis": "shaping"
+        },
+        {
           "lon": 18.424,
           "lat": -33.925,
           "basis": "gazetteer",
@@ -4185,6 +4720,21 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": -5.812,
+          "lat": -15.987,
+          "basis": "shaping"
+        },
+        {
+          "lon": -5.762,
+          "lat": -15.937,
+          "basis": "shaping"
+        },
+        {
+          "lon": -5.738,
+          "lat": -15.937,
+          "basis": "shaping"
+        },
+        {
           "lon": -5.715,
           "lat": -15.965,
           "basis": "gazetteer",
@@ -4194,8 +4744,48 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": -5.762,
+          "lat": -15.912,
+          "basis": "shaping"
+        },
+        {
+          "lon": -16.088,
+          "lat": 11.313,
+          "basis": "shaping"
+        },
+        {
+          "lon": -16.812,
+          "lat": 12.463,
+          "basis": "shaping"
+        },
+        {
           "lon": -17.625,
           "lat": 14.625,
+          "basis": "shaping"
+        },
+        {
+          "lon": -28.588,
+          "lat": 38.537,
+          "basis": "shaping"
+        },
+        {
+          "lon": -28.588,
+          "lat": 38.563,
+          "basis": "shaping"
+        },
+        {
+          "lon": -28.662,
+          "lat": 38.637,
+          "basis": "shaping"
+        },
+        {
+          "lon": -28.687,
+          "lat": 38.637,
+          "basis": "shaping"
+        },
+        {
+          "lon": -28.713,
+          "lat": 38.637,
           "basis": "shaping"
         },
         {
@@ -4206,6 +4796,16 @@
           "date": "1775-07-14",
           "ref": "Cook, A Voyage towards the South Pole, vol. 2, book IV, ch. XI",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": -1.988,
+          "lat": 50.588,
+          "basis": "shaping"
+        },
+        {
+          "lon": -1.187,
+          "lat": 50.813,
+          "basis": "shaping"
         },
         {
           "lon": -1.087,

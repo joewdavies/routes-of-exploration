@@ -98,6 +98,16 @@
           "basis": "shaping"
         },
         {
+          "lon": -9.787,
+          "lat": 31.537,
+          "basis": "shaping"
+        },
+        {
+          "lon": -9.787,
+          "lat": 31.513,
+          "basis": "shaping"
+        },
+        {
           "lon": -9.769,
           "lat": 31.513,
           "basis": "gazetteer",
@@ -107,6 +117,16 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": -9.838,
+          "lat": 31.463,
+          "basis": "shaping"
+        },
+        {
+          "lon": -9.912,
+          "lat": 30.713,
+          "basis": "shaping"
+        },
+        {
           "lon": -9.886,
           "lat": 30.628,
           "basis": "gazetteer",
@@ -114,6 +134,11 @@
           "date": "1578-01-07",
           "ref": "World Encompassed (1854), 7 January 1578",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": -13.012,
+          "lat": 27.888,
+          "basis": "shaping"
         },
         {
           "lon": -16.125,
@@ -139,6 +164,16 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": -16.687,
+          "lat": 22.313,
+          "basis": "shaping"
+        },
+        {
+          "lon": -17.238,
+          "lat": 21.763,
+          "basis": "shaping"
+        },
+        {
           "lon": -17.375,
           "lat": 21.125,
           "basis": "shaping"
@@ -152,6 +187,16 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": -23.113,
+          "lat": 15.237,
+          "basis": "shaping"
+        },
+        {
+          "lon": -23.137,
+          "lat": 15.237,
+          "basis": "shaping"
+        },
+        {
           "lon": -23.156,
           "lat": 15.231,
           "basis": "gazetteer",
@@ -159,6 +204,16 @@
           "date": "1578-01-28",
           "ref": "World Encompassed (1854), 28-30 January",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": -23.088,
+          "lat": 15.188,
+          "basis": "shaping"
+        },
+        {
+          "lon": -41.238,
+          "lat": -22.463,
+          "basis": "shaping"
         },
         {
           "lon": -41.625,
@@ -175,6 +230,21 @@
           "ref": "World Encompassed (1854), 5 April"
         },
         {
+          "lon": -54.037,
+          "lat": -34.662,
+          "basis": "shaping"
+        },
+        {
+          "lon": -54.112,
+          "lat": -34.662,
+          "basis": "shaping"
+        },
+        {
+          "lon": -54.137,
+          "lat": -34.662,
+          "basis": "shaping"
+        },
+        {
           "lon": -54.153,
           "lat": -34.667,
           "basis": "gazetteer",
@@ -182,6 +252,11 @@
           "date": "1578-04-14",
           "ref": "World Encompassed (1854), 14 April 1578",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": -54.862,
+          "lat": -35.112,
+          "basis": "shaping"
         },
         {
           "lon": -56.375,
@@ -221,6 +296,11 @@
           "ref": "World Encompassed (1854), 17 May"
         },
         {
+          "lon": -65.987,
+          "lat": -48.287,
+          "basis": "shaping"
+        },
+        {
           "lon": -67.3,
           "lat": -50.333,
           "basis": "derived",
@@ -239,6 +319,16 @@
           "ref": "World Encompassed (1854), 19 June"
         },
         {
+          "lon": -67.662,
+          "lat": -49.312,
+          "basis": "shaping"
+        },
+        {
+          "lon": -67.687,
+          "lat": -49.312,
+          "basis": "shaping"
+        },
+        {
           "lon": -67.73,
           "lat": -49.307,
           "basis": "gazetteer",
@@ -250,6 +340,21 @@
           "stop": true
         },
         {
+          "lon": -67.637,
+          "lat": -49.312,
+          "basis": "shaping"
+        },
+        {
+          "lon": -67.612,
+          "lat": -49.337,
+          "basis": "shaping"
+        },
+        {
+          "lon": -67.887,
+          "lat": -50.387,
+          "basis": "shaping"
+        },
+        {
           "lon": -68.354,
           "lat": -52.333,
           "basis": "gazetteer",
@@ -259,8 +364,18 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": -65.137,
+          "lat": -54.687,
+          "basis": "shaping"
+        },
+        {
           "lon": -65.125,
           "lat": -54.875,
+          "basis": "shaping"
+        },
+        {
+          "lon": -67.912,
+          "lat": -55.662,
           "basis": "shaping"
         },
         {
@@ -269,8 +384,43 @@
           "basis": "shaping"
         },
         {
-          "lon": -71.625,
-          "lat": -54.625,
+          "lon": -71.962,
+          "lat": -54.537,
+          "basis": "shaping"
+        },
+        {
+          "lon": -71.837,
+          "lat": -54.412,
+          "basis": "shaping"
+        },
+        {
+          "lon": -71.287,
+          "lat": -54.362,
+          "basis": "shaping"
+        },
+        {
+          "lon": -71.162,
+          "lat": -54.387,
+          "basis": "shaping"
+        },
+        {
+          "lon": -71.137,
+          "lat": -54.387,
+          "basis": "shaping"
+        },
+        {
+          "lon": -71.112,
+          "lat": -54.387,
+          "basis": "shaping"
+        },
+        {
+          "lon": -70.912,
+          "lat": -54.187,
+          "basis": "shaping"
+        },
+        {
+          "lon": -70.912,
+          "lat": -53.887,
           "basis": "shaping"
         },
         {
@@ -293,8 +443,23 @@
           "basis": "shaping"
         },
         {
+          "lon": -70.987,
+          "lat": -53.787,
+          "basis": "shaping"
+        },
+        {
+          "lon": -71.087,
+          "lat": -53.862,
+          "basis": "shaping"
+        },
+        {
           "lon": -71.125,
           "lat": -53.875,
+          "basis": "shaping"
+        },
+        {
+          "lon": -71.337,
+          "lat": -53.912,
           "basis": "shaping"
         },
         {
@@ -303,8 +468,28 @@
           "basis": "shaping"
         },
         {
+          "lon": -72.012,
+          "lat": -53.837,
+          "basis": "shaping"
+        },
+        {
+          "lon": -72.162,
+          "lat": -53.912,
+          "basis": "shaping"
+        },
+        {
+          "lon": -72.937,
+          "lat": -54.237,
+          "basis": "shaping"
+        },
+        {
           "lon": -73.375,
           "lat": -54.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": -74.737,
+          "lat": -52.762,
           "basis": "shaping"
         },
         {
@@ -333,6 +518,16 @@
           "place": "Western mouth of the Strait",
           "ref": "World Encompassed (1854), 7 September",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": -74.737,
+          "lat": -52.787,
+          "basis": "shaping"
+        },
+        {
+          "lon": -72.937,
+          "lat": -54.412,
+          "basis": "shaping"
         },
         {
           "lon": -70.125,
@@ -366,13 +561,28 @@
           "note": "The account puts the southernmost islands at about 55 degrees south; the longitude of Cape Horn is used. Which island Drake reached is disputed."
         },
         {
+          "lon": -71.737,
+          "lat": -54.862,
+          "basis": "shaping"
+        },
+        {
           "lon": -73.375,
           "lat": -54.375,
           "basis": "shaping"
         },
         {
+          "lon": -75.787,
+          "lat": -51.412,
+          "basis": "shaping"
+        },
+        {
           "lon": -76.125,
           "lat": -48.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": -75.712,
+          "lat": -46.637,
           "basis": "shaping"
         },
         {
@@ -404,8 +614,18 @@
           "stop": true
         },
         {
+          "lon": -73.687,
+          "lat": -37.287,
+          "basis": "shaping"
+        },
+        {
           "lon": -73.375,
           "lat": -36.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": -71.762,
+          "lat": -33.087,
           "basis": "shaping"
         },
         {
@@ -418,6 +638,21 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": -71.562,
+          "lat": -32.812,
+          "basis": "shaping"
+        },
+        {
+          "lon": -71.587,
+          "lat": -32.862,
+          "basis": "shaping"
+        },
+        {
+          "lon": -71.612,
+          "lat": -32.912,
+          "basis": "shaping"
+        },
+        {
           "lon": -71.62,
           "lat": -33.046,
           "basis": "gazetteer",
@@ -425,6 +660,11 @@
           "date": "1578-12-05",
           "ref": "World Encompassed (1854), 5 December",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": -71.662,
+          "lat": -33.012,
+          "basis": "shaping"
         },
         {
           "lon": -71.875,
@@ -439,6 +679,11 @@
           "date": "1578-12-19",
           "note": "Latitude from The World Encompassed, which gives no longitude. Longitude placed just off the coast he was following.",
           "ref": "World Encompassed (1854), 19 December"
+        },
+        {
+          "lon": -71.562,
+          "lat": -28.937,
+          "basis": "shaping"
         },
         {
           "lon": -71.2,
@@ -459,6 +704,16 @@
           "ref": "World Encompassed (1854), 26 January"
         },
         {
+          "lon": -70.387,
+          "lat": -18.513,
+          "basis": "shaping"
+        },
+        {
+          "lon": -70.362,
+          "lat": -18.487,
+          "basis": "shaping"
+        },
+        {
           "lon": -70.321,
           "lat": -18.478,
           "basis": "gazetteer",
@@ -472,6 +727,16 @@
           "basis": "shaping"
         },
         {
+          "lon": -77.137,
+          "lat": -12.112,
+          "basis": "shaping"
+        },
+        {
+          "lon": -77.137,
+          "lat": -12.088,
+          "basis": "shaping"
+        },
+        {
           "lon": -77.139,
           "lat": -12.052,
           "basis": "gazetteer",
@@ -481,8 +746,28 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": -77.162,
+          "lat": -12.037,
+          "basis": "shaping"
+        },
+        {
+          "lon": -77.212,
+          "lat": -11.987,
+          "basis": "shaping"
+        },
+        {
           "lon": -81.625,
           "lat": -5.625,
+          "basis": "shaping"
+        },
+        {
+          "lon": -81.162,
+          "lat": -5.088,
+          "basis": "shaping"
+        },
+        {
+          "lon": -81.137,
+          "lat": -5.088,
           "basis": "shaping"
         },
         {
@@ -495,8 +780,23 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": -81.137,
+          "lat": -5.062,
+          "basis": "shaping"
+        },
+        {
+          "lon": -81.537,
+          "lat": -4.412,
+          "basis": "shaping"
+        },
+        {
           "lon": -81.625,
           "lat": -3.875,
+          "basis": "shaping"
+        },
+        {
+          "lon": -80.912,
+          "lat": -1.013,
           "basis": "shaping"
         },
         {
@@ -522,6 +822,11 @@
           "date": "1579-03-16",
           "ref": "World Encompassed (1854), 16 March",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": -96.112,
+          "lat": 15.713,
+          "basis": "shaping"
         },
         {
           "lon": -96.123,
@@ -552,8 +857,28 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": -96.162,
+          "lat": 15.662,
+          "basis": "shaping"
+        },
+        {
+          "lon": -96.287,
+          "lat": 15.638,
+          "basis": "shaping"
+        },
+        {
+          "lon": -96.537,
+          "lat": 15.612,
+          "basis": "shaping"
+        },
+        {
           "lon": -98.125,
           "lat": 15.625,
+          "basis": "shaping"
+        },
+        {
+          "lon": -103.437,
+          "lat": 18.287,
           "basis": "shaping"
         },
         {
@@ -562,13 +887,28 @@
           "basis": "shaping"
         },
         {
+          "lon": -110.087,
+          "lat": 22.938,
+          "basis": "shaping"
+        },
+        {
           "lon": -112.875,
           "lat": 25.125,
           "basis": "shaping"
         },
         {
+          "lon": -115.387,
+          "lat": 28.112,
+          "basis": "shaping"
+        },
+        {
           "lon": -121.125,
           "lat": 34.625,
+          "basis": "shaping"
+        },
+        {
+          "lon": -123.737,
+          "lat": 38.912,
           "basis": "shaping"
         },
         {
@@ -587,8 +927,23 @@
           "stop": true
         },
         {
+          "lon": -123.712,
+          "lat": 38.887,
+          "basis": "shaping"
+        },
+        {
           "lon": -123.125,
           "lat": 37.875,
+          "basis": "shaping"
+        },
+        {
+          "lon": -122.987,
+          "lat": 37.963,
+          "basis": "shaping"
+        },
+        {
+          "lon": -122.937,
+          "lat": 38.012,
           "basis": "shaping"
         },
         {
@@ -618,6 +973,21 @@
           "date": "1579-06-17",
           "ref": "World Encompassed (1854), 38 degrees 30 minutes, 17 June to 23 July; site identification from Wikipedia",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": -122.937,
+          "lat": 38.012,
+          "basis": "shaping"
+        },
+        {
+          "lon": -122.962,
+          "lat": 37.988,
+          "basis": "shaping"
+        },
+        {
+          "lon": 134.613,
+          "lat": 7.463,
+          "basis": "shaping"
         },
         {
           "lon": 134.55,
@@ -657,6 +1027,21 @@
           "ref": "World Encompassed (1854), 16-21 October"
         },
         {
+          "lon": 126.688,
+          "lat": 4.338,
+          "basis": "shaping"
+        },
+        {
+          "lon": 126.738,
+          "lat": 4.287,
+          "basis": "shaping"
+        },
+        {
+          "lon": 126.762,
+          "lat": 4.287,
+          "basis": "shaping"
+        },
+        {
           "lon": 126.781,
           "lat": 4.312,
           "basis": "gazetteer",
@@ -664,6 +1049,21 @@
           "date": "1579-10-25",
           "ref": "Hakluyt's Famous Voyage, reprinted in Vaux 1854, and World Encompassed (1854), 25 October, at 3 degrees 40 minutes north",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 126.762,
+          "lat": 4.287,
+          "basis": "shaping"
+        },
+        {
+          "lon": 126.613,
+          "lat": 3.987,
+          "basis": "shaping"
+        },
+        {
+          "lon": 126.688,
+          "lat": 3.838,
+          "basis": "shaping"
         },
         {
           "lon": 127.367,
@@ -694,6 +1094,11 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 123.488,
+          "lat": -1.513,
+          "basis": "shaping"
+        },
+        {
           "lon": 123.3,
           "lat": -1.667,
           "basis": "derived",
@@ -704,8 +1109,23 @@
           "stop": true
         },
         {
+          "lon": 123.238,
+          "lat": -5.763,
+          "basis": "shaping"
+        },
+        {
           "lon": 123.125,
           "lat": -5.875,
+          "basis": "shaping"
+        },
+        {
+          "lon": 119.363,
+          "lat": -8.463,
+          "basis": "shaping"
+        },
+        {
+          "lon": 118.712,
+          "lat": -9.112,
           "basis": "shaping"
         },
         {
@@ -811,8 +1231,23 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 18.438,
+          "lat": -34.362,
+          "basis": "shaping"
+        },
+        {
           "lon": -13.375,
           "lat": 8.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": -13.312,
+          "lat": 8.463,
+          "basis": "shaping"
+        },
+        {
+          "lon": -13.287,
+          "lat": 8.487,
           "basis": "shaping"
         },
         {
@@ -842,13 +1277,38 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": -15.812,
+          "lat": 11.188,
+          "basis": "shaping"
+        },
+        {
+          "lon": -16.062,
+          "lat": 11.487,
+          "basis": "shaping"
+        },
+        {
           "lon": -17.125,
           "lat": 12.625,
           "basis": "shaping"
         },
         {
+          "lon": -17.562,
+          "lat": 14.912,
+          "basis": "shaping"
+        },
+        {
           "lon": -17.625,
           "lat": 22.625,
+          "basis": "shaping"
+        },
+        {
+          "lon": -15.662,
+          "lat": 28.463,
+          "basis": "shaping"
+        },
+        {
+          "lon": -8.988,
+          "lat": 43.563,
           "basis": "shaping"
         },
         {

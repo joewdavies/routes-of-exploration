@@ -94,13 +94,38 @@
           "stop": true
         },
         {
+          "lon": -1.312,
+          "lat": 50.813,
+          "basis": "shaping"
+        },
+        {
+          "lon": -1.338,
+          "lat": 50.787,
+          "basis": "shaping"
+        },
+        {
+          "lon": -1.537,
+          "lat": 50.713,
+          "basis": "shaping"
+        },
+        {
           "lon": -6.375,
           "lat": 47.375,
           "basis": "shaping"
         },
         {
+          "lon": -16.988,
+          "lat": 28.162,
+          "basis": "shaping"
+        },
+        {
           "lon": -17.625,
           "lat": 26.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": -17.537,
+          "lat": 14.713,
           "basis": "shaping"
         },
         {
@@ -374,6 +399,26 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": -17.437,
+          "lat": 14.638,
+          "basis": "shaping"
+        },
+        {
+          "lon": -61.838,
+          "lat": 17.188,
+          "basis": "shaping"
+        },
+        {
+          "lon": -61.862,
+          "lat": 17.162,
+          "basis": "shaping"
+        },
+        {
+          "lon": -61.862,
+          "lat": 17.138,
+          "basis": "shaping"
+        },
+        {
           "lon": -61.845,
           "lat": 17.121,
           "basis": "gazetteer",
@@ -399,6 +444,26 @@
           "date": "1797-11-24",
           "ref": "Park, Travels, vol. 2, sailing of 24 November 1797",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": -61.862,
+          "lat": 17.138,
+          "basis": "shaping"
+        },
+        {
+          "lon": -61.862,
+          "lat": 17.162,
+          "basis": "shaping"
+        },
+        {
+          "lon": -5.113,
+          "lat": 50.012,
+          "basis": "shaping"
+        },
+        {
+          "lon": -5.012,
+          "lat": 50.113,
+          "basis": "shaping"
         },
         {
           "lon": -5.067,

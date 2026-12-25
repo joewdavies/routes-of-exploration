@@ -1871,6 +1871,31 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": -127.037,
+          "lat": 52.313,
+          "basis": "shaping"
+        },
+        {
+          "lon": -127.162,
+          "lat": 52.363,
+          "basis": "shaping"
+        },
+        {
+          "lon": -127.237,
+          "lat": 52.438,
+          "basis": "shaping"
+        },
+        {
+          "lon": -127.412,
+          "lat": 52.412,
+          "basis": "shaping"
+        },
+        {
+          "lon": -127.437,
+          "lat": 52.387,
+          "basis": "shaping"
+        },
+        {
           "lon": -127.467,
           "lat": 52.383,
           "basis": "gazetteer",

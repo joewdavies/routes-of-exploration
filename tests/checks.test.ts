@@ -49,10 +49,11 @@ describe('checkExpedition', () => {
     e.legs.push({ ...e.legs[0], id: 'second', waypoints: [at(1, 0, { date: '1901-02-01' }), at(2, 0, { date: '1901-03' })] });
     expect(errors(e)).toBe('');
   });
-  it('rejects documented legs that are mostly shaping', () => {
-    const shaping: Waypoint = { lon: 1, lat: 0, basis: 'shaping' };
+  it('rejects documented legs that shaping makes much longer', () => {
+    const shaping: Waypoint = { lon: 1, lat: 1, basis: 'shaping' };
     const points = [at(0, 0), shaping, at(2, 0)];
-    expect(errors(make(points))).toMatch(/are shaping/);
+    expect(errors(make(points))).toMatch(/41% longer/);
+    expect(errors(make([at(0, 0), { ...shaping, lat: 0.2 }, at(2, 0)]))).toBe('');
     expect(errors(make(points, { certainty: 'approximate' }))).toBe('');
   });
   it('rejects sea legs over land but allows land legs', () => {

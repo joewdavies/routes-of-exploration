@@ -130,6 +130,16 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 121.313,
+          "lat": 31.537,
+          "basis": "shaping"
+        },
+        {
+          "lon": 121.788,
+          "lat": 31.438,
+          "basis": "shaping"
+        },
+        {
           "lon": 122.4,
           "lat": 31,
           "basis": "shaping"
@@ -150,6 +160,11 @@
           "basis": "shaping"
         },
         {
+          "lon": 119.512,
+          "lat": 25.987,
+          "basis": "shaping"
+        },
+        {
           "lon": 119.506,
           "lat": 25.963,
           "basis": "gazetteer",
@@ -161,6 +176,21 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 119.512,
+          "lat": 25.987,
+          "basis": "shaping"
+        },
+        {
+          "lon": 119.538,
+          "lat": 26.013,
+          "basis": "shaping"
+        },
+        {
+          "lon": 119.563,
+          "lat": 26.037,
+          "basis": "shaping"
+        },
+        {
           "lon": 119.635,
           "lat": 26.049,
           "basis": "gazetteer",
@@ -168,6 +198,16 @@
           "date": "1432-01-12",
           "ref": "Qianwen ji, \"Xia Xiyang\"",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 119.688,
+          "lat": 25.938,
+          "basis": "shaping"
+        },
+        {
+          "lon": 119.663,
+          "lat": 25.438,
+          "basis": "shaping"
         },
         {
           "lon": 119.8,
@@ -192,6 +232,16 @@
         {
           "lon": 109.8,
           "lat": 15,
+          "basis": "shaping"
+        },
+        {
+          "lon": 109.262,
+          "lat": 13.987,
+          "basis": "shaping"
+        },
+        {
+          "lon": 109.163,
+          "lat": 13.987,
           "basis": "shaping"
         },
         {
@@ -223,6 +273,11 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 109.288,
+          "lat": 13.987,
+          "basis": "shaping"
+        },
+        {
           "lon": 109.5,
           "lat": 13.7,
           "basis": "shaping"
@@ -235,6 +290,11 @@
         {
           "lon": 108,
           "lat": 9,
+          "basis": "shaping"
+        },
+        {
+          "lon": 108.438,
+          "lat": 3.838,
           "basis": "shaping"
         },
         {
@@ -253,6 +313,11 @@
           "basis": "shaping"
         },
         {
+          "lon": 112.587,
+          "lat": -6.937,
+          "basis": "shaping"
+        },
+        {
           "lon": 112.738,
           "lat": -7.246,
           "basis": "gazetteer",
@@ -262,6 +327,11 @@
           "stop": true,
           "ref": "Qianwen ji, \"Xia Xiyang\"",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 112.688,
+          "lat": -7.062,
+          "basis": "shaping"
         },
         {
           "lon": 112.8,
@@ -281,6 +351,16 @@
         {
           "lon": 105.6,
           "lat": -2.5,
+          "basis": "shaping"
+        },
+        {
+          "lon": 105.563,
+          "lat": -2.437,
+          "basis": "shaping"
+        },
+        {
+          "lon": 105.387,
+          "lat": -2.338,
           "basis": "shaping"
         },
         {
@@ -339,13 +419,13 @@
           "basis": "shaping"
         },
         {
-          "lon": 104.9,
-          "lat": 0,
+          "lon": 105.038,
+          "lat": -0.263,
           "basis": "shaping"
         },
         {
-          "lon": 104.5,
-          "lat": 1.1,
+          "lon": 104.9,
+          "lat": 0,
           "basis": "shaping"
         },
         {
@@ -365,6 +445,16 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 102.188,
+          "lat": 2.188,
+          "basis": "shaping"
+        },
+        {
+          "lon": 102.113,
+          "lat": 2.237,
+          "basis": "shaping"
+        },
+        {
           "lon": 100,
           "lat": 3.5,
           "basis": "shaping"
@@ -372,6 +462,26 @@
         {
           "lon": 98.5,
           "lat": 5,
+          "basis": "shaping"
+        },
+        {
+          "lon": 97.488,
+          "lat": 5.237,
+          "basis": "shaping"
+        },
+        {
+          "lon": 97.238,
+          "lat": 5.237,
+          "basis": "shaping"
+        },
+        {
+          "lon": 97.212,
+          "lat": 5.213,
+          "basis": "shaping"
+        },
+        {
+          "lon": 97.212,
+          "lat": 5.162,
           "basis": "shaping"
         },
         {
@@ -403,6 +513,21 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 97.212,
+          "lat": 5.188,
+          "basis": "shaping"
+        },
+        {
+          "lon": 97.212,
+          "lat": 5.213,
+          "basis": "shaping"
+        },
+        {
+          "lon": 93.913,
+          "lat": 7.037,
+          "basis": "shaping"
+        },
+        {
           "lon": 93.833,
           "lat": 7,
           "basis": "gazetteer",
@@ -414,6 +539,26 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 93.938,
+          "lat": 7.063,
+          "basis": "shaping"
+        },
+        {
+          "lon": 93.863,
+          "lat": 7.213,
+          "basis": "shaping"
+        },
+        {
+          "lon": 93.813,
+          "lat": 7.263,
+          "basis": "shaping"
+        },
+        {
+          "lon": 93.363,
+          "lat": 7.112,
+          "basis": "shaping"
+        },
+        {
           "lon": 81.8,
           "lat": 5.8,
           "basis": "shaping"
@@ -421,6 +566,16 @@
         {
           "lon": 80.5,
           "lat": 5.7,
+          "basis": "shaping"
+        },
+        {
+          "lon": 80.038,
+          "lat": 6.188,
+          "basis": "shaping"
+        },
+        {
+          "lon": 79.962,
+          "lat": 6.438,
           "basis": "shaping"
         },
         {
@@ -448,6 +603,11 @@
           "basis": "shaping"
         },
         {
+          "lon": 75.762,
+          "lat": 11.213,
+          "basis": "shaping"
+        },
+        {
           "lon": 75.78,
           "lat": 11.248,
           "basis": "gazetteer",
@@ -459,6 +619,16 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 75.762,
+          "lat": 11.213,
+          "basis": "shaping"
+        },
+        {
+          "lon": 75.738,
+          "lat": 11.213,
+          "basis": "shaping"
+        },
+        {
           "lon": 61,
           "lat": 22,
           "basis": "shaping"
@@ -466,6 +636,11 @@
         {
           "lon": 58,
           "lat": 25,
+          "basis": "shaping"
+        },
+        {
+          "lon": 57.262,
+          "lat": 25.838,
           "basis": "shaping"
         },
         {
@@ -497,6 +672,11 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 57.313,
+          "lat": 25.787,
+          "basis": "shaping"
+        },
+        {
           "lon": 58,
           "lat": 25,
           "basis": "shaping"
@@ -507,6 +687,16 @@
           "basis": "shaping"
         },
         {
+          "lon": 75.738,
+          "lat": 11.213,
+          "basis": "shaping"
+        },
+        {
+          "lon": 75.762,
+          "lat": 11.213,
+          "basis": "shaping"
+        },
+        {
           "lon": 75.78,
           "lat": 11.248,
           "basis": "gazetteer",
@@ -514,6 +704,21 @@
           "date": "1433-03-31",
           "ref": "Qianwen ji, \"Xia Xiyang\"",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 75.762,
+          "lat": 11.213,
+          "basis": "shaping"
+        },
+        {
+          "lon": 75.738,
+          "lat": 11.188,
+          "basis": "shaping"
+        },
+        {
+          "lon": 75.813,
+          "lat": 10.963,
+          "basis": "shaping"
         },
         {
           "lon": 76,
@@ -541,6 +746,11 @@
           "basis": "shaping"
         },
         {
+          "lon": 95.738,
+          "lat": 5.763,
+          "basis": "shaping"
+        },
+        {
           "lon": 96,
           "lat": 5.6,
           "basis": "shaping"
@@ -551,6 +761,16 @@
           "basis": "shaping"
         },
         {
+          "lon": 97.212,
+          "lat": 5.213,
+          "basis": "shaping"
+        },
+        {
+          "lon": 97.212,
+          "lat": 5.162,
+          "basis": "shaping"
+        },
+        {
           "lon": 97.201,
           "lat": 5.134,
           "basis": "gazetteer",
@@ -558,6 +778,16 @@
           "date": "1433-04-25",
           "ref": "Qianwen ji, \"Xia Xiyang\"",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 97.212,
+          "lat": 5.188,
+          "basis": "shaping"
+        },
+        {
+          "lon": 97.262,
+          "lat": 5.313,
+          "basis": "shaping"
         },
         {
           "lon": 97.4,
@@ -572,6 +802,11 @@
         {
           "lon": 100,
           "lat": 3.5,
+          "basis": "shaping"
+        },
+        {
+          "lon": 102.188,
+          "lat": 2.188,
           "basis": "shaping"
         },
         {
@@ -594,6 +829,11 @@
           "basis": "shaping"
         },
         {
+          "lon": 106.587,
+          "lat": 8.688,
+          "basis": "shaping"
+        },
+        {
           "lon": 106.606,
           "lat": 8.683,
           "basis": "gazetteer",
@@ -601,6 +841,16 @@
           "date": "1433-05-28",
           "ref": "Qianwen ji, \"Xia Xiyang\"",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 106.637,
+          "lat": 8.688,
+          "basis": "shaping"
+        },
+        {
+          "lon": 106.688,
+          "lat": 8.737,
+          "basis": "shaping"
         },
         {
           "lon": 109.3,
@@ -618,6 +868,16 @@
           "basis": "shaping"
         },
         {
+          "lon": 109.288,
+          "lat": 13.987,
+          "basis": "shaping"
+        },
+        {
+          "lon": 109.188,
+          "lat": 13.987,
+          "basis": "shaping"
+        },
+        {
           "lon": 109.075,
           "lat": 13.929,
           "basis": "gazetteer",
@@ -625,6 +885,11 @@
           "date": "1433-06-13",
           "ref": "Qianwen ji, \"Xia Xiyang\"",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 109.288,
+          "lat": 13.987,
+          "basis": "shaping"
         },
         {
           "lon": 109.5,
@@ -667,6 +932,16 @@
         {
           "lon": 122.2,
           "lat": 31.4,
+          "basis": "shaping"
+        },
+        {
+          "lon": 121.712,
+          "lat": 31.438,
+          "basis": "shaping"
+        },
+        {
+          "lon": 121.238,
+          "lat": 31.588,
           "basis": "shaping"
         },
         {
@@ -725,6 +1000,16 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 97.212,
+          "lat": 5.188,
+          "basis": "shaping"
+        },
+        {
+          "lon": 97.113,
+          "lat": 5.463,
+          "basis": "shaping"
+        },
+        {
           "lon": 95.5,
           "lat": 8,
           "basis": "shaping"
@@ -742,6 +1027,16 @@
         {
           "lon": 91.5,
           "lat": 21,
+          "basis": "shaping"
+        },
+        {
+          "lon": 91.788,
+          "lat": 22.263,
+          "basis": "shaping"
+        },
+        {
+          "lon": 91.837,
+          "lat": 22.313,
           "basis": "shaping"
         },
         {
@@ -770,6 +1065,16 @@
           "note": "Detached ships under Hong Bao; which squadron went west from where is debated.",
           "ref": "Dreyer 2007, pp. 156-157, as cited by Wikipedia",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 75.762,
+          "lat": 11.213,
+          "basis": "shaping"
+        },
+        {
+          "lon": 75.738,
+          "lat": 11.213,
+          "basis": "shaping"
         },
         {
           "lon": 54.135,
@@ -824,6 +1129,26 @@
           "basis": "shaping"
         },
         {
+          "lon": 45.887,
+          "lat": 2.338,
+          "basis": "shaping"
+        },
+        {
+          "lon": 45.637,
+          "lat": 2.188,
+          "basis": "shaping"
+        },
+        {
+          "lon": 45.387,
+          "lat": 2.037,
+          "basis": "shaping"
+        },
+        {
+          "lon": 45.363,
+          "lat": 2.037,
+          "basis": "shaping"
+        },
+        {
           "lon": 45.342,
           "lat": 2.039,
           "basis": "gazetteer",
@@ -849,6 +1174,11 @@
           "note": "Seven men, very probably including Ma Huan, sailed with a Calicut ship bound for Mecca.",
           "ref": "Ma Huan, via Dreyer 2007, pp. 158-159, as cited by Wikipedia",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 75.762,
+          "lat": 11.213,
+          "basis": "shaping"
         },
         {
           "lon": 63,
@@ -883,6 +1213,16 @@
         {
           "lon": 39.5,
           "lat": 19,
+          "basis": "shaping"
+        },
+        {
+          "lon": 39.063,
+          "lat": 21.388,
+          "basis": "shaping"
+        },
+        {
+          "lon": 39.113,
+          "lat": 21.513,
           "basis": "shaping"
         },
         {

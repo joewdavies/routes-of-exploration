@@ -128,8 +128,48 @@
           "stop": true
         },
         {
+          "lon": -1.838,
+          "lat": 47.238,
+          "basis": "shaping"
+        },
+        {
+          "lon": -1.887,
+          "lat": 47.262,
+          "basis": "shaping"
+        },
+        {
+          "lon": -2.062,
+          "lat": 47.287,
+          "basis": "shaping"
+        },
+        {
+          "lon": -2.312,
+          "lat": 47.238,
+          "basis": "shaping"
+        },
+        {
+          "lon": -2.488,
+          "lat": 47.262,
+          "basis": "shaping"
+        },
+        {
           "lon": -4.875,
           "lat": 47.875,
+          "basis": "shaping"
+        },
+        {
+          "lon": -4.562,
+          "lat": 48.338,
+          "basis": "shaping"
+        },
+        {
+          "lon": -4.512,
+          "lat": 48.338,
+          "basis": "shaping"
+        },
+        {
+          "lon": -4.488,
+          "lat": 48.363,
           "basis": "shaping"
         },
         {
@@ -141,6 +181,26 @@
           "note": "Storm damage to the masts forced the ship into harbour.",
           "ref": "Forster translation (1772), part I, chapter I",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": -4.512,
+          "lat": 48.363,
+          "basis": "shaping"
+        },
+        {
+          "lon": -4.537,
+          "lat": 48.338,
+          "basis": "shaping"
+        },
+        {
+          "lon": -4.562,
+          "lat": 48.338,
+          "basis": "shaping"
+        },
+        {
+          "lon": -9.562,
+          "lat": 42.738,
+          "basis": "shaping"
         },
         {
           "lon": -15.875,
@@ -157,6 +217,11 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": -17.988,
+          "lat": 27.838,
+          "basis": "shaping"
+        },
+        {
           "lon": -18,
           "lat": 27.75,
           "basis": "gazetteer",
@@ -166,12 +231,32 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": -18.062,
+          "lat": 27.813,
+          "basis": "shaping"
+        },
+        {
+          "lon": -18.113,
+          "lat": 27.813,
+          "basis": "shaping"
+        },
+        {
+          "lon": -18.187,
+          "lat": 27.737,
+          "basis": "shaping"
+        },
+        {
           "lon": -25.2,
           "lat": 0,
           "basis": "logged",
           "place": "Crossing the equator",
           "date": "1767-01-08",
           "ref": "Forster translation (1772), part I, chapter I, observations of 8 January"
+        },
+        {
+          "lon": -41.137,
+          "lat": -22.187,
+          "basis": "shaping"
         },
         {
           "lon": -53.875,
@@ -188,6 +273,16 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": -58.312,
+          "lat": -51.512,
+          "basis": "shaping"
+        },
+        {
+          "lon": -58.237,
+          "lat": -51.537,
+          "basis": "shaping"
+        },
+        {
           "lon": -58.132,
           "lat": -51.533,
           "basis": "gazetteer",
@@ -199,6 +294,26 @@
           "stop": true
         },
         {
+          "lon": -58.287,
+          "lat": -51.537,
+          "basis": "shaping"
+        },
+        {
+          "lon": -58.338,
+          "lat": -51.462,
+          "basis": "shaping"
+        },
+        {
+          "lon": -43.162,
+          "lat": -22.937,
+          "basis": "shaping"
+        },
+        {
+          "lon": -43.187,
+          "lat": -22.912,
+          "basis": "shaping"
+        },
+        {
           "lon": -43.206,
           "lat": -22.911,
           "basis": "gazetteer",
@@ -208,6 +323,16 @@
           "ref": "Forster translation (1772), part I, chapter V",
           "coordSource": "wikidata",
           "stop": true
+        },
+        {
+          "lon": -43.162,
+          "lat": -22.963,
+          "basis": "shaping"
+        },
+        {
+          "lon": -54.213,
+          "lat": -34.812,
+          "basis": "shaping"
         },
         {
           "lon": -54.875,
@@ -281,6 +406,11 @@
           "stop": true
         },
         {
+          "lon": -68.687,
+          "lat": -52.462,
+          "basis": "shaping"
+        },
+        {
           "lon": -69.534,
           "lat": -52.474,
           "basis": "gazetteer",
@@ -305,6 +435,26 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": -70.962,
+          "lat": -53.762,
+          "basis": "shaping"
+        },
+        {
+          "lon": -71.112,
+          "lat": -53.887,
+          "basis": "shaping"
+        },
+        {
+          "lon": -71.237,
+          "lat": -53.887,
+          "basis": "shaping"
+        },
+        {
+          "lon": -71.262,
+          "lat": -53.887,
+          "basis": "shaping"
+        },
+        {
           "lon": -71.306,
           "lat": -53.893,
           "basis": "gazetteer",
@@ -313,8 +463,38 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": -72.137,
+          "lat": -53.837,
+          "basis": "shaping"
+        },
+        {
+          "lon": -72.362,
+          "lat": -53.637,
+          "basis": "shaping"
+        },
+        {
+          "lon": -72.462,
+          "lat": -53.562,
+          "basis": "shaping"
+        },
+        {
+          "lon": -73.062,
+          "lat": -53.362,
+          "basis": "shaping"
+        },
+        {
+          "lon": -73.262,
+          "lat": -53.387,
+          "basis": "shaping"
+        },
+        {
           "lon": -74.625,
           "lat": -53.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": -74.737,
+          "lat": -52.762,
           "basis": "shaping"
         },
         {
@@ -381,6 +561,21 @@
           "stop": true
         },
         {
+          "lon": -149.362,
+          "lat": -17.513,
+          "basis": "shaping"
+        },
+        {
+          "lon": -149.437,
+          "lat": -17.463,
+          "basis": "shaping"
+        },
+        {
+          "lon": -149.887,
+          "lat": -17.437,
+          "basis": "shaping"
+        },
+        {
           "lon": -169.554,
           "lat": -14.213,
           "basis": "gazetteer",
@@ -388,6 +583,21 @@
           "date": "1768-05-03",
           "ref": "Forster translation (1772), part II, chapter IV",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": -170.987,
+          "lat": -14.412,
+          "basis": "shaping"
+        },
+        {
+          "lon": 168.238,
+          "lat": -15.737,
+          "basis": "shaping"
+        },
+        {
+          "lon": 168.212,
+          "lat": -15.737,
+          "basis": "shaping"
         },
         {
           "lon": 168.183,
@@ -399,6 +609,31 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 167.712,
+          "lat": -15.513,
+          "basis": "shaping"
+        },
+        {
+          "lon": 167.638,
+          "lat": -15.437,
+          "basis": "shaping"
+        },
+        {
+          "lon": 167.688,
+          "lat": -15.388,
+          "basis": "shaping"
+        },
+        {
+          "lon": 167.763,
+          "lat": -15.338,
+          "basis": "shaping"
+        },
+        {
+          "lon": 167.788,
+          "lat": -15.338,
+          "basis": "shaping"
+        },
+        {
           "lon": 167.833,
           "lat": -15.4,
           "basis": "gazetteer",
@@ -407,6 +642,21 @@
           "ref": "Forster translation (1772), part II, chapter V, 23-25 May 1768",
           "source": "wpam",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 167.788,
+          "lat": -15.338,
+          "basis": "shaping"
+        },
+        {
+          "lon": 167.763,
+          "lat": -15.338,
+          "basis": "shaping"
+        },
+        {
+          "lon": 167.087,
+          "lat": -15.612,
+          "basis": "shaping"
         },
         {
           "lon": 164.625,
@@ -424,6 +674,26 @@
           "stop": true
         },
         {
+          "lon": 153.763,
+          "lat": -11.612,
+          "basis": "shaping"
+        },
+        {
+          "lon": 154.013,
+          "lat": -11.338,
+          "basis": "shaping"
+        },
+        {
+          "lon": 154.038,
+          "lat": -11.312,
+          "basis": "shaping"
+        },
+        {
+          "lon": 154.138,
+          "lat": -11.287,
+          "basis": "shaping"
+        },
+        {
           "lon": 154.15,
           "lat": -11.35,
           "basis": "gazetteer",
@@ -431,6 +701,11 @@
           "date": "1768-06-26",
           "ref": "Forster translation (1772), 26 June 1768",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 156.038,
+          "lat": -6.662,
+          "basis": "shaping"
         },
         {
           "lon": 156.1,
@@ -442,6 +717,31 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 154.988,
+          "lat": -5.487,
+          "basis": "shaping"
+        },
+        {
+          "lon": 154.738,
+          "lat": -5.412,
+          "basis": "shaping"
+        },
+        {
+          "lon": 154.638,
+          "lat": -5.437,
+          "basis": "shaping"
+        },
+        {
+          "lon": 154.563,
+          "lat": -5.362,
+          "basis": "shaping"
+        },
+        {
+          "lon": 154.563,
+          "lat": -5.287,
+          "basis": "shaping"
+        },
+        {
           "lon": 154.633,
           "lat": -5.25,
           "basis": "gazetteer",
@@ -449,6 +749,21 @@
           "date": "1768-07",
           "ref": "Forster translation (1772), part II, chapter V",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 154.212,
+          "lat": -5.263,
+          "basis": "shaping"
+        },
+        {
+          "lon": 152.863,
+          "lat": -4.838,
+          "basis": "shaping"
+        },
+        {
+          "lon": 152.863,
+          "lat": -4.812,
+          "basis": "shaping"
         },
         {
           "lon": 152.85,
@@ -481,6 +796,16 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 152.837,
+          "lat": -4.812,
+          "basis": "shaping"
+        },
+        {
+          "lon": 152.413,
+          "lat": -4.312,
+          "basis": "shaping"
+        },
+        {
           "lon": 151.875,
           "lat": -3.875,
           "basis": "shaping"
@@ -504,13 +829,18 @@
           "source": "boug1771"
         },
         {
-          "lon": 136.0,
-          "lat": 0.0,
+          "lon": 136,
+          "lat": 0,
           "basis": "shaping"
         },
         {
           "lon": 129.875,
           "lat": 0.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": 127.113,
+          "lat": -3.237,
           "basis": "shaping"
         },
         {
@@ -525,6 +855,26 @@
           "stop": true
         },
         {
+          "lon": 127.113,
+          "lat": -3.213,
+          "basis": "shaping"
+        },
+        {
+          "lon": 127.012,
+          "lat": -3.112,
+          "basis": "shaping"
+        },
+        {
+          "lon": 125.913,
+          "lat": -2.388,
+          "basis": "shaping"
+        },
+        {
+          "lon": 125.913,
+          "lat": -2.338,
+          "basis": "shaping"
+        },
+        {
           "lon": 125.966,
           "lat": -2.286,
           "basis": "gazetteer",
@@ -532,6 +882,21 @@
           "date": "1768-09-09",
           "ref": "Forster translation (1772), part II, chapter VII, 9 September",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 122.913,
+          "lat": -4.437,
+          "basis": "shaping"
+        },
+        {
+          "lon": 122.387,
+          "lat": -4.662,
+          "basis": "shaping"
+        },
+        {
+          "lon": 120.438,
+          "lat": -5.812,
+          "basis": "shaping"
         },
         {
           "lon": 120.125,
@@ -544,6 +909,11 @@
           "basis": "shaping"
         },
         {
+          "lon": 106.837,
+          "lat": -6.088,
+          "basis": "shaping"
+        },
+        {
           "lon": 106.827,
           "lat": -6.175,
           "basis": "gazetteer",
@@ -553,8 +923,28 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 106.813,
+          "lat": -6.088,
+          "basis": "shaping"
+        },
+        {
+          "lon": 106.762,
+          "lat": -6.037,
+          "basis": "shaping"
+        },
+        {
           "lon": 106.125,
           "lat": -5.625,
+          "basis": "shaping"
+        },
+        {
+          "lon": 105.188,
+          "lat": -6.537,
+          "basis": "shaping"
+        },
+        {
+          "lon": 105.188,
+          "lat": -6.562,
           "basis": "shaping"
         },
         {
@@ -567,6 +957,11 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 105.163,
+          "lat": -6.537,
+          "basis": "shaping"
+        },
+        {
           "lon": 63.42,
           "lat": -19.72,
           "basis": "gazetteer",
@@ -574,6 +969,26 @@
           "date": "1768-11-05",
           "ref": "Forster translation (1772), 5 November 1768",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 57.588,
+          "lat": -19.963,
+          "basis": "shaping"
+        },
+        {
+          "lon": 57.463,
+          "lat": -20.088,
+          "basis": "shaping"
+        },
+        {
+          "lon": 57.438,
+          "lat": -20.112,
+          "basis": "shaping"
+        },
+        {
+          "lon": 57.438,
+          "lat": -20.138,
+          "basis": "shaping"
         },
         {
           "lon": 57.499,
@@ -588,6 +1003,16 @@
           "stop": true
         },
         {
+          "lon": 57.412,
+          "lat": -20.138,
+          "basis": "shaping"
+        },
+        {
+          "lon": 55.438,
+          "lat": -21.638,
+          "basis": "shaping"
+        },
+        {
           "lon": 25.125,
           "lat": -35.125,
           "basis": "shaping"
@@ -595,6 +1020,26 @@
         {
           "lon": 18.875,
           "lat": -34.875,
+          "basis": "shaping"
+        },
+        {
+          "lon": 18.313,
+          "lat": -34.212,
+          "basis": "shaping"
+        },
+        {
+          "lon": 18.313,
+          "lat": -33.937,
+          "basis": "shaping"
+        },
+        {
+          "lon": 18.363,
+          "lat": -33.887,
+          "basis": "shaping"
+        },
+        {
+          "lon": 18.387,
+          "lat": -33.887,
           "basis": "shaping"
         },
         {
@@ -607,6 +1052,16 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": -14.312,
+          "lat": -7.987,
+          "basis": "shaping"
+        },
+        {
+          "lon": -14.338,
+          "lat": -7.963,
+          "basis": "shaping"
+        },
+        {
           "lon": -14.35,
           "lat": -7.95,
           "basis": "gazetteer",
@@ -614,6 +1069,16 @@
           "date": "1769-02-04",
           "ref": "Forster translation (1772), 4 February 1769",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": -14.312,
+          "lat": -7.912,
+          "basis": "shaping"
+        },
+        {
+          "lon": -14.312,
+          "lat": -7.888,
+          "basis": "shaping"
         },
         {
           "lon": -17.66,
@@ -624,6 +1089,11 @@
           "ref": "Forster translation (1772), part II, chapter IX, 11 February"
         },
         {
+          "lon": -27.363,
+          "lat": 38.713,
+          "basis": "shaping"
+        },
+        {
           "lon": -27.317,
           "lat": 38.733,
           "basis": "gazetteer",
@@ -631,6 +1101,26 @@
           "date": "1769-03-04",
           "ref": "Forster translation (1772), 4 March 1769",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": -27.387,
+          "lat": 38.713,
+          "basis": "shaping"
+        },
+        {
+          "lon": -27.412,
+          "lat": 38.738,
+          "basis": "shaping"
+        },
+        {
+          "lon": -27.412,
+          "lat": 38.762,
+          "basis": "shaping"
+        },
+        {
+          "lon": -3.713,
+          "lat": 48.863,
+          "basis": "shaping"
         },
         {
           "lon": -2.625,

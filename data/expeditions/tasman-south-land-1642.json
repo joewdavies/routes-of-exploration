@@ -84,8 +84,23 @@
           "stop": true
         },
         {
+          "lon": 106.813,
+          "lat": -6.088,
+          "basis": "shaping"
+        },
+        {
+          "lon": 106.762,
+          "lat": -6.037,
+          "basis": "shaping"
+        },
+        {
           "lon": 106.125,
           "lat": -5.625,
+          "basis": "shaping"
+        },
+        {
+          "lon": 105.538,
+          "lat": -5.963,
           "basis": "shaping"
         },
         {
@@ -184,6 +199,31 @@
           "source": "heeres"
         },
         {
+          "lon": 57.588,
+          "lat": -19.963,
+          "basis": "shaping"
+        },
+        {
+          "lon": 57.537,
+          "lat": -20.013,
+          "basis": "shaping"
+        },
+        {
+          "lon": 57.488,
+          "lat": -20.062,
+          "basis": "shaping"
+        },
+        {
+          "lon": 57.438,
+          "lat": -20.112,
+          "basis": "shaping"
+        },
+        {
+          "lon": 57.438,
+          "lat": -20.138,
+          "basis": "shaping"
+        },
+        {
           "lon": 57.5,
           "lat": -20.2,
           "basis": "gazetteer",
@@ -193,6 +233,26 @@
           "ref": "Tasman's journal in Burney (1813), 5 September",
           "coordSource": "wikidata",
           "stop": true
+        },
+        {
+          "lon": 57.438,
+          "lat": -20.138,
+          "basis": "shaping"
+        },
+        {
+          "lon": 57.412,
+          "lat": -20.138,
+          "basis": "shaping"
+        },
+        {
+          "lon": 57.387,
+          "lat": -20.162,
+          "basis": "shaping"
+        },
+        {
+          "lon": 57.287,
+          "lat": -20.463,
+          "basis": "shaping"
         },
         {
           "lon": 57.609,
@@ -556,6 +616,11 @@
           "source": "heeres"
         },
         {
+          "lon": 147.962,
+          "lat": -42.837,
+          "basis": "shaping"
+        },
+        {
           "lon": 147.861,
           "lat": -42.86,
           "basis": "gazetteer",
@@ -692,6 +757,16 @@
           "source": "heeres"
         },
         {
+          "lon": 172.738,
+          "lat": -40.487,
+          "basis": "shaping"
+        },
+        {
+          "lon": 172.788,
+          "lat": -40.537,
+          "basis": "shaping"
+        },
+        {
           "lon": 172.833,
           "lat": -40.667,
           "basis": "gazetteer",
@@ -701,6 +776,11 @@
           "ref": "Tasman's journal in Burney (1813), 18-19 December",
           "coordSource": "wikidata",
           "stop": true
+        },
+        {
+          "lon": 173.938,
+          "lat": -40.687,
+          "basis": "shaping"
         },
         {
           "lon": 174.081,
@@ -721,6 +801,11 @@
           "source": "heeres"
         },
         {
+          "lon": 173.938,
+          "lat": -40.862,
+          "basis": "shaping"
+        },
+        {
           "lon": 173.867,
           "lat": -40.833,
           "basis": "gazetteer",
@@ -728,6 +813,26 @@
           "date": "1642-12-22",
           "ref": "Tasman's journal in Burney (1813), 21-25 December; identification approximate",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 173.938,
+          "lat": -40.862,
+          "basis": "shaping"
+        },
+        {
+          "lon": 173.988,
+          "lat": -40.762,
+          "basis": "shaping"
+        },
+        {
+          "lon": 173.988,
+          "lat": -40.737,
+          "basis": "shaping"
+        },
+        {
+          "lon": 173.938,
+          "lat": -40.687,
+          "basis": "shaping"
         },
         {
           "lon": 173.37,
@@ -891,6 +996,16 @@
           "source": "heeres"
         },
         {
+          "lon": -175.137,
+          "lat": -21.263,
+          "basis": "shaping"
+        },
+        {
+          "lon": -175.137,
+          "lat": -21.237,
+          "basis": "shaping"
+        },
+        {
           "lon": -175.153,
           "lat": -21.211,
           "basis": "gazetteer",
@@ -900,6 +1015,21 @@
           "ref": "Tasman's journal in Burney (1813), 21 January",
           "coordSource": "wikidata",
           "stop": true
+        },
+        {
+          "lon": -175.137,
+          "lat": -21.237,
+          "basis": "shaping"
+        },
+        {
+          "lon": -175.087,
+          "lat": -21.213,
+          "basis": "shaping"
+        },
+        {
+          "lon": -174.937,
+          "lat": -20.763,
+          "basis": "shaping"
         },
         {
           "lon": -174.8,
@@ -1191,6 +1321,21 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 152.913,
+          "lat": -4.862,
+          "basis": "shaping"
+        },
+        {
+          "lon": 152.888,
+          "lat": -4.862,
+          "basis": "shaping"
+        },
+        {
+          "lon": 152.462,
+          "lat": -4.437,
+          "basis": "shaping"
+        },
+        {
           "lon": 152.45,
           "lat": -4.15,
           "basis": "derived",
@@ -1326,7 +1471,7 @@
           "ref": "Tasman's journal in Burney (1813), 20 April"
         },
         {
-          "lon": 146.0,
+          "lon": 146,
           "lat": -4.875,
           "basis": "shaping"
         },
@@ -1354,6 +1499,21 @@
           "source": "heeres"
         },
         {
+          "lon": 143.837,
+          "lat": -3.612,
+          "basis": "shaping"
+        },
+        {
+          "lon": 143.513,
+          "lat": -3.388,
+          "basis": "shaping"
+        },
+        {
+          "lon": 143.063,
+          "lat": -3.312,
+          "basis": "shaping"
+        },
+        {
           "lon": 140.852,
           "lat": -2.367,
           "basis": "derived",
@@ -1363,6 +1523,11 @@
           "source": "heeres"
         },
         {
+          "lon": 139.138,
+          "lat": -2.062,
+          "basis": "shaping"
+        },
+        {
           "lon": 139.05,
           "lat": -2.183,
           "basis": "derived",
@@ -1370,6 +1535,11 @@
           "date": "1643-04-25",
           "note": "Position converted from the journal, which counts longitude east from the Peak of Tenerife (16 degrees 46 minutes west of Greenwich); it is dead reckoning and can be some degrees out.",
           "ref": "Tasman's journal in Burney (1813), 25-28 April"
+        },
+        {
+          "lon": 139.087,
+          "lat": -1.987,
+          "basis": "shaping"
         },
         {
           "lon": 138.928,
@@ -1390,6 +1560,11 @@
           "source": "heeres"
         },
         {
+          "lon": 136.038,
+          "lat": -0.862,
+          "basis": "shaping"
+        },
+        {
           "lon": 135.936,
           "lat": -0.945,
           "basis": "gazetteer",
@@ -1397,6 +1572,31 @@
           "date": "1643-05-12",
           "ref": "Tasman's journal in Burney (1813), 12 May",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 135.988,
+          "lat": -0.787,
+          "basis": "shaping"
+        },
+        {
+          "lon": 135.888,
+          "lat": -0.687,
+          "basis": "shaping"
+        },
+        {
+          "lon": 135.513,
+          "lat": -0.638,
+          "basis": "shaping"
+        },
+        {
+          "lon": 135.388,
+          "lat": -0.612,
+          "basis": "shaping"
+        },
+        {
+          "lon": 135.337,
+          "lat": -0.662,
+          "basis": "shaping"
         },
         {
           "lon": 134.665,
@@ -1422,6 +1622,26 @@
           "source": "heeres"
         },
         {
+          "lon": 130.863,
+          "lat": -0.862,
+          "basis": "shaping"
+        },
+        {
+          "lon": 130.712,
+          "lat": -0.912,
+          "basis": "shaping"
+        },
+        {
+          "lon": 130.688,
+          "lat": -0.912,
+          "basis": "shaping"
+        },
+        {
+          "lon": 129.712,
+          "lat": -1.862,
+          "basis": "shaping"
+        },
+        {
           "lon": 129,
           "lat": -2.6,
           "basis": "derived",
@@ -1438,6 +1658,16 @@
           "note": "Latitude as printed in Tasman's journal. Its longitude, counted east from the Peak of Tenerife by dead reckoning, is corrected by interpolating the error between landfalls.",
           "ref": "Journal (Heeres 1898), 30 May 1643",
           "source": "heeres"
+        },
+        {
+          "lon": 122.913,
+          "lat": -4.437,
+          "basis": "shaping"
+        },
+        {
+          "lon": 121.938,
+          "lat": -4.888,
+          "basis": "shaping"
         },
         {
           "lon": 121.875,
@@ -1508,6 +1738,11 @@
           "source": "heeres"
         },
         {
+          "lon": 110.813,
+          "lat": -6.388,
+          "basis": "shaping"
+        },
+        {
           "lon": 110.556,
           "lat": -6.45,
           "basis": "derived",
@@ -1524,6 +1759,16 @@
           "note": "Latitude as printed in Tasman's journal. Its longitude, counted east from the Peak of Tenerife by dead reckoning, is corrected by interpolating the error between landfalls.",
           "ref": "Journal (Heeres 1898), 13 June 1643",
           "source": "heeres"
+        },
+        {
+          "lon": 107.038,
+          "lat": -5.888,
+          "basis": "shaping"
+        },
+        {
+          "lon": 106.837,
+          "lat": -6.062,
+          "basis": "shaping"
         },
         {
           "lon": 106.827,

@@ -70,8 +70,23 @@
           "stop": true
         },
         {
+          "lon": -9.262,
+          "lat": 38.688,
+          "basis": "shaping"
+        },
+        {
+          "lon": -14.613,
+          "lat": 27.813,
+          "basis": "shaping"
+        },
+        {
           "lon": -17.625,
           "lat": 20.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": -17.537,
+          "lat": 14.713,
           "basis": "shaping"
         },
         {
@@ -80,8 +95,28 @@
           "basis": "shaping"
         },
         {
+          "lon": -16.012,
+          "lat": 11.162,
+          "basis": "shaping"
+        },
+        {
+          "lon": -15.988,
+          "lat": 11.088,
+          "basis": "shaping"
+        },
+        {
+          "lon": -12.912,
+          "lat": 7.513,
+          "basis": "shaping"
+        },
+        {
           "lon": 10.625,
           "lat": -16.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": 11.838,
+          "lat": -15.763,
           "basis": "shaping"
         },
         {
@@ -95,8 +130,28 @@
           "stop": true
         },
         {
+          "lon": 11.813,
+          "lat": -15.737,
+          "basis": "shaping"
+        },
+        {
+          "lon": 11.762,
+          "lat": -15.787,
+          "basis": "shaping"
+        },
+        {
+          "lon": 11.713,
+          "lat": -15.838,
+          "basis": "shaping"
+        },
+        {
           "lon": 11.375,
           "lat": -20.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": 14.488,
+          "lat": -22.888,
           "basis": "shaping"
         },
         {
@@ -109,8 +164,33 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 14.463,
+          "lat": -22.862,
+          "basis": "shaping"
+        },
+        {
+          "lon": 14.438,
+          "lat": -22.838,
+          "basis": "shaping"
+        },
+        {
+          "lon": 14.387,
+          "lat": -22.888,
+          "basis": "shaping"
+        },
+        {
+          "lon": 14.363,
+          "lat": -22.987,
+          "basis": "shaping"
+        },
+        {
           "lon": 14.375,
           "lat": -25.875,
+          "basis": "shaping"
+        },
+        {
+          "lon": 15.113,
+          "lat": -26.638,
           "basis": "shaping"
         },
         {
@@ -142,13 +222,33 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 15.088,
+          "lat": -26.687,
+          "basis": "shaping"
+        },
+        {
+          "lon": 15.262,
+          "lat": -27.712,
+          "basis": "shaping"
+        },
+        {
           "lon": 16.875,
           "lat": -33.375,
           "basis": "shaping"
         },
         {
+          "lon": 19.588,
+          "lat": -35.012,
+          "basis": "shaping"
+        },
+        {
           "lon": 20.375,
           "lat": -35.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": 22.088,
+          "lat": -34.237,
           "basis": "shaping"
         },
         {
@@ -193,6 +293,16 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 26.563,
+          "lat": -33.787,
+          "basis": "shaping"
+        },
+        {
+          "lon": 26.613,
+          "lat": -33.737,
+          "basis": "shaping"
+        },
+        {
           "lon": 26.624,
           "lat": -33.718,
           "basis": "gazetteer",
@@ -203,6 +313,21 @@
           "source": "wp",
           "coordSource": "wikidata",
           "stop": true
+        },
+        {
+          "lon": 26.637,
+          "lat": -33.737,
+          "basis": "shaping"
+        },
+        {
+          "lon": 27.088,
+          "lat": -33.562,
+          "basis": "shaping"
+        },
+        {
+          "lon": 27.137,
+          "lat": -33.512,
+          "basis": "shaping"
         },
         {
           "lon": 27.131,
@@ -231,6 +356,16 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 27.137,
+          "lat": -33.512,
+          "basis": "shaping"
+        },
+        {
+          "lon": 25.713,
+          "lat": -34.187,
+          "basis": "shaping"
+        },
+        {
           "lon": 22.375,
           "lat": -34.875,
           "basis": "shaping"
@@ -243,6 +378,11 @@
           "note": "Probably named on 16 May.",
           "ref": "Ravenstein 1900, p. 647",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 18.963,
+          "lat": -34.687,
+          "basis": "shaping"
         },
         {
           "lon": 18.472,
@@ -271,8 +411,23 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 18.438,
+          "lat": -34.362,
+          "basis": "shaping"
+        },
+        {
+          "lon": 18.113,
+          "lat": -33.937,
+          "basis": "shaping"
+        },
+        {
           "lon": 7.125,
           "lat": -4.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": 7.438,
+          "lat": 1.612,
           "basis": "shaping"
         },
         {
@@ -299,6 +454,26 @@
           "note": "Took aboard Duarte Pacheco and other shipwrecked men.",
           "ref": "Ravenstein 1900, p. 648",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 7.438,
+          "lat": 1.588,
+          "basis": "shaping"
+        },
+        {
+          "lon": 7.438,
+          "lat": 1.563,
+          "basis": "shaping"
+        },
+        {
+          "lon": 7.387,
+          "lat": 1.513,
+          "basis": "shaping"
+        },
+        {
+          "lon": -1.312,
+          "lat": 5.088,
+          "basis": "shaping"
         },
         {
           "lon": -1.348,

@@ -62,8 +62,33 @@
           "stop": true
         },
         {
+          "lon": -45.937,
+          "lat": 61.113,
+          "basis": "shaping"
+        },
+        {
+          "lon": -46.162,
+          "lat": 60.813,
+          "basis": "shaping"
+        },
+        {
+          "lon": -46.162,
+          "lat": 60.738,
+          "basis": "shaping"
+        },
+        {
+          "lon": -46.137,
+          "lat": 60.688,
+          "basis": "shaping"
+        },
+        {
           "lon": -45.9,
           "lat": 60.4,
+          "basis": "shaping"
+        },
+        {
+          "lon": -48.187,
+          "lat": 60.738,
           "basis": "shaping"
         },
         {
@@ -77,8 +102,18 @@
           "basis": "shaping"
         },
         {
+          "lon": -62.912,
+          "lat": 67.387,
+          "basis": "shaping"
+        },
+        {
           "lon": -63.625,
           "lat": 67.625,
+          "basis": "shaping"
+        },
+        {
+          "lon": -63.912,
+          "lat": 67.538,
           "basis": "shaping"
         },
         {
@@ -90,6 +125,11 @@
           "ref": "Flatey Book account, Reeves pp. 65",
           "coordSource": "wikidata",
           "stop": true
+        },
+        {
+          "lon": -63.437,
+          "lat": 67.512,
+          "basis": "shaping"
         },
         {
           "lon": -60.625,
@@ -112,8 +152,23 @@
           "stop": true
         },
         {
+          "lon": -55.787,
+          "lat": 53.613,
+          "basis": "shaping"
+        },
+        {
           "lon": -55.375,
           "lat": 53.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": -55.362,
+          "lat": 51.988,
+          "basis": "shaping"
+        },
+        {
+          "lon": -55.362,
+          "lat": 51.963,
           "basis": "shaping"
         },
         {
@@ -123,6 +178,26 @@
           "place": "Island north of the land (Belle Isle?)",
           "ref": "Flatey Book account, Reeves pp. 65",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": -55.338,
+          "lat": 51.912,
+          "basis": "shaping"
+        },
+        {
+          "lon": -55.338,
+          "lat": 51.887,
+          "basis": "shaping"
+        },
+        {
+          "lon": -55.537,
+          "lat": 51.637,
+          "basis": "shaping"
+        },
+        {
+          "lon": -55.537,
+          "lat": 51.613,
+          "basis": "shaping"
         },
         {
           "lon": -55.531,
@@ -155,6 +230,11 @@
           "stop": true
         },
         {
+          "lon": -55.537,
+          "lat": 51.613,
+          "basis": "shaping"
+        },
+        {
           "lon": -55,
           "lat": 58,
           "basis": "shaping"
@@ -162,6 +242,26 @@
         {
           "lon": -45.9,
           "lat": 60.4,
+          "basis": "shaping"
+        },
+        {
+          "lon": -46.137,
+          "lat": 60.688,
+          "basis": "shaping"
+        },
+        {
+          "lon": -46.162,
+          "lat": 60.738,
+          "basis": "shaping"
+        },
+        {
+          "lon": -46.137,
+          "lat": 60.938,
+          "basis": "shaping"
+        },
+        {
+          "lon": -45.887,
+          "lat": 61.162,
           "basis": "shaping"
         },
         {

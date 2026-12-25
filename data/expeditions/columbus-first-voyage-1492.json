@@ -79,6 +79,16 @@
           "stop": true
         },
         {
+          "lon": -15.437,
+          "lat": 28.188,
+          "basis": "shaping"
+        },
+        {
+          "lon": -15.437,
+          "lat": 28.162,
+          "basis": "shaping"
+        },
+        {
           "lon": -15.431,
           "lat": 28.127,
           "basis": "gazetteer",
@@ -86,6 +96,31 @@
           "note": "The Pinta was repaired here.",
           "ref": "Journal, August 1492",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": -15.463,
+          "lat": 28.162,
+          "basis": "shaping"
+        },
+        {
+          "lon": -15.512,
+          "lat": 28.188,
+          "basis": "shaping"
+        },
+        {
+          "lon": -16.412,
+          "lat": 28.112,
+          "basis": "shaping"
+        },
+        {
+          "lon": -16.537,
+          "lat": 27.987,
+          "basis": "shaping"
+        },
+        {
+          "lon": -16.662,
+          "lat": 27.987,
+          "basis": "shaping"
         },
         {
           "lon": -17.11,
@@ -114,6 +149,16 @@
           "date": "1492-09-06",
           "ref": "Journal, 6 September",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": -17.113,
+          "lat": 28.063,
+          "basis": "shaping"
+        },
+        {
+          "lon": -17.187,
+          "lat": 27.987,
+          "basis": "shaping"
         },
         {
           "lon": -41.6,
@@ -172,6 +217,11 @@
           "ref": "Journal, 10 October 1492"
         },
         {
+          "lon": -74.462,
+          "lat": 24.013,
+          "basis": "shaping"
+        },
+        {
           "lon": -74.498,
           "lat": 24.035,
           "basis": "gazetteer",
@@ -200,6 +250,16 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": -74.462,
+          "lat": 24.013,
+          "basis": "shaping"
+        },
+        {
+          "lon": -74.462,
+          "lat": 23.963,
+          "basis": "shaping"
+        },
+        {
           "lon": -74.871,
           "lat": 23.674,
           "basis": "gazetteer",
@@ -219,6 +279,16 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": -74.637,
+          "lat": 23.263,
+          "basis": "shaping"
+        },
+        {
+          "lon": -74.187,
+          "lat": 22.813,
+          "basis": "shaping"
+        },
+        {
           "lon": -74.2,
           "lat": 22.75,
           "basis": "gazetteer",
@@ -227,6 +297,16 @@
           "ref": "Journal, 19-20 October",
           "source": "wpv",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": -74.187,
+          "lat": 22.813,
+          "basis": "shaping"
+        },
+        {
+          "lon": -74.287,
+          "lat": 22.862,
+          "basis": "shaping"
         },
         {
           "lon": -75.733,
@@ -238,6 +318,16 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": -76.012,
+          "lat": 21.138,
+          "basis": "shaping"
+        },
+        {
+          "lon": -76.012,
+          "lat": 21.112,
+          "basis": "shaping"
+        },
+        {
           "lon": -76.011,
           "lat": 21.076,
           "basis": "gazetteer",
@@ -245,6 +335,21 @@
           "date": "1492-10-28",
           "ref": "Journal, 28 October 1492",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": -76.037,
+          "lat": 21.138,
+          "basis": "shaping"
+        },
+        {
+          "lon": -76.087,
+          "lat": 21.162,
+          "basis": "shaping"
+        },
+        {
+          "lon": -76.112,
+          "lat": 21.162,
+          "basis": "shaping"
         },
         {
           "lon": -76.132,
@@ -258,8 +363,28 @@
           "stop": true
         },
         {
+          "lon": -76.087,
+          "lat": 21.188,
+          "basis": "shaping"
+        },
+        {
+          "lon": -75.162,
+          "lat": 21.063,
+          "basis": "shaping"
+        },
+        {
           "lon": -75,
           "lat": 21,
+          "basis": "shaping"
+        },
+        {
+          "lon": -74.487,
+          "lat": 20.388,
+          "basis": "shaping"
+        },
+        {
+          "lon": -74.487,
+          "lat": 20.362,
           "basis": "shaping"
         },
         {
@@ -272,6 +397,21 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": -74.237,
+          "lat": 20.388,
+          "basis": "shaping"
+        },
+        {
+          "lon": -74.137,
+          "lat": 20.287,
+          "basis": "shaping"
+        },
+        {
+          "lon": -74.137,
+          "lat": 20.263,
+          "basis": "shaping"
+        },
+        {
           "lon": -74.143,
           "lat": 20.244,
           "basis": "gazetteer",
@@ -279,6 +419,11 @@
           "date": "1492-12-05",
           "ref": "Journal, 5 December 1492",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": -73.412,
+          "lat": 19.813,
+          "basis": "shaping"
         },
         {
           "lon": -73.383,
@@ -290,6 +435,26 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": -73.387,
+          "lat": 19.838,
+          "basis": "shaping"
+        },
+        {
+          "lon": -73.337,
+          "lat": 19.888,
+          "basis": "shaping"
+        },
+        {
+          "lon": -72.812,
+          "lat": 19.987,
+          "basis": "shaping"
+        },
+        {
+          "lon": -72.787,
+          "lat": 20.013,
+          "basis": "shaping"
+        },
+        {
           "lon": -72.79,
           "lat": 20.04,
           "basis": "gazetteer",
@@ -299,6 +464,31 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": -72.787,
+          "lat": 20.013,
+          "basis": "shaping"
+        },
+        {
+          "lon": -72.737,
+          "lat": 19.963,
+          "basis": "shaping"
+        },
+        {
+          "lon": -72.362,
+          "lat": 19.838,
+          "basis": "shaping"
+        },
+        {
+          "lon": -72.337,
+          "lat": 19.813,
+          "basis": "shaping"
+        },
+        {
+          "lon": -72.337,
+          "lat": 19.763,
+          "basis": "shaping"
+        },
+        {
           "lon": -72.333,
           "lat": 19.733,
           "basis": "gazetteer",
@@ -306,6 +496,16 @@
           "date": "1492-12-21",
           "ref": "Journal, 20-21 December 1492",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": -72.287,
+          "lat": 19.813,
+          "basis": "shaping"
+        },
+        {
+          "lon": -72.212,
+          "lat": 19.787,
+          "basis": "shaping"
         },
         {
           "lon": -72.2,
@@ -320,6 +520,11 @@
           "stop": true
         },
         {
+          "lon": -71.662,
+          "lat": 19.862,
+          "basis": "shaping"
+        },
+        {
           "lon": -71.65,
           "lat": 19.85,
           "basis": "gazetteer",
@@ -327,6 +532,11 @@
           "date": "1493-01-04",
           "ref": "Journal, 4 January 1493",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": -71.662,
+          "lat": 19.938,
+          "basis": "shaping"
         },
         {
           "lon": -71.55,
@@ -339,6 +549,11 @@
           "basis": "shaping"
         },
         {
+          "lon": -70.687,
+          "lat": 19.813,
+          "basis": "shaping"
+        },
+        {
           "lon": -70.694,
           "lat": 19.796,
           "basis": "gazetteer",
@@ -346,6 +561,11 @@
           "date": "1493-01-11",
           "ref": "Journal, 11 January 1493",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": -70.562,
+          "lat": 19.838,
+          "basis": "shaping"
         },
         {
           "lon": -69.9,
@@ -398,6 +618,11 @@
           "date": "1493-01-16",
           "ref": "Journal, 16 January",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": -69.312,
+          "lat": 19.162,
+          "basis": "shaping"
         },
         {
           "lon": -66.81,
@@ -497,7 +722,7 @@
         },
         {
           "lon": -36.43,
-          "lat": 35.0,
+          "lat": 35,
           "basis": "derived",
           "date": "1493-02-08",
           "note": "Dead reckoning from the journal’s daily course and leagues, turned and scaled by us to fit between Samaná and Santa Maria.",
@@ -512,6 +737,11 @@
           "ref": "Journal, 13 February 1493"
         },
         {
+          "lon": -25.088,
+          "lat": 36.938,
+          "basis": "shaping"
+        },
+        {
           "lon": -25.095,
           "lat": 36.973,
           "basis": "gazetteer",
@@ -521,6 +751,11 @@
           "ref": "Journal, 18 February",
           "coordSource": "wikidata",
           "stop": true
+        },
+        {
+          "lon": -25.062,
+          "lat": 36.938,
+          "basis": "shaping"
         },
         {
           "lon": -20.25,
@@ -547,6 +782,11 @@
           "ref": "Journal, 2 March 1493"
         },
         {
+          "lon": -9.312,
+          "lat": 38.662,
+          "basis": "shaping"
+        },
+        {
           "lon": -9.2,
           "lat": 38.7,
           "basis": "gazetteer",
@@ -558,8 +798,28 @@
           "stop": true
         },
         {
+          "lon": -9.287,
+          "lat": 38.662,
+          "basis": "shaping"
+        },
+        {
+          "lon": -9.012,
+          "lat": 37.013,
+          "basis": "shaping"
+        },
+        {
           "lon": -8.875,
           "lat": 36.625,
+          "basis": "shaping"
+        },
+        {
+          "lon": -6.937,
+          "lat": 37.188,
+          "basis": "shaping"
+        },
+        {
+          "lon": -6.912,
+          "lat": 37.213,
           "basis": "shaping"
         },
         {

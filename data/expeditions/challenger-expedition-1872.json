@@ -96,6 +96,21 @@
           "stop": true
         },
         {
+          "lon": -1.312,
+          "lat": 50.813,
+          "basis": "shaping"
+        },
+        {
+          "lon": -1.338,
+          "lat": 50.787,
+          "basis": "shaping"
+        },
+        {
+          "lon": -1.588,
+          "lat": 50.688,
+          "basis": "shaping"
+        },
+        {
           "lon": -4.73,
           "lat": 49.68,
           "basis": "logged",
@@ -184,6 +199,21 @@
           "source": "log"
         },
         {
+          "lon": -9.463,
+          "lat": 38.688,
+          "basis": "shaping"
+        },
+        {
+          "lon": -9.363,
+          "lat": 38.662,
+          "basis": "shaping"
+        },
+        {
+          "lon": -9.312,
+          "lat": 38.662,
+          "basis": "shaping"
+        },
+        {
           "lon": -9.138,
           "lat": 38.72,
           "basis": "logged",
@@ -191,6 +221,16 @@
           "date": "1873-01-06",
           "ref": "Narrative vol. 2, magnetic observations, Lisbon Magnetic Observatory",
           "source": "nar"
+        },
+        {
+          "lon": -9.262,
+          "lat": 38.688,
+          "basis": "shaping"
+        },
+        {
+          "lon": -9.287,
+          "lat": 38.662,
+          "basis": "shaping"
         },
         {
           "lon": -9.23,
@@ -233,12 +273,32 @@
           "source": "log"
         },
         {
+          "lon": -5.613,
+          "lat": 35.988,
+          "basis": "shaping"
+        },
+        {
+          "lon": -5.463,
+          "lat": 36.037,
+          "basis": "shaping"
+        },
+        {
           "lon": -5.3,
           "lat": 36.1,
           "basis": "logged",
           "date": "1873-01-18",
           "ref": "Noon position in the transcribed log",
           "source": "log"
+        },
+        {
+          "lon": -5.637,
+          "lat": 35.988,
+          "basis": "shaping"
+        },
+        {
+          "lon": -6.363,
+          "lat": 35.537,
+          "basis": "shaping"
         },
         {
           "lon": -6.4,
@@ -330,6 +390,36 @@
           "source": "log"
         },
         {
+          "lon": -16.187,
+          "lat": 28.612,
+          "basis": "shaping"
+        },
+        {
+          "lon": -16.137,
+          "lat": 28.612,
+          "basis": "shaping"
+        },
+        {
+          "lon": -16.088,
+          "lat": 28.563,
+          "basis": "shaping"
+        },
+        {
+          "lon": -16.088,
+          "lat": 28.537,
+          "basis": "shaping"
+        },
+        {
+          "lon": -16.162,
+          "lat": 28.463,
+          "basis": "shaping"
+        },
+        {
+          "lon": -16.213,
+          "lat": 28.463,
+          "basis": "shaping"
+        },
+        {
           "lon": -16.245,
           "lat": 28.475,
           "basis": "logged",
@@ -339,6 +429,21 @@
           "ref": "Narrative vol. 2, magnetic observations, Santa Cruz, Tenerife",
           "source": "nar",
           "stop": true
+        },
+        {
+          "lon": -16.213,
+          "lat": 28.463,
+          "basis": "shaping"
+        },
+        {
+          "lon": -16.213,
+          "lat": 28.438,
+          "basis": "shaping"
+        },
+        {
+          "lon": -16.412,
+          "lat": 28.112,
+          "basis": "shaping"
         },
         {
           "lon": -17.03,
@@ -493,6 +598,11 @@
           "source": "log"
         },
         {
+          "lon": -64.887,
+          "lat": 18.313,
+          "basis": "shaping"
+        },
+        {
           "lon": -64.917,
           "lat": 18.333,
           "basis": "logged",
@@ -500,6 +610,21 @@
           "date": "1873-03-19",
           "ref": "Narrative vol. 2, magnetic observations, St Thomas",
           "source": "nar"
+        },
+        {
+          "lon": -64.963,
+          "lat": 18.313,
+          "basis": "shaping"
+        },
+        {
+          "lon": -64.987,
+          "lat": 18.313,
+          "basis": "shaping"
+        },
+        {
+          "lon": -65.037,
+          "lat": 18.362,
+          "basis": "shaping"
         },
         {
           "lon": -65.09,
@@ -647,6 +772,16 @@
           "source": "log"
         },
         {
+          "lon": -63.512,
+          "lat": 44.588,
+          "basis": "shaping"
+        },
+        {
+          "lon": -63.537,
+          "lat": 44.637,
+          "basis": "shaping"
+        },
+        {
           "lon": -63.571,
           "lat": 44.648,
           "basis": "gazetteer",
@@ -654,6 +789,16 @@
           "date": "1873-05",
           "ref": "Narrative vol. 2, magnetic observations, May 1873",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": -63.537,
+          "lat": 44.613,
+          "basis": "shaping"
+        },
+        {
+          "lon": -63.512,
+          "lat": 44.563,
+          "basis": "shaping"
         },
         {
           "lon": -63.57,
@@ -726,6 +871,11 @@
           "date": "1873-05-30",
           "ref": "Noon position in the transcribed log",
           "source": "log"
+        },
+        {
+          "lon": -64.262,
+          "lat": 32.612,
+          "basis": "shaping"
         },
         {
           "lon": -63.22,
@@ -881,6 +1031,11 @@
           "source": "log"
         },
         {
+          "lon": -16.988,
+          "lat": 32.612,
+          "basis": "shaping"
+        },
+        {
           "lon": -16.9,
           "lat": 32.6,
           "basis": "logged",
@@ -945,6 +1100,21 @@
           "source": "log"
         },
         {
+          "lon": -24.863,
+          "lat": 16.838,
+          "basis": "shaping"
+        },
+        {
+          "lon": -24.912,
+          "lat": 16.787,
+          "basis": "shaping"
+        },
+        {
+          "lon": -24.988,
+          "lat": 16.787,
+          "basis": "shaping"
+        },
+        {
           "lon": -25,
           "lat": 16.8,
           "basis": "logged",
@@ -959,6 +1129,26 @@
           "date": "1873-08-06",
           "ref": "Noon position in the transcribed log",
           "source": "log"
+        },
+        {
+          "lon": -23.762,
+          "lat": 14.987,
+          "basis": "shaping"
+        },
+        {
+          "lon": -23.713,
+          "lat": 14.938,
+          "basis": "shaping"
+        },
+        {
+          "lon": -23.687,
+          "lat": 14.912,
+          "basis": "shaping"
+        },
+        {
+          "lon": -23.512,
+          "lat": 14.888,
+          "basis": "shaping"
         },
         {
           "lon": -23.5,
@@ -1405,6 +1595,21 @@
           "source": "log"
         },
         {
+          "lon": 18.313,
+          "lat": -33.937,
+          "basis": "shaping"
+        },
+        {
+          "lon": 18.363,
+          "lat": -33.887,
+          "basis": "shaping"
+        },
+        {
+          "lon": 18.387,
+          "lat": -33.887,
+          "basis": "shaping"
+        },
+        {
           "lon": 18.424,
           "lat": -33.925,
           "basis": "gazetteer",
@@ -1412,6 +1617,26 @@
           "date": "1873-11",
           "ref": "Narrative vol. 2, magnetic observations, November 1873, Cape Town observatory",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 18.387,
+          "lat": -33.887,
+          "basis": "shaping"
+        },
+        {
+          "lon": 18.363,
+          "lat": -33.887,
+          "basis": "shaping"
+        },
+        {
+          "lon": 18.313,
+          "lat": -33.937,
+          "basis": "shaping"
+        },
+        {
+          "lon": 18.338,
+          "lat": -34.512,
+          "basis": "shaping"
         },
         {
           "lon": 18.66,
@@ -1527,6 +1752,11 @@
           "source": "log"
         },
         {
+          "lon": 69.063,
+          "lat": -48.637,
+          "basis": "shaping"
+        },
+        {
           "lon": 69.05,
           "lat": -48.683,
           "basis": "logged",
@@ -1538,6 +1768,21 @@
           "stop": true
         },
         {
+          "lon": 69.088,
+          "lat": -48.687,
+          "basis": "shaping"
+        },
+        {
+          "lon": 69.637,
+          "lat": -48.987,
+          "basis": "shaping"
+        },
+        {
+          "lon": 70.188,
+          "lat": -49.112,
+          "basis": "shaping"
+        },
+        {
           "lon": 70.192,
           "lat": -49.137,
           "basis": "logged",
@@ -1545,6 +1790,31 @@
           "date": "1874-01-13",
           "ref": "Narrative vol. 2, magnetic observations, 13 January 1874, Betsy Cove",
           "source": "nar"
+        },
+        {
+          "lon": 70.238,
+          "lat": -49.062,
+          "basis": "shaping"
+        },
+        {
+          "lon": 70.338,
+          "lat": -49.037,
+          "basis": "shaping"
+        },
+        {
+          "lon": 70.463,
+          "lat": -49.037,
+          "basis": "shaping"
+        },
+        {
+          "lon": 70.563,
+          "lat": -49.137,
+          "basis": "shaping"
+        },
+        {
+          "lon": 70.588,
+          "lat": -49.212,
+          "basis": "shaping"
         },
         {
           "lon": 71.08,
@@ -1846,6 +2116,11 @@
           "source": "log"
         },
         {
+          "lon": 144.263,
+          "lat": -38.562,
+          "basis": "shaping"
+        },
+        {
           "lon": 144.625,
           "lat": -38.375,
           "basis": "shaping"
@@ -1877,6 +2152,16 @@
           "source": "nar"
         },
         {
+          "lon": 144.888,
+          "lat": -37.912,
+          "basis": "shaping"
+        },
+        {
+          "lon": 144.738,
+          "lat": -38.387,
+          "basis": "shaping"
+        },
+        {
           "lon": 146.125,
           "lat": -39.625,
           "basis": "shaping"
@@ -1890,12 +2175,37 @@
           "source": "log"
         },
         {
+          "lon": 149.938,
+          "lat": -37.537,
+          "basis": "shaping"
+        },
+        {
+          "lon": 149.988,
+          "lat": -37.487,
+          "basis": "shaping"
+        },
+        {
           "lon": 150,
           "lat": -37.46,
           "basis": "logged",
           "date": "1874-04-04",
           "ref": "Noon position in the transcribed log",
           "source": "log"
+        },
+        {
+          "lon": 151.313,
+          "lat": -33.912,
+          "basis": "shaping"
+        },
+        {
+          "lon": 151.288,
+          "lat": -33.887,
+          "basis": "shaping"
+        },
+        {
+          "lon": 151.238,
+          "lat": -33.887,
+          "basis": "shaping"
         },
         {
           "lon": 151.21,
@@ -1905,6 +2215,11 @@
           "date": "1874-04",
           "ref": "Narrative vol. 2, magnetic observations, Garden Island, Sydney, 1874",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 151.288,
+          "lat": -33.887,
+          "basis": "shaping"
         },
         {
           "lon": 151.64,
@@ -1995,6 +2310,16 @@
           "source": "log"
         },
         {
+          "lon": 173.962,
+          "lat": -40.712,
+          "basis": "shaping"
+        },
+        {
+          "lon": 173.988,
+          "lat": -40.737,
+          "basis": "shaping"
+        },
+        {
           "lon": 174.06,
           "lat": -40.87,
           "basis": "logged",
@@ -2003,12 +2328,52 @@
           "source": "log"
         },
         {
+          "lon": 174.288,
+          "lat": -41.012,
+          "basis": "shaping"
+        },
+        {
+          "lon": 174.313,
+          "lat": -41.037,
+          "basis": "shaping"
+        },
+        {
+          "lon": 174.288,
+          "lat": -41.087,
+          "basis": "shaping"
+        },
+        {
+          "lon": 174.263,
+          "lat": -41.112,
+          "basis": "shaping"
+        },
+        {
           "lon": 174.19,
           "lat": -41.18,
           "basis": "logged",
           "date": "1874-06-28",
           "ref": "Noon position in the transcribed log",
           "source": "log"
+        },
+        {
+          "lon": 174.337,
+          "lat": -41.087,
+          "basis": "shaping"
+        },
+        {
+          "lon": 174.363,
+          "lat": -41.087,
+          "basis": "shaping"
+        },
+        {
+          "lon": 174.388,
+          "lat": -41.087,
+          "basis": "shaping"
+        },
+        {
+          "lon": 174.688,
+          "lat": -41.362,
+          "basis": "shaping"
         },
         {
           "lon": 174.849,
@@ -2020,12 +2385,27 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 174.837,
+          "lat": -41.412,
+          "basis": "shaping"
+        },
+        {
+          "lon": 174.913,
+          "lat": -41.487,
+          "basis": "shaping"
+        },
+        {
           "lon": 175.11,
           "lat": -41.49,
           "basis": "logged",
           "date": "1874-07-07",
           "ref": "Noon position in the transcribed log",
           "source": "log"
+        },
+        {
+          "lon": 175.263,
+          "lat": -41.637,
+          "basis": "shaping"
         },
         {
           "lon": 176.58,
@@ -2108,6 +2488,16 @@
           "source": "log"
         },
         {
+          "lon": -175.137,
+          "lat": -21.263,
+          "basis": "shaping"
+        },
+        {
+          "lon": -175.137,
+          "lat": -21.237,
+          "basis": "shaping"
+        },
+        {
           "lon": -175.153,
           "lat": -21.211,
           "basis": "gazetteer",
@@ -2115,6 +2505,21 @@
           "date": "1874-07",
           "ref": "Narrative vol. 2, magnetic observations, Tongatabu, July 1874",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": -175.137,
+          "lat": -21.237,
+          "basis": "shaping"
+        },
+        {
+          "lon": -175.137,
+          "lat": -21.263,
+          "basis": "shaping"
+        },
+        {
+          "lon": -175.187,
+          "lat": -21.287,
+          "basis": "shaping"
         },
         {
           "lon": -176.63,
@@ -2133,6 +2538,11 @@
           "source": "log"
         },
         {
+          "lon": 178.837,
+          "lat": -17.687,
+          "basis": "shaping"
+        },
+        {
           "lon": 178.817,
           "lat": -17.683,
           "basis": "logged",
@@ -2140,6 +2550,11 @@
           "date": "1874-07-31",
           "ref": "Narrative vol. 2, magnetic observations, 1874-07-31",
           "source": "nar"
+        },
+        {
+          "lon": 178.837,
+          "lat": -17.737,
+          "basis": "shaping"
         },
         {
           "lon": 178.53,
@@ -2303,6 +2718,11 @@
           "source": "log"
         },
         {
+          "lon": 133.913,
+          "lat": -6.612,
+          "basis": "shaping"
+        },
+        {
           "lon": 133.91,
           "lat": -6.45,
           "basis": "logged",
@@ -2325,6 +2745,11 @@
           "date": "1874-09-24",
           "ref": "Noon position in the transcribed log",
           "source": "log"
+        },
+        {
+          "lon": 133.113,
+          "lat": -5.312,
+          "basis": "shaping"
         },
         {
           "lon": 132.97,
@@ -2392,6 +2817,11 @@
           "source": "log"
         },
         {
+          "lon": 127.938,
+          "lat": -3.763,
+          "basis": "shaping"
+        },
+        {
           "lon": 127.69,
           "lat": -3.45,
           "basis": "logged",
@@ -2416,12 +2846,27 @@
           "source": "log"
         },
         {
+          "lon": 127.363,
+          "lat": 0.763,
+          "basis": "shaping"
+        },
+        {
           "lon": 127.39,
           "lat": 0.77,
           "basis": "logged",
           "date": "1874-10-15",
           "ref": "Noon position in the transcribed log",
           "source": "log"
+        },
+        {
+          "lon": 127.363,
+          "lat": 0.763,
+          "basis": "shaping"
+        },
+        {
+          "lon": 127.337,
+          "lat": 0.737,
+          "basis": "shaping"
         },
         {
           "lon": 126.65,
@@ -2473,6 +2918,11 @@
           "source": "nar"
         },
         {
+          "lon": 121.988,
+          "lat": 6.912,
+          "basis": "shaping"
+        },
+        {
           "lon": 121.85,
           "lat": 7,
           "basis": "logged",
@@ -2497,12 +2947,42 @@
           "source": "log"
         },
         {
+          "lon": 122.738,
+          "lat": 10.563,
+          "basis": "shaping"
+        },
+        {
+          "lon": 122.762,
+          "lat": 10.638,
+          "basis": "shaping"
+        },
+        {
+          "lon": 122.813,
+          "lat": 10.912,
+          "basis": "shaping"
+        },
+        {
           "lon": 122.8,
           "lat": 10.93,
           "basis": "logged",
           "date": "1874-10-31",
           "ref": "Noon position in the transcribed log",
           "source": "log"
+        },
+        {
+          "lon": 122.988,
+          "lat": 11.063,
+          "basis": "shaping"
+        },
+        {
+          "lon": 123.087,
+          "lat": 11.162,
+          "basis": "shaping"
+        },
+        {
+          "lon": 123.163,
+          "lat": 11.287,
+          "basis": "shaping"
         },
         {
           "lon": 123.16,
@@ -2513,12 +2993,32 @@
           "source": "log"
         },
         {
+          "lon": 123.188,
+          "lat": 11.463,
+          "basis": "shaping"
+        },
+        {
+          "lon": 123.188,
+          "lat": 11.513,
+          "basis": "shaping"
+        },
+        {
           "lon": 122.57,
           "lat": 12.22,
           "basis": "logged",
           "date": "1874-11-02",
           "ref": "Noon position in the transcribed log",
           "source": "log"
+        },
+        {
+          "lon": 122.262,
+          "lat": 12.513,
+          "basis": "shaping"
+        },
+        {
+          "lon": 122.163,
+          "lat": 12.662,
+          "basis": "shaping"
         },
         {
           "lon": 121.55,
@@ -2529,8 +3029,28 @@
           "source": "log"
         },
         {
+          "lon": 120.762,
+          "lat": 13.787,
+          "basis": "shaping"
+        },
+        {
+          "lon": 120.663,
+          "lat": 13.787,
+          "basis": "shaping"
+        },
+        {
+          "lon": 120.613,
+          "lat": 13.838,
+          "basis": "shaping"
+        },
+        {
           "lon": 120.375,
           "lat": 14.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": 120.913,
+          "lat": 14.588,
           "basis": "shaping"
         },
         {
@@ -2541,6 +3061,11 @@
           "date": "1874-11-09",
           "ref": "Narrative vol. 2, magnetic observations, 9 November 1874, Manila",
           "source": "nar"
+        },
+        {
+          "lon": 120.462,
+          "lat": 14.412,
+          "basis": "shaping"
         },
         {
           "lon": 119.625,
@@ -2582,6 +3107,11 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 114.163,
+          "lat": 22.237,
+          "basis": "shaping"
+        },
+        {
           "lon": 115.19,
           "lat": 20.95,
           "basis": "logged",
@@ -2606,12 +3136,32 @@
           "source": "log"
         },
         {
+          "lon": 120.087,
+          "lat": 14.813,
+          "basis": "shaping"
+        },
+        {
+          "lon": 120.137,
+          "lat": 14.787,
+          "basis": "shaping"
+        },
+        {
           "lon": 120.18,
           "lat": 14.77,
           "basis": "logged",
           "date": "1875-01-11",
           "ref": "Noon position in the transcribed log",
           "source": "log"
+        },
+        {
+          "lon": 120.438,
+          "lat": 14.412,
+          "basis": "shaping"
+        },
+        {
+          "lon": 120.563,
+          "lat": 14.412,
+          "basis": "shaping"
         },
         {
           "lon": 120.8,
@@ -2622,8 +3172,33 @@
           "source": "log"
         },
         {
+          "lon": 120.587,
+          "lat": 14.188,
+          "basis": "shaping"
+        },
+        {
+          "lon": 120.587,
+          "lat": 13.862,
+          "basis": "shaping"
+        },
+        {
+          "lon": 120.637,
+          "lat": 13.813,
+          "basis": "shaping"
+        },
+        {
           "lon": 120.875,
           "lat": 13.625,
+          "basis": "shaping"
+        },
+        {
+          "lon": 121.262,
+          "lat": 13.412,
+          "basis": "shaping"
+        },
+        {
+          "lon": 121.663,
+          "lat": 13.013,
           "basis": "shaping"
         },
         {
@@ -2633,6 +3208,31 @@
           "date": "1875-01-16",
           "ref": "Noon position in the transcribed log",
           "source": "log"
+        },
+        {
+          "lon": 122.337,
+          "lat": 12.563,
+          "basis": "shaping"
+        },
+        {
+          "lon": 122.413,
+          "lat": 12.438,
+          "basis": "shaping"
+        },
+        {
+          "lon": 122.587,
+          "lat": 12.263,
+          "basis": "shaping"
+        },
+        {
+          "lon": 124.113,
+          "lat": 11.237,
+          "basis": "shaping"
+        },
+        {
+          "lon": 124.462,
+          "lat": 10.888,
+          "basis": "shaping"
         },
         {
           "lon": 124.76,
@@ -2649,6 +3249,11 @@
           "date": "1875-01-19",
           "ref": "Noon position in the transcribed log",
           "source": "log"
+        },
+        {
+          "lon": 123.738,
+          "lat": 9.588,
+          "basis": "shaping"
         },
         {
           "lon": 123.74,
@@ -2690,6 +3295,11 @@
         {
           "lon": 121.9,
           "lat": 7,
+          "basis": "shaping"
+        },
+        {
+          "lon": 121.988,
+          "lat": 6.912,
           "basis": "shaping"
         },
         {
@@ -2788,6 +3398,11 @@
           "date": "1875-02-23",
           "ref": "Noon position in the transcribed log",
           "source": "log"
+        },
+        {
+          "lon": 140.763,
+          "lat": -2.513,
+          "basis": "shaping"
         },
         {
           "lon": 140.75,
@@ -3017,6 +3632,26 @@
           "source": "log"
         },
         {
+          "lon": 139.363,
+          "lat": 34.813,
+          "basis": "shaping"
+        },
+        {
+          "lon": 139.763,
+          "lat": 35.213,
+          "basis": "shaping"
+        },
+        {
+          "lon": 139.738,
+          "lat": 35.338,
+          "basis": "shaping"
+        },
+        {
+          "lon": 139.688,
+          "lat": 35.388,
+          "basis": "shaping"
+        },
+        {
           "lon": 139.65,
           "lat": 35.433,
           "basis": "logged",
@@ -3043,6 +3678,26 @@
           "source": "nar"
         },
         {
+          "lon": 139.763,
+          "lat": 35.263,
+          "basis": "shaping"
+        },
+        {
+          "lon": 139.763,
+          "lat": 35.213,
+          "basis": "shaping"
+        },
+        {
+          "lon": 139.663,
+          "lat": 35.113,
+          "basis": "shaping"
+        },
+        {
+          "lon": 138.863,
+          "lat": 34.588,
+          "basis": "shaping"
+        },
+        {
           "lon": 136.69,
           "lat": 33.83,
           "basis": "logged",
@@ -3056,6 +3711,16 @@
           "basis": "shaping"
         },
         {
+          "lon": 134.638,
+          "lat": 34.263,
+          "basis": "shaping"
+        },
+        {
+          "lon": 134.337,
+          "lat": 34.463,
+          "basis": "shaping"
+        },
+        {
           "lon": 134.32,
           "lat": 34.45,
           "basis": "logged",
@@ -3064,12 +3729,32 @@
           "source": "log"
         },
         {
+          "lon": 134.288,
+          "lat": 34.412,
+          "basis": "shaping"
+        },
+        {
+          "lon": 134.263,
+          "lat": 34.388,
+          "basis": "shaping"
+        },
+        {
           "lon": 134.04,
           "lat": 34.39,
           "basis": "logged",
           "date": "1875-05-29",
           "ref": "Noon position in the transcribed log",
           "source": "log"
+        },
+        {
+          "lon": 134.638,
+          "lat": 34.263,
+          "basis": "shaping"
+        },
+        {
+          "lon": 135.163,
+          "lat": 33.738,
+          "basis": "shaping"
         },
         {
           "lon": 136.125,
@@ -3091,6 +3776,21 @@
           "date": "1875-06-05",
           "ref": "Noon position in the transcribed log",
           "source": "log"
+        },
+        {
+          "lon": 139.563,
+          "lat": 34.863,
+          "basis": "shaping"
+        },
+        {
+          "lon": 139.913,
+          "lat": 34.863,
+          "basis": "shaping"
+        },
+        {
+          "lon": 140.113,
+          "lat": 35.037,
+          "basis": "shaping"
         },
         {
           "lon": 140.11,
@@ -3301,6 +4001,26 @@
           "source": "log"
         },
         {
+          "lon": -157.662,
+          "lat": 21.263,
+          "basis": "shaping"
+        },
+        {
+          "lon": -157.787,
+          "lat": 21.237,
+          "basis": "shaping"
+        },
+        {
+          "lon": -157.812,
+          "lat": 21.237,
+          "basis": "shaping"
+        },
+        {
+          "lon": -157.862,
+          "lat": 21.287,
+          "basis": "shaping"
+        },
+        {
           "lon": -157.85,
           "lat": 21.3,
           "basis": "logged",
@@ -3308,6 +4028,11 @@
           "date": "1875-07-31",
           "ref": "Narrative vol. 2, magnetic observations, 1875-07-31",
           "source": "nar"
+        },
+        {
+          "lon": -157.862,
+          "lat": 21.287,
+          "basis": "shaping"
         },
         {
           "lon": -157.62,
@@ -3324,6 +4049,11 @@
           "date": "1875-08-12",
           "ref": "Noon position in the transcribed log",
           "source": "log"
+        },
+        {
+          "lon": -155.312,
+          "lat": 20.313,
+          "basis": "shaping"
         },
         {
           "lon": -154.625,
@@ -3540,6 +4270,16 @@
           "ref": "Narrative vol. 2, magnetic observations, 1875-09-29",
           "source": "nar",
           "stop": true
+        },
+        {
+          "lon": -149.637,
+          "lat": -17.513,
+          "basis": "shaping"
+        },
+        {
+          "lon": -149.687,
+          "lat": -17.562,
+          "basis": "shaping"
         },
         {
           "lon": -149.75,
@@ -3774,6 +4514,11 @@
           "source": "log"
         },
         {
+          "lon": -78.887,
+          "lat": -33.662,
+          "basis": "shaping"
+        },
+        {
           "lon": -78.883,
           "lat": -33.627,
           "basis": "logged",
@@ -3781,6 +4526,16 @@
           "date": "1875-11-15",
           "ref": "Narrative vol. 2, magnetic observations, 15 November 1875, Juan Fernandez",
           "source": "nar"
+        },
+        {
+          "lon": -78.862,
+          "lat": -33.662,
+          "basis": "shaping"
+        },
+        {
+          "lon": -78.687,
+          "lat": -33.712,
+          "basis": "shaping"
         },
         {
           "lon": -73.69,
@@ -3797,6 +4552,21 @@
           "date": "1875-11-18",
           "ref": "Noon position in the transcribed log",
           "source": "log"
+        },
+        {
+          "lon": -71.737,
+          "lat": -33.062,
+          "basis": "shaping"
+        },
+        {
+          "lon": -71.687,
+          "lat": -33.012,
+          "basis": "shaping"
+        },
+        {
+          "lon": -71.662,
+          "lat": -33.012,
+          "basis": "shaping"
         },
         {
           "lon": -71.642,
@@ -3995,6 +4765,26 @@
           "source": "log"
         },
         {
+          "lon": -74.587,
+          "lat": -48.362,
+          "basis": "shaping"
+        },
+        {
+          "lon": -74.562,
+          "lat": -48.387,
+          "basis": "shaping"
+        },
+        {
+          "lon": -74.537,
+          "lat": -48.612,
+          "basis": "shaping"
+        },
+        {
+          "lon": -74.387,
+          "lat": -48.912,
+          "basis": "shaping"
+        },
+        {
           "lon": -74.333,
           "lat": -48.917,
           "basis": "logged",
@@ -4118,8 +4908,43 @@
           "source": "log"
         },
         {
+          "lon": -60.862,
+          "lat": -51.837,
+          "basis": "shaping"
+        },
+        {
+          "lon": -60.963,
+          "lat": -52.037,
+          "basis": "shaping"
+        },
+        {
+          "lon": -60.987,
+          "lat": -52.062,
+          "basis": "shaping"
+        },
+        {
+          "lon": -60.637,
+          "lat": -52.387,
+          "basis": "shaping"
+        },
+        {
           "lon": -59.375,
           "lat": -52.625,
+          "basis": "shaping"
+        },
+        {
+          "lon": -57.912,
+          "lat": -51.812,
+          "basis": "shaping"
+        },
+        {
+          "lon": -57.838,
+          "lat": -51.737,
+          "basis": "shaping"
+        },
+        {
+          "lon": -57.838,
+          "lat": -51.712,
           "basis": "shaping"
         },
         {
@@ -4130,6 +4955,16 @@
           "date": "1876-01-26",
           "ref": "Narrative vol. 2, magnetic observations, 1876-01-26",
           "source": "nar"
+        },
+        {
+          "lon": -57.838,
+          "lat": -51.712,
+          "basis": "shaping"
+        },
+        {
+          "lon": -57.612,
+          "lat": -51.562,
+          "basis": "shaping"
         },
         {
           "lon": -56.15,
@@ -4486,6 +5321,21 @@
           "source": "log"
         },
         {
+          "lon": -23.412,
+          "lat": 14.987,
+          "basis": "shaping"
+        },
+        {
+          "lon": -23.437,
+          "lat": 15.063,
+          "basis": "shaping"
+        },
+        {
+          "lon": -25.113,
+          "lat": 16.838,
+          "basis": "shaping"
+        },
+        {
           "lon": -25.083,
           "lat": 16.9,
           "basis": "logged",
@@ -4703,6 +5553,16 @@
           "date": "1876-05-24",
           "ref": "Noon position in the transcribed log",
           "source": "log"
+        },
+        {
+          "lon": -1.238,
+          "lat": 50.813,
+          "basis": "shaping"
+        },
+        {
+          "lon": -1.113,
+          "lat": 50.813,
+          "basis": "shaping"
         },
         {
           "lon": -1.087,

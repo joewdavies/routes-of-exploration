@@ -91,6 +91,31 @@
           "stop": true
         },
         {
+          "lon": 12.588,
+          "lat": 55.713,
+          "basis": "shaping"
+        },
+        {
+          "lon": 12.613,
+          "lat": 55.787,
+          "basis": "shaping"
+        },
+        {
+          "lon": 12.637,
+          "lat": 56.037,
+          "basis": "shaping"
+        },
+        {
+          "lon": 10.838,
+          "lat": 57.262,
+          "basis": "shaping"
+        },
+        {
+          "lon": 10.588,
+          "lat": 57.738,
+          "basis": "shaping"
+        },
+        {
           "lon": 9.875,
           "lat": 58.125,
           "basis": "shaping"
@@ -101,8 +126,18 @@
           "basis": "shaping"
         },
         {
+          "lon": 5.088,
+          "lat": 59.238,
+          "basis": "shaping"
+        },
+        {
           "lon": 4.375,
           "lat": 60.875,
+          "basis": "shaping"
+        },
+        {
+          "lon": -13.137,
+          "lat": 82.113,
           "basis": "shaping"
         },
         {
@@ -111,8 +146,18 @@
           "basis": "shaping"
         },
         {
+          "lon": -63.287,
+          "lat": 81.613,
+          "basis": "shaping"
+        },
+        {
           "lon": -66.125,
           "lat": 81.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": -73.062,
+          "lat": 78.188,
           "basis": "shaping"
         },
         {
@@ -137,8 +182,33 @@
           "stop": true
         },
         {
+          "lon": -69.487,
+          "lat": 77.438,
+          "basis": "shaping"
+        },
+        {
+          "lon": -72.737,
+          "lat": 76.838,
+          "basis": "shaping"
+        },
+        {
+          "lon": -79.637,
+          "lat": 74.838,
+          "basis": "shaping"
+        },
+        {
+          "lon": -80.362,
+          "lat": 74.538,
+          "basis": "shaping"
+        },
+        {
           "lon": -81.875,
           "lat": 74.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": -88.937,
+          "lat": 73.688,
           "basis": "shaping"
         },
         {
@@ -162,6 +232,11 @@
           "basis": "shaping"
         },
         {
+          "lon": -81.312,
+          "lat": 69.163,
+          "basis": "shaping"
+        },
+        {
           "lon": -80.875,
           "lat": 68.625,
           "basis": "shaping"
@@ -169,6 +244,16 @@
         {
           "lon": -81.375,
           "lat": 66.625,
+          "basis": "shaping"
+        },
+        {
+          "lon": -83.837,
+          "lat": 66.188,
+          "basis": "shaping"
+        },
+        {
+          "lon": -85.762,
+          "lat": 65.988,
           "basis": "shaping"
         },
         {
@@ -466,6 +551,21 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": -162.637,
+          "lat": 70.238,
+          "basis": "shaping"
+        },
+        {
+          "lon": -166.312,
+          "lat": 68.863,
+          "basis": "shaping"
+        },
+        {
+          "lon": -166.812,
+          "lat": 68.363,
+          "basis": "shaping"
+        },
+        {
           "lon": -166.763,
           "lat": 68.347,
           "basis": "gazetteer",
@@ -474,6 +574,11 @@
           "ref": "Across Arctic America, summer 1924",
           "source": "book",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": -163.462,
+          "lat": 67.063,
+          "basis": "shaping"
         },
         {
           "lon": -162.583,
@@ -485,13 +590,33 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": -165.787,
+          "lat": 66.387,
+          "basis": "shaping"
+        },
+        {
           "lon": -168.375,
           "lat": 65.875,
           "basis": "shaping"
         },
         {
+          "lon": -168.062,
+          "lat": 65.588,
+          "basis": "shaping"
+        },
+        {
+          "lon": -167.937,
+          "lat": 65.512,
+          "basis": "shaping"
+        },
+        {
           "lon": -166.125,
           "lat": 64.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": -165.412,
+          "lat": 64.488,
           "basis": "shaping"
         },
         {
@@ -504,6 +629,16 @@
           "ref": "Across Arctic America, 31 August 1924",
           "coordSource": "wikidata",
           "stop": true
+        },
+        {
+          "lon": -165.737,
+          "lat": 64.488,
+          "basis": "shaping"
+        },
+        {
+          "lon": -166.262,
+          "lat": 64.563,
+          "basis": "shaping"
         },
         {
           "lon": -167,
@@ -524,6 +659,16 @@
           "ref": "Across Arctic America, ch. XXVII, September 1924",
           "source": "book",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": -167.462,
+          "lat": 65.387,
+          "basis": "shaping"
+        },
+        {
+          "lon": -167.987,
+          "lat": 65.538,
+          "basis": "shaping"
         },
         {
           "lon": -168.12,

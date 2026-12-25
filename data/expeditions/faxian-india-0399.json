@@ -375,13 +375,58 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 87.988,
+          "lat": 22.263,
+          "basis": "shaping"
+        },
+        {
+          "lon": 88.087,
+          "lat": 22.188,
+          "basis": "shaping"
+        },
+        {
+          "lon": 88.163,
+          "lat": 22.138,
+          "basis": "shaping"
+        },
+        {
+          "lon": 88.137,
+          "lat": 22.037,
+          "basis": "shaping"
+        },
+        {
+          "lon": 88.113,
+          "lat": 22.013,
+          "basis": "shaping"
+        },
+        {
+          "lon": 88.113,
+          "lat": 21.987,
+          "basis": "shaping"
+        },
+        {
+          "lon": 88.012,
+          "lat": 21.862,
+          "basis": "shaping"
+        },
+        {
           "lon": 86.625,
           "lat": 19.625,
           "basis": "shaping"
         },
         {
+          "lon": 79.813,
+          "lat": 9.612,
+          "basis": "shaping"
+        },
+        {
           "lon": 79.625,
           "lat": 8.875,
+          "basis": "shaping"
+        },
+        {
+          "lon": 79.863,
+          "lat": 8.388,
           "basis": "shaping"
         },
         {
@@ -411,13 +456,33 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 79.837,
+          "lat": 8.638,
+          "basis": "shaping"
+        },
+        {
           "lon": 79.625,
           "lat": 9.125,
           "basis": "shaping"
         },
         {
+          "lon": 79.887,
+          "lat": 9.737,
+          "basis": "shaping"
+        },
+        {
+          "lon": 80.012,
+          "lat": 9.862,
+          "basis": "shaping"
+        },
+        {
           "lon": 81.375,
           "lat": 10.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": 105.688,
+          "lat": -7.162,
           "basis": "shaping"
         },
         {
@@ -428,6 +493,16 @@
         {
           "lon": 108.875,
           "lat": -7.875,
+          "basis": "shaping"
+        },
+        {
+          "lon": 109.413,
+          "lat": -7.737,
+          "basis": "shaping"
+        },
+        {
+          "lon": 109.413,
+          "lat": -7.588,
           "basis": "shaping"
         },
         {
@@ -463,8 +538,43 @@
           "basis": "shaping"
         },
         {
+          "lon": 119.663,
+          "lat": 25.388,
+          "basis": "shaping"
+        },
+        {
+          "lon": 119.663,
+          "lat": 25.638,
+          "basis": "shaping"
+        },
+        {
           "lon": 121.875,
           "lat": 28.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": 122.012,
+          "lat": 29.563,
+          "basis": "shaping"
+        },
+        {
+          "lon": 122.012,
+          "lat": 29.763,
+          "basis": "shaping"
+        },
+        {
+          "lon": 122.113,
+          "lat": 29.862,
+          "basis": "shaping"
+        },
+        {
+          "lon": 121.962,
+          "lat": 30.037,
+          "basis": "shaping"
+        },
+        {
+          "lon": 121.938,
+          "lat": 30.138,
           "basis": "shaping"
         },
         {

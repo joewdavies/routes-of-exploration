@@ -103,6 +103,21 @@
           "stop": true
         },
         {
+          "lon": -1.312,
+          "lat": 50.813,
+          "basis": "shaping"
+        },
+        {
+          "lon": -1.338,
+          "lat": 50.787,
+          "basis": "shaping"
+        },
+        {
+          "lon": -1.588,
+          "lat": 50.688,
+          "basis": "shaping"
+        },
+        {
           "lon": -5.43,
           "lat": 49.28,
           "basis": "logged",
@@ -191,6 +206,31 @@
           "source": "log"
         },
         {
+          "lon": -17.262,
+          "lat": 32.813,
+          "basis": "shaping"
+        },
+        {
+          "lon": -17.213,
+          "lat": 32.888,
+          "basis": "shaping"
+        },
+        {
+          "lon": -17.162,
+          "lat": 32.888,
+          "basis": "shaping"
+        },
+        {
+          "lon": -17.012,
+          "lat": 32.863,
+          "basis": "shaping"
+        },
+        {
+          "lon": -16.988,
+          "lat": 32.838,
+          "basis": "shaping"
+        },
+        {
           "lon": -17,
           "lat": 32.75,
           "basis": "gazetteer",
@@ -198,6 +238,26 @@
           "date": "1801-08",
           "ref": "Flinders, A Voyage to Terra Australis, vol. 1, August 1801",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": -17.062,
+          "lat": 32.888,
+          "basis": "shaping"
+        },
+        {
+          "lon": -17.162,
+          "lat": 32.888,
+          "basis": "shaping"
+        },
+        {
+          "lon": -17.213,
+          "lat": 32.888,
+          "basis": "shaping"
+        },
+        {
+          "lon": -17.262,
+          "lat": 32.813,
+          "basis": "shaping"
         },
         {
           "lon": -17.53,
@@ -677,6 +737,26 @@
           "note": "Longitude by dead reckoning, corrected to the positions printed in his book."
         },
         {
+          "lon": 18.512,
+          "lat": -34.312,
+          "basis": "shaping"
+        },
+        {
+          "lon": 18.512,
+          "lat": -34.212,
+          "basis": "shaping"
+        },
+        {
+          "lon": 18.488,
+          "lat": -34.187,
+          "basis": "shaping"
+        },
+        {
+          "lon": 18.463,
+          "lat": -34.187,
+          "basis": "shaping"
+        },
+        {
           "lon": 18.436,
           "lat": -34.193,
           "basis": "gazetteer",
@@ -684,6 +764,21 @@
           "date": "1801-10",
           "ref": "Flinders, A Voyage to Terra Australis, vol. 1, 16 October to 4 November 1801",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 18.463,
+          "lat": -34.187,
+          "basis": "shaping"
+        },
+        {
+          "lon": 18.488,
+          "lat": -34.212,
+          "basis": "shaping"
+        },
+        {
+          "lon": 18.512,
+          "lat": -34.237,
+          "basis": "shaping"
         },
         {
           "lon": 18.69,
@@ -893,6 +988,11 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 116.512,
+          "lat": -35.087,
+          "basis": "shaping"
+        },
+        {
           "lon": 117.125,
           "lat": -35.375,
           "basis": "shaping"
@@ -907,6 +1007,16 @@
           "ref": "Flinders, A Voyage to Terra Australis, vol. 1, 9 December 1801",
           "coordSource": "wikidata",
           "stop": true
+        },
+        {
+          "lon": 117.913,
+          "lat": -35.062,
+          "basis": "shaping"
+        },
+        {
+          "lon": 118.637,
+          "lat": -34.937,
+          "basis": "shaping"
         },
         {
           "lon": 118.99,
@@ -997,6 +1107,16 @@
           "source": "log"
         },
         {
+          "lon": 134.188,
+          "lat": -33.087,
+          "basis": "shaping"
+        },
+        {
+          "lon": 135.288,
+          "lat": -34.787,
+          "basis": "shaping"
+        },
+        {
           "lon": 136.125,
           "lat": -35.375,
           "basis": "shaping"
@@ -1037,6 +1157,36 @@
           "stop": true
         },
         {
+          "lon": 136.038,
+          "lat": -34.937,
+          "basis": "shaping"
+        },
+        {
+          "lon": 136.038,
+          "lat": -34.912,
+          "basis": "shaping"
+        },
+        {
+          "lon": 135.962,
+          "lat": -34.737,
+          "basis": "shaping"
+        },
+        {
+          "lon": 135.938,
+          "lat": -34.712,
+          "basis": "shaping"
+        },
+        {
+          "lon": 135.913,
+          "lat": -34.712,
+          "basis": "shaping"
+        },
+        {
+          "lon": 135.888,
+          "lat": -34.737,
+          "basis": "shaping"
+        },
+        {
           "lon": 135.861,
           "lat": -34.732,
           "basis": "gazetteer",
@@ -1044,6 +1194,11 @@
           "date": "1802-02",
           "ref": "Flinders, A Voyage to Terra Australis, vol. 1, ch. VI",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 135.988,
+          "lat": -34.712,
+          "basis": "shaping"
         },
         {
           "lon": 136.39,
@@ -1091,6 +1246,26 @@
           "source": "log"
         },
         {
+          "lon": 137.013,
+          "lat": -34.887,
+          "basis": "shaping"
+        },
+        {
+          "lon": 136.962,
+          "lat": -34.937,
+          "basis": "shaping"
+        },
+        {
+          "lon": 136.938,
+          "lat": -34.987,
+          "basis": "shaping"
+        },
+        {
+          "lon": 136.837,
+          "lat": -35.237,
+          "basis": "shaping"
+        },
+        {
           "lon": 137.975,
           "lat": -35.717,
           "basis": "logged",
@@ -1107,6 +1282,16 @@
           "source": "log"
         },
         {
+          "lon": 138.238,
+          "lat": -35.662,
+          "basis": "shaping"
+        },
+        {
+          "lon": 138.163,
+          "lat": -35.637,
+          "basis": "shaping"
+        },
+        {
           "lon": 137.86,
           "lat": -35.34,
           "basis": "logged",
@@ -1121,6 +1306,31 @@
           "date": "1802-03-27",
           "ref": "Noon position in the transcribed log",
           "source": "log"
+        },
+        {
+          "lon": 138.163,
+          "lat": -35.612,
+          "basis": "shaping"
+        },
+        {
+          "lon": 138.212,
+          "lat": -35.662,
+          "basis": "shaping"
+        },
+        {
+          "lon": 138.563,
+          "lat": -35.662,
+          "basis": "shaping"
+        },
+        {
+          "lon": 138.688,
+          "lat": -35.637,
+          "basis": "shaping"
+        },
+        {
+          "lon": 138.712,
+          "lat": -35.612,
+          "basis": "shaping"
         },
         {
           "lon": 138.733,
@@ -1196,12 +1406,27 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 144.712,
+          "lat": -38.362,
+          "basis": "shaping"
+        },
+        {
+          "lon": 145.413,
+          "lat": -38.887,
+          "basis": "shaping"
+        },
+        {
           "lon": 146.17,
           "lat": -39.15,
           "basis": "logged",
           "date": "1802-05-04",
           "ref": "Noon position in the transcribed log",
           "source": "log"
+        },
+        {
+          "lon": 146.763,
+          "lat": -39.162,
+          "basis": "shaping"
         },
         {
           "lon": 148.48,
@@ -1236,6 +1461,16 @@
           "source": "log"
         },
         {
+          "lon": 151.313,
+          "lat": -33.912,
+          "basis": "shaping"
+        },
+        {
+          "lon": 151.288,
+          "lat": -33.887,
+          "basis": "shaping"
+        },
+        {
           "lon": 151.233,
           "lat": -33.858,
           "basis": "gazetteer",
@@ -1264,6 +1499,16 @@
           "ref": "Flinders, A Voyage to Terra Australis, vol. 2, 22 July 1802",
           "coordSource": "wikidata",
           "stop": true
+        },
+        {
+          "lon": 151.288,
+          "lat": -33.887,
+          "basis": "shaping"
+        },
+        {
+          "lon": 151.337,
+          "lat": -33.862,
+          "basis": "shaping"
         },
         {
           "lon": 152.38,
@@ -1344,6 +1589,21 @@
           "source": "log"
         },
         {
+          "lon": 151.288,
+          "lat": -23.537,
+          "basis": "shaping"
+        },
+        {
+          "lon": 151.238,
+          "lat": -23.487,
+          "basis": "shaping"
+        },
+        {
+          "lon": 151.038,
+          "lat": -23.412,
+          "basis": "shaping"
+        },
+        {
           "lon": 150.883,
           "lat": -23.383,
           "basis": "gazetteer",
@@ -1359,6 +1619,16 @@
           "date": "1802-08-18",
           "ref": "Noon position in the transcribed log",
           "source": "log"
+        },
+        {
+          "lon": 150.763,
+          "lat": -22.513,
+          "basis": "shaping"
+        },
+        {
+          "lon": 150.688,
+          "lat": -22.412,
+          "basis": "shaping"
         },
         {
           "lon": 150.52,
@@ -1391,6 +1661,21 @@
           "date": "1802-09-04",
           "ref": "Noon position in the transcribed log",
           "source": "log"
+        },
+        {
+          "lon": 150.087,
+          "lat": -22.138,
+          "basis": "shaping"
+        },
+        {
+          "lon": 150.013,
+          "lat": -22.138,
+          "basis": "shaping"
+        },
+        {
+          "lon": 149.962,
+          "lat": -22.187,
+          "basis": "shaping"
         },
         {
           "lon": 149.95,
@@ -1586,6 +1871,16 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 142.188,
+          "lat": -10.162,
+          "basis": "shaping"
+        },
+        {
+          "lon": 142.063,
+          "lat": -10.287,
+          "basis": "shaping"
+        },
+        {
           "lon": 141.92,
           "lat": -10.3,
           "basis": "logged",
@@ -1682,6 +1977,11 @@
           "source": "log"
         },
         {
+          "lon": 139.538,
+          "lat": -17.162,
+          "basis": "shaping"
+        },
+        {
           "lon": 139.27,
           "lat": -17.16,
           "basis": "logged",
@@ -1755,6 +2055,16 @@
           "date": "1802-12-07",
           "ref": "Noon position in the transcribed log",
           "source": "log"
+        },
+        {
+          "lon": 139.538,
+          "lat": -16.362,
+          "basis": "shaping"
+        },
+        {
+          "lon": 139.288,
+          "lat": -16.437,
+          "basis": "shaping"
         },
         {
           "lon": 138.8,
@@ -1853,6 +2163,26 @@
           "source": "log"
         },
         {
+          "lon": 136.938,
+          "lat": -14.287,
+          "basis": "shaping"
+        },
+        {
+          "lon": 136.988,
+          "lat": -14.187,
+          "basis": "shaping"
+        },
+        {
+          "lon": 136.788,
+          "lat": -13.963,
+          "basis": "shaping"
+        },
+        {
+          "lon": 136.688,
+          "lat": -13.963,
+          "basis": "shaping"
+        },
+        {
           "lon": 136.6,
           "lat": -13.933,
           "basis": "gazetteer",
@@ -1860,6 +2190,26 @@
           "date": "1803-01",
           "ref": "Flinders, A Voyage to Terra Australis, vol. 2, January 1803",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 136.913,
+          "lat": -14.112,
+          "basis": "shaping"
+        },
+        {
+          "lon": 136.988,
+          "lat": -14.187,
+          "basis": "shaping"
+        },
+        {
+          "lon": 136.913,
+          "lat": -14.312,
+          "basis": "shaping"
+        },
+        {
+          "lon": 136.888,
+          "lat": -14.338,
+          "basis": "shaping"
         },
         {
           "lon": 136.85,
@@ -2056,6 +2406,16 @@
           "source": "log"
         },
         {
+          "lon": 136.538,
+          "lat": -11.912,
+          "basis": "shaping"
+        },
+        {
+          "lon": 136.163,
+          "lat": -11.662,
+          "basis": "shaping"
+        },
+        {
           "lon": 136.02,
           "lat": -11.43,
           "basis": "logged",
@@ -2144,6 +2504,16 @@
           "source": "log"
         },
         {
+          "lon": 123.688,
+          "lat": -10.388,
+          "basis": "shaping"
+        },
+        {
+          "lon": 123.563,
+          "lat": -10.263,
+          "basis": "shaping"
+        },
+        {
           "lon": 123.578,
           "lat": -10.163,
           "basis": "gazetteer",
@@ -2170,6 +2540,16 @@
           "ref": "Flinders, A Voyage to Terra Australis, vol. 2, 8 April 1803",
           "coordSource": "wikidata",
           "stop": true
+        },
+        {
+          "lon": 123.438,
+          "lat": -10.312,
+          "basis": "shaping"
+        },
+        {
+          "lon": 122.813,
+          "lat": -10.763,
+          "basis": "shaping"
         },
         {
           "lon": 122.55,
@@ -2502,6 +2882,11 @@
           "source": "log"
         },
         {
+          "lon": 144.613,
+          "lat": -40.112,
+          "basis": "shaping"
+        },
+        {
           "lon": 146,
           "lat": -40,
           "basis": "gazetteer",
@@ -2527,6 +2912,11 @@
           "source": "log"
         },
         {
+          "lon": 150.288,
+          "lat": -37.087,
+          "basis": "shaping"
+        },
+        {
           "lon": 151.375,
           "lat": -35.125,
           "basis": "shaping"
@@ -2538,6 +2928,21 @@
           "date": "1803-06-08",
           "ref": "Noon position in the transcribed log",
           "source": "log"
+        },
+        {
+          "lon": 151.313,
+          "lat": -33.937,
+          "basis": "shaping"
+        },
+        {
+          "lon": 151.313,
+          "lat": -33.912,
+          "basis": "shaping"
+        },
+        {
+          "lon": 151.288,
+          "lat": -33.887,
+          "basis": "shaping"
         },
         {
           "lon": 151.233,

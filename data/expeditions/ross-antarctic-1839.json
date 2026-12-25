@@ -95,6 +95,16 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 1.438,
+          "lat": 51.338,
+          "basis": "shaping"
+        },
+        {
+          "lon": 1.438,
+          "lat": 51.188,
+          "basis": "shaping"
+        },
+        {
           "lon": 1.4,
           "lat": 50.9,
           "basis": "shaping"
@@ -110,6 +120,26 @@
           "basis": "shaping"
         },
         {
+          "lon": -16.687,
+          "lat": 32.737,
+          "basis": "shaping"
+        },
+        {
+          "lon": -16.762,
+          "lat": 32.662,
+          "basis": "shaping"
+        },
+        {
+          "lon": -16.838,
+          "lat": 32.612,
+          "basis": "shaping"
+        },
+        {
+          "lon": -16.887,
+          "lat": 32.612,
+          "basis": "shaping"
+        },
+        {
           "lon": -16.917,
           "lat": 32.65,
           "basis": "gazetteer",
@@ -117,6 +147,21 @@
           "place": "Funchal, Madeira",
           "ref": "Vol. I, ch. I, 20 October 1839",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": -23.113,
+          "lat": 16.487,
+          "basis": "shaping"
+        },
+        {
+          "lon": -23.412,
+          "lat": 14.987,
+          "basis": "shaping"
+        },
+        {
+          "lon": -23.488,
+          "lat": 14.912,
+          "basis": "shaping"
         },
         {
           "lon": -23.509,
@@ -166,6 +211,21 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": -5.738,
+          "lat": -15.912,
+          "basis": "shaping"
+        },
+        {
+          "lon": -5.787,
+          "lat": -15.963,
+          "basis": "shaping"
+        },
+        {
+          "lon": -5.812,
+          "lat": -15.987,
+          "basis": "shaping"
+        },
+        {
           "lon": -12.833,
           "lat": -26.167,
           "basis": "logged",
@@ -185,6 +245,31 @@
           "basis": "logged",
           "date": "1840-03-03",
           "ref": "Vol. I, ch. II, 3 March 1840"
+        },
+        {
+          "lon": 18.488,
+          "lat": -34.337,
+          "basis": "shaping"
+        },
+        {
+          "lon": 18.512,
+          "lat": -34.312,
+          "basis": "shaping"
+        },
+        {
+          "lon": 18.512,
+          "lat": -34.212,
+          "basis": "shaping"
+        },
+        {
+          "lon": 18.488,
+          "lat": -34.187,
+          "basis": "shaping"
+        },
+        {
+          "lon": 18.463,
+          "lat": -34.187,
+          "basis": "shaping"
         },
         {
           "lon": 18.436,
@@ -213,6 +298,16 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 18.463,
+          "lat": -34.187,
+          "basis": "shaping"
+        },
+        {
+          "lon": 18.488,
+          "lat": -34.212,
+          "basis": "shaping"
+        },
+        {
           "lon": 25,
           "lat": -41.4,
           "basis": "logged",
@@ -226,6 +321,11 @@
           "date": "1840-05-03",
           "note": "First iceberg fragment seen.",
           "ref": "Vol. I, ch. III, 3 May 1840"
+        },
+        {
+          "lon": 69.063,
+          "lat": -48.637,
+          "basis": "shaping"
         },
         {
           "lon": 69.055,
@@ -362,6 +462,31 @@
           "basis": "shaping"
         },
         {
+          "lon": 147.462,
+          "lat": -43.212,
+          "basis": "shaping"
+        },
+        {
+          "lon": 147.388,
+          "lat": -42.937,
+          "basis": "shaping"
+        },
+        {
+          "lon": 147.388,
+          "lat": -42.912,
+          "basis": "shaping"
+        },
+        {
+          "lon": 147.363,
+          "lat": -42.887,
+          "basis": "shaping"
+        },
+        {
+          "lon": 147.337,
+          "lat": -42.887,
+          "basis": "shaping"
+        },
+        {
           "lon": 147.317,
           "lat": -42.883,
           "basis": "gazetteer",
@@ -390,6 +515,31 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 147.337,
+          "lat": -42.887,
+          "basis": "shaping"
+        },
+        {
+          "lon": 147.363,
+          "lat": -42.887,
+          "basis": "shaping"
+        },
+        {
+          "lon": 147.388,
+          "lat": -42.912,
+          "basis": "shaping"
+        },
+        {
+          "lon": 147.388,
+          "lat": -42.987,
+          "basis": "shaping"
+        },
+        {
+          "lon": 148.138,
+          "lat": -43.487,
+          "basis": "shaping"
+        },
+        {
           "lon": 152.75,
           "lat": -45.55,
           "basis": "logged",
@@ -403,6 +553,21 @@
           "note": "Observations on the islands until 12 December.",
           "ref": "Vol. I, ch. VI",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 166.263,
+          "lat": -50.537,
+          "basis": "shaping"
+        },
+        {
+          "lon": 169.263,
+          "lat": -52.537,
+          "basis": "shaping"
+        },
+        {
+          "lon": 169.238,
+          "lat": -52.562,
+          "basis": "shaping"
         },
         {
           "lon": 169.204,
@@ -1055,8 +1220,33 @@
           "date": "1841-04"
         },
         {
+          "lon": 147.388,
+          "lat": -43.462,
+          "basis": "shaping"
+        },
+        {
           "lon": 147.375,
           "lat": -43.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": 147.462,
+          "lat": -43.237,
+          "basis": "shaping"
+        },
+        {
+          "lon": 147.388,
+          "lat": -42.912,
+          "basis": "shaping"
+        },
+        {
+          "lon": 147.363,
+          "lat": -42.887,
+          "basis": "shaping"
+        },
+        {
+          "lon": 147.337,
+          "lat": -42.887,
           "basis": "shaping"
         },
         {
@@ -1086,8 +1276,48 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 147.337,
+          "lat": -42.887,
+          "basis": "shaping"
+        },
+        {
+          "lon": 147.363,
+          "lat": -42.887,
+          "basis": "shaping"
+        },
+        {
+          "lon": 147.388,
+          "lat": -42.912,
+          "basis": "shaping"
+        },
+        {
+          "lon": 147.388,
+          "lat": -42.987,
+          "basis": "shaping"
+        },
+        {
+          "lon": 147.712,
+          "lat": -43.262,
+          "basis": "shaping"
+        },
+        {
+          "lon": 147.938,
+          "lat": -43.237,
+          "basis": "shaping"
+        },
+        {
           "lon": 151.625,
           "lat": -39.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": 151.313,
+          "lat": -33.912,
+          "basis": "shaping"
+        },
+        {
+          "lon": 151.288,
+          "lat": -33.887,
           "basis": "shaping"
         },
         {
@@ -1098,6 +1328,11 @@
           "place": "Port Jackson, Sydney",
           "ref": "Vol. II, ch. II, 14 July 1841",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 151.288,
+          "lat": -33.887,
+          "basis": "shaping"
         },
         {
           "lon": 164.3,
@@ -1114,6 +1349,11 @@
           "ref": "Vol. II, ch. II, August 1841"
         },
         {
+          "lon": 173.038,
+          "lat": -34.412,
+          "basis": "shaping"
+        },
+        {
           "lon": 174.45,
           "lat": -35.172,
           "basis": "derived",
@@ -1121,6 +1361,11 @@
           "note": "Ross names the cape as his mark for entering the bay; point set just to seaward of its Wikidata position.",
           "ref": "Vol. II, ch. II, August 1841",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 174.138,
+          "lat": -35.262,
+          "basis": "shaping"
         },
         {
           "lon": 174.122,
@@ -1148,6 +1393,11 @@
           "place": "Kororareka, Bay of Islands",
           "ref": "Vol. II, ch. V",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 174.313,
+          "lat": -35.212,
+          "basis": "shaping"
         },
         {
           "lon": 177.567,
@@ -1961,6 +2211,36 @@
           "source": "log"
         },
         {
+          "lon": -57.912,
+          "lat": -51.387,
+          "basis": "shaping"
+        },
+        {
+          "lon": -57.987,
+          "lat": -51.337,
+          "basis": "shaping"
+        },
+        {
+          "lon": -58.262,
+          "lat": -51.387,
+          "basis": "shaping"
+        },
+        {
+          "lon": -58.338,
+          "lat": -51.462,
+          "basis": "shaping"
+        },
+        {
+          "lon": -58.287,
+          "lat": -51.537,
+          "basis": "shaping"
+        },
+        {
+          "lon": -58.237,
+          "lat": -51.537,
+          "basis": "shaping"
+        },
+        {
           "lon": -58.132,
           "lat": -51.533,
           "basis": "gazetteer",
@@ -1987,6 +2267,46 @@
           "place": "Port Louis, Falkland Islands",
           "ref": "Vol. II, ch. X",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": -58.287,
+          "lat": -51.537,
+          "basis": "shaping"
+        },
+        {
+          "lon": -58.338,
+          "lat": -51.462,
+          "basis": "shaping"
+        },
+        {
+          "lon": -58.262,
+          "lat": -51.387,
+          "basis": "shaping"
+        },
+        {
+          "lon": -58.137,
+          "lat": -51.362,
+          "basis": "shaping"
+        },
+        {
+          "lon": -57.987,
+          "lat": -51.337,
+          "basis": "shaping"
+        },
+        {
+          "lon": -57.862,
+          "lat": -51.437,
+          "basis": "shaping"
+        },
+        {
+          "lon": -57.787,
+          "lat": -51.512,
+          "basis": "shaping"
+        },
+        {
+          "lon": -57.762,
+          "lat": -51.737,
+          "basis": "shaping"
         },
         {
           "lon": -57.92,
@@ -2062,8 +2382,68 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": -64.512,
+          "lat": -54.687,
+          "basis": "shaping"
+        },
+        {
+          "lon": -58.612,
+          "lat": -52.087,
+          "basis": "shaping"
+        },
+        {
+          "lon": -58.512,
+          "lat": -51.987,
+          "basis": "shaping"
+        },
+        {
           "lon": -58.375,
           "lat": -51.875,
+          "basis": "shaping"
+        },
+        {
+          "lon": -57.987,
+          "lat": -51.887,
+          "basis": "shaping"
+        },
+        {
+          "lon": -57.762,
+          "lat": -51.662,
+          "basis": "shaping"
+        },
+        {
+          "lon": -57.787,
+          "lat": -51.512,
+          "basis": "shaping"
+        },
+        {
+          "lon": -57.912,
+          "lat": -51.387,
+          "basis": "shaping"
+        },
+        {
+          "lon": -57.987,
+          "lat": -51.337,
+          "basis": "shaping"
+        },
+        {
+          "lon": -58.262,
+          "lat": -51.387,
+          "basis": "shaping"
+        },
+        {
+          "lon": -58.338,
+          "lat": -51.462,
+          "basis": "shaping"
+        },
+        {
+          "lon": -58.287,
+          "lat": -51.537,
+          "basis": "shaping"
+        },
+        {
+          "lon": -58.237,
+          "lat": -51.537,
           "basis": "shaping"
         },
         {
@@ -2091,6 +2471,36 @@
           "place": "Port Louis, Falkland Islands",
           "ref": "Vol. II, ch. XII, 17 December 1842",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": -58.287,
+          "lat": -51.537,
+          "basis": "shaping"
+        },
+        {
+          "lon": -58.338,
+          "lat": -51.462,
+          "basis": "shaping"
+        },
+        {
+          "lon": -58.262,
+          "lat": -51.387,
+          "basis": "shaping"
+        },
+        {
+          "lon": -58.137,
+          "lat": -51.362,
+          "basis": "shaping"
+        },
+        {
+          "lon": -57.987,
+          "lat": -51.337,
+          "basis": "shaping"
+        },
+        {
+          "lon": -57.862,
+          "lat": -51.437,
+          "basis": "shaping"
         },
         {
           "lon": -56.72,
@@ -2223,6 +2633,16 @@
           "date": "1843-01-06",
           "ref": "Noon position in the transcribed log",
           "source": "log"
+        },
+        {
+          "lon": -56.887,
+          "lat": -64.412,
+          "basis": "shaping"
+        },
+        {
+          "lon": -57.037,
+          "lat": -64.562,
+          "basis": "shaping"
         },
         {
           "lon": -57.17,
@@ -2731,6 +3151,26 @@
           "source": "log"
         },
         {
+          "lon": 18.512,
+          "lat": -34.287,
+          "basis": "shaping"
+        },
+        {
+          "lon": 18.512,
+          "lat": -34.212,
+          "basis": "shaping"
+        },
+        {
+          "lon": 18.488,
+          "lat": -34.187,
+          "basis": "shaping"
+        },
+        {
+          "lon": 18.463,
+          "lat": -34.187,
+          "basis": "shaping"
+        },
+        {
           "lon": 18.436,
           "lat": -34.193,
           "basis": "gazetteer",
@@ -2757,6 +3197,26 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 18.463,
+          "lat": -34.187,
+          "basis": "shaping"
+        },
+        {
+          "lon": 18.488,
+          "lat": -34.212,
+          "basis": "shaping"
+        },
+        {
+          "lon": 18.512,
+          "lat": -34.237,
+          "basis": "shaping"
+        },
+        {
+          "lon": 18.488,
+          "lat": -34.387,
+          "basis": "shaping"
+        },
+        {
           "lon": 18,
           "lat": -35,
           "basis": "shaping"
@@ -2776,6 +3236,21 @@
           "ref": "Vol. II, Appendix VIII, noon position 1843-05-09"
         },
         {
+          "lon": -5.662,
+          "lat": -15.862,
+          "basis": "shaping"
+        },
+        {
+          "lon": -5.687,
+          "lat": -15.862,
+          "basis": "shaping"
+        },
+        {
+          "lon": -5.713,
+          "lat": -15.888,
+          "basis": "shaping"
+        },
+        {
           "lon": -5.718,
           "lat": -15.925,
           "basis": "gazetteer",
@@ -2783,6 +3258,16 @@
           "place": "Jamestown, St Helena",
           "ref": "Vol. II, ch. XIII, 13 May 1843",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": -14.387,
+          "lat": -7.987,
+          "basis": "shaping"
+        },
+        {
+          "lon": -14.412,
+          "lat": -7.963,
+          "basis": "shaping"
         },
         {
           "lon": -14.412,
@@ -2810,6 +3295,11 @@
         {
           "lon": -43,
           "lat": -23.15,
+          "basis": "shaping"
+        },
+        {
+          "lon": -43.187,
+          "lat": -22.912,
           "basis": "shaping"
         },
         {
@@ -2862,6 +3352,11 @@
           "ref": "Vol. II, Appendix VIII, noon position 1843-08-05"
         },
         {
+          "lon": -31.238,
+          "lat": 39.563,
+          "basis": "shaping"
+        },
+        {
           "lon": -31.105,
           "lat": 39.697,
           "basis": "gazetteer",
@@ -2893,6 +3388,11 @@
         {
           "lon": 0.3,
           "lat": 50.6,
+          "basis": "shaping"
+        },
+        {
+          "lon": 1.012,
+          "lat": 50.938,
           "basis": "shaping"
         },
         {

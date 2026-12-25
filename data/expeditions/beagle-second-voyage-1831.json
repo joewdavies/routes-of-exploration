@@ -214,6 +214,26 @@
           "source": "log"
         },
         {
+          "lon": -23.713,
+          "lat": 15.338,
+          "basis": "shaping"
+        },
+        {
+          "lon": -23.412,
+          "lat": 15.037,
+          "basis": "shaping"
+        },
+        {
+          "lon": -23.412,
+          "lat": 14.987,
+          "basis": "shaping"
+        },
+        {
+          "lon": -23.488,
+          "lat": 14.912,
+          "basis": "shaping"
+        },
+        {
           "lon": -23.509,
           "lat": 14.918,
           "basis": "gazetteer",
@@ -343,6 +363,11 @@
           "source": "log"
         },
         {
+          "lon": -38.463,
+          "lat": -13.013,
+          "basis": "shaping"
+        },
+        {
           "lon": -38.493,
           "lat": -12.983,
           "basis": "gazetteer",
@@ -465,6 +490,11 @@
           "source": "log"
         },
         {
+          "lon": -43.187,
+          "lat": -22.912,
+          "basis": "shaping"
+        },
+        {
           "lon": -43.206,
           "lat": -22.911,
           "basis": "gazetteer",
@@ -473,6 +503,11 @@
           "ref": "Wikipedia, 4 April",
           "source": "wp",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": -43.162,
+          "lat": -22.963,
+          "basis": "shaping"
         },
         {
           "lon": -43.15,
@@ -491,6 +526,11 @@
           "date": "1832-05-11",
           "ref": "Noon position in the transcribed log",
           "source": "log"
+        },
+        {
+          "lon": -40.662,
+          "lat": -21.662,
+          "basis": "shaping"
         },
         {
           "lon": -39.625,
@@ -748,6 +788,11 @@
           "source": "log"
         },
         {
+          "lon": -56.637,
+          "lat": -36.962,
+          "basis": "shaping"
+        },
+        {
           "lon": -56.82,
           "lat": -37.13,
           "basis": "logged",
@@ -796,6 +841,11 @@
           "source": "log"
         },
         {
+          "lon": -60.137,
+          "lat": -38.912,
+          "basis": "shaping"
+        },
+        {
           "lon": -60.17,
           "lat": -38.88,
           "basis": "logged",
@@ -817,6 +867,26 @@
           "basis": "shaping"
         },
         {
+          "lon": -62.213,
+          "lat": -38.862,
+          "basis": "shaping"
+        },
+        {
+          "lon": -62.237,
+          "lat": -38.837,
+          "basis": "shaping"
+        },
+        {
+          "lon": -62.262,
+          "lat": -38.812,
+          "basis": "shaping"
+        },
+        {
+          "lon": -62.262,
+          "lat": -38.737,
+          "basis": "shaping"
+        },
+        {
           "lon": -62.267,
           "lat": -38.718,
           "basis": "gazetteer",
@@ -824,6 +894,16 @@
           "date": "1832-09-07",
           "ref": "Voyage of the Beagle, chapter 5, 7 September 1832",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": -62.162,
+          "lat": -38.887,
+          "basis": "shaping"
+        },
+        {
+          "lon": -62.037,
+          "lat": -38.987,
+          "basis": "shaping"
         },
         {
           "lon": -62,
@@ -885,6 +965,11 @@
           "date": "1832-10-30",
           "ref": "Noon position in the transcribed log",
           "source": "log"
+        },
+        {
+          "lon": -56.338,
+          "lat": -34.912,
+          "basis": "shaping"
         },
         {
           "lon": -57.7,
@@ -1031,6 +1116,26 @@
           "source": "log"
         },
         {
+          "lon": -65.362,
+          "lat": -54.587,
+          "basis": "shaping"
+        },
+        {
+          "lon": -65.187,
+          "lat": -54.637,
+          "basis": "shaping"
+        },
+        {
+          "lon": -65.137,
+          "lat": -54.687,
+          "basis": "shaping"
+        },
+        {
+          "lon": -65.237,
+          "lat": -54.787,
+          "basis": "shaping"
+        },
+        {
           "lon": -65.263,
           "lat": -54.8,
           "basis": "gazetteer",
@@ -1038,6 +1143,16 @@
           "date": "1832-12",
           "ref": "Voyage of the Beagle, chapter 10, first arrival in Tierra del Fuego",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": -65.312,
+          "lat": -54.887,
+          "basis": "shaping"
+        },
+        {
+          "lon": -65.437,
+          "lat": -54.987,
+          "basis": "shaping"
         },
         {
           "lon": -66.13,
@@ -1144,6 +1259,21 @@
           "source": "log"
         },
         {
+          "lon": -68.012,
+          "lat": -55.612,
+          "basis": "shaping"
+        },
+        {
+          "lon": -68.037,
+          "lat": -55.512,
+          "basis": "shaping"
+        },
+        {
+          "lon": -68.187,
+          "lat": -55.087,
+          "basis": "shaping"
+        },
+        {
           "lon": -68.149,
           "lat": -55.048,
           "basis": "gazetteer",
@@ -1170,6 +1300,26 @@
           "date": "1833-01",
           "ref": "Voyage of the Beagle, chapter 10, January and February 1833",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": -68.212,
+          "lat": -55.087,
+          "basis": "shaping"
+        },
+        {
+          "lon": -68.212,
+          "lat": -55.112,
+          "basis": "shaping"
+        },
+        {
+          "lon": -68.012,
+          "lat": -55.312,
+          "basis": "shaping"
+        },
+        {
+          "lon": -67.137,
+          "lat": -55.312,
+          "basis": "shaping"
         },
         {
           "lon": -67.05,
@@ -1204,6 +1354,11 @@
           "source": "log"
         },
         {
+          "lon": -65.312,
+          "lat": -54.912,
+          "basis": "shaping"
+        },
+        {
           "lon": -65.2,
           "lat": -54.78,
           "basis": "logged",
@@ -1226,6 +1381,26 @@
           "date": "1833-02-28",
           "ref": "Noon position in the transcribed log",
           "source": "log"
+        },
+        {
+          "lon": -57.762,
+          "lat": -51.637,
+          "basis": "shaping"
+        },
+        {
+          "lon": -57.812,
+          "lat": -51.587,
+          "basis": "shaping"
+        },
+        {
+          "lon": -57.862,
+          "lat": -51.587,
+          "basis": "shaping"
+        },
+        {
+          "lon": -57.912,
+          "lat": -51.562,
+          "basis": "shaping"
         },
         {
           "lon": -57.935,
@@ -1252,6 +1427,26 @@
           "date": "1833-03-01",
           "ref": "Voyage of the Beagle, chapter 9, 1 March 1833",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": -57.862,
+          "lat": -51.562,
+          "basis": "shaping"
+        },
+        {
+          "lon": -57.838,
+          "lat": -51.562,
+          "basis": "shaping"
+        },
+        {
+          "lon": -57.787,
+          "lat": -51.512,
+          "basis": "shaping"
+        },
+        {
+          "lon": -57.912,
+          "lat": -51.387,
+          "basis": "shaping"
         },
         {
           "lon": -59.36,
@@ -1461,6 +1656,11 @@
           "basis": "shaping"
         },
         {
+          "lon": -62.762,
+          "lat": -41.037,
+          "basis": "shaping"
+        },
+        {
           "lon": -62.783,
           "lat": -41.032,
           "basis": "gazetteer",
@@ -1470,8 +1670,18 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": -62.762,
+          "lat": -41.062,
+          "basis": "shaping"
+        },
+        {
           "lon": -62.75,
           "lat": -41.1,
+          "basis": "shaping"
+        },
+        {
+          "lon": -61.937,
+          "lat": -40.662,
           "basis": "shaping"
         },
         {
@@ -1702,6 +1912,11 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": -65.787,
+          "lat": -47.937,
+          "basis": "shaping"
+        },
+        {
           "lon": -66.11,
           "lat": -48.58,
           "basis": "logged",
@@ -1718,6 +1933,16 @@
           "source": "log"
         },
         {
+          "lon": -67.662,
+          "lat": -49.312,
+          "basis": "shaping"
+        },
+        {
+          "lon": -67.687,
+          "lat": -49.312,
+          "basis": "shaping"
+        },
+        {
           "lon": -67.73,
           "lat": -49.307,
           "basis": "gazetteer",
@@ -1725,6 +1950,11 @@
           "date": "1834-01-09",
           "ref": "Voyage of the Beagle, chapter 8, 9 January 1834",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": -67.287,
+          "lat": -49.162,
+          "basis": "shaping"
         },
         {
           "lon": -65.625,
@@ -1738,6 +1968,11 @@
           "date": "1834-01-20",
           "ref": "Noon position in the transcribed log",
           "source": "log"
+        },
+        {
+          "lon": -65.787,
+          "lat": -48.037,
+          "basis": "shaping"
         },
         {
           "lon": -66.37,
@@ -1756,12 +1991,22 @@
           "source": "log"
         },
         {
+          "lon": -68.437,
+          "lat": -52.387,
+          "basis": "shaping"
+        },
+        {
           "lon": -69.39,
           "lat": -52.34,
           "basis": "logged",
           "date": "1834-01-27",
           "ref": "Noon position in the transcribed log",
           "source": "log"
+        },
+        {
+          "lon": -69.887,
+          "lat": -52.637,
+          "basis": "shaping"
         },
         {
           "lon": -70.21,
@@ -1772,12 +2017,52 @@
           "source": "log"
         },
         {
+          "lon": -70.287,
+          "lat": -52.687,
+          "basis": "shaping"
+        },
+        {
+          "lon": -70.362,
+          "lat": -52.712,
+          "basis": "shaping"
+        },
+        {
+          "lon": -70.412,
+          "lat": -52.762,
+          "basis": "shaping"
+        },
+        {
           "lon": -70.93,
           "lat": -53.63,
           "basis": "logged",
           "date": "1834-02-02",
           "ref": "Noon position in the transcribed log",
           "source": "log"
+        },
+        {
+          "lon": -70.962,
+          "lat": -54.237,
+          "basis": "shaping"
+        },
+        {
+          "lon": -71.112,
+          "lat": -54.387,
+          "basis": "shaping"
+        },
+        {
+          "lon": -71.387,
+          "lat": -54.362,
+          "basis": "shaping"
+        },
+        {
+          "lon": -71.837,
+          "lat": -54.412,
+          "basis": "shaping"
+        },
+        {
+          "lon": -71.962,
+          "lat": -54.537,
+          "basis": "shaping"
         },
         {
           "lon": -71.875,
@@ -1793,6 +2078,11 @@
           "source": "log"
         },
         {
+          "lon": -68.162,
+          "lat": -55.662,
+          "basis": "shaping"
+        },
+        {
           "lon": -66.57,
           "lat": -55.13,
           "basis": "logged",
@@ -1801,12 +2091,37 @@
           "source": "log"
         },
         {
+          "lon": -68.162,
+          "lat": -55.662,
+          "basis": "shaping"
+        },
+        {
           "lon": -68.5,
           "lat": -55.6,
           "basis": "logged",
           "date": "1834-03-05",
           "ref": "Noon position in the transcribed log",
           "source": "log"
+        },
+        {
+          "lon": -68.062,
+          "lat": -55.662,
+          "basis": "shaping"
+        },
+        {
+          "lon": -68.012,
+          "lat": -55.612,
+          "basis": "shaping"
+        },
+        {
+          "lon": -68.037,
+          "lat": -55.512,
+          "basis": "shaping"
+        },
+        {
+          "lon": -68.187,
+          "lat": -55.087,
+          "basis": "shaping"
         },
         {
           "lon": -68.149,
@@ -1837,8 +2152,38 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": -68.212,
+          "lat": -55.087,
+          "basis": "shaping"
+        },
+        {
+          "lon": -68.212,
+          "lat": -55.112,
+          "basis": "shaping"
+        },
+        {
+          "lon": -68.012,
+          "lat": -55.312,
+          "basis": "shaping"
+        },
+        {
+          "lon": -65.812,
+          "lat": -55.312,
+          "basis": "shaping"
+        },
+        {
           "lon": -64.125,
           "lat": -54.875,
+          "basis": "shaping"
+        },
+        {
+          "lon": -64.713,
+          "lat": -54.912,
+          "basis": "shaping"
+        },
+        {
+          "lon": -64.787,
+          "lat": -54.837,
           "basis": "shaping"
         },
         {
@@ -1866,12 +2211,32 @@
           "source": "log"
         },
         {
+          "lon": -57.812,
+          "lat": -51.712,
+          "basis": "shaping"
+        },
+        {
+          "lon": -57.762,
+          "lat": -51.662,
+          "basis": "shaping"
+        },
+        {
+          "lon": -57.762,
+          "lat": -51.637,
+          "basis": "shaping"
+        },
+        {
           "lon": -57.83,
           "lat": -51.58,
           "basis": "logged",
           "date": "1834-03-10",
           "ref": "Noon position in the transcribed log",
           "source": "log"
+        },
+        {
+          "lon": -57.787,
+          "lat": -51.512,
+          "basis": "shaping"
         },
         {
           "lon": -58.58,
@@ -1904,6 +2269,11 @@
           "date": "1834-04-12",
           "ref": "Noon position in the transcribed log",
           "source": "log"
+        },
+        {
+          "lon": -68.387,
+          "lat": -50.137,
+          "basis": "shaping"
         },
         {
           "lon": -68.523,
@@ -1964,8 +2334,18 @@
           "source": "log"
         },
         {
+          "lon": -65.137,
+          "lat": -54.687,
+          "basis": "shaping"
+        },
+        {
           "lon": -65.125,
           "lat": -54.875,
+          "basis": "shaping"
+        },
+        {
+          "lon": -67.912,
+          "lat": -55.662,
           "basis": "shaping"
         },
         {
@@ -1974,8 +2354,53 @@
           "basis": "shaping"
         },
         {
-          "lon": -71.625,
-          "lat": -54.625,
+          "lon": -71.962,
+          "lat": -54.537,
+          "basis": "shaping"
+        },
+        {
+          "lon": -71.837,
+          "lat": -54.412,
+          "basis": "shaping"
+        },
+        {
+          "lon": -71.287,
+          "lat": -54.362,
+          "basis": "shaping"
+        },
+        {
+          "lon": -71.162,
+          "lat": -54.387,
+          "basis": "shaping"
+        },
+        {
+          "lon": -71.137,
+          "lat": -54.387,
+          "basis": "shaping"
+        },
+        {
+          "lon": -71.112,
+          "lat": -54.387,
+          "basis": "shaping"
+        },
+        {
+          "lon": -70.912,
+          "lat": -54.187,
+          "basis": "shaping"
+        },
+        {
+          "lon": -70.912,
+          "lat": -53.887,
+          "basis": "shaping"
+        },
+        {
+          "lon": -70.387,
+          "lat": -52.737,
+          "basis": "shaping"
+        },
+        {
+          "lon": -70.362,
+          "lat": -52.712,
           "basis": "shaping"
         },
         {
@@ -1987,6 +2412,16 @@
           "source": "log"
         },
         {
+          "lon": -70.362,
+          "lat": -52.712,
+          "basis": "shaping"
+        },
+        {
+          "lon": -70.412,
+          "lat": -52.762,
+          "basis": "shaping"
+        },
+        {
           "lon": -70.934,
           "lat": -53.607,
           "basis": "gazetteer",
@@ -1996,13 +2431,33 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": -70.937,
+          "lat": -53.637,
+          "basis": "shaping"
+        },
+        {
+          "lon": -70.937,
+          "lat": -53.737,
+          "basis": "shaping"
+        },
+        {
+          "lon": -71.137,
+          "lat": -53.912,
+          "basis": "shaping"
+        },
+        {
           "lon": -71.875,
           "lat": -53.875,
           "basis": "shaping"
         },
         {
-          "lon": -72.125,
-          "lat": -54.125,
+          "lon": -72.012,
+          "lat": -53.837,
+          "basis": "shaping"
+        },
+        {
+          "lon": -72.162,
+          "lat": -53.912,
           "basis": "shaping"
         },
         {
@@ -2102,6 +2557,26 @@
           "source": "log"
         },
         {
+          "lon": -74.037,
+          "lat": -41.762,
+          "basis": "shaping"
+        },
+        {
+          "lon": -73.862,
+          "lat": -41.787,
+          "basis": "shaping"
+        },
+        {
+          "lon": -73.837,
+          "lat": -41.812,
+          "basis": "shaping"
+        },
+        {
+          "lon": -73.837,
+          "lat": -41.837,
+          "basis": "shaping"
+        },
+        {
           "lon": -73.829,
           "lat": -41.868,
           "basis": "gazetteer",
@@ -2109,6 +2584,26 @@
           "date": "1834-06",
           "ref": "Voyage of the Beagle, chapter 13",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": -73.837,
+          "lat": -41.837,
+          "basis": "shaping"
+        },
+        {
+          "lon": -73.837,
+          "lat": -41.812,
+          "basis": "shaping"
+        },
+        {
+          "lon": -73.862,
+          "lat": -41.787,
+          "basis": "shaping"
+        },
+        {
+          "lon": -74.037,
+          "lat": -41.762,
+          "basis": "shaping"
         },
         {
           "lon": -74.94,
@@ -2167,6 +2662,11 @@
           "source": "log"
         },
         {
+          "lon": -71.662,
+          "lat": -32.987,
+          "basis": "shaping"
+        },
+        {
           "lon": -71.62,
           "lat": -33.046,
           "basis": "gazetteer",
@@ -2174,6 +2674,11 @@
           "date": "1834-07-23",
           "ref": "Voyage of the Beagle, chapter 12, 23 July 1834",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": -71.662,
+          "lat": -33.012,
+          "basis": "shaping"
         },
         {
           "lon": -77.33,
@@ -2232,6 +2737,16 @@
           "source": "log"
         },
         {
+          "lon": -73.837,
+          "lat": -41.812,
+          "basis": "shaping"
+        },
+        {
+          "lon": -73.837,
+          "lat": -41.837,
+          "basis": "shaping"
+        },
+        {
           "lon": -73.829,
           "lat": -41.868,
           "basis": "gazetteer",
@@ -2239,6 +2754,26 @@
           "date": "1834-11-21",
           "ref": "Voyage of the Beagle, chapter 13, 21 November",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": -73.837,
+          "lat": -41.837,
+          "basis": "shaping"
+        },
+        {
+          "lon": -73.837,
+          "lat": -41.812,
+          "basis": "shaping"
+        },
+        {
+          "lon": -73.862,
+          "lat": -41.787,
+          "basis": "shaping"
+        },
+        {
+          "lon": -74.087,
+          "lat": -41.762,
+          "basis": "shaping"
         },
         {
           "lon": -76.51,
@@ -2305,6 +2840,11 @@
           "source": "log"
         },
         {
+          "lon": -74.637,
+          "lat": -44.637,
+          "basis": "shaping"
+        },
+        {
           "lon": -74.3,
           "lat": -43.8,
           "basis": "logged",
@@ -2326,6 +2866,11 @@
           "basis": "shaping"
         },
         {
+          "lon": -73.337,
+          "lat": -39.812,
+          "basis": "shaping"
+        },
+        {
           "lon": -73.246,
           "lat": -39.814,
           "basis": "gazetteer",
@@ -2335,6 +2880,11 @@
           "ref": "Voyage of the Beagle, chapter 14, February 1835",
           "coordSource": "wikidata",
           "stop": true
+        },
+        {
+          "lon": -73.462,
+          "lat": -39.737,
+          "basis": "shaping"
         },
         {
           "lon": -73.56,
@@ -2383,12 +2933,32 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": -73.162,
+          "lat": -36.737,
+          "basis": "shaping"
+        },
+        {
+          "lon": -73.162,
+          "lat": -36.687,
+          "basis": "shaping"
+        },
+        {
           "lon": -72.5,
           "lat": -33.83,
           "basis": "logged",
           "date": "1835-03-09",
           "ref": "Noon position in the transcribed log",
           "source": "log"
+        },
+        {
+          "lon": -71.687,
+          "lat": -33.012,
+          "basis": "shaping"
+        },
+        {
+          "lon": -71.662,
+          "lat": -32.987,
+          "basis": "shaping"
         },
         {
           "lon": -71.62,
@@ -2398,6 +2968,11 @@
           "date": "1835-03-11",
           "ref": "Voyage of the Beagle, chapter 15, 11 March",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": -71.662,
+          "lat": -33.012,
+          "basis": "shaping"
         },
         {
           "lon": -72.31,
@@ -2613,6 +3188,11 @@
           "source": "log"
         },
         {
+          "lon": -70.187,
+          "lat": -20.213,
+          "basis": "shaping"
+        },
+        {
           "lon": -70.152,
           "lat": -20.214,
           "basis": "gazetteer",
@@ -2620,6 +3200,11 @@
           "date": "1835-07-12",
           "ref": "Voyage of the Beagle, chapter 16, 12 July",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": -70.187,
+          "lat": -20.213,
+          "basis": "shaping"
         },
         {
           "lon": -74.62,
@@ -2644,6 +3229,11 @@
           "date": "1835-07-19",
           "ref": "Noon position in the transcribed log",
           "source": "log"
+        },
+        {
+          "lon": -77.162,
+          "lat": -12.062,
+          "basis": "shaping"
         },
         {
           "lon": -77.139,
@@ -2744,6 +3334,26 @@
           "source": "log"
         },
         {
+          "lon": -89.487,
+          "lat": -0.987,
+          "basis": "shaping"
+        },
+        {
+          "lon": -89.412,
+          "lat": -0.937,
+          "basis": "shaping"
+        },
+        {
+          "lon": -89.337,
+          "lat": -0.862,
+          "basis": "shaping"
+        },
+        {
+          "lon": -89.337,
+          "lat": -0.838,
+          "basis": "shaping"
+        },
+        {
           "lon": -89.4,
           "lat": -0.8,
           "basis": "gazetteer",
@@ -2753,6 +3363,26 @@
           "ref": "Voyage of the Beagle, chapter 17, September 1835",
           "coordSource": "wikidata",
           "stop": true
+        },
+        {
+          "lon": -89.337,
+          "lat": -0.838,
+          "basis": "shaping"
+        },
+        {
+          "lon": -89.337,
+          "lat": -0.862,
+          "basis": "shaping"
+        },
+        {
+          "lon": -89.837,
+          "lat": -1.362,
+          "basis": "shaping"
+        },
+        {
+          "lon": -90.487,
+          "lat": -1.362,
+          "basis": "shaping"
         },
         {
           "lon": -90.53,
@@ -2769,6 +3399,26 @@
           "date": "1835-09-28",
           "ref": "Noon position in the transcribed log",
           "source": "log"
+        },
+        {
+          "lon": -90.987,
+          "lat": -1.062,
+          "basis": "shaping"
+        },
+        {
+          "lon": -90.762,
+          "lat": -0.838,
+          "basis": "shaping"
+        },
+        {
+          "lon": -90.762,
+          "lat": -0.763,
+          "basis": "shaping"
+        },
+        {
+          "lon": -90.937,
+          "lat": -0.037,
+          "basis": "shaping"
         },
         {
           "lon": -90.8,
@@ -2813,6 +3463,21 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": -90.637,
+          "lat": -0.187,
+          "basis": "shaping"
+        },
+        {
+          "lon": -90.562,
+          "lat": -0.237,
+          "basis": "shaping"
+        },
+        {
+          "lon": -90.212,
+          "lat": -0.487,
+          "basis": "shaping"
+        },
+        {
           "lon": -89.61,
           "lat": -0.83,
           "basis": "logged",
@@ -2837,6 +3502,11 @@
           "source": "log"
         },
         {
+          "lon": -90.237,
+          "lat": -1.112,
+          "basis": "shaping"
+        },
+        {
           "lon": -90.375,
           "lat": -1.375,
           "basis": "shaping"
@@ -2858,12 +3528,47 @@
           "source": "log"
         },
         {
+          "lon": -91.437,
+          "lat": -1.013,
+          "basis": "shaping"
+        },
+        {
+          "lon": -91.537,
+          "lat": -0.912,
+          "basis": "shaping"
+        },
+        {
+          "lon": -91.537,
+          "lat": -0.862,
+          "basis": "shaping"
+        },
+        {
           "lon": -91.29,
           "lat": -0.57,
           "basis": "logged",
           "date": "1835-10-17",
           "ref": "Noon position in the transcribed log",
           "source": "log"
+        },
+        {
+          "lon": -91.412,
+          "lat": -0.263,
+          "basis": "shaping"
+        },
+        {
+          "lon": -91.612,
+          "lat": -0.037,
+          "basis": "shaping"
+        },
+        {
+          "lon": -91.612,
+          "lat": 0.037,
+          "basis": "shaping"
+        },
+        {
+          "lon": -91.462,
+          "lat": 0.188,
+          "basis": "shaping"
         },
         {
           "lon": -90.83,
@@ -2992,6 +3697,11 @@
           "date": "1835-11-12",
           "ref": "Noon position in the transcribed log",
           "source": "log"
+        },
+        {
+          "lon": -145.212,
+          "lat": -15.963,
+          "basis": "shaping"
         },
         {
           "lon": -146.09,
@@ -3239,6 +3949,16 @@
           "source": "log"
         },
         {
+          "lon": 151.288,
+          "lat": -33.887,
+          "basis": "shaping"
+        },
+        {
+          "lon": 151.238,
+          "lat": -33.887,
+          "basis": "shaping"
+        },
+        {
           "lon": 151.21,
           "lat": -33.868,
           "basis": "gazetteer",
@@ -3246,6 +3966,16 @@
           "date": "1836-01-12",
           "ref": "Voyage of the Beagle, chapter 19, 12 January 1836",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 151.288,
+          "lat": -33.887,
+          "basis": "shaping"
+        },
+        {
+          "lon": 151.313,
+          "lat": -33.912,
+          "basis": "shaping"
         },
         {
           "lon": 151,
@@ -3272,6 +4002,31 @@
           "source": "log"
         },
         {
+          "lon": 147.663,
+          "lat": -43.262,
+          "basis": "shaping"
+        },
+        {
+          "lon": 147.388,
+          "lat": -42.987,
+          "basis": "shaping"
+        },
+        {
+          "lon": 147.388,
+          "lat": -42.912,
+          "basis": "shaping"
+        },
+        {
+          "lon": 147.363,
+          "lat": -42.887,
+          "basis": "shaping"
+        },
+        {
+          "lon": 147.337,
+          "lat": -42.887,
+          "basis": "shaping"
+        },
+        {
           "lon": 147.317,
           "lat": -42.883,
           "basis": "gazetteer",
@@ -3279,6 +4034,26 @@
           "date": "1836-02-05",
           "ref": "Voyage of the Beagle, chapter 19, 5 February",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 147.337,
+          "lat": -42.887,
+          "basis": "shaping"
+        },
+        {
+          "lon": 147.363,
+          "lat": -42.887,
+          "basis": "shaping"
+        },
+        {
+          "lon": 147.388,
+          "lat": -42.912,
+          "basis": "shaping"
+        },
+        {
+          "lon": 147.513,
+          "lat": -43.312,
+          "basis": "shaping"
         },
         {
           "lon": 147.97,
@@ -3606,6 +4381,26 @@
           "source": "log"
         },
         {
+          "lon": 57.588,
+          "lat": -19.963,
+          "basis": "shaping"
+        },
+        {
+          "lon": 57.463,
+          "lat": -20.088,
+          "basis": "shaping"
+        },
+        {
+          "lon": 57.438,
+          "lat": -20.112,
+          "basis": "shaping"
+        },
+        {
+          "lon": 57.438,
+          "lat": -20.138,
+          "basis": "shaping"
+        },
+        {
           "lon": 57.499,
           "lat": -20.162,
           "basis": "gazetteer",
@@ -3613,6 +4408,11 @@
           "date": "1836-04-29",
           "ref": "Voyage of the Beagle, chapter 21, 29 April",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 57.412,
+          "lat": -20.138,
+          "basis": "shaping"
         },
         {
           "lon": 55.13,
@@ -3775,6 +4575,31 @@
           "source": "log"
         },
         {
+          "lon": 18.363,
+          "lat": -34.287,
+          "basis": "shaping"
+        },
+        {
+          "lon": 18.313,
+          "lat": -34.162,
+          "basis": "shaping"
+        },
+        {
+          "lon": 18.313,
+          "lat": -33.937,
+          "basis": "shaping"
+        },
+        {
+          "lon": 18.363,
+          "lat": -33.887,
+          "basis": "shaping"
+        },
+        {
+          "lon": 18.387,
+          "lat": -33.887,
+          "basis": "shaping"
+        },
+        {
           "lon": 18.424,
           "lat": -33.925,
           "basis": "gazetteer",
@@ -3783,6 +4608,16 @@
           "ref": "Wikipedia, 31 May",
           "source": "wp",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 18.387,
+          "lat": -33.887,
+          "basis": "shaping"
+        },
+        {
+          "lon": 18.363,
+          "lat": -33.887,
+          "basis": "shaping"
         },
         {
           "lon": 17.13,
@@ -3913,6 +4748,16 @@
           "source": "log"
         },
         {
+          "lon": -5.687,
+          "lat": -15.862,
+          "basis": "shaping"
+        },
+        {
+          "lon": -5.713,
+          "lat": -15.888,
+          "basis": "shaping"
+        },
+        {
           "lon": -5.718,
           "lat": -15.925,
           "basis": "gazetteer",
@@ -3952,6 +4797,16 @@
           "date": "1836-07-19",
           "ref": "Noon position in the transcribed log",
           "source": "log"
+        },
+        {
+          "lon": -14.387,
+          "lat": -7.987,
+          "basis": "shaping"
+        },
+        {
+          "lon": -14.412,
+          "lat": -7.963,
+          "basis": "shaping"
         },
         {
           "lon": -14.412,
@@ -4028,6 +4883,16 @@
           "source": "log"
         },
         {
+          "lon": -34.863,
+          "lat": -8.138,
+          "basis": "shaping"
+        },
+        {
+          "lon": -34.863,
+          "lat": -8.088,
+          "basis": "shaping"
+        },
+        {
           "lon": -34.881,
           "lat": -8.054,
           "basis": "gazetteer",
@@ -4035,6 +4900,21 @@
           "date": "1836-08-12",
           "ref": "Voyage of the Beagle, chapter 21, 12 August",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": -34.863,
+          "lat": -8.088,
+          "basis": "shaping"
+        },
+        {
+          "lon": -34.838,
+          "lat": -8.088,
+          "basis": "shaping"
+        },
+        {
+          "lon": -34.662,
+          "lat": -7.588,
+          "basis": "shaping"
         },
         {
           "lon": -34.42,
@@ -4245,6 +5125,11 @@
           "source": "log"
         },
         {
+          "lon": -27.213,
+          "lat": 38.637,
+          "basis": "shaping"
+        },
+        {
           "lon": -27.215,
           "lat": 38.656,
           "basis": "gazetteer",
@@ -4267,6 +5152,36 @@
           "date": "1836-09-24",
           "ref": "Noon position in the transcribed log",
           "source": "log"
+        },
+        {
+          "lon": -25.713,
+          "lat": 37.713,
+          "basis": "shaping"
+        },
+        {
+          "lon": -25.762,
+          "lat": 37.738,
+          "basis": "shaping"
+        },
+        {
+          "lon": -25.812,
+          "lat": 37.787,
+          "basis": "shaping"
+        },
+        {
+          "lon": -25.863,
+          "lat": 37.838,
+          "basis": "shaping"
+        },
+        {
+          "lon": -25.887,
+          "lat": 37.863,
+          "basis": "shaping"
+        },
+        {
+          "lon": -25.887,
+          "lat": 37.888,
+          "basis": "shaping"
         },
         {
           "lon": -24.5,
@@ -4315,6 +5230,16 @@
           "date": "1836-10-01",
           "ref": "Noon position in the transcribed log",
           "source": "log"
+        },
+        {
+          "lon": -5.088,
+          "lat": 50.037,
+          "basis": "shaping"
+        },
+        {
+          "lon": -5.012,
+          "lat": 50.113,
+          "basis": "shaping"
         },
         {
           "lon": -5.067,

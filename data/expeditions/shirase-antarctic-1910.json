@@ -91,6 +91,26 @@
           "stop": true
         },
         {
+          "lon": 139.837,
+          "lat": 35.563,
+          "basis": "shaping"
+        },
+        {
+          "lon": 139.788,
+          "lat": 35.213,
+          "basis": "shaping"
+        },
+        {
+          "lon": 139.788,
+          "lat": 35.088,
+          "basis": "shaping"
+        },
+        {
+          "lon": 139.837,
+          "lat": 35.013,
+          "basis": "shaping"
+        },
+        {
           "lon": 139.87,
           "lat": 34.997,
           "basis": "gazetteer",
@@ -98,6 +118,21 @@
           "date": "1910-12-01",
           "ref": "Article, To New Zealand, final departure 1 December",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 139.837,
+          "lat": 35.013,
+          "basis": "shaping"
+        },
+        {
+          "lon": 139.813,
+          "lat": 35.013,
+          "basis": "shaping"
+        },
+        {
+          "lon": 139.763,
+          "lat": 34.963,
+          "basis": "shaping"
         },
         {
           "lon": 142.383,
@@ -117,27 +152,57 @@
         },
         {
           "lon": 149.433,
-          "lat": 12.0,
+          "lat": 12,
           "basis": "logged",
           "date": "1910-12-21",
           "ref": "Diary, 21 December (frame 37): position where a dog was buried at sea",
           "source": "tada1912"
         },
         {
-          "lon": 158.0,
-          "lat": -4.0,
+          "lon": 158,
+          "lat": -4,
           "basis": "logged",
           "date": "1911-01-01",
           "ref": "Diary, 1 January (frame 42): position in the New Year address",
           "source": "tada1912"
         },
         {
-          "lon": 163.0,
+          "lon": 163,
           "lat": -9.083,
           "basis": "logged",
           "date": "1911-01-07",
           "ref": "Diary, 7 January (frames 44-45): noon observation",
           "source": "tada1912"
+        },
+        {
+          "lon": 166.638,
+          "lat": -21.138,
+          "basis": "shaping"
+        },
+        {
+          "lon": 166.688,
+          "lat": -21.187,
+          "basis": "shaping"
+        },
+        {
+          "lon": 174.663,
+          "lat": -41.337,
+          "basis": "shaping"
+        },
+        {
+          "lon": 174.763,
+          "lat": -41.362,
+          "basis": "shaping"
+        },
+        {
+          "lon": 174.813,
+          "lat": -41.337,
+          "basis": "shaping"
+        },
+        {
+          "lon": 174.813,
+          "lat": -41.312,
+          "basis": "shaping"
         },
         {
           "lon": 174.777,
@@ -168,6 +233,11 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 174.813,
+          "lat": -41.312,
+          "basis": "shaping"
+        },
+        {
           "lon": 171.5,
           "lat": -63.8,
           "basis": "logged",
@@ -176,8 +246,18 @@
           "source": "tada1912"
         },
         {
+          "lon": 170.863,
+          "lat": -72.087,
+          "basis": "shaping"
+        },
+        {
           "lon": 170.375,
           "lat": -72.875,
+          "basis": "shaping"
+        },
+        {
+          "lon": 169.962,
+          "lat": -73.487,
           "basis": "shaping"
         },
         {
@@ -188,6 +268,11 @@
           "date": "1911-03",
           "ref": "Article, First Antarctic season",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 170.013,
+          "lat": -73.512,
+          "basis": "shaping"
         },
         {
           "lon": 170.333,
@@ -207,8 +292,28 @@
           "stop": true
         },
         {
+          "lon": 170.888,
+          "lat": -71.862,
+          "basis": "shaping"
+        },
+        {
           "lon": 170.125,
           "lat": -70.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": 151.313,
+          "lat": -33.912,
+          "basis": "shaping"
+        },
+        {
+          "lon": 151.288,
+          "lat": -33.887,
+          "basis": "shaping"
+        },
+        {
+          "lon": 151.238,
+          "lat": -33.887,
           "basis": "shaping"
         },
         {
@@ -240,8 +345,18 @@
           "coordSource": "wikidata"
         },
         {
-          "lon": 166.0,
-          "lat": -51.0,
+          "lon": 151.288,
+          "lat": -33.887,
+          "basis": "shaping"
+        },
+        {
+          "lon": 151.313,
+          "lat": -33.912,
+          "basis": "shaping"
+        },
+        {
+          "lon": 166,
+          "lat": -51,
           "basis": "logged",
           "date": "1911-12-03",
           "ref": "Diary, 3 December (frame 197): Auckland Islands sighted, position as printed for the islands",
@@ -253,6 +368,11 @@
           "basis": "shaping"
         },
         {
+          "lon": 169.962,
+          "lat": -73.487,
+          "basis": "shaping"
+        },
+        {
           "lon": 169.75,
           "lat": -73.483,
           "basis": "gazetteer",
@@ -260,6 +380,11 @@
           "date": "1912-01-04",
           "ref": "Article, Second Antarctic season",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 170.013,
+          "lat": -73.512,
+          "basis": "shaping"
         },
         {
           "lon": -161.833,
@@ -336,6 +461,11 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": -157.812,
+          "lat": -77.037,
+          "basis": "shaping"
+        },
+        {
           "lon": -155.917,
           "lat": -76.933,
           "basis": "logged",
@@ -346,16 +476,26 @@
           "stop": true
         },
         {
-          "lon": -154.0,
-          "lat": -76.0,
+          "lon": -154,
+          "lat": -76,
           "basis": "logged",
           "date": "1912-01-26",
           "ref": "Diary, 26 January (frame 279): noon, where the ship turned back",
           "source": "tada1912"
         },
         {
-          "lon": -159.0,
+          "lon": -159,
           "lat": -76.8,
+          "basis": "shaping"
+        },
+        {
+          "lon": -158.537,
+          "lat": -77.787,
+          "basis": "shaping"
+        },
+        {
+          "lon": -158.487,
+          "lat": -77.837,
           "basis": "shaping"
         },
         {
@@ -394,6 +534,11 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 174.813,
+          "lat": -41.312,
+          "basis": "shaping"
+        },
+        {
           "lon": 174.777,
           "lat": -41.289,
           "basis": "gazetteer",
@@ -403,6 +548,31 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 174.813,
+          "lat": -41.312,
+          "basis": "shaping"
+        },
+        {
+          "lon": 174.788,
+          "lat": -41.362,
+          "basis": "shaping"
+        },
+        {
+          "lon": 174.688,
+          "lat": -41.362,
+          "basis": "shaping"
+        },
+        {
+          "lon": 139.763,
+          "lat": 34.963,
+          "basis": "shaping"
+        },
+        {
+          "lon": 139.763,
+          "lat": 35.313,
+          "basis": "shaping"
+        },
+        {
           "lon": 139.634,
           "lat": 35.45,
           "basis": "gazetteer",
@@ -410,6 +580,36 @@
           "date": "1912-06-19",
           "ref": "Article, Return",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 139.663,
+          "lat": 35.412,
+          "basis": "shaping"
+        },
+        {
+          "lon": 139.712,
+          "lat": 35.412,
+          "basis": "shaping"
+        },
+        {
+          "lon": 139.788,
+          "lat": 35.463,
+          "basis": "shaping"
+        },
+        {
+          "lon": 139.813,
+          "lat": 35.488,
+          "basis": "shaping"
+        },
+        {
+          "lon": 139.863,
+          "lat": 35.613,
+          "basis": "shaping"
+        },
+        {
+          "lon": 139.837,
+          "lat": 35.638,
+          "basis": "shaping"
         },
         {
           "lon": 139.692,

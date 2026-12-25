@@ -62,6 +62,21 @@
           "stop": true
         },
         {
+          "lon": 29.012,
+          "lat": 41.037,
+          "basis": "shaping"
+        },
+        {
+          "lon": 29.113,
+          "lat": 41.213,
+          "basis": "shaping"
+        },
+        {
+          "lon": 34.963,
+          "lat": 44.787,
+          "basis": "shaping"
+        },
+        {
           "lon": 34.972,
           "lat": 44.851,
           "basis": "gazetteer",
@@ -338,6 +353,16 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 35.563,
+          "lat": 36.588,
+          "basis": "shaping"
+        },
+        {
+          "lon": 33.412,
+          "lat": 35.363,
+          "basis": "shaping"
+        },
+        {
           "lon": 33.365,
           "lat": 35.172,
           "basis": "gazetteer",
@@ -348,6 +373,31 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 33.412,
+          "lat": 35.363,
+          "basis": "shaping"
+        },
+        {
+          "lon": 34.063,
+          "lat": 35.537,
+          "basis": "shaping"
+        },
+        {
+          "lon": 34.162,
+          "lat": 35.412,
+          "basis": "shaping"
+        },
+        {
+          "lon": 34.063,
+          "lat": 35.013,
+          "basis": "shaping"
+        },
+        {
+          "lon": 33.988,
+          "lat": 34.938,
+          "basis": "shaping"
+        },
+        {
           "lon": 33.68,
           "lat": 34.86,
           "basis": "shaping"
@@ -355,11 +405,6 @@
         {
           "lon": 34.15,
           "lat": 34.88,
-          "basis": "shaping"
-        },
-        {
-          "lon": 35.93,
-          "lat": 36.12,
           "basis": "shaping"
         },
         {
@@ -373,13 +418,18 @@
           "coordSource": "wikidata"
         },
         {
-          "lon": 35.93,
-          "lat": 36.12,
+          "lon": 35.613,
+          "lat": 35.787,
           "basis": "shaping"
         },
         {
           "lon": 35.6,
           "lat": 35.5,
+          "basis": "shaping"
+        },
+        {
+          "lon": 35.813,
+          "lat": 34.463,
           "basis": "shaping"
         },
         {

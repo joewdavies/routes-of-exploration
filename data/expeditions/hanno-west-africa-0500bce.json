@@ -52,6 +52,16 @@
           "stop": true
         },
         {
+          "lon": 10.338,
+          "lat": 36.938,
+          "basis": "shaping"
+        },
+        {
+          "lon": 10.213,
+          "lat": 37.213,
+          "basis": "shaping"
+        },
+        {
           "lon": 9.125,
           "lat": 37.625,
           "basis": "shaping"
@@ -81,8 +91,18 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": -5.937,
+          "lat": 35.813,
+          "basis": "shaping"
+        },
+        {
           "lon": -7.125,
           "lat": 34.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": -6.687,
+          "lat": 34.287,
           "basis": "shaping"
         },
         {
@@ -96,6 +116,16 @@
           "stop": true
         },
         {
+          "lon": -6.687,
+          "lat": 34.287,
+          "basis": "shaping"
+        },
+        {
+          "lon": -8.988,
+          "lat": 33.013,
+          "basis": "shaping"
+        },
+        {
           "lon": -9.625,
           "lat": 32.625,
           "basis": "shaping"
@@ -103,6 +133,11 @@
         {
           "lon": -9.6,
           "lat": 32.6,
+          "basis": "shaping"
+        },
+        {
+          "lon": -9.787,
+          "lat": 31.513,
           "basis": "shaping"
         },
         {
@@ -114,8 +149,18 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": -9.838,
+          "lat": 31.463,
+          "basis": "shaping"
+        },
+        {
           "lon": -10.1,
           "lat": 30.7,
+          "basis": "shaping"
+        },
+        {
+          "lon": -9.637,
+          "lat": 30.388,
           "basis": "shaping"
         },
         {
@@ -125,6 +170,16 @@
           "place": "Acra (Agadir?)",
           "ref": "Periplus, section 5; notes, section 5",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": -9.637,
+          "lat": 30.388,
+          "basis": "shaping"
+        },
+        {
+          "lon": -9.662,
+          "lat": 30.362,
+          "basis": "shaping"
         },
         {
           "lon": -11.124,
@@ -153,8 +208,18 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": -13.463,
+          "lat": 27.713,
+          "basis": "shaping"
+        },
+        {
           "lon": -14.125,
           "lat": 27.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": -15.963,
+          "lat": 23.787,
           "basis": "shaping"
         },
         {
@@ -168,8 +233,28 @@
           "stop": true
         },
         {
+          "lon": -15.937,
+          "lat": 23.662,
+          "basis": "shaping"
+        },
+        {
+          "lon": -16.238,
+          "lat": 23.237,
+          "basis": "shaping"
+        },
+        {
           "lon": -17.375,
           "lat": 21.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": -16.588,
+          "lat": 16.063,
+          "basis": "shaping"
+        },
+        {
+          "lon": -16.537,
+          "lat": 16.037,
           "basis": "shaping"
         },
         {
@@ -181,8 +266,23 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": -16.537,
+          "lat": 16.037,
+          "basis": "shaping"
+        },
+        {
+          "lon": -16.588,
+          "lat": 16.088,
+          "basis": "shaping"
+        },
+        {
           "lon": -17.375,
           "lat": 22.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": -15.988,
+          "lat": 23.713,
           "basis": "shaping"
         },
         {
@@ -194,8 +294,28 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": -15.937,
+          "lat": 23.662,
+          "basis": "shaping"
+        },
+        {
+          "lon": -17.062,
+          "lat": 21.737,
+          "basis": "shaping"
+        },
+        {
           "lon": -17.625,
           "lat": 20.625,
+          "basis": "shaping"
+        },
+        {
+          "lon": -17.537,
+          "lat": 14.787,
+          "basis": "shaping"
+        },
+        {
+          "lon": -17.537,
+          "lat": 14.737,
           "basis": "shaping"
         },
         {
@@ -207,12 +327,32 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": -17.537,
+          "lat": 14.713,
+          "basis": "shaping"
+        },
+        {
           "lon": -16.578,
           "lat": 13.453,
           "basis": "gazetteer",
           "place": "Great opening of the sea (Gambia?)",
           "ref": "Periplus, section 13; notes, sections 12-13",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": -16.662,
+          "lat": 13.513,
+          "basis": "shaping"
+        },
+        {
+          "lon": -16.738,
+          "lat": 13.487,
+          "basis": "shaping"
+        },
+        {
+          "lon": -16.988,
+          "lat": 13.237,
+          "basis": "shaping"
         },
         {
           "lon": -17.125,
@@ -230,8 +370,18 @@
           "stop": true
         },
         {
+          "lon": -15.912,
+          "lat": 11.188,
+          "basis": "shaping"
+        },
+        {
           "lon": -13.875,
           "lat": 9.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": -13.687,
+          "lat": 9.763,
           "basis": "shaping"
         },
         {
@@ -243,6 +393,11 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": -13.687,
+          "lat": 9.737,
+          "basis": "shaping"
+        },
+        {
           "lon": -14,
           "lat": 9.3,
           "basis": "shaping"
@@ -250,6 +405,16 @@
         {
           "lon": -13.6,
           "lat": 8.7,
+          "basis": "shaping"
+        },
+        {
+          "lon": -12.863,
+          "lat": 7.787,
+          "basis": "shaping"
+        },
+        {
+          "lon": -12.687,
+          "lat": 7.638,
           "basis": "shaping"
         },
         {

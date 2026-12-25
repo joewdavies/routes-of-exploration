@@ -106,6 +106,21 @@
           "stop": true
         },
         {
+          "lon": -4.512,
+          "lat": 48.363,
+          "basis": "shaping"
+        },
+        {
+          "lon": -4.537,
+          "lat": 48.338,
+          "basis": "shaping"
+        },
+        {
+          "lon": -4.713,
+          "lat": 48.313,
+          "basis": "shaping"
+        },
+        {
           "lon": -7.22,
           "lat": 46.93,
           "basis": "derived",
@@ -166,6 +181,16 @@
           "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
         },
         {
+          "lon": -16.863,
+          "lat": 32.612,
+          "basis": "shaping"
+        },
+        {
+          "lon": -16.887,
+          "lat": 32.612,
+          "basis": "shaping"
+        },
+        {
           "lon": -16.917,
           "lat": 32.65,
           "basis": "gazetteer",
@@ -201,6 +226,21 @@
           "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
         },
         {
+          "lon": -16.412,
+          "lat": 28.537,
+          "basis": "shaping"
+        },
+        {
+          "lon": -16.637,
+          "lat": 28.412,
+          "basis": "shaping"
+        },
+        {
+          "lon": -16.613,
+          "lat": 28.287,
+          "basis": "shaping"
+        },
+        {
           "lon": -16.606,
           "lat": 28.269,
           "basis": "gazetteer",
@@ -208,6 +248,21 @@
           "date": "1785-08",
           "ref": "Voyage (1799), vol. 1",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": -16.662,
+          "lat": 28.412,
+          "basis": "shaping"
+        },
+        {
+          "lon": -16.887,
+          "lat": 28.388,
+          "basis": "shaping"
+        },
+        {
+          "lon": -16.937,
+          "lat": 28.338,
+          "basis": "shaping"
         },
         {
           "lon": -17.32,
@@ -616,6 +671,26 @@
           "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
         },
         {
+          "lon": -48.437,
+          "lat": -27.388,
+          "basis": "shaping"
+        },
+        {
+          "lon": -48.488,
+          "lat": -27.437,
+          "basis": "shaping"
+        },
+        {
+          "lon": -48.537,
+          "lat": -27.513,
+          "basis": "shaping"
+        },
+        {
+          "lon": -48.537,
+          "lat": -27.562,
+          "basis": "shaping"
+        },
+        {
           "lon": -48.479,
           "lat": -27.552,
           "basis": "gazetteer",
@@ -623,6 +698,21 @@
           "date": "1785-11-06",
           "ref": "Voyage (1799), vol. 1",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": -48.512,
+          "lat": -27.487,
+          "basis": "shaping"
+        },
+        {
+          "lon": -48.463,
+          "lat": -27.412,
+          "basis": "shaping"
+        },
+        {
+          "lon": -48.412,
+          "lat": -27.362,
+          "basis": "shaping"
         },
         {
           "lon": -47.75,
@@ -1175,6 +1265,11 @@
           "source": "log"
         },
         {
+          "lon": -63.812,
+          "lat": -54.712,
+          "basis": "shaping"
+        },
+        {
           "lon": -63.57,
           "lat": -55.8,
           "basis": "derived",
@@ -1384,6 +1479,11 @@
           "basis": "shaping"
         },
         {
+          "lon": -73.137,
+          "lat": -36.712,
+          "basis": "shaping"
+        },
+        {
           "lon": -73.114,
           "lat": -36.715,
           "basis": "gazetteer",
@@ -1393,6 +1493,16 @@
           "ref": "Voyage (1799), vol. 1",
           "coordSource": "wikidata",
           "stop": true
+        },
+        {
+          "lon": -73.137,
+          "lat": -36.687,
+          "basis": "shaping"
+        },
+        {
+          "lon": -73.162,
+          "lat": -36.662,
+          "basis": "shaping"
         },
         {
           "lon": -74.24,
@@ -1509,6 +1619,16 @@
           "date": "1786-04-08",
           "ref": "Noon position in the transcribed log",
           "source": "log"
+        },
+        {
+          "lon": -109.312,
+          "lat": -27.187,
+          "basis": "shaping"
+        },
+        {
+          "lon": -109.337,
+          "lat": -27.162,
+          "basis": "shaping"
         },
         {
           "lon": -109.35,
@@ -1817,6 +1937,16 @@
           "source": "log"
         },
         {
+          "lon": -156.237,
+          "lat": 20.588,
+          "basis": "shaping"
+        },
+        {
+          "lon": -156.262,
+          "lat": 20.638,
+          "basis": "shaping"
+        },
+        {
           "lon": -156.268,
           "lat": 20.77,
           "basis": "gazetteer",
@@ -1824,6 +1954,36 @@
           "date": "1786-05-29",
           "ref": "Voyage (1799), vol. 2",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": -156.262,
+          "lat": 20.638,
+          "basis": "shaping"
+        },
+        {
+          "lon": -156.312,
+          "lat": 20.588,
+          "basis": "shaping"
+        },
+        {
+          "lon": -156.387,
+          "lat": 20.563,
+          "basis": "shaping"
+        },
+        {
+          "lon": -157.037,
+          "lat": 21.037,
+          "basis": "shaping"
+        },
+        {
+          "lon": -157.287,
+          "lat": 21.063,
+          "basis": "shaping"
+        },
+        {
+          "lon": -157.337,
+          "lat": 21.112,
+          "basis": "shaping"
         },
         {
           "lon": -157.35,
@@ -2032,6 +2192,11 @@
           "source": "log"
         },
         {
+          "lon": -137.587,
+          "lat": 58.613,
+          "basis": "shaping"
+        },
+        {
           "lon": -137.573,
           "lat": 58.637,
           "basis": "gazetteer",
@@ -2042,6 +2207,11 @@
           "source": "wpl",
           "coordSource": "wikidata",
           "stop": true
+        },
+        {
+          "lon": -137.587,
+          "lat": 58.588,
+          "basis": "shaping"
         },
         {
           "lon": -137.47,
@@ -2265,6 +2435,11 @@
           "date": "1786-09-04",
           "ref": "Noon position in the transcribed log",
           "source": "log"
+        },
+        {
+          "lon": -124.587,
+          "lat": 42.738,
+          "basis": "shaping"
         },
         {
           "lon": -124.625,
@@ -2967,6 +3142,16 @@
           "source": "log"
         },
         {
+          "lon": 114.038,
+          "lat": 22.188,
+          "basis": "shaping"
+        },
+        {
+          "lon": 113.962,
+          "lat": 22.188,
+          "basis": "shaping"
+        },
+        {
           "lon": 113.538,
           "lat": 22.19,
           "basis": "gazetteer",
@@ -3138,6 +3323,11 @@
           "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
         },
         {
+          "lon": 120.038,
+          "lat": 23.088,
+          "basis": "shaping"
+        },
+        {
           "lon": 120.14,
           "lat": 22.15,
           "basis": "derived",
@@ -3145,6 +3335,11 @@
           "ref": "Noon position in the transcribed log",
           "source": "log",
           "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": 120.863,
+          "lat": 21.888,
+          "basis": "shaping"
         },
         {
           "lon": 121.77,
@@ -3265,6 +3460,31 @@
           "source": "log"
         },
         {
+          "lon": 126.137,
+          "lat": 33.313,
+          "basis": "shaping"
+        },
+        {
+          "lon": 126.363,
+          "lat": 33.537,
+          "basis": "shaping"
+        },
+        {
+          "lon": 126.512,
+          "lat": 33.537,
+          "basis": "shaping"
+        },
+        {
+          "lon": 126.538,
+          "lat": 33.513,
+          "basis": "shaping"
+        },
+        {
+          "lon": 126.563,
+          "lat": 33.412,
+          "basis": "shaping"
+        },
+        {
           "lon": 126.55,
           "lat": 33.38,
           "basis": "gazetteer",
@@ -3272,6 +3492,16 @@
           "date": "1787-05-21",
           "ref": "Voyage (1799), vol. 2",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 126.538,
+          "lat": 33.537,
+          "basis": "shaping"
+        },
+        {
+          "lon": 126.688,
+          "lat": 33.613,
+          "basis": "shaping"
         },
         {
           "lon": 127.79,
@@ -3463,6 +3693,21 @@
           "source": "log"
         },
         {
+          "lon": 142.188,
+          "lat": 48.063,
+          "basis": "shaping"
+        },
+        {
+          "lon": 142.563,
+          "lat": 48.063,
+          "basis": "shaping"
+        },
+        {
+          "lon": 142.712,
+          "lat": 47.938,
+          "basis": "shaping"
+        },
+        {
           "lon": 142.76,
           "lat": 47.88,
           "basis": "logged",
@@ -3478,6 +3723,31 @@
           "ref": "Noon position in the transcribed log",
           "source": "log",
           "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+        },
+        {
+          "lon": 142.613,
+          "lat": 48.088,
+          "basis": "shaping"
+        },
+        {
+          "lon": 142.587,
+          "lat": 48.088,
+          "basis": "shaping"
+        },
+        {
+          "lon": 142.563,
+          "lat": 48.088,
+          "basis": "shaping"
+        },
+        {
+          "lon": 142.138,
+          "lat": 48.113,
+          "basis": "shaping"
+        },
+        {
+          "lon": 142.113,
+          "lat": 48.137,
+          "basis": "shaping"
         },
         {
           "lon": 141.98,
@@ -3507,6 +3777,16 @@
           "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
         },
         {
+          "lon": 140.888,
+          "lat": 51.463,
+          "basis": "shaping"
+        },
+        {
+          "lon": 140.863,
+          "lat": 51.463,
+          "basis": "shaping"
+        },
+        {
           "lon": 140.771,
           "lat": 51.479,
           "basis": "gazetteer",
@@ -3515,6 +3795,11 @@
           "note": "Local people traded with the French on the coast facing Sakhalin.",
           "ref": "Voyage (1799), vol. 2, July 1787",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 140.888,
+          "lat": 51.438,
+          "basis": "shaping"
         },
         {
           "lon": 141.8,
@@ -3647,6 +3932,16 @@
           "source": "log"
         },
         {
+          "lon": 152.238,
+          "lat": 47.162,
+          "basis": "shaping"
+        },
+        {
+          "lon": 152.388,
+          "lat": 46.988,
+          "basis": "shaping"
+        },
+        {
           "lon": 152.5,
           "lat": 46.32,
           "basis": "derived",
@@ -3714,6 +4009,21 @@
           "source": "log"
         },
         {
+          "lon": 158.663,
+          "lat": 52.938,
+          "basis": "shaping"
+        },
+        {
+          "lon": 158.638,
+          "lat": 52.963,
+          "basis": "shaping"
+        },
+        {
+          "lon": 158.638,
+          "lat": 52.988,
+          "basis": "shaping"
+        },
+        {
           "lon": 158.65,
           "lat": 53.017,
           "basis": "gazetteer",
@@ -3740,6 +4050,26 @@
           "date": "1787-09",
           "ref": "Voyage (1799), vol. 3",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 158.638,
+          "lat": 52.988,
+          "basis": "shaping"
+        },
+        {
+          "lon": 158.638,
+          "lat": 52.963,
+          "basis": "shaping"
+        },
+        {
+          "lon": 158.688,
+          "lat": 52.912,
+          "basis": "shaping"
+        },
+        {
+          "lon": 158.738,
+          "lat": 52.887,
+          "basis": "shaping"
         },
         {
           "lon": 159.3,
@@ -4136,6 +4466,16 @@
           "source": "log"
         },
         {
+          "lon": -170.687,
+          "lat": -14.213,
+          "basis": "shaping"
+        },
+        {
+          "lon": -170.712,
+          "lat": -14.237,
+          "basis": "shaping"
+        },
+        {
           "lon": -170.722,
           "lat": -14.3,
           "basis": "gazetteer",
@@ -4170,6 +4510,16 @@
           "date": "1787-12-17",
           "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
           "source": "log"
+        },
+        {
+          "lon": -172.762,
+          "lat": -13.487,
+          "basis": "shaping"
+        },
+        {
+          "lon": -172.812,
+          "lat": -13.537,
+          "basis": "shaping"
         },
         {
           "lon": -173.451,
@@ -4236,6 +4586,16 @@
           "source": "log"
         },
         {
+          "lon": -173.887,
+          "lat": -18.612,
+          "basis": "shaping"
+        },
+        {
+          "lon": -173.937,
+          "lat": -18.662,
+          "basis": "shaping"
+        },
+        {
           "lon": -173.984,
           "lat": -18.651,
           "basis": "gazetteer",
@@ -4245,12 +4605,27 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": -174.012,
+          "lat": -18.687,
+          "basis": "shaping"
+        },
+        {
+          "lon": -174.037,
+          "lat": -18.763,
+          "basis": "shaping"
+        },
+        {
           "lon": -175.092,
           "lat": -19.92,
           "basis": "logged",
           "date": "1787-12-30",
           "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
           "source": "log"
+        },
+        {
+          "lon": -175.387,
+          "lat": -21.162,
+          "basis": "shaping"
         },
         {
           "lon": -175.447,
@@ -4407,6 +4782,16 @@
           "source": "log"
         },
         {
+          "lon": 151.212,
+          "lat": -34.012,
+          "basis": "shaping"
+        },
+        {
+          "lon": 151.188,
+          "lat": -34.012,
+          "basis": "shaping"
+        },
+        {
           "lon": 151.183,
           "lat": -33.983,
           "basis": "gazetteer",
@@ -4434,6 +4819,16 @@
           "ref": "Voyage (1799), vol. 3",
           "source": "v3",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 151.212,
+          "lat": -34.012,
+          "basis": "shaping"
+        },
+        {
+          "lon": 151.263,
+          "lat": -34.012,
+          "basis": "shaping"
         },
         {
           "lon": 166.967,

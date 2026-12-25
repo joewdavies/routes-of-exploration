@@ -77,6 +77,21 @@
           "stop": true
         },
         {
+          "lon": -156.712,
+          "lat": 20.987,
+          "basis": "shaping"
+        },
+        {
+          "lon": -156.737,
+          "lat": 20.963,
+          "basis": "shaping"
+        },
+        {
+          "lon": -156.737,
+          "lat": 20.938,
+          "basis": "shaping"
+        },
+        {
           "lon": -148.717,
           "lat": -14.883,
           "basis": "gazetteer",
@@ -87,6 +102,11 @@
           "coordSource": "wikidata",
           "note": "First landfall, an atoll in the western Tuamotus.",
           "stop": true
+        },
+        {
+          "lon": -149.562,
+          "lat": -17.513,
+          "basis": "shaping"
         },
         {
           "lon": -149.569,
@@ -118,6 +138,11 @@
           "source": "wikipedia",
           "coordSource": "wikidata",
           "note": "Left on 4 or 5 July: accounts differ."
+        },
+        {
+          "lon": -149.562,
+          "lat": -17.513,
+          "basis": "shaping"
         },
         {
           "lon": -157.857,

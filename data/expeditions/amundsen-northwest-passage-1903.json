@@ -101,6 +101,41 @@
           "stop": true
         },
         {
+          "lon": 10.588,
+          "lat": 59.738,
+          "basis": "shaping"
+        },
+        {
+          "lon": 10.588,
+          "lat": 59.713,
+          "basis": "shaping"
+        },
+        {
+          "lon": 10.563,
+          "lat": 59.688,
+          "basis": "shaping"
+        },
+        {
+          "lon": 10.563,
+          "lat": 59.662,
+          "basis": "shaping"
+        },
+        {
+          "lon": 10.588,
+          "lat": 59.637,
+          "basis": "shaping"
+        },
+        {
+          "lon": 10.588,
+          "lat": 59.563,
+          "basis": "shaping"
+        },
+        {
+          "lon": 10.463,
+          "lat": 59.262,
+          "basis": "shaping"
+        },
+        {
           "lon": 10.125,
           "lat": 58.625,
           "basis": "shaping"
@@ -111,8 +146,18 @@
           "basis": "shaping"
         },
         {
+          "lon": -43.988,
+          "lat": 59.787,
+          "basis": "shaping"
+        },
+        {
           "lon": -45.125,
           "lat": 59.625,
+          "basis": "shaping"
+        },
+        {
+          "lon": -48.287,
+          "lat": 60.813,
           "basis": "shaping"
         },
         {
@@ -136,8 +181,23 @@
           "stop": true
         },
         {
+          "lon": -53.787,
+          "lat": 69.238,
+          "basis": "shaping"
+        },
+        {
+          "lon": -54.862,
+          "lat": 69.637,
+          "basis": "shaping"
+        },
+        {
           "lon": -91.875,
           "lat": 74.625,
+          "basis": "shaping"
+        },
+        {
+          "lon": -88.062,
+          "lat": 74.463,
           "basis": "shaping"
         },
         {
@@ -183,8 +243,28 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": -79.437,
+          "lat": 74.963,
+          "basis": "shaping"
+        },
+        {
+          "lon": -79.412,
+          "lat": 74.913,
+          "basis": "shaping"
+        },
+        {
+          "lon": -80.387,
+          "lat": 74.538,
+          "basis": "shaping"
+        },
+        {
           "lon": -83.125,
           "lat": 74.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": -91.537,
+          "lat": 74.613,
           "basis": "shaping"
         },
         {
@@ -204,12 +284,22 @@
           "basis": "shaping"
         },
         {
+          "lon": -96.637,
+          "lat": 73.063,
+          "basis": "shaping"
+        },
+        {
           "lon": -96.833,
           "lat": 73.05,
           "basis": "gazetteer",
           "place": "Prescott Island",
           "ref": "Vol. I, ch. III",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": -96.487,
+          "lat": 73.012,
+          "basis": "shaping"
         },
         {
           "lon": -95.5,
@@ -221,12 +311,22 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": -95.112,
+          "lat": 71.988,
+          "basis": "shaping"
+        },
+        {
           "lon": -94.794,
           "lat": 71.994,
           "basis": "gazetteer",
           "place": "Bellot Strait",
           "ref": "Vol. I, ch. III",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": -96.337,
+          "lat": 71.663,
+          "basis": "shaping"
         },
         {
           "lon": -96.875,
@@ -236,6 +336,11 @@
         {
           "lon": -96.375,
           "lat": 69.625,
+          "basis": "shaping"
+        },
+        {
+          "lon": -96.587,
+          "lat": 70.288,
           "basis": "shaping"
         },
         {
@@ -257,6 +362,21 @@
           "basis": "shaping"
         },
         {
+          "lon": -95.912,
+          "lat": 69.338,
+          "basis": "shaping"
+        },
+        {
+          "lon": -95.862,
+          "lat": 69.338,
+          "basis": "shaping"
+        },
+        {
+          "lon": -95.687,
+          "lat": 69.488,
+          "basis": "shaping"
+        },
+        {
           "lon": -95.586,
           "lat": 69.497,
           "basis": "gazetteer",
@@ -264,6 +384,31 @@
           "date": "1903-09",
           "ref": "Vol. I, ch. III",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": -95.687,
+          "lat": 69.488,
+          "basis": "shaping"
+        },
+        {
+          "lon": -95.762,
+          "lat": 69.363,
+          "basis": "shaping"
+        },
+        {
+          "lon": -95.237,
+          "lat": 68.838,
+          "basis": "shaping"
+        },
+        {
+          "lon": -95.287,
+          "lat": 68.788,
+          "basis": "shaping"
+        },
+        {
+          "lon": -95.487,
+          "lat": 68.713,
+          "basis": "shaping"
         },
         {
           "lon": -95.867,
@@ -294,6 +439,16 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": -96.412,
+          "lat": 68.438,
+          "basis": "shaping"
+        },
+        {
+          "lon": -96.737,
+          "lat": 68.438,
+          "basis": "shaping"
+        },
+        {
           "lon": -97.5,
           "lat": 68.533,
           "basis": "gazetteer",
@@ -315,8 +470,33 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": -101.287,
+          "lat": 69.363,
+          "basis": "shaping"
+        },
+        {
+          "lon": -101.937,
+          "lat": 68.963,
+          "basis": "shaping"
+        },
+        {
           "lon": -103.875,
           "lat": 68.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": -101.762,
+          "lat": 68.588,
+          "basis": "shaping"
+        },
+        {
+          "lon": -101.687,
+          "lat": 68.663,
+          "basis": "shaping"
+        },
+        {
+          "lon": -101.687,
+          "lat": 68.713,
           "basis": "shaping"
         },
         {
@@ -327,6 +507,11 @@
           "date": "1905-08-16",
           "ref": "Vol. II, ch. X, August 1905",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": -105.012,
+          "lat": 68.863,
+          "basis": "shaping"
         },
         {
           "lon": -105.241,
@@ -349,6 +534,16 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": -109.862,
+          "lat": 68.613,
+          "basis": "shaping"
+        },
+        {
+          "lon": -110.687,
+          "lat": 68.588,
+          "basis": "shaping"
+        },
+        {
           "lon": -110.75,
           "lat": 68.55,
           "basis": "gazetteer",
@@ -369,6 +564,11 @@
         {
           "lon": -113.375,
           "lat": 68.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": -115.312,
+          "lat": 69.137,
           "basis": "shaping"
         },
         {
@@ -404,6 +604,11 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": -128.113,
+          "lat": 70.588,
+          "basis": "shaping"
+        },
+        {
           "lon": -128.167,
           "lat": 70.583,
           "basis": "gazetteer",
@@ -420,6 +625,11 @@
         {
           "lon": -137.2,
           "lat": 69.6,
+          "basis": "shaping"
+        },
+        {
+          "lon": -137.937,
+          "lat": 69.113,
           "basis": "shaping"
         },
         {
@@ -537,12 +747,42 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": -138.012,
+          "lat": 69.213,
+          "basis": "shaping"
+        },
+        {
+          "lon": -139.062,
+          "lat": 69.563,
+          "basis": "shaping"
+        },
+        {
           "lon": -139.099,
           "lat": 69.59,
           "basis": "gazetteer",
           "place": "Herschel Island",
           "ref": "Vol. II, ch. XIII, July 1906",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": -139.062,
+          "lat": 69.563,
+          "basis": "shaping"
+        },
+        {
+          "lon": -139.087,
+          "lat": 69.538,
+          "basis": "shaping"
+        },
+        {
+          "lon": -139.237,
+          "lat": 69.538,
+          "basis": "shaping"
+        },
+        {
+          "lon": -140.662,
+          "lat": 69.838,
+          "basis": "shaping"
         },
         {
           "lon": -156.361,
@@ -553,13 +793,43 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": -156.462,
+          "lat": 71.438,
+          "basis": "shaping"
+        },
+        {
+          "lon": -163.237,
+          "lat": 70.038,
+          "basis": "shaping"
+        },
+        {
           "lon": -166.625,
           "lat": 69.125,
           "basis": "shaping"
         },
         {
+          "lon": -168.112,
+          "lat": 65.637,
+          "basis": "shaping"
+        },
+        {
           "lon": -168.125,
           "lat": 65.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": -166.062,
+          "lat": 64.537,
+          "basis": "shaping"
+        },
+        {
+          "lon": -165.437,
+          "lat": 64.463,
+          "basis": "shaping"
+        },
+        {
+          "lon": -165.412,
+          "lat": 64.488,
           "basis": "shaping"
         },
         {
@@ -575,13 +845,48 @@
           "stop": true
         },
         {
+          "lon": -166.187,
+          "lat": 61.613,
+          "basis": "shaping"
+        },
+        {
           "lon": -166.125,
           "lat": 60.875,
           "basis": "shaping"
         },
         {
+          "lon": -160.537,
+          "lat": 55.963,
+          "basis": "shaping"
+        },
+        {
+          "lon": -160.387,
+          "lat": 55.863,
+          "basis": "shaping"
+        },
+        {
+          "lon": -160.312,
+          "lat": 55.838,
+          "basis": "shaping"
+        },
+        {
           "lon": -160.125,
           "lat": 55.625,
+          "basis": "shaping"
+        },
+        {
+          "lon": -122.962,
+          "lat": 37.963,
+          "basis": "shaping"
+        },
+        {
+          "lon": -122.512,
+          "lat": 37.813,
+          "basis": "shaping"
+        },
+        {
+          "lon": -122.412,
+          "lat": 37.813,
           "basis": "shaping"
         },
         {

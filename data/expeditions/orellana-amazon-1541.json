@@ -1709,6 +1709,26 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": -51.037,
+          "lat": 0.013,
+          "basis": "shaping"
+        },
+        {
+          "lon": -50.762,
+          "lat": 0.188,
+          "basis": "shaping"
+        },
+        {
+          "lon": -50.662,
+          "lat": 0.287,
+          "basis": "shaping"
+        },
+        {
+          "lon": -50.412,
+          "lat": 0.612,
+          "basis": "shaping"
+        },
+        {
           "lon": -49.625,
           "lat": 1.125,
           "basis": "shaping"
@@ -1716,6 +1736,11 @@
         {
           "lon": -51.875,
           "lat": 5.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": -61.912,
+          "lat": 10.088,
           "basis": "shaping"
         },
         {
@@ -1729,8 +1754,28 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": -61.887,
+          "lat": 10.688,
+          "basis": "shaping"
+        },
+        {
+          "lon": -61.887,
+          "lat": 10.713,
+          "basis": "shaping"
+        },
+        {
+          "lon": -62.412,
+          "lat": 10.987,
+          "basis": "shaping"
+        },
+        {
           "lon": -63.625,
           "lat": 11.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": -63.912,
+          "lat": 10.862,
           "basis": "shaping"
         },
         {

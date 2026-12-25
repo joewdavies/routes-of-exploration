@@ -97,6 +97,11 @@
           "stop": true
         },
         {
+          "lon": 28.963,
+          "lat": 60.037,
+          "basis": "shaping"
+        },
+        {
           "lon": 21.125,
           "lat": 59.125,
           "basis": "shaping"
@@ -107,8 +112,28 @@
           "basis": "shaping"
         },
         {
+          "lon": 14.063,
+          "lat": 55.363,
+          "basis": "shaping"
+        },
+        {
           "lon": 13.125,
           "lat": 55.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": 12.863,
+          "lat": 55.412,
+          "basis": "shaping"
+        },
+        {
+          "lon": 12.637,
+          "lat": 55.688,
+          "basis": "shaping"
+        },
+        {
+          "lon": 12.613,
+          "lat": 55.688,
           "basis": "shaping"
         },
         {
@@ -118,6 +143,31 @@
           "place": "Copenhagen",
           "ref": "Wikipedia, July 1819",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 12.588,
+          "lat": 55.713,
+          "basis": "shaping"
+        },
+        {
+          "lon": 12.613,
+          "lat": 55.787,
+          "basis": "shaping"
+        },
+        {
+          "lon": 12.637,
+          "lat": 56.037,
+          "basis": "shaping"
+        },
+        {
+          "lon": 10.838,
+          "lat": 57.262,
+          "basis": "shaping"
+        },
+        {
+          "lon": 10.588,
+          "lat": 57.738,
+          "basis": "shaping"
         },
         {
           "lon": 9.875,
@@ -136,6 +186,21 @@
           "place": "Portsmouth",
           "ref": "Wikipedia, Kronstadt, Copenhagen, Portsmouth",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": -1.312,
+          "lat": 50.813,
+          "basis": "shaping"
+        },
+        {
+          "lon": -1.338,
+          "lat": 50.787,
+          "basis": "shaping"
+        },
+        {
+          "lon": -1.537,
+          "lat": 50.713,
+          "basis": "shaping"
         },
         {
           "lon": -6.375,
@@ -188,6 +253,21 @@
           "basis": "shaping"
         },
         {
+          "lon": -16.088,
+          "lat": 28.537,
+          "basis": "shaping"
+        },
+        {
+          "lon": -16.162,
+          "lat": 28.463,
+          "basis": "shaping"
+        },
+        {
+          "lon": -16.213,
+          "lat": 28.463,
+          "basis": "shaping"
+        },
+        {
           "lon": -16.25,
           "lat": 28.467,
           "basis": "gazetteer",
@@ -195,6 +275,11 @@
           "date": "1819-09-15",
           "ref": "Wikipedia, 15 September",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": -16.238,
+          "lat": 28.412,
+          "basis": "shaping"
         },
         {
           "lon": -16.267,
@@ -211,6 +296,11 @@
           "date": "1819-09-25",
           "ref": "Bellingshausen, Двукратные изыскания (Wikisource text), position for 1819-09-25 (Julian)",
           "source": "bookws"
+        },
+        {
+          "lon": -22.662,
+          "lat": 16.063,
+          "basis": "shaping"
         },
         {
           "lon": -22.183,
@@ -274,6 +364,11 @@
           "basis": "shaping"
         },
         {
+          "lon": -43.187,
+          "lat": -22.912,
+          "basis": "shaping"
+        },
+        {
           "lon": -43.206,
           "lat": -22.911,
           "basis": "gazetteer",
@@ -299,6 +394,11 @@
           "ref": "Wikipedia, left 22 November",
           "source": "wp",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": -43.162,
+          "lat": -22.963,
+          "basis": "shaping"
         },
         {
           "lon": -43.383,
@@ -406,7 +506,7 @@
         },
         {
           "lon": -40.395,
-          "lat": -52.0,
+          "lat": -52,
           "basis": "logged",
           "date": "1819-12-13",
           "ref": "Bellingshausen, Двукратные изыскания (Wikisource text), position for 1819-12-13 (Julian)",
@@ -861,6 +961,16 @@
           "source": "bookws"
         },
         {
+          "lon": 151.313,
+          "lat": -33.912,
+          "basis": "shaping"
+        },
+        {
+          "lon": 151.288,
+          "lat": -33.887,
+          "basis": "shaping"
+        },
+        {
           "lon": 151.233,
           "lat": -33.858,
           "basis": "gazetteer",
@@ -888,6 +998,11 @@
           "date": "1820-05-07",
           "ref": "Wikipedia, left 7 May",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 151.288,
+          "lat": -33.887,
+          "basis": "shaping"
         },
         {
           "lon": 157.652,
@@ -938,6 +1053,21 @@
           "source": "bookws"
         },
         {
+          "lon": 174.313,
+          "lat": -41.062,
+          "basis": "shaping"
+        },
+        {
+          "lon": 174.263,
+          "lat": -41.112,
+          "basis": "shaping"
+        },
+        {
+          "lon": 174.138,
+          "lat": -41.237,
+          "basis": "shaping"
+        },
+        {
           "lon": 174.016,
           "lat": -41.25,
           "basis": "gazetteer",
@@ -947,6 +1077,21 @@
           "ref": "Wikipedia, 24 May",
           "coordSource": "wikidata",
           "stop": true
+        },
+        {
+          "lon": 174.038,
+          "lat": -41.237,
+          "basis": "shaping"
+        },
+        {
+          "lon": 174.163,
+          "lat": -41.212,
+          "basis": "shaping"
+        },
+        {
+          "lon": 174.337,
+          "lat": -41.037,
+          "basis": "shaping"
         },
         {
           "lon": 174.375,
@@ -1228,6 +1373,11 @@
           "source": "bookws"
         },
         {
+          "lon": -173.962,
+          "lat": -18.662,
+          "basis": "shaping"
+        },
+        {
           "lon": -173.984,
           "lat": -18.651,
           "basis": "gazetteer",
@@ -1235,6 +1385,11 @@
           "date": "1820-08-16",
           "ref": "Wikipedia, 16 August",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": -174.012,
+          "lat": -18.687,
+          "basis": "shaping"
         },
         {
           "lon": -178.426,
@@ -1285,6 +1440,11 @@
           "source": "bookws"
         },
         {
+          "lon": 151.313,
+          "lat": -33.887,
+          "basis": "shaping"
+        },
+        {
           "lon": 151.233,
           "lat": -33.858,
           "basis": "gazetteer",
@@ -1312,12 +1472,52 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 151.288,
+          "lat": -33.887,
+          "basis": "shaping"
+        },
+        {
+          "lon": 151.313,
+          "lat": -33.912,
+          "basis": "shaping"
+        },
+        {
+          "lon": 151.013,
+          "lat": -34.512,
+          "basis": "shaping"
+        },
+        {
+          "lon": 150.863,
+          "lat": -34.662,
+          "basis": "shaping"
+        },
+        {
+          "lon": 150.837,
+          "lat": -34.687,
+          "basis": "shaping"
+        },
+        {
+          "lon": 150.788,
+          "lat": -34.687,
+          "basis": "shaping"
+        },
+        {
           "lon": 150.774,
           "lat": -34.695,
           "basis": "logged",
           "date": "1820-11-06",
           "ref": "Bellingshausen, Двукратные изыскания (Wikisource text), position for 1820-11-06 (Julian)",
           "source": "bookws"
+        },
+        {
+          "lon": 150.813,
+          "lat": -34.687,
+          "basis": "shaping"
+        },
+        {
+          "lon": 150.888,
+          "lat": -34.737,
+          "basis": "shaping"
         },
         {
           "lon": 152.279,
@@ -1376,6 +1576,16 @@
           "ref": "Wikipedia, 17 November",
           "source": "wp",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 158.837,
+          "lat": -54.662,
+          "basis": "shaping"
+        },
+        {
+          "lon": 158.813,
+          "lat": -54.712,
+          "basis": "shaping"
         },
         {
           "lon": 159.043,
@@ -1646,6 +1856,16 @@
           "source": "bookws"
         },
         {
+          "lon": -62.537,
+          "lat": -63.062,
+          "basis": "shaping"
+        },
+        {
+          "lon": -62.487,
+          "lat": -63.012,
+          "basis": "shaping"
+        },
+        {
           "lon": -62.5,
           "lat": -62.983,
           "basis": "gazetteer",
@@ -1658,7 +1878,17 @@
           "stop": true
         },
         {
-          "lon": -63.0,
+          "lon": -62.487,
+          "lat": -63.012,
+          "basis": "shaping"
+        },
+        {
+          "lon": -62.637,
+          "lat": -63.162,
+          "basis": "shaping"
+        },
+        {
+          "lon": -63,
           "lat": -63.154,
           "basis": "logged",
           "date": "1821-01-24",
@@ -1674,12 +1904,37 @@
           "source": "bookws"
         },
         {
+          "lon": -59.338,
+          "lat": -62.437,
+          "basis": "shaping"
+        },
+        {
+          "lon": -59.137,
+          "lat": -62.212,
+          "basis": "shaping"
+        },
+        {
+          "lon": -58.588,
+          "lat": -61.937,
+          "basis": "shaping"
+        },
+        {
+          "lon": -58.287,
+          "lat": -61.887,
+          "basis": "shaping"
+        },
+        {
           "lon": -57.75,
           "lat": -61.821,
           "basis": "logged",
           "date": "1821-01-26",
           "ref": "Bellingshausen, Двукратные изыскания (Wikisource text), position for 1821-01-26 (Julian)",
           "source": "bookws"
+        },
+        {
+          "lon": -55.262,
+          "lat": -61.037,
+          "basis": "shaping"
         },
         {
           "lon": -54.65,
@@ -1786,6 +2041,11 @@
           "source": "bookws"
         },
         {
+          "lon": -43.187,
+          "lat": -22.912,
+          "basis": "shaping"
+        },
+        {
           "lon": -43.206,
           "lat": -22.911,
           "basis": "gazetteer",
@@ -1811,6 +2071,11 @@
           "date": "1821-04-23",
           "ref": "Wikipedia, left 23 April",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": -42.912,
+          "lat": -23.013,
+          "basis": "shaping"
         },
         {
           "lon": -40.875,
@@ -1906,6 +2171,11 @@
           "source": "bookws"
         },
         {
+          "lon": -25.088,
+          "lat": 36.938,
+          "basis": "shaping"
+        },
+        {
           "lon": -25.095,
           "lat": 36.973,
           "basis": "gazetteer",
@@ -1913,6 +2183,11 @@
           "date": "1821-06-10",
           "ref": "Wikipedia, 10 June",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": -25.062,
+          "lat": 36.938,
+          "basis": "shaping"
         },
         {
           "lon": -9.139,
@@ -1924,8 +2199,28 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": -9.387,
+          "lat": 38.662,
+          "basis": "shaping"
+        },
+        {
+          "lon": -9.463,
+          "lat": 38.688,
+          "basis": "shaping"
+        },
+        {
+          "lon": -9.512,
+          "lat": 38.738,
+          "basis": "shaping"
+        },
+        {
           "lon": -9.875,
           "lat": 43.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": -4.287,
+          "lat": 48.963,
           "basis": "shaping"
         },
         {
@@ -1939,8 +2234,33 @@
           "basis": "shaping"
         },
         {
+          "lon": 8.463,
+          "lat": 57.162,
+          "basis": "shaping"
+        },
+        {
           "lon": 10.125,
           "lat": 58.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": 11.287,
+          "lat": 57.213,
+          "basis": "shaping"
+        },
+        {
+          "lon": 12.637,
+          "lat": 56.037,
+          "basis": "shaping"
+        },
+        {
+          "lon": 12.613,
+          "lat": 55.762,
+          "basis": "shaping"
+        },
+        {
+          "lon": 12.588,
+          "lat": 55.688,
           "basis": "shaping"
         },
         {
@@ -1953,8 +2273,33 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 12.637,
+          "lat": 55.688,
+          "basis": "shaping"
+        },
+        {
+          "lon": 12.912,
+          "lat": 55.363,
+          "basis": "shaping"
+        },
+        {
+          "lon": 13.338,
+          "lat": 55.313,
+          "basis": "shaping"
+        },
+        {
           "lon": 14.125,
           "lat": 55.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": 16.537,
+          "lat": 56.262,
+          "basis": "shaping"
+        },
+        {
+          "lon": 18.387,
+          "lat": 56.988,
           "basis": "shaping"
         },
         {
@@ -1963,8 +2308,18 @@
           "basis": "shaping"
         },
         {
+          "lon": 22.988,
+          "lat": 59.412,
+          "basis": "shaping"
+        },
+        {
           "lon": 23.875,
           "lat": 59.625,
+          "basis": "shaping"
+        },
+        {
+          "lon": 29.463,
+          "lat": 60.037,
           "basis": "shaping"
         },
         {

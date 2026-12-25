@@ -85,8 +85,23 @@
           "basis": "shaping"
         },
         {
+          "lon": 20.338,
+          "lat": 38.162,
+          "basis": "shaping"
+        },
+        {
+          "lon": 20.613,
+          "lat": 37.838,
+          "basis": "shaping"
+        },
+        {
           "lon": 21.625,
           "lat": 36.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": 35.063,
+          "lat": 32.963,
           "basis": "shaping"
         },
         {
@@ -98,6 +113,11 @@
           "ref": "Yule and Cordier, Prologue, ch. 9-12",
           "coordSource": "wikidata",
           "stop": true
+        },
+        {
+          "lon": 35.037,
+          "lat": 33.037,
+          "basis": "shaping"
         },
         {
           "lon": 35.792,
@@ -776,6 +796,16 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 118.762,
+          "lat": 24.737,
+          "basis": "shaping"
+        },
+        {
+          "lon": 118.688,
+          "lat": 24.612,
+          "basis": "shaping"
+        },
+        {
           "lon": 114.625,
           "lat": 19.875,
           "basis": "shaping"
@@ -783,6 +813,16 @@
         {
           "lon": 109.5,
           "lat": 14,
+          "basis": "shaping"
+        },
+        {
+          "lon": 109.262,
+          "lat": 13.987,
+          "basis": "shaping"
+        },
+        {
+          "lon": 109.163,
+          "lat": 13.987,
           "basis": "shaping"
         },
         {
@@ -794,13 +834,48 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 109.288,
+          "lat": 13.987,
+          "basis": "shaping"
+        },
+        {
           "lon": 109.5,
           "lat": 13.7,
           "basis": "shaping"
         },
         {
+          "lon": 109.488,
+          "lat": 12.612,
+          "basis": "shaping"
+        },
+        {
           "lon": 109.375,
           "lat": 11.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": 104.212,
+          "lat": 1.063,
+          "basis": "shaping"
+        },
+        {
+          "lon": 104.212,
+          "lat": 1.037,
+          "basis": "shaping"
+        },
+        {
+          "lon": 104.262,
+          "lat": 0.987,
+          "basis": "shaping"
+        },
+        {
+          "lon": 104.363,
+          "lat": 0.987,
+          "basis": "shaping"
+        },
+        {
+          "lon": 104.438,
+          "lat": 1.037,
           "basis": "shaping"
         },
         {
@@ -811,6 +886,31 @@
           "ref": "Yule and Cordier, Book 3, ch. 8",
           "source": "yule2",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 104.438,
+          "lat": 1.037,
+          "basis": "shaping"
+        },
+        {
+          "lon": 104.363,
+          "lat": 0.987,
+          "basis": "shaping"
+        },
+        {
+          "lon": 104.262,
+          "lat": 0.987,
+          "basis": "shaping"
+        },
+        {
+          "lon": 104.212,
+          "lat": 1.037,
+          "basis": "shaping"
+        },
+        {
+          "lon": 104.288,
+          "lat": 1.287,
+          "basis": "shaping"
         },
         {
           "lon": 104.4,
@@ -828,6 +928,16 @@
           "basis": "shaping"
         },
         {
+          "lon": 97.988,
+          "lat": 4.763,
+          "basis": "shaping"
+        },
+        {
+          "lon": 97.863,
+          "lat": 4.763,
+          "basis": "shaping"
+        },
+        {
           "lon": 97.833,
           "lat": 4.767,
           "basis": "gazetteer",
@@ -835,6 +945,11 @@
           "ref": "Yule and Cordier, Book 3, ch. 9",
           "source": "yule2",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 97.962,
+          "lat": 4.862,
+          "basis": "shaping"
         },
         {
           "lon": 97.95,
@@ -847,6 +962,16 @@
           "basis": "shaping"
         },
         {
+          "lon": 97.212,
+          "lat": 5.213,
+          "basis": "shaping"
+        },
+        {
+          "lon": 97.212,
+          "lat": 5.162,
+          "basis": "shaping"
+        },
+        {
           "lon": 97.201,
           "lat": 5.134,
           "basis": "gazetteer",
@@ -855,6 +980,21 @@
           "ref": "Book 3, ch. 10",
           "coordSource": "wikidata",
           "stop": true
+        },
+        {
+          "lon": 97.212,
+          "lat": 5.188,
+          "basis": "shaping"
+        },
+        {
+          "lon": 97.212,
+          "lat": 5.213,
+          "basis": "shaping"
+        },
+        {
+          "lon": 97.163,
+          "lat": 5.263,
+          "basis": "shaping"
         },
         {
           "lon": 93.5,
@@ -880,12 +1020,47 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 80.188,
+          "lat": 6.037,
+          "basis": "shaping"
+        },
+        {
+          "lon": 80.137,
+          "lat": 6.088,
+          "basis": "shaping"
+        },
+        {
+          "lon": 80.087,
+          "lat": 6.138,
+          "basis": "shaping"
+        },
+        {
+          "lon": 78.137,
+          "lat": 8.537,
+          "basis": "shaping"
+        },
+        {
           "lon": 78.116,
           "lat": 8.566,
           "basis": "gazetteer",
           "place": "Cail, south India",
           "ref": "Book 3, ch. 21",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 78.163,
+          "lat": 8.513,
+          "basis": "shaping"
+        },
+        {
+          "lon": 78.137,
+          "lat": 8.438,
+          "basis": "shaping"
+        },
+        {
+          "lon": 78.087,
+          "lat": 8.362,
+          "basis": "shaping"
         },
         {
           "lon": 77.9,
@@ -917,6 +1092,11 @@
           "basis": "shaping"
         },
         {
+          "lon": 76.563,
+          "lat": 8.862,
+          "basis": "shaping"
+        },
+        {
           "lon": 76.586,
           "lat": 8.885,
           "basis": "gazetteer",
@@ -926,6 +1106,11 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 76.563,
+          "lat": 8.862,
+          "basis": "shaping"
+        },
+        {
           "lon": 76.2,
           "lat": 8.9,
           "basis": "shaping"
@@ -933,6 +1118,11 @@
         {
           "lon": 56.875,
           "lat": 26.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": 56.912,
+          "lat": 26.963,
           "basis": "shaping"
         },
         {
@@ -989,6 +1179,16 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 39.438,
+          "lat": 41.262,
+          "basis": "shaping"
+        },
+        {
+          "lon": 34.637,
+          "lat": 42.137,
+          "basis": "shaping"
+        },
+        {
           "lon": 32.875,
           "lat": 42.375,
           "basis": "shaping"
@@ -1017,13 +1217,88 @@
           "coordSource": "wikidata"
         },
         {
-          "lon": 26.67,
-          "lat": 40.41,
+          "lon": 28.363,
+          "lat": 40.762,
           "basis": "shaping"
         },
         {
-          "lon": 26.4,
-          "lat": 40.2,
+          "lon": 26.713,
+          "lat": 40.412,
+          "basis": "shaping"
+        },
+        {
+          "lon": 26.637,
+          "lat": 40.338,
+          "basis": "shaping"
+        },
+        {
+          "lon": 26.613,
+          "lat": 40.338,
+          "basis": "shaping"
+        },
+        {
+          "lon": 26.463,
+          "lat": 40.188,
+          "basis": "shaping"
+        },
+        {
+          "lon": 26.438,
+          "lat": 40.188,
+          "basis": "shaping"
+        },
+        {
+          "lon": 26.338,
+          "lat": 40.088,
+          "basis": "shaping"
+        },
+        {
+          "lon": 26.113,
+          "lat": 39.988,
+          "basis": "shaping"
+        },
+        {
+          "lon": 24.563,
+          "lat": 37.963,
+          "basis": "shaping"
+        },
+        {
+          "lon": 24.488,
+          "lat": 37.938,
+          "basis": "shaping"
+        },
+        {
+          "lon": 24.387,
+          "lat": 37.963,
+          "basis": "shaping"
+        },
+        {
+          "lon": 24.338,
+          "lat": 37.988,
+          "basis": "shaping"
+        },
+        {
+          "lon": 24.238,
+          "lat": 38.063,
+          "basis": "shaping"
+        },
+        {
+          "lon": 23.912,
+          "lat": 38.363,
+          "basis": "shaping"
+        },
+        {
+          "lon": 23.688,
+          "lat": 38.387,
+          "basis": "shaping"
+        },
+        {
+          "lon": 23.637,
+          "lat": 38.438,
+          "basis": "shaping"
+        },
+        {
+          "lon": 23.613,
+          "lat": 38.463,
           "basis": "shaping"
         },
         {
@@ -1035,13 +1310,53 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 23.662,
+          "lat": 38.412,
+          "basis": "shaping"
+        },
+        {
+          "lon": 23.688,
+          "lat": 38.387,
+          "basis": "shaping"
+        },
+        {
+          "lon": 23.938,
+          "lat": 38.338,
+          "basis": "shaping"
+        },
+        {
+          "lon": 24.088,
+          "lat": 38.188,
+          "basis": "shaping"
+        },
+        {
+          "lon": 24.088,
+          "lat": 37.738,
+          "basis": "shaping"
+        },
+        {
           "lon": 23.125,
           "lat": 36.375,
           "basis": "shaping"
         },
         {
+          "lon": 22.488,
+          "lat": 36.412,
+          "basis": "shaping"
+        },
+        {
+          "lon": 21.813,
+          "lat": 36.763,
+          "basis": "shaping"
+        },
+        {
           "lon": 20.875,
           "lat": 37.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": 18.438,
+          "lat": 40.287,
           "basis": "shaping"
         },
         {

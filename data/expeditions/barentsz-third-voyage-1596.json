@@ -85,6 +85,11 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": -1.187,
+          "lat": 59.963,
+          "basis": "shaping"
+        },
+        {
           "lon": 12.1,
           "lat": 69.4,
           "basis": "derived",
@@ -101,6 +106,11 @@
           "ref": "Gerrit de Veer, third voyage, 4 June"
         },
         {
+          "lon": 18.963,
+          "lat": 74.413,
+          "basis": "shaping"
+        },
+        {
           "lon": 19.047,
           "lat": 74.44,
           "basis": "gazetteer",
@@ -112,8 +122,28 @@
           "stop": true
         },
         {
+          "lon": 18.863,
+          "lat": 74.413,
+          "basis": "shaping"
+        },
+        {
+          "lon": 18.762,
+          "lat": 74.488,
+          "basis": "shaping"
+        },
+        {
           "lon": 10.125,
           "lat": 78.625,
+          "basis": "shaping"
+        },
+        {
+          "lon": 10.662,
+          "lat": 79.762,
+          "basis": "shaping"
+        },
+        {
+          "lon": 10.713,
+          "lat": 79.813,
           "basis": "shaping"
         },
         {
@@ -124,6 +154,11 @@
           "date": "1596-06-19",
           "note": "The account's sum gives 80 degrees 11 minutes; the Hakluyt editor corrects it to 79 degrees 49 minutes. Longitude placed off north-west Spitsbergen.",
           "ref": "Gerrit de Veer, third voyage, 19 June and editor's note"
+        },
+        {
+          "lon": 10.563,
+          "lat": 79.738,
+          "basis": "shaping"
         },
         {
           "lon": 9.8,
@@ -150,6 +185,11 @@
           "ref": "Gerrit de Veer, third voyage, 30 June"
         },
         {
+          "lon": 18.963,
+          "lat": 74.413,
+          "basis": "shaping"
+        },
+        {
           "lon": 19.047,
           "lat": 74.44,
           "basis": "gazetteer",
@@ -159,6 +199,21 @@
           "ref": "Gerrit de Veer, third voyage, 1 July",
           "coordSource": "wikidata",
           "stop": true
+        },
+        {
+          "lon": 18.963,
+          "lat": 74.413,
+          "basis": "shaping"
+        },
+        {
+          "lon": 18.963,
+          "lat": 74.387,
+          "basis": "shaping"
+        },
+        {
+          "lon": 19.137,
+          "lat": 74.313,
+          "basis": "shaping"
         },
         {
           "lon": 28.7,
@@ -229,6 +284,16 @@
           "ref": "Gerrit de Veer, third voyage, 19-21 July and editor's note"
         },
         {
+          "lon": 67.088,
+          "lat": 77.038,
+          "basis": "shaping"
+        },
+        {
+          "lon": 68.488,
+          "lat": 77.012,
+          "basis": "shaping"
+        },
+        {
           "lon": 68.545,
           "lat": 76.952,
           "basis": "gazetteer",
@@ -236,6 +301,26 @@
           "date": "1596-08",
           "ref": "Gerrit de Veer, third voyage, August",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 68.887,
+          "lat": 76.813,
+          "basis": "shaping"
+        },
+        {
+          "lon": 68.988,
+          "lat": 76.713,
+          "basis": "shaping"
+        },
+        {
+          "lon": 68.913,
+          "lat": 76.563,
+          "basis": "shaping"
+        },
+        {
+          "lon": 68.863,
+          "lat": 76.512,
+          "basis": "shaping"
         },
         {
           "lon": 68.262,
@@ -268,6 +353,26 @@
           "stop": true
         },
         {
+          "lon": 68.887,
+          "lat": 76.538,
+          "basis": "shaping"
+        },
+        {
+          "lon": 68.913,
+          "lat": 76.563,
+          "basis": "shaping"
+        },
+        {
+          "lon": 68.988,
+          "lat": 76.713,
+          "basis": "shaping"
+        },
+        {
+          "lon": 68.713,
+          "lat": 76.963,
+          "basis": "shaping"
+        },
+        {
           "lon": 68.545,
           "lat": 76.952,
           "basis": "gazetteer",
@@ -275,6 +380,16 @@
           "date": "1597-06-15",
           "ref": "Gerrit de Veer, third voyage, 15 June",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 67.663,
+          "lat": 77.038,
+          "basis": "shaping"
+        },
+        {
+          "lon": 66.813,
+          "lat": 76.963,
+          "basis": "shaping"
         },
         {
           "lon": 66.8,
@@ -285,6 +400,11 @@
           "note": "Barentsz died in the boats on the north coast; the position is estimated, between the Orange Islands and Cape Nassau.",
           "ref": "Gerrit de Veer, third voyage, 20 June",
           "stop": true
+        },
+        {
+          "lon": 59.262,
+          "lat": 76.063,
+          "basis": "shaping"
         },
         {
           "lon": 57.8,
@@ -311,6 +431,16 @@
           "date": "1597-07-24",
           "note": "Latitude 73 degrees 10 minutes from the account; longitude placed just off the coast.",
           "ref": "Gerrit de Veer, third voyage, 24 July"
+        },
+        {
+          "lon": 51.412,
+          "lat": 71.938,
+          "basis": "shaping"
+        },
+        {
+          "lon": 51.412,
+          "lat": 71.762,
+          "basis": "shaping"
         },
         {
           "lon": 51.625,
@@ -341,6 +471,11 @@
           "ref": "Gerrit de Veer, third voyage, early August and editor's note"
         },
         {
+          "lon": 54.262,
+          "lat": 69.113,
+          "basis": "shaping"
+        },
+        {
           "lon": 45.125,
           "lat": 69.875,
           "basis": "shaping"
@@ -355,6 +490,11 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 34.113,
+          "lat": 69.363,
+          "basis": "shaping"
+        },
+        {
           "lon": 34.067,
           "lat": 69.35,
           "basis": "gazetteer",
@@ -362,6 +502,26 @@
           "date": "1597-08-25",
           "ref": "Gerrit de Veer, third voyage, 25 August",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 33.512,
+          "lat": 69.313,
+          "basis": "shaping"
+        },
+        {
+          "lon": 33.338,
+          "lat": 69.137,
+          "basis": "shaping"
+        },
+        {
+          "lon": 33.188,
+          "lat": 69.088,
+          "basis": "shaping"
+        },
+        {
+          "lon": 33.012,
+          "lat": 68.913,
+          "basis": "shaping"
         },
         {
           "lon": 33.02,
@@ -392,8 +552,58 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 33.162,
+          "lat": 69.063,
+          "basis": "shaping"
+        },
+        {
+          "lon": 33.188,
+          "lat": 69.088,
+          "basis": "shaping"
+        },
+        {
+          "lon": 33.238,
+          "lat": 69.088,
+          "basis": "shaping"
+        },
+        {
+          "lon": 33.262,
+          "lat": 69.113,
+          "basis": "shaping"
+        },
+        {
+          "lon": 33.338,
+          "lat": 69.137,
+          "basis": "shaping"
+        },
+        {
+          "lon": 33.387,
+          "lat": 69.188,
+          "basis": "shaping"
+        },
+        {
+          "lon": 33.463,
+          "lat": 69.363,
+          "basis": "shaping"
+        },
+        {
+          "lon": 33.488,
+          "lat": 69.413,
+          "basis": "shaping"
+        },
+        {
+          "lon": 32.063,
+          "lat": 70.313,
+          "basis": "shaping"
+        },
+        {
           "lon": 30.125,
           "lat": 71.375,
+          "basis": "shaping"
+        },
+        {
+          "lon": 20.813,
+          "lat": 70.813,
           "basis": "shaping"
         },
         {
@@ -402,8 +612,23 @@
           "basis": "shaping"
         },
         {
+          "lon": 4.563,
+          "lat": 61.387,
+          "basis": "shaping"
+        },
+        {
           "lon": 4.125,
           "lat": 60.625,
+          "basis": "shaping"
+        },
+        {
+          "lon": 4.512,
+          "lat": 52.387,
+          "basis": "shaping"
+        },
+        {
+          "lon": 4.537,
+          "lat": 52.387,
           "basis": "shaping"
         },
         {

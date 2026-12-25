@@ -82,6 +82,26 @@
           "stop": true
         },
         {
+          "lon": 158.638,
+          "lat": 52.988,
+          "basis": "shaping"
+        },
+        {
+          "lon": 158.638,
+          "lat": 52.963,
+          "basis": "shaping"
+        },
+        {
+          "lon": 158.688,
+          "lat": 52.912,
+          "basis": "shaping"
+        },
+        {
+          "lon": 158.738,
+          "lat": 52.887,
+          "basis": "shaping"
+        },
+        {
           "lon": 166.018,
           "lat": 49.867,
           "basis": "derived",
@@ -195,6 +215,21 @@
           "ref": "Golder, Bering's Voyages vol. 1 (1922), St Peter report and log, early July"
         },
         {
+          "lon": -144.437,
+          "lat": 59.863,
+          "basis": "shaping"
+        },
+        {
+          "lon": -144.387,
+          "lat": 59.887,
+          "basis": "shaping"
+        },
+        {
+          "lon": -144.362,
+          "lat": 59.912,
+          "basis": "shaping"
+        },
+        {
           "lon": -144.368,
           "lat": 59.934,
           "basis": "gazetteer",
@@ -224,6 +259,36 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": -144.362,
+          "lat": 59.912,
+          "basis": "shaping"
+        },
+        {
+          "lon": -144.387,
+          "lat": 59.887,
+          "basis": "shaping"
+        },
+        {
+          "lon": -144.562,
+          "lat": 59.787,
+          "basis": "shaping"
+        },
+        {
+          "lon": -153.362,
+          "lat": 56.963,
+          "basis": "shaping"
+        },
+        {
+          "lon": -153.987,
+          "lat": 56.738,
+          "basis": "shaping"
+        },
+        {
+          "lon": -154.662,
+          "lat": 56.588,
+          "basis": "shaping"
+        },
+        {
           "lon": -154.875,
           "lat": 56.375,
           "basis": "shaping"
@@ -238,6 +303,21 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": -159.862,
+          "lat": 55.113,
+          "basis": "shaping"
+        },
+        {
+          "lon": -159.912,
+          "lat": 55.063,
+          "basis": "shaping"
+        },
+        {
+          "lon": -159.987,
+          "lat": 55.012,
+          "basis": "shaping"
+        },
+        {
           "lon": -160.154,
           "lat": 54.953,
           "basis": "gazetteer",
@@ -249,6 +329,36 @@
           "stop": true
         },
         {
+          "lon": -160.137,
+          "lat": 54.938,
+          "basis": "shaping"
+        },
+        {
+          "lon": -160.162,
+          "lat": 54.912,
+          "basis": "shaping"
+        },
+        {
+          "lon": -164.662,
+          "lat": 54.363,
+          "basis": "shaping"
+        },
+        {
+          "lon": -167.487,
+          "lat": 54.113,
+          "basis": "shaping"
+        },
+        {
+          "lon": -176.137,
+          "lat": 51.963,
+          "basis": "shaping"
+        },
+        {
+          "lon": -176.587,
+          "lat": 51.838,
+          "basis": "shaping"
+        },
+        {
           "lon": -176.64,
           "lat": 51.784,
           "basis": "gazetteer",
@@ -256,6 +366,36 @@
           "date": "1741-09-24",
           "ref": "Golder, Bering's Voyages vol. 1 (1922), St Peter report and log, 24 September",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": -176.537,
+          "lat": 51.887,
+          "basis": "shaping"
+        },
+        {
+          "lon": -176.512,
+          "lat": 51.938,
+          "basis": "shaping"
+        },
+        {
+          "lon": -176.587,
+          "lat": 52.012,
+          "basis": "shaping"
+        },
+        {
+          "lon": 177.538,
+          "lat": 52.113,
+          "basis": "shaping"
+        },
+        {
+          "lon": 177.438,
+          "lat": 52.012,
+          "basis": "shaping"
+        },
+        {
+          "lon": 177.438,
+          "lat": 51.988,
+          "basis": "shaping"
         },
         {
           "lon": 177.46,
@@ -267,6 +407,11 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 177.238,
+          "lat": 52.188,
+          "basis": "shaping"
+        },
+        {
           "lon": 175.925,
           "lat": 52.358,
           "basis": "gazetteer",
@@ -274,6 +419,21 @@
           "date": "1741-10-28",
           "ref": "Golder, Bering's Voyages vol. 1 (1922), St Peter report and log, 28 October",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 166.587,
+          "lat": 54.688,
+          "basis": "shaping"
+        },
+        {
+          "lon": 166.238,
+          "lat": 54.887,
+          "basis": "shaping"
+        },
+        {
+          "lon": 166.188,
+          "lat": 54.938,
+          "basis": "shaping"
         },
         {
           "lon": 166.25,
@@ -307,8 +467,18 @@
           "stop": true
         },
         {
+          "lon": 159.888,
+          "lat": 53.088,
+          "basis": "shaping"
+        },
+        {
           "lon": 158.625,
           "lat": 52.875,
+          "basis": "shaping"
+        },
+        {
+          "lon": 158.638,
+          "lat": 52.988,
           "basis": "shaping"
         },
         {
@@ -455,12 +625,32 @@
           "ref": "Golder, vol. 1, St Paul journal, 16 July"
         },
         {
+          "lon": -134.762,
+          "lat": 56.213,
+          "basis": "shaping"
+        },
+        {
+          "lon": -135.837,
+          "lat": 57.037,
+          "basis": "shaping"
+        },
+        {
           "lon": -136.37,
           "lat": 57.65,
           "basis": "derived",
           "date": "1741-07-17",
           "note": "Latitude as printed in the St Paul journal. Its longitude is dead reckoning east of the Vaua lighthouse at Avacha, which fell behind by up to 12 degrees; corrected here by interpolating the error between landfalls.",
           "ref": "Golder, vol. 1, St Paul journal, 17 July"
+        },
+        {
+          "lon": -136.437,
+          "lat": 57.887,
+          "basis": "shaping"
+        },
+        {
+          "lon": -136.412,
+          "lat": 57.912,
+          "basis": "shaping"
         },
         {
           "lon": -136.376,
@@ -490,6 +680,21 @@
           "date": "1741-07-26",
           "ref": "Golder, Bering's Voyages vol. 1 (1922), St Paul log, 26 July",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": -136.412,
+          "lat": 57.912,
+          "basis": "shaping"
+        },
+        {
+          "lon": -136.437,
+          "lat": 57.887,
+          "basis": "shaping"
+        },
+        {
+          "lon": -136.512,
+          "lat": 57.887,
+          "basis": "shaping"
         },
         {
           "lon": -140.293,
@@ -756,6 +961,31 @@
           "ref": "Golder, vol. 1, St Paul journal, 8 September"
         },
         {
+          "lon": -176.437,
+          "lat": 51.713,
+          "basis": "shaping"
+        },
+        {
+          "lon": -176.412,
+          "lat": 51.738,
+          "basis": "shaping"
+        },
+        {
+          "lon": -176.437,
+          "lat": 51.838,
+          "basis": "shaping"
+        },
+        {
+          "lon": -176.462,
+          "lat": 51.863,
+          "basis": "shaping"
+        },
+        {
+          "lon": -176.562,
+          "lat": 51.863,
+          "basis": "shaping"
+        },
+        {
           "lon": -176.64,
           "lat": 51.784,
           "basis": "gazetteer",
@@ -765,6 +995,26 @@
           "ref": "Golder, Bering's Voyages vol. 1 (1922), St Paul log, 9-10 September",
           "coordSource": "wikidata",
           "stop": true
+        },
+        {
+          "lon": -176.562,
+          "lat": 51.863,
+          "basis": "shaping"
+        },
+        {
+          "lon": -176.462,
+          "lat": 51.863,
+          "basis": "shaping"
+        },
+        {
+          "lon": -176.412,
+          "lat": 51.787,
+          "basis": "shaping"
+        },
+        {
+          "lon": -176.412,
+          "lat": 51.738,
+          "basis": "shaping"
         },
         {
           "lon": -177.569,
@@ -815,6 +1065,31 @@
           "ref": "Golder, vol. 1, St Paul journal, 21 September"
         },
         {
+          "lon": 172.462,
+          "lat": 52.938,
+          "basis": "shaping"
+        },
+        {
+          "lon": 172.563,
+          "lat": 53.037,
+          "basis": "shaping"
+        },
+        {
+          "lon": 172.888,
+          "lat": 53.037,
+          "basis": "shaping"
+        },
+        {
+          "lon": 172.913,
+          "lat": 53.012,
+          "basis": "shaping"
+        },
+        {
+          "lon": 172.913,
+          "lat": 52.938,
+          "basis": "shaping"
+        },
+        {
           "lon": 172.909,
           "lat": 52.903,
           "basis": "gazetteer",
@@ -822,6 +1097,11 @@
           "date": "1741-09-22",
           "ref": "Golder, Bering's Voyages vol. 1 (1922), St Paul log, about 22 September",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 172.587,
+          "lat": 52.813,
+          "basis": "shaping"
         },
         {
           "lon": 172.711,
@@ -910,6 +1190,26 @@
           "date": "1741-10-06",
           "note": "Latitude as printed in the St Paul journal. Its longitude is dead reckoning east of the Vaua lighthouse at Avacha, which fell behind by up to 12 degrees; corrected here by interpolating the error between landfalls.",
           "ref": "Golder, vol. 1, St Paul journal, 6 October"
+        },
+        {
+          "lon": 158.738,
+          "lat": 52.887,
+          "basis": "shaping"
+        },
+        {
+          "lon": 158.688,
+          "lat": 52.912,
+          "basis": "shaping"
+        },
+        {
+          "lon": 158.638,
+          "lat": 52.963,
+          "basis": "shaping"
+        },
+        {
+          "lon": 158.638,
+          "lat": 52.988,
+          "basis": "shaping"
         },
         {
           "lon": 158.65,

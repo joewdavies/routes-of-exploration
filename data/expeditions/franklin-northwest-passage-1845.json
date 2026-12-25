@@ -121,22 +121,27 @@
           "coordSource": "wikidata"
         },
         {
-          "lon": 1.0,
+          "lon": 0.613,
+          "lat": 51.488,
+          "basis": "shaping"
+        },
+        {
+          "lon": 1,
           "lat": 51.55,
           "basis": "shaping"
         },
         {
-          "lon": 2.0,
-          "lat": 52.0,
+          "lon": 2,
+          "lat": 52,
           "basis": "shaping"
         },
         {
-          "lon": 2.0,
+          "lon": 2,
           "lat": 53.5,
           "basis": "shaping"
         },
         {
-          "lon": -1.0,
+          "lon": -1,
           "lat": 57.5,
           "basis": "shaping"
         },
@@ -167,13 +172,13 @@
           "coordSource": "wikidata"
         },
         {
-          "lon": -54.0,
-          "lat": 61.0,
+          "lon": -54,
+          "lat": 61,
           "basis": "shaping"
         },
         {
-          "lon": -56.0,
-          "lat": 66.0,
+          "lon": -56,
+          "lat": 66,
           "basis": "shaping"
         },
         {
@@ -182,8 +187,8 @@
           "basis": "shaping"
         },
         {
-          "lon": -52.0,
-          "lat": 69.0,
+          "lon": -52,
+          "lat": 69,
           "basis": "gazetteer",
           "date": "1845-07-04",
           "place": "Whalefish Islands, Disko Bay",
@@ -204,12 +209,12 @@
           "basis": "shaping"
         },
         {
-          "lon": -60.0,
-          "lat": 73.0,
+          "lon": -60,
+          "lat": 73,
           "basis": "shaping"
         },
         {
-          "lon": -61.0,
+          "lon": -61,
           "lat": 75.75,
           "basis": "gazetteer",
           "date": "1845-07",
@@ -229,7 +234,7 @@
       "source": "mcclintock",
       "waypoints": [
         {
-          "lon": -61.0,
+          "lon": -61,
           "lat": 75.75,
           "basis": "gazetteer",
           "date": "1845-07",
@@ -241,12 +246,12 @@
           "coordSource": "wikidata"
         },
         {
-          "lon": -72.0,
+          "lon": -72,
           "lat": 74.5,
           "basis": "shaping"
         },
         {
-          "lon": -84.0,
+          "lon": -84,
           "lat": 74.217,
           "basis": "gazetteer",
           "date": "1845",
@@ -256,7 +261,7 @@
           "coordSource": "wikidata"
         },
         {
-          "lon": -89.0,
+          "lon": -89,
           "lat": 74.3,
           "basis": "shaping"
         },
@@ -266,8 +271,8 @@
           "basis": "shaping"
         },
         {
-          "lon": -93.0,
-          "lat": 75.0,
+          "lon": -93,
+          "lat": 75,
           "basis": "gazetteer",
           "date": "1845",
           "place": "Wellington Channel",
@@ -282,17 +287,67 @@
           "basis": "shaping"
         },
         {
-          "lon": -93.5,
-          "lat": 76.4,
+          "lon": -95.362,
+          "lat": 76.262,
           "basis": "shaping"
         },
         {
-          "lon": -95.0,
-          "lat": 77.0,
+          "lon": -96.937,
+          "lat": 76.762,
+          "basis": "shaping"
+        },
+        {
+          "lon": -96.812,
+          "lat": 76.963,
+          "basis": "shaping"
+        },
+        {
+          "lon": -96.637,
+          "lat": 77.088,
+          "basis": "shaping"
+        },
+        {
+          "lon": -95.937,
+          "lat": 77.088,
+          "basis": "shaping"
+        },
+        {
+          "lon": -95.012,
+          "lat": 77.038,
+          "basis": "shaping"
+        },
+        {
+          "lon": -95,
+          "lat": 77,
           "basis": "derived",
           "date": "1845",
           "note": "The record gives only latitude 77° N; longitude estimated in the channel north of Cornwallis Island.",
           "ref": "Victory Point record, McClintock ch. XV"
+        },
+        {
+          "lon": -95.687,
+          "lat": 77.088,
+          "basis": "shaping"
+        },
+        {
+          "lon": -95.762,
+          "lat": 77.088,
+          "basis": "shaping"
+        },
+        {
+          "lon": -96.737,
+          "lat": 77.038,
+          "basis": "shaping"
+        },
+        {
+          "lon": -96.937,
+          "lat": 76.813,
+          "basis": "shaping"
+        },
+        {
+          "lon": -96.937,
+          "lat": 76.762,
+          "basis": "shaping"
         },
         {
           "lon": -96.9,
@@ -303,8 +358,23 @@
           "ref": "Victory Point record, McClintock ch. XV"
         },
         {
+          "lon": -97.037,
+          "lat": 75.463,
+          "basis": "shaping"
+        },
+        {
+          "lon": -96.337,
+          "lat": 74.738,
+          "basis": "shaping"
+        },
+        {
           "lon": -96.3,
           "lat": 74.6,
+          "basis": "shaping"
+        },
+        {
+          "lon": -94.862,
+          "lat": 74.463,
           "basis": "shaping"
         },
         {
@@ -315,6 +385,11 @@
         {
           "lon": -92.3,
           "lat": 74.5,
+          "basis": "shaping"
+        },
+        {
+          "lon": -91.712,
+          "lat": 74.713,
           "basis": "shaping"
         },
         {
@@ -346,7 +421,7 @@
           "ref": "Victory Point record, McClintock ch. XV, 74°43′28″ N, 91°39′15″ W"
         },
         {
-          "lon": -96.0,
+          "lon": -96,
           "lat": 74.2,
           "basis": "derived",
           "date": "1846",
@@ -355,7 +430,7 @@
         },
         {
           "lon": -96.5,
-          "lat": 73.0,
+          "lat": 73,
           "basis": "gazetteer",
           "date": "1846",
           "place": "Peel Sound",
@@ -363,6 +438,11 @@
           "ref": "McClintock, ch. XV (route inferred)",
           "source": "mcclintock",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": -96.412,
+          "lat": 72.512,
+          "basis": "shaping"
         },
         {
           "lon": -96.5,
@@ -577,13 +657,18 @@
           "basis": "shaping"
         },
         {
-          "lon": -100.0,
-          "lat": 69.0,
+          "lon": -100,
+          "lat": 69,
           "basis": "shaping"
         },
         {
           "lon": -99.5,
           "lat": 68.75,
+          "basis": "shaping"
+        },
+        {
+          "lon": -99.087,
+          "lat": 68.838,
           "basis": "shaping"
         },
         {
@@ -622,8 +707,8 @@
           "basis": "shaping"
         },
         {
-          "lon": -101.0,
-          "lat": 69.0,
+          "lon": -101,
+          "lat": 69,
           "basis": "shaping"
         },
         {

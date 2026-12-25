@@ -198,6 +198,11 @@
           "ref": "Journal, 12 September 1768"
         },
         {
+          "lon": -16.887,
+          "lat": 32.612,
+          "basis": "shaping"
+        },
+        {
           "lon": -16.917,
           "lat": 32.65,
           "basis": "gazetteer",
@@ -454,6 +459,21 @@
           "ref": "Journal, 11 November 1768"
         },
         {
+          "lon": -43.088,
+          "lat": -22.987,
+          "basis": "shaping"
+        },
+        {
+          "lon": -43.162,
+          "lat": -22.912,
+          "basis": "shaping"
+        },
+        {
+          "lon": -43.187,
+          "lat": -22.912,
+          "basis": "shaping"
+        },
+        {
           "lon": -43.206,
           "lat": -22.911,
           "basis": "gazetteer",
@@ -480,6 +500,11 @@
           "coordSource": "wikidata",
           "date": "1768-12-07",
           "ref": "Journal, 7 December 1768"
+        },
+        {
+          "lon": -43.162,
+          "lat": -22.963,
+          "basis": "shaping"
         },
         {
           "lon": -42.27,
@@ -687,6 +712,11 @@
           "ref": "Journal, 15 January 1769",
           "stop": true,
           "note": "Wood and water in Tierra del Fuego. Two of Banks's servants die of cold on an excursion ashore."
+        },
+        {
+          "lon": -65.312,
+          "lat": -54.887,
+          "basis": "shaping"
         },
         {
           "lon": -70.02,
@@ -1074,6 +1104,11 @@
           "ref": "Journal, 11 April 1769"
         },
         {
+          "lon": -149.462,
+          "lat": -17.463,
+          "basis": "shaping"
+        },
+        {
           "lon": -149.5,
           "lat": -17.5,
           "basis": "gazetteer",
@@ -1112,6 +1147,11 @@
           "ref": "Journal, 16 July 1769"
         },
         {
+          "lon": -151.412,
+          "lat": -16.787,
+          "basis": "shaping"
+        },
+        {
           "lon": -151.44,
           "lat": -16.82,
           "basis": "gazetteer",
@@ -1121,6 +1161,21 @@
           "ref": "Journal, 20 July 1769",
           "stop": true,
           "note": "Tupaia's home island, where the ship anchors."
+        },
+        {
+          "lon": -151.412,
+          "lat": -16.787,
+          "basis": "shaping"
+        },
+        {
+          "lon": -151.387,
+          "lat": -16.787,
+          "basis": "shaping"
+        },
+        {
+          "lon": -151.337,
+          "lat": -16.838,
+          "basis": "shaping"
         },
         {
           "lon": -151.68,
@@ -1452,6 +1507,16 @@
           "ref": "Journal, 7 October 1769"
         },
         {
+          "lon": 178.038,
+          "lat": -38.737,
+          "basis": "shaping"
+        },
+        {
+          "lon": 178.013,
+          "lat": -38.712,
+          "basis": "shaping"
+        },
+        {
           "lon": 177.991,
           "lat": -38.716,
           "basis": "gazetteer",
@@ -1480,6 +1545,16 @@
           "ref": "Journal, 11 October 1769"
         },
         {
+          "lon": 177.988,
+          "lat": -39.187,
+          "basis": "shaping"
+        },
+        {
+          "lon": 177.888,
+          "lat": -39.287,
+          "basis": "shaping"
+        },
+        {
           "lon": 177.867,
           "lat": -39.29,
           "basis": "gazetteer",
@@ -1499,6 +1574,21 @@
           "note": "Māori seize Taiata from alongside; he escapes after the ship opens fire."
         },
         {
+          "lon": 177.113,
+          "lat": -39.637,
+          "basis": "shaping"
+        },
+        {
+          "lon": 177.138,
+          "lat": -39.662,
+          "basis": "shaping"
+        },
+        {
+          "lon": 176.837,
+          "lat": -40.262,
+          "basis": "shaping"
+        },
+        {
           "lon": 176.618,
           "lat": -40.49,
           "basis": "gazetteer",
@@ -1506,6 +1596,11 @@
           "coordSource": "wikidata",
           "date": "1769-10-17",
           "ref": "Journal, 17 October 1769"
+        },
+        {
+          "lon": 178.388,
+          "lat": -38.787,
+          "basis": "shaping"
         },
         {
           "lon": 178.375,
@@ -1522,6 +1617,11 @@
           "ref": "Journal, 23 October 1769"
         },
         {
+          "lon": 178.363,
+          "lat": -38.337,
+          "basis": "shaping"
+        },
+        {
           "lon": 178.55,
           "lat": -37.691,
           "basis": "gazetteer",
@@ -1529,6 +1629,26 @@
           "coordSource": "wikidata",
           "date": "1769-10-31",
           "ref": "Journal, 31 October 1769"
+        },
+        {
+          "lon": 178.538,
+          "lat": -37.662,
+          "basis": "shaping"
+        },
+        {
+          "lon": 178.363,
+          "lat": -37.562,
+          "basis": "shaping"
+        },
+        {
+          "lon": 178.238,
+          "lat": -37.537,
+          "basis": "shaping"
+        },
+        {
+          "lon": 178.188,
+          "lat": -37.537,
+          "basis": "shaping"
         },
         {
           "lon": 178.17,
@@ -1546,6 +1666,21 @@
           "ref": "Journal, 2 November 1769"
         },
         {
+          "lon": 175.837,
+          "lat": -36.812,
+          "basis": "shaping"
+        },
+        {
+          "lon": 175.813,
+          "lat": -36.812,
+          "basis": "shaping"
+        },
+        {
+          "lon": 175.788,
+          "lat": -36.812,
+          "basis": "shaping"
+        },
+        {
           "lon": 175.743,
           "lat": -36.81,
           "basis": "gazetteer",
@@ -1555,6 +1690,26 @@
           "ref": "Journal, 4 November 1769",
           "stop": true,
           "note": "Observes a transit of Mercury here and studies a fortified village."
+        },
+        {
+          "lon": 175.788,
+          "lat": -36.762,
+          "basis": "shaping"
+        },
+        {
+          "lon": 175.788,
+          "lat": -36.737,
+          "basis": "shaping"
+        },
+        {
+          "lon": 175.488,
+          "lat": -36.462,
+          "basis": "shaping"
+        },
+        {
+          "lon": 175.462,
+          "lat": -36.462,
+          "basis": "shaping"
         },
         {
           "lon": 175.345,
@@ -1660,6 +1815,31 @@
           "ref": "Journal, 13 January 1770"
         },
         {
+          "lon": 173.988,
+          "lat": -40.712,
+          "basis": "shaping"
+        },
+        {
+          "lon": 174.313,
+          "lat": -41.037,
+          "basis": "shaping"
+        },
+        {
+          "lon": 174.288,
+          "lat": -41.087,
+          "basis": "shaping"
+        },
+        {
+          "lon": 174.263,
+          "lat": -41.112,
+          "basis": "shaping"
+        },
+        {
+          "lon": 174.138,
+          "lat": -41.237,
+          "basis": "shaping"
+        },
+        {
           "lon": 174.016,
           "lat": -41.25,
           "basis": "gazetteer",
@@ -1671,6 +1851,36 @@
           "note": "Careens and waters the ship. Cook sees the strait that now bears his name."
         },
         {
+          "lon": 174.188,
+          "lat": -41.212,
+          "basis": "shaping"
+        },
+        {
+          "lon": 174.263,
+          "lat": -41.137,
+          "basis": "shaping"
+        },
+        {
+          "lon": 174.313,
+          "lat": -41.087,
+          "basis": "shaping"
+        },
+        {
+          "lon": 174.363,
+          "lat": -41.087,
+          "basis": "shaping"
+        },
+        {
+          "lon": 174.388,
+          "lat": -41.087,
+          "basis": "shaping"
+        },
+        {
+          "lon": 174.863,
+          "lat": -41.512,
+          "basis": "shaping"
+        },
+        {
           "lon": 175.273,
           "lat": -41.612,
           "basis": "gazetteer",
@@ -1678,6 +1888,16 @@
           "coordSource": "wikidata",
           "date": "1770-02-08",
           "ref": "Journal, 8 February 1770"
+        },
+        {
+          "lon": 175.313,
+          "lat": -41.637,
+          "basis": "shaping"
+        },
+        {
+          "lon": 176.313,
+          "lat": -41.062,
+          "basis": "shaping"
         },
         {
           "lon": 176.875,
@@ -1795,6 +2015,16 @@
           "place": "South Cape of New Zealand"
         },
         {
+          "lon": 167.563,
+          "lat": -47.287,
+          "basis": "shaping"
+        },
+        {
+          "lon": 167.337,
+          "lat": -46.937,
+          "basis": "shaping"
+        },
+        {
           "lon": 167.18,
           "lat": -46.4,
           "basis": "logged",
@@ -1809,6 +2039,16 @@
           "ref": "Journal, 12 March 1770"
         },
         {
+          "lon": 166.462,
+          "lat": -45.812,
+          "basis": "shaping"
+        },
+        {
+          "lon": 166.513,
+          "lat": -45.762,
+          "basis": "shaping"
+        },
+        {
           "lon": 166.593,
           "lat": -45.766,
           "basis": "gazetteer",
@@ -1816,6 +2056,26 @@
           "coordSource": "wikidata",
           "date": "1770-03-14",
           "ref": "Journal, 14 March 1770"
+        },
+        {
+          "lon": 166.513,
+          "lat": -45.687,
+          "basis": "shaping"
+        },
+        {
+          "lon": 166.513,
+          "lat": -45.662,
+          "basis": "shaping"
+        },
+        {
+          "lon": 166.788,
+          "lat": -45.362,
+          "basis": "shaping"
+        },
+        {
+          "lon": 166.888,
+          "lat": -45.212,
+          "basis": "shaping"
         },
         {
           "lon": 167.875,
@@ -1832,6 +2092,16 @@
           "ref": "Journal, 17 March 1770"
         },
         {
+          "lon": 172.313,
+          "lat": -40.687,
+          "basis": "shaping"
+        },
+        {
+          "lon": 172.638,
+          "lat": -40.487,
+          "basis": "shaping"
+        },
+        {
           "lon": 172.685,
           "lat": -40.498,
           "basis": "gazetteer",
@@ -1839,6 +2109,21 @@
           "coordSource": "wikidata",
           "date": "1770-03-23",
           "ref": "Journal, 23 March 1770"
+        },
+        {
+          "lon": 173.238,
+          "lat": -40.737,
+          "basis": "shaping"
+        },
+        {
+          "lon": 173.813,
+          "lat": -40.937,
+          "basis": "shaping"
+        },
+        {
+          "lon": 173.863,
+          "lat": -40.937,
+          "basis": "shaping"
         },
         {
           "lon": 173.857,
@@ -1866,6 +2151,21 @@
           "coordSource": "wikidata",
           "date": "1770-03-31",
           "ref": "Journal, 31 March 1770"
+        },
+        {
+          "lon": 173.837,
+          "lat": -40.937,
+          "basis": "shaping"
+        },
+        {
+          "lon": 172.988,
+          "lat": -40.737,
+          "basis": "shaping"
+        },
+        {
+          "lon": 172.738,
+          "lat": -40.487,
+          "basis": "shaping"
         },
         {
           "lon": 163.27,
@@ -1906,6 +2206,16 @@
           "note": "First sight of south-eastern Australia."
         },
         {
+          "lon": 149.813,
+          "lat": -37.662,
+          "basis": "shaping"
+        },
+        {
+          "lon": 149.938,
+          "lat": -37.537,
+          "basis": "shaping"
+        },
+        {
           "lon": 149.967,
           "lat": -37.5,
           "basis": "gazetteer",
@@ -1913,6 +2223,21 @@
           "coordSource": "wikidata",
           "date": "1770-04-20",
           "ref": "Journal, 20 April 1770"
+        },
+        {
+          "lon": 150.138,
+          "lat": -36.812,
+          "basis": "shaping"
+        },
+        {
+          "lon": 150.138,
+          "lat": -36.312,
+          "basis": "shaping"
+        },
+        {
+          "lon": 150.113,
+          "lat": -36.287,
+          "basis": "shaping"
         },
         {
           "lon": 150.08,
@@ -1923,11 +2248,36 @@
           "place": "Mount Dromedary"
         },
         {
+          "lon": 150.113,
+          "lat": -36.287,
+          "basis": "shaping"
+        },
+        {
+          "lon": 150.163,
+          "lat": -36.262,
+          "basis": "shaping"
+        },
+        {
           "lon": 151.15,
           "lat": -35.17,
           "basis": "logged",
           "date": "1770-04-24",
           "ref": "Journal, 24 April 1770"
+        },
+        {
+          "lon": 151.238,
+          "lat": -34.037,
+          "basis": "shaping"
+        },
+        {
+          "lon": 151.212,
+          "lat": -34.012,
+          "basis": "shaping"
+        },
+        {
+          "lon": 151.188,
+          "lat": -34.012,
+          "basis": "shaping"
         },
         {
           "lon": 151.183,
@@ -1941,6 +2291,26 @@
           "note": "Two men oppose the landing; Cook's party fires on them. Banks and Solander collect plants."
         },
         {
+          "lon": 151.212,
+          "lat": -34.012,
+          "basis": "shaping"
+        },
+        {
+          "lon": 151.263,
+          "lat": -34.012,
+          "basis": "shaping"
+        },
+        {
+          "lon": 151.313,
+          "lat": -33.937,
+          "basis": "shaping"
+        },
+        {
+          "lon": 151.313,
+          "lat": -33.912,
+          "basis": "shaping"
+        },
+        {
           "lon": 151.233,
           "lat": -33.858,
           "basis": "gazetteer",
@@ -1948,6 +2318,26 @@
           "coordSource": "wikidata",
           "date": "1770-05-06",
           "ref": "Journal, 6 May 1770"
+        },
+        {
+          "lon": 151.288,
+          "lat": -33.887,
+          "basis": "shaping"
+        },
+        {
+          "lon": 151.337,
+          "lat": -33.862,
+          "basis": "shaping"
+        },
+        {
+          "lon": 151.363,
+          "lat": -33.687,
+          "basis": "shaping"
+        },
+        {
+          "lon": 151.337,
+          "lat": -33.562,
+          "basis": "shaping"
         },
         {
           "lon": 151.333,
@@ -1959,6 +2349,31 @@
           "ref": "Journal, 7 May 1770"
         },
         {
+          "lon": 151.388,
+          "lat": -33.562,
+          "basis": "shaping"
+        },
+        {
+          "lon": 151.438,
+          "lat": -33.537,
+          "basis": "shaping"
+        },
+        {
+          "lon": 152.212,
+          "lat": -32.737,
+          "basis": "shaping"
+        },
+        {
+          "lon": 152.163,
+          "lat": -32.687,
+          "basis": "shaping"
+        },
+        {
+          "lon": 152.138,
+          "lat": -32.687,
+          "basis": "shaping"
+        },
+        {
           "lon": 152.124,
           "lat": -32.699,
           "basis": "gazetteer",
@@ -1966,6 +2381,16 @@
           "coordSource": "wikidata",
           "date": "1770-05-11",
           "ref": "Journal, 11 May 1770"
+        },
+        {
+          "lon": 152.138,
+          "lat": -32.687,
+          "basis": "shaping"
+        },
+        {
+          "lon": 152.188,
+          "lat": -32.687,
+          "basis": "shaping"
         },
         {
           "lon": 152.35,
@@ -1987,6 +2412,11 @@
           "ref": "Journal, 11 May 1770"
         },
         {
+          "lon": 153.113,
+          "lat": -31.287,
+          "basis": "shaping"
+        },
+        {
           "lon": 153.375,
           "lat": -30.625,
           "basis": "shaping"
@@ -1999,6 +2429,11 @@
           "ref": "Journal, 13 May 1770"
         },
         {
+          "lon": 153.663,
+          "lat": -28.662,
+          "basis": "shaping"
+        },
+        {
           "lon": 153.638,
           "lat": -28.633,
           "basis": "gazetteer",
@@ -2008,6 +2443,21 @@
           "ref": "Journal, 15 May 1770"
         },
         {
+          "lon": 153.613,
+          "lat": -28.237,
+          "basis": "shaping"
+        },
+        {
+          "lon": 153.363,
+          "lat": -27.587,
+          "basis": "shaping"
+        },
+        {
+          "lon": 153.363,
+          "lat": -27.212,
+          "basis": "shaping"
+        },
+        {
           "lon": 153.4,
           "lat": -27.167,
           "basis": "gazetteer",
@@ -2015,6 +2465,41 @@
           "coordSource": "wikidata",
           "date": "1770-05-17",
           "ref": "Journal, 17 May 1770"
+        },
+        {
+          "lon": 153.388,
+          "lat": -27.187,
+          "basis": "shaping"
+        },
+        {
+          "lon": 153.337,
+          "lat": -27.162,
+          "basis": "shaping"
+        },
+        {
+          "lon": 153.337,
+          "lat": -27.062,
+          "basis": "shaping"
+        },
+        {
+          "lon": 153.388,
+          "lat": -27.013,
+          "basis": "shaping"
+        },
+        {
+          "lon": 153.413,
+          "lat": -26.987,
+          "basis": "shaping"
+        },
+        {
+          "lon": 153.438,
+          "lat": -26.987,
+          "basis": "shaping"
+        },
+        {
+          "lon": 153.462,
+          "lat": -27.013,
+          "basis": "shaping"
         },
         {
           "lon": 153.453,
@@ -2040,6 +2525,16 @@
           "basis": "shaping"
         },
         {
+          "lon": 153.388,
+          "lat": -24.963,
+          "basis": "shaping"
+        },
+        {
+          "lon": 153.313,
+          "lat": -24.763,
+          "basis": "shaping"
+        },
+        {
           "lon": 153.26,
           "lat": -24.7,
           "basis": "gazetteer",
@@ -2056,6 +2551,16 @@
           "coordSource": "wikidata",
           "date": "1770-05-23",
           "ref": "Journal, 23 May 1770"
+        },
+        {
+          "lon": 151.888,
+          "lat": -24.138,
+          "basis": "shaping"
+        },
+        {
+          "lon": 151.813,
+          "lat": -24.062,
+          "basis": "shaping"
         },
         {
           "lon": 151.236,
@@ -2076,12 +2581,42 @@
           "ref": "Journal, 27 May 1770"
         },
         {
+          "lon": 150.763,
+          "lat": -22.513,
+          "basis": "shaping"
+        },
+        {
+          "lon": 150.688,
+          "lat": -22.412,
+          "basis": "shaping"
+        },
+        {
+          "lon": 150.613,
+          "lat": -22.338,
+          "basis": "shaping"
+        },
+        {
+          "lon": 150.488,
+          "lat": -22.362,
+          "basis": "shaping"
+        },
+        {
           "lon": 150.2,
           "lat": -22.22,
           "basis": "logged",
           "date": "1770-05-28",
           "ref": "Journal, 28 May 1770",
           "place": "Cape Townshend"
+        },
+        {
+          "lon": 150.087,
+          "lat": -22.138,
+          "basis": "shaping"
+        },
+        {
+          "lon": 149.913,
+          "lat": -22.037,
+          "basis": "shaping"
         },
         {
           "lon": 149.6,
@@ -2117,6 +2652,16 @@
           "basis": "shaping"
         },
         {
+          "lon": 149.013,
+          "lat": -20.062,
+          "basis": "shaping"
+        },
+        {
+          "lon": 148.962,
+          "lat": -20.013,
+          "basis": "shaping"
+        },
+        {
           "lon": 148.65,
           "lat": -19.95,
           "basis": "shaping"
@@ -2141,6 +2686,16 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 147.513,
+          "lat": -19.437,
+          "basis": "shaping"
+        },
+        {
+          "lon": 147.413,
+          "lat": -19.338,
+          "basis": "shaping"
+        },
+        {
           "lon": 147.017,
           "lat": -19.183,
           "basis": "gazetteer",
@@ -2159,6 +2714,11 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 146.138,
+          "lat": -17.537,
+          "basis": "shaping"
+        },
+        {
           "lon": 145.916,
           "lat": -16.865,
           "basis": "gazetteer",
@@ -2175,6 +2735,11 @@
           "date": "1770-06-09",
           "ref": "Journal, 9 June 1770",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 145.938,
+          "lat": -16.912,
+          "basis": "shaping"
         },
         {
           "lon": 145.467,
@@ -2197,6 +2762,16 @@
           "basis": "shaping"
         },
         {
+          "lon": 145.288,
+          "lat": -15.463,
+          "basis": "shaping"
+        },
+        {
+          "lon": 145.263,
+          "lat": -15.463,
+          "basis": "shaping"
+        },
+        {
           "lon": 145.233,
           "lat": -15.458,
           "basis": "gazetteer",
@@ -2206,6 +2781,11 @@
           "ref": "Journal, 18 June 1770",
           "stop": true,
           "note": "Seven weeks repairing the hull."
+        },
+        {
+          "lon": 145.363,
+          "lat": -15.362,
+          "basis": "shaping"
         },
         {
           "lon": 145.351,
@@ -2233,11 +2813,26 @@
           "ref": "Journal, 15 August 1770"
         },
         {
+          "lon": 143.388,
+          "lat": -12.562,
+          "basis": "shaping"
+        },
+        {
+          "lon": 143.363,
+          "lat": -12.562,
+          "basis": "shaping"
+        },
+        {
           "lon": 143.25,
           "lat": -12.63,
           "basis": "logged",
           "date": "1770-08-17",
           "ref": "Journal, 17 August 1770"
+        },
+        {
+          "lon": 143.363,
+          "lat": -12.513,
+          "basis": "shaping"
         },
         {
           "lon": 143.25,
@@ -2249,6 +2844,21 @@
           "ref": "Journal, 19 August 1770"
         },
         {
+          "lon": 142.738,
+          "lat": -10.987,
+          "basis": "shaping"
+        },
+        {
+          "lon": 142.613,
+          "lat": -10.737,
+          "basis": "shaping"
+        },
+        {
+          "lon": 142.563,
+          "lat": -10.687,
+          "basis": "shaping"
+        },
+        {
           "lon": 142.531,
           "lat": -10.687,
           "basis": "gazetteer",
@@ -2256,6 +2866,11 @@
           "date": "1770-08-21",
           "ref": "Journal, 21 August 1770",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 142.462,
+          "lat": -10.662,
+          "basis": "shaping"
         },
         {
           "lon": 142.397,
@@ -2284,6 +2899,11 @@
           "coordSource": "wikidata",
           "date": "1770-08-23",
           "ref": "Journal, 23 August 1770"
+        },
+        {
+          "lon": 142.212,
+          "lat": -10.562,
+          "basis": "shaping"
         },
         {
           "lon": 139,
@@ -2371,6 +2991,16 @@
           "ref": "Journal, 16 September 1770"
         },
         {
+          "lon": 121.863,
+          "lat": -10.612,
+          "basis": "shaping"
+        },
+        {
+          "lon": 121.837,
+          "lat": -10.588,
+          "basis": "shaping"
+        },
+        {
           "lon": 121.847,
           "lat": -10.542,
           "basis": "gazetteer",
@@ -2379,6 +3009,11 @@
           "date": "1770-09-18",
           "ref": "Journal, 18 September 1770",
           "note": "Buys fresh food on Savu."
+        },
+        {
+          "lon": 121.813,
+          "lat": -10.588,
+          "basis": "shaping"
         },
         {
           "lon": 120.57,
@@ -2402,6 +3037,11 @@
           "ref": "Journal, 28 September 1770"
         },
         {
+          "lon": 105.212,
+          "lat": -6.838,
+          "basis": "shaping"
+        },
+        {
           "lon": 105.219,
           "lat": -6.754,
           "basis": "gazetteer",
@@ -2413,6 +3053,11 @@
         {
           "lon": 106.125,
           "lat": -5.625,
+          "basis": "shaping"
+        },
+        {
+          "lon": 106.837,
+          "lat": -6.088,
           "basis": "shaping"
         },
         {
@@ -2444,8 +3089,28 @@
           "ref": "Journal, 26 December 1770"
         },
         {
+          "lon": 106.813,
+          "lat": -6.088,
+          "basis": "shaping"
+        },
+        {
+          "lon": 106.762,
+          "lat": -6.037,
+          "basis": "shaping"
+        },
+        {
           "lon": 106.125,
           "lat": -5.625,
+          "basis": "shaping"
+        },
+        {
+          "lon": 105.188,
+          "lat": -6.537,
+          "basis": "shaping"
+        },
+        {
+          "lon": 105.188,
+          "lat": -6.562,
           "basis": "shaping"
         },
         {
@@ -2456,6 +3121,16 @@
           "coordSource": "wikidata",
           "date": "1771-01-06",
           "ref": "Journal, 6 January 1771"
+        },
+        {
+          "lon": 105.163,
+          "lat": -6.537,
+          "basis": "shaping"
+        },
+        {
+          "lon": 105.113,
+          "lat": -6.588,
+          "basis": "shaping"
         },
         {
           "lon": 104.1,
@@ -2647,11 +3322,21 @@
           "ref": "Journal, 4 March 1771"
         },
         {
+          "lon": 28.088,
+          "lat": -32.887,
+          "basis": "shaping"
+        },
+        {
           "lon": 28.07,
           "lat": -32.9,
           "basis": "logged",
           "date": "1771-03-07",
           "ref": "Journal, 7 March 1771"
+        },
+        {
+          "lon": 28.063,
+          "lat": -32.937,
+          "basis": "shaping"
         },
         {
           "lon": 26.68,
@@ -2691,6 +3376,26 @@
         {
           "lon": 18.625,
           "lat": -34.625,
+          "basis": "shaping"
+        },
+        {
+          "lon": 18.313,
+          "lat": -34.212,
+          "basis": "shaping"
+        },
+        {
+          "lon": 18.313,
+          "lat": -33.937,
+          "basis": "shaping"
+        },
+        {
+          "lon": 18.363,
+          "lat": -33.887,
+          "basis": "shaping"
+        },
+        {
+          "lon": 18.387,
+          "lat": -33.887,
           "basis": "shaping"
         },
         {
@@ -2785,6 +3490,11 @@
           "ref": "Journal, 30 April 1771"
         },
         {
+          "lon": -5.713,
+          "lat": -15.888,
+          "basis": "shaping"
+        },
+        {
           "lon": -5.718,
           "lat": -15.925,
           "basis": "gazetteer",
@@ -2809,6 +3519,16 @@
           "ref": "Journal, 8 May 1771"
         },
         {
+          "lon": -14.312,
+          "lat": -7.987,
+          "basis": "shaping"
+        },
+        {
+          "lon": -14.338,
+          "lat": -7.963,
+          "basis": "shaping"
+        },
+        {
           "lon": -14.35,
           "lat": -7.95,
           "basis": "gazetteer",
@@ -2816,6 +3536,16 @@
           "coordSource": "wikidata",
           "date": "1771-05-10",
           "ref": "Journal, 10 May 1771"
+        },
+        {
+          "lon": -14.312,
+          "lat": -7.912,
+          "basis": "shaping"
+        },
+        {
+          "lon": -14.312,
+          "lat": -7.888,
+          "basis": "shaping"
         },
         {
           "lon": -19.72,

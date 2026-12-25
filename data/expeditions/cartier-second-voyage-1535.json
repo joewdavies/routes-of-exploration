@@ -79,8 +79,38 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": -55.537,
+          "lat": 51.637,
+          "basis": "shaping"
+        },
+        {
+          "lon": -56.562,
+          "lat": 51.637,
+          "basis": "shaping"
+        },
+        {
+          "lon": -56.588,
+          "lat": 51.637,
+          "basis": "shaping"
+        },
+        {
           "lon": -56.625,
           "lat": 51.625,
+          "basis": "shaping"
+        },
+        {
+          "lon": -56.612,
+          "lat": 51.613,
+          "basis": "shaping"
+        },
+        {
+          "lon": -56.637,
+          "lat": 51.588,
+          "basis": "shaping"
+        },
+        {
+          "lon": -56.987,
+          "lat": 51.412,
           "basis": "shaping"
         },
         {
@@ -113,6 +143,26 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": -61.737,
+          "lat": 50.063,
+          "basis": "shaping"
+        },
+        {
+          "lon": -61.812,
+          "lat": 50.113,
+          "basis": "shaping"
+        },
+        {
+          "lon": -61.838,
+          "lat": 50.137,
+          "basis": "shaping"
+        },
+        {
+          "lon": -61.838,
+          "lat": 50.162,
+          "basis": "shaping"
+        },
+        {
           "lon": -61.817,
           "lat": 50.183,
           "basis": "gazetteer",
@@ -120,6 +170,11 @@
           "date": "1535-07-31",
           "ref": "Second voyage, Baxter 1906: 31 July and editor's note",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": -61.838,
+          "lat": 50.162,
+          "basis": "shaping"
         },
         {
           "lon": -63.065,
@@ -131,6 +186,21 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": -63.312,
+          "lat": 50.213,
+          "basis": "shaping"
+        },
+        {
+          "lon": -66.362,
+          "lat": 50.162,
+          "basis": "shaping"
+        },
+        {
+          "lon": -66.387,
+          "lat": 50.188,
+          "basis": "shaping"
+        },
+        {
           "lon": -66.383,
           "lat": 50.217,
           "basis": "gazetteer",
@@ -140,8 +210,28 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": -66.412,
+          "lat": 50.188,
+          "basis": "shaping"
+        },
+        {
+          "lon": -67.362,
+          "lat": 49.313,
+          "basis": "shaping"
+        },
+        {
           "lon": -67.625,
           "lat": 49.125,
+          "basis": "shaping"
+        },
+        {
+          "lon": -68.737,
+          "lat": 48.438,
+          "basis": "shaping"
+        },
+        {
+          "lon": -68.737,
+          "lat": 48.412,
           "basis": "shaping"
         },
         {
@@ -154,6 +244,11 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": -68.737,
+          "lat": 48.412,
+          "basis": "shaping"
+        },
+        {
           "lon": -69.717,
           "lat": 48.15,
           "basis": "gazetteer",
@@ -163,6 +258,21 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": -69.737,
+          "lat": 48.088,
+          "basis": "shaping"
+        },
+        {
+          "lon": -69.937,
+          "lat": 47.762,
+          "basis": "shaping"
+        },
+        {
+          "lon": -70.037,
+          "lat": 47.662,
+          "basis": "shaping"
+        },
+        {
           "lon": -70.383,
           "lat": 47.4,
           "basis": "gazetteer",
@@ -170,6 +280,21 @@
           "date": "1535-09-06",
           "ref": "Second voyage, Baxter 1906: 6 September",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": -70.762,
+          "lat": 47.063,
+          "basis": "shaping"
+        },
+        {
+          "lon": -71.112,
+          "lat": 46.887,
+          "basis": "shaping"
+        },
+        {
+          "lon": -71.162,
+          "lat": 46.838,
+          "basis": "shaping"
         },
         {
           "lon": -71.224,
@@ -339,6 +464,21 @@
           "stop": true
         },
         {
+          "lon": -71.137,
+          "lat": 46.863,
+          "basis": "shaping"
+        },
+        {
+          "lon": -71.087,
+          "lat": 46.912,
+          "basis": "shaping"
+        },
+        {
+          "lon": -70.762,
+          "lat": 47.063,
+          "basis": "shaping"
+        },
+        {
           "lon": -70.383,
           "lat": 47.4,
           "basis": "gazetteer",
@@ -376,6 +516,11 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": -56.237,
+          "lat": 46.787,
+          "basis": "shaping"
+        },
+        {
           "lon": -56.178,
           "lat": 46.778,
           "basis": "gazetteer",
@@ -383,6 +528,31 @@
           "date": "1536-06-11",
           "ref": "Second voyage, Baxter 1906: 11-16 June",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": -55.987,
+          "lat": 46.813,
+          "basis": "shaping"
+        },
+        {
+          "lon": -53.137,
+          "lat": 46.613,
+          "basis": "shaping"
+        },
+        {
+          "lon": -53.062,
+          "lat": 46.662,
+          "basis": "shaping"
+        },
+        {
+          "lon": -52.987,
+          "lat": 46.738,
+          "basis": "shaping"
+        },
+        {
+          "lon": -52.937,
+          "lat": 46.838,
+          "basis": "shaping"
         },
         {
           "lon": -52.944,
