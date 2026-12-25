@@ -8,8 +8,8 @@ One JSON file per expedition in `expeditions/`, named after its `id`. The schema
 - Never write a coordinate from memory. Read it in a source, or look the named place up in a gazetteer.
 - `basis` says where each coordinate came from. Printed latitude and longitude is `logged`. A place named in the
   source with coordinates from Wikidata, GeoNames or similar is `gazetteer`, with `coordSource` set.
-- `shaping` points only keep a sea leg off the land. Use as few as possible: a
-  `documented` leg may contain at most 30%, and each must lie within 600 km of a neighbour. They must not stand
+- `shaping` points only keep a sea leg off the land. Use as few as possible: they
+  may not make a `documented` leg more than 30% longer, and each must lie within 600 km of a neighbour. They must not stand
   in for an unknown course across open sea. Join the two ends with a `conjectural` leg instead (`scripts/sea-route.ts`
   adds the points that round the capes), or leave a gap.
 - `river` points follow the mapped river, from Natural Earth, between places on a `river` leg. `scripts/river-route.ts`
