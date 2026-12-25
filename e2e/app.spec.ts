@@ -260,6 +260,22 @@ test.describe('state', () => {
     expect(await page.evaluate(() => window.atlas.projection)).toBe('globe');
   });
 
+  test('counts the visit and each expedition opened, but no searches or filters', async ({ page }) => {
+    // The real script, told to count on localhost too, with the hits caught before they leave.
+    await page.addInitScript(() => Object.assign(window, { goatcounter: { allow_local: true } }));
+    const hits: URLSearchParams[] = [];
+    await page.route('**/routes-of-exploration.goatcounter.com/**', (r) => {
+      hits.push(new URL(r.request().url()).searchParams);
+      return r.fulfill({ status: 200 });
+    });
+    await visit(page, '?q=erebus&era=1800');
+    await page.getByRole('searchbox').fill('terror');
+    await page.getByRole('button', { name: /Ross's Antarctic/ }).click();
+    await expect.poll(() => hits.length).toBe(2);
+    expect(hits.map((h) => [h.get('p'), h.get('e')])).toEqual([['/', null], ['open-ross-antarctic-1839', 'true']]);
+    expect(hits.join()).not.toMatch(/erebus|terror|1800/);
+  });
+
   test('no route stays highlighted after going back or filtering it out', async ({ page }) => {
     const legData = await (await page.request.get('/data/routes.json')).json();
     const names = (await (await page.request.get('/data/index.json')).json()).map((e: { name: string }) => e.name);

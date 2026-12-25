@@ -1,5 +1,6 @@
 import '@fontsource-variable/familjen-grotesk';
 import './style.css';
+import { countOpened, countVisit } from './count.ts';
 import { formatDate } from './data/format.ts';
 import { unpackRoutes, type PackedLeg } from './data/routes.ts';
 import type { Expedition, ExpeditionSummary } from './data/types.ts';
@@ -140,6 +141,7 @@ async function start(): Promise<void> {
       map?.setStops([]);
       panel.show(summary ? 'details' : 'browse');
       if (summary) {
+        countOpened(summary.id, summary.name);
         details.open(summary);
         panel.setSize('half');
         details.focus();
@@ -181,6 +183,7 @@ async function start(): Promise<void> {
   }
 
   const TITLE = document.title;
+  countVisit();
   const initial = fromUrl(location.search, index);
   update(initial, 'none');
   window.addEventListener('popstate', () => update(fromUrl(location.search, index), 'none'));
