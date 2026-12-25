@@ -35,6 +35,28 @@ describe('search', () => {
     expect(ids({ query: 'ross papeete' })).toEqual([]);
     expect(ids({ query: 'Ross, James & Clark' })).toEqual(['ross']);
   });
+  it('puts expeditions named after the search before those that only pass a place of that name', () => {
+    const voyages = [
+      make('tasman', { startYear: 1642, places: ['Cook Strait'] }),
+      make('columbus', { name: 'Across the Atlantic', startYear: 1492 }),
+      ...index,
+      make('cook', { leader: 'James Cook', startYear: 1768 }),
+    ];
+    const first = (query: string) => search(voyages, { ...EMPTY, query }).map((r) => r.expedition.id);
+    expect(first('cook')).toEqual(['cook', 'tasman']);
+    expect(first('ross')).toEqual(['ross', 'columbus']);
+  });
+  it('forgives typing mistakes, but only if the search matches nothing as typed', () => {
+    expect(ids({ query: 'frsnklin' })).toEqual(['franklin']);
+    expect(ids({ query: 'xaunzang' })).toEqual(['xuanzang']);
+    expect(ids({ query: 'erbus' })).toEqual(['ross', 'franklin']);
+    expect(ids({ query: 'frsnk' })).toEqual(['franklin']);
+    expect(ids({ query: 'james erebuss' })).toEqual(['ross']);
+    expect(ids({ query: 'zzzzz' })).toEqual([]);
+    const polo = [make('polo', { leader: 'Marco Polo' }), make('other', { places: ['Markovo'] })];
+    expect(search(polo, { ...EMPTY, query: 'marko polo' }).map((r) => r.expedition.id)).toEqual(['polo']);
+    expect(ids({ query: 'franklin', regions: ['asia'] })).toEqual([]);
+  });
   it('explains matches that the title does not show', () => {
     const [ross] = search(index, { ...EMPTY, query: 'terror' });
     expect(ross.reason).toBe('HMS Terror');
