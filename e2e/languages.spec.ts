@@ -34,7 +34,7 @@ for (const lang of TRANSLATED) {
     await page.locator('.page-link').first().click();
     await expect(page.locator('main h1')).toBeVisible();
     await expect(page.locator('html')).toHaveAttribute('lang', lang);
-    expect(await page.locator('main img').evaluate((i: HTMLImageElement) => i.decode().then(() => i.naturalWidth))).toBe(1200);
+    expect(await page.locator('main a img').evaluate((i: HTMLImageElement) => i.decode().then(() => i.naturalWidth))).toBe(1200);
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
     await page.locator('main .button').click();
     await expect(page).toHaveURL(new RegExp(`/${lang}/\\?expedition=ross-antarctic-1839$`));

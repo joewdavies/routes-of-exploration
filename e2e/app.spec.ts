@@ -111,7 +111,7 @@ test.describe('map', () => {
     await dialog.getByRole('button', { name: 'Close' }).click();
     await expect(dialog).toHaveCount(0);
 
-    await visit(page, '?expedition=ross-antarctic-1839');
+    await visit(page, '?expedition=hokulea-tahiti-1976');
     await expect(page.getByRole('heading', { name: 'Sources' })).toBeAttached();
     await expect(page.locator('.photo')).toHaveCount(0);
   });
