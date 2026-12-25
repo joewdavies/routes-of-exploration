@@ -46,7 +46,7 @@ The translations were made by machine and only partly checked; corrections are w
 
 - Expedition facts and positions: mostly public domain journals and translations, with Wikipedia (CC BY-SA 4.0, facts only) and
   Wikidata (CC0). Each expedition lists its own; the site's About page lists them all.
-- Pictures of 37 expeditions (`public/photos`): from Wikimedia Commons and Wikipedia, public domain or CC BY 2.0. Each is credited
+- Pictures of 47 expeditions (`public/photos`): from Wikimedia Commons and Wikipedia, public domain or CC BY 2.0. Each is credited
   where it is shown, and in its expedition's data file.
 - Daily positions of nine voyages: ship logs [transcribed for climate research](https://oldweather.github.io/Expeditions/) by ACRE
   and the Met Office, [Open Government Licence v2.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/2/).
@@ -62,4 +62,4 @@ Not connected with the books or websites called "Atlas of Exploration". How the 
 ## Licence
 
 The code is under the [MIT licence](LICENSE). The expedition data and texts are under [CC BY 4.0](data/LICENSE.md), apart from
-39 positions from OpenStreetMap. The land, map library and typeface keep the licences listed above.
+67 positions from OpenStreetMap. The land, map library and typeface keep the licences listed above.

@@ -1,0 +1,3360 @@
+{
+  "id": "pfeiffer-round-the-world-1846",
+  "name": "Ida Pfeiffer's first journey round the world",
+  "leader": "Ida Pfeiffer",
+  "people": [
+    {
+      "name": "Count Berchtold",
+      "role": "Companion on the excursions in Brazil"
+    },
+    {
+      "name": "Ali",
+      "role": "Guide on the road through Persia"
+    }
+  ],
+  "ships": [],
+  "startYear": 1846,
+  "endYear": 1848,
+  "regions": [
+    "europe",
+    "south-america",
+    "pacific",
+    "asia",
+    "atlantic",
+    "indian-ocean"
+  ],
+  "summary": "Ida Pfeiffer of Vienna travelled round the world on a small budget, mostly on her own, by sailing ship, steamer, ox cart, caravan and post carriage. She went through Brazil, round Cape Horn to Chile and Tahiti, on to China and India, then through Mesopotamia, Persia, the Caucasus and Russia. She depended on captains, hosts, drivers and hired guides, such as Ali on the road through Persia. Her book mixes close observation with harsh judgements on many of the people she met.",
+  "outcome": "She reached Vienna in November 1848, just after the city had been taken by storm, and published her account, which was translated into English.",
+  "photo": {
+    "caption": "Ida Pfeiffer in 1856, eight years after this journey.",
+    "by": "Franz Hanfstaengl",
+    "licence": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Ida_Laura_Reyer-Pfeiffer.jpg",
+    "width": 951,
+    "height": 1200,
+    "focus": 22
+  },
+  "sources": [
+    {
+      "id": "osm",
+      "title": "OpenStreetMap, place coordinates",
+      "url": "https://www.openstreetmap.org/",
+      "licence": "ODbL 1.0",
+      "author": "OpenStreetMap contributors"
+    },
+    {
+      "id": "book",
+      "title": "A Woman's Journey Round the World (Project Gutenberg 11039)",
+      "url": "https://www.gutenberg.org/ebooks/11039",
+      "licence": "Public domain",
+      "author": "Ida Pfeiffer"
+    },
+    {
+      "id": "wikidata",
+      "title": "Wikidata, coordinate locations (P625)",
+      "url": "https://www.wikidata.org/",
+      "licence": "CC0 1.0"
+    }
+  ],
+  "legs": [
+    {
+      "id": "to-hamburg",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "book",
+      "waypoints": [
+        {
+          "lon": 16.372,
+          "lat": 48.208,
+          "basis": "gazetteer",
+          "place": "Vienna",
+          "date": "1846-05-01",
+          "note": "She set out, calling at Prague, Dresden and Leipzig.",
+          "ref": "chapter 1, 1 May 1846",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 10,
+          "lat": 53.55,
+          "basis": "gazetteer",
+          "place": "Hamburg",
+          "date": "1846-05-12",
+          "ref": "chapter 1, 12 May",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "ocean",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "book",
+      "waypoints": [
+        {
+          "lon": 10,
+          "lat": 53.55,
+          "basis": "gazetteer",
+          "place": "Hamburg",
+          "date": "1846-06-29",
+          "ref": "chapter 1, 29 June 1846",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 9.688,
+          "lat": 53.563,
+          "basis": "shaping"
+        },
+        {
+          "lon": 9.662,
+          "lat": 53.588,
+          "basis": "shaping"
+        },
+        {
+          "lon": 9.637,
+          "lat": 53.588,
+          "basis": "shaping"
+        },
+        {
+          "lon": 9.613,
+          "lat": 53.613,
+          "basis": "shaping"
+        },
+        {
+          "lon": 9.588,
+          "lat": 53.613,
+          "basis": "shaping"
+        },
+        {
+          "lon": 9.463,
+          "lat": 53.713,
+          "basis": "shaping"
+        },
+        {
+          "lon": 9.363,
+          "lat": 53.787,
+          "basis": "shaping"
+        },
+        {
+          "lon": 9.338,
+          "lat": 53.813,
+          "basis": "shaping"
+        },
+        {
+          "lon": 9.313,
+          "lat": 53.813,
+          "basis": "shaping"
+        },
+        {
+          "lon": 9.287,
+          "lat": 53.838,
+          "basis": "shaping"
+        },
+        {
+          "lon": 9.213,
+          "lat": 53.863,
+          "basis": "shaping"
+        },
+        {
+          "lon": 8.863,
+          "lat": 53.887,
+          "basis": "shaping"
+        },
+        {
+          "lon": 8.762,
+          "lat": 53.887,
+          "basis": "shaping"
+        },
+        {
+          "lon": 8.738,
+          "lat": 53.887,
+          "basis": "shaping"
+        },
+        {
+          "lon": 8.713,
+          "lat": 53.887,
+          "basis": "shaping"
+        },
+        {
+          "lon": 8.7,
+          "lat": 53.867,
+          "basis": "gazetteer",
+          "place": "Cuxhaven",
+          "date": "1846-07-03",
+          "ref": "chapter 1, 3 July",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 8.637,
+          "lat": 53.912,
+          "basis": "shaping"
+        },
+        {
+          "lon": 3.338,
+          "lat": 53.088,
+          "basis": "shaping"
+        },
+        {
+          "lon": 1.387,
+          "lat": 51.137,
+          "basis": "shaping"
+        },
+        {
+          "lon": 0.912,
+          "lat": 50.887,
+          "basis": "shaping"
+        },
+        {
+          "lon": -4.762,
+          "lat": 48.537,
+          "basis": "shaping"
+        },
+        {
+          "lon": -9.287,
+          "lat": 43.012,
+          "basis": "shaping"
+        },
+        {
+          "lon": -16.356,
+          "lat": 33.062,
+          "basis": "gazetteer",
+          "place": "Porto Santo",
+          "date": "1846-08-05",
+          "ref": "chapter 1, 5 August",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -23.562,
+          "lat": 15.237,
+          "basis": "shaping"
+        },
+        {
+          "lon": -23.562,
+          "lat": 15.138,
+          "basis": "shaping"
+        },
+        {
+          "lon": -23.625,
+          "lat": 15.078,
+          "basis": "gazetteer",
+          "place": "off the Cape Verde Islands",
+          "date": "1846-08-14",
+          "ref": "chapter 1, 14 August",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -23.562,
+          "lat": 15.138,
+          "basis": "shaping"
+        },
+        {
+          "lon": -23.537,
+          "lat": 15.138,
+          "basis": "shaping"
+        },
+        {
+          "lon": -23.412,
+          "lat": 15.013,
+          "basis": "shaping"
+        },
+        {
+          "lon": -41.037,
+          "lat": -22.062,
+          "basis": "shaping"
+        },
+        {
+          "lon": -41.988,
+          "lat": -22.888,
+          "basis": "shaping"
+        },
+        {
+          "lon": -42.019,
+          "lat": -22.879,
+          "basis": "gazetteer",
+          "place": "Cape Frio",
+          "date": "1846-09",
+          "ref": "chapter 1, September",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -42.012,
+          "lat": -22.963,
+          "basis": "shaping"
+        },
+        {
+          "lon": -42.113,
+          "lat": -23.013,
+          "basis": "shaping"
+        },
+        {
+          "lon": -43.062,
+          "lat": -23.013,
+          "basis": "shaping"
+        },
+        {
+          "lon": -43.162,
+          "lat": -22.912,
+          "basis": "shaping"
+        },
+        {
+          "lon": -43.187,
+          "lat": -22.912,
+          "basis": "shaping"
+        },
+        {
+          "lon": -43.206,
+          "lat": -22.911,
+          "basis": "gazetteer",
+          "place": "Rio de Janeiro",
+          "date": "1846-09-17",
+          "note": "She stayed nearly three months and made trips inland, including a visit to a Puri community.",
+          "ref": "chapter 2, 17 September",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -43.162,
+          "lat": -22.963,
+          "basis": "shaping"
+        },
+        {
+          "lon": -43.488,
+          "lat": -23.263,
+          "basis": "shaping"
+        },
+        {
+          "lon": -45.338,
+          "lat": -23.987,
+          "basis": "shaping"
+        },
+        {
+          "lon": -46.287,
+          "lat": -23.987,
+          "basis": "shaping"
+        },
+        {
+          "lon": -46.338,
+          "lat": -23.987,
+          "basis": "shaping"
+        },
+        {
+          "lon": -46.338,
+          "lat": -23.963,
+          "basis": "shaping"
+        },
+        {
+          "lon": -46.329,
+          "lat": -23.934,
+          "basis": "gazetteer",
+          "place": "Santos",
+          "date": "1846-12-12",
+          "ref": "chapter 5, 12 December",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -46.287,
+          "lat": -23.963,
+          "basis": "shaping"
+        },
+        {
+          "lon": -65.887,
+          "lat": -55.387,
+          "basis": "shaping"
+        },
+        {
+          "lon": -67.289,
+          "lat": -55.98,
+          "basis": "gazetteer",
+          "place": "Cape Horn",
+          "date": "1847-02-03",
+          "ref": "chapter 5, 3 February 1847",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -65.262,
+          "lat": -54.837,
+          "basis": "shaping"
+        },
+        {
+          "lon": -65.137,
+          "lat": -54.687,
+          "basis": "shaping"
+        },
+        {
+          "lon": -68.937,
+          "lat": -52.462,
+          "basis": "shaping"
+        },
+        {
+          "lon": -69.512,
+          "lat": -52.462,
+          "basis": "shaping"
+        },
+        {
+          "lon": -70.387,
+          "lat": -52.737,
+          "basis": "shaping"
+        },
+        {
+          "lon": -70.987,
+          "lat": -53.787,
+          "basis": "shaping"
+        },
+        {
+          "lon": -71.137,
+          "lat": -53.912,
+          "basis": "shaping"
+        },
+        {
+          "lon": -71.812,
+          "lat": -53.887,
+          "basis": "shaping"
+        },
+        {
+          "lon": -72.587,
+          "lat": -53.537,
+          "basis": "shaping"
+        },
+        {
+          "lon": -73.937,
+          "lat": -52.737,
+          "basis": "shaping"
+        },
+        {
+          "lon": -74.512,
+          "lat": -52.162,
+          "basis": "shaping"
+        },
+        {
+          "lon": -74.512,
+          "lat": -51.287,
+          "basis": "shaping"
+        },
+        {
+          "lon": -74.587,
+          "lat": -51.187,
+          "basis": "shaping"
+        },
+        {
+          "lon": -74.612,
+          "lat": -51.162,
+          "basis": "shaping"
+        },
+        {
+          "lon": -74.812,
+          "lat": -51.087,
+          "basis": "shaping"
+        },
+        {
+          "lon": -75.112,
+          "lat": -50.787,
+          "basis": "shaping"
+        },
+        {
+          "lon": -75.087,
+          "lat": -50.512,
+          "basis": "shaping"
+        },
+        {
+          "lon": -75.137,
+          "lat": -50.462,
+          "basis": "shaping"
+        },
+        {
+          "lon": -75.462,
+          "lat": -50.362,
+          "basis": "shaping"
+        },
+        {
+          "lon": -75.737,
+          "lat": -49.512,
+          "basis": "shaping"
+        },
+        {
+          "lon": -75.737,
+          "lat": -46.687,
+          "basis": "shaping"
+        },
+        {
+          "lon": -73.637,
+          "lat": -37.212,
+          "basis": "shaping"
+        },
+        {
+          "lon": -71.737,
+          "lat": -33.062,
+          "basis": "shaping"
+        },
+        {
+          "lon": -71.687,
+          "lat": -33.012,
+          "basis": "shaping"
+        },
+        {
+          "lon": -71.662,
+          "lat": -32.987,
+          "basis": "shaping"
+        },
+        {
+          "lon": -71.612,
+          "lat": -32.987,
+          "basis": "shaping"
+        },
+        {
+          "lon": -71.62,
+          "lat": -33.046,
+          "basis": "gazetteer",
+          "place": "Valparaiso",
+          "date": "1847-03-02",
+          "ref": "chapter 6, 2 March",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -71.62,
+          "lat": -33.046,
+          "basis": "gazetteer",
+          "place": "Valparaiso",
+          "date": "1847-03-17",
+          "ref": "chapter 7, 17 March",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "pacific",
+      "mode": "sea",
+      "certainty": "conjectural",
+      "source": "book",
+      "waypoints": [
+        {
+          "lon": -71.62,
+          "lat": -33.046,
+          "basis": "gazetteer",
+          "place": "Valparaiso",
+          "date": "1847-03-17",
+          "ref": "chapter 7, 17 March",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -71.662,
+          "lat": -33.012,
+          "basis": "shaping"
+        },
+        {
+          "lon": -80,
+          "lat": -26.32,
+          "basis": "gazetteer",
+          "place": "St Felix island",
+          "date": "1847-03-21",
+          "ref": "chapter 7, 21 March",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -148.067,
+          "lat": -17.867,
+          "basis": "gazetteer",
+          "place": "Maithia",
+          "date": "1847-04-25",
+          "ref": "chapter 7, 25 April",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -149.512,
+          "lat": -17.463,
+          "basis": "shaping"
+        },
+        {
+          "lon": -149.562,
+          "lat": -17.513,
+          "basis": "shaping"
+        },
+        {
+          "lon": -149.569,
+          "lat": -17.54,
+          "basis": "gazetteer",
+          "place": "Papeete, Tahiti",
+          "date": "1847-04-26",
+          "note": "She spent three weeks on the island, then under French rule, and walked into the interior with a guide.",
+          "ref": "chapter 7, 26 April",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -149.587,
+          "lat": -17.513,
+          "basis": "shaping"
+        },
+        {
+          "lon": -149.637,
+          "lat": -17.463,
+          "basis": "shaping"
+        },
+        {
+          "lon": -157.969,
+          "lat": -9.006,
+          "basis": "gazetteer",
+          "place": "Penrhyn",
+          "date": "1847-05-23",
+          "ref": "chapter 7, 23 May",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 145.788,
+          "lat": 15.188,
+          "basis": "shaping"
+        },
+        {
+          "lon": 145.75,
+          "lat": 15.183,
+          "basis": "gazetteer",
+          "place": "Saipan",
+          "date": "1847-06-17",
+          "ref": "chapter 7, 17 June",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 145.788,
+          "lat": 15.162,
+          "basis": "shaping"
+        },
+        {
+          "lon": 145.788,
+          "lat": 15.138,
+          "basis": "shaping"
+        },
+        {
+          "lon": 145.738,
+          "lat": 15.088,
+          "basis": "shaping"
+        },
+        {
+          "lon": 145.688,
+          "lat": 15.088,
+          "basis": "shaping"
+        },
+        {
+          "lon": 113.538,
+          "lat": 22.19,
+          "basis": "gazetteer",
+          "place": "Macao",
+          "date": "1847-07-09",
+          "ref": "chapter 8, 9 July",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 113.988,
+          "lat": 22.162,
+          "basis": "shaping"
+        },
+        {
+          "lon": 114.159,
+          "lat": 22.278,
+          "basis": "gazetteer",
+          "place": "Hong Kong",
+          "date": "1847-07-10",
+          "ref": "chapter 8, 10 July",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "canton",
+      "mode": "river",
+      "certainty": "approximate",
+      "source": "book",
+      "waypoints": [
+        {
+          "lon": 114.159,
+          "lat": 22.278,
+          "basis": "gazetteer",
+          "place": "Hong Kong",
+          "date": "1847-07-12",
+          "ref": "chapter 8, 12 July",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 113.26,
+          "lat": 23.13,
+          "basis": "gazetteer",
+          "place": "Canton (Guangzhou)",
+          "date": "1847-07-13",
+          "note": "She stayed five weeks at a time of hostility to Europeans.",
+          "ref": "chapter 8, 13 July to 20 August",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 114.159,
+          "lat": 22.278,
+          "basis": "gazetteer",
+          "place": "Hong Kong",
+          "date": "1847-08-25",
+          "ref": "chapter 8, 25 August",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "to-calcutta",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "book",
+      "waypoints": [
+        {
+          "lon": 114.159,
+          "lat": 22.278,
+          "basis": "gazetteer",
+          "place": "Hong Kong",
+          "date": "1847-08-25",
+          "ref": "chapter 9, 25 August",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 109.438,
+          "lat": 12.563,
+          "basis": "shaping"
+        },
+        {
+          "lon": 109.212,
+          "lat": 11.662,
+          "basis": "shaping"
+        },
+        {
+          "lon": 104.262,
+          "lat": 1.362,
+          "basis": "shaping"
+        },
+        {
+          "lon": 103.837,
+          "lat": 1.237,
+          "basis": "shaping"
+        },
+        {
+          "lon": 103.8,
+          "lat": 1.3,
+          "basis": "gazetteer",
+          "place": "Singapore",
+          "date": "1847-09-03",
+          "ref": "chapter 9, 3 September",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 103.488,
+          "lat": 1.287,
+          "basis": "shaping"
+        },
+        {
+          "lon": 101.438,
+          "lat": 2.713,
+          "basis": "shaping"
+        },
+        {
+          "lon": 101.262,
+          "lat": 2.888,
+          "basis": "shaping"
+        },
+        {
+          "lon": 100.688,
+          "lat": 4.013,
+          "basis": "shaping"
+        },
+        {
+          "lon": 100.563,
+          "lat": 4.438,
+          "basis": "shaping"
+        },
+        {
+          "lon": 100.363,
+          "lat": 5.388,
+          "basis": "shaping"
+        },
+        {
+          "lon": 100.365,
+          "lat": 5.402,
+          "basis": "gazetteer",
+          "place": "Penang",
+          "date": "1847-10-09",
+          "ref": "chapter 10, 9 October",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 100.337,
+          "lat": 5.438,
+          "basis": "shaping"
+        },
+        {
+          "lon": 100.262,
+          "lat": 5.513,
+          "basis": "shaping"
+        },
+        {
+          "lon": 80.462,
+          "lat": 5.912,
+          "basis": "shaping"
+        },
+        {
+          "lon": 80.288,
+          "lat": 5.963,
+          "basis": "shaping"
+        },
+        {
+          "lon": 80.212,
+          "lat": 6.013,
+          "basis": "shaping"
+        },
+        {
+          "lon": 80.216,
+          "lat": 6.033,
+          "basis": "gazetteer",
+          "place": "Pointe de Galle",
+          "date": "1847-10-17",
+          "note": "She crossed Ceylon to Colombo and Kandy while waiting for the next steamer.",
+          "ref": "chapter 10, 17 October",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 80.188,
+          "lat": 6.037,
+          "basis": "shaping"
+        },
+        {
+          "lon": 80.087,
+          "lat": 6.138,
+          "basis": "shaping"
+        },
+        {
+          "lon": 80.038,
+          "lat": 6.188,
+          "basis": "shaping"
+        },
+        {
+          "lon": 79.813,
+          "lat": 6.888,
+          "basis": "shaping"
+        },
+        {
+          "lon": 79.663,
+          "lat": 8.263,
+          "basis": "shaping"
+        },
+        {
+          "lon": 80.313,
+          "lat": 13.063,
+          "basis": "shaping"
+        },
+        {
+          "lon": 80.313,
+          "lat": 13.088,
+          "basis": "shaping"
+        },
+        {
+          "lon": 80.275,
+          "lat": 13.082,
+          "basis": "gazetteer",
+          "place": "Madras (Chennai)",
+          "date": "1847-10-30",
+          "ref": "chapter 11, 30 October",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 80.337,
+          "lat": 13.138,
+          "basis": "shaping"
+        },
+        {
+          "lon": 86.788,
+          "lat": 20.338,
+          "basis": "shaping"
+        },
+        {
+          "lon": 88.113,
+          "lat": 21.987,
+          "basis": "shaping"
+        },
+        {
+          "lon": 88.163,
+          "lat": 22.112,
+          "basis": "shaping"
+        },
+        {
+          "lon": 88.038,
+          "lat": 22.237,
+          "basis": "shaping"
+        },
+        {
+          "lon": 88.37,
+          "lat": 22.567,
+          "basis": "gazetteer",
+          "place": "Calcutta",
+          "date": "1847-11-04",
+          "ref": "chapter 11, 4 November",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "ganges",
+      "mode": "river",
+      "certainty": "approximate",
+      "source": "book",
+      "waypoints": [
+        {
+          "lon": 88.37,
+          "lat": 22.567,
+          "basis": "gazetteer",
+          "place": "Calcutta",
+          "date": "1847-12",
+          "ref": "chapter 12, December 1847",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 88.342,
+          "lat": 22.576,
+          "basis": "river"
+        },
+        {
+          "lon": 88.366,
+          "lat": 22.699,
+          "basis": "river"
+        },
+        {
+          "lon": 88.348,
+          "lat": 22.788,
+          "basis": "river"
+        },
+        {
+          "lon": 88.398,
+          "lat": 22.897,
+          "basis": "river"
+        },
+        {
+          "lon": 88.418,
+          "lat": 22.987,
+          "basis": "river"
+        },
+        {
+          "lon": 88.448,
+          "lat": 23.021,
+          "basis": "river"
+        },
+        {
+          "lon": 88.44,
+          "lat": 23.028,
+          "basis": "river"
+        },
+        {
+          "lon": 88.495,
+          "lat": 23.049,
+          "basis": "river"
+        },
+        {
+          "lon": 88.468,
+          "lat": 23.063,
+          "basis": "river"
+        },
+        {
+          "lon": 88.496,
+          "lat": 23.107,
+          "basis": "river"
+        },
+        {
+          "lon": 88.447,
+          "lat": 23.142,
+          "basis": "river"
+        },
+        {
+          "lon": 88.468,
+          "lat": 23.193,
+          "basis": "river"
+        },
+        {
+          "lon": 88.457,
+          "lat": 23.212,
+          "basis": "river"
+        },
+        {
+          "lon": 88.392,
+          "lat": 23.216,
+          "basis": "river"
+        },
+        {
+          "lon": 88.348,
+          "lat": 23.27,
+          "basis": "river"
+        },
+        {
+          "lon": 88.341,
+          "lat": 23.334,
+          "basis": "river"
+        },
+        {
+          "lon": 88.367,
+          "lat": 23.346,
+          "basis": "river"
+        },
+        {
+          "lon": 88.379,
+          "lat": 23.391,
+          "basis": "river"
+        },
+        {
+          "lon": 88.376,
+          "lat": 23.414,
+          "basis": "river"
+        },
+        {
+          "lon": 88.341,
+          "lat": 23.438,
+          "basis": "river"
+        },
+        {
+          "lon": 88.368,
+          "lat": 23.512,
+          "basis": "river"
+        },
+        {
+          "lon": 88.352,
+          "lat": 23.535,
+          "basis": "river"
+        },
+        {
+          "lon": 88.295,
+          "lat": 23.536,
+          "basis": "river"
+        },
+        {
+          "lon": 88.283,
+          "lat": 23.549,
+          "basis": "river"
+        },
+        {
+          "lon": 88.321,
+          "lat": 23.574,
+          "basis": "river"
+        },
+        {
+          "lon": 88.325,
+          "lat": 23.61,
+          "basis": "river"
+        },
+        {
+          "lon": 88.264,
+          "lat": 23.577,
+          "basis": "river"
+        },
+        {
+          "lon": 88.236,
+          "lat": 23.638,
+          "basis": "river"
+        },
+        {
+          "lon": 88.219,
+          "lat": 23.607,
+          "basis": "river"
+        },
+        {
+          "lon": 88.148,
+          "lat": 23.634,
+          "basis": "river"
+        },
+        {
+          "lon": 88.16,
+          "lat": 23.7,
+          "basis": "river"
+        },
+        {
+          "lon": 88.208,
+          "lat": 23.761,
+          "basis": "river"
+        },
+        {
+          "lon": 88.228,
+          "lat": 23.756,
+          "basis": "river"
+        },
+        {
+          "lon": 88.238,
+          "lat": 23.775,
+          "basis": "river"
+        },
+        {
+          "lon": 88.199,
+          "lat": 23.973,
+          "basis": "river"
+        },
+        {
+          "lon": 88.229,
+          "lat": 23.988,
+          "basis": "river"
+        },
+        {
+          "lon": 88.195,
+          "lat": 24.001,
+          "basis": "river"
+        },
+        {
+          "lon": 88.257,
+          "lat": 24.141,
+          "basis": "river"
+        },
+        {
+          "lon": 88.253,
+          "lat": 24.271,
+          "basis": "river"
+        },
+        {
+          "lon": 88.229,
+          "lat": 24.289,
+          "basis": "river"
+        },
+        {
+          "lon": 88.252,
+          "lat": 24.312,
+          "basis": "river"
+        },
+        {
+          "lon": 88.156,
+          "lat": 24.372,
+          "basis": "river"
+        },
+        {
+          "lon": 88.15,
+          "lat": 24.406,
+          "basis": "river"
+        },
+        {
+          "lon": 88.126,
+          "lat": 24.399,
+          "basis": "river"
+        },
+        {
+          "lon": 88.113,
+          "lat": 24.409,
+          "basis": "river"
+        },
+        {
+          "lon": 88.119,
+          "lat": 24.447,
+          "basis": "river"
+        },
+        {
+          "lon": 88.078,
+          "lat": 24.456,
+          "basis": "river"
+        },
+        {
+          "lon": 88.05,
+          "lat": 24.505,
+          "basis": "river"
+        },
+        {
+          "lon": 88.057,
+          "lat": 24.516,
+          "basis": "river"
+        },
+        {
+          "lon": 87.941,
+          "lat": 24.619,
+          "basis": "river"
+        },
+        {
+          "lon": 87.92,
+          "lat": 24.727,
+          "basis": "river"
+        },
+        {
+          "lon": 87.92,
+          "lat": 24.782,
+          "basis": "river"
+        },
+        {
+          "lon": 87.938,
+          "lat": 24.806,
+          "basis": "river"
+        },
+        {
+          "lon": 87.959,
+          "lat": 24.717,
+          "basis": "river"
+        },
+        {
+          "lon": 88.006,
+          "lat": 24.656,
+          "basis": "river"
+        },
+        {
+          "lon": 88.057,
+          "lat": 24.634,
+          "basis": "river"
+        },
+        {
+          "lon": 88.085,
+          "lat": 24.594,
+          "basis": "river"
+        },
+        {
+          "lon": 88.086,
+          "lat": 24.537,
+          "basis": "river"
+        },
+        {
+          "lon": 88.133,
+          "lat": 24.482,
+          "basis": "river"
+        },
+        {
+          "lon": 88.171,
+          "lat": 24.464,
+          "basis": "river"
+        },
+        {
+          "lon": 88.225,
+          "lat": 24.461,
+          "basis": "river"
+        },
+        {
+          "lon": 88.308,
+          "lat": 24.486,
+          "basis": "river"
+        },
+        {
+          "lon": 88.427,
+          "lat": 24.357,
+          "basis": "river"
+        },
+        {
+          "lon": 88.483,
+          "lat": 24.353,
+          "basis": "river"
+        },
+        {
+          "lon": 88.516,
+          "lat": 24.367,
+          "basis": "river"
+        },
+        {
+          "lon": 88.6,
+          "lat": 24.367,
+          "basis": "gazetteer",
+          "place": "Bealeah",
+          "date": "1847-12-18",
+          "ref": "chapter 12, 18 December",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 88.516,
+          "lat": 24.367,
+          "basis": "river"
+        },
+        {
+          "lon": 88.483,
+          "lat": 24.353,
+          "basis": "river"
+        },
+        {
+          "lon": 88.427,
+          "lat": 24.357,
+          "basis": "river"
+        },
+        {
+          "lon": 88.308,
+          "lat": 24.486,
+          "basis": "river"
+        },
+        {
+          "lon": 88.191,
+          "lat": 24.461,
+          "basis": "river"
+        },
+        {
+          "lon": 88.119,
+          "lat": 24.494,
+          "basis": "river"
+        },
+        {
+          "lon": 88.086,
+          "lat": 24.537,
+          "basis": "river"
+        },
+        {
+          "lon": 88.081,
+          "lat": 24.6,
+          "basis": "river"
+        },
+        {
+          "lon": 88.057,
+          "lat": 24.634,
+          "basis": "river"
+        },
+        {
+          "lon": 88.006,
+          "lat": 24.656,
+          "basis": "river"
+        },
+        {
+          "lon": 87.959,
+          "lat": 24.717,
+          "basis": "river"
+        },
+        {
+          "lon": 87.948,
+          "lat": 24.796,
+          "basis": "river"
+        },
+        {
+          "lon": 87.911,
+          "lat": 24.844,
+          "basis": "river"
+        },
+        {
+          "lon": 87.909,
+          "lat": 24.878,
+          "basis": "river"
+        },
+        {
+          "lon": 87.958,
+          "lat": 24.944,
+          "basis": "river"
+        },
+        {
+          "lon": 87.954,
+          "lat": 24.988,
+          "basis": "river"
+        },
+        {
+          "lon": 87.836,
+          "lat": 25.047,
+          "basis": "river"
+        },
+        {
+          "lon": 87.84,
+          "lat": 25.05,
+          "basis": "gazetteer",
+          "place": "Rajmahal",
+          "date": "1847-12",
+          "ref": "chapter 12, December",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 87.836,
+          "lat": 25.047,
+          "basis": "river"
+        },
+        {
+          "lon": 87.776,
+          "lat": 25.097,
+          "basis": "river"
+        },
+        {
+          "lon": 87.769,
+          "lat": 25.173,
+          "basis": "river"
+        },
+        {
+          "lon": 87.784,
+          "lat": 25.214,
+          "basis": "river"
+        },
+        {
+          "lon": 87.77,
+          "lat": 25.237,
+          "basis": "river"
+        },
+        {
+          "lon": 87.599,
+          "lat": 25.267,
+          "basis": "river"
+        },
+        {
+          "lon": 87.57,
+          "lat": 25.304,
+          "basis": "river"
+        },
+        {
+          "lon": 87.536,
+          "lat": 25.32,
+          "basis": "river"
+        },
+        {
+          "lon": 87.512,
+          "lat": 25.382,
+          "basis": "river"
+        },
+        {
+          "lon": 87.478,
+          "lat": 25.404,
+          "basis": "river"
+        },
+        {
+          "lon": 87.351,
+          "lat": 25.399,
+          "basis": "river"
+        },
+        {
+          "lon": 87.304,
+          "lat": 25.377,
+          "basis": "river"
+        },
+        {
+          "lon": 87.239,
+          "lat": 25.275,
+          "basis": "river"
+        },
+        {
+          "lon": 87.19,
+          "lat": 25.23,
+          "basis": "river"
+        },
+        {
+          "lon": 87.16,
+          "lat": 25.228,
+          "basis": "river"
+        },
+        {
+          "lon": 87.108,
+          "lat": 25.262,
+          "basis": "river"
+        },
+        {
+          "lon": 87.077,
+          "lat": 25.254,
+          "basis": "river"
+        },
+        {
+          "lon": 86.996,
+          "lat": 25.278,
+          "basis": "river"
+        },
+        {
+          "lon": 86.89,
+          "lat": 25.35,
+          "basis": "river"
+        },
+        {
+          "lon": 86.835,
+          "lat": 25.326,
+          "basis": "river"
+        },
+        {
+          "lon": 86.782,
+          "lat": 25.276,
+          "basis": "river"
+        },
+        {
+          "lon": 86.74,
+          "lat": 25.256,
+          "basis": "river"
+        },
+        {
+          "lon": 86.694,
+          "lat": 25.256,
+          "basis": "river"
+        },
+        {
+          "lon": 86.611,
+          "lat": 25.304,
+          "basis": "river"
+        },
+        {
+          "lon": 86.58,
+          "lat": 25.375,
+          "basis": "river"
+        },
+        {
+          "lon": 86.591,
+          "lat": 25.461,
+          "basis": "river"
+        },
+        {
+          "lon": 86.564,
+          "lat": 25.485,
+          "basis": "river"
+        },
+        {
+          "lon": 86.534,
+          "lat": 25.483,
+          "basis": "river"
+        },
+        {
+          "lon": 86.415,
+          "lat": 25.331,
+          "basis": "river"
+        },
+        {
+          "lon": 86.306,
+          "lat": 25.293,
+          "basis": "river"
+        },
+        {
+          "lon": 86.241,
+          "lat": 25.33,
+          "basis": "river"
+        },
+        {
+          "lon": 86.186,
+          "lat": 25.319,
+          "basis": "river"
+        },
+        {
+          "lon": 86.028,
+          "lat": 25.334,
+          "basis": "river"
+        },
+        {
+          "lon": 85.997,
+          "lat": 25.38,
+          "basis": "river"
+        },
+        {
+          "lon": 85.831,
+          "lat": 25.505,
+          "basis": "river"
+        },
+        {
+          "lon": 85.738,
+          "lat": 25.511,
+          "basis": "river"
+        },
+        {
+          "lon": 85.652,
+          "lat": 25.463,
+          "basis": "river"
+        },
+        {
+          "lon": 85.577,
+          "lat": 25.508,
+          "basis": "river"
+        },
+        {
+          "lon": 85.515,
+          "lat": 25.585,
+          "basis": "river"
+        },
+        {
+          "lon": 85.456,
+          "lat": 25.538,
+          "basis": "river"
+        },
+        {
+          "lon": 85.388,
+          "lat": 25.508,
+          "basis": "river"
+        },
+        {
+          "lon": 85.284,
+          "lat": 25.554,
+          "basis": "river"
+        },
+        {
+          "lon": 85.237,
+          "lat": 25.618,
+          "basis": "river"
+        },
+        {
+          "lon": 85.163,
+          "lat": 25.638,
+          "basis": "river"
+        },
+        {
+          "lon": 85.141,
+          "lat": 25.61,
+          "basis": "gazetteer",
+          "place": "Patna",
+          "date": "1847-12-24",
+          "ref": "chapter 12, 24 December",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 85.143,
+          "lat": 25.642,
+          "basis": "river"
+        },
+        {
+          "lon": 85.086,
+          "lat": 25.721,
+          "basis": "river"
+        },
+        {
+          "lon": 85.059,
+          "lat": 25.728,
+          "basis": "river"
+        },
+        {
+          "lon": 84.974,
+          "lat": 25.735,
+          "basis": "river"
+        },
+        {
+          "lon": 84.881,
+          "lat": 25.708,
+          "basis": "river"
+        },
+        {
+          "lon": 84.749,
+          "lat": 25.753,
+          "basis": "river"
+        },
+        {
+          "lon": 84.668,
+          "lat": 25.706,
+          "basis": "river"
+        },
+        {
+          "lon": 84.596,
+          "lat": 25.693,
+          "basis": "river"
+        },
+        {
+          "lon": 84.487,
+          "lat": 25.701,
+          "basis": "river"
+        },
+        {
+          "lon": 84.373,
+          "lat": 25.765,
+          "basis": "river"
+        },
+        {
+          "lon": 84.308,
+          "lat": 25.739,
+          "basis": "river"
+        },
+        {
+          "lon": 84.254,
+          "lat": 25.68,
+          "basis": "river"
+        },
+        {
+          "lon": 84.23,
+          "lat": 25.681,
+          "basis": "river"
+        },
+        {
+          "lon": 84.213,
+          "lat": 25.728,
+          "basis": "river"
+        },
+        {
+          "lon": 84.18,
+          "lat": 25.746,
+          "basis": "river"
+        },
+        {
+          "lon": 84.143,
+          "lat": 25.736,
+          "basis": "river"
+        },
+        {
+          "lon": 83.898,
+          "lat": 25.524,
+          "basis": "river"
+        },
+        {
+          "lon": 83.772,
+          "lat": 25.517,
+          "basis": "river"
+        },
+        {
+          "lon": 83.754,
+          "lat": 25.529,
+          "basis": "river"
+        },
+        {
+          "lon": 83.735,
+          "lat": 25.586,
+          "basis": "river"
+        },
+        {
+          "lon": 83.693,
+          "lat": 25.615,
+          "basis": "river"
+        },
+        {
+          "lon": 83.6,
+          "lat": 25.584,
+          "basis": "river"
+        },
+        {
+          "lon": 83.567,
+          "lat": 25.583,
+          "basis": "gazetteer",
+          "place": "Ghazipoor",
+          "date": "1847-12-27",
+          "ref": "chapter 12, 27 December",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 83.559,
+          "lat": 25.548,
+          "basis": "river"
+        },
+        {
+          "lon": 83.491,
+          "lat": 25.517,
+          "basis": "river"
+        },
+        {
+          "lon": 83.541,
+          "lat": 25.439,
+          "basis": "river"
+        },
+        {
+          "lon": 83.544,
+          "lat": 25.412,
+          "basis": "river"
+        },
+        {
+          "lon": 83.53,
+          "lat": 25.402,
+          "basis": "river"
+        },
+        {
+          "lon": 83.483,
+          "lat": 25.423,
+          "basis": "river"
+        },
+        {
+          "lon": 83.409,
+          "lat": 25.487,
+          "basis": "river"
+        },
+        {
+          "lon": 83.383,
+          "lat": 25.495,
+          "basis": "river"
+        },
+        {
+          "lon": 83.326,
+          "lat": 25.475,
+          "basis": "river"
+        },
+        {
+          "lon": 83.213,
+          "lat": 25.535,
+          "basis": "river"
+        },
+        {
+          "lon": 83.186,
+          "lat": 25.529,
+          "basis": "river"
+        },
+        {
+          "lon": 83.123,
+          "lat": 25.452,
+          "basis": "river"
+        },
+        {
+          "lon": 83.163,
+          "lat": 25.436,
+          "basis": "river"
+        },
+        {
+          "lon": 83.178,
+          "lat": 25.41,
+          "basis": "river"
+        },
+        {
+          "lon": 83.171,
+          "lat": 25.351,
+          "basis": "river"
+        },
+        {
+          "lon": 83.135,
+          "lat": 25.326,
+          "basis": "river"
+        },
+        {
+          "lon": 83.042,
+          "lat": 25.323,
+          "basis": "river"
+        },
+        {
+          "lon": 83.013,
+          "lat": 25.319,
+          "basis": "gazetteer",
+          "place": "Benares (Varanasi)",
+          "date": "1847-12",
+          "ref": "chapter 12",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "india",
+      "mode": "land",
+      "certainty": "documented",
+      "source": "book",
+      "waypoints": [
+        {
+          "lon": 83.013,
+          "lat": 25.319,
+          "basis": "gazetteer",
+          "place": "Benares",
+          "date": "1848-01-07",
+          "ref": "chapter 13, 7 January 1848",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 81.85,
+          "lat": 25.45,
+          "basis": "gazetteer",
+          "place": "Allahabad",
+          "date": "1848-01-10",
+          "ref": "chapter 13, 10 January",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 78.02,
+          "lat": 27.18,
+          "basis": "gazetteer",
+          "place": "Agra",
+          "ref": "chapter 13, 13 January",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 77.661,
+          "lat": 27.091,
+          "basis": "gazetteer",
+          "place": "Fatehpur Sikri",
+          "ref": "chapter 13, 19 January",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 77.217,
+          "lat": 28.667,
+          "basis": "gazetteer",
+          "place": "Delhi",
+          "date": "1848-01-20",
+          "note": "She saw the city before travelling south by ox cart.",
+          "ref": "chapter 13, 20 January",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 77.674,
+          "lat": 27.492,
+          "basis": "gazetteer",
+          "place": "Mutra",
+          "date": "1848-02-02",
+          "ref": "chapter 14, 2 February",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 77.49,
+          "lat": 27.217,
+          "basis": "gazetteer",
+          "place": "Baratpoor",
+          "date": "1848-02-03",
+          "ref": "chapter 14, 3 February",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 76.354,
+          "lat": 26.021,
+          "basis": "gazetteer",
+          "place": "Madopoor",
+          "date": "1848-02-08",
+          "ref": "chapter 14, 8 February",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 75.83,
+          "lat": 25.18,
+          "basis": "gazetteer",
+          "place": "Kottah",
+          "date": "1848-02-11",
+          "ref": "chapter 14, 11 February",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 76.17,
+          "lat": 24.55,
+          "basis": "gazetteer",
+          "place": "Patan",
+          "date": "1848-02-17",
+          "ref": "chapter 15, 17 February",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 75.777,
+          "lat": 23.183,
+          "basis": "gazetteer",
+          "place": "Udjein",
+          "date": "1848-02-20",
+          "ref": "chapter 15, 20 February",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 75.855,
+          "lat": 22.719,
+          "basis": "gazetteer",
+          "place": "Indor",
+          "date": "1848-02-21",
+          "ref": "chapter 15, 21 February",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 75.7,
+          "lat": 20.553,
+          "basis": "gazetteer",
+          "place": "Adjunta",
+          "date": "1848-03-03",
+          "ref": "chapter 15, 3 March",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 75.179,
+          "lat": 20.026,
+          "basis": "gazetteer",
+          "place": "Ellora",
+          "date": "1848-03-06",
+          "ref": "chapter 15, 6 March",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 75.32,
+          "lat": 19.88,
+          "basis": "gazetteer",
+          "place": "Auranjabad",
+          "date": "1848-03-07",
+          "ref": "chapter 16, 7 March",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 73.855,
+          "lat": 18.521,
+          "basis": "gazetteer",
+          "place": "Puna",
+          "date": "1848-03-14",
+          "ref": "chapter 16, 14 March",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 73.1,
+          "lat": 18.98,
+          "basis": "gazetteer",
+          "place": "Pannwell",
+          "ref": "chapter 16",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "panwell",
+      "mode": "river",
+      "certainty": "approximate",
+      "source": "book",
+      "waypoints": [
+        {
+          "lon": 73.1,
+          "lat": 18.98,
+          "basis": "gazetteer",
+          "place": "Pannwell",
+          "ref": "chapter 16: by boat down the river to Bombay",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 72.877,
+          "lat": 19.076,
+          "basis": "gazetteer",
+          "place": "Bombay",
+          "date": "1848-03",
+          "note": "She waited here for a ship to the Persian Gulf.",
+          "ref": "chapter 16",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "gulf",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "book",
+      "waypoints": [
+        {
+          "lon": 72.877,
+          "lat": 19.076,
+          "basis": "gazetteer",
+          "place": "Bombay",
+          "date": "1848-04-23",
+          "ref": "chapter 17, 23 April",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 72.913,
+          "lat": 19.063,
+          "basis": "shaping"
+        },
+        {
+          "lon": 72.913,
+          "lat": 19.037,
+          "basis": "shaping"
+        },
+        {
+          "lon": 72.838,
+          "lat": 18.963,
+          "basis": "shaping"
+        },
+        {
+          "lon": 58.588,
+          "lat": 23.638,
+          "basis": "shaping"
+        },
+        {
+          "lon": 58.592,
+          "lat": 23.614,
+          "basis": "gazetteer",
+          "place": "Muscat",
+          "date": "1848-04",
+          "ref": "chapter 17, April",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 58.438,
+          "lat": 23.963,
+          "basis": "shaping"
+        },
+        {
+          "lon": 56.281,
+          "lat": 27.186,
+          "basis": "gazetteer",
+          "place": "Bandr-Abas",
+          "date": "1848-05-04",
+          "ref": "chapter 17, 4 May",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 56.262,
+          "lat": 27.162,
+          "basis": "shaping"
+        },
+        {
+          "lon": 56.238,
+          "lat": 27.138,
+          "basis": "shaping"
+        },
+        {
+          "lon": 55.887,
+          "lat": 26.987,
+          "basis": "shaping"
+        },
+        {
+          "lon": 55.613,
+          "lat": 26.912,
+          "basis": "shaping"
+        },
+        {
+          "lon": 55.438,
+          "lat": 26.737,
+          "basis": "shaping"
+        },
+        {
+          "lon": 54.838,
+          "lat": 26.513,
+          "basis": "shaping"
+        },
+        {
+          "lon": 54.637,
+          "lat": 26.463,
+          "basis": "shaping"
+        },
+        {
+          "lon": 53.662,
+          "lat": 26.713,
+          "basis": "shaping"
+        },
+        {
+          "lon": 52.838,
+          "lat": 27.188,
+          "basis": "shaping"
+        },
+        {
+          "lon": 52.762,
+          "lat": 27.237,
+          "basis": "shaping"
+        },
+        {
+          "lon": 51.537,
+          "lat": 27.862,
+          "basis": "shaping"
+        },
+        {
+          "lon": 51.363,
+          "lat": 28.013,
+          "basis": "shaping"
+        },
+        {
+          "lon": 51.238,
+          "lat": 28.138,
+          "basis": "shaping"
+        },
+        {
+          "lon": 50.838,
+          "lat": 28.888,
+          "basis": "shaping"
+        },
+        {
+          "lon": 50.837,
+          "lat": 28.969,
+          "basis": "gazetteer",
+          "place": "Buschir",
+          "date": "1848-05-08",
+          "ref": "chapter 17, 8 May",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 48.162,
+          "lat": 29.987,
+          "basis": "shaping"
+        },
+        {
+          "lon": 47.81,
+          "lat": 30.515,
+          "basis": "gazetteer",
+          "place": "Bassora",
+          "date": "1848-05-13",
+          "ref": "chapter 17, 13 May",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "tigris",
+      "mode": "river",
+      "certainty": "approximate",
+      "source": "book",
+      "waypoints": [
+        {
+          "lon": 47.81,
+          "lat": 30.515,
+          "basis": "gazetteer",
+          "place": "Bassora",
+          "date": "1848-05-17",
+          "ref": "chapter 18, 17 May: by steamer up the Tigris",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 47.83,
+          "lat": 30.542,
+          "basis": "river"
+        },
+        {
+          "lon": 47.756,
+          "lat": 30.585,
+          "basis": "river"
+        },
+        {
+          "lon": 47.729,
+          "lat": 30.744,
+          "basis": "river"
+        },
+        {
+          "lon": 47.62,
+          "lat": 30.785,
+          "basis": "river"
+        },
+        {
+          "lon": 47.478,
+          "lat": 30.952,
+          "basis": "river"
+        },
+        {
+          "lon": 47.453,
+          "lat": 31.015,
+          "basis": "river"
+        },
+        {
+          "lon": 47.433,
+          "lat": 31.016,
+          "basis": "river"
+        },
+        {
+          "lon": 47.431,
+          "lat": 31.016,
+          "basis": "gazetteer",
+          "place": "Korne",
+          "date": "1848-05-17",
+          "ref": "chapter 18, 17 May",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 47.433,
+          "lat": 31.016,
+          "basis": "river"
+        },
+        {
+          "lon": 47.421,
+          "lat": 31.107,
+          "basis": "river"
+        },
+        {
+          "lon": 47.456,
+          "lat": 31.149,
+          "basis": "river"
+        },
+        {
+          "lon": 47.427,
+          "lat": 31.181,
+          "basis": "river"
+        },
+        {
+          "lon": 47.441,
+          "lat": 31.248,
+          "basis": "river"
+        },
+        {
+          "lon": 47.414,
+          "lat": 31.324,
+          "basis": "river"
+        },
+        {
+          "lon": 47.434,
+          "lat": 31.375,
+          "basis": "river"
+        },
+        {
+          "lon": 47.376,
+          "lat": 31.419,
+          "basis": "river"
+        },
+        {
+          "lon": 47.375,
+          "lat": 31.473,
+          "basis": "river"
+        },
+        {
+          "lon": 47.336,
+          "lat": 31.511,
+          "basis": "river"
+        },
+        {
+          "lon": 47.284,
+          "lat": 31.532,
+          "basis": "river"
+        },
+        {
+          "lon": 47.236,
+          "lat": 31.609,
+          "basis": "river"
+        },
+        {
+          "lon": 47.194,
+          "lat": 31.641,
+          "basis": "river"
+        },
+        {
+          "lon": 47.183,
+          "lat": 31.695,
+          "basis": "river"
+        },
+        {
+          "lon": 47.15,
+          "lat": 31.711,
+          "basis": "river"
+        },
+        {
+          "lon": 47.126,
+          "lat": 31.81,
+          "basis": "river"
+        },
+        {
+          "lon": 47.135,
+          "lat": 31.864,
+          "basis": "river"
+        },
+        {
+          "lon": 47.099,
+          "lat": 31.896,
+          "basis": "river"
+        },
+        {
+          "lon": 47.024,
+          "lat": 31.878,
+          "basis": "river"
+        },
+        {
+          "lon": 47.013,
+          "lat": 31.863,
+          "basis": "river"
+        },
+        {
+          "lon": 46.966,
+          "lat": 31.869,
+          "basis": "river"
+        },
+        {
+          "lon": 46.899,
+          "lat": 31.949,
+          "basis": "river"
+        },
+        {
+          "lon": 46.863,
+          "lat": 32.062,
+          "basis": "river"
+        },
+        {
+          "lon": 46.83,
+          "lat": 32.079,
+          "basis": "river"
+        },
+        {
+          "lon": 46.789,
+          "lat": 32.075,
+          "basis": "river"
+        },
+        {
+          "lon": 46.719,
+          "lat": 32.129,
+          "basis": "river"
+        },
+        {
+          "lon": 46.692,
+          "lat": 32.211,
+          "basis": "river"
+        },
+        {
+          "lon": 46.722,
+          "lat": 32.257,
+          "basis": "river"
+        },
+        {
+          "lon": 46.707,
+          "lat": 32.318,
+          "basis": "river"
+        },
+        {
+          "lon": 46.75,
+          "lat": 32.358,
+          "basis": "river"
+        },
+        {
+          "lon": 46.663,
+          "lat": 32.479,
+          "basis": "river"
+        },
+        {
+          "lon": 46.482,
+          "lat": 32.529,
+          "basis": "river"
+        },
+        {
+          "lon": 46.349,
+          "lat": 32.528,
+          "basis": "river"
+        },
+        {
+          "lon": 46.219,
+          "lat": 32.572,
+          "basis": "river"
+        },
+        {
+          "lon": 46.162,
+          "lat": 32.641,
+          "basis": "river"
+        },
+        {
+          "lon": 46.104,
+          "lat": 32.655,
+          "basis": "river"
+        },
+        {
+          "lon": 45.965,
+          "lat": 32.61,
+          "basis": "river"
+        },
+        {
+          "lon": 45.925,
+          "lat": 32.551,
+          "basis": "river"
+        },
+        {
+          "lon": 45.864,
+          "lat": 32.545,
+          "basis": "river"
+        },
+        {
+          "lon": 45.819,
+          "lat": 32.506,
+          "basis": "river"
+        },
+        {
+          "lon": 45.785,
+          "lat": 32.532,
+          "basis": "river"
+        },
+        {
+          "lon": 45.731,
+          "lat": 32.519,
+          "basis": "river"
+        },
+        {
+          "lon": 45.698,
+          "lat": 32.556,
+          "basis": "river"
+        },
+        {
+          "lon": 45.661,
+          "lat": 32.564,
+          "basis": "river"
+        },
+        {
+          "lon": 45.628,
+          "lat": 32.538,
+          "basis": "river"
+        },
+        {
+          "lon": 45.584,
+          "lat": 32.555,
+          "basis": "river"
+        },
+        {
+          "lon": 45.526,
+          "lat": 32.534,
+          "basis": "river"
+        },
+        {
+          "lon": 45.516,
+          "lat": 32.593,
+          "basis": "river"
+        },
+        {
+          "lon": 45.426,
+          "lat": 32.574,
+          "basis": "river"
+        },
+        {
+          "lon": 45.379,
+          "lat": 32.648,
+          "basis": "river"
+        },
+        {
+          "lon": 45.335,
+          "lat": 32.648,
+          "basis": "river"
+        },
+        {
+          "lon": 45.306,
+          "lat": 32.689,
+          "basis": "river"
+        },
+        {
+          "lon": 45.256,
+          "lat": 32.693,
+          "basis": "river"
+        },
+        {
+          "lon": 45.279,
+          "lat": 32.752,
+          "basis": "river"
+        },
+        {
+          "lon": 45.267,
+          "lat": 32.774,
+          "basis": "river"
+        },
+        {
+          "lon": 45.097,
+          "lat": 32.789,
+          "basis": "river"
+        },
+        {
+          "lon": 45.027,
+          "lat": 32.847,
+          "basis": "river"
+        },
+        {
+          "lon": 45.064,
+          "lat": 32.878,
+          "basis": "river"
+        },
+        {
+          "lon": 45.06,
+          "lat": 32.895,
+          "basis": "river"
+        },
+        {
+          "lon": 45.042,
+          "lat": 32.9,
+          "basis": "river"
+        },
+        {
+          "lon": 44.969,
+          "lat": 32.876,
+          "basis": "river"
+        },
+        {
+          "lon": 44.917,
+          "lat": 32.923,
+          "basis": "river"
+        },
+        {
+          "lon": 44.866,
+          "lat": 32.937,
+          "basis": "river"
+        },
+        {
+          "lon": 44.839,
+          "lat": 32.972,
+          "basis": "river"
+        },
+        {
+          "lon": 44.814,
+          "lat": 32.957,
+          "basis": "river"
+        },
+        {
+          "lon": 44.776,
+          "lat": 32.987,
+          "basis": "river"
+        },
+        {
+          "lon": 44.728,
+          "lat": 32.974,
+          "basis": "river"
+        },
+        {
+          "lon": 44.739,
+          "lat": 33.023,
+          "basis": "river"
+        },
+        {
+          "lon": 44.666,
+          "lat": 33.016,
+          "basis": "river"
+        },
+        {
+          "lon": 44.599,
+          "lat": 33.081,
+          "basis": "river"
+        },
+        {
+          "lon": 44.581,
+          "lat": 33.094,
+          "basis": "gazetteer",
+          "place": "Ctesiphon",
+          "date": "1848-05-21",
+          "ref": "chapter 18, 21 May",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 44.569,
+          "lat": 33.098,
+          "basis": "river"
+        },
+        {
+          "lon": 44.527,
+          "lat": 33.158,
+          "basis": "river"
+        },
+        {
+          "lon": 44.487,
+          "lat": 33.173,
+          "basis": "river"
+        },
+        {
+          "lon": 44.489,
+          "lat": 33.233,
+          "basis": "river"
+        },
+        {
+          "lon": 44.448,
+          "lat": 33.289,
+          "basis": "river"
+        },
+        {
+          "lon": 44.394,
+          "lat": 33.286,
+          "basis": "river"
+        },
+        {
+          "lon": 44.376,
+          "lat": 33.31,
+          "basis": "river"
+        },
+        {
+          "lon": 44.366,
+          "lat": 33.315,
+          "basis": "gazetteer",
+          "place": "Baghdad",
+          "date": "1848-05",
+          "ref": "chapter 18, May",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "overland-home",
+      "mode": "land",
+      "certainty": "documented",
+      "source": "book",
+      "waypoints": [
+        {
+          "lon": 44.366,
+          "lat": 33.315,
+          "basis": "gazetteer",
+          "place": "Baghdad",
+          "date": "1848-05",
+          "note": "From here she visited the ruins of Babylon and then joined a mule caravan north.",
+          "ref": "chapter 18, May; she left again on 17 June",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 44.935,
+          "lat": 34.433,
+          "basis": "gazetteer",
+          "place": "Karatappa",
+          "date": "1848-06-21",
+          "ref": "chapter 19, 21 June",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 44.961,
+          "lat": 34.689,
+          "basis": "gazetteer",
+          "place": "Kuferi",
+          "date": "1848-06-22",
+          "ref": "chapter 19, 22 June",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 44.633,
+          "lat": 34.888,
+          "basis": "gazetteer",
+          "place": "Dus",
+          "date": "1848-06-23",
+          "ref": "chapter 19, 23 June",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 44.4,
+          "lat": 35.467,
+          "basis": "gazetteer",
+          "place": "Kerku",
+          "date": "1848-06-26",
+          "ref": "chapter 19, 26 June",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 44.144,
+          "lat": 35.753,
+          "basis": "gazetteer",
+          "place": "Attum-Kobri",
+          "date": "1848-06-27",
+          "ref": "chapter 19, 27 June",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 44.009,
+          "lat": 36.191,
+          "basis": "gazetteer",
+          "place": "Erbil",
+          "date": "1848-06-28",
+          "ref": "chapter 19, 28 June",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 43.129,
+          "lat": 36.342,
+          "basis": "gazetteer",
+          "place": "Mosul",
+          "date": "1848-07",
+          "note": "She saw the excavations at Nineveh before heading into the mountains.",
+          "ref": "chapter 19, July",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 44.525,
+          "lat": 36.612,
+          "basis": "gazetteer",
+          "place": "Ravandus",
+          "date": "1848-07",
+          "ref": "chapter 20, July",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 45.721,
+          "lat": 36.765,
+          "basis": "gazetteer",
+          "place": "Sauh-Bulak (Mahabad)",
+          "date": "1848-07-28",
+          "ref": "chapter 20, 28 July",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 46.296,
+          "lat": 38.074,
+          "basis": "gazetteer",
+          "place": "Tebris (Tabriz)",
+          "date": "1848-08",
+          "ref": "chapter 21, August",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 45.412,
+          "lat": 39.209,
+          "basis": "gazetteer",
+          "place": "Natschivan",
+          "date": "1848-08-13",
+          "ref": "chapter 22, 13 August",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 44.514,
+          "lat": 40.181,
+          "basis": "gazetteer",
+          "place": "Erivan",
+          "date": "1848-08-24",
+          "ref": "chapter 22, 24 August",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 44.792,
+          "lat": 41.722,
+          "basis": "gazetteer",
+          "place": "Tiflis",
+          "date": "1848-08-29",
+          "note": "She had reached Russian-ruled Georgia and went on by post carriage.",
+          "ref": "chapter 22, 29 August",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 43.562,
+          "lat": 42.019,
+          "basis": "gazetteer",
+          "place": "Suram",
+          "date": "1848-09-07",
+          "ref": "chapter 22, 7 September",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 42.706,
+          "lat": 42.272,
+          "basis": "gazetteer",
+          "place": "Kutais",
+          "date": "1848-09-09",
+          "ref": "chapter 22, 9 September",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 42.285,
+          "lat": 42.163,
+          "basis": "gazetteer",
+          "place": "Marand",
+          "date": "1848-09-09",
+          "ref": "chapter 22: the post-cars are changed for a boat",
+          "coordSource": "osm"
+        }
+      ]
+    },
+    {
+      "id": "rioni",
+      "mode": "river",
+      "certainty": "approximate",
+      "source": "book",
+      "waypoints": [
+        {
+          "lon": 42.285,
+          "lat": 42.163,
+          "basis": "gazetteer",
+          "place": "Marand",
+          "date": "1848-09-11",
+          "ref": "chapter 22, 11 September: by boat down the Ribon",
+          "coordSource": "osm"
+        },
+        {
+          "lon": 42.228,
+          "lat": 42.129,
+          "basis": "river"
+        },
+        {
+          "lon": 42.155,
+          "lat": 42.167,
+          "basis": "river"
+        },
+        {
+          "lon": 42.015,
+          "lat": 42.193,
+          "basis": "river"
+        },
+        {
+          "lon": 41.911,
+          "lat": 42.234,
+          "basis": "river"
+        },
+        {
+          "lon": 41.693,
+          "lat": 42.247,
+          "basis": "river"
+        },
+        {
+          "lon": 41.655,
+          "lat": 42.26,
+          "basis": "river"
+        },
+        {
+          "lon": 41.64,
+          "lat": 42.27,
+          "basis": "gazetteer",
+          "place": "Redutkale",
+          "date": "1848-09",
+          "ref": "chapter 22, September",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "black-sea",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "book",
+      "waypoints": [
+        {
+          "lon": 41.64,
+          "lat": 42.27,
+          "basis": "gazetteer",
+          "place": "Redutkale",
+          "date": "1848-09-17",
+          "ref": "chapter 23, 17 September",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 41.613,
+          "lat": 42.262,
+          "basis": "shaping"
+        },
+        {
+          "lon": 37.313,
+          "lat": 44.787,
+          "basis": "shaping"
+        },
+        {
+          "lon": 36.613,
+          "lat": 45.137,
+          "basis": "shaping"
+        },
+        {
+          "lon": 36.588,
+          "lat": 45.162,
+          "basis": "shaping"
+        },
+        {
+          "lon": 36.563,
+          "lat": 45.338,
+          "basis": "shaping"
+        },
+        {
+          "lon": 36.537,
+          "lat": 45.338,
+          "basis": "shaping"
+        },
+        {
+          "lon": 36.512,
+          "lat": 45.338,
+          "basis": "shaping"
+        },
+        {
+          "lon": 36.468,
+          "lat": 45.339,
+          "basis": "gazetteer",
+          "place": "Kertsch",
+          "date": "1848-09",
+          "ref": "chapter 23, September",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 36.512,
+          "lat": 45.287,
+          "basis": "shaping"
+        },
+        {
+          "lon": 36.512,
+          "lat": 45.262,
+          "basis": "shaping"
+        },
+        {
+          "lon": 36.438,
+          "lat": 45.088,
+          "basis": "shaping"
+        },
+        {
+          "lon": 36.387,
+          "lat": 45.037,
+          "basis": "shaping"
+        },
+        {
+          "lon": 34.912,
+          "lat": 44.762,
+          "basis": "shaping"
+        },
+        {
+          "lon": 34.188,
+          "lat": 44.488,
+          "basis": "shaping"
+        },
+        {
+          "lon": 34.155,
+          "lat": 44.499,
+          "basis": "gazetteer",
+          "place": "Jalta",
+          "date": "1848-09-28",
+          "ref": "chapter 23, 28 September",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 34.162,
+          "lat": 44.463,
+          "basis": "shaping"
+        },
+        {
+          "lon": 34.088,
+          "lat": 44.412,
+          "basis": "shaping"
+        },
+        {
+          "lon": 33.912,
+          "lat": 44.363,
+          "basis": "shaping"
+        },
+        {
+          "lon": 33.787,
+          "lat": 44.363,
+          "basis": "shaping"
+        },
+        {
+          "lon": 33.613,
+          "lat": 44.412,
+          "basis": "shaping"
+        },
+        {
+          "lon": 33.488,
+          "lat": 44.488,
+          "basis": "shaping"
+        },
+        {
+          "lon": 33.412,
+          "lat": 44.563,
+          "basis": "shaping"
+        },
+        {
+          "lon": 33.463,
+          "lat": 44.637,
+          "basis": "shaping"
+        },
+        {
+          "lon": 33.488,
+          "lat": 44.637,
+          "basis": "shaping"
+        },
+        {
+          "lon": 33.523,
+          "lat": 44.605,
+          "basis": "gazetteer",
+          "place": "Sewastopol",
+          "date": "1848-09-29",
+          "ref": "chapter 23, 29 September",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 33.488,
+          "lat": 44.637,
+          "basis": "shaping"
+        },
+        {
+          "lon": 30.762,
+          "lat": 46.463,
+          "basis": "shaping"
+        },
+        {
+          "lon": 30.733,
+          "lat": 46.484,
+          "basis": "gazetteer",
+          "place": "Odessa",
+          "date": "1848-09-30",
+          "ref": "chapter 23, 30 September",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 30.762,
+          "lat": 46.463,
+          "basis": "shaping"
+        },
+        {
+          "lon": 30.787,
+          "lat": 46.438,
+          "basis": "shaping"
+        },
+        {
+          "lon": 29.063,
+          "lat": 41.137,
+          "basis": "shaping"
+        },
+        {
+          "lon": 28.988,
+          "lat": 41.012,
+          "basis": "shaping"
+        },
+        {
+          "lon": 28.96,
+          "lat": 41.01,
+          "basis": "gazetteer",
+          "place": "Constantinople",
+          "date": "1848-10",
+          "ref": "chapter 24",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 28.762,
+          "lat": 40.838,
+          "basis": "shaping"
+        },
+        {
+          "lon": 26.713,
+          "lat": 40.412,
+          "basis": "shaping"
+        },
+        {
+          "lon": 26.637,
+          "lat": 40.338,
+          "basis": "shaping"
+        },
+        {
+          "lon": 26.613,
+          "lat": 40.338,
+          "basis": "shaping"
+        },
+        {
+          "lon": 26.463,
+          "lat": 40.188,
+          "basis": "shaping"
+        },
+        {
+          "lon": 26.438,
+          "lat": 40.188,
+          "basis": "shaping"
+        },
+        {
+          "lon": 26.338,
+          "lat": 40.088,
+          "basis": "shaping"
+        },
+        {
+          "lon": 26.162,
+          "lat": 40.012,
+          "basis": "shaping"
+        },
+        {
+          "lon": 26.063,
+          "lat": 39.738,
+          "basis": "shaping"
+        },
+        {
+          "lon": 26.063,
+          "lat": 39.488,
+          "basis": "shaping"
+        },
+        {
+          "lon": 26.113,
+          "lat": 39.438,
+          "basis": "shaping"
+        },
+        {
+          "lon": 26.363,
+          "lat": 39.412,
+          "basis": "shaping"
+        },
+        {
+          "lon": 26.738,
+          "lat": 39.037,
+          "basis": "shaping"
+        },
+        {
+          "lon": 26.738,
+          "lat": 38.688,
+          "basis": "shaping"
+        },
+        {
+          "lon": 26.813,
+          "lat": 38.563,
+          "basis": "shaping"
+        },
+        {
+          "lon": 26.887,
+          "lat": 38.463,
+          "basis": "shaping"
+        },
+        {
+          "lon": 26.912,
+          "lat": 38.438,
+          "basis": "shaping"
+        },
+        {
+          "lon": 27.113,
+          "lat": 38.438,
+          "basis": "shaping"
+        },
+        {
+          "lon": 27.138,
+          "lat": 38.413,
+          "basis": "gazetteer",
+          "place": "Smyrna",
+          "date": "1848-10",
+          "ref": "chapter 24, October",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 27.063,
+          "lat": 38.438,
+          "basis": "shaping"
+        },
+        {
+          "lon": 26.912,
+          "lat": 38.438,
+          "basis": "shaping"
+        },
+        {
+          "lon": 26.463,
+          "lat": 38.662,
+          "basis": "shaping"
+        },
+        {
+          "lon": 26.438,
+          "lat": 38.662,
+          "basis": "shaping"
+        },
+        {
+          "lon": 25.162,
+          "lat": 38.563,
+          "basis": "shaping"
+        },
+        {
+          "lon": 24.563,
+          "lat": 37.963,
+          "basis": "shaping"
+        },
+        {
+          "lon": 24.012,
+          "lat": 37.662,
+          "basis": "shaping"
+        },
+        {
+          "lon": 23.938,
+          "lat": 37.688,
+          "basis": "shaping"
+        },
+        {
+          "lon": 23.838,
+          "lat": 37.763,
+          "basis": "shaping"
+        },
+        {
+          "lon": 23.762,
+          "lat": 37.813,
+          "basis": "shaping"
+        },
+        {
+          "lon": 23.713,
+          "lat": 37.838,
+          "basis": "shaping"
+        },
+        {
+          "lon": 23.613,
+          "lat": 37.912,
+          "basis": "shaping"
+        },
+        {
+          "lon": 23.613,
+          "lat": 37.938,
+          "basis": "shaping"
+        },
+        {
+          "lon": 23.647,
+          "lat": 37.943,
+          "basis": "gazetteer",
+          "place": "Piraeus",
+          "date": "1848-10",
+          "ref": "chapter 24, October",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 23.363,
+          "lat": 37.888,
+          "basis": "shaping"
+        },
+        {
+          "lon": 23.113,
+          "lat": 37.863,
+          "basis": "shaping"
+        },
+        {
+          "lon": 23.088,
+          "lat": 37.888,
+          "basis": "shaping"
+        },
+        {
+          "lon": 22.977,
+          "lat": 37.975,
+          "basis": "gazetteer",
+          "place": "Lutrachi",
+          "date": "1848-10-24",
+          "ref": "chapter 24, 24 to 26 October: after crossing the isthmus of Corinth",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 21.887,
+          "lat": 38.363,
+          "basis": "shaping"
+        },
+        {
+          "lon": 21.787,
+          "lat": 38.338,
+          "basis": "shaping"
+        },
+        {
+          "lon": 21.713,
+          "lat": 38.262,
+          "basis": "shaping"
+        },
+        {
+          "lon": 21.713,
+          "lat": 38.238,
+          "basis": "shaping"
+        },
+        {
+          "lon": 21.735,
+          "lat": 38.246,
+          "basis": "gazetteer",
+          "place": "Patras",
+          "date": "1848-10-27",
+          "ref": "chapter 24, 27 October",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 21.188,
+          "lat": 38.313,
+          "basis": "shaping"
+        },
+        {
+          "lon": 21.113,
+          "lat": 38.338,
+          "basis": "shaping"
+        },
+        {
+          "lon": 21.063,
+          "lat": 38.387,
+          "basis": "shaping"
+        },
+        {
+          "lon": 20.688,
+          "lat": 38.887,
+          "basis": "shaping"
+        },
+        {
+          "lon": 19.921,
+          "lat": 39.624,
+          "basis": "gazetteer",
+          "place": "Corfu",
+          "date": "1848-10-28",
+          "ref": "chapter 24, 28 October",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 19.938,
+          "lat": 39.787,
+          "basis": "shaping"
+        },
+        {
+          "lon": 19.387,
+          "lat": 40.238,
+          "basis": "shaping"
+        },
+        {
+          "lon": 14.963,
+          "lat": 44.238,
+          "basis": "shaping"
+        },
+        {
+          "lon": 14.412,
+          "lat": 44.637,
+          "basis": "shaping"
+        },
+        {
+          "lon": 13.838,
+          "lat": 44.838,
+          "basis": "shaping"
+        },
+        {
+          "lon": 13.738,
+          "lat": 44.938,
+          "basis": "shaping"
+        },
+        {
+          "lon": 13.688,
+          "lat": 44.988,
+          "basis": "shaping"
+        },
+        {
+          "lon": 13.588,
+          "lat": 45.113,
+          "basis": "shaping"
+        },
+        {
+          "lon": 13.488,
+          "lat": 45.463,
+          "basis": "shaping"
+        },
+        {
+          "lon": 13.488,
+          "lat": 45.488,
+          "basis": "shaping"
+        },
+        {
+          "lon": 13.688,
+          "lat": 45.662,
+          "basis": "shaping"
+        },
+        {
+          "lon": 13.77,
+          "lat": 45.65,
+          "basis": "gazetteer",
+          "place": "Trieste",
+          "date": "1848-10-30",
+          "ref": "chapter 24, 30 October",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "to-vienna",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "book",
+      "waypoints": [
+        {
+          "lon": 13.77,
+          "lat": 45.65,
+          "basis": "gazetteer",
+          "place": "Trieste",
+          "date": "1848-10-31",
+          "ref": "chapter 24, 31 October",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 16.372,
+          "lat": 48.208,
+          "basis": "gazetteer",
+          "place": "Vienna",
+          "date": "1848-11",
+          "note": "She was home after two and a half years.",
+          "ref": "chapter 24, November 1848",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    }
+  ]
+}

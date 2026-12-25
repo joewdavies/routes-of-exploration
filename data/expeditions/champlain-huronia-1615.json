@@ -1,0 +1,903 @@
+{
+  "id": "champlain-huronia-1615",
+  "name": "Champlain's journey to Huronia",
+  "leader": "Samuel de Champlain",
+  "people": [
+    {
+      "name": "Joseph Le Caron",
+      "role": "Recollect friar who went ahead to the Wendat country"
+    },
+    {
+      "name": "Iroquet",
+      "role": "Algonquin chief in the war party"
+    },
+    {
+      "name": "Darontal",
+      "role": "Wendat chief who was Champlain’s host"
+    },
+    {
+      "name": "Ochateguain",
+      "role": "Wendat war leader, wounded in the attack"
+    }
+  ],
+  "ships": [],
+  "startYear": 1615,
+  "endYear": 1616,
+  "regions": [
+    "north-america",
+    "atlantic"
+  ],
+  "summary": "To keep the fur trade alliance, Champlain promised to join a Wendat (Huron) and Algonquin war party against the Haudenosaunee (Iroquois). He travelled by canoe up the Ottawa and across to the Wendat country beside Georgian Bay, then south across Lake Ontario to attack a fortified town. The attack failed, Champlain was wounded, and he had to spend the winter with his allies.",
+  "outcome": "He returned to Quebec in July 1616 and sailed for France. The journey gave a detailed European account of the Wendat, and tied the French more closely to one side of an existing war.",
+  "photo": {
+    "kind": "engraving",
+    "caption": "The fortified Haudenosaunee town that Champlain and his Wendat allies attacked in 1615, from his own book.",
+    "by": "Samuel de Champlain’s “Voyages”, 1619",
+    "licence": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:An_Iroquois_Fort.png",
+    "width": 960,
+    "height": 777,
+    "focus": 45
+  },
+  "sources": [
+    {
+      "id": "wpo",
+      "title": "Wikipedia: Orillia (facts only, no text copied)",
+      "url": "https://en.wikipedia.org/wiki/Orillia",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "wpn",
+      "title": "Wikipedia: Nottawasaga Bay (facts only, no text copied)",
+      "url": "https://en.wikipedia.org/wiki/Nottawasaga_Bay",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "wpf",
+      "title": "Wikipedia: French River (Ontario) (facts only, no text copied)",
+      "url": "https://en.wikipedia.org/wiki/French_River_%28Ontario%29",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "wpc",
+      "title": "Wikipedia: Carhagouha (facts only, no text copied)",
+      "url": "https://en.wikipedia.org/wiki/Carhagouha",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "champlain",
+      "title": "Voyages of Samuel de Champlain, 1604-1618",
+      "url": "https://archive.org/details/voyagesofsamueld00cham_0",
+      "licence": "Public domain",
+      "author": "Samuel de Champlain; ed. W. L. Grant",
+      "year": 1907
+    },
+    {
+      "id": "wikidata",
+      "title": "Wikidata, coordinate locations (P625)",
+      "url": "https://www.wikidata.org/",
+      "licence": "CC0 1.0"
+    }
+  ],
+  "legs": [
+    {
+      "id": "atlantic-out",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "champlain",
+      "waypoints": [
+        {
+          "lon": 0.233,
+          "lat": 49.419,
+          "basis": "gazetteer",
+          "place": "Honfleur",
+          "date": "1615-04-24",
+          "note": "Champlain sailed for New France with Recollect friars.",
+          "ref": "Champlain, Voyages (Grant ed. 1907), voyage of 1615: text says 24 August, an error; April, after Sagard (editor’s note)",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -4.613,
+          "lat": 50.188,
+          "basis": "shaping"
+        },
+        {
+          "lon": -5.213,
+          "lat": 49.988,
+          "basis": "shaping"
+        },
+        {
+          "lon": -5.613,
+          "lat": 50.012,
+          "basis": "shaping"
+        },
+        {
+          "lon": -9.863,
+          "lat": 51.488,
+          "basis": "shaping"
+        },
+        {
+          "lon": -57.162,
+          "lat": 51.412,
+          "basis": "shaping"
+        },
+        {
+          "lon": -60.088,
+          "lat": 50.213,
+          "basis": "shaping"
+        },
+        {
+          "lon": -61.963,
+          "lat": 50.063,
+          "basis": "shaping"
+        },
+        {
+          "lon": -64.037,
+          "lat": 50.063,
+          "basis": "shaping"
+        },
+        {
+          "lon": -69.717,
+          "lat": 48.15,
+          "basis": "gazetteer",
+          "place": "Tadoussac",
+          "date": "1615-05-25",
+          "ref": "Champlain, Voyages (Grant ed. 1907), voyage of 1615: 25 May",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -69.737,
+          "lat": 48.088,
+          "basis": "shaping"
+        },
+        {
+          "lon": -69.937,
+          "lat": 47.762,
+          "basis": "shaping"
+        },
+        {
+          "lon": -70.037,
+          "lat": 47.662,
+          "basis": "shaping"
+        },
+        {
+          "lon": -70.812,
+          "lat": 47.037,
+          "basis": "shaping"
+        },
+        {
+          "lon": -71.112,
+          "lat": 46.887,
+          "basis": "shaping"
+        },
+        {
+          "lon": -71.162,
+          "lat": 46.838,
+          "basis": "shaping"
+        },
+        {
+          "lon": -71.224,
+          "lat": 46.816,
+          "basis": "gazetteer",
+          "place": "Quebec",
+          "date": "1615-07-04",
+          "ref": "Champlain, Voyages (Grant ed. 1907), voyage of 1615: went up in barques; left 4 July",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -71.262,
+          "lat": 46.787,
+          "basis": "shaping"
+        },
+        {
+          "lon": -71.537,
+          "lat": 46.713,
+          "basis": "shaping"
+        },
+        {
+          "lon": -72.162,
+          "lat": 46.563,
+          "basis": "shaping"
+        },
+        {
+          "lon": -72.287,
+          "lat": 46.463,
+          "basis": "shaping"
+        },
+        {
+          "lon": -72.712,
+          "lat": 46.238,
+          "basis": "shaping"
+        },
+        {
+          "lon": -73.137,
+          "lat": 46.037,
+          "basis": "shaping"
+        },
+        {
+          "lon": -73.462,
+          "lat": 45.713,
+          "basis": "shaping"
+        },
+        {
+          "lon": -73.479,
+          "lat": 45.708,
+          "basis": "gazetteer",
+          "place": "Rivière des Prairies",
+          "date": "1615-07-09",
+          "note": "He set off with two Frenchmen and ten Native companions in two canoes.",
+          "ref": "Champlain, Voyages (Grant ed. 1907), voyage of 1615: embarked 9 July with an interpreter and ten Native paddlers",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "to-huron-lake",
+      "mode": "river",
+      "certainty": "approximate",
+      "source": "champlain",
+      "waypoints": [
+        {
+          "lon": -73.479,
+          "lat": 45.708,
+          "basis": "gazetteer",
+          "place": "Rivière des Prairies",
+          "date": "1615-07-09",
+          "note": "He set off with two Frenchmen and ten Native companions in two canoes.",
+          "ref": "Champlain, Voyages (Grant ed. 1907), voyage of 1615: embarked 9 July with an interpreter and ten Native paddlers",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -74,
+          "lat": 45.451,
+          "basis": "gazetteer",
+          "place": "Lake of Two Mountains",
+          "ref": "Champlain, Voyages (Grant ed. 1907), voyage of 1615: \"we entered a lake\"; named in the editor’s note",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -77.043,
+          "lat": 45.876,
+          "basis": "gazetteer",
+          "place": "Allumette Island (Algonquin country)",
+          "ref": "Champlain, Voyages (Grant ed. 1907), voyage of 1615: lake of the Algonquins",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -77.067,
+          "lat": 45.892,
+          "basis": "river"
+        },
+        {
+          "lon": -77.176,
+          "lat": 45.898,
+          "basis": "river"
+        },
+        {
+          "lon": -77.239,
+          "lat": 45.918,
+          "basis": "river"
+        },
+        {
+          "lon": -77.267,
+          "lat": 45.936,
+          "basis": "river"
+        },
+        {
+          "lon": -77.305,
+          "lat": 46.025,
+          "basis": "river"
+        },
+        {
+          "lon": -77.469,
+          "lat": 46.115,
+          "basis": "river"
+        },
+        {
+          "lon": -77.659,
+          "lat": 46.184,
+          "basis": "river"
+        },
+        {
+          "lon": -77.921,
+          "lat": 46.236,
+          "basis": "river"
+        },
+        {
+          "lon": -78.046,
+          "lat": 46.238,
+          "basis": "river"
+        },
+        {
+          "lon": -78.111,
+          "lat": 46.263,
+          "basis": "river"
+        },
+        {
+          "lon": -78.321,
+          "lat": 46.266,
+          "basis": "river"
+        },
+        {
+          "lon": -78.345,
+          "lat": 46.289,
+          "basis": "river"
+        },
+        {
+          "lon": -78.694,
+          "lat": 46.336,
+          "basis": "river"
+        },
+        {
+          "lon": -78.7,
+          "lat": 46.317,
+          "basis": "gazetteer",
+          "place": "Mattawa",
+          "ref": "Champlain, Voyages (Grant ed. 1907), voyage of 1615: left the river of the Algonquins (identification in editor’s note)",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -80,
+          "lat": 46.283,
+          "basis": "gazetteer",
+          "place": "Lake Nipissing",
+          "date": "1615-07-26",
+          "note": "The Nipissing people received him and feasted him for two days.",
+          "ref": "Champlain, Voyages (Grant ed. 1907), voyage of 1615: 26 July, by lakes and portages",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -79.935,
+          "lat": 46.294,
+          "basis": "river"
+        },
+        {
+          "lon": -79.88,
+          "lat": 46.252,
+          "basis": "river"
+        },
+        {
+          "lon": -79.879,
+          "lat": 46.222,
+          "basis": "river"
+        },
+        {
+          "lon": -80.015,
+          "lat": 46.149,
+          "basis": "river"
+        },
+        {
+          "lon": -80.204,
+          "lat": 46.1,
+          "basis": "river"
+        },
+        {
+          "lon": -80.471,
+          "lat": 46.08,
+          "basis": "river"
+        },
+        {
+          "lon": -80.548,
+          "lat": 46.106,
+          "basis": "river"
+        },
+        {
+          "lon": -80.554,
+          "lat": 46.041,
+          "basis": "river"
+        },
+        {
+          "lon": -80.911,
+          "lat": 46.018,
+          "basis": "river"
+        },
+        {
+          "lon": -80.902,
+          "lat": 45.941,
+          "basis": "gazetteer",
+          "place": "Mouth of the French River",
+          "ref": "Champlain, Voyages (Grant ed. 1907), voyage of 1615: went down the river from the lake about 35 leagues (French River, editor’s note); position of the mouth from Wikipedia, French River (Ontario)",
+          "coordSource": "wpf"
+        },
+        {
+          "lon": -79.679,
+          "lat": 44.753,
+          "basis": "gazetteer",
+          "place": "Matchedash Bay",
+          "ref": "Champlain, Voyages (Grant ed. 1907), voyage of 1615: followed the lake shore about 45 leagues and crossed a bay; editor’s note: Matchedash",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "huronia",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "champlain",
+      "waypoints": [
+        {
+          "lon": -80.088,
+          "lat": 44.767,
+          "basis": "gazetteer",
+          "place": "Carhagouha",
+          "date": "1615-08-12",
+          "note": "He reached the farmland and villages of the Wendat.",
+          "ref": "Champlain, Voyages (Grant ed. 1907), voyage of 1615: reached after Otouacha (1 August, not placed); 12 August mass; left 14 August; site as in Wikipedia, Carhagouha, Tiny Township",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -79.583,
+          "lat": 44.567,
+          "basis": "gazetteer",
+          "place": "Cahiagué (near Warminster)",
+          "date": "1615-08-17",
+          "note": "The Wendat war party set out from here on 1 September, with Champlain and a few French.",
+          "ref": "Champlain, Voyages (Grant ed. 1907), voyage of 1615: 17 August; Wikipedia, Orillia: near the present Warminster, marked at the centre of Oro-Medonte township, which contains it",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -79.383,
+          "lat": 44.667,
+          "basis": "gazetteer",
+          "place": "Lake Couchiching",
+          "ref": "Champlain, Voyages (Grant ed. 1907), voyage of 1615: small lake three leagues from the village",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -78.717,
+          "lat": 44.467,
+          "basis": "gazetteer",
+          "place": "Sturgeon Lake",
+          "ref": "Champlain, Voyages (Grant ed. 1907), voyage of 1615: identification in editor’s note",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -78.317,
+          "lat": 44.3,
+          "basis": "gazetteer",
+          "place": "Otonabee River",
+          "ref": "Champlain, Voyages (Grant ed. 1907), voyage of 1615: editor’s note: down the Otonabee, Rice Lake and the Trent; Peterborough marks the Otonabee",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -77.582,
+          "lat": 44.196,
+          "basis": "gazetteer",
+          "place": "Bay of Quinte",
+          "ref": "Champlain, Voyages (Grant ed. 1907), voyage of 1615: entered Lake Ontario (editor’s note)",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -76.481,
+          "lat": 44.231,
+          "basis": "gazetteer",
+          "place": "East end of Lake Ontario",
+          "ref": "Champlain, Voyages (Grant ed. 1907), voyage of 1615: crossed at the eastern end of the lake, where the St Lawrence begins, among large islands; Kingston stands at that point",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -75.781,
+          "lat": 42.978,
+          "basis": "gazetteer",
+          "place": "Haudenosaunee town (near Oneida Lake)",
+          "date": "1615-10-10",
+          "note": "The attack on the fortified town failed and Champlain was wounded by arrows.",
+          "ref": "Champlain, Voyages (Grant ed. 1907), voyage of 1615: arrived 10 October; the editor places the fort at Nichols Pond, others dispute this",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "winter",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "champlain",
+      "waypoints": [
+        {
+          "lon": -75.781,
+          "lat": 42.978,
+          "basis": "gazetteer",
+          "place": "Haudenosaunee town",
+          "date": "1615-10",
+          "ref": "Champlain, Voyages (Grant ed. 1907), voyage of 1615: retreat, the wounded carried in baskets",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -76.481,
+          "lat": 44.231,
+          "basis": "gazetteer",
+          "place": "North-east shore of Lake Ontario",
+          "ref": "Champlain, Voyages (Grant ed. 1907), voyage of 1615: crossed back where the St Lawrence leaves the lake (Kingston stands there); then deer hunting with Darontal",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -79.583,
+          "lat": 44.567,
+          "basis": "gazetteer",
+          "place": "Cahiagué",
+          "date": "1615-12",
+          "note": "He spent the winter as Darontal’s guest, after his allies would not take him to Quebec.",
+          "ref": "Champlain, Voyages (Grant ed. 1907), voyage of 1615: set out from the hunting ground 4 December and returned",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -80.088,
+          "lat": 44.767,
+          "basis": "gazetteer",
+          "place": "Carhagouha",
+          "ref": "Champlain, Voyages (Grant ed. 1907), voyage of 1615: found Father Joseph",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -80.217,
+          "lat": 44.5,
+          "basis": "gazetteer",
+          "place": "Petun country",
+          "date": "1616-01-17",
+          "ref": "Champlain, Voyages (Grant ed. 1907), voyage of 1615: set out 15 January (text misprints February), arrived on the 17th; editor’s note: the Petun lived west of the Huron, Wikipedia, Nottawasaga Bay: Petun country lay south of the bay, here marked at Collingwood",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "return-river",
+      "mode": "river",
+      "certainty": "conjectural",
+      "source": "champlain",
+      "waypoints": [
+        {
+          "lon": -80.088,
+          "lat": 44.767,
+          "basis": "gazetteer",
+          "place": "Wendat country",
+          "date": "1616-05-20",
+          "ref": "Champlain, Voyages (Grant ed. 1907), voyage of 1615: left the country 20 May 1616; route not described, assumed to be the outward one",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -79.679,
+          "lat": 44.753,
+          "basis": "gazetteer",
+          "place": "Matchedash Bay",
+          "ref": "Champlain, Voyages (Grant ed. 1907), voyage of 1615: return route assumed",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -80.902,
+          "lat": 45.941,
+          "basis": "gazetteer",
+          "place": "Mouth of the French River",
+          "ref": "Champlain, Voyages (Grant ed. 1907), voyage of 1615: return route assumed",
+          "coordSource": "wpf"
+        },
+        {
+          "lon": -80.911,
+          "lat": 46.018,
+          "basis": "river"
+        },
+        {
+          "lon": -80.554,
+          "lat": 46.041,
+          "basis": "river"
+        },
+        {
+          "lon": -80.548,
+          "lat": 46.106,
+          "basis": "river"
+        },
+        {
+          "lon": -80.471,
+          "lat": 46.08,
+          "basis": "river"
+        },
+        {
+          "lon": -80.204,
+          "lat": 46.1,
+          "basis": "river"
+        },
+        {
+          "lon": -80.015,
+          "lat": 46.149,
+          "basis": "river"
+        },
+        {
+          "lon": -79.879,
+          "lat": 46.222,
+          "basis": "river"
+        },
+        {
+          "lon": -79.88,
+          "lat": 46.252,
+          "basis": "river"
+        },
+        {
+          "lon": -79.935,
+          "lat": 46.294,
+          "basis": "river"
+        },
+        {
+          "lon": -80,
+          "lat": 46.283,
+          "basis": "gazetteer",
+          "place": "Lake Nipissing",
+          "ref": "Champlain, Voyages (Grant ed. 1907), voyage of 1615: return route assumed to be the outward one",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -78.7,
+          "lat": 46.317,
+          "basis": "gazetteer",
+          "place": "Mattawa",
+          "ref": "Champlain, Voyages (Grant ed. 1907), voyage of 1615: return route assumed",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -78.694,
+          "lat": 46.336,
+          "basis": "river"
+        },
+        {
+          "lon": -78.345,
+          "lat": 46.289,
+          "basis": "river"
+        },
+        {
+          "lon": -78.321,
+          "lat": 46.266,
+          "basis": "river"
+        },
+        {
+          "lon": -78.111,
+          "lat": 46.263,
+          "basis": "river"
+        },
+        {
+          "lon": -78.046,
+          "lat": 46.238,
+          "basis": "river"
+        },
+        {
+          "lon": -77.921,
+          "lat": 46.236,
+          "basis": "river"
+        },
+        {
+          "lon": -77.659,
+          "lat": 46.184,
+          "basis": "river"
+        },
+        {
+          "lon": -77.469,
+          "lat": 46.115,
+          "basis": "river"
+        },
+        {
+          "lon": -77.305,
+          "lat": 46.025,
+          "basis": "river"
+        },
+        {
+          "lon": -77.267,
+          "lat": 45.936,
+          "basis": "river"
+        },
+        {
+          "lon": -77.239,
+          "lat": 45.918,
+          "basis": "river"
+        },
+        {
+          "lon": -77.176,
+          "lat": 45.898,
+          "basis": "river"
+        },
+        {
+          "lon": -77.067,
+          "lat": 45.892,
+          "basis": "river"
+        },
+        {
+          "lon": -77.043,
+          "lat": 45.876,
+          "basis": "gazetteer",
+          "place": "Allumette Island",
+          "ref": "Champlain, Voyages (Grant ed. 1907), voyage of 1615: return route assumed",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -74,
+          "lat": 45.451,
+          "basis": "gazetteer",
+          "place": "Lake of Two Mountains",
+          "ref": "Champlain, Voyages (Grant ed. 1907), voyage of 1615: return route assumed",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -73.591,
+          "lat": 45.418,
+          "basis": "gazetteer",
+          "place": "Sault St Louis (Lachine Rapids)",
+          "date": "1616-06",
+          "ref": "Champlain, Voyages (Grant ed. 1907), voyage of 1615: forty days on the way, arrived about the end of June",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "champlain",
+      "waypoints": [
+        {
+          "lon": -73.591,
+          "lat": 45.418,
+          "basis": "gazetteer",
+          "place": "Sault St Louis (Lachine Rapids)",
+          "date": "1616-07-08",
+          "ref": "Champlain, Voyages (Grant ed. 1907), voyage of 1615: set out on 8 July for Quebec",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -73.412,
+          "lat": 45.762,
+          "basis": "shaping"
+        },
+        {
+          "lon": -73.287,
+          "lat": 45.887,
+          "basis": "shaping"
+        },
+        {
+          "lon": -73.112,
+          "lat": 46.063,
+          "basis": "shaping"
+        },
+        {
+          "lon": -72.512,
+          "lat": 46.338,
+          "basis": "shaping"
+        },
+        {
+          "lon": -72.337,
+          "lat": 46.438,
+          "basis": "shaping"
+        },
+        {
+          "lon": -72.262,
+          "lat": 46.488,
+          "basis": "shaping"
+        },
+        {
+          "lon": -71.937,
+          "lat": 46.637,
+          "basis": "shaping"
+        },
+        {
+          "lon": -71.612,
+          "lat": 46.688,
+          "basis": "shaping"
+        },
+        {
+          "lon": -71.337,
+          "lat": 46.762,
+          "basis": "shaping"
+        },
+        {
+          "lon": -71.237,
+          "lat": 46.787,
+          "basis": "shaping"
+        },
+        {
+          "lon": -71.224,
+          "lat": 46.816,
+          "basis": "gazetteer",
+          "place": "Quebec",
+          "date": "1616-07-11",
+          "note": "He came back to Quebec with Darontal as his guest.",
+          "ref": "Champlain, Voyages (Grant ed. 1907), voyage of 1615: arrived 11 July, sailed 20 July",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -71.137,
+          "lat": 46.863,
+          "basis": "shaping"
+        },
+        {
+          "lon": -71.087,
+          "lat": 46.912,
+          "basis": "shaping"
+        },
+        {
+          "lon": -70.762,
+          "lat": 47.063,
+          "basis": "shaping"
+        },
+        {
+          "lon": -69.912,
+          "lat": 47.787,
+          "basis": "shaping"
+        },
+        {
+          "lon": -69.737,
+          "lat": 48.088,
+          "basis": "shaping"
+        },
+        {
+          "lon": -69.717,
+          "lat": 48.15,
+          "basis": "gazetteer",
+          "place": "Tadoussac",
+          "date": "1616-07-23",
+          "ref": "Champlain, Voyages (Grant ed. 1907), voyage of 1615: 23 July, left 3 August",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -64.037,
+          "lat": 50.063,
+          "basis": "shaping"
+        },
+        {
+          "lon": -61.662,
+          "lat": 50.063,
+          "basis": "shaping"
+        },
+        {
+          "lon": -59.987,
+          "lat": 50.238,
+          "basis": "shaping"
+        },
+        {
+          "lon": -56.687,
+          "lat": 51.563,
+          "basis": "shaping"
+        },
+        {
+          "lon": -9.762,
+          "lat": 51.463,
+          "basis": "shaping"
+        },
+        {
+          "lon": -9.262,
+          "lat": 51.463,
+          "basis": "shaping"
+        },
+        {
+          "lon": -5.512,
+          "lat": 50.012,
+          "basis": "shaping"
+        },
+        {
+          "lon": -5.137,
+          "lat": 49.988,
+          "basis": "shaping"
+        },
+        {
+          "lon": -2.738,
+          "lat": 50.313,
+          "basis": "shaping"
+        },
+        {
+          "lon": 0.233,
+          "lat": 49.419,
+          "basis": "gazetteer",
+          "place": "Honfleur",
+          "date": "1616-09-10",
+          "note": "He reached France again.",
+          "ref": "Champlain, Voyages (Grant ed. 1907), voyage of 1615: 10 September",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    }
+  ]
+}

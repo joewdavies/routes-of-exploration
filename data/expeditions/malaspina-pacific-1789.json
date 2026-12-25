@@ -1,0 +1,2920 @@
+{
+  "id": "malaspina-pacific-1789",
+  "name": "The Malaspina expedition",
+  "leader": "Alejandro Malaspina",
+  "people": [
+    {
+      "name": "José de Bustamante y Guerra",
+      "role": "Commander of Atrevida and joint leader"
+    },
+    {
+      "name": "Felipe Bauzá",
+      "role": "Chart maker"
+    },
+    {
+      "name": "Antonio Pineda",
+      "role": "Naturalist, who died in the Philippines"
+    },
+    {
+      "name": "Thaddäus Haenke",
+      "role": "Botanist"
+    },
+    {
+      "name": "Luis Née",
+      "role": "Botanist"
+    },
+    {
+      "name": "José Cardero",
+      "role": "Artist"
+    }
+  ],
+  "ships": [
+    "Descubierta",
+    "Atrevida"
+  ],
+  "startYear": 1789,
+  "endYear": 1794,
+  "regions": [
+    "pacific",
+    "south-america",
+    "north-america",
+    "oceania",
+    "atlantic"
+  ],
+  "summary": "Two Spanish corvettes, Descubierta under Malaspina and Atrevida under José de Bustamante, spent five years charting Spain's American and Pacific possessions and reporting on them, with naturalists and artists aboard. They met many peoples along the way, among them Tlingit at Yakutat Bay, Nuu-chah-nulth at Nootka and Tongans at Vava'u. In 1791 they went to Alaska to test a claim of a sea passage, and found none.",
+  "outcome": "The expedition brought home charts, collections and drawings. Within about a year Malaspina was arrested over a political plot and imprisoned, and most of the results stayed unpublished until the late nineteenth century.",
+  "photo": {
+    "kind": "engraving",
+    "caption": "Malaspina meets Tehuelche people at Puerto Deseado in 1789. A later print of a work by one of the voyage’s artists.",
+    "by": "Bartolomé Maura, after José del Pozo",
+    "licence": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Encuentro_del_capit%C3%A1n_Malaspina_con_los_indios_patagones.jpg",
+    "width": 770,
+    "height": 455,
+    "focus": 55
+  },
+  "sources": [
+    {
+      "id": "journal",
+      "title": "Viaje político-científico alrededor del mundo por las corbetas Descubierta y Atrevida (ed. P. de Novo y Colson)",
+      "url": "https://archive.org/details/AlejandroMalaspina1885ViajePoliticoCientifico",
+      "licence": "Public domain",
+      "author": "Alejandro Malaspina",
+      "year": 1885
+    },
+    {
+      "id": "wpm",
+      "title": "Wikipedia: Malaspina expedition (facts only, no text copied)",
+      "url": "https://en.wikipedia.org/wiki/Malaspina_expedition",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "wikidata",
+      "title": "Wikidata, coordinate locations (P625)",
+      "url": "https://www.wikidata.org/",
+      "licence": "CC0 1.0"
+    }
+  ],
+  "legs": [
+    {
+      "id": "atlantic",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "journal",
+      "waypoints": [
+        {
+          "lon": -6.298,
+          "lat": 36.535,
+          "basis": "gazetteer",
+          "place": "Cádiz",
+          "date": "1789-07-30",
+          "note": "The two corvettes sailed.",
+          "ref": "Malaspina expedition, 1789-07",
+          "source": "wpm",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -15.137,
+          "lat": 25.237,
+          "basis": "shaping"
+        },
+        {
+          "lon": -20.39,
+          "lat": 16.033,
+          "basis": "logged",
+          "ref": "Viaje, narrative, August 1789",
+          "source": "journal"
+        },
+        {
+          "lon": -29.083,
+          "lat": -20.517,
+          "basis": "gazetteer",
+          "place": "Trindade",
+          "date": "1789-08",
+          "ref": "Viaje, narrative, book 1, chapter 1",
+          "source": "journal",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -54.862,
+          "lat": -34.962,
+          "basis": "shaping"
+        },
+        {
+          "lon": -56.162,
+          "lat": -34.937,
+          "basis": "shaping"
+        },
+        {
+          "lon": -56.191,
+          "lat": -34.906,
+          "basis": "gazetteer",
+          "place": "Montevideo",
+          "date": "1789-09-20",
+          "note": "The officers surveyed the River Plate and reported on the colony.",
+          "ref": "Malaspina expedition, 1789-09",
+          "source": "wpm",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -56.468,
+          "lat": -35.089,
+          "basis": "logged",
+          "date": "1789-11-15",
+          "ref": "Table of noon positions, Descubierta, November 1789"
+        },
+        {
+          "lon": -56.713,
+          "lat": -37.287,
+          "basis": "shaping"
+        },
+        {
+          "lon": -58.487,
+          "lat": -39.037,
+          "basis": "shaping"
+        },
+        {
+          "lon": -65.917,
+          "lat": -47.75,
+          "basis": "gazetteer",
+          "place": "Puerto Deseado",
+          "date": "1789-12-05",
+          "ref": "Malaspina expedition, 1789-12",
+          "source": "wpm",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -60.037,
+          "lat": -51.312,
+          "basis": "shaping"
+        },
+        {
+          "lon": -60.037,
+          "lat": -51.337,
+          "basis": "shaping"
+        },
+        {
+          "lon": -60.064,
+          "lat": -51.354,
+          "basis": "gazetteer",
+          "place": "Port Egmont, Falklands",
+          "date": "1789-12-20",
+          "ref": "Malaspina expedition, 1789-12",
+          "source": "wpm",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -60.062,
+          "lat": -51.387,
+          "basis": "shaping"
+        },
+        {
+          "lon": -60.112,
+          "lat": -51.437,
+          "basis": "shaping"
+        },
+        {
+          "lon": -60.262,
+          "lat": -51.437,
+          "basis": "shaping"
+        },
+        {
+          "lon": -60.287,
+          "lat": -51.412,
+          "basis": "shaping"
+        },
+        {
+          "lon": -60.537,
+          "lat": -51.337,
+          "basis": "shaping"
+        },
+        {
+          "lon": -69.537,
+          "lat": -52.487,
+          "basis": "shaping"
+        },
+        {
+          "lon": -70.387,
+          "lat": -52.737,
+          "basis": "shaping"
+        },
+        {
+          "lon": -70.987,
+          "lat": -53.787,
+          "basis": "shaping"
+        },
+        {
+          "lon": -71.137,
+          "lat": -53.912,
+          "basis": "shaping"
+        },
+        {
+          "lon": -71.812,
+          "lat": -53.887,
+          "basis": "shaping"
+        },
+        {
+          "lon": -71.837,
+          "lat": -53.862,
+          "basis": "shaping"
+        },
+        {
+          "lon": -72.012,
+          "lat": -53.837,
+          "basis": "shaping"
+        },
+        {
+          "lon": -72.162,
+          "lat": -53.912,
+          "basis": "shaping"
+        },
+        {
+          "lon": -73.012,
+          "lat": -54.262,
+          "basis": "shaping"
+        },
+        {
+          "lon": -79.273,
+          "lat": -54.917,
+          "basis": "logged",
+          "date": "1790-01-17",
+          "ref": "Table of noon positions, Descubierta, January 1790"
+        },
+        {
+          "lon": -77.116,
+          "lat": -51.644,
+          "basis": "logged",
+          "date": "1790-01-20",
+          "ref": "Table of noon positions, Descubierta, January 1790"
+        },
+        {
+          "lon": -76.707,
+          "lat": -50.076,
+          "basis": "logged",
+          "date": "1790-01-22",
+          "ref": "Table of noon positions, Descubierta, January 1790"
+        },
+        {
+          "lon": -78.323,
+          "lat": -50.561,
+          "basis": "logged",
+          "date": "1790-01-23",
+          "ref": "Table of noon positions, Descubierta, January 1790"
+        },
+        {
+          "lon": -78.673,
+          "lat": -49.529,
+          "basis": "logged",
+          "date": "1790-01-25",
+          "ref": "Table of noon positions, Descubierta, January 1790"
+        },
+        {
+          "lon": -79.787,
+          "lat": -49.535,
+          "basis": "logged",
+          "date": "1790-01-27",
+          "ref": "Table of noon positions, Descubierta, January 1790"
+        },
+        {
+          "lon": -78.118,
+          "lat": -45.871,
+          "basis": "logged",
+          "date": "1790-01-29",
+          "ref": "Table of noon positions, Descubierta, January 1790"
+        },
+        {
+          "lon": -74.89,
+          "lat": -42.65,
+          "basis": "logged",
+          "date": "1790-01-31",
+          "ref": "Table of noon positions, Descubierta, January 1790"
+        },
+        {
+          "lon": -74.857,
+          "lat": -42.037,
+          "basis": "logged",
+          "date": "1790-02-02",
+          "ref": "Table of noon positions, Descubierta, February 1790"
+        },
+        {
+          "lon": -74.569,
+          "lat": -42,
+          "basis": "logged",
+          "date": "1790-02-04",
+          "ref": "Table of noon positions, Descubierta, February 1790"
+        },
+        {
+          "lon": -73.987,
+          "lat": -41.762,
+          "basis": "shaping"
+        },
+        {
+          "lon": -73.862,
+          "lat": -41.787,
+          "basis": "shaping"
+        },
+        {
+          "lon": -73.837,
+          "lat": -41.812,
+          "basis": "shaping"
+        },
+        {
+          "lon": -73.837,
+          "lat": -41.837,
+          "basis": "shaping"
+        },
+        {
+          "lon": -73.829,
+          "lat": -41.868,
+          "basis": "gazetteer",
+          "place": "San Carlos de Chiloé",
+          "date": "1790-02-05",
+          "ref": "Malaspina expedition, 1790-02",
+          "source": "wpm",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "south-america",
+      "mode": "sea",
+      "certainty": "documented",
+      "source": "journal",
+      "waypoints": [
+        {
+          "lon": -73.829,
+          "lat": -41.868,
+          "basis": "gazetteer",
+          "place": "San Carlos de Chiloé",
+          "date": "1790-02-05",
+          "ref": "Malaspina expedition, 1790-02",
+          "source": "wpm",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -73.837,
+          "lat": -41.837,
+          "basis": "shaping"
+        },
+        {
+          "lon": -74.012,
+          "lat": -41.062,
+          "basis": "shaping"
+        },
+        {
+          "lon": -73.687,
+          "lat": -37.287,
+          "basis": "shaping"
+        },
+        {
+          "lon": -73.637,
+          "lat": -37.212,
+          "basis": "shaping"
+        },
+        {
+          "lon": -73.162,
+          "lat": -36.737,
+          "basis": "shaping"
+        },
+        {
+          "lon": -73.137,
+          "lat": -36.712,
+          "basis": "shaping"
+        },
+        {
+          "lon": -73.114,
+          "lat": -36.715,
+          "basis": "gazetteer",
+          "place": "Talcahuano",
+          "date": "1790-02-24",
+          "ref": "Malaspina expedition, 1790-02",
+          "source": "wpm",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -73.137,
+          "lat": -36.687,
+          "basis": "shaping"
+        },
+        {
+          "lon": -71.737,
+          "lat": -33.062,
+          "basis": "shaping"
+        },
+        {
+          "lon": -71.687,
+          "lat": -33.012,
+          "basis": "shaping"
+        },
+        {
+          "lon": -71.662,
+          "lat": -32.987,
+          "basis": "shaping"
+        },
+        {
+          "lon": -71.62,
+          "lat": -33.046,
+          "basis": "gazetteer",
+          "place": "Valparaíso",
+          "date": "1790-03",
+          "ref": "Malaspina expedition, 1790-03",
+          "source": "wpm",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -71.737,
+          "lat": -32.937,
+          "basis": "shaping"
+        },
+        {
+          "lon": -71.737,
+          "lat": -30.462,
+          "basis": "shaping"
+        },
+        {
+          "lon": -71.712,
+          "lat": -30.337,
+          "basis": "shaping"
+        },
+        {
+          "lon": -71.387,
+          "lat": -29.962,
+          "basis": "shaping"
+        },
+        {
+          "lon": -71.338,
+          "lat": -29.953,
+          "basis": "gazetteer",
+          "place": "Coquimbo",
+          "date": "1790-04",
+          "ref": "Malaspina expedition, 1790-04",
+          "source": "wpm",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -71.387,
+          "lat": -29.937,
+          "basis": "shaping"
+        },
+        {
+          "lon": -71.412,
+          "lat": -29.912,
+          "basis": "shaping"
+        },
+        {
+          "lon": -71.612,
+          "lat": -28.587,
+          "basis": "shaping"
+        },
+        {
+          "lon": -71.612,
+          "lat": -28.533,
+          "basis": "logged",
+          "date": "1790-05-02",
+          "ref": "Table of noon positions, Descubierta, May 1790"
+        },
+        {
+          "lon": -71.508,
+          "lat": -27.27,
+          "basis": "logged",
+          "date": "1790-05-03",
+          "ref": "Table of noon positions, Descubierta, May 1790"
+        },
+        {
+          "lon": -70.933,
+          "lat": -24.804,
+          "basis": "logged",
+          "date": "1790-05-06",
+          "ref": "Table of noon positions, Descubierta, May 1790"
+        },
+        {
+          "lon": -70.832,
+          "lat": -23.176,
+          "basis": "logged",
+          "date": "1790-05-07",
+          "ref": "Table of noon positions, Descubierta, May 1790"
+        },
+        {
+          "lon": -70.884,
+          "lat": -22.216,
+          "basis": "logged",
+          "date": "1790-05-08",
+          "ref": "Table of noon positions, Descubierta, May 1790"
+        },
+        {
+          "lon": -70.648,
+          "lat": -21.772,
+          "basis": "logged",
+          "date": "1790-05-09",
+          "ref": "Table of noon positions, Descubierta, May 1790"
+        },
+        {
+          "lon": -70.693,
+          "lat": -18.747,
+          "basis": "logged",
+          "date": "1790-05-14",
+          "ref": "Table of noon positions, Descubierta, May 1790"
+        },
+        {
+          "lon": -70.321,
+          "lat": -18.478,
+          "basis": "gazetteer",
+          "place": "Arica",
+          "date": "1790-05-18",
+          "ref": "Malaspina expedition, 1790-05",
+          "source": "wpm",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -72.259,
+          "lat": -17.154,
+          "basis": "logged",
+          "date": "1790-05-22",
+          "ref": "Table of noon positions, Descubierta, May 1790"
+        },
+        {
+          "lon": -75.107,
+          "lat": -15.623,
+          "basis": "logged",
+          "date": "1790-05-24",
+          "ref": "Table of noon positions, Descubierta, May 1790"
+        },
+        {
+          "lon": -76.672,
+          "lat": -13.856,
+          "basis": "logged",
+          "date": "1790-05-25",
+          "ref": "Table of noon positions, Descubierta, May 1790"
+        },
+        {
+          "lon": -77.136,
+          "lat": -12.725,
+          "basis": "logged",
+          "date": "1790-06-02",
+          "ref": "Table of noon positions, Descubierta, June 1790"
+        },
+        {
+          "lon": -77.137,
+          "lat": -12.112,
+          "basis": "shaping"
+        },
+        {
+          "lon": -77.137,
+          "lat": -12.088,
+          "basis": "shaping"
+        },
+        {
+          "lon": -77.139,
+          "lat": -12.052,
+          "basis": "gazetteer",
+          "place": "Callao",
+          "date": "1790-06",
+          "note": "The ships stayed until September while the naturalists worked ashore.",
+          "ref": "Malaspina expedition, 1790-06",
+          "source": "wpm",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -77.162,
+          "lat": -12.037,
+          "basis": "shaping"
+        },
+        {
+          "lon": -77.212,
+          "lat": -11.987,
+          "basis": "shaping"
+        },
+        {
+          "lon": -78.359,
+          "lat": -10.169,
+          "basis": "logged",
+          "date": "1790-09-22",
+          "ref": "Table of noon positions, Descubierta, September 1790"
+        },
+        {
+          "lon": -78.857,
+          "lat": -8.617,
+          "basis": "logged",
+          "date": "1790-09-23",
+          "ref": "Table of noon positions, Descubierta, September 1790"
+        },
+        {
+          "lon": -79.469,
+          "lat": -7.889,
+          "basis": "logged",
+          "date": "1790-09-24",
+          "ref": "Table of noon positions, Descubierta, September 1790"
+        },
+        {
+          "lon": -79.987,
+          "lat": -6.812,
+          "basis": "shaping"
+        },
+        {
+          "lon": -79.987,
+          "lat": -6.787,
+          "basis": "shaping"
+        },
+        {
+          "lon": -79.969,
+          "lat": -6.746,
+          "basis": "logged",
+          "date": "1790-09-25",
+          "ref": "Table of noon positions, Descubierta, September 1790"
+        },
+        {
+          "lon": -80.112,
+          "lat": -6.763,
+          "basis": "shaping"
+        },
+        {
+          "lon": -80.887,
+          "lat": -6.263,
+          "basis": "shaping"
+        },
+        {
+          "lon": -80.912,
+          "lat": -6.237,
+          "basis": "shaping"
+        },
+        {
+          "lon": -80.912,
+          "lat": -6.213,
+          "basis": "shaping"
+        },
+        {
+          "lon": -80.826,
+          "lat": -6.103,
+          "basis": "logged",
+          "date": "1790-09-26",
+          "ref": "Table of noon positions, Descubierta, September 1790"
+        },
+        {
+          "lon": -80.912,
+          "lat": -6.213,
+          "basis": "shaping"
+        },
+        {
+          "lon": -80.937,
+          "lat": -6.237,
+          "basis": "shaping"
+        },
+        {
+          "lon": -81.112,
+          "lat": -6.112,
+          "basis": "shaping"
+        },
+        {
+          "lon": -81.187,
+          "lat": -6.037,
+          "basis": "shaping"
+        },
+        {
+          "lon": -81.187,
+          "lat": -5.862,
+          "basis": "shaping"
+        },
+        {
+          "lon": -81.294,
+          "lat": -4.875,
+          "basis": "logged",
+          "date": "1790-09-27",
+          "ref": "Table of noon positions, Descubierta, September 1790"
+        },
+        {
+          "lon": -81.387,
+          "lat": -4.662,
+          "basis": "shaping"
+        },
+        {
+          "lon": -81.287,
+          "lat": -4.263,
+          "basis": "shaping"
+        },
+        {
+          "lon": -81.237,
+          "lat": -4.187,
+          "basis": "shaping"
+        },
+        {
+          "lon": -80.937,
+          "lat": -3.838,
+          "basis": "shaping"
+        },
+        {
+          "lon": -79.837,
+          "lat": -2.713,
+          "basis": "shaping"
+        },
+        {
+          "lon": -79.837,
+          "lat": -2.388,
+          "basis": "shaping"
+        },
+        {
+          "lon": -79.862,
+          "lat": -2.213,
+          "basis": "shaping"
+        },
+        {
+          "lon": -79.888,
+          "lat": -2.19,
+          "basis": "gazetteer",
+          "place": "Guayaquil",
+          "date": "1790-10",
+          "ref": "Malaspina expedition, 1790-10",
+          "source": "wpm",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -79.862,
+          "lat": -2.213,
+          "basis": "shaping"
+        },
+        {
+          "lon": -79.837,
+          "lat": -2.487,
+          "basis": "shaping"
+        },
+        {
+          "lon": -79.987,
+          "lat": -2.638,
+          "basis": "shaping"
+        },
+        {
+          "lon": -80.087,
+          "lat": -2.638,
+          "basis": "shaping"
+        },
+        {
+          "lon": -80.312,
+          "lat": -2.737,
+          "basis": "shaping"
+        },
+        {
+          "lon": -80.737,
+          "lat": -2.487,
+          "basis": "shaping"
+        },
+        {
+          "lon": -80.987,
+          "lat": -2.237,
+          "basis": "shaping"
+        },
+        {
+          "lon": -80.937,
+          "lat": -1.062,
+          "basis": "shaping"
+        },
+        {
+          "lon": -79.537,
+          "lat": 8.938,
+          "basis": "shaping"
+        },
+        {
+          "lon": -79.535,
+          "lat": 8.971,
+          "basis": "gazetteer",
+          "place": "Panama",
+          "date": "1790-11",
+          "ref": "Malaspina expedition, 1790-11",
+          "source": "wpm",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -79.562,
+          "lat": 8.888,
+          "basis": "shaping"
+        },
+        {
+          "lon": -79.787,
+          "lat": 8.537,
+          "basis": "shaping"
+        },
+        {
+          "lon": -79.885,
+          "lat": 8.426,
+          "basis": "logged",
+          "date": "1790-12-15",
+          "ref": "Table of noon positions, Descubierta, December 1790"
+        },
+        {
+          "lon": -79.987,
+          "lat": 7.487,
+          "basis": "shaping"
+        },
+        {
+          "lon": -80.296,
+          "lat": 7.131,
+          "basis": "logged",
+          "date": "1790-12-16",
+          "ref": "Table of noon positions, Descubierta, December 1790"
+        },
+        {
+          "lon": -81.72,
+          "lat": 7.157,
+          "basis": "logged",
+          "date": "1790-12-18",
+          "ref": "Table of noon positions, Descubierta, December 1790"
+        },
+        {
+          "lon": -82.2,
+          "lat": 7.305,
+          "basis": "logged",
+          "date": "1790-12-19",
+          "ref": "Table of noon positions, Descubierta, December 1790"
+        },
+        {
+          "lon": -82.06,
+          "lat": 7.426,
+          "basis": "logged",
+          "date": "1790-12-20",
+          "ref": "Table of noon positions, Descubierta, December 1790"
+        },
+        {
+          "lon": -83.192,
+          "lat": 7.336,
+          "basis": "logged",
+          "date": "1790-12-24",
+          "ref": "Table of noon positions, Descubierta, December 1790"
+        },
+        {
+          "lon": -83.084,
+          "lat": 7.592,
+          "basis": "logged",
+          "date": "1790-12-25",
+          "ref": "Table of noon positions, Descubierta, December 1790"
+        },
+        {
+          "lon": -82.758,
+          "lat": 7.437,
+          "basis": "logged",
+          "date": "1790-12-26",
+          "ref": "Table of noon positions, Descubierta, December 1790"
+        },
+        {
+          "lon": -82.935,
+          "lat": 7.325,
+          "basis": "logged",
+          "date": "1790-12-27",
+          "ref": "Table of noon positions, Descubierta, December 1790"
+        },
+        {
+          "lon": -82.647,
+          "lat": 7.459,
+          "basis": "logged",
+          "date": "1790-12-28",
+          "ref": "Table of noon positions, Descubierta, December 1790"
+        },
+        {
+          "lon": -83.089,
+          "lat": 7.386,
+          "basis": "logged",
+          "date": "1790-12-30",
+          "ref": "Table of noon positions, Descubierta, December 1790"
+        },
+        {
+          "lon": -83.513,
+          "lat": 7.828,
+          "basis": "logged",
+          "date": "1791-01-01",
+          "ref": "Table of noon positions, Descubierta, January 1791"
+        },
+        {
+          "lon": -83.744,
+          "lat": 7.149,
+          "basis": "logged",
+          "date": "1791-01-05",
+          "ref": "Table of noon positions, Descubierta, January 1791"
+        },
+        {
+          "lon": -83.576,
+          "lat": 6.774,
+          "basis": "logged",
+          "date": "1791-01-06",
+          "ref": "Table of noon positions, Descubierta, January 1791"
+        },
+        {
+          "lon": -85.276,
+          "lat": 5.95,
+          "basis": "logged",
+          "date": "1791-01-08",
+          "ref": "Table of noon positions, Descubierta, January 1791"
+        },
+        {
+          "lon": -84.843,
+          "lat": 6.156,
+          "basis": "logged",
+          "date": "1791-01-09",
+          "ref": "Table of noon positions, Descubierta, January 1791"
+        },
+        {
+          "lon": -87.025,
+          "lat": 5.844,
+          "basis": "logged",
+          "date": "1791-01-11",
+          "ref": "Table of noon positions, Descubierta, January 1791"
+        },
+        {
+          "lon": -86.433,
+          "lat": 5.569,
+          "basis": "logged",
+          "date": "1791-01-12",
+          "ref": "Table of noon positions, Descubierta, January 1791"
+        },
+        {
+          "lon": -87.641,
+          "lat": 6.133,
+          "basis": "logged",
+          "date": "1791-01-15",
+          "ref": "Table of noon positions, Descubierta, January 1791"
+        },
+        {
+          "lon": -88.024,
+          "lat": 6.092,
+          "basis": "logged",
+          "date": "1791-01-17",
+          "ref": "Table of noon positions, Descubierta, January 1791"
+        },
+        {
+          "lon": -88.441,
+          "lat": 5.956,
+          "basis": "logged",
+          "date": "1791-01-18",
+          "ref": "Table of noon positions, Descubierta, January 1791"
+        },
+        {
+          "lon": -88.643,
+          "lat": 5.758,
+          "basis": "logged",
+          "date": "1791-01-19",
+          "ref": "Table of noon positions, Descubierta, January 1791"
+        },
+        {
+          "lon": -88.863,
+          "lat": 5.766,
+          "basis": "logged",
+          "date": "1791-01-20",
+          "ref": "Table of noon positions, Descubierta, January 1791"
+        },
+        {
+          "lon": -90.873,
+          "lat": 6.198,
+          "basis": "logged",
+          "date": "1791-01-23",
+          "ref": "Table of noon positions, Descubierta, January 1791"
+        },
+        {
+          "lon": -98.245,
+          "lat": 11.546,
+          "basis": "logged",
+          "date": "1791-01-27",
+          "ref": "Table of noon positions, Descubierta, January 1791"
+        },
+        {
+          "lon": -100.229,
+          "lat": 16.033,
+          "basis": "logged",
+          "date": "1791-01-30",
+          "ref": "Table of noon positions, Descubierta, January 1791"
+        },
+        {
+          "lon": -99.887,
+          "lat": 16.838,
+          "basis": "shaping"
+        },
+        {
+          "lon": -99.887,
+          "lat": 16.863,
+          "basis": "gazetteer",
+          "place": "Acapulco",
+          "date": "1791-02",
+          "note": "New orders arrived to look for a reported passage to the Atlantic.",
+          "ref": "Malaspina expedition, 1791-02",
+          "source": "wpm",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -99.962,
+          "lat": 16.763,
+          "basis": "shaping"
+        },
+        {
+          "lon": -100.194,
+          "lat": 15.775,
+          "basis": "logged",
+          "date": "1791-02-27",
+          "ref": "Table of noon positions, Descubierta, February 1791"
+        },
+        {
+          "lon": -100.743,
+          "lat": 14.769,
+          "basis": "logged",
+          "date": "1791-02-28",
+          "ref": "Table of noon positions, Descubierta, February 1791"
+        },
+        {
+          "lon": -101.345,
+          "lat": 13.964,
+          "basis": "logged",
+          "date": "1791-03-03",
+          "ref": "Table of noon positions, Descubierta, March 1791"
+        },
+        {
+          "lon": -102.929,
+          "lat": 13.414,
+          "basis": "logged",
+          "date": "1791-03-05",
+          "ref": "Table of noon positions, Descubierta, March 1791"
+        },
+        {
+          "lon": -103.707,
+          "lat": 13.683,
+          "basis": "logged",
+          "date": "1791-03-07",
+          "ref": "Table of noon positions, Descubierta, March 1791"
+        },
+        {
+          "lon": -103.613,
+          "lat": 13.664,
+          "basis": "logged",
+          "date": "1791-03-08",
+          "ref": "Table of noon positions, Descubierta, March 1791"
+        },
+        {
+          "lon": -103.921,
+          "lat": 14.067,
+          "basis": "logged",
+          "date": "1791-03-09",
+          "ref": "Table of noon positions, Descubierta, March 1791"
+        },
+        {
+          "lon": -108.988,
+          "lat": 16.017,
+          "basis": "logged",
+          "date": "1791-03-14",
+          "ref": "Table of noon positions, Descubierta, March 1791"
+        },
+        {
+          "lon": -108.429,
+          "lat": 16.673,
+          "basis": "logged",
+          "date": "1791-03-15",
+          "ref": "Table of noon positions, Descubierta, March 1791"
+        },
+        {
+          "lon": -110.007,
+          "lat": 17.457,
+          "basis": "logged",
+          "date": "1791-03-16",
+          "ref": "Table of noon positions, Descubierta, March 1791"
+        },
+        {
+          "lon": -112.043,
+          "lat": 17.57,
+          "basis": "logged",
+          "date": "1791-03-17",
+          "ref": "Table of noon positions, Descubierta, March 1791"
+        },
+        {
+          "lon": -112.056,
+          "lat": 17.918,
+          "basis": "logged",
+          "date": "1791-03-18",
+          "ref": "Table of noon positions, Descubierta, March 1791"
+        },
+        {
+          "lon": -113.517,
+          "lat": 19.159,
+          "basis": "logged",
+          "date": "1791-03-21",
+          "ref": "Table of noon positions, Descubierta, March 1791"
+        },
+        {
+          "lon": -114.021,
+          "lat": 20.719,
+          "basis": "logged",
+          "date": "1791-03-23",
+          "ref": "Table of noon positions, Descubierta, March 1791"
+        },
+        {
+          "lon": -114.832,
+          "lat": 21.453,
+          "basis": "logged",
+          "date": "1791-03-24",
+          "ref": "Table of noon positions, Descubierta, March 1791"
+        },
+        {
+          "lon": -109.534,
+          "lat": 21.5,
+          "basis": "logged",
+          "date": "1791-03-27",
+          "ref": "Table of noon positions, Descubierta, March 1791"
+        },
+        {
+          "lon": -107.374,
+          "lat": 21.4,
+          "basis": "logged",
+          "date": "1791-03-28",
+          "ref": "Table of noon positions, Descubierta, March 1791"
+        },
+        {
+          "lon": -105.286,
+          "lat": 21.54,
+          "basis": "gazetteer",
+          "place": "San Blas",
+          "date": "1791-04",
+          "ref": "Malaspina expedition, 1791-04",
+          "source": "wpm",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -105.337,
+          "lat": 21.487,
+          "basis": "shaping"
+        },
+        {
+          "lon": -105.687,
+          "lat": 20.362,
+          "basis": "shaping"
+        },
+        {
+          "lon": -105.687,
+          "lat": 20.338,
+          "basis": "shaping"
+        },
+        {
+          "lon": -105.512,
+          "lat": 19.963,
+          "basis": "shaping"
+        },
+        {
+          "lon": -105.312,
+          "lat": 19.713,
+          "basis": "shaping"
+        },
+        {
+          "lon": -105.112,
+          "lat": 19.463,
+          "basis": "shaping"
+        },
+        {
+          "lon": -104.962,
+          "lat": 19.287,
+          "basis": "shaping"
+        },
+        {
+          "lon": -104.837,
+          "lat": 19.213,
+          "basis": "shaping"
+        },
+        {
+          "lon": -103.312,
+          "lat": 18.237,
+          "basis": "shaping"
+        },
+        {
+          "lon": -100.587,
+          "lat": 17.063,
+          "basis": "shaping"
+        },
+        {
+          "lon": -99.887,
+          "lat": 16.838,
+          "basis": "shaping"
+        },
+        {
+          "lon": -99.887,
+          "lat": 16.863,
+          "basis": "gazetteer",
+          "place": "Acapulco",
+          "date": "1791-05-01",
+          "ref": "Malaspina expedition, 1791-05",
+          "source": "wpm",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "to-alaska",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "journal",
+      "waypoints": [
+        {
+          "lon": -99.887,
+          "lat": 16.863,
+          "basis": "gazetteer",
+          "place": "Acapulco",
+          "date": "1791-05-01",
+          "ref": "Malaspina expedition, 1791-05",
+          "source": "wpm",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -99.912,
+          "lat": 16.838,
+          "basis": "shaping"
+        },
+        {
+          "lon": -100.512,
+          "lat": 17.037,
+          "basis": "shaping"
+        },
+        {
+          "lon": -100.912,
+          "lat": 17.188,
+          "basis": "shaping"
+        },
+        {
+          "lon": -103.487,
+          "lat": 18.338,
+          "basis": "shaping"
+        },
+        {
+          "lon": -131.793,
+          "lat": 28.142,
+          "basis": "logged",
+          "date": "1791-05-28",
+          "ref": "Table of noon positions, Descubierta, May 1791"
+        },
+        {
+          "lon": -134.19,
+          "lat": 31.8,
+          "basis": "logged",
+          "date": "1791-06-02",
+          "ref": "Table of noon positions, Descubierta, June 1791"
+        },
+        {
+          "lon": -135.173,
+          "lat": 35.189,
+          "basis": "logged",
+          "date": "1791-06-07",
+          "ref": "Table of noon positions, Descubierta, June 1791"
+        },
+        {
+          "lon": -135.584,
+          "lat": 45.036,
+          "basis": "logged",
+          "date": "1791-06-15",
+          "ref": "Table of noon positions, Descubierta, June 1791"
+        },
+        {
+          "lon": -138.407,
+          "lat": 48.614,
+          "basis": "logged",
+          "date": "1791-06-18",
+          "ref": "Table of noon positions, Descubierta, June 1791"
+        },
+        {
+          "lon": -139.027,
+          "lat": 48.748,
+          "basis": "logged",
+          "date": "1791-06-19",
+          "ref": "Table of noon positions, Descubierta, June 1791"
+        },
+        {
+          "lon": -139.442,
+          "lat": 53.25,
+          "basis": "logged",
+          "date": "1791-06-21",
+          "ref": "Table of noon positions, Descubierta, June 1791"
+        },
+        {
+          "lon": -137.858,
+          "lat": 54.525,
+          "basis": "logged",
+          "date": "1791-06-22",
+          "ref": "Table of noon positions, Descubierta, June 1791"
+        },
+        {
+          "lon": -139.124,
+          "lat": 57.994,
+          "basis": "logged",
+          "date": "1791-06-25",
+          "ref": "Table of noon positions, Descubierta, June 1791"
+        },
+        {
+          "lon": -139.034,
+          "lat": 59.008,
+          "basis": "logged",
+          "date": "1791-06-26",
+          "ref": "Table of noon positions, Descubierta, June 1791"
+        },
+        {
+          "lon": -139.737,
+          "lat": 59.512,
+          "basis": "shaping"
+        },
+        {
+          "lon": -139.727,
+          "lat": 59.547,
+          "basis": "gazetteer",
+          "place": "Port Mulgrave, Yakutat Bay",
+          "date": "1791-06-27",
+          "note": "The crews traded with the Tlingit, whose lives the artists drew, and found that the inlet was no passage.",
+          "ref": "Malaspina expedition, 1791-06",
+          "source": "wpm",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "northwest",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "journal",
+      "waypoints": [
+        {
+          "lon": -139.727,
+          "lat": 59.547,
+          "basis": "gazetteer",
+          "place": "Yakutat Bay",
+          "date": "1791-06-28",
+          "ref": "Malaspina expedition, 1791-06",
+          "source": "wpm",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -140.712,
+          "lat": 59.662,
+          "basis": "shaping"
+        },
+        {
+          "lon": -144.112,
+          "lat": 59.988,
+          "basis": "shaping"
+        },
+        {
+          "lon": -146.437,
+          "lat": 60.313,
+          "basis": "shaping"
+        },
+        {
+          "lon": -146.457,
+          "lat": 60.382,
+          "basis": "gazetteer",
+          "place": "Off Prince William Sound",
+          "date": "1791-07-01",
+          "ref": "Malaspina expedition, 1791-07",
+          "source": "wpm",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -146.362,
+          "lat": 60.287,
+          "basis": "shaping"
+        },
+        {
+          "lon": -143.787,
+          "lat": 59.988,
+          "basis": "shaping"
+        },
+        {
+          "lon": -140.343,
+          "lat": 59.405,
+          "basis": "logged",
+          "date": "1791-07-06",
+          "ref": "Table of noon positions, Descubierta, July 1791"
+        },
+        {
+          "lon": -140.951,
+          "lat": 59.506,
+          "basis": "logged",
+          "date": "1791-07-07",
+          "ref": "Table of noon positions, Descubierta, July 1791"
+        },
+        {
+          "lon": -141.568,
+          "lat": 59.072,
+          "basis": "logged",
+          "date": "1791-07-08",
+          "ref": "Table of noon positions, Descubierta, July 1791"
+        },
+        {
+          "lon": -142.754,
+          "lat": 59.4,
+          "basis": "logged",
+          "date": "1791-07-09",
+          "ref": "Table of noon positions, Descubierta, July 1791"
+        },
+        {
+          "lon": -146.471,
+          "lat": 59.167,
+          "basis": "logged",
+          "date": "1791-07-10",
+          "ref": "Table of noon positions, Descubierta, July 1791"
+        },
+        {
+          "lon": -145.968,
+          "lat": 58.964,
+          "basis": "logged",
+          "date": "1791-07-14",
+          "ref": "Table of noon positions, Descubierta, July 1791"
+        },
+        {
+          "lon": -144.961,
+          "lat": 59.286,
+          "basis": "logged",
+          "date": "1791-07-15",
+          "ref": "Table of noon positions, Descubierta, July 1791"
+        },
+        {
+          "lon": -144.984,
+          "lat": 59.983,
+          "basis": "logged",
+          "date": "1791-07-17",
+          "ref": "Table of noon positions, Descubierta, July 1791"
+        },
+        {
+          "lon": -144.537,
+          "lat": 59.813,
+          "basis": "shaping"
+        },
+        {
+          "lon": -143.554,
+          "lat": 59.822,
+          "basis": "logged",
+          "date": "1791-07-21",
+          "ref": "Table of noon positions, Descubierta, July 1791"
+        },
+        {
+          "lon": -141.713,
+          "lat": 59.769,
+          "basis": "logged",
+          "date": "1791-07-23",
+          "ref": "Table of noon positions, Descubierta, July 1791"
+        },
+        {
+          "lon": -141.551,
+          "lat": 59.511,
+          "basis": "logged",
+          "date": "1791-07-26",
+          "ref": "Table of noon positions, Descubierta, July 1791"
+        },
+        {
+          "lon": -140.793,
+          "lat": 59.253,
+          "basis": "logged",
+          "date": "1791-07-27",
+          "ref": "Table of noon positions, Descubierta, July 1791"
+        },
+        {
+          "lon": -138.584,
+          "lat": 58.728,
+          "basis": "logged",
+          "date": "1791-07-28",
+          "ref": "Table of noon positions, Descubierta, July 1791"
+        },
+        {
+          "lon": -135.957,
+          "lat": 54.522,
+          "basis": "logged",
+          "date": "1791-08-01",
+          "ref": "Table of noon positions, Descubierta, August 1791"
+        },
+        {
+          "lon": -135.118,
+          "lat": 54,
+          "basis": "logged",
+          "date": "1791-08-05",
+          "ref": "Table of noon positions, Descubierta, August 1791"
+        },
+        {
+          "lon": -135.368,
+          "lat": 53.536,
+          "basis": "logged",
+          "date": "1791-08-06",
+          "ref": "Table of noon positions, Descubierta, August 1791"
+        },
+        {
+          "lon": -137.035,
+          "lat": 53.333,
+          "basis": "logged",
+          "date": "1791-08-07",
+          "ref": "Table of noon positions, Descubierta, August 1791"
+        },
+        {
+          "lon": -129.124,
+          "lat": 50.275,
+          "basis": "logged",
+          "date": "1791-08-11",
+          "ref": "Table of noon positions, Descubierta, August 1791"
+        },
+        {
+          "lon": -126.987,
+          "lat": 49.838,
+          "basis": "shaping"
+        },
+        {
+          "lon": -126.912,
+          "lat": 49.887,
+          "basis": "shaping"
+        },
+        {
+          "lon": -126.812,
+          "lat": 49.887,
+          "basis": "shaping"
+        },
+        {
+          "lon": -126.687,
+          "lat": 49.838,
+          "basis": "shaping"
+        },
+        {
+          "lon": -126.633,
+          "lat": 49.783,
+          "basis": "gazetteer",
+          "place": "Nootka Sound",
+          "date": "1791-08-13",
+          "note": "Malaspina gave presents and got the Nuu-chah-nulth leader Maquinna to accept the Spanish post.",
+          "ref": "Malaspina expedition, 1791-08",
+          "source": "wpm",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -126.587,
+          "lat": 49.563,
+          "basis": "shaping"
+        },
+        {
+          "lon": -124.362,
+          "lat": 40.262,
+          "basis": "shaping"
+        },
+        {
+          "lon": -123.687,
+          "lat": 38.863,
+          "basis": "shaping"
+        },
+        {
+          "lon": -122.962,
+          "lat": 37.938,
+          "basis": "shaping"
+        },
+        {
+          "lon": -122.387,
+          "lat": 37.162,
+          "basis": "shaping"
+        },
+        {
+          "lon": -121.895,
+          "lat": 36.6,
+          "basis": "gazetteer",
+          "place": "Monterey",
+          "date": "1791-09",
+          "ref": "Malaspina expedition, 1791-09",
+          "source": "wpm",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -121.912,
+          "lat": 36.613,
+          "basis": "shaping"
+        },
+        {
+          "lon": -121.962,
+          "lat": 36.563,
+          "basis": "shaping"
+        },
+        {
+          "lon": -121.937,
+          "lat": 36.388,
+          "basis": "shaping"
+        },
+        {
+          "lon": -120.612,
+          "lat": 34.513,
+          "basis": "shaping"
+        },
+        {
+          "lon": -119.787,
+          "lat": 33.838,
+          "basis": "shaping"
+        },
+        {
+          "lon": -115.9,
+          "lat": 28.3,
+          "basis": "shaping"
+        },
+        {
+          "lon": -112.7,
+          "lat": 25.3,
+          "basis": "shaping"
+        },
+        {
+          "lon": -112.287,
+          "lat": 24.737,
+          "basis": "shaping"
+        },
+        {
+          "lon": -112.162,
+          "lat": 24.612,
+          "basis": "shaping"
+        },
+        {
+          "lon": -112.112,
+          "lat": 24.563,
+          "basis": "shaping"
+        },
+        {
+          "lon": -110.2,
+          "lat": 22.5,
+          "basis": "shaping"
+        },
+        {
+          "lon": -105.412,
+          "lat": 21.563,
+          "basis": "shaping"
+        },
+        {
+          "lon": -105.362,
+          "lat": 21.537,
+          "basis": "shaping"
+        },
+        {
+          "lon": -105.286,
+          "lat": 21.54,
+          "basis": "gazetteer",
+          "place": "San Blas",
+          "date": "1791-10",
+          "ref": "Malaspina expedition, 1791-10",
+          "source": "wpm",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -105.337,
+          "lat": 21.487,
+          "basis": "shaping"
+        },
+        {
+          "lon": -105.687,
+          "lat": 20.362,
+          "basis": "shaping"
+        },
+        {
+          "lon": -105.687,
+          "lat": 20.338,
+          "basis": "shaping"
+        },
+        {
+          "lon": -105.512,
+          "lat": 19.963,
+          "basis": "shaping"
+        },
+        {
+          "lon": -105.312,
+          "lat": 19.713,
+          "basis": "shaping"
+        },
+        {
+          "lon": -105.112,
+          "lat": 19.463,
+          "basis": "shaping"
+        },
+        {
+          "lon": -104.962,
+          "lat": 19.287,
+          "basis": "shaping"
+        },
+        {
+          "lon": -104.837,
+          "lat": 19.213,
+          "basis": "shaping"
+        },
+        {
+          "lon": -103.312,
+          "lat": 18.237,
+          "basis": "shaping"
+        },
+        {
+          "lon": -100.587,
+          "lat": 17.063,
+          "basis": "shaping"
+        },
+        {
+          "lon": -99.887,
+          "lat": 16.838,
+          "basis": "shaping"
+        },
+        {
+          "lon": -99.887,
+          "lat": 16.863,
+          "basis": "gazetteer",
+          "place": "Acapulco",
+          "date": "1791-12-18",
+          "ref": "Malaspina expedition, 1791-12",
+          "source": "wpm",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "west-pacific",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "journal",
+      "waypoints": [
+        {
+          "lon": -99.887,
+          "lat": 16.863,
+          "basis": "gazetteer",
+          "place": "Acapulco",
+          "date": "1791-12-20",
+          "ref": "Malaspina expedition, 1791-12",
+          "source": "wpm",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -99.962,
+          "lat": 16.763,
+          "basis": "shaping"
+        },
+        {
+          "lon": -100.251,
+          "lat": 16.322,
+          "basis": "logged",
+          "date": "1791-12-21",
+          "ref": "Table of noon positions, Descubierta, December 1791"
+        },
+        {
+          "lon": -105.826,
+          "lat": 14.65,
+          "basis": "logged",
+          "date": "1791-12-27",
+          "ref": "Table of noon positions, Descubierta, December 1791"
+        },
+        {
+          "lon": -110.691,
+          "lat": 14.094,
+          "basis": "logged",
+          "date": "1791-12-31",
+          "ref": "Table of noon positions, Descubierta, December 1791"
+        },
+        {
+          "lon": -116.237,
+          "lat": 13.339,
+          "basis": "logged",
+          "date": "1792-01-03",
+          "ref": "Table of noon positions, Descubierta, January 1792"
+        },
+        {
+          "lon": -119.257,
+          "lat": 12.769,
+          "basis": "logged",
+          "date": "1792-01-05",
+          "ref": "Table of noon positions, Descubierta, January 1792"
+        },
+        {
+          "lon": -132.457,
+          "lat": 12.697,
+          "basis": "logged",
+          "date": "1792-01-10",
+          "ref": "Table of noon positions, Descubierta, January 1792"
+        },
+        {
+          "lon": -144.771,
+          "lat": 13.044,
+          "basis": "logged",
+          "date": "1792-01-16",
+          "ref": "Table of noon positions, Descubierta, January 1792"
+        },
+        {
+          "lon": -155.009,
+          "lat": 12.964,
+          "basis": "logged",
+          "date": "1792-01-20",
+          "ref": "Table of noon positions, Descubierta, January 1792"
+        },
+        {
+          "lon": -157.409,
+          "lat": 12.747,
+          "basis": "logged",
+          "date": "1792-01-21",
+          "ref": "Table of noon positions, Descubierta, January 1792"
+        },
+        {
+          "lon": -168.462,
+          "lat": 12.575,
+          "basis": "logged",
+          "date": "1792-01-25",
+          "ref": "Table of noon positions, Descubierta, January 1792"
+        },
+        {
+          "lon": -172.804,
+          "lat": 12.833,
+          "basis": "logged",
+          "date": "1792-01-27",
+          "ref": "Table of noon positions, Descubierta, January 1792"
+        },
+        {
+          "lon": -179.39,
+          "lat": 12.717,
+          "basis": "logged",
+          "date": "1792-01-30",
+          "ref": "Table of noon positions, Descubierta, January 1792"
+        },
+        {
+          "lon": 175.429,
+          "lat": 12.814,
+          "basis": "logged",
+          "date": "1792-02-01",
+          "ref": "Table of noon positions, Descubierta, February 1792"
+        },
+        {
+          "lon": 168.979,
+          "lat": 12.65,
+          "basis": "logged",
+          "date": "1792-02-03",
+          "ref": "Table of noon positions, Descubierta, February 1792"
+        },
+        {
+          "lon": 165.666,
+          "lat": 12.722,
+          "basis": "logged",
+          "date": "1792-02-04",
+          "ref": "Table of noon positions, Descubierta, February 1792"
+        },
+        {
+          "lon": 157.999,
+          "lat": 14.5,
+          "basis": "logged",
+          "date": "1792-02-07",
+          "ref": "Table of noon positions, Descubierta, February 1792"
+        },
+        {
+          "lon": 149.246,
+          "lat": 14.894,
+          "basis": "logged",
+          "date": "1792-02-10",
+          "ref": "Table of noon positions, Descubierta, February 1792"
+        },
+        {
+          "lon": 146.624,
+          "lat": 14.903,
+          "basis": "logged",
+          "date": "1792-02-11",
+          "ref": "Table of noon positions, Descubierta, February 1792"
+        },
+        {
+          "lon": 144.738,
+          "lat": 13.213,
+          "basis": "shaping"
+        },
+        {
+          "lon": 144.688,
+          "lat": 13.263,
+          "basis": "shaping"
+        },
+        {
+          "lon": 144.659,
+          "lat": 13.298,
+          "basis": "gazetteer",
+          "place": "Umatac, Guam",
+          "date": "1792-02-12",
+          "ref": "Malaspina expedition, 1792-02",
+          "source": "wpm",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 144.035,
+          "lat": 13.539,
+          "basis": "logged",
+          "date": "1792-02-24",
+          "ref": "Table of noon positions, Descubierta, February 1792"
+        },
+        {
+          "lon": 139.859,
+          "lat": 13.744,
+          "basis": "logged",
+          "date": "1792-02-26",
+          "ref": "Table of noon positions, Descubierta, February 1792"
+        },
+        {
+          "lon": 133.002,
+          "lat": 13.039,
+          "basis": "logged",
+          "date": "1792-03-01",
+          "ref": "Table of noon positions, Descubierta, March 1792"
+        },
+        {
+          "lon": 125.137,
+          "lat": 12.612,
+          "basis": "shaping"
+        },
+        {
+          "lon": 125.113,
+          "lat": 12.588,
+          "basis": "shaping"
+        },
+        {
+          "lon": 125.113,
+          "lat": 12.563,
+          "basis": "shaping"
+        },
+        {
+          "lon": 125.116,
+          "lat": 12.547,
+          "basis": "gazetteer",
+          "place": "Palapag",
+          "date": "1792-03-05",
+          "ref": "Malaspina expedition, 1792-03",
+          "source": "wpm",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 125.087,
+          "lat": 12.588,
+          "basis": "shaping"
+        },
+        {
+          "lon": 125.063,
+          "lat": 12.612,
+          "basis": "shaping"
+        },
+        {
+          "lon": 124.137,
+          "lat": 12.612,
+          "basis": "shaping"
+        },
+        {
+          "lon": 124.063,
+          "lat": 12.537,
+          "basis": "shaping"
+        },
+        {
+          "lon": 123.988,
+          "lat": 12.537,
+          "basis": "shaping"
+        },
+        {
+          "lon": 122.962,
+          "lat": 13.162,
+          "basis": "shaping"
+        },
+        {
+          "lon": 122.587,
+          "lat": 13.162,
+          "basis": "shaping"
+        },
+        {
+          "lon": 121.962,
+          "lat": 13.612,
+          "basis": "shaping"
+        },
+        {
+          "lon": 121.262,
+          "lat": 13.612,
+          "basis": "shaping"
+        },
+        {
+          "lon": 121.087,
+          "lat": 13.638,
+          "basis": "shaping"
+        },
+        {
+          "lon": 120.637,
+          "lat": 13.813,
+          "basis": "shaping"
+        },
+        {
+          "lon": 120.587,
+          "lat": 13.862,
+          "basis": "shaping"
+        },
+        {
+          "lon": 120.587,
+          "lat": 14.313,
+          "basis": "shaping"
+        },
+        {
+          "lon": 120.913,
+          "lat": 14.638,
+          "basis": "shaping"
+        },
+        {
+          "lon": 120.938,
+          "lat": 14.638,
+          "basis": "shaping"
+        },
+        {
+          "lon": 120.962,
+          "lat": 14.612,
+          "basis": "shaping"
+        },
+        {
+          "lon": 120.977,
+          "lat": 14.596,
+          "basis": "gazetteer",
+          "place": "Manila",
+          "date": "1792-04",
+          "note": "They spent most of the year in the Philippines, where the naturalist Pineda died.",
+          "ref": "Malaspina expedition, 1792-04",
+          "source": "wpm",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 120.962,
+          "lat": 14.612,
+          "basis": "shaping"
+        },
+        {
+          "lon": 120.938,
+          "lat": 14.638,
+          "basis": "shaping"
+        },
+        {
+          "lon": 120.913,
+          "lat": 14.638,
+          "basis": "shaping"
+        },
+        {
+          "lon": 120.313,
+          "lat": 13.763,
+          "basis": "shaping"
+        },
+        {
+          "lon": 120.313,
+          "lat": 13.412,
+          "basis": "shaping"
+        },
+        {
+          "lon": 121.913,
+          "lat": 6.987,
+          "basis": "shaping"
+        },
+        {
+          "lon": 121.962,
+          "lat": 6.938,
+          "basis": "shaping"
+        },
+        {
+          "lon": 122.038,
+          "lat": 6.888,
+          "basis": "shaping"
+        },
+        {
+          "lon": 122.076,
+          "lat": 6.904,
+          "basis": "gazetteer",
+          "place": "Zamboanga",
+          "date": "1792-11",
+          "ref": "Malaspina expedition, 1792-11",
+          "source": "wpm",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 126.688,
+          "lat": 4.013,
+          "basis": "shaping"
+        },
+        {
+          "lon": 127.727,
+          "lat": 3.483,
+          "basis": "logged",
+          "date": "1792-12-21",
+          "ref": "Viaje, narrative, noon 21 December 1792; printed as 6° 45′ east of Manila",
+          "source": "journal"
+        },
+        {
+          "lon": 134.312,
+          "lat": 0.879,
+          "basis": "gazetteer",
+          "place": "Near Mapia",
+          "ref": "Viaje, narrative, passed near the Freewill Islands, January 1793",
+          "source": "journal",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 149.587,
+          "lat": -1.312,
+          "basis": "shaping"
+        },
+        {
+          "lon": 149.663,
+          "lat": -1.362,
+          "basis": "shaping"
+        },
+        {
+          "lon": 149.663,
+          "lat": -1.388,
+          "basis": "shaping"
+        },
+        {
+          "lon": 149.633,
+          "lat": -1.417,
+          "basis": "gazetteer",
+          "place": "Near Mussau",
+          "ref": "Viaje, narrative, passed near the Matthias islands, January 1793",
+          "source": "journal",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 149.688,
+          "lat": -1.362,
+          "basis": "shaping"
+        },
+        {
+          "lon": 159.367,
+          "lat": -5.317,
+          "basis": "gazetteer",
+          "place": "Near Ontong Java",
+          "ref": "Viaje, narrative, passed near “Obonjava”, January 1793",
+          "source": "journal",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 168.9,
+          "lat": -11.5,
+          "basis": "shaping"
+        },
+        {
+          "lon": 170.2,
+          "lat": -15.5,
+          "basis": "shaping"
+        },
+        {
+          "lon": 170.06,
+          "lat": -19.536,
+          "basis": "logged",
+          "date": "1793-02-11",
+          "place": "Off Futuna, Vanuatu",
+          "ref": "Viaje, narrative, noon 11 February 1793: latitude 19° 32′ 10″, three leagues west of Erronan",
+          "source": "journal"
+        },
+        {
+          "lon": 169.7,
+          "lat": -20.2,
+          "basis": "gazetteer",
+          "place": "Off Aneityum",
+          "date": "1793-02-11",
+          "ref": "Viaje, narrative, evening of 11 February 1793, close to the west end",
+          "source": "journal",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 166.477,
+          "lat": -40,
+          "basis": "logged",
+          "ref": "Viaje, narrative, 21 February 1793; printed as 45° 30′ east of Manila",
+          "source": "journal",
+          "date": "1793-02-21"
+        },
+        {
+          "lon": 166.977,
+          "lat": -44.567,
+          "basis": "logged",
+          "date": "1793-02-24",
+          "ref": "Viaje, narrative, noon 24 February 1793; printed as 46° east of Manila",
+          "source": "journal"
+        },
+        {
+          "lon": 166.85,
+          "lat": -45.217,
+          "basis": "derived",
+          "date": "1793-02-25",
+          "place": "Off Doubtful Sound",
+          "note": "A boat under Bauzá explored the sound for a day, but the ships did not anchor.",
+          "ref": "Viaje, narrative, 25 February 1793; printed latitude 45° 13′, longitude taken just off the entrance",
+          "source": "journal",
+          "stop": true
+        },
+        {
+          "lon": 166.4,
+          "lat": -45.8,
+          "basis": "gazetteer",
+          "place": "Off Dusky Sound",
+          "date": "1793-02-26",
+          "ref": "Viaje, narrative, 26 February 1793: at the entrance, driven off by a rising storm",
+          "source": "journal",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 151.288,
+          "lat": -33.887,
+          "basis": "shaping"
+        },
+        {
+          "lon": 151.212,
+          "lat": -33.859,
+          "basis": "gazetteer",
+          "place": "Port Jackson",
+          "date": "1793-03-13",
+          "note": "The British colony welcomed them, and artists drew the settlement.",
+          "ref": "Malaspina expedition, 1793-03",
+          "source": "wpm",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 151.313,
+          "lat": -33.887,
+          "basis": "shaping"
+        },
+        {
+          "lon": 154.41,
+          "lat": -31.042,
+          "basis": "logged",
+          "date": "1793-04-13",
+          "ref": "Table of noon positions, Descubierta, April 1793"
+        },
+        {
+          "lon": 160.201,
+          "lat": -34.897,
+          "basis": "logged",
+          "date": "1793-04-16",
+          "ref": "Table of noon positions, Descubierta, April 1793"
+        },
+        {
+          "lon": 160.646,
+          "lat": -33.417,
+          "basis": "logged",
+          "date": "1793-04-17",
+          "ref": "Table of noon positions, Descubierta, April 1793"
+        },
+        {
+          "lon": 161.099,
+          "lat": -32.594,
+          "basis": "logged",
+          "date": "1793-04-21",
+          "ref": "Table of noon positions, Descubierta, April 1793"
+        },
+        {
+          "lon": 163.852,
+          "lat": -33.803,
+          "basis": "logged",
+          "date": "1793-04-24",
+          "ref": "Table of noon positions, Descubierta, April 1793"
+        },
+        {
+          "lon": 168.924,
+          "lat": -32.889,
+          "basis": "logged",
+          "date": "1793-04-29",
+          "ref": "Table of noon positions, Descubierta, April 1793"
+        },
+        {
+          "lon": 174.102,
+          "lat": -31.639,
+          "basis": "logged",
+          "date": "1793-05-03",
+          "ref": "Table of noon positions, Descubierta, May 1793"
+        },
+        {
+          "lon": -178.707,
+          "lat": -31.364,
+          "basis": "logged",
+          "date": "1793-05-09",
+          "ref": "Table of noon positions, Descubierta, May 1793"
+        },
+        {
+          "lon": -175.29,
+          "lat": -30.472,
+          "basis": "logged",
+          "date": "1793-05-11",
+          "ref": "Table of noon positions, Descubierta, May 1793"
+        },
+        {
+          "lon": -174.334,
+          "lat": -30.431,
+          "basis": "logged",
+          "date": "1793-05-12",
+          "ref": "Table of noon positions, Descubierta, May 1793"
+        },
+        {
+          "lon": -173.237,
+          "lat": -29.636,
+          "basis": "logged",
+          "date": "1793-05-14",
+          "ref": "Table of noon positions, Descubierta, May 1793"
+        },
+        {
+          "lon": -173.937,
+          "lat": -18.687,
+          "basis": "shaping"
+        },
+        {
+          "lon": -173.984,
+          "lat": -18.651,
+          "basis": "gazetteer",
+          "place": "Vava'u",
+          "date": "1793-05-20",
+          "note": "The ships spent about a month among the Tongans of Vava'u.",
+          "ref": "Malaspina expedition, 1793-05",
+          "source": "wpm",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "journal",
+      "waypoints": [
+        {
+          "lon": -173.984,
+          "lat": -18.651,
+          "basis": "gazetteer",
+          "place": "Vava'u",
+          "date": "1793-06-01",
+          "ref": "Malaspina expedition, 1793-06",
+          "source": "wpm",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -174.012,
+          "lat": -18.687,
+          "basis": "shaping"
+        },
+        {
+          "lon": -174.062,
+          "lat": -18.737,
+          "basis": "shaping"
+        },
+        {
+          "lon": -177.173,
+          "lat": -21.7,
+          "basis": "logged",
+          "ref": "Viaje, narrative, 5 June 1793; printed as 3° 12′ west of Vava'u",
+          "source": "journal"
+        },
+        {
+          "lon": -177.257,
+          "lat": -25.633,
+          "basis": "logged",
+          "ref": "Viaje, narrative, June 1793; printed as 3° 16′ west of Vava'u",
+          "source": "journal"
+        },
+        {
+          "lon": -178.49,
+          "lat": -27.2,
+          "basis": "logged",
+          "ref": "Table of noon positions, Descubierta, June 1793",
+          "source": "journal"
+        },
+        {
+          "lon": -165.407,
+          "lat": -30.483,
+          "basis": "logged",
+          "ref": "Table of noon positions, Descubierta, June 1793",
+          "source": "journal"
+        },
+        {
+          "lon": -156.857,
+          "lat": -29.467,
+          "basis": "logged",
+          "ref": "Table of noon positions, Descubierta, June 1793",
+          "source": "journal"
+        },
+        {
+          "lon": -150.907,
+          "lat": -29.883,
+          "basis": "logged",
+          "ref": "Table of noon positions, Descubierta, June 1793",
+          "source": "journal"
+        },
+        {
+          "lon": -141.323,
+          "lat": -31.883,
+          "basis": "logged",
+          "ref": "Table of noon positions, Descubierta, June 1793",
+          "source": "journal"
+        },
+        {
+          "lon": -135.373,
+          "lat": -31.75,
+          "basis": "logged",
+          "ref": "Table of noon positions, Descubierta, June 1793",
+          "source": "journal"
+        },
+        {
+          "lon": -105.632,
+          "lat": -31.756,
+          "basis": "logged",
+          "date": "1793-07-05",
+          "ref": "Table of noon positions, Descubierta, July 1793"
+        },
+        {
+          "lon": -103.659,
+          "lat": -31.294,
+          "basis": "logged",
+          "date": "1793-07-06",
+          "ref": "Table of noon positions, Descubierta, July 1793"
+        },
+        {
+          "lon": -101.079,
+          "lat": -31.269,
+          "basis": "logged",
+          "date": "1793-07-07",
+          "ref": "Table of noon positions, Descubierta, July 1793"
+        },
+        {
+          "lon": -98.443,
+          "lat": -31.803,
+          "basis": "logged",
+          "date": "1793-07-08",
+          "ref": "Table of noon positions, Descubierta, July 1793"
+        },
+        {
+          "lon": -93.398,
+          "lat": -32.022,
+          "basis": "logged",
+          "date": "1793-07-10",
+          "ref": "Table of noon positions, Descubierta, July 1793"
+        },
+        {
+          "lon": -85.348,
+          "lat": -28.311,
+          "basis": "logged",
+          "date": "1793-07-15",
+          "ref": "Table of noon positions, Descubierta, July 1793"
+        },
+        {
+          "lon": -83.468,
+          "lat": -27.783,
+          "basis": "logged",
+          "date": "1793-07-16",
+          "ref": "Table of noon positions, Descubierta, July 1793"
+        },
+        {
+          "lon": -80.451,
+          "lat": -25.211,
+          "basis": "logged",
+          "date": "1793-07-18",
+          "ref": "Table of noon positions, Descubierta, July 1793"
+        },
+        {
+          "lon": -79.94,
+          "lat": -23.344,
+          "basis": "logged",
+          "date": "1793-07-19",
+          "ref": "Table of noon positions, Descubierta, July 1793"
+        },
+        {
+          "lon": -77.162,
+          "lat": -12.062,
+          "basis": "shaping"
+        },
+        {
+          "lon": -77.139,
+          "lat": -12.052,
+          "basis": "gazetteer",
+          "place": "Callao",
+          "date": "1793-07-23",
+          "ref": "Malaspina expedition, 1793-07",
+          "source": "wpm",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -77.162,
+          "lat": -12.088,
+          "basis": "shaping"
+        },
+        {
+          "lon": -87.091,
+          "lat": -24.111,
+          "basis": "logged",
+          "date": "1793-10-24",
+          "ref": "Table of noon positions, Descubierta, October 1793"
+        },
+        {
+          "lon": -87.462,
+          "lat": -24.761,
+          "basis": "logged",
+          "date": "1793-10-25",
+          "ref": "Table of noon positions, Descubierta, October 1793"
+        },
+        {
+          "lon": -87.196,
+          "lat": -25.45,
+          "basis": "logged",
+          "date": "1793-10-26",
+          "ref": "Table of noon positions, Descubierta, October 1793"
+        },
+        {
+          "lon": -89.423,
+          "lat": -27.022,
+          "basis": "logged",
+          "date": "1793-10-28",
+          "ref": "Table of noon positions, Descubierta, October 1793"
+        },
+        {
+          "lon": -90.448,
+          "lat": -28.953,
+          "basis": "logged",
+          "date": "1793-10-29",
+          "ref": "Table of noon positions, Descubierta, October 1793"
+        },
+        {
+          "lon": -91.757,
+          "lat": -31.056,
+          "basis": "logged",
+          "date": "1793-10-31",
+          "ref": "Table of noon positions, Descubierta, October 1793"
+        },
+        {
+          "lon": -87.54,
+          "lat": -34.347,
+          "basis": "logged",
+          "date": "1793-11-03",
+          "ref": "Table of noon positions, Descubierta, November 1793"
+        },
+        {
+          "lon": -85.668,
+          "lat": -36.594,
+          "basis": "logged",
+          "date": "1793-11-05",
+          "ref": "Table of noon positions, Descubierta, November 1793"
+        },
+        {
+          "lon": -73.137,
+          "lat": -36.712,
+          "basis": "shaping"
+        },
+        {
+          "lon": -73.114,
+          "lat": -36.715,
+          "basis": "gazetteer",
+          "place": "Talcahuano",
+          "date": "1793-11-20",
+          "ref": "Malaspina expedition, 1793-11",
+          "source": "wpm",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -76.391,
+          "lat": -37.447,
+          "basis": "logged",
+          "date": "1793-12-05",
+          "ref": "Table of noon positions, Descubierta, December 1793"
+        },
+        {
+          "lon": -78.229,
+          "lat": -37.694,
+          "basis": "logged",
+          "date": "1793-12-08",
+          "ref": "Table of noon positions, Descubierta, December 1793"
+        },
+        {
+          "lon": -79.284,
+          "lat": -42.478,
+          "basis": "logged",
+          "date": "1793-12-11",
+          "ref": "Table of noon positions, Descubierta, December 1793"
+        },
+        {
+          "lon": -79.471,
+          "lat": -46.106,
+          "basis": "logged",
+          "date": "1793-12-13",
+          "ref": "Table of noon positions, Descubierta, December 1793"
+        },
+        {
+          "lon": -80.029,
+          "lat": -50.2,
+          "basis": "logged",
+          "date": "1793-12-15",
+          "ref": "Table of noon positions, Descubierta, December 1793"
+        },
+        {
+          "lon": -74.587,
+          "lat": -54.35,
+          "basis": "logged",
+          "date": "1793-12-20",
+          "ref": "Table of noon positions, Descubierta, December 1793"
+        },
+        {
+          "lon": -73.159,
+          "lat": -54.808,
+          "basis": "logged",
+          "date": "1793-12-21",
+          "ref": "Table of noon positions, Descubierta, December 1793"
+        },
+        {
+          "lon": -71.312,
+          "lat": -54.787,
+          "basis": "shaping"
+        },
+        {
+          "lon": -69.562,
+          "lat": -54.887,
+          "basis": "shaping"
+        },
+        {
+          "lon": -69.387,
+          "lat": -54.912,
+          "basis": "shaping"
+        },
+        {
+          "lon": -69.162,
+          "lat": -54.937,
+          "basis": "shaping"
+        },
+        {
+          "lon": -67.987,
+          "lat": -54.887,
+          "basis": "shaping"
+        },
+        {
+          "lon": -67.237,
+          "lat": -54.937,
+          "basis": "shaping"
+        },
+        {
+          "lon": -66.412,
+          "lat": -55.062,
+          "basis": "shaping"
+        },
+        {
+          "lon": -65.338,
+          "lat": -54.912,
+          "basis": "shaping"
+        },
+        {
+          "lon": -64.008,
+          "lat": -54.417,
+          "basis": "logged",
+          "date": "1793-12-29",
+          "ref": "Table of noon positions, Descubierta, December 1793"
+        },
+        {
+          "lon": -60.963,
+          "lat": -51.987,
+          "basis": "shaping"
+        },
+        {
+          "lon": -60.588,
+          "lat": -51.562,
+          "basis": "shaping"
+        },
+        {
+          "lon": -60.588,
+          "lat": -51.387,
+          "basis": "shaping"
+        },
+        {
+          "lon": -60.537,
+          "lat": -51.337,
+          "basis": "shaping"
+        },
+        {
+          "lon": -60.162,
+          "lat": -51.437,
+          "basis": "shaping"
+        },
+        {
+          "lon": -60.112,
+          "lat": -51.437,
+          "basis": "shaping"
+        },
+        {
+          "lon": -60.062,
+          "lat": -51.387,
+          "basis": "shaping"
+        },
+        {
+          "lon": -60.064,
+          "lat": -51.354,
+          "basis": "gazetteer",
+          "place": "Port Egmont, Falklands",
+          "date": "1793-12-31",
+          "ref": "Malaspina expedition, 1793-12",
+          "source": "wpm",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -60.037,
+          "lat": -51.337,
+          "basis": "shaping"
+        },
+        {
+          "lon": -60.037,
+          "lat": -51.312,
+          "basis": "shaping"
+        },
+        {
+          "lon": -62.868,
+          "lat": -43.614,
+          "basis": "logged",
+          "date": "1794-02-04",
+          "ref": "Table of noon positions, Descubierta, February 1794"
+        },
+        {
+          "lon": -59.512,
+          "lat": -41.15,
+          "basis": "logged",
+          "date": "1794-02-07",
+          "ref": "Table of noon positions, Descubierta, February 1794"
+        },
+        {
+          "lon": -59.476,
+          "lat": -38.828,
+          "basis": "logged",
+          "date": "1794-02-09",
+          "ref": "Table of noon positions, Descubierta, February 1794"
+        },
+        {
+          "lon": -53.304,
+          "lat": -40.177,
+          "basis": "logged",
+          "date": "1794-02-15",
+          "ref": "Table of noon positions, Descubierta, February 1794"
+        },
+        {
+          "lon": -56.191,
+          "lat": -34.906,
+          "basis": "gazetteer",
+          "place": "Montevideo",
+          "date": "1794-02-20",
+          "ref": "Malaspina expedition, 1794-02",
+          "source": "wpm",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -55.293,
+          "lat": -35.183,
+          "basis": "logged",
+          "date": "1794-06-21",
+          "ref": "Table of noon positions, Descubierta, June 1794"
+        },
+        {
+          "lon": -53.262,
+          "lat": -35.11,
+          "basis": "logged",
+          "date": "1794-06-23",
+          "ref": "Table of noon positions, Descubierta, June 1794"
+        },
+        {
+          "lon": -51.222,
+          "lat": -34.825,
+          "basis": "logged",
+          "date": "1794-06-24",
+          "ref": "Table of noon positions, Descubierta, June 1794"
+        },
+        {
+          "lon": -49.917,
+          "lat": -35.121,
+          "basis": "logged",
+          "date": "1794-06-25",
+          "ref": "Table of noon positions, Descubierta, June 1794"
+        },
+        {
+          "lon": -40.451,
+          "lat": -33.752,
+          "basis": "logged",
+          "date": "1794-07-03",
+          "ref": "Table of noon positions, Descubierta, July 1794"
+        },
+        {
+          "lon": -25.79,
+          "lat": 4.75,
+          "basis": "logged",
+          "ref": "Viaje, narrative, return passage, 1794",
+          "source": "journal"
+        },
+        {
+          "lon": -14.238,
+          "lat": 26.662,
+          "basis": "shaping"
+        },
+        {
+          "lon": -12.463,
+          "lat": 28.438,
+          "basis": "shaping"
+        },
+        {
+          "lon": -6.298,
+          "lat": 36.535,
+          "basis": "gazetteer",
+          "place": "Cádiz",
+          "date": "1794-09-21",
+          "note": "The ships were home after sixty-two months.",
+          "ref": "Malaspina expedition, 1794-09",
+          "source": "wpm",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "atrevida-macao",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "wpm",
+      "waypoints": [
+        {
+          "lon": 120.977,
+          "lat": 14.596,
+          "basis": "gazetteer",
+          "place": "Manila",
+          "date": "1792-04",
+          "ref": "Malaspina expedition, 1792",
+          "source": "wpm",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 120.962,
+          "lat": 14.612,
+          "basis": "shaping"
+        },
+        {
+          "lon": 120.938,
+          "lat": 14.638,
+          "basis": "shaping"
+        },
+        {
+          "lon": 120.563,
+          "lat": 14.412,
+          "basis": "shaping"
+        },
+        {
+          "lon": 120.438,
+          "lat": 14.412,
+          "basis": "shaping"
+        },
+        {
+          "lon": 120.387,
+          "lat": 14.463,
+          "basis": "shaping"
+        },
+        {
+          "lon": 120.038,
+          "lat": 14.862,
+          "basis": "shaping"
+        },
+        {
+          "lon": 113.538,
+          "lat": 22.19,
+          "basis": "gazetteer",
+          "place": "Macau",
+          "date": "1792-05",
+          "note": "Bustamante took Atrevida to China while Descubierta stayed in the Philippines.",
+          "ref": "Malaspina expedition, Atrevida to Macao, 1792",
+          "source": "wpm",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 120.438,
+          "lat": 14.412,
+          "basis": "shaping"
+        },
+        {
+          "lon": 120.563,
+          "lat": 14.412,
+          "basis": "shaping"
+        },
+        {
+          "lon": 120.938,
+          "lat": 14.638,
+          "basis": "shaping"
+        },
+        {
+          "lon": 120.962,
+          "lat": 14.612,
+          "basis": "shaping"
+        },
+        {
+          "lon": 120.977,
+          "lat": 14.596,
+          "basis": "gazetteer",
+          "place": "Manila",
+          "date": "1792-06",
+          "ref": "Malaspina expedition, 1792",
+          "source": "wpm",
+          "coordSource": "wikidata"
+        }
+      ],
+      "party": "Atrevida to China"
+    }
+  ]
+}

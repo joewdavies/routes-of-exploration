@@ -1,0 +1,1418 @@
+{
+  "id": "burton-speke-lakes-1857",
+  "name": "Burton and Speke to the East African lakes",
+  "leader": "Richard Burton",
+  "people": [
+    {
+      "name": "John Hanning Speke",
+      "role": "British officer who made the journey to Lake Nyanza"
+    },
+    {
+      "name": "Sidi Mubarak Bombay",
+      "role": "Yao gun-bearer and interpreter who had been enslaved; went with Speke to Lake Nyanza"
+    },
+    {
+      "name": "Muinyi Mabruki",
+      "role": "Gun-carrier, enslaved to an Arab owner"
+    },
+    {
+      "name": "Said bin Salim",
+      "role": "Arab-African leader of the caravan from Zanzibar"
+    },
+    {
+      "name": "Muinyi Kidogo",
+      "role": "Leader of a party of the caravan's men"
+    },
+    {
+      "name": "Snay bin Amir",
+      "role": "Arab merchant who befriended them at Kazeh"
+    }
+  ],
+  "ships": [],
+  "startYear": 1857,
+  "endYear": 1859,
+  "regions": [
+    "africa",
+    "indian-ocean"
+  ],
+  "summary": "The Royal Geographical Society and the British government sent Burton and John Hanning Speke to find the great lakes reported by Arab traders. They went along established caravan routes, with African porters, Baloch guards, the caravan leader Said bin Salim and guides such as Sidi Mubarak Bombay. They reached Lake Tanganyika in 1858. While Burton stayed at Kazeh (Tabora), Speke travelled north to Lake Nyanza (Victoria) and argued that it fed the Nile. The caravan included enslaved people.",
+  "outcome": "The two men fell out over Speke's claim about the Nile, which Burton disputed. Speke returned to East Africa in 1860 to test it.",
+  "sources": [
+    {
+      "id": "lake",
+      "title": "The Lake Regions of Central Africa, vols 1 and 2",
+      "url": "https://archive.org/details/lakeregionsofcen11860burt",
+      "licence": "Public domain",
+      "author": "Richard F. Burton",
+      "year": 1860
+    },
+    {
+      "id": "wpb",
+      "title": "Wikipedia: Sidi Mubarak Bombay (facts only, no text copied)",
+      "url": "https://en.wikipedia.org/wiki/Sidi_Mubarak_Bombay",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "rgs",
+      "title": "The Lake Regions of Central Equatorial Africa (Journal of the Royal Geographical Society, vol. 29), with Speke's itineraries",
+      "url": "https://archive.org/details/jstor-1798278",
+      "licence": "Public domain",
+      "author": "Richard F. Burton",
+      "year": 1859
+    },
+    {
+      "id": "wikidata",
+      "title": "Wikidata, coordinate locations (P625)",
+      "url": "https://www.wikidata.org/",
+      "licence": "CC0 1.0"
+    }
+  ],
+  "legs": [
+    {
+      "id": "crossing",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "lake",
+      "waypoints": [
+        {
+          "lon": 39.2,
+          "lat": -6.167,
+          "basis": "gazetteer",
+          "place": "Zanzibar",
+          "date": "1857-06-14",
+          "note": "The expedition hired men and gathered stores on the island.",
+          "ref": "vol. 1, dates of journeying",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 38.963,
+          "lat": -6.362,
+          "basis": "shaping"
+        },
+        {
+          "lon": 38.912,
+          "lat": -6.362,
+          "basis": "shaping"
+        },
+        {
+          "lon": 38.867,
+          "lat": -6.417,
+          "basis": "logged",
+          "place": "Kaole",
+          "ref": "Itineraries, Journal of the RGS vol. 29, Kaole, p. 450",
+          "source": "rgs"
+        }
+      ]
+    },
+    {
+      "id": "to-kazeh",
+      "mode": "land",
+      "certainty": "documented",
+      "source": "rgs",
+      "waypoints": [
+        {
+          "lon": 38.867,
+          "lat": -6.417,
+          "basis": "logged",
+          "place": "Kaole",
+          "date": "1857-06-27",
+          "note": "The caravan set out inland.",
+          "ref": "Itineraries, Journal of the RGS vol. 29, Kaole, p. 450",
+          "source": "rgs",
+          "stop": true
+        },
+        {
+          "lon": 38.764,
+          "lat": -6.503,
+          "basis": "logged",
+          "place": "Bomani",
+          "date": "1857-06-29",
+          "ref": "Itineraries, Journal of the RGS vol. 29, Bomani, 29 June 1857",
+          "source": "rgs"
+        },
+        {
+          "lon": 38.742,
+          "lat": -6.514,
+          "basis": "logged",
+          "place": "Mkwaju la Mvuani",
+          "date": "1857-07-01",
+          "ref": "Itineraries, Journal of the RGS vol. 29, Mkwaju la Mvuani, 1 July 1857",
+          "source": "rgs"
+        },
+        {
+          "lon": 38.692,
+          "lat": -6.596,
+          "basis": "logged",
+          "place": "Nzasa",
+          "ref": "Itineraries, Journal of the RGS vol. 29, Nzasa, p. 450",
+          "source": "rgs"
+        },
+        {
+          "lon": 38.625,
+          "lat": -6.824,
+          "basis": "logged",
+          "place": "Thumba Ihere",
+          "ref": "Itineraries, Journal of the RGS vol. 29, Thumba Ihere, p. 450",
+          "source": "rgs"
+        },
+        {
+          "lon": 38.558,
+          "lat": -6.92,
+          "basis": "logged",
+          "place": "Muhonjera",
+          "ref": "Itineraries, Journal of the RGS vol. 29, Muhonjera, p. 450",
+          "source": "rgs"
+        },
+        {
+          "lon": 38.267,
+          "lat": -7.215,
+          "basis": "logged",
+          "place": "Dege la Mhora",
+          "ref": "Itineraries, Journal of the RGS vol. 29, Dege la Mhora, p. 450",
+          "source": "rgs"
+        },
+        {
+          "lon": 38.158,
+          "lat": -7.275,
+          "basis": "logged",
+          "place": "Madege Madogo",
+          "ref": "Itineraries, Journal of the RGS vol. 29, Madege Madogo, p. 450",
+          "source": "rgs"
+        },
+        {
+          "lon": 38.038,
+          "lat": -7.281,
+          "basis": "logged",
+          "place": "Kidunda",
+          "ref": "Itineraries, Journal of the RGS vol. 29, Kidunda, p. 450",
+          "source": "rgs"
+        },
+        {
+          "lon": 37.367,
+          "lat": -7.452,
+          "basis": "logged",
+          "place": "Zungomero",
+          "ref": "Itineraries, Journal of the RGS vol. 29, Zungomero, p. 450",
+          "source": "rgs"
+        },
+        {
+          "lon": 37.333,
+          "lat": -7.392,
+          "basis": "logged",
+          "place": "Mzizi Mdogo",
+          "ref": "Itineraries, Journal of the RGS vol. 29, Mzizi Mdogo, p. 450",
+          "source": "rgs"
+        },
+        {
+          "lon": 37.275,
+          "lat": -7.292,
+          "basis": "logged",
+          "place": "Rufuta",
+          "ref": "Itineraries, Journal of the RGS vol. 29, Rufuta, p. 450",
+          "source": "rgs"
+        },
+        {
+          "lon": 37.167,
+          "lat": -7.103,
+          "basis": "logged",
+          "place": "Muhama",
+          "ref": "Itineraries, Journal of the RGS vol. 29, Muhama, p. 450",
+          "source": "rgs"
+        },
+        {
+          "lon": 37.104,
+          "lat": -7.067,
+          "basis": "logged",
+          "place": "Makata",
+          "date": "1857-08-21",
+          "ref": "Itineraries, Journal of the RGS vol. 29, Makata, 21 August 1857",
+          "source": "rgs"
+        },
+        {
+          "lon": 37.042,
+          "lat": -6.929,
+          "basis": "logged",
+          "place": "M'yombo",
+          "date": "1857-08-22",
+          "ref": "Itineraries, Journal of the RGS vol. 29, M'yombo, 22 August 1857",
+          "source": "rgs"
+        },
+        {
+          "lon": 36.967,
+          "lat": -6.838,
+          "basis": "logged",
+          "place": "Mbumi",
+          "date": "1857-08-23",
+          "ref": "Itineraries, Journal of the RGS vol. 29, Mbumi, 23 August 1857",
+          "source": "rgs"
+        },
+        {
+          "lon": 36.954,
+          "lat": -6.762,
+          "basis": "logged",
+          "place": "Radetamare",
+          "date": "1857-08-24",
+          "ref": "Itineraries, Journal of the RGS vol. 29, Radetamare, 24 August 1857",
+          "source": "rgs"
+        },
+        {
+          "lon": 36.883,
+          "lat": -6.718,
+          "basis": "logged",
+          "place": "Muinyi",
+          "date": "1857-08-25",
+          "ref": "Itineraries, Journal of the RGS vol. 29, Muinyi, 25 August 1857",
+          "source": "rgs"
+        },
+        {
+          "lon": 36.833,
+          "lat": -6.708,
+          "basis": "logged",
+          "place": "Nidabi",
+          "date": "1857-08-27",
+          "ref": "Itineraries, Journal of the RGS vol. 29, Nidabi, 27 August 1857",
+          "source": "rgs"
+        },
+        {
+          "lon": 36.754,
+          "lat": -6.728,
+          "basis": "logged",
+          "place": "Rumuma",
+          "date": "1857-08-29",
+          "ref": "Itineraries, Journal of the RGS vol. 29, Rumuma, 29 August 1857",
+          "source": "rgs"
+        },
+        {
+          "lon": 36.396,
+          "lat": -6.676,
+          "basis": "logged",
+          "place": "Inenge",
+          "date": "1857-09-04",
+          "ref": "Itineraries, Journal of the RGS vol. 29, Inenge, 4 September 1857",
+          "source": "rgs"
+        },
+        {
+          "lon": 36.1,
+          "lat": -6.663,
+          "basis": "logged",
+          "place": "Ugogi",
+          "date": "1857-09-18",
+          "ref": "Itineraries, Journal of the RGS vol. 29, Ugogi, 18 September 1857",
+          "source": "rgs"
+        },
+        {
+          "lon": 35.842,
+          "lat": -6.729,
+          "basis": "logged",
+          "place": "Marenga Mkhali",
+          "date": "1857-09-23",
+          "ref": "Itineraries, Journal of the RGS vol. 29, Marenga Mkhali, 23 September 1857",
+          "source": "rgs"
+        },
+        {
+          "lon": 35.392,
+          "lat": -6.403,
+          "basis": "logged",
+          "place": "Ranyenye",
+          "date": "1857-10-05",
+          "ref": "Itineraries, Journal of the RGS vol. 29, Ranyenye, 5 October 1857",
+          "source": "rgs"
+        },
+        {
+          "lon": 35.054,
+          "lat": -6.357,
+          "basis": "logged",
+          "place": "Rhoko",
+          "date": "1857-10-11",
+          "ref": "Itineraries, Journal of the RGS vol. 29, Rhoko, 11 October 1857",
+          "source": "rgs"
+        },
+        {
+          "lon": 34.919,
+          "lat": -6.251,
+          "basis": "logged",
+          "place": "Mdaburu",
+          "date": "1857-10-17",
+          "ref": "Itineraries, Journal of the RGS vol. 29, Mdaburu, 17 October 1857",
+          "source": "rgs"
+        },
+        {
+          "lon": 34.775,
+          "lat": -6.173,
+          "basis": "logged",
+          "date": "1857-10-20",
+          "ref": "Itineraries, Journal of the RGS vol. 29, camp, 20 October 1857",
+          "source": "rgs"
+        },
+        {
+          "lon": 34.583,
+          "lat": -6.102,
+          "basis": "logged",
+          "place": "Mabanguru",
+          "date": "1857-10-21",
+          "ref": "Itineraries, Journal of the RGS vol. 29, Mabanguru, 21 October 1857",
+          "source": "rgs"
+        },
+        {
+          "lon": 34.275,
+          "lat": -5.929,
+          "basis": "logged",
+          "place": "Rirurumo",
+          "date": "1857-10-23",
+          "ref": "Itineraries, Journal of the RGS vol. 29, Rirurumo, 23 October 1857",
+          "source": "rgs"
+        },
+        {
+          "lon": 34.133,
+          "lat": -5.759,
+          "basis": "logged",
+          "place": "Mgongo T'hembo",
+          "date": "1857-10-25",
+          "ref": "Itineraries, Journal of the RGS vol. 29, Mgongo T'hembo, 25 October 1857",
+          "source": "rgs"
+        },
+        {
+          "lon": 33.983,
+          "lat": -5.446,
+          "basis": "logged",
+          "place": "Tura",
+          "date": "1857-10-28",
+          "ref": "Itineraries, Journal of the RGS vol. 29, Tura, 28 October 1857",
+          "source": "rgs"
+        },
+        {
+          "lon": 33.733,
+          "lat": -5.336,
+          "basis": "logged",
+          "place": "Kwale",
+          "date": "1857-11-01",
+          "ref": "Itineraries, Journal of the RGS vol. 29, Kwale, 1 November 1857",
+          "source": "rgs"
+        },
+        {
+          "lon": 33.567,
+          "lat": -5.275,
+          "basis": "logged",
+          "place": "Rubuga",
+          "date": "1857-11-02",
+          "ref": "Itineraries, Journal of the RGS vol. 29, Rubuga, 2 November 1857",
+          "source": "rgs"
+        },
+        {
+          "lon": 33.483,
+          "lat": -5.177,
+          "basis": "logged",
+          "place": "Ukona",
+          "date": "1857-11-04",
+          "ref": "Itineraries, Journal of the RGS vol. 29, Ukona, 4 November 1857",
+          "source": "rgs"
+        },
+        {
+          "lon": 33.367,
+          "lat": -5.099,
+          "basis": "logged",
+          "place": "Rigwa",
+          "date": "1857-11-05",
+          "ref": "Itineraries, Journal of the RGS vol. 29, Rigwa, 5 November 1857",
+          "source": "rgs"
+        },
+        {
+          "lon": 33.175,
+          "lat": -5.07,
+          "basis": "logged",
+          "place": "Hanga",
+          "date": "1857-11-06",
+          "ref": "Itineraries, Journal of the RGS vol. 29, Hanga, 6 November 1857",
+          "source": "rgs"
+        },
+        {
+          "lon": 33.05,
+          "lat": -5.018,
+          "basis": "logged",
+          "place": "Kazeh",
+          "date": "1857-11-07",
+          "note": "Arab traders at this caravan centre took them in and told them about the lakes.",
+          "ref": "Itineraries, Journal of the RGS vol. 29, Kazeh, 7 November 1857",
+          "source": "rgs",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "to-ujiji",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "rgs",
+      "waypoints": [
+        {
+          "lon": 33.05,
+          "lat": -5.018,
+          "basis": "logged",
+          "place": "Kazeh",
+          "ref": "Itineraries, Journal of the RGS vol. 29, Kazeh, 7 November 1857",
+          "source": "rgs"
+        },
+        {
+          "lon": 32.675,
+          "lat": -4.914,
+          "basis": "logged",
+          "place": "Irora",
+          "date": "1857-12-22",
+          "ref": "Itineraries, Journal of the RGS vol. 29, Irora, 22 December 1857",
+          "source": "rgs"
+        },
+        {
+          "lon": 32.45,
+          "lat": -4.686,
+          "basis": "logged",
+          "place": "Wilyankuru",
+          "date": "1857-12-24",
+          "ref": "Itineraries, Journal of the RGS vol. 29, Wilyankuru, 24 December 1857",
+          "source": "rgs"
+        },
+        {
+          "lon": 32.3,
+          "lat": -4.556,
+          "basis": "logged",
+          "place": "Uyowwa",
+          "date": "1857-12-26",
+          "ref": "Itineraries, Journal of the RGS vol. 29, Uyowwa, 26 December 1857",
+          "source": "rgs"
+        },
+        {
+          "lon": 32.133,
+          "lat": -4.422,
+          "basis": "logged",
+          "place": "Msene",
+          "date": "1857-12-29",
+          "ref": "Itineraries, Journal of the RGS vol. 29, Msene, 29 December 1857",
+          "source": "rgs"
+        },
+        {
+          "lon": 32.092,
+          "lat": -4.716,
+          "basis": "logged",
+          "place": "Kajjanjeri",
+          "date": "1858-01-18",
+          "ref": "Itineraries, Journal of the RGS vol. 29, Kajjanjeri, 18 January 1858",
+          "source": "rgs"
+        },
+        {
+          "lon": 31.908,
+          "lat": -4.838,
+          "basis": "logged",
+          "place": "Masenga",
+          "date": "1858-01-26",
+          "ref": "Itineraries, Journal of the RGS vol. 29, Masenga, 26 January 1858",
+          "source": "rgs"
+        },
+        {
+          "lon": 29.683,
+          "lat": -4.917,
+          "basis": "gazetteer",
+          "place": "Ujiji",
+          "date": "1858-02",
+          "note": "They reached Lake Tanganyika, both of them ill.",
+          "ref": "Ujiji, 14 February 1858",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "on-tanganyika",
+      "mode": "river",
+      "certainty": "approximate",
+      "source": "lake",
+      "waypoints": [
+        {
+          "lon": 29.683,
+          "lat": -4.917,
+          "basis": "gazetteer",
+          "place": "Ujiji",
+          "date": "1858-04",
+          "ref": "vol. 2, April 1858",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 29.138,
+          "lat": -3.404,
+          "basis": "gazetteer",
+          "place": "Uvira",
+          "date": "1858-04-26",
+          "note": "They went north by canoe and heard that the river there flowed into the lake.",
+          "ref": "vol. 1, dates of journeying",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 29.683,
+          "lat": -4.917,
+          "basis": "gazetteer",
+          "place": "Ujiji",
+          "date": "1858-05",
+          "ref": "vol. 2, May 1858",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "to-kazeh-again",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "rgs",
+      "waypoints": [
+        {
+          "lon": 29.683,
+          "lat": -4.917,
+          "basis": "gazetteer",
+          "place": "Ujiji",
+          "date": "1858-05-26",
+          "ref": "vol. 1, dates of journeying",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 30.467,
+          "lat": -4.914,
+          "basis": "logged",
+          "date": "1858-05-30",
+          "ref": "Itineraries, Journal of the RGS vol. 29, camp, 30 May 1858",
+          "source": "rgs"
+        },
+        {
+          "lon": 30.683,
+          "lat": -4.971,
+          "basis": "logged",
+          "date": "1858-05-31",
+          "ref": "Itineraries, Journal of the RGS vol. 29, camp, 31 May 1858",
+          "source": "rgs"
+        },
+        {
+          "lon": 30.8,
+          "lat": -5.093,
+          "basis": "logged",
+          "date": "1858-06-01",
+          "ref": "Itineraries, Journal of the RGS vol. 29, camp, 1 June 1858",
+          "source": "rgs"
+        },
+        {
+          "lon": 31.606,
+          "lat": -4.996,
+          "basis": "logged",
+          "place": "Usenye",
+          "date": "1858-06-08",
+          "ref": "Itineraries, Journal of the RGS vol. 29, Usenye, 8 June 1858",
+          "source": "rgs"
+        },
+        {
+          "lon": 31.825,
+          "lat": -4.938,
+          "basis": "logged",
+          "place": "Uvungu",
+          "date": "1858-06-09",
+          "ref": "Itineraries, Journal of the RGS vol. 29, Uvungu, 9 June 1858",
+          "source": "rgs"
+        },
+        {
+          "lon": 32.017,
+          "lat": -4.879,
+          "basis": "logged",
+          "place": "Usagozi",
+          "date": "1858-06-11",
+          "ref": "Itineraries, Journal of the RGS vol. 29, Usagozi, 11 June 1858",
+          "source": "rgs"
+        },
+        {
+          "lon": 32.392,
+          "lat": -4.778,
+          "basis": "logged",
+          "place": "Unzari",
+          "date": "1858-06-14",
+          "ref": "Itineraries, Journal of the RGS vol. 29, Unzari, 14 June 1858",
+          "source": "rgs"
+        },
+        {
+          "lon": 32.45,
+          "lat": -4.791,
+          "basis": "logged",
+          "place": "Mimbi",
+          "date": "1858-06-15",
+          "ref": "Itineraries, Journal of the RGS vol. 29, Mimbi, 15 June 1858",
+          "source": "rgs"
+        },
+        {
+          "lon": 33.05,
+          "lat": -5.018,
+          "basis": "logged",
+          "place": "Kazeh",
+          "date": "1858-06-19",
+          "ref": "Itineraries, Journal of the RGS vol. 29, Kazeh, 19 June 1858",
+          "source": "rgs"
+        }
+      ]
+    },
+    {
+      "id": "speke-north",
+      "mode": "land",
+      "certainty": "documented",
+      "source": "rgs",
+      "waypoints": [
+        {
+          "lon": 33.05,
+          "lat": -5.018,
+          "basis": "logged",
+          "place": "Kazeh",
+          "date": "1858-07-09",
+          "ref": "vol. 1, dates of journeying; vol. 2",
+          "source": "lake"
+        },
+        {
+          "lon": 33.017,
+          "lat": -4.774,
+          "basis": "logged",
+          "place": "Ulikampuri",
+          "date": "1858-07-11",
+          "ref": "Itineraries, Journal of the RGS vol. 29, Ulikampuri, 11 July 1858",
+          "source": "rgs"
+        },
+        {
+          "lon": 32.967,
+          "lat": -4.613,
+          "basis": "logged",
+          "place": "Unyambewa",
+          "date": "1858-07-12",
+          "ref": "Itineraries, Journal of the RGS vol. 29, Unyambewa, 12 July 1858",
+          "source": "rgs"
+        },
+        {
+          "lon": 32.925,
+          "lat": -4.393,
+          "basis": "logged",
+          "place": "Ibanda",
+          "date": "1858-07-15",
+          "ref": "Itineraries, Journal of the RGS vol. 29, Ibanda, 15 July 1858",
+          "source": "rgs"
+        },
+        {
+          "lon": 32.9,
+          "lat": -4.246,
+          "basis": "logged",
+          "place": "Ukamba",
+          "date": "1858-07-16",
+          "ref": "Itineraries, Journal of the RGS vol. 29, Ukamba, 16 July 1858",
+          "source": "rgs"
+        },
+        {
+          "lon": 32.85,
+          "lat": -4.093,
+          "basis": "logged",
+          "place": "Uyombo",
+          "date": "1858-07-17",
+          "ref": "Itineraries, Journal of the RGS vol. 29, Uyombo, 17 July 1858",
+          "source": "rgs"
+        },
+        {
+          "lon": 32.792,
+          "lat": -3.976,
+          "basis": "logged",
+          "place": "Ukuni",
+          "date": "1858-07-18",
+          "ref": "Itineraries, Journal of the RGS vol. 29, Ukuni, 18 July 1858",
+          "source": "rgs"
+        },
+        {
+          "lon": 32.783,
+          "lat": -3.839,
+          "basis": "logged",
+          "place": "Msalala",
+          "date": "1858-07-19",
+          "ref": "Itineraries, Journal of the RGS vol. 29, Msalala, 19 July 1858",
+          "source": "rgs"
+        },
+        {
+          "lon": 32.8,
+          "lat": -3.773,
+          "basis": "logged",
+          "place": "Mgogwa",
+          "date": "1858-07-20",
+          "ref": "Itineraries, Journal of the RGS vol. 29, Mgogwa, 20 July 1858",
+          "source": "rgs"
+        },
+        {
+          "lon": 32.811,
+          "lat": -3.715,
+          "basis": "logged",
+          "place": "Senagongo",
+          "date": "1858-07-22",
+          "ref": "Itineraries, Journal of the RGS vol. 29, Senagongo, 22 July 1858",
+          "source": "rgs"
+        },
+        {
+          "lon": 32.95,
+          "lat": -3.7,
+          "basis": "logged",
+          "place": "Khahama",
+          "date": "1858-07-24",
+          "ref": "Itineraries, Journal of the RGS vol. 29, Khahama, 24 July 1858",
+          "source": "rgs"
+        },
+        {
+          "lon": 33.138,
+          "lat": -3.571,
+          "basis": "logged",
+          "place": "Nindo",
+          "date": "1858-07-25",
+          "ref": "Itineraries, Journal of the RGS vol. 29, Nindo, 25 July 1858",
+          "source": "rgs"
+        },
+        {
+          "lon": 33.128,
+          "lat": -3.309,
+          "basis": "logged",
+          "place": "Salawe",
+          "date": "1858-07-26",
+          "ref": "Itineraries, Journal of the RGS vol. 29, Salawe, 26 July 1858",
+          "source": "rgs"
+        },
+        {
+          "lon": 33.175,
+          "lat": -3.123,
+          "basis": "logged",
+          "place": "Nera",
+          "date": "1858-07-27",
+          "ref": "Itineraries, Journal of the RGS vol. 29, Nera, 27 July 1858",
+          "source": "rgs"
+        },
+        {
+          "lon": 33.292,
+          "lat": -2.877,
+          "basis": "logged",
+          "place": "Urima",
+          "date": "1858-07-30",
+          "ref": "Itineraries, Journal of the RGS vol. 29, Urima, 30 July 1858",
+          "source": "rgs"
+        },
+        {
+          "lon": 33.192,
+          "lat": -2.807,
+          "basis": "logged",
+          "place": "Urirua",
+          "date": "1858-07-31",
+          "ref": "Itineraries, Journal of the RGS vol. 29, Urirua, 31 July 1858",
+          "source": "rgs"
+        },
+        {
+          "lon": 33.128,
+          "lat": -2.678,
+          "basis": "logged",
+          "place": "Ukumbi",
+          "date": "1858-08-01",
+          "ref": "Itineraries, Journal of the RGS vol. 29, Ukumbi, 1 August 1858",
+          "source": "rgs"
+        },
+        {
+          "lon": 33.119,
+          "lat": -2.514,
+          "basis": "logged",
+          "place": "Isamiru",
+          "date": "1858-08-02",
+          "ref": "Itineraries, Journal of the RGS vol. 29, Isamiru, 2 August 1858",
+          "source": "rgs"
+        },
+        {
+          "lon": 33.167,
+          "lat": -2.411,
+          "basis": "logged",
+          "place": "Muanza, on Lake Nyanza",
+          "date": "1858-08-03",
+          "note": "Speke saw the lake and judged it to be the source of the Nile, without following it round.",
+          "ref": "Itineraries, Journal of the RGS vol. 29, Muanza, 3 August 1858",
+          "source": "rgs",
+          "stop": true
+        }
+      ],
+      "party": "Speke"
+    },
+    {
+      "id": "speke-back",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "lake",
+      "waypoints": [
+        {
+          "lon": 33.167,
+          "lat": -2.411,
+          "basis": "logged",
+          "place": "Muanza, on Lake Nyanza",
+          "ref": "Itineraries, Journal of the RGS vol. 29, Muanza, 3 August 1858",
+          "source": "rgs"
+        },
+        {
+          "lon": 33.119,
+          "lat": -2.514,
+          "basis": "logged",
+          "place": "Isamiru",
+          "ref": "return over the same road; Itineraries, Journal of the RGS vol. 29, Isamiru, 2 August 1858",
+          "source": "rgs"
+        },
+        {
+          "lon": 33.128,
+          "lat": -2.678,
+          "basis": "logged",
+          "place": "Ukumbi",
+          "ref": "return over the same road; Itineraries, Journal of the RGS vol. 29, Ukumbi, 1 August 1858",
+          "source": "rgs"
+        },
+        {
+          "lon": 33.192,
+          "lat": -2.807,
+          "basis": "logged",
+          "place": "Urirua",
+          "ref": "return over the same road; Itineraries, Journal of the RGS vol. 29, Urirua, 31 July 1858",
+          "source": "rgs"
+        },
+        {
+          "lon": 33.292,
+          "lat": -2.877,
+          "basis": "logged",
+          "place": "Urima",
+          "ref": "return over the same road; Itineraries, Journal of the RGS vol. 29, Urima, 30 July 1858",
+          "source": "rgs"
+        },
+        {
+          "lon": 33.175,
+          "lat": -3.123,
+          "basis": "logged",
+          "place": "Nera",
+          "ref": "return over the same road; Itineraries, Journal of the RGS vol. 29, Nera, 27 July 1858",
+          "source": "rgs"
+        },
+        {
+          "lon": 33.128,
+          "lat": -3.309,
+          "basis": "logged",
+          "place": "Salawe",
+          "ref": "return over the same road; Itineraries, Journal of the RGS vol. 29, Salawe, 26 July 1858",
+          "source": "rgs"
+        },
+        {
+          "lon": 33.138,
+          "lat": -3.571,
+          "basis": "logged",
+          "place": "Nindo",
+          "ref": "return over the same road; Itineraries, Journal of the RGS vol. 29, Nindo, 25 July 1858",
+          "source": "rgs"
+        },
+        {
+          "lon": 32.95,
+          "lat": -3.7,
+          "basis": "logged",
+          "place": "Khahama",
+          "ref": "return over the same road; Itineraries, Journal of the RGS vol. 29, Khahama, 24 July 1858",
+          "source": "rgs"
+        },
+        {
+          "lon": 32.811,
+          "lat": -3.715,
+          "basis": "logged",
+          "place": "Senagongo",
+          "ref": "return over the same road; Itineraries, Journal of the RGS vol. 29, Senagongo, 22 July 1858",
+          "source": "rgs"
+        },
+        {
+          "lon": 32.8,
+          "lat": -3.773,
+          "basis": "logged",
+          "place": "Mgogwa",
+          "ref": "return over the same road; Itineraries, Journal of the RGS vol. 29, Mgogwa, 20 July 1858",
+          "source": "rgs"
+        },
+        {
+          "lon": 32.783,
+          "lat": -3.839,
+          "basis": "logged",
+          "place": "Msalala",
+          "ref": "return over the same road; Itineraries, Journal of the RGS vol. 29, Msalala, 19 July 1858",
+          "source": "rgs"
+        },
+        {
+          "lon": 32.792,
+          "lat": -3.976,
+          "basis": "logged",
+          "place": "Ukuni",
+          "ref": "return over the same road; Itineraries, Journal of the RGS vol. 29, Ukuni, 18 July 1858",
+          "source": "rgs"
+        },
+        {
+          "lon": 32.85,
+          "lat": -4.093,
+          "basis": "logged",
+          "place": "Uyombo",
+          "ref": "return over the same road; Itineraries, Journal of the RGS vol. 29, Uyombo, 17 July 1858",
+          "source": "rgs"
+        },
+        {
+          "lon": 32.9,
+          "lat": -4.246,
+          "basis": "logged",
+          "place": "Ukamba",
+          "ref": "return over the same road; Itineraries, Journal of the RGS vol. 29, Ukamba, 16 July 1858",
+          "source": "rgs"
+        },
+        {
+          "lon": 32.925,
+          "lat": -4.393,
+          "basis": "logged",
+          "place": "Ibanda",
+          "ref": "return over the same road; Itineraries, Journal of the RGS vol. 29, Ibanda, 15 July 1858",
+          "source": "rgs"
+        },
+        {
+          "lon": 32.967,
+          "lat": -4.613,
+          "basis": "logged",
+          "place": "Unyambewa",
+          "ref": "return over the same road; Itineraries, Journal of the RGS vol. 29, Unyambewa, 12 July 1858",
+          "source": "rgs"
+        },
+        {
+          "lon": 33.017,
+          "lat": -4.774,
+          "basis": "logged",
+          "place": "Ulikampuri",
+          "ref": "return over the same road; Itineraries, Journal of the RGS vol. 29, Ulikampuri, 11 July 1858",
+          "source": "rgs"
+        },
+        {
+          "lon": 33.05,
+          "lat": -5.018,
+          "basis": "logged",
+          "place": "Kazeh",
+          "date": "1858-08-25",
+          "ref": "vol. 2, 25 August 1858",
+          "source": "lake"
+        }
+      ],
+      "party": "Speke"
+    },
+    {
+      "id": "to-coast",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "rgs",
+      "waypoints": [
+        {
+          "lon": 33.05,
+          "lat": -5.018,
+          "basis": "logged",
+          "place": "Kazeh",
+          "date": "1858-09-26",
+          "note": "Both men started back towards the coast.",
+          "ref": "vol. 1, dates of journeying",
+          "source": "lake",
+          "stop": true
+        },
+        {
+          "lon": 33.175,
+          "lat": -5.07,
+          "basis": "logged",
+          "place": "Hanga",
+          "ref": "return over the outward road; Itineraries, Journal of the RGS vol. 29, Hanga, 6 November 1857",
+          "source": "rgs"
+        },
+        {
+          "lon": 33.367,
+          "lat": -5.099,
+          "basis": "logged",
+          "place": "Rigwa",
+          "ref": "return over the outward road; Itineraries, Journal of the RGS vol. 29, Rigwa, 5 November 1857",
+          "source": "rgs"
+        },
+        {
+          "lon": 33.483,
+          "lat": -5.177,
+          "basis": "logged",
+          "place": "Ukona",
+          "ref": "return over the outward road; Itineraries, Journal of the RGS vol. 29, Ukona, 4 November 1857",
+          "source": "rgs"
+        },
+        {
+          "lon": 33.567,
+          "lat": -5.275,
+          "basis": "logged",
+          "place": "Rubuga",
+          "ref": "return over the outward road; Itineraries, Journal of the RGS vol. 29, Rubuga, 2 November 1857",
+          "source": "rgs"
+        },
+        {
+          "lon": 33.733,
+          "lat": -5.336,
+          "basis": "logged",
+          "place": "Kwale",
+          "ref": "return over the outward road; Itineraries, Journal of the RGS vol. 29, Kwale, 1 November 1857",
+          "source": "rgs"
+        },
+        {
+          "lon": 33.983,
+          "lat": -5.446,
+          "basis": "logged",
+          "place": "Tura",
+          "ref": "return over the outward road; Itineraries, Journal of the RGS vol. 29, Tura, 28 October 1857",
+          "source": "rgs"
+        },
+        {
+          "lon": 34.133,
+          "lat": -5.759,
+          "basis": "logged",
+          "place": "Mgongo T'hembo",
+          "ref": "return over the outward road; Itineraries, Journal of the RGS vol. 29, Mgongo T'hembo, 25 October 1857",
+          "source": "rgs"
+        },
+        {
+          "lon": 34.275,
+          "lat": -5.929,
+          "basis": "logged",
+          "place": "Rirurumo",
+          "ref": "return over the outward road; Itineraries, Journal of the RGS vol. 29, Rirurumo, 23 October 1857",
+          "source": "rgs"
+        },
+        {
+          "lon": 34.583,
+          "lat": -6.102,
+          "basis": "logged",
+          "place": "Mabanguru",
+          "ref": "return over the outward road; Itineraries, Journal of the RGS vol. 29, Mabanguru, 21 October 1857",
+          "source": "rgs"
+        },
+        {
+          "lon": 34.775,
+          "lat": -6.173,
+          "basis": "logged",
+          "ref": "return over the outward road; Itineraries, Journal of the RGS vol. 29, camp, 20 October 1857",
+          "source": "rgs"
+        },
+        {
+          "lon": 34.919,
+          "lat": -6.251,
+          "basis": "logged",
+          "place": "Mdaburu",
+          "ref": "return over the outward road; Itineraries, Journal of the RGS vol. 29, Mdaburu, 17 October 1857",
+          "source": "rgs"
+        },
+        {
+          "lon": 35.054,
+          "lat": -6.357,
+          "basis": "logged",
+          "place": "Rhoko",
+          "ref": "return over the outward road; Itineraries, Journal of the RGS vol. 29, Rhoko, 11 October 1857",
+          "source": "rgs"
+        },
+        {
+          "lon": 35.392,
+          "lat": -6.403,
+          "basis": "logged",
+          "place": "Ranyenye",
+          "ref": "return over the outward road; Itineraries, Journal of the RGS vol. 29, Ranyenye, 5 October 1857",
+          "source": "rgs"
+        },
+        {
+          "lon": 35.842,
+          "lat": -6.729,
+          "basis": "logged",
+          "place": "Marenga Mkhali",
+          "ref": "return over the outward road; Itineraries, Journal of the RGS vol. 29, Marenga Mkhali, 23 September 1857",
+          "source": "rgs"
+        },
+        {
+          "lon": 36.1,
+          "lat": -6.663,
+          "basis": "logged",
+          "place": "Ugogi",
+          "ref": "return over the outward road; Itineraries, Journal of the RGS vol. 29, Ugogi, 18 September 1857",
+          "source": "rgs"
+        },
+        {
+          "lon": 36.117,
+          "lat": -6.799,
+          "basis": "logged",
+          "date": "1858-12-07",
+          "ref": "Itineraries, Journal of the RGS vol. 29, camp, 7 December 1858",
+          "source": "rgs"
+        },
+        {
+          "lon": 36.183,
+          "lat": -6.946,
+          "basis": "logged",
+          "place": "Rudi",
+          "date": "1858-12-09",
+          "ref": "Itineraries, Journal of the RGS vol. 29, Rudi, 9 December 1858",
+          "source": "rgs"
+        },
+        {
+          "lon": 36.244,
+          "lat": -6.937,
+          "basis": "logged",
+          "place": "Mporota",
+          "date": "1858-12-10",
+          "ref": "Itineraries, Journal of the RGS vol. 29, Mporota, 10 December 1858",
+          "source": "rgs"
+        },
+        {
+          "lon": 36.317,
+          "lat": -6.966,
+          "basis": "logged",
+          "place": "Ikuko",
+          "date": "1858-12-12",
+          "ref": "Itineraries, Journal of the RGS vol. 29, Ikuko, 12 December 1858",
+          "source": "rgs"
+        },
+        {
+          "lon": 36.475,
+          "lat": -7.271,
+          "basis": "logged",
+          "place": "Maroro",
+          "ref": "Itineraries, Journal of the RGS vol. 29, Maroro, p. 450",
+          "source": "rgs"
+        },
+        {
+          "lon": 36.625,
+          "lat": -7.356,
+          "basis": "logged",
+          "place": "Kisanga",
+          "date": "1858-12-19",
+          "ref": "Itineraries, Journal of the RGS vol. 29, Kisanga, 19 December 1858",
+          "source": "rgs"
+        },
+        {
+          "lon": 36.817,
+          "lat": -7.313,
+          "basis": "logged",
+          "place": "Camp at Makata",
+          "date": "1858-12-23",
+          "ref": "Itineraries, Journal of the RGS vol. 29, Camp at Makata, 23 December 1858",
+          "source": "rgs"
+        },
+        {
+          "lon": 36.967,
+          "lat": -7.363,
+          "basis": "logged",
+          "place": "Kikobogo",
+          "date": "1858-12-24",
+          "ref": "Itineraries, Journal of the RGS vol. 29, Kikobogo, 24 December 1858",
+          "source": "rgs"
+        },
+        {
+          "lon": 37.058,
+          "lat": -7.424,
+          "basis": "logged",
+          "place": "Mabruki Pass",
+          "date": "1858-12-25",
+          "ref": "Itineraries, Journal of the RGS vol. 29, Mabruki Pass, 25 December 1858",
+          "source": "rgs"
+        },
+        {
+          "lon": 37.178,
+          "lat": -7.491,
+          "basis": "logged",
+          "date": "1858-12-27",
+          "ref": "Itineraries, Journal of the RGS vol. 29, camp, 27 December 1858",
+          "source": "rgs"
+        },
+        {
+          "lon": 37.367,
+          "lat": -7.452,
+          "basis": "logged",
+          "place": "Zungomero",
+          "date": "1858-12-29",
+          "ref": "Itineraries, Journal of the RGS vol. 29, Zungomero, 29 December 1858",
+          "source": "rgs"
+        },
+        {
+          "lon": 38.633,
+          "lat": -7.317,
+          "basis": "logged",
+          "place": "Mzegero",
+          "date": "1859-01-29",
+          "ref": "Itineraries, Journal of the RGS vol. 29, Mzegero, 29 January 1859",
+          "source": "rgs"
+        },
+        {
+          "lon": 38.75,
+          "lat": -6.953,
+          "basis": "logged",
+          "place": "Chya Khenge",
+          "date": "1859-01-30",
+          "ref": "Itineraries, Journal of the RGS vol. 29, Chya Khenge, 30 January 1859",
+          "source": "rgs"
+        },
+        {
+          "lon": 38.919,
+          "lat": -6.867,
+          "basis": "logged",
+          "place": "Kisewa",
+          "date": "1859-01-31",
+          "ref": "Itineraries, Journal of the RGS vol. 29, Kisewa, 31 January 1859",
+          "source": "rgs"
+        },
+        {
+          "lon": 39.167,
+          "lat": -6.764,
+          "basis": "logged",
+          "place": "Kuisi",
+          "date": "1859-02-02",
+          "ref": "Itineraries, Journal of the RGS vol. 29, Kuisi, 2 February 1859",
+          "source": "rgs"
+        },
+        {
+          "lon": 39.258,
+          "lat": -6.673,
+          "basis": "logged",
+          "place": "Konduchi",
+          "date": "1859-02-03",
+          "note": "The caravan reached the sea.",
+          "ref": "Itineraries, Journal of the RGS vol. 29, Konduchi, 3 February 1859",
+          "source": "rgs",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "lake",
+      "waypoints": [
+        {
+          "lon": 39.258,
+          "lat": -6.673,
+          "basis": "logged",
+          "place": "Konduchi",
+          "date": "1859-02-10",
+          "ref": "Itineraries, Journal of the RGS vol. 29, Konduchi, 3 February 1859",
+          "source": "rgs"
+        },
+        {
+          "lon": 39.488,
+          "lat": -6.862,
+          "basis": "shaping"
+        },
+        {
+          "lon": 39.537,
+          "lat": -6.912,
+          "basis": "shaping"
+        },
+        {
+          "lon": 39.588,
+          "lat": -7.013,
+          "basis": "shaping"
+        },
+        {
+          "lon": 39.517,
+          "lat": -8.982,
+          "basis": "gazetteer",
+          "place": "Kilwa",
+          "date": "1859-02",
+          "note": "They lost nearly all their boat crew to cholera and gave up going up the Rufiji River.",
+          "ref": "vol. 2, conclusion",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 39.588,
+          "lat": -7.013,
+          "basis": "shaping"
+        },
+        {
+          "lon": 39.188,
+          "lat": -6.213,
+          "basis": "shaping"
+        },
+        {
+          "lon": 39.2,
+          "lat": -6.167,
+          "basis": "gazetteer",
+          "place": "Zanzibar",
+          "date": "1859-03-04",
+          "ref": "vol. 2, conclusion",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 39.2,
+          "lat": -6.167,
+          "basis": "gazetteer",
+          "place": "Zanzibar",
+          "date": "1859-03-22",
+          "ref": "vol. 2, conclusion",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 39.188,
+          "lat": -6.187,
+          "basis": "shaping"
+        },
+        {
+          "lon": 39.162,
+          "lat": -6.187,
+          "basis": "shaping"
+        },
+        {
+          "lon": 39.137,
+          "lat": -6.162,
+          "basis": "shaping"
+        },
+        {
+          "lon": 39.137,
+          "lat": -6.013,
+          "basis": "shaping"
+        },
+        {
+          "lon": 39.162,
+          "lat": -5.912,
+          "basis": "shaping"
+        },
+        {
+          "lon": 39.262,
+          "lat": -5.737,
+          "basis": "shaping"
+        },
+        {
+          "lon": 39.313,
+          "lat": -5.687,
+          "basis": "shaping"
+        },
+        {
+          "lon": 39.688,
+          "lat": -5.588,
+          "basis": "shaping"
+        },
+        {
+          "lon": 41.5,
+          "lat": -3.5,
+          "basis": "shaping"
+        },
+        {
+          "lon": 50,
+          "lat": 5,
+          "basis": "shaping"
+        },
+        {
+          "lon": 51.8,
+          "lat": 11.9,
+          "basis": "shaping"
+        },
+        {
+          "lon": 45.033,
+          "lat": 12.8,
+          "basis": "gazetteer",
+          "place": "Aden",
+          "date": "1859-04-16",
+          "note": "Speke went on to London ahead of Burton.",
+          "ref": "vol. 2, final chapter",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    }
+  ]
+}

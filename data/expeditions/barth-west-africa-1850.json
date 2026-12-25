@@ -1,0 +1,961 @@
+{
+  "id": "barth-west-africa-1850",
+  "name": "Barth across the Sahara to Lake Chad and Timbuktu",
+  "leader": "Heinrich Barth",
+  "people": [
+    {
+      "name": "James Richardson",
+      "role": "Leader of the mission; died in Bornu in 1851"
+    },
+    {
+      "name": "Adolf Overweg",
+      "role": "German geologist; died near Lake Chad in 1852"
+    },
+    {
+      "name": "Mohammed el Gatroni",
+      "role": "Barth's servant from Murzuk"
+    },
+    {
+      "name": "Dorugu",
+      "role": "Hausa youth freed from slavery, in Barth's service from 1852 (Barth also writes Dyrregu)"
+    },
+    {
+      "name": "Abbega",
+      "role": "Marghi youth freed from slavery, in Barth's service from 1852"
+    },
+    {
+      "name": "Annur",
+      "role": "Chief at Tintellust who escorted the mission through Air"
+    },
+    {
+      "name": "Sheikh Omar",
+      "role": "Ruler of Bornu and Barth's host at Kukawa"
+    },
+    {
+      "name": "Sheikh Ahmad al-Bakkay",
+      "role": "Scholar who sheltered and protected Barth at Timbuktu"
+    }
+  ],
+  "ships": [],
+  "startYear": 1850,
+  "endYear": 1855,
+  "regions": [
+    "africa"
+  ],
+  "summary": "Barth, a German scholar, joined a British government mission led by James Richardson, with the geologist Adolf Overweg. After Richardson died in 1851 and Overweg in 1852, Barth carried on for three more years, to Adamawa, Bagirmi and Timbuktu. He travelled on roads that traders and armies already used, relied on African hosts, guides and servants, and studied local languages and histories. In Bornu he went with military expeditions that raided for captives.",
+  "outcome": "Barth reached Tripoli again in 1855 and published a detailed account of the countries he had crossed. Dorugu and Abbega, two young men freed from slavery whom Overweg had taken in, went with him to Europe.",
+  "photo": {
+    "kind": "engraving",
+    "caption": "Timbuktu from the terrace of the house where Barth stayed, from his own book, 1858.",
+    "by": "Johann Martin Bernatz, after a sketch by Heinrich Barth",
+    "licence": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Barth_1858_Timbuktu_from_terrace.jpg",
+    "width": 960,
+    "height": 614,
+    "focus": 52
+  },
+  "sources": [
+    {
+      "id": "osm",
+      "title": "OpenStreetMap, place coordinates",
+      "url": "https://www.openstreetmap.org/",
+      "licence": "ODbL 1.0",
+      "author": "OpenStreetMap contributors"
+    },
+    {
+      "id": "v1",
+      "title": "Travels and Discoveries in North and Central Africa, vol. 1 (New York, 1857)",
+      "url": "https://archive.org/details/Travelsdiscoverv118Bart",
+      "licence": "Public domain",
+      "author": "Heinrich Barth",
+      "year": 1857
+    },
+    {
+      "id": "v2",
+      "title": "Travels and Discoveries in North and Central Africa, vol. 2",
+      "url": "https://archive.org/details/Travelsdiscoverv218Bart",
+      "licence": "Public domain",
+      "author": "Heinrich Barth",
+      "year": 1857
+    },
+    {
+      "id": "v3",
+      "title": "Travels and Discoveries in North and Central Africa, vol. 3",
+      "url": "https://archive.org/details/Travelsdiscoverv318Bart",
+      "licence": "Public domain",
+      "author": "Heinrich Barth",
+      "year": 1859
+    },
+    {
+      "id": "wikidata",
+      "title": "Wikidata, coordinate locations (P625)",
+      "url": "https://www.wikidata.org/",
+      "licence": "CC0 1.0"
+    }
+  ],
+  "legs": [
+    {
+      "id": "sahara",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "v1",
+      "waypoints": [
+        {
+          "lon": 13.188,
+          "lat": 32.888,
+          "basis": "gazetteer",
+          "place": "Tripoli",
+          "date": "1850-03",
+          "note": "The mission set out south with its camels.",
+          "ref": "Vol. 1, chapter 1",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 12.983,
+          "lat": 31.445,
+          "basis": "gazetteer",
+          "place": "Mizda",
+          "ref": "Vol. 1, chapter 4",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 13.419,
+          "lat": 30.415,
+          "basis": "gazetteer",
+          "place": "Ghariya",
+          "ref": "Vol. 1, journal to Murzuk, March and April 1850",
+          "coordSource": "osm"
+        },
+        {
+          "lon": 13.049,
+          "lat": 27.446,
+          "basis": "gazetteer",
+          "place": "E'deri",
+          "ref": "Vol. 1, journal to Murzuk, March and April 1850",
+          "coordSource": "osm"
+        },
+        {
+          "lon": 13.934,
+          "lat": 25.914,
+          "basis": "gazetteer",
+          "place": "Murzuk",
+          "date": "1850-05-06",
+          "note": "The travellers waited here for Tuareg chiefs to escort them.",
+          "ref": "Vol. 1, journal 6 May 1850",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 13.505,
+          "lat": 26.09,
+          "basis": "gazetteer",
+          "place": "Tasawa (Fezzan)",
+          "ref": "Vol. 1, journal Murzuk to Ghat, June and July 1850",
+          "coordSource": "osm"
+        },
+        {
+          "lon": 10.175,
+          "lat": 24.961,
+          "basis": "gazetteer",
+          "place": "Ghat",
+          "ref": "Vol. 1, chapters 9 to 11",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 7.461,
+          "lat": 20.819,
+          "basis": "gazetteer",
+          "place": "wells of Asiu (taken as In Azaoua)",
+          "ref": "Vol. 1, journal through Air, July to October 1850",
+          "coordSource": "osm"
+        },
+        {
+          "lon": 8.802,
+          "lat": 18.579,
+          "basis": "gazetteer",
+          "place": "Tintellust",
+          "date": "1850-09",
+          "note": "Annur, the chief here, agreed to escort the mission.",
+          "ref": "Vol. 1, journal August to October 1850",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 8.414,
+          "lat": 17.629,
+          "basis": "gazetteer",
+          "place": "Auderas",
+          "ref": "Vol. 1, journal to Agades, October 1850",
+          "coordSource": "osm"
+        },
+        {
+          "lon": 7.991,
+          "lat": 16.972,
+          "basis": "gazetteer",
+          "place": "Agades",
+          "date": "1850-10",
+          "note": "Barth visited the sultan while his companions stayed behind in Air.",
+          "ref": "Vol. 1, journal October 1850",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "to-bornu",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "v1",
+      "waypoints": [
+        {
+          "lon": 7.991,
+          "lat": 16.972,
+          "basis": "gazetteer",
+          "place": "Agades",
+          "ref": "Vol. 1, journal October 1850",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 8.802,
+          "lat": 18.579,
+          "basis": "gazetteer",
+          "place": "Tintellust",
+          "ref": "Vol. 1, journal November to December 1850",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 7.987,
+          "lat": 13.757,
+          "basis": "gazetteer",
+          "place": "Tasawa",
+          "ref": "Vol. 1, journal January 1851",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 7.601,
+          "lat": 12.989,
+          "basis": "gazetteer",
+          "place": "Katsena",
+          "date": "1851-01",
+          "ref": "Vol. 1, journal January 1851",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 8.517,
+          "lat": 12,
+          "basis": "gazetteer",
+          "place": "Kano",
+          "date": "1851-02",
+          "note": "He reached this great trading city with no cash and many creditors.",
+          "ref": "Vol. 1, journal February 1851",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 9.4,
+          "lat": 12.633,
+          "basis": "gazetteer",
+          "place": "Gummel",
+          "date": "1851-03",
+          "ref": "Vol. 1, journal March 1851",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 13.566,
+          "lat": 12.925,
+          "basis": "gazetteer",
+          "place": "Kukawa",
+          "date": "1851-04-02",
+          "note": "Sheikh Omar's capital of Bornu became Barth's base after Richardson's death.",
+          "ref": "Vol. 1, journal 2 April 1851",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "adamawa",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "v2",
+      "waypoints": [
+        {
+          "lon": 13.566,
+          "lat": 12.925,
+          "basis": "gazetteer",
+          "place": "Kukawa",
+          "date": "1851-05-29",
+          "ref": "Vol. 2, journal 29 May 1851",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 13.221,
+          "lat": 10.453,
+          "basis": "gazetteer",
+          "place": "Uba",
+          "ref": "Vol. 2, Marghi journal, June 1851",
+          "coordSource": "osm"
+        },
+        {
+          "lon": 13.261,
+          "lat": 10.26,
+          "basis": "gazetteer",
+          "place": "Mubi",
+          "date": "1851-06",
+          "ref": "Vol. 2, Marghi and Adamawa journal, June 1851",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 12.483,
+          "lat": 9.2,
+          "basis": "gazetteer",
+          "place": "Yola",
+          "date": "1851-06-20",
+          "note": "Having crossed the Benue River, he was soon ordered to leave by the governor.",
+          "ref": "Vol. 2, journal 20 June 1851",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 13.261,
+          "lat": 10.26,
+          "basis": "gazetteer",
+          "place": "Mubi",
+          "date": "1851-07",
+          "ref": "Vol. 2, return journal, July 1851",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 13.566,
+          "lat": 12.925,
+          "basis": "gazetteer",
+          "place": "Kukawa",
+          "date": "1851-07",
+          "ref": "Vol. 2, journal July 1851",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "kanem",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "v2",
+      "waypoints": [
+        {
+          "lon": 13.566,
+          "lat": 12.925,
+          "basis": "gazetteer",
+          "place": "Kukawa",
+          "date": "1851-09-11",
+          "ref": "Vol. 2, Kanem journal, September to November 1851",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 13.242,
+          "lat": 13.522,
+          "basis": "gazetteer",
+          "place": "Yo",
+          "ref": "Vol. 2, Kanem journal, September to November 1851",
+          "coordSource": "osm"
+        },
+        {
+          "lon": 13.311,
+          "lat": 13.7,
+          "basis": "gazetteer",
+          "place": "Boso",
+          "ref": "Vol. 2, Kanem journal, September to November 1851",
+          "coordSource": "osm"
+        },
+        {
+          "lon": 13.116,
+          "lat": 14.257,
+          "basis": "gazetteer",
+          "place": "Ngegimi",
+          "ref": "Vol. 2, Kanem journal, September to November 1851",
+          "coordSource": "osm"
+        },
+        {
+          "lon": 15.313,
+          "lat": 14.119,
+          "basis": "gazetteer",
+          "place": "Kanem",
+          "date": "1851-10",
+          "note": "He travelled with the Welad Sliman, an Arab band that raided the country.",
+          "ref": "Vol. 2, Kanem journal, September to November 1851",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 13.566,
+          "lat": 12.925,
+          "basis": "gazetteer",
+          "place": "Kukawa",
+          "date": "1851-11",
+          "ref": "Vol. 2, Kanem journal, September to November 1851",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "bagirmi",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "v2",
+      "waypoints": [
+        {
+          "lon": 13.566,
+          "lat": 12.925,
+          "basis": "gazetteer",
+          "place": "Kukawa",
+          "date": "1851-11",
+          "ref": "Vol. 2, Musgu expedition journal, December 1851 to January 1852",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 13.833,
+          "lat": 12.403,
+          "basis": "gazetteer",
+          "place": "Marte",
+          "ref": "Vol. 2, Musgu expedition journal, December 1851 to January 1852",
+          "coordSource": "osm"
+        },
+        {
+          "lon": 13.88,
+          "lat": 12.209,
+          "basis": "gazetteer",
+          "place": "Ala",
+          "ref": "Vol. 2, Musgu expedition journal, December 1851 to January 1852",
+          "coordSource": "osm"
+        },
+        {
+          "lon": 13.916,
+          "lat": 12.024,
+          "basis": "gazetteer",
+          "place": "Dikowa",
+          "ref": "Vol. 2, Musgu expedition journal, December 1851 to January 1852",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 14.681,
+          "lat": 10.811,
+          "basis": "gazetteer",
+          "place": "Bogo",
+          "note": "He marched with a Bornu army that raided the Musgu for captives.",
+          "ref": "Vol. 2, Musgu expedition journal, December 1851 to January 1852",
+          "coordSource": "osm"
+        },
+        {
+          "lon": 13.916,
+          "lat": 12.024,
+          "basis": "gazetteer",
+          "place": "Dikowa",
+          "ref": "Vol. 2, Musgu expedition journal, December 1851 to January 1852",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 13.566,
+          "lat": 12.925,
+          "basis": "gazetteer",
+          "place": "Kukawa",
+          "date": "1852-03",
+          "ref": "Vol. 2, journal March 1852",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 13.916,
+          "lat": 12.024,
+          "basis": "gazetteer",
+          "place": "Dikowa",
+          "ref": "Vol. 2, Bagirmi journal, March 1852",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 15.1,
+          "lat": 11.783,
+          "basis": "gazetteer",
+          "place": "Logon",
+          "ref": "Vol. 2, Bagirmi journal, March 1852",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 16.17,
+          "lat": 11.403,
+          "basis": "gazetteer",
+          "place": "Mas-ena",
+          "date": "1852-04-27",
+          "note": "Barth was held waiting here until the sultan of Bagirmi returned in July.",
+          "ref": "Vol. 2, journal 27 April 1852",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 15.1,
+          "lat": 11.783,
+          "basis": "gazetteer",
+          "place": "Logon",
+          "date": "1852-08-15",
+          "ref": "Vol. 2, journal 15 August 1852",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 13.913,
+          "lat": 12.87,
+          "basis": "gazetteer",
+          "place": "Ngornu",
+          "date": "1852-08",
+          "ref": "Vol. 2, journal 20 August 1852",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 13.566,
+          "lat": 12.925,
+          "basis": "gazetteer",
+          "place": "Kukawa",
+          "date": "1852-08",
+          "ref": "Vol. 2, journal August 1852",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "to-timbuktu",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "v3",
+      "waypoints": [
+        {
+          "lon": 13.566,
+          "lat": 12.925,
+          "basis": "gazetteer",
+          "place": "Kukawa",
+          "date": "1852-11-25",
+          "ref": "Vol. 3, journal 25 November 1852",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 10.266,
+          "lat": 13.987,
+          "basis": "gazetteer",
+          "place": "Gure",
+          "date": "1852-12",
+          "ref": "Vol. 3, journal 17 to 19 December 1852",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 8.985,
+          "lat": 13.802,
+          "basis": "gazetteer",
+          "place": "Zinder",
+          "date": "1852-12-25",
+          "note": "He waited here for fresh money and supplies.",
+          "ref": "Vol. 3, journal 25 December 1852",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 7.601,
+          "lat": 12.989,
+          "basis": "gazetteer",
+          "place": "Katsena",
+          "date": "1853-02",
+          "ref": "Vol. 3, journal February 1853",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 6.507,
+          "lat": 13.019,
+          "basis": "gazetteer",
+          "place": "Badarawa",
+          "ref": "Vol. 3, journal March 1853",
+          "coordSource": "osm"
+        },
+        {
+          "lon": 5.428,
+          "lat": 13.284,
+          "basis": "gazetteer",
+          "place": "Wurno",
+          "date": "1853-04",
+          "ref": "Vol. 3, journal April 1853",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 5.25,
+          "lat": 13.083,
+          "basis": "gazetteer",
+          "place": "Sokoto",
+          "date": "1853-04",
+          "ref": "Vol. 3, journal April 1853",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 4.665,
+          "lat": 12.517,
+          "basis": "gazetteer",
+          "place": "Gando",
+          "date": "1853-05-17",
+          "ref": "Vol. 3, journal 17 May 1853",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 4.2,
+          "lat": 12.45,
+          "basis": "gazetteer",
+          "place": "Birni-n-Kebbi",
+          "date": "1853-06",
+          "ref": "Vol. 3, chapter 58",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 2.369,
+          "lat": 13.101,
+          "basis": "gazetteer",
+          "place": "Say",
+          "date": "1853-06",
+          "note": "Here he crossed the Niger, which he calls the Great River.",
+          "ref": "Vol. 3, journal June 1853",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 0.529,
+          "lat": 13.439,
+          "basis": "gazetteer",
+          "place": "Sebba",
+          "date": "1853-07-09",
+          "ref": "Vol. 3, journal 9 July 1853",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -0.035,
+          "lat": 14.033,
+          "basis": "gazetteer",
+          "place": "Dore",
+          "date": "1853-07-12",
+          "ref": "Vol. 3, journal 12 July 1853",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -0.863,
+          "lat": 14.229,
+          "basis": "gazetteer",
+          "place": "Aribinda",
+          "date": "1853-07",
+          "ref": "Vol. 3, journal 25 July 1853",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -1.698,
+          "lat": 15.279,
+          "basis": "gazetteer",
+          "place": "Hombori",
+          "date": "1853-08",
+          "ref": "Vol. 3, journal 7 August 1853",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -2.985,
+          "lat": 16.707,
+          "basis": "gazetteer",
+          "place": "Kabara",
+          "date": "1853-09",
+          "note": "He arrived by boat through the side channels of the Niger.",
+          "ref": "Vol. 3, chapter 65, journal 1 to 7 September 1853",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -2.999,
+          "lat": 16.773,
+          "basis": "gazetteer",
+          "place": "Timbuktu",
+          "date": "1853-09-07",
+          "note": "Sheikh al-Bakkay protected him from those who wanted him expelled.",
+          "ref": "Vol. 3, journal 7 September 1853",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "return-bornu",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "v3",
+      "waypoints": [
+        {
+          "lon": -2.999,
+          "lat": 16.773,
+          "basis": "gazetteer",
+          "place": "Timbuktu",
+          "date": "1854-05",
+          "ref": "Vol. 3, journal May 1854",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -1.405,
+          "lat": 17.035,
+          "basis": "gazetteer",
+          "place": "Bamba",
+          "date": "1854-06",
+          "ref": "Vol. 3, return journal along the Niger, June 1854",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -0.05,
+          "lat": 16.267,
+          "basis": "gazetteer",
+          "place": "Gogo (Gao)",
+          "date": "1854-06-20",
+          "note": "He halted at what he calls the ancient capital of the Songhay.",
+          "ref": "Vol. 3, journal 20 June 1854",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 0.507,
+          "lat": 15.664,
+          "basis": "gazetteer",
+          "place": "Ansongo",
+          "ref": "Vol. 3, return journal along the Niger, June and July 1854",
+          "coordSource": "osm"
+        },
+        {
+          "lon": 1.323,
+          "lat": 14.245,
+          "basis": "gazetteer",
+          "place": "Sinder",
+          "ref": "Vol. 3, return journal along the Niger, June and July 1854",
+          "coordSource": "osm"
+        },
+        {
+          "lon": 2.369,
+          "lat": 13.101,
+          "basis": "gazetteer",
+          "place": "Say",
+          "date": "1854-08",
+          "ref": "Vol. 3, journal July and August 1854",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 5.428,
+          "lat": 13.284,
+          "basis": "gazetteer",
+          "place": "Wurno",
+          "date": "1854-08-30",
+          "ref": "Vol. 3, journal 30 August 1854",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 8.517,
+          "lat": 12,
+          "basis": "gazetteer",
+          "place": "Kano",
+          "date": "1854-10",
+          "ref": "Vol. 3, journal October 1854",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 9.4,
+          "lat": 12.633,
+          "basis": "gazetteer",
+          "place": "Gummel",
+          "date": "1854-11",
+          "ref": "Vol. 3, journal November 1854",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 13.566,
+          "lat": 12.925,
+          "basis": "gazetteer",
+          "place": "Kukawa",
+          "date": "1854-12",
+          "ref": "Vol. 3, journal December 1854",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "mode": "land",
+      "certainty": "documented",
+      "source": "v3",
+      "waypoints": [
+        {
+          "lon": 13.566,
+          "lat": 12.925,
+          "basis": "gazetteer",
+          "place": "Kukawa",
+          "date": "1855-05",
+          "ref": "Vol. 3, journal May 1855",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 13.116,
+          "lat": 14.257,
+          "basis": "gazetteer",
+          "place": "Ngegimi",
+          "ref": "Vol. 3, return across the desert, May and June 1855",
+          "coordSource": "osm"
+        },
+        {
+          "lon": 13.149,
+          "lat": 15.732,
+          "basis": "gazetteer",
+          "place": "well Bedwaram",
+          "ref": "Vol. 3, return across the desert, May and June 1855",
+          "coordSource": "osm"
+        },
+        {
+          "lon": 13.104,
+          "lat": 17.53,
+          "basis": "gazetteer",
+          "place": "Dibbela",
+          "ref": "Vol. 3, return across the desert, May and June 1855",
+          "coordSource": "osm"
+        },
+        {
+          "lon": 12.919,
+          "lat": 18.687,
+          "basis": "gazetteer",
+          "place": "Bilma",
+          "date": "1855-06",
+          "ref": "Vol. 3, return across the desert, June 1855",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 12.922,
+          "lat": 19.128,
+          "basis": "gazetteer",
+          "place": "A'shenumma",
+          "ref": "Vol. 3, return across the desert, May and June 1855",
+          "coordSource": "osm"
+        },
+        {
+          "lon": 12.9,
+          "lat": 19.368,
+          "basis": "gazetteer",
+          "place": "A'nay",
+          "ref": "Vol. 3, return across the desert, May and June 1855",
+          "coordSource": "osm"
+        },
+        {
+          "lon": 12.967,
+          "lat": 20.196,
+          "basis": "gazetteer",
+          "place": "Siggedim",
+          "ref": "Vol. 3, return across the desert, May and June 1855",
+          "coordSource": "osm"
+        },
+        {
+          "lon": 14.091,
+          "lat": 22.653,
+          "basis": "gazetteer",
+          "place": "well El War or Temmi",
+          "ref": "Vol. 3, return across the desert, May and June 1855",
+          "coordSource": "osm"
+        },
+        {
+          "lon": 14.56,
+          "lat": 24.262,
+          "basis": "gazetteer",
+          "place": "Tegerri",
+          "date": "1855-07-06",
+          "ref": "Vol. 3, journal 6 July 1855",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 14.494,
+          "lat": 24.749,
+          "basis": "gazetteer",
+          "place": "Madrusa",
+          "ref": "Vol. 3, return through Fezzan, July and August 1855",
+          "coordSource": "osm"
+        },
+        {
+          "lon": 14.532,
+          "lat": 24.889,
+          "basis": "gazetteer",
+          "place": "Gatron",
+          "ref": "Vol. 3, return through Fezzan, July and August 1855",
+          "coordSource": "osm"
+        },
+        {
+          "lon": 13.934,
+          "lat": 25.914,
+          "basis": "gazetteer",
+          "place": "Murzuk",
+          "date": "1855-07-13",
+          "ref": "Vol. 3, journal 13 July 1855",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 14.273,
+          "lat": 26.439,
+          "basis": "gazetteer",
+          "place": "Ghodwa",
+          "ref": "Vol. 3, return through Fezzan, July and August 1855",
+          "coordSource": "osm"
+        },
+        {
+          "lon": 14.433,
+          "lat": 27.033,
+          "basis": "gazetteer",
+          "place": "Sebha",
+          "date": "1855-07",
+          "ref": "Vol. 3, journal July 1855",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 14.628,
+          "lat": 27.209,
+          "basis": "gazetteer",
+          "place": "Temahint",
+          "ref": "Vol. 3, return through Fezzan, July and August 1855",
+          "coordSource": "osm"
+        },
+        {
+          "lon": 14.913,
+          "lat": 27.369,
+          "basis": "gazetteer",
+          "place": "Zighen",
+          "ref": "Vol. 3, return through Fezzan, July and August 1855",
+          "coordSource": "osm"
+        },
+        {
+          "lon": 15.785,
+          "lat": 29.067,
+          "basis": "gazetteer",
+          "place": "Sokna",
+          "date": "1855-08-02",
+          "ref": "Vol. 3, journal 2 August 1855",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 14.571,
+          "lat": 30.969,
+          "basis": "gazetteer",
+          "place": "Wadi Ghirza",
+          "ref": "Vol. 3, return through Fezzan, July and August 1855",
+          "coordSource": "osm"
+        },
+        {
+          "lon": 13.984,
+          "lat": 31.746,
+          "basis": "gazetteer",
+          "place": "Beni Ulid",
+          "date": "1855-08",
+          "ref": "Vol. 3, final chapter",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 13.188,
+          "lat": 32.888,
+          "basis": "gazetteer",
+          "place": "Tripoli",
+          "date": "1855-08",
+          "note": "He came back to the Mediterranean after more than five years.",
+          "ref": "Vol. 3, final chapter",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    }
+  ]
+}

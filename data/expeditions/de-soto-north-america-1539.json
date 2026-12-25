@@ -1,0 +1,1103 @@
+{
+  "id": "de-soto-north-america-1539",
+  "name": "Hernando de Soto's expedition",
+  "leader": "Hernando de Soto",
+  "people": [
+    {
+      "name": "Luis de Moscoso",
+      "role": "Camp master, then commander after De Soto died"
+    },
+    {
+      "name": "Juan Ortiz",
+      "role": "Spaniard who had lived twelve years among Native people and interpreted"
+    },
+    {
+      "name": "Perico",
+      "role": "Captive Native youth taken as guide from Apalachee"
+    },
+    {
+      "name": "The Lady of Cofitachequi",
+      "role": "Chief taken along by force; she escaped"
+    },
+    {
+      "name": "Tascaluza",
+      "role": "Chief seized and forced to travel with the army"
+    },
+    {
+      "name": "Rodrigo Ranjel",
+      "role": "De Soto's secretary and a chronicler"
+    }
+  ],
+  "ships": [],
+  "startYear": 1539,
+  "endYear": 1543,
+  "regions": [
+    "north-america"
+  ],
+  "summary": "De Soto, enriched by the conquest of Peru, took over 600 soldiers from Cuba to conquer what the Spanish called Florida and find gold. For three years they marched through many Native chiefdoms, seizing food, chiefs and people whom they led in chains to carry loads, and fought battles that killed thousands. Where they went is still debated: the places marked here are scholars' best estimates.",
+  "outcome": "No rich kingdom was found. De Soto died by the Mississippi in 1542; Luis de Moscoso led the survivors towards Texas, then back and down the river to Pánuco in Mexico in 1543.",
+  "sources": [
+    {
+      "id": "wp0",
+      "title": "Wikipedia: De Soto National Memorial (facts only, no text copied)",
+      "url": "https://en.wikipedia.org/wiki/De_Soto_National_Memorial",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "wp1",
+      "title": "Wikipedia: Ocale (facts only, no text copied)",
+      "url": "https://en.wikipedia.org/wiki/Ocale",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "wp2",
+      "title": "Wikipedia: Anhaica (facts only, no text copied)",
+      "url": "https://en.wikipedia.org/wiki/Anhaica",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "wp3",
+      "title": "Wikipedia: Lamar mounds and village site (facts only, no text copied)",
+      "url": "https://en.wikipedia.org/wiki/Lamar_mounds_and_village_site",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "wp4",
+      "title": "Wikipedia: Cofitachequi (facts only, no text copied)",
+      "url": "https://en.wikipedia.org/wiki/Cofitachequi",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "wp5",
+      "title": "Wikipedia: Joara (facts only, no text copied)",
+      "url": "https://en.wikipedia.org/wiki/Joara",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "wp6",
+      "title": "Wikipedia: Bussell Island (facts only, no text copied)",
+      "url": "https://en.wikipedia.org/wiki/Bussell_Island",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "wp7",
+      "title": "Wikipedia: Little Egypt (archaeological site) (facts only, no text copied)",
+      "url": "https://en.wikipedia.org/wiki/Little_Egypt_%28archaeological_site%29",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "wp8",
+      "title": "Wikipedia: Etowah Indian Mounds (facts only, no text copied)",
+      "url": "https://en.wikipedia.org/wiki/Etowah_Indian_Mounds",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "wp9",
+      "title": "Wikipedia: Tuskaloosa (facts only, no text copied)",
+      "url": "https://en.wikipedia.org/wiki/Tuskaloosa",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "wp10",
+      "title": "Wikipedia: Mabila (facts only, no text copied)",
+      "url": "https://en.wikipedia.org/wiki/Mabila",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "wp11",
+      "title": "Wikipedia: Chickasaw (facts only, no text copied)",
+      "url": "https://en.wikipedia.org/wiki/Chickasaw",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "wp12",
+      "title": "Wikipedia: Lake Cormorant, Mississippi (facts only, no text copied)",
+      "url": "https://en.wikipedia.org/wiki/Lake_Cormorant%2C_Mississippi",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "wp13",
+      "title": "Wikipedia: Casqui (facts only, no text copied)",
+      "url": "https://en.wikipedia.org/wiki/Casqui",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "wp14",
+      "title": "Wikipedia: Juliet Morrow (facts only, no text copied)",
+      "url": "https://en.wikipedia.org/wiki/Juliet_Morrow",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "wp15",
+      "title": "Wikipedia: Quigualtam (facts only, no text copied)",
+      "url": "https://en.wikipedia.org/wiki/Quigualtam",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "wp16",
+      "title": "Wikipedia: Lake Village, Arkansas (facts only, no text copied)",
+      "url": "https://en.wikipedia.org/wiki/Lake_Village%2C_Arkansas",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "elvas",
+      "title": "Narratives of the Career of Hernando de Soto, vol. 1: the Gentleman of Elvas",
+      "url": "https://archive.org/details/narrativesofcare01bouruoft",
+      "licence": "Public domain",
+      "author": "A Gentleman of Elvas; trans. Buckingham Smith, ed. E. G. Bourne",
+      "year": 1904
+    },
+    {
+      "id": "ranjel",
+      "title": "Narratives of the Career of Hernando de Soto, vol. 2: Rodrigo Ranjel",
+      "url": "https://archive.org/details/narrativesofcare02bouruoft",
+      "licence": "Public domain",
+      "author": "Rodrigo Ranjel, in Oviedo; ed. E. G. Bourne",
+      "year": 1904
+    },
+    {
+      "id": "wpl",
+      "title": "Wikipedia: List of sites and peoples visited by the Hernando de Soto Expedition (facts only, no text copied)",
+      "url": "https://en.wikipedia.org/wiki/List_of_sites_and_peoples_visited_by_the_Hernando_de_Soto_Expedition",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "wpds",
+      "title": "Wikipedia: Hernando de Soto (facts only, no text copied)",
+      "url": "https://en.wikipedia.org/wiki/Hernando_de_Soto",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "wikidata",
+      "title": "Wikidata, coordinate locations (P625)",
+      "url": "https://www.wikidata.org/",
+      "licence": "CC0 1.0"
+    }
+  ],
+  "legs": [
+    {
+      "id": "from-cuba",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "ranjel",
+      "waypoints": [
+        {
+          "lon": -82.359,
+          "lat": 23.137,
+          "basis": "gazetteer",
+          "place": "Havana",
+          "date": "1539-05-18",
+          "note": "He sailed from Cuba with nine vessels, soldiers and horses.",
+          "ref": "Ranjel, in Narratives of De Soto vol. 2: left Sunday 18 May 1539",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -82.712,
+          "lat": 27.513,
+          "basis": "shaping"
+        },
+        {
+          "lon": -82.687,
+          "lat": 27.537,
+          "basis": "shaping"
+        },
+        {
+          "lon": -82.637,
+          "lat": 27.537,
+          "basis": "shaping"
+        },
+        {
+          "lon": -82.644,
+          "lat": 27.524,
+          "basis": "gazetteer",
+          "place": "Landing, Uzita country (Tampa Bay)",
+          "date": "1539-05-30",
+          "note": "The army landed, and soon found Juan Ortiz, who became its interpreter.",
+          "ref": "Ranjel, in Narratives of De Soto vol. 2: land seen 25 May, landed 30 May; Wikipedia, De Soto National Memorial, marks the landing at Tampa Bay, near Bradenton, Florida (Charlotte Harbor is also proposed)",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "florida",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "ranjel",
+      "waypoints": [
+        {
+          "lon": -82.644,
+          "lat": 27.524,
+          "basis": "gazetteer",
+          "place": "Uzita country (Tampa Bay)",
+          "date": "1539-06-01",
+          "ref": "Ranjel, in Narratives of De Soto vol. 2: army marched 1 June; landing at Tampa Bay as in Wikipedia, De Soto National Memorial",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -82.141,
+          "lat": 29.188,
+          "basis": "gazetteer",
+          "place": "Ocale",
+          "date": "1539-08-11",
+          "ref": "Ranjel, in Narratives of De Soto vol. 2: reached in July, left 11 August; site as in Wikipedia, Ocale: near Ocala, Florida",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -84.273,
+          "lat": 30.434,
+          "basis": "gazetteer",
+          "place": "Anhaica, chief town of the Apalachee",
+          "date": "1539-10",
+          "note": "The army took over the Apalachee town for the winter while its people attacked them.",
+          "ref": "Ranjel, in Narratives of De Soto vol. 2: arrived early October, left 3 March 1540; site as in Wikipedia, Anhaica: Tallahassee, Florida",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "to-chiaha",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "ranjel",
+      "waypoints": [
+        {
+          "lon": -84.273,
+          "lat": 30.434,
+          "basis": "gazetteer",
+          "place": "Anhaica",
+          "date": "1540-03-03",
+          "ref": "Ranjel, in Narratives of De Soto vol. 2: 3 March 1540",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -83.592,
+          "lat": 32.812,
+          "basis": "gazetteer",
+          "place": "Ichisi (Lamar Mounds)",
+          "date": "1540-03-29",
+          "ref": "Ranjel, in Narratives of De Soto vol. 2: 29 to 31 March; site as in Wikipedia, Lamar mounds and village site: near Macon, Georgia",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -80.609,
+          "lat": 34.259,
+          "basis": "gazetteer",
+          "place": "Cofitachequi",
+          "date": "1540-05-01",
+          "note": "They took the woman who ruled here captive and forced her to go with them.",
+          "ref": "Ranjel, in Narratives of De Soto vol. 2: reached about 1 May, left 13 May; site as in Wikipedia, Cofitachequi: near Camden, South Carolina",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -81.717,
+          "lat": 35.796,
+          "basis": "gazetteer",
+          "place": "Xuala (Joara)",
+          "date": "1540-05-25",
+          "ref": "Ranjel, in Narratives of De Soto vol. 2: left 25 May; site as in Wikipedia, Joara: near Morganton, North Carolina",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -83.539,
+          "lat": 35.961,
+          "basis": "gazetteer",
+          "place": "Chiaha",
+          "date": "1540-06-05",
+          "ref": "Ranjel, in Narratives of De Soto vol. 2: 28 June; site as in Wikipedia, Bussell Island: near Douglas Dam, Tennessee",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "to-chicaza",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "ranjel",
+      "waypoints": [
+        {
+          "lon": -83.539,
+          "lat": 35.961,
+          "basis": "gazetteer",
+          "place": "Chiaha",
+          "date": "1540-06-28",
+          "ref": "Ranjel, in Narratives of De Soto vol. 2: 28 June",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -84.255,
+          "lat": 35.779,
+          "basis": "gazetteer",
+          "place": "Coste",
+          "date": "1540-07-02",
+          "ref": "Ranjel, in Narratives of De Soto vol. 2: 2 to 9 July; site as in Wikipedia, Bussell Island: Bussell Island, Tennessee",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -84.633,
+          "lat": 34.607,
+          "basis": "gazetteer",
+          "place": "Coosa",
+          "date": "1540-07-16",
+          "note": "Its chief was held and taken onwards with many of his people.",
+          "ref": "Ranjel, in Narratives of De Soto vol. 2: entered on a Friday in July, left 20 August; site as in Wikipedia, Little Egypt (archaeological site): Little Egypt site, now by Carters Lake, Georgia",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -84.807,
+          "lat": 34.128,
+          "basis": "gazetteer",
+          "place": "Itaba (Etowah)",
+          "date": "1540-08-30",
+          "ref": "Ranjel, in Narratives of De Soto vol. 2: left Itaba 30 August; site as in Wikipedia, Etowah Indian Mounds: Etowah, near Cartersville, Georgia",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -86.353,
+          "lat": 33.275,
+          "basis": "gazetteer",
+          "place": "Talisi",
+          "date": "1540-10-05",
+          "ref": "Ranjel, in Narratives of De Soto vol. 2: September, left 5 October; site as in Wikipedia, Tuskaloosa: near Childersburg, Alabama",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -87.789,
+          "lat": 32.242,
+          "basis": "gazetteer",
+          "place": "Mabila (site unknown)",
+          "date": "1540-10-18",
+          "note": "Tascaluza’s people fought here; Elvas counts about 2,500 of them dead, many burned.",
+          "ref": "Ranjel, in Narratives of De Soto vol. 2: 18 October; site as in Wikipedia, Mabila: the province, not the town, located in Marengo County, Alabama",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -88.82,
+          "lat": 33.462,
+          "basis": "gazetteer",
+          "place": "Chicaza",
+          "date": "1540-12",
+          "ref": "Ranjel, in Narratives of De Soto vol. 2: 26 April 1541; site as in Wikipedia, Chickasaw: near Starkville, Mississippi",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "mississippi",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "ranjel",
+      "waypoints": [
+        {
+          "lon": -88.82,
+          "lat": 33.462,
+          "basis": "gazetteer",
+          "place": "Chicaza",
+          "date": "1541-04-26",
+          "ref": "Ranjel, in Narratives of De Soto vol. 2: 26 April 1541",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -90.214,
+          "lat": 34.904,
+          "basis": "gazetteer",
+          "place": "Quizquiz: crossing of the Mississippi",
+          "date": "1541-06-18",
+          "note": "They built barges and crossed the great river.",
+          "ref": "Ranjel, in Narratives of De Soto vol. 2: river seen 21 May, crossed 18 June (text reads 8); site as in Wikipedia, Lake Cormorant, Mississippi: a Quizquiz village site at Lake Cormorant; others propose the Carson site further south",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -90.557,
+          "lat": 35.277,
+          "basis": "gazetteer",
+          "place": "Casqui",
+          "date": "1541-06",
+          "ref": "Ranjel, in Narratives of De Soto vol. 2: late June; site as in Wikipedia, Casqui: near Parkin, Arkansas",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -89.952,
+          "lat": 35.554,
+          "basis": "gazetteer",
+          "place": "Pacaha",
+          "date": "1541-07",
+          "ref": "Ranjel, in Narratives of De Soto vol. 2: left 29 July; site as in Wikipedia, List of sites and peoples visited by the Hernando de Soto Expedition: Nodena site, Arkansas",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -91.641,
+          "lat": 35.774,
+          "basis": "gazetteer",
+          "place": "Coligua",
+          "date": "1541-09",
+          "ref": "Ranjel, in Narratives of De Soto vol. 2: left 6 September; site as in Wikipedia, Juliet Morrow: a proposed Greenbrier town near Batesville, Arkansas",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -91.254,
+          "lat": 34.004,
+          "basis": "gazetteer",
+          "place": "Nilco (Anilco)",
+          "date": "1542-03-29",
+          "ref": "Elvas, in Narratives of De Soto vol. 1: arrived 29 March 1542; site as in Wikipedia, Quigualtam: Anilco is thought by some to be the Menard–Hodges site, Arkansas",
+          "source": "elvas",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -91.284,
+          "lat": 33.332,
+          "basis": "gazetteer",
+          "place": "Guachoya",
+          "date": "1542-05-21",
+          "note": "De Soto, who had just had Nilco’s people massacred, died of fever and was sunk in the river.",
+          "ref": "Elvas, in Narratives of De Soto vol. 1: arrived 17 April; De Soto died 21 May 1542; site as in Wikipedia, Lake Village, Arkansas: Guachoya, at Lake Village, Arkansas",
+          "source": "elvas",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "west-and-back",
+      "mode": "land",
+      "certainty": "conjectural",
+      "source": "elvas",
+      "waypoints": [
+        {
+          "lon": -91.284,
+          "lat": 33.332,
+          "basis": "gazetteer",
+          "place": "Guachoya",
+          "date": "1542-06-05",
+          "ref": "Elvas, in Narratives of De Soto vol. 1: left 5 June 1542; site as in Wikipedia, Lake Village, Arkansas: Guachoya, at Lake Village, Arkansas",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -97.147,
+          "lat": 31.549,
+          "basis": "gazetteer",
+          "place": "River Daycao",
+          "note": "With little food ahead and no interpreter, Moscoso turned back.",
+          "ref": "Elvas, in Narratives of De Soto vol. 1: the farthest point; Wikipedia, List of sites, gives the Brazos, Trinity or Colorado; no spot is proposed, so Waco, a city on the Brazos, marks this turning point",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -91.254,
+          "lat": 34.004,
+          "basis": "gazetteer",
+          "place": "Nilco",
+          "ref": "Elvas, in Narratives of De Soto vol. 1: returned to Nilco; site as in Wikipedia, Quigualtam: Menard–Hodges site, Arkansas",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -91.284,
+          "lat": 33.332,
+          "basis": "gazetteer",
+          "place": "Aminoya",
+          "date": "1542-12",
+          "ref": "Elvas, in Narratives of De Soto vol. 1: wintered and built brigantines; no source opened locates Aminoya, so Lake Village (Guachoya, its neighbour) is used",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "down-river",
+      "mode": "river",
+      "certainty": "conjectural",
+      "source": "elvas",
+      "waypoints": [
+        {
+          "lon": -91.284,
+          "lat": 33.332,
+          "basis": "gazetteer",
+          "place": "Aminoya",
+          "date": "1543-07-02",
+          "note": "The survivors went down the river in boats they built, under attack from canoes.",
+          "ref": "Elvas, in Narratives of De Soto vol. 1: left 2 July 1543; Aminoya’s site is not known, Lake Village is used",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -91.182,
+          "lat": 33.32,
+          "basis": "river"
+        },
+        {
+          "lon": -91.168,
+          "lat": 33.3,
+          "basis": "river"
+        },
+        {
+          "lon": -91.113,
+          "lat": 33.28,
+          "basis": "river"
+        },
+        {
+          "lon": -91.093,
+          "lat": 33.167,
+          "basis": "river"
+        },
+        {
+          "lon": -91.099,
+          "lat": 33.15,
+          "basis": "river"
+        },
+        {
+          "lon": -91.161,
+          "lat": 33.119,
+          "basis": "river"
+        },
+        {
+          "lon": -91.168,
+          "lat": 32.981,
+          "basis": "river"
+        },
+        {
+          "lon": -91.072,
+          "lat": 32.923,
+          "basis": "river"
+        },
+        {
+          "lon": -91.133,
+          "lat": 32.858,
+          "basis": "river"
+        },
+        {
+          "lon": -91.157,
+          "lat": 32.771,
+          "basis": "river"
+        },
+        {
+          "lon": -91.142,
+          "lat": 32.748,
+          "basis": "river"
+        },
+        {
+          "lon": -91.075,
+          "lat": 32.728,
+          "basis": "river"
+        },
+        {
+          "lon": -91.07,
+          "lat": 32.711,
+          "basis": "river"
+        },
+        {
+          "lon": -91.086,
+          "lat": 32.69,
+          "basis": "river"
+        },
+        {
+          "lon": -91.157,
+          "lat": 32.68,
+          "basis": "river"
+        },
+        {
+          "lon": -91.166,
+          "lat": 32.644,
+          "basis": "river"
+        },
+        {
+          "lon": -91.141,
+          "lat": 32.595,
+          "basis": "river"
+        },
+        {
+          "lon": -91.099,
+          "lat": 32.567,
+          "basis": "river"
+        },
+        {
+          "lon": -91.105,
+          "lat": 32.465,
+          "basis": "river"
+        },
+        {
+          "lon": -91.006,
+          "lat": 32.404,
+          "basis": "river"
+        },
+        {
+          "lon": -90.991,
+          "lat": 32.357,
+          "basis": "river"
+        },
+        {
+          "lon": -90.917,
+          "lat": 32.34,
+          "basis": "river"
+        },
+        {
+          "lon": -90.91,
+          "lat": 32.324,
+          "basis": "river"
+        },
+        {
+          "lon": -90.967,
+          "lat": 32.262,
+          "basis": "river"
+        },
+        {
+          "lon": -91.032,
+          "lat": 32.147,
+          "basis": "river"
+        },
+        {
+          "lon": -91.096,
+          "lat": 32.141,
+          "basis": "river"
+        },
+        {
+          "lon": -91.099,
+          "lat": 32.114,
+          "basis": "river"
+        },
+        {
+          "lon": -91.069,
+          "lat": 32.085,
+          "basis": "river"
+        },
+        {
+          "lon": -91.069,
+          "lat": 32.048,
+          "basis": "river"
+        },
+        {
+          "lon": -91.092,
+          "lat": 32.014,
+          "basis": "river"
+        },
+        {
+          "lon": -91.168,
+          "lat": 31.978,
+          "basis": "river"
+        },
+        {
+          "lon": -91.238,
+          "lat": 31.894,
+          "basis": "river"
+        },
+        {
+          "lon": -91.319,
+          "lat": 31.867,
+          "basis": "river"
+        },
+        {
+          "lon": -91.351,
+          "lat": 31.841,
+          "basis": "river"
+        },
+        {
+          "lon": -91.404,
+          "lat": 31.738,
+          "basis": "river"
+        },
+        {
+          "lon": -91.436,
+          "lat": 31.573,
+          "basis": "river"
+        },
+        {
+          "lon": -91.529,
+          "lat": 31.501,
+          "basis": "river"
+        },
+        {
+          "lon": -91.525,
+          "lat": 31.457,
+          "basis": "river"
+        },
+        {
+          "lon": -91.496,
+          "lat": 31.411,
+          "basis": "river"
+        },
+        {
+          "lon": -91.529,
+          "lat": 31.293,
+          "basis": "river"
+        },
+        {
+          "lon": -91.648,
+          "lat": 31.271,
+          "basis": "river"
+        },
+        {
+          "lon": -91.639,
+          "lat": 31.235,
+          "basis": "river"
+        },
+        {
+          "lon": -91.605,
+          "lat": 31.205,
+          "basis": "river"
+        },
+        {
+          "lon": -91.628,
+          "lat": 31.142,
+          "basis": "river"
+        },
+        {
+          "lon": -91.579,
+          "lat": 31.056,
+          "basis": "river"
+        },
+        {
+          "lon": -91.662,
+          "lat": 30.997,
+          "basis": "river"
+        },
+        {
+          "lon": -91.652,
+          "lat": 30.948,
+          "basis": "river"
+        },
+        {
+          "lon": -91.546,
+          "lat": 30.915,
+          "basis": "river"
+        },
+        {
+          "lon": -91.519,
+          "lat": 30.862,
+          "basis": "river"
+        },
+        {
+          "lon": -91.525,
+          "lat": 30.817,
+          "basis": "river"
+        },
+        {
+          "lon": -91.579,
+          "lat": 30.785,
+          "basis": "river"
+        },
+        {
+          "lon": -91.582,
+          "lat": 30.757,
+          "basis": "river"
+        },
+        {
+          "lon": -91.495,
+          "lat": 30.737,
+          "basis": "river"
+        },
+        {
+          "lon": -91.369,
+          "lat": 30.752,
+          "basis": "river"
+        },
+        {
+          "lon": -91.245,
+          "lat": 30.569,
+          "basis": "river"
+        },
+        {
+          "lon": -91.282,
+          "lat": 30.511,
+          "basis": "river"
+        },
+        {
+          "lon": -91.209,
+          "lat": 30.518,
+          "basis": "river"
+        },
+        {
+          "lon": -91.193,
+          "lat": 30.488,
+          "basis": "river"
+        },
+        {
+          "lon": -91.204,
+          "lat": 30.405,
+          "basis": "river"
+        },
+        {
+          "lon": -91.237,
+          "lat": 30.379,
+          "basis": "river"
+        },
+        {
+          "lon": -91.241,
+          "lat": 30.352,
+          "basis": "river"
+        },
+        {
+          "lon": -91.171,
+          "lat": 30.352,
+          "basis": "river"
+        },
+        {
+          "lon": -91.148,
+          "lat": 30.326,
+          "basis": "river"
+        },
+        {
+          "lon": -91.213,
+          "lat": 30.312,
+          "basis": "river"
+        },
+        {
+          "lon": -91.223,
+          "lat": 30.291,
+          "basis": "river"
+        },
+        {
+          "lon": -91.161,
+          "lat": 30.289,
+          "basis": "river"
+        },
+        {
+          "lon": -91.117,
+          "lat": 30.267,
+          "basis": "river"
+        },
+        {
+          "lon": -91.151,
+          "lat": 30.224,
+          "basis": "river"
+        },
+        {
+          "lon": -91.148,
+          "lat": 30.196,
+          "basis": "river"
+        },
+        {
+          "lon": -91.046,
+          "lat": 30.21,
+          "basis": "river"
+        },
+        {
+          "lon": -91.014,
+          "lat": 30.179,
+          "basis": "river"
+        },
+        {
+          "lon": -91.025,
+          "lat": 30.137,
+          "basis": "river"
+        },
+        {
+          "lon": -91.013,
+          "lat": 30.126,
+          "basis": "river"
+        },
+        {
+          "lon": -90.921,
+          "lat": 30.127,
+          "basis": "river"
+        },
+        {
+          "lon": -90.891,
+          "lat": 30.083,
+          "basis": "river"
+        },
+        {
+          "lon": -90.856,
+          "lat": 30.069,
+          "basis": "river"
+        },
+        {
+          "lon": -90.825,
+          "lat": 30.012,
+          "basis": "river"
+        },
+        {
+          "lon": -90.735,
+          "lat": 30.022,
+          "basis": "river"
+        },
+        {
+          "lon": -90.668,
+          "lat": 30.059,
+          "basis": "river"
+        },
+        {
+          "lon": -90.623,
+          "lat": 30.045,
+          "basis": "river"
+        },
+        {
+          "lon": -90.589,
+          "lat": 30.066,
+          "basis": "river"
+        },
+        {
+          "lon": -90.501,
+          "lat": 30.06,
+          "basis": "river"
+        },
+        {
+          "lon": -90.483,
+          "lat": 30.055,
+          "basis": "river"
+        },
+        {
+          "lon": -90.466,
+          "lat": 30.009,
+          "basis": "river"
+        },
+        {
+          "lon": -90.408,
+          "lat": 29.997,
+          "basis": "river"
+        },
+        {
+          "lon": -90.354,
+          "lat": 29.948,
+          "basis": "river"
+        },
+        {
+          "lon": -90.246,
+          "lat": 29.972,
+          "basis": "river"
+        },
+        {
+          "lon": -90.194,
+          "lat": 29.938,
+          "basis": "river"
+        },
+        {
+          "lon": -90.14,
+          "lat": 29.949,
+          "basis": "river"
+        },
+        {
+          "lon": -90.106,
+          "lat": 29.922,
+          "basis": "river"
+        },
+        {
+          "lon": -90.048,
+          "lat": 29.956,
+          "basis": "river"
+        },
+        {
+          "lon": -89.937,
+          "lat": 29.927,
+          "basis": "river"
+        },
+        {
+          "lon": -89.918,
+          "lat": 29.876,
+          "basis": "river"
+        },
+        {
+          "lon": -89.974,
+          "lat": 29.884,
+          "basis": "river"
+        },
+        {
+          "lon": -90.024,
+          "lat": 29.786,
+          "basis": "river"
+        },
+        {
+          "lon": -89.956,
+          "lat": 29.656,
+          "basis": "river"
+        },
+        {
+          "lon": -89.79,
+          "lat": 29.579,
+          "basis": "river"
+        },
+        {
+          "lon": -89.689,
+          "lat": 29.49,
+          "basis": "river"
+        },
+        {
+          "lon": -89.61,
+          "lat": 29.464,
+          "basis": "river"
+        },
+        {
+          "lon": -89.603,
+          "lat": 29.408,
+          "basis": "river"
+        },
+        {
+          "lon": -89.507,
+          "lat": 29.36,
+          "basis": "river"
+        },
+        {
+          "lon": -89.408,
+          "lat": 29.349,
+          "basis": "river"
+        },
+        {
+          "lon": -89.272,
+          "lat": 29.202,
+          "basis": "river"
+        },
+        {
+          "lon": -89.257,
+          "lat": 29.155,
+          "basis": "river"
+        },
+        {
+          "lon": -89.254,
+          "lat": 29.157,
+          "basis": "gazetteer",
+          "place": "Mouth of the Mississippi",
+          "date": "1543-07-18",
+          "ref": "Elvas, in Narratives of De Soto vol. 1: put to sea 18 July",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "gulf",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "elvas",
+      "waypoints": [
+        {
+          "lon": -89.254,
+          "lat": 29.157,
+          "basis": "gazetteer",
+          "place": "Mouth of the Mississippi",
+          "date": "1543-07-18",
+          "ref": "Elvas, in Narratives of De Soto vol. 1: 18 July 1543",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -89.262,
+          "lat": 29.037,
+          "basis": "shaping"
+        },
+        {
+          "lon": -97.787,
+          "lat": 22.263,
+          "basis": "shaping"
+        },
+        {
+          "lon": -97.837,
+          "lat": 22.263,
+          "basis": "shaping"
+        },
+        {
+          "lon": -97.87,
+          "lat": 22.237,
+          "basis": "gazetteer",
+          "place": "River Pánuco",
+          "date": "1543-09-10",
+          "note": "The survivors reached Spanish Mexico.",
+          "ref": "Elvas, in Narratives of De Soto vol. 1: entered the river 10 September 1543",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    }
+  ]
+}

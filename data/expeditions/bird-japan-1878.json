@@ -1,0 +1,684 @@
+{
+  "id": "bird-japan-1878",
+  "name": "Isabella Bird in northern Japan",
+  "leader": "Isabella Bird",
+  "people": [
+    {
+      "name": "Ito",
+      "role": "Japanese interpreter and servant, aged about eighteen"
+    },
+    {
+      "name": "Benri",
+      "role": "Ainu chief at Biratori, in whose house she stayed"
+    },
+    {
+      "name": "Shinondi",
+      "role": "Ainu man who received and looked after her at Biratori"
+    },
+    {
+      "name": "Noma",
+      "role": "Benri's principal wife"
+    },
+    {
+      "name": "Pipichari",
+      "role": "Young Ainu man at Biratori"
+    }
+  ],
+  "ships": [],
+  "startYear": 1878,
+  "endYear": 1878,
+  "regions": [
+    "asia"
+  ],
+  "summary": "Isabella Bird, a British travel writer, rode and walked from Tokyo through northern Honshu to Hokkaido, then called Yezo, in the summer of 1878. Her interpreter, Ito, arranged horses, food and lodging and translated for her. In Hokkaido she stayed with Ainu families at Biratori and visited other Ainu villages. Her letters describe rural life in detail, but often judge Japanese and Ainu people by the prejudices of a British visitor of her time.",
+  "outcome": "She returned to Tokyo by sea in September and published her letters in 1880 as Unbeaten Tracks in Japan.",
+  "photo": {
+    "kind": "engraving",
+    "caption": "The Kanaya family’s house in Nikko, where Bird stayed, from her own book.",
+    "by": "Isabella Bird’s “Unbeaten Tracks in Japan”",
+    "licence": "No known copyright restrictions",
+    "url": "https://commons.wikimedia.org/wiki/File:80_of_%27Unbeaten_Tracks_in_Japan_..._New_edition,_abridged%27_(11307051503).jpg",
+    "width": 835,
+    "height": 649,
+    "focus": 45
+  },
+  "sources": [
+    {
+      "id": "book",
+      "title": "Unbeaten Tracks in Japan (Project Gutenberg 2184)",
+      "url": "https://www.gutenberg.org/ebooks/2184",
+      "licence": "Public domain",
+      "author": "Isabella L. Bird"
+    },
+    {
+      "id": "wikidata",
+      "title": "Wikidata, coordinate locations (P625)",
+      "url": "https://www.wikidata.org/",
+      "licence": "CC0 1.0"
+    }
+  ],
+  "legs": [
+    {
+      "id": "to-tsugawa",
+      "mode": "land",
+      "certainty": "documented",
+      "source": "book",
+      "waypoints": [
+        {
+          "lon": 139.692,
+          "lat": 35.689,
+          "basis": "gazetteer",
+          "place": "Tokyo (Yedo)",
+          "date": "1878-06-10",
+          "note": "She left the British Legation with Ito, by hand-drawn cart.",
+          "ref": "Letter VI, 10 June",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 139.752,
+          "lat": 35.975,
+          "basis": "gazetteer",
+          "place": "Kasukabe",
+          "date": "1878-06-10",
+          "ref": "Letter VI, 10 June",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 139.734,
+          "lat": 36.382,
+          "basis": "gazetteer",
+          "place": "Tochigi",
+          "ref": "Letter VI, continued",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 139.698,
+          "lat": 36.72,
+          "basis": "gazetteer",
+          "place": "Nikko",
+          "date": "1878-06-15",
+          "note": "She stayed with the Kanaya family and prepared for the journey north.",
+          "ref": "Letter VII, 15 June",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 139.773,
+          "lat": 37.2,
+          "basis": "gazetteer",
+          "place": "Tajima",
+          "ref": "Letter XII and Itinerary, Nikko to Niigata",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 139.861,
+          "lat": 37.334,
+          "basis": "gazetteer",
+          "place": "Ouchi",
+          "ref": "Itinerary, Nikko to Niigata",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 139.822,
+          "lat": 37.561,
+          "basis": "gazetteer",
+          "place": "Bange",
+          "ref": "Itinerary, Nikko to Niigata",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 139.459,
+          "lat": 37.676,
+          "basis": "gazetteer",
+          "place": "Tsugawa",
+          "date": "1878-07-02",
+          "ref": "Letter XIV, 2 July",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "agano",
+      "mode": "river",
+      "certainty": "documented",
+      "source": "book",
+      "waypoints": [
+        {
+          "lon": 139.459,
+          "lat": 37.676,
+          "basis": "gazetteer",
+          "place": "Tsugawa",
+          "date": "1878-07-04",
+          "ref": "Letter XV, 4 July",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 139.036,
+          "lat": 37.916,
+          "basis": "gazetteer",
+          "place": "Niigata",
+          "date": "1878-07-04",
+          "note": "A river boat brought her to the port, where she stayed with missionaries.",
+          "ref": "Letter XV, 4 July",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "to-aomori",
+      "mode": "land",
+      "certainty": "documented",
+      "source": "book",
+      "waypoints": [
+        {
+          "lon": 139.036,
+          "lat": 37.916,
+          "basis": "gazetteer",
+          "place": "Niigata",
+          "date": "1878-07-10",
+          "ref": "Letter XVI, 9 July",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 139.441,
+          "lat": 38.075,
+          "basis": "gazetteer",
+          "place": "Kurokawa",
+          "ref": "Itinerary, Niigata to Aomori",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 139.743,
+          "lat": 38.061,
+          "basis": "gazetteer",
+          "place": "Okuni",
+          "ref": "Itinerary, Niigata to Aomori",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 140.046,
+          "lat": 38.005,
+          "basis": "gazetteer",
+          "place": "Komatsu",
+          "ref": "Letter XVIII and Itinerary, Niigata to Aomori",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 140.148,
+          "lat": 38.055,
+          "basis": "gazetteer",
+          "place": "Akayu",
+          "ref": "Itinerary, Niigata to Aomori",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 140.268,
+          "lat": 38.15,
+          "basis": "gazetteer",
+          "place": "Kaminoyama",
+          "ref": "Letter XVIII",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 140.34,
+          "lat": 38.255,
+          "basis": "gazetteer",
+          "place": "Yamagata",
+          "ref": "Letter XIX",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 140.378,
+          "lat": 38.362,
+          "basis": "gazetteer",
+          "place": "Tendo",
+          "ref": "Itinerary, Niigata to Aomori",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 140.406,
+          "lat": 38.601,
+          "basis": "gazetteer",
+          "place": "Obanasawa",
+          "ref": "Itinerary, Niigata to Aomori",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 140.302,
+          "lat": 38.765,
+          "basis": "gazetteer",
+          "place": "Shinjo",
+          "ref": "Itinerary, Niigata to Aomori",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 140.339,
+          "lat": 38.883,
+          "basis": "gazetteer",
+          "place": "Kanayama",
+          "date": "1878-07-16",
+          "ref": "Letter XIX, 16 July",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 140.414,
+          "lat": 39.05,
+          "basis": "gazetteer",
+          "place": "Innai",
+          "ref": "Itinerary, Niigata to Aomori",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 140.496,
+          "lat": 39.164,
+          "basis": "gazetteer",
+          "place": "Yusowa",
+          "ref": "Letter XX",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 140.567,
+          "lat": 39.314,
+          "basis": "gazetteer",
+          "place": "Yokote",
+          "ref": "Itinerary, Niigata to Aomori",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 140.545,
+          "lat": 39.421,
+          "basis": "gazetteer",
+          "place": "Rokugo",
+          "ref": "Itinerary, Niigata to Aomori",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 140.103,
+          "lat": 39.72,
+          "basis": "gazetteer",
+          "place": "Kubota (Akita)",
+          "date": "1878-07-22",
+          "note": "She arrived by river boat and visited the hospital, school and silk works.",
+          "ref": "Letter XXI, 23 July",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 140.565,
+          "lat": 40.272,
+          "basis": "gazetteer",
+          "place": "Odate",
+          "date": "1878-07-29",
+          "ref": "Letter XXVI, 29 July",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 140.629,
+          "lat": 40.476,
+          "basis": "gazetteer",
+          "place": "Ikarigaseki",
+          "date": "1878-08-02",
+          "note": "Floods held her here for several days.",
+          "ref": "Letter XXVIII, 2 August",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 140.595,
+          "lat": 40.643,
+          "basis": "gazetteer",
+          "place": "Kuroishi",
+          "date": "1878-08-05",
+          "ref": "Letter XXIX, 5 August",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 140.747,
+          "lat": 40.823,
+          "basis": "gazetteer",
+          "place": "Aomori",
+          "ref": "Letter XXXII",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "strait",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "book",
+      "waypoints": [
+        {
+          "lon": 140.747,
+          "lat": 40.823,
+          "basis": "gazetteer",
+          "place": "Aomori",
+          "ref": "Letter XXXII",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 140.763,
+          "lat": 40.863,
+          "basis": "shaping"
+        },
+        {
+          "lon": 140.729,
+          "lat": 41.769,
+          "basis": "gazetteer",
+          "place": "Hakodate",
+          "date": "1878-08",
+          "note": "A rough steamer crossing took her to Yezo.",
+          "ref": "Letter XXXIII, 13 August",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "to-mori",
+      "mode": "land",
+      "certainty": "documented",
+      "source": "book",
+      "waypoints": [
+        {
+          "lon": 140.729,
+          "lat": 41.769,
+          "basis": "gazetteer",
+          "place": "Hakodate",
+          "date": "1878-08-17",
+          "ref": "Letter XXXV",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 140.669,
+          "lat": 41.972,
+          "basis": "gazetteer",
+          "place": "Ginsainoma (the lakes)",
+          "date": "1878-08-17",
+          "ref": "Letter XXXV, 17 August",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 140.576,
+          "lat": 42.105,
+          "basis": "gazetteer",
+          "place": "Mori",
+          "ref": "Itinerary of tour in Yezo",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "ferry",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "book",
+      "waypoints": [
+        {
+          "lon": 140.576,
+          "lat": 42.105,
+          "basis": "gazetteer",
+          "place": "Mori",
+          "ref": "Letter XXXV",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 140.788,
+          "lat": 42.313,
+          "basis": "shaping"
+        },
+        {
+          "lon": 140.974,
+          "lat": 42.315,
+          "basis": "gazetteer",
+          "place": "Mororan",
+          "ref": "Letter XXXV: steam ferry across Volcano Bay",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "yezo",
+      "mode": "land",
+      "certainty": "documented",
+      "source": "book",
+      "waypoints": [
+        {
+          "lon": 140.974,
+          "lat": 42.315,
+          "basis": "gazetteer",
+          "place": "Mororan",
+          "ref": "Itinerary of tour in Yezo",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 141.107,
+          "lat": 42.413,
+          "basis": "gazetteer",
+          "place": "Horobets",
+          "ref": "Itinerary of tour in Yezo",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 141.35,
+          "lat": 42.55,
+          "basis": "gazetteer",
+          "place": "Shiraoi",
+          "ref": "Itinerary of tour in Yezo",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 141.606,
+          "lat": 42.634,
+          "basis": "gazetteer",
+          "place": "Tomakomai",
+          "ref": "Itinerary of tour in Yezo",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 141.728,
+          "lat": 42.632,
+          "basis": "gazetteer",
+          "place": "Yubets",
+          "ref": "Itinerary of tour in Yezo",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 142.021,
+          "lat": 42.517,
+          "basis": "gazetteer",
+          "place": "Sarufuto",
+          "ref": "Letter XXXV, continued",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 142.129,
+          "lat": 42.585,
+          "basis": "gazetteer",
+          "place": "Biratori",
+          "date": "1878-08-23",
+          "note": "Ainu families took her into their homes and answered her questions about their lives.",
+          "ref": "Letter XXXVI, 23 August",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 142.074,
+          "lat": 42.48,
+          "basis": "gazetteer",
+          "place": "Mombets",
+          "ref": "Itinerary of tour in Yezo",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 142.021,
+          "lat": 42.517,
+          "basis": "gazetteer",
+          "place": "Sarufuto",
+          "date": "1878-08-27",
+          "ref": "Letter XXXVIII, 27 August",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 141.35,
+          "lat": 42.55,
+          "basis": "gazetteer",
+          "place": "Shiraoi",
+          "ref": "Letter XXXIX",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 140.974,
+          "lat": 42.315,
+          "basis": "gazetteer",
+          "place": "Old Mororan",
+          "date": "1878-09-02",
+          "ref": "Letter XXXIX, 2 September",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 140.794,
+          "lat": 42.513,
+          "basis": "gazetteer",
+          "place": "Usu",
+          "ref": "Letter XL",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 140.595,
+          "lat": 42.58,
+          "basis": "gazetteer",
+          "place": "Lebunge",
+          "date": "1878-09-06",
+          "ref": "Letter XL, 6 September",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 140.38,
+          "lat": 42.514,
+          "basis": "gazetteer",
+          "place": "Oshamambe",
+          "ref": "Letter XLI",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 140.421,
+          "lat": 42.188,
+          "basis": "gazetteer",
+          "place": "Otoshibe",
+          "ref": "Itinerary of tour in Yezo",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 140.576,
+          "lat": 42.105,
+          "basis": "gazetteer",
+          "place": "Mori",
+          "ref": "Letter XLI",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 140.729,
+          "lat": 41.769,
+          "basis": "gazetteer",
+          "place": "Hakodate",
+          "date": "1878-09-12",
+          "note": "Her tour of Yezo ended where it began.",
+          "ref": "Letter XLI, 12 September",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "back",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "book",
+      "waypoints": [
+        {
+          "lon": 140.729,
+          "lat": 41.769,
+          "basis": "gazetteer",
+          "place": "Hakodate",
+          "date": "1878-09-14",
+          "ref": "Letter XLII, 14 September",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 141.513,
+          "lat": 41.363,
+          "basis": "shaping"
+        },
+        {
+          "lon": 142.038,
+          "lat": 39.713,
+          "basis": "shaping"
+        },
+        {
+          "lon": 142.013,
+          "lat": 39.363,
+          "basis": "shaping"
+        },
+        {
+          "lon": 141.988,
+          "lat": 39.262,
+          "basis": "shaping"
+        },
+        {
+          "lon": 140.863,
+          "lat": 35.688,
+          "basis": "shaping"
+        },
+        {
+          "lon": 140.413,
+          "lat": 35.213,
+          "basis": "shaping"
+        },
+        {
+          "lon": 140.313,
+          "lat": 35.113,
+          "basis": "shaping"
+        },
+        {
+          "lon": 139.888,
+          "lat": 34.863,
+          "basis": "shaping"
+        },
+        {
+          "lon": 139.863,
+          "lat": 34.863,
+          "basis": "shaping"
+        },
+        {
+          "lon": 139.813,
+          "lat": 34.912,
+          "basis": "shaping"
+        },
+        {
+          "lon": 139.763,
+          "lat": 34.963,
+          "basis": "shaping"
+        },
+        {
+          "lon": 139.763,
+          "lat": 35.313,
+          "basis": "shaping"
+        },
+        {
+          "lon": 139.634,
+          "lat": 35.45,
+          "basis": "gazetteer",
+          "place": "Yokohama",
+          "date": "1878-09",
+          "note": "She came back by steamer through bad weather.",
+          "ref": "Letters XLII and XLIII",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    }
+  ]
+}

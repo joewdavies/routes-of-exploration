@@ -1,0 +1,995 @@
+{
+  "id": "columbus-fourth-voyage-1502",
+  "name": "Columbus's fourth voyage",
+  "leader": "Christopher Columbus",
+  "people": [
+    {
+      "name": "Bartholomew Columbus",
+      "role": "Columbus's brother, led the shore parties"
+    },
+    {
+      "name": "Ferdinand Columbus",
+      "role": "Columbus's young son, who later wrote this account"
+    },
+    {
+      "name": "Diego Méndez",
+      "role": "Secretary who crossed to Hispaniola by canoe"
+    },
+    {
+      "name": "Bartolomeo Fieschi",
+      "role": "Captain of the second canoe"
+    },
+    {
+      "name": "Giumbe",
+      "role": "Old man detained from a trading canoe off Honduras and used as a guide and interpreter"
+    },
+    {
+      "name": "Quibían",
+      "role": "Cacique of Veragua, seized by the Spaniards"
+    },
+    {
+      "name": "Francisco de Porras",
+      "role": "Captain who led a mutiny in Jamaica"
+    }
+  ],
+  "ships": [
+    "La Capitana",
+    "Santiago de Palos (Bermuda)",
+    "Biscaína",
+    "Gallega"
+  ],
+  "startYear": 1502,
+  "endYear": 1504,
+  "regions": [
+    "atlantic",
+    "north-america",
+    "south-america"
+  ],
+  "summary": "Columbus left Spain to find a strait through to Asia. Refused shelter at Santo Domingo, he followed the coast of Central America from Honduras to Panama, home to many peoples, and found no passage. His men seized some of them as guides and captives, and an attempt to hold a settlement at Belén failed after they moved to seize the cacique Quibían. With his ships eaten by shipworm, he was stranded on Jamaica for a year.",
+  "outcome": "Diego Méndez crossed to Hispaniola by canoe to get help. Columbus's party left Jamaica in June 1504 and reached Spain later that year, with no strait found.",
+  "sources": [
+    {
+      "id": "wp4",
+      "title": "Wikipedia: Fourth voyage of Columbus (facts only, no text copied)",
+      "url": "https://en.wikipedia.org/wiki/Fourth_voyage_of_Columbus",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "wpxa",
+      "title": "Wikipedia: Port-au-Prince (facts only, no text copied)",
+      "url": "https://en.wikipedia.org/wiki/Port-au-Prince",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "ferdinand",
+      "title": "A General History and Collection of Voyages and Travels, vol. 3: Ferdinand Columbus, history of his father",
+      "url": "https://www.gutenberg.org/ebooks/12325",
+      "licence": "Public domain",
+      "author": "Ferdinand Columbus; ed. Robert Kerr",
+      "year": 1811
+    },
+    {
+      "id": "wikidata",
+      "title": "Wikidata, coordinate locations (P625)",
+      "url": "https://www.wikidata.org/",
+      "licence": "CC0 1.0"
+    }
+  ],
+  "legs": [
+    {
+      "id": "outward",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "ferdinand",
+      "waypoints": [
+        {
+          "lon": -6.298,
+          "lat": 36.535,
+          "basis": "gazetteer",
+          "place": "Cádiz",
+          "date": "1502-05-09",
+          "note": "Columbus sailed to look for a strait to Asia.",
+          "ref": "Ferdinand Columbus, account of the fourth voyage (Kerr vol. 3, Sect. XIII): sailed 9 May 1502",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -6.088,
+          "lat": 35.488,
+          "basis": "shaping"
+        },
+        {
+          "lon": -6.062,
+          "lat": 35.463,
+          "basis": "shaping"
+        },
+        {
+          "lon": -6.038,
+          "lat": 35.462,
+          "basis": "gazetteer",
+          "place": "Arzila",
+          "ref": "Ferdinand Columbus, account of the fourth voyage (Kerr vol. 3, Sect. XIII): went to relieve the Portuguese garrison",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -6.287,
+          "lat": 35.363,
+          "basis": "shaping"
+        },
+        {
+          "lon": -15.387,
+          "lat": 27.963,
+          "basis": "shaping"
+        },
+        {
+          "lon": -15.437,
+          "lat": 27.963,
+          "basis": "shaping"
+        },
+        {
+          "lon": -15.592,
+          "lat": 27.959,
+          "basis": "gazetteer",
+          "place": "Gran Canaria",
+          "date": "1502-05-20",
+          "ref": "Ferdinand Columbus, account of the fourth voyage (Kerr vol. 3, Sect. XIII): arrived 20 May",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -15.363,
+          "lat": 27.912,
+          "basis": "shaping"
+        },
+        {
+          "lon": -15.363,
+          "lat": 27.862,
+          "basis": "shaping"
+        },
+        {
+          "lon": -15.488,
+          "lat": 27.737,
+          "basis": "shaping"
+        },
+        {
+          "lon": -15.562,
+          "lat": 27.713,
+          "basis": "shaping"
+        },
+        {
+          "lon": -15.588,
+          "lat": 27.737,
+          "basis": "shaping"
+        },
+        {
+          "lon": -15.586,
+          "lat": 27.761,
+          "basis": "gazetteer",
+          "place": "Maspalomas",
+          "date": "1502-05-24",
+          "ref": "Ferdinand Columbus, account of the fourth voyage (Kerr vol. 3, Sect. XIII): 24 May, wood and water",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -15.613,
+          "lat": 27.737,
+          "basis": "shaping"
+        },
+        {
+          "lon": -15.637,
+          "lat": 27.713,
+          "basis": "shaping"
+        },
+        {
+          "lon": -60.887,
+          "lat": 14.412,
+          "basis": "shaping"
+        },
+        {
+          "lon": -61.062,
+          "lat": 14.438,
+          "basis": "shaping"
+        },
+        {
+          "lon": -61.112,
+          "lat": 14.487,
+          "basis": "shaping"
+        },
+        {
+          "lon": -61.112,
+          "lat": 14.537,
+          "basis": "shaping"
+        },
+        {
+          "lon": -61.062,
+          "lat": 14.612,
+          "basis": "shaping"
+        },
+        {
+          "lon": -61.015,
+          "lat": 14.65,
+          "basis": "gazetteer",
+          "place": "Matinino (Martinique)",
+          "date": "1502-06-15",
+          "ref": "Ferdinand Columbus, account of the fourth voyage (Kerr vol. 3, Sect. XIII): 15 June",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -61.062,
+          "lat": 14.612,
+          "basis": "shaping"
+        },
+        {
+          "lon": -61.088,
+          "lat": 14.588,
+          "basis": "shaping"
+        },
+        {
+          "lon": -61.162,
+          "lat": 14.638,
+          "basis": "shaping"
+        },
+        {
+          "lon": -61.187,
+          "lat": 14.662,
+          "basis": "shaping"
+        },
+        {
+          "lon": -61.237,
+          "lat": 14.787,
+          "basis": "shaping"
+        },
+        {
+          "lon": -61.237,
+          "lat": 15.388,
+          "basis": "shaping"
+        },
+        {
+          "lon": -61.262,
+          "lat": 15.412,
+          "basis": "shaping"
+        },
+        {
+          "lon": -61.312,
+          "lat": 15.412,
+          "basis": "shaping"
+        },
+        {
+          "lon": -61.333,
+          "lat": 15.417,
+          "basis": "gazetteer",
+          "place": "Dominica",
+          "date": "1502-06-18",
+          "ref": "Ferdinand Columbus, account of the fourth voyage (Kerr vol. 3, Sect. XIII): 18 June",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -61.237,
+          "lat": 15.463,
+          "basis": "shaping"
+        },
+        {
+          "lon": -61.237,
+          "lat": 15.513,
+          "basis": "shaping"
+        },
+        {
+          "lon": -61.537,
+          "lat": 15.813,
+          "basis": "shaping"
+        },
+        {
+          "lon": -64.737,
+          "lat": 17.713,
+          "basis": "shaping"
+        },
+        {
+          "lon": -64.748,
+          "lat": 17.732,
+          "basis": "gazetteer",
+          "place": "Santa Cruz (St Croix)",
+          "ref": "Ferdinand Columbus, account of the fourth voyage (Kerr vol. 3, Sect. XIII): among the Caribbee islands",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -64.787,
+          "lat": 17.688,
+          "basis": "shaping"
+        },
+        {
+          "lon": -64.812,
+          "lat": 17.662,
+          "basis": "shaping"
+        },
+        {
+          "lon": -64.887,
+          "lat": 17.662,
+          "basis": "shaping"
+        },
+        {
+          "lon": -65.737,
+          "lat": 18.513,
+          "basis": "shaping"
+        },
+        {
+          "lon": -66.462,
+          "lat": 18.487,
+          "basis": "shaping"
+        },
+        {
+          "lon": -66.487,
+          "lat": 18.463,
+          "basis": "shaping"
+        },
+        {
+          "lon": -66.487,
+          "lat": 18.313,
+          "basis": "shaping"
+        },
+        {
+          "lon": -66.5,
+          "lat": 18.25,
+          "basis": "gazetteer",
+          "place": "Puerto Rico, south side",
+          "date": "1502-06-24",
+          "ref": "Ferdinand Columbus, account of the fourth voyage (Kerr vol. 3, Sect. XIII): 24 June ran along St John",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -66.487,
+          "lat": 18.438,
+          "basis": "shaping"
+        },
+        {
+          "lon": -66.487,
+          "lat": 18.463,
+          "basis": "shaping"
+        },
+        {
+          "lon": -66.537,
+          "lat": 18.513,
+          "basis": "shaping"
+        },
+        {
+          "lon": -67.387,
+          "lat": 18.537,
+          "basis": "shaping"
+        },
+        {
+          "lon": -68.712,
+          "lat": 18.188,
+          "basis": "shaping"
+        },
+        {
+          "lon": -69.937,
+          "lat": 18.388,
+          "basis": "shaping"
+        },
+        {
+          "lon": -69.936,
+          "lat": 18.462,
+          "basis": "gazetteer",
+          "place": "Santo Domingo",
+          "date": "1502-06-29",
+          "note": "The governor refused him harbour, and a hurricane then sank most of the fleet leaving for Spain.",
+          "ref": "Ferdinand Columbus, account of the fourth voyage (Kerr vol. 3, Sect. XIII): 29 June",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -69.937,
+          "lat": 18.362,
+          "basis": "shaping"
+        },
+        {
+          "lon": -70.187,
+          "lat": 18.213,
+          "basis": "shaping"
+        },
+        {
+          "lon": -70.412,
+          "lat": 18.188,
+          "basis": "shaping"
+        },
+        {
+          "lon": -70.487,
+          "lat": 18.188,
+          "basis": "shaping"
+        },
+        {
+          "lon": -70.737,
+          "lat": 18.313,
+          "basis": "shaping"
+        },
+        {
+          "lon": -70.74,
+          "lat": 18.46,
+          "basis": "gazetteer",
+          "place": "Azua",
+          "date": "1502-07-03",
+          "ref": "Ferdinand Columbus, account of the fourth voyage (Kerr vol. 3, Sect. XIII): ships met again 3 July",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -70.837,
+          "lat": 18.213,
+          "basis": "shaping"
+        },
+        {
+          "lon": -71.437,
+          "lat": 17.612,
+          "basis": "shaping"
+        },
+        {
+          "lon": -85.877,
+          "lat": 16.472,
+          "basis": "gazetteer",
+          "place": "Guanaja",
+          "note": "His men took a large trading canoe and kept an old man, Giumbe, as a guide.",
+          "ref": "Ferdinand Columbus, account of the fourth voyage (Kerr vol. 3, Sect. XIII): island called Guanaia",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "coast",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "ferdinand",
+      "waypoints": [
+        {
+          "lon": -85.877,
+          "lat": 16.472,
+          "basis": "gazetteer",
+          "place": "Guanaja",
+          "ref": "Ferdinand Columbus, account of the fourth voyage (Kerr vol. 3, Sect. XIII): sailed to Point Casinas",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -85.862,
+          "lat": 16.438,
+          "basis": "shaping"
+        },
+        {
+          "lon": -86.012,
+          "lat": 15.987,
+          "basis": "shaping"
+        },
+        {
+          "lon": -85.987,
+          "lat": 15.963,
+          "basis": "shaping"
+        },
+        {
+          "lon": -85.987,
+          "lat": 15.938,
+          "basis": "shaping"
+        },
+        {
+          "lon": -85.953,
+          "lat": 15.918,
+          "basis": "gazetteer",
+          "place": "Point Casinas (Trujillo)",
+          "date": "1502-08-14",
+          "ref": "Ferdinand Columbus, account of the fourth voyage (Kerr vol. 3, Sect. XIII): 14 August landing to hear mass, on the Honduras coast",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -85.987,
+          "lat": 15.938,
+          "basis": "shaping"
+        },
+        {
+          "lon": -85.987,
+          "lat": 15.963,
+          "basis": "shaping"
+        },
+        {
+          "lon": -86.012,
+          "lat": 15.987,
+          "basis": "shaping"
+        },
+        {
+          "lon": -86.012,
+          "lat": 16.013,
+          "basis": "shaping"
+        },
+        {
+          "lon": -85.962,
+          "lat": 16.063,
+          "basis": "shaping"
+        },
+        {
+          "lon": -84.062,
+          "lat": 15.963,
+          "basis": "shaping"
+        },
+        {
+          "lon": -83.137,
+          "lat": 15.037,
+          "basis": "shaping"
+        },
+        {
+          "lon": -83.13,
+          "lat": 15.006,
+          "basis": "gazetteer",
+          "place": "Cape Gracias a Dios",
+          "date": "1502-09-14",
+          "note": "After weeks of headwinds the coast at last turned south.",
+          "ref": "Ferdinand Columbus, account of the fourth voyage (Kerr vol. 3, Sect. XIII): 14 September",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -83.087,
+          "lat": 10.063,
+          "basis": "shaping"
+        },
+        {
+          "lon": -83.087,
+          "lat": 10.037,
+          "basis": "shaping"
+        },
+        {
+          "lon": -83.084,
+          "lat": 10.002,
+          "basis": "gazetteer",
+          "place": "Cariari (Limón)",
+          "date": "1502-09-25",
+          "note": "The Spaniards traded with the people here, then seized seven men and kept two as guides.",
+          "ref": "Ferdinand Columbus, account of the fourth voyage (Kerr vol. 3, Sect. XIII): 25 September to 5 October; Cariari is Limón, Costa Rica, as in Wikipedia, Fourth voyage of Columbus",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -82.887,
+          "lat": 9.987,
+          "basis": "shaping"
+        },
+        {
+          "lon": -82.337,
+          "lat": 9.438,
+          "basis": "shaping"
+        },
+        {
+          "lon": -82.337,
+          "lat": 9.388,
+          "basis": "shaping"
+        },
+        {
+          "lon": -82.017,
+          "lat": 9.033,
+          "basis": "gazetteer",
+          "place": "Aburena (Chiriquí Lagoon)",
+          "date": "1502-10-07",
+          "ref": "Ferdinand Columbus, account of the fourth voyage (Kerr vol. 3, Sect. XIII): bay of Caravaro, then Aburena, early October; Wikipedia, Fourth voyage of Columbus: the Spanish anchored in Chiriquí Lagoon, Panama",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -81.912,
+          "lat": 9.162,
+          "basis": "shaping"
+        },
+        {
+          "lon": -81.887,
+          "lat": 9.188,
+          "basis": "shaping"
+        },
+        {
+          "lon": -79.655,
+          "lat": 9.554,
+          "basis": "gazetteer",
+          "place": "Porto Bello",
+          "date": "1502-11-02",
+          "note": "Columbus named the harbour and traded there for food and cotton.",
+          "ref": "Ferdinand Columbus, account of the fourth voyage (Kerr vol. 3, Sect. XIII): entered 2 November, stayed seven days",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -79.637,
+          "lat": 9.588,
+          "basis": "shaping"
+        },
+        {
+          "lon": -79.587,
+          "lat": 9.638,
+          "basis": "shaping"
+        },
+        {
+          "lon": -79.487,
+          "lat": 9.638,
+          "basis": "shaping"
+        },
+        {
+          "lon": -79.462,
+          "lat": 9.612,
+          "basis": "shaping"
+        },
+        {
+          "lon": -79.47,
+          "lat": 9.583,
+          "basis": "gazetteer",
+          "place": "Puerto de Bastimentos",
+          "date": "1502-11-10",
+          "ref": "Ferdinand Columbus, account of the fourth voyage (Kerr vol. 3, Sect. XIII): \"where the town of Nombre de Dios now stands\"",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -79.462,
+          "lat": 9.612,
+          "basis": "shaping"
+        },
+        {
+          "lon": -79.487,
+          "lat": 9.638,
+          "basis": "shaping"
+        },
+        {
+          "lon": -79.587,
+          "lat": 9.638,
+          "basis": "shaping"
+        },
+        {
+          "lon": -79.637,
+          "lat": 9.588,
+          "basis": "shaping"
+        },
+        {
+          "lon": -79.655,
+          "lat": 9.554,
+          "basis": "gazetteer",
+          "place": "Porto Bello",
+          "ref": "Ferdinand Columbus, account of the fourth voyage (Kerr vol. 3, Sect. XIII): turned back from El Retrete in early December (the text misprints November)",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -80.462,
+          "lat": 9.313,
+          "basis": "shaping"
+        },
+        {
+          "lon": -80.862,
+          "lat": 8.912,
+          "basis": "shaping"
+        },
+        {
+          "lon": -80.867,
+          "lat": 8.883,
+          "basis": "gazetteer",
+          "place": "Belén",
+          "date": "1503-01-06",
+          "note": "A settlement was begun, but fighting broke out after the Spaniards seized the cacique Quibían, and it was abandoned.",
+          "ref": "Ferdinand Columbus, account of the fourth voyage (Kerr vol. 3, Sect. XIII): anchored on Epiphany, 6 January 1503; stayed until April",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "to-jamaica",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "ferdinand",
+      "waypoints": [
+        {
+          "lon": -80.867,
+          "lat": 8.883,
+          "basis": "gazetteer",
+          "place": "Belén",
+          "date": "1503-04",
+          "ref": "Ferdinand Columbus, account of the fourth voyage (Kerr vol. 3, Sect. XIII): left after Easter 1503",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -80.862,
+          "lat": 8.912,
+          "basis": "shaping"
+        },
+        {
+          "lon": -79.837,
+          "lat": 9.563,
+          "basis": "shaping"
+        },
+        {
+          "lon": -79.687,
+          "lat": 9.563,
+          "basis": "shaping"
+        },
+        {
+          "lon": -79.655,
+          "lat": 9.554,
+          "basis": "gazetteer",
+          "place": "Porto Bello",
+          "ref": "Ferdinand Columbus, account of the fourth voyage (Kerr vol. 3, Sect. XIII): Biscaína abandoned here",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -79.637,
+          "lat": 9.588,
+          "basis": "shaping"
+        },
+        {
+          "lon": -79.587,
+          "lat": 9.638,
+          "basis": "shaping"
+        },
+        {
+          "lon": -78.137,
+          "lat": 9.463,
+          "basis": "shaping"
+        },
+        {
+          "lon": -77.362,
+          "lat": 8.688,
+          "basis": "shaping"
+        },
+        {
+          "lon": -77.366,
+          "lat": 8.658,
+          "basis": "gazetteer",
+          "place": "Marmora (Punta Marmórea)",
+          "ref": "Ferdinand Columbus, account of the fourth voyage (Kerr vol. 3, Sect. XIII): ten leagues beyond the many small islands, the last land seen on the continent; Wikipedia, Fourth voyage of Columbus: identified by some historians as Cape Tiburón, near Sapzurro, Colombia",
+          "source": "wp4",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -80.05,
+          "lat": 19.683,
+          "basis": "gazetteer",
+          "place": "Las Tortugas (Cayman Islands)",
+          "date": "1503-05-10",
+          "ref": "Ferdinand Columbus, account of the fourth voyage (Kerr vol. 3, Sect. XIII): 10 May, two low islands full of turtles",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -78.917,
+          "lat": 20.817,
+          "basis": "gazetteer",
+          "place": "Jardín de la Reina, Cuba",
+          "date": "1503-05-12",
+          "ref": "Ferdinand Columbus, account of the fourth voyage (Kerr vol. 3, Sect. XIII): came to the Queen’s Garden on the Friday following",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -77.212,
+          "lat": 18.463,
+          "basis": "shaping"
+        },
+        {
+          "lon": -77.202,
+          "lat": 18.435,
+          "basis": "gazetteer",
+          "place": "Santa Gloria (St Ann’s Bay)",
+          "date": "1503-06-26",
+          "note": "The leaking ships were run ashore, and the crews lived aboard them for a year, fed by trade with the Jamaicans.",
+          "ref": "Ferdinand Columbus, account of the fourth voyage (Kerr vol. 3, Sect. XIII): ships run ashore after 26 June; Santa Gloria is Saint Ann’s Bay, as in Wikipedia, Fourth voyage of Columbus",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "mendez",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "ferdinand",
+      "waypoints": [
+        {
+          "lon": -77.202,
+          "lat": 18.435,
+          "basis": "gazetteer",
+          "place": "Santa Gloria (St Ann’s Bay)",
+          "date": "1503-07",
+          "note": "Méndez and Fieschi set out in two canoes with Jamaican paddlers to fetch help.",
+          "ref": "Ferdinand Columbus (Kerr vol. 3, Sect. XIII), Méndez's own report: July 1503, two canoes with Indian paddlers",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -77.187,
+          "lat": 18.463,
+          "basis": "shaping"
+        },
+        {
+          "lon": -76.587,
+          "lat": 18.412,
+          "basis": "shaping"
+        },
+        {
+          "lon": -76.187,
+          "lat": 18.013,
+          "basis": "shaping"
+        },
+        {
+          "lon": -76.187,
+          "lat": 17.938,
+          "basis": "shaping"
+        },
+        {
+          "lon": -76.188,
+          "lat": 17.915,
+          "basis": "gazetteer",
+          "place": "Eastern point of Jamaica",
+          "ref": "Ferdinand Columbus (Kerr vol. 3, Sect. XIII), Méndez's own report: eastern point, where they waited for calm weather",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -75.013,
+          "lat": 18.403,
+          "basis": "gazetteer",
+          "place": "Navassa",
+          "note": "After men had died of thirst, the crews found rainwater on this bare rock.",
+          "ref": "Ferdinand Columbus (Kerr vol. 3, Sect. XIII), Méndez's own report: rock eight leagues from Hispaniola",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -74.262,
+          "lat": 18.688,
+          "basis": "shaping"
+        },
+        {
+          "lon": -72.662,
+          "lat": 18.537,
+          "basis": "shaping"
+        },
+        {
+          "lon": -72.634,
+          "lat": 18.511,
+          "basis": "gazetteer",
+          "place": "Xaragua",
+          "ref": "Ferdinand Columbus (Kerr vol. 3, Sect. XIII), Méndez's own report: travelled to Xaragua to the governor; Wikipedia, Port-au-Prince: the Xaragua capital was at Léogâne, Haiti",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -72.662,
+          "lat": 18.537,
+          "basis": "shaping"
+        },
+        {
+          "lon": -72.737,
+          "lat": 18.513,
+          "basis": "shaping"
+        },
+        {
+          "lon": -72.787,
+          "lat": 18.463,
+          "basis": "shaping"
+        },
+        {
+          "lon": -72.787,
+          "lat": 18.313,
+          "basis": "shaping"
+        },
+        {
+          "lon": -72.787,
+          "lat": 18.188,
+          "basis": "shaping"
+        },
+        {
+          "lon": -72.737,
+          "lat": 18.138,
+          "basis": "shaping"
+        },
+        {
+          "lon": -71.437,
+          "lat": 17.612,
+          "basis": "shaping"
+        },
+        {
+          "lon": -69.937,
+          "lat": 18.362,
+          "basis": "shaping"
+        },
+        {
+          "lon": -69.936,
+          "lat": 18.462,
+          "basis": "gazetteer",
+          "place": "Santo Domingo",
+          "ref": "Ferdinand Columbus (Kerr vol. 3, Sect. XIII), Méndez's own report: bought and fitted a ship",
+          "coordSource": "wikidata"
+        }
+      ],
+      "party": "Diego Méndez"
+    },
+    {
+      "id": "home",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "ferdinand",
+      "waypoints": [
+        {
+          "lon": -77.202,
+          "lat": 18.435,
+          "basis": "gazetteer",
+          "place": "Santa Gloria (St Ann’s Bay)",
+          "date": "1504-06-28",
+          "ref": "Ferdinand Columbus, account of the fourth voyage (Kerr vol. 3, Sect. XIII): sailed 28 June 1504",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -77.187,
+          "lat": 18.463,
+          "basis": "shaping"
+        },
+        {
+          "lon": -73.612,
+          "lat": 18.013,
+          "basis": "shaping"
+        },
+        {
+          "lon": -71.412,
+          "lat": 17.638,
+          "basis": "shaping"
+        },
+        {
+          "lon": -69.937,
+          "lat": 18.362,
+          "basis": "shaping"
+        },
+        {
+          "lon": -69.936,
+          "lat": 18.462,
+          "basis": "gazetteer",
+          "place": "Santo Domingo",
+          "date": "1504-08-13",
+          "note": "The rescued men reached Hispaniola, where many of them stayed.",
+          "ref": "Ferdinand Columbus, account of the fourth voyage (Kerr vol. 3, Sect. XIII): 13 August to 2 September 1504",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "atlantic",
+      "mode": "sea",
+      "certainty": "conjectural",
+      "source": "ferdinand",
+      "waypoints": [
+        {
+          "lon": -69.936,
+          "lat": 18.462,
+          "basis": "gazetteer",
+          "place": "Santo Domingo",
+          "date": "1504-09-02",
+          "ref": "Ferdinand Columbus, account of the fourth voyage (Kerr vol. 3, Sect. XIII): sailed 2 September 1504; no intermediate places given",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -69.887,
+          "lat": 18.362,
+          "basis": "shaping"
+        },
+        {
+          "lon": -68.662,
+          "lat": 18.213,
+          "basis": "shaping"
+        },
+        {
+          "lon": -68.312,
+          "lat": 18.563,
+          "basis": "shaping"
+        },
+        {
+          "lon": -6.354,
+          "lat": 36.779,
+          "basis": "gazetteer",
+          "place": "Sanlúcar de Barrameda",
+          "note": "Columbus reached Spain, then went on to Seville.",
+          "ref": "Ferdinand Columbus, account of the fourth voyage (Kerr vol. 3, Sect. XIII): arrived safe after two storms",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -5.995,
+          "lat": 37.389,
+          "basis": "gazetteer",
+          "place": "Seville",
+          "ref": "Ferdinand Columbus, account of the fourth voyage (Kerr vol. 3, Sect. XIII): thence to Seville",
+          "coordSource": "wikidata"
+        }
+      ]
+    }
+  ]
+}

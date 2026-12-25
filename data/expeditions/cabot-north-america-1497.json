@@ -1,0 +1,222 @@
+{
+  "id": "cabot-north-america-1497",
+  "name": "John Cabot's voyage of 1497",
+  "leader": "John Cabot",
+  "people": [
+    {
+      "name": "A Burgundian companion",
+      "role": "Sailed with Cabot and confirmed his account"
+    },
+    {
+      "name": "A barber from Castiglione, near Genoa",
+      "role": "Sailed with Cabot"
+    }
+  ],
+  "ships": [
+    "Matthew"
+  ],
+  "startYear": 1497,
+  "endYear": 1497,
+  "regions": [
+    "atlantic",
+    "north-america",
+    "europe"
+  ],
+  "summary": "Cabot, a Venetian working under a licence from Henry VII, sailed west from Bristol in one small ship with about 18 people, looking for a northern route to Asia. He landed once on the coast of North America, saw snares, a netting needle and cut trees, and met none of the people who lived there. Where he landed is disputed: Newfoundland and Cape Breton are the leading suggestions.",
+  "outcome": "He was back in Bristol in August 1497 and was rewarded by the king. He set out again in 1498 with a larger fleet; what became of him is not known.",
+  "sources": [
+    {
+      "id": "letters",
+      "title": "The Northmen, Columbus and Cabot: letters of Pasqualigo and Soncino, 1497",
+      "url": "https://www.gutenberg.org/ebooks/18571",
+      "licence": "Public domain",
+      "author": "Lorenzo Pasqualigo, Raimondo de Soncino; ed. E. G. Bourne",
+      "year": 1906
+    },
+    {
+      "id": "wpjc",
+      "title": "Wikipedia: John Cabot (facts only, no text copied)",
+      "url": "https://en.wikipedia.org/wiki/John_Cabot",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "wikidata",
+      "title": "Wikidata, coordinate locations (P625)",
+      "url": "https://www.wikidata.org/",
+      "licence": "CC0 1.0"
+    }
+  ],
+  "legs": [
+    {
+      "id": "crossing",
+      "mode": "sea",
+      "certainty": "conjectural",
+      "source": "letters",
+      "waypoints": [
+        {
+          "lon": -2.598,
+          "lat": 51.454,
+          "basis": "gazetteer",
+          "place": "Bristol",
+          "date": "1497-05-02",
+          "note": "Cabot sailed with one small ship and a crew mostly from Bristol.",
+          "ref": "Wikipedia, John Cabot, Bristol chronicle: departed 2 May 1497",
+          "source": "wpjc",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -2.838,
+          "lat": 51.537,
+          "basis": "shaping"
+        },
+        {
+          "lon": -3.287,
+          "lat": 51.363,
+          "basis": "shaping"
+        },
+        {
+          "lon": -3.562,
+          "lat": 51.363,
+          "basis": "shaping"
+        },
+        {
+          "lon": -9.838,
+          "lat": 51.463,
+          "basis": "shaping"
+        },
+        {
+          "lon": -53.262,
+          "lat": 46.613,
+          "basis": "shaping"
+        },
+        {
+          "lon": -53.588,
+          "lat": 46.613,
+          "basis": "shaping"
+        },
+        {
+          "lon": -55.887,
+          "lat": 46.863,
+          "basis": "shaping"
+        },
+        {
+          "lon": -55.937,
+          "lat": 46.887,
+          "basis": "shaping"
+        },
+        {
+          "lon": -59.782,
+          "lat": 45.95,
+          "basis": "gazetteer",
+          "place": "Landfall: Cape Breton (one theory)",
+          "date": "1497-06-24",
+          "note": "He landed, raised banners and found signs of inhabitants but met no one; the exact place is disputed.",
+          "ref": "The Northmen, Columbus and Cabot (Gutenberg 18571), Soncino: passed the western limits of Ireland and stood north, then west; note 423-2 gives Cape Breton, on Cape Breton Island, as one proposed landfall; Wikipedia, John Cabot, landfall 24 June",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "coast",
+      "mode": "sea",
+      "certainty": "conjectural",
+      "source": "letters",
+      "waypoints": [
+        {
+          "lon": -59.782,
+          "lat": 45.95,
+          "basis": "gazetteer",
+          "place": "Cape Breton (one theory)",
+          "ref": "The Northmen, Columbus and Cabot (Gutenberg 18571), Pasqualigo: coasted 300 leagues",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -53.088,
+          "lat": 46.637,
+          "basis": "shaping"
+        },
+        {
+          "lon": -52.987,
+          "lat": 46.738,
+          "basis": "shaping"
+        },
+        {
+          "lon": -52.862,
+          "lat": 46.938,
+          "basis": "shaping"
+        },
+        {
+          "lon": -52.612,
+          "lat": 47.537,
+          "basis": "shaping"
+        },
+        {
+          "lon": -52.937,
+          "lat": 48.563,
+          "basis": "shaping"
+        },
+        {
+          "lon": -53.062,
+          "lat": 48.688,
+          "basis": "shaping"
+        },
+        {
+          "lon": -53.087,
+          "lat": 48.7,
+          "basis": "gazetteer",
+          "place": "Cape Bonavista (traditional claim)",
+          "note": "Many instead put the landfall here; the line along the coast is only illustrative.",
+          "ref": "Wikipedia, John Cabot, the governments of Canada and the United Kingdom named it the official landing place in 1997",
+          "source": "wpjc",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "mode": "sea",
+      "certainty": "conjectural",
+      "source": "letters",
+      "waypoints": [
+        {
+          "lon": -53.087,
+          "lat": 48.7,
+          "basis": "gazetteer",
+          "place": "Cape Bonavista",
+          "ref": "The Northmen, Columbus and Cabot (Gutenberg 18571), Pasqualigo: saw two islands on the way back without landing",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -9.713,
+          "lat": 51.463,
+          "basis": "shaping"
+        },
+        {
+          "lon": -3.213,
+          "lat": 51.387,
+          "basis": "shaping"
+        },
+        {
+          "lon": -2.687,
+          "lat": 51.563,
+          "basis": "shaping"
+        },
+        {
+          "lon": -2.598,
+          "lat": 51.454,
+          "basis": "gazetteer",
+          "place": "Bristol",
+          "date": "1497-08-06",
+          "note": "He returned with news of land and of seas full of fish.",
+          "ref": "Wikipedia, John Cabot, Bristol chronicle: home 6 August",
+          "source": "wpjc",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,473 @@
+{
+  "id": "bell-hail-1913",
+  "name": "Gertrude Bell's journey to Hail",
+  "leader": "Gertrude Bell",
+  "people": [
+    {
+      "name": "Fattuh",
+      "role": "Her servant and travelling companion, from Aleppo"
+    },
+    {
+      "name": "Muhammad al-Marawi",
+      "role": "Travelled with the caravan and went ahead into Hail to negotiate"
+    },
+    {
+      "name": "Ali",
+      "role": "Guide on the road"
+    },
+    {
+      "name": "Said ibn Faris",
+      "role": "Camel man"
+    },
+    {
+      "name": "Salim",
+      "role": "Cook, Muhammad's nephew"
+    },
+    {
+      "name": "Ibrahim",
+      "role": "Deputy of the absent ruler at Hail, who decided when she could leave"
+    },
+    {
+      "name": "Turkiyyeh",
+      "role": "Circassian woman of the Rashid household who received her at Hail"
+    }
+  ],
+  "ships": [],
+  "startYear": 1913,
+  "endYear": 1914,
+  "regions": [
+    "asia"
+  ],
+  "summary": "Gertrude Bell, a British writer and archaeologist, left Damascus in December 1913 with a small camel caravan to reach Hail, seat of the Al Rashid rulers in central Arabia. Fattuh, her servant from Aleppo, Muhammad al-Marawi and local guides travelled with her, passing from one tribe's land to the next. She recorded inscriptions and ruins and took bearings. At Hail, where enslaved people served the ruling household, she was not free to leave for more than a week. She returned through Baghdad and across the Syrian desert.",
+  "outcome": "Her notes added to British knowledge of northern Arabia. During the First World War she worked for British intelligence, and afterwards she helped to shape the British-backed kingdom of Iraq.",
+  "photo": {
+    "caption": "The Barzan palace in Hail, 1914.",
+    "by": "Gertrude Bell",
+    "licence": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Barzan_Palace.jpg",
+    "width": 640,
+    "height": 398,
+    "focus": 97
+  },
+  "sources": [
+    {
+      "id": "bell",
+      "title": "Diaries of Gertrude Bell, 1913-14 (transcriptions and catalogue positions), Gertrude Bell Archive, Newcastle University Library",
+      "url": "https://gertrudebell.ncl.ac.uk/",
+      "licence": "CC BY-SA 4.0",
+      "author": "Gertrude Bell"
+    },
+    {
+      "id": "wpb",
+      "title": "Wikipedia: Gertrude Bell (facts only, no text copied)",
+      "url": "https://en.wikipedia.org/wiki/Gertrude_Bell",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "wikidata",
+      "title": "Wikidata, coordinate locations (P625)",
+      "url": "https://www.wikidata.org/",
+      "licence": "CC0 1.0"
+    }
+  ],
+  "legs": [
+    {
+      "id": "to-azraq",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "bell",
+      "waypoints": [
+        {
+          "lon": 36.292,
+          "lat": 33.513,
+          "basis": "gazetteer",
+          "place": "Damascus",
+          "date": "1913-12-16",
+          "note": "Her camel caravan set out.",
+          "ref": "diary, 16 December 1913",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 36.711,
+          "lat": 33.62,
+          "basis": "gazetteer",
+          "place": "near Dumayr",
+          "date": "1913-12-16",
+          "ref": "diary GB/2/13/1/2/16, 16 December 1913",
+          "coordSource": "bell"
+        },
+        {
+          "lon": 36.956,
+          "lat": 33.428,
+          "basis": "gazetteer",
+          "place": "desert south-east of Dumayr",
+          "date": "1913-12-18",
+          "ref": "diary GB/2/13/1/2/18, 18 December 1913",
+          "coordSource": "bell"
+        },
+        {
+          "lon": 37.359,
+          "lat": 33.303,
+          "basis": "gazetteer",
+          "place": "Jabal Says",
+          "date": "1913-12-20",
+          "ref": "diary GB/2/13/1/2/20, 20 December 1913",
+          "coordSource": "bell"
+        },
+        {
+          "lon": 37.419,
+          "lat": 32.961,
+          "basis": "gazetteer",
+          "place": "Syrian desert",
+          "date": "1913-12-22",
+          "ref": "diary GB/2/13/1/2/22, 22 December 1913",
+          "coordSource": "bell"
+        },
+        {
+          "lon": 37.962,
+          "lat": 32.608,
+          "basis": "gazetteer",
+          "place": "Qasr Burqu",
+          "date": "1913-12-24",
+          "ref": "diary GB/2/13/1/2/24, 24 December 1913",
+          "coordSource": "bell",
+          "note": "She spent Christmas copying inscriptions at the old fort.",
+          "stop": true
+        },
+        {
+          "lon": 37.649,
+          "lat": 32.35,
+          "basis": "gazetteer",
+          "place": "Harrat al-Sham",
+          "date": "1913-12-27",
+          "ref": "diary GB/2/13/1/2/27, 27 December 1913",
+          "coordSource": "bell"
+        },
+        {
+          "lon": 37.025,
+          "lat": 32.098,
+          "basis": "gazetteer",
+          "place": "Harrat al-Sham",
+          "date": "1913-12-29",
+          "ref": "diary GB/2/13/1/2/29, 29 December 1913",
+          "coordSource": "bell"
+        },
+        {
+          "lon": 36.827,
+          "lat": 31.88,
+          "basis": "gazetteer",
+          "place": "Azraq",
+          "date": "1913-12-31",
+          "ref": "diary GB/2/13/1/2/31, 31 December 1913",
+          "coordSource": "bell"
+        }
+      ]
+    },
+    {
+      "id": "to-hail",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "bell",
+      "waypoints": [
+        {
+          "lon": 36.827,
+          "lat": 31.88,
+          "basis": "gazetteer",
+          "place": "Azraq",
+          "date": "1913-12-31",
+          "ref": "diary GB/2/13/1/2/31, 31 December 1913",
+          "coordSource": "bell"
+        },
+        {
+          "lon": 36.461,
+          "lat": 31.731,
+          "basis": "gazetteer",
+          "place": "Qasr Kharana",
+          "date": "1914-01-03",
+          "ref": "diary GB/2/13/2/1/3, 3 January 1914",
+          "coordSource": "bell"
+        },
+        {
+          "lon": 36.239,
+          "lat": 31.779,
+          "basis": "gazetteer",
+          "place": "near Qasr al-Mushatta",
+          "date": "1914-01-06",
+          "ref": "diary GB/2/13/2/1/6, 6 January 1914",
+          "coordSource": "bell"
+        },
+        {
+          "lon": 35.938,
+          "lat": 31.952,
+          "basis": "gazetteer",
+          "place": "Amman",
+          "date": "1914-01-10",
+          "ref": "diary GB/2/13/2/1/10, 10 January 1914",
+          "coordSource": "bell",
+          "note": "Ottoman officials held up her journey here.",
+          "stop": true
+        },
+        {
+          "lon": 36.571,
+          "lat": 31.326,
+          "basis": "gazetteer",
+          "place": "Wadi Sirhan",
+          "date": "1914-01-18",
+          "ref": "diary GB/2/13/2/1/18, 18 January 1914",
+          "coordSource": "bell"
+        },
+        {
+          "lon": 36.679,
+          "lat": 30.762,
+          "basis": "gazetteer",
+          "place": "south of Qasr al-Tuba",
+          "date": "1914-01-20",
+          "ref": "diary GB/2/13/2/1/20, 20 January 1914",
+          "coordSource": "bell"
+        },
+        {
+          "lon": 37.0,
+          "lat": 29.417,
+          "basis": "gazetteer",
+          "place": "Howeitat country",
+          "date": "1914-01-25",
+          "ref": "diary GB/2/13/2/1/25, 25 January 1914",
+          "coordSource": "bell"
+        },
+        {
+          "lon": 37.752,
+          "lat": 29.477,
+          "basis": "gazetteer",
+          "place": "At Tubayq",
+          "date": "1914-02-03",
+          "ref": "diary GB/2/13/2/2/3, 3 February 1914",
+          "coordSource": "bell"
+        },
+        {
+          "lon": 38.391,
+          "lat": 29.079,
+          "basis": "gazetteer",
+          "place": "northern Arabia",
+          "date": "1914-02-06",
+          "ref": "diary GB/2/13/2/2/6, 6 February 1914",
+          "coordSource": "bell"
+        },
+        {
+          "lon": 38.813,
+          "lat": 28.61,
+          "basis": "gazetteer",
+          "place": "Kilwa",
+          "date": "1914-02-09",
+          "ref": "diary GB/2/13/2/2/9, 9 February 1914",
+          "coordSource": "bell"
+        },
+        {
+          "lon": 39.097,
+          "lat": 28.095,
+          "basis": "gazetteer",
+          "place": "the Nafud, towards Tayma",
+          "date": "1914-02-12",
+          "ref": "diary GB/2/13/2/2/12, 12 February 1914",
+          "coordSource": "bell"
+        },
+        {
+          "lon": 39.205,
+          "lat": 27.49,
+          "basis": "gazetteer",
+          "place": "Haizan well",
+          "date": "1914-02-14",
+          "ref": "diary GB/2/13/2/2/14, 14 February 1914",
+          "coordSource": "bell"
+        },
+        {
+          "lon": 41.085,
+          "lat": 27.609,
+          "basis": "gazetteer",
+          "place": "near Jabal Aja",
+          "date": "1914-02-22",
+          "ref": "diary GB/2/13/2/2/22, 22 February 1914",
+          "coordSource": "bell"
+        },
+        {
+          "lon": 41.705,
+          "lat": 27.525,
+          "basis": "gazetteer",
+          "place": "Hail",
+          "date": "1914-02-25",
+          "ref": "diary GB/2/13/2/2/25, 25 February 1914",
+          "coordSource": "bell",
+          "note": "She was lodged in a guest palace and was not free to leave for more than a week.",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "to-baghdad",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "bell",
+      "waypoints": [
+        {
+          "lon": 41.705,
+          "lat": 27.525,
+          "basis": "gazetteer",
+          "place": "Hail",
+          "date": "1914-03-08",
+          "ref": "diary GB/2/13/2/3/8, 8 March 1914",
+          "coordSource": "bell",
+          "note": "She was at last allowed to go and set off north-east.",
+          "stop": true
+        },
+        {
+          "lon": 42.308,
+          "lat": 28.7,
+          "basis": "gazetteer",
+          "place": "Hayyaniyah",
+          "date": "1914-03-11",
+          "ref": "diary GB/2/13/2/3/11, 11 March 1914",
+          "coordSource": "bell"
+        },
+        {
+          "lon": 42.674,
+          "lat": 29.732,
+          "basis": "gazetteer",
+          "place": "Ad Dahna",
+          "date": "1914-03-13",
+          "ref": "diary GB/2/13/2/3/13, 13 March 1914",
+          "coordSource": "bell"
+        },
+        {
+          "lon": 42.796,
+          "lat": 29.892,
+          "basis": "gazetteer",
+          "place": "Lawqah",
+          "date": "1914-03-15",
+          "ref": "diary GB/2/13/2/3/15, 15 March 1914",
+          "coordSource": "bell"
+        },
+        {
+          "lon": 44.34,
+          "lat": 32.029,
+          "basis": "gazetteer",
+          "place": "Najaf",
+          "date": "1914-03-22",
+          "ref": "diary, 22 to 23 March 1914",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 44.033,
+          "lat": 32.617,
+          "basis": "gazetteer",
+          "place": "Karbala",
+          "date": "1914-03-23",
+          "ref": "diary GB/2/13/2/3/23-24, 23 March 1914",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 44.378,
+          "lat": 33.323,
+          "basis": "gazetteer",
+          "place": "Baghdad",
+          "date": "1914-03-24",
+          "ref": "diary GB/2/13/2/3/24, 24 March 1914",
+          "coordSource": "bell",
+          "note": "She paid calls in the city and visited the excavations at Babylon.",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "bell",
+      "waypoints": [
+        {
+          "lon": 44.366,
+          "lat": 33.315,
+          "basis": "gazetteer",
+          "place": "Baghdad",
+          "date": "1914-04-13",
+          "ref": "diary, 13 April 1914",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 43.762,
+          "lat": 33.377,
+          "basis": "gazetteer",
+          "place": "Fallujah",
+          "date": "1914-04-13",
+          "ref": "diary GB/2/13/2/4/13, 13 April 1914",
+          "coordSource": "bell"
+        },
+        {
+          "lon": 42.91,
+          "lat": 33.254,
+          "basis": "gazetteer",
+          "place": "Abu el Jir",
+          "date": "1914-04-15",
+          "ref": "diary GB/2/13/2/4/15, 15 April 1914",
+          "coordSource": "bell"
+        },
+        {
+          "lon": 41.083,
+          "lat": 33.533,
+          "basis": "gazetteer",
+          "place": "western desert of Iraq",
+          "date": "1914-04-19",
+          "ref": "diary GB/2/13/2/4/19, 19 April 1914",
+          "coordSource": "bell"
+        },
+        {
+          "lon": 40.169,
+          "lat": 33.784,
+          "basis": "gazetteer",
+          "place": "Syrian desert",
+          "date": "1914-04-21",
+          "ref": "diary GB/2/14/1/1, 21 April 1914",
+          "coordSource": "bell"
+        },
+        {
+          "lon": 38.274,
+          "lat": 34.547,
+          "basis": "gazetteer",
+          "place": "Palmyra",
+          "date": "1914-04-27",
+          "ref": "diary GB/2/14/1/7, 27 April 1914",
+          "coordSource": "bell"
+        },
+        {
+          "lon": 37.241,
+          "lat": 34.229,
+          "basis": "gazetteer",
+          "place": "Al Qaryatayn",
+          "date": "1914-04-29",
+          "ref": "diary GB/2/14/1/9, 29 April 1914",
+          "coordSource": "bell"
+        },
+        {
+          "lon": 36.515,
+          "lat": 33.6,
+          "basis": "gazetteer",
+          "place": "Adra",
+          "date": "1914-04-30",
+          "ref": "diary GB/2/14/1/10, 30 April 1914",
+          "coordSource": "bell",
+          "note": "She camped where she had first mounted her camel in December."
+        },
+        {
+          "lon": 36.292,
+          "lat": 33.513,
+          "basis": "gazetteer",
+          "place": "Damascus",
+          "note": "The journey ended where it began.",
+          "ref": "diary, 30 April 1914, and Wikipedia",
+          "source": "wpb",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    }
+  ]
+}

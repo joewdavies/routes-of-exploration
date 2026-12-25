@@ -10,10 +10,11 @@ sector information licensed under the [Open Government Licence v2.0](https://www
 
 The pictures in `public/photos` keep the licence named under `photo` in each file.
 
-The positions of 39 places come from OpenStreetMap, © OpenStreetMap contributors, and stay under the
+The positions of 67 places come from OpenStreetMap, © OpenStreetMap contributors, and stay under the
 [Open Database Licence](https://www.openstreetmap.org/copyright). In the files they have `osm` or `openstreetmap` as their source or
 OpenStreetMap in their note:
 
+- `barth-west-africa-1850`: Ghariya, E'deri, Tasawa, wells of Asiu, Auderas, Uba, Yo, Boso, Ngegimi, Marte, Ala, Bogo, Badarawa, Ansongo, Sinder, well Bedwaram, Dibbela, A'shenumma, A'nay, Siggedim, well El War or Temmi, Madrusa, Gatron, Ghodwa, Temahint, Zighen, Wadi Ghirza
 - `caillie-timbuktu-1827`: Sambatikila, Soforo
 - `faxian-india-0399`: Darel, Gurupada
 - `hasekura-embassy-1613`: Tsukinoura
@@ -22,5 +23,6 @@ OpenStreetMap in their note:
 - `nearchus-0326bce`: the mouth of the Sitacus (Mond)
 - `niebuhr-arabia-1761`: Ghalefka, Hes, Seijan, Mauschid, Lauwar
 - `park-niger-1795`: Jarra, Kolor, Kooniakary, Sibidooloo
+- `pfeiffer-round-the-world-1846`: Marand
 - `rasmussen-fifth-thule-1921`: Berthie Harbour, Tree River, Atkinson Point
 - `roosevelt-rondon-river-of-doubt-1913`: Utiarity and the six places down the River of Doubt

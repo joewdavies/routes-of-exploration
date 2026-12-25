@@ -1,0 +1,4285 @@
+{
+  "id": "vancouver-pacific-1791",
+  "name": "Vancouver's survey of the Pacific coast",
+  "leader": "George Vancouver",
+  "people": [
+    {
+      "name": "Towereroo",
+      "role": "Hawaiian returning home from England"
+    },
+    {
+      "name": "William Broughton",
+      "role": "Commander of Chatham until late 1792"
+    },
+    {
+      "name": "Peter Puget",
+      "role": "Lieutenant, later commander of Chatham"
+    },
+    {
+      "name": "Archibald Menzies",
+      "role": "Botanist and surgeon; his weather diary gives many of the positions"
+    },
+    {
+      "name": "Joseph Whidbey",
+      "role": "Master who led many boat surveys"
+    }
+  ],
+  "ships": [
+    "Discovery",
+    "Chatham"
+  ],
+  "startYear": 1791,
+  "endYear": 1795,
+  "regions": [
+    "pacific",
+    "north-america",
+    "indian-ocean",
+    "oceania"
+  ],
+  "summary": "Vancouver took Discovery and Chatham round the world to receive back British property from the Spanish at Nootka Sound and to chart north-west America. In three summers his boats followed the coast's inlets from California to Alaska, wintering in Hawai'i. The coast was home to many peoples, among them the Coast Salish, Nuu-chah-nulth and Tlingit, some of whom traded with the crews. A Hawaiian, Towereroo, sailed home with him.",
+  "outcome": "The charts showed that no sea passage led east across the continent from the coast he surveyed, and that Vancouver Island is an island. Nootka was not handed over to him. He returned in 1795 and died in 1798 before finishing his account.",
+  "photo": {
+    "kind": "engraving",
+    "caption": "New Eddystone Rock in Behm Canal, Alaska, from Vancouver’s own book, 1798. Sykes was on the voyage; Alexander was not.",
+    "by": "William Alexander, after a sketch by John Sykes",
+    "licence": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:New_Eddystone_Rock_engraving.jpg",
+    "width": 941,
+    "height": 556,
+    "focus": 62
+  },
+  "sources": [
+    {
+      "id": "v2",
+      "title": "George Vancouver, A Voyage of Discovery to the North Pacific Ocean and Round the World, vol. 2 (1801)",
+      "url": "https://archive.org/details/b29350360_0002",
+      "licence": "Public domain",
+      "author": "George Vancouver",
+      "year": 1801
+    },
+    {
+      "id": "v3",
+      "title": "Vancouver, A Voyage of Discovery, vol. 3 (1801)",
+      "url": "https://archive.org/details/b29350360_0003",
+      "licence": "Public domain",
+      "author": "George Vancouver",
+      "year": 1801
+    },
+    {
+      "id": "v5",
+      "title": "Vancouver, A Voyage of Discovery, vol. 5 (1801)",
+      "url": "https://archive.org/details/b29350360_0005",
+      "licence": "Public domain",
+      "author": "George Vancouver",
+      "year": 1801
+    },
+    {
+      "id": "v6",
+      "title": "Vancouver, A Voyage of Discovery, vol. 6 (1801)",
+      "url": "https://archive.org/details/b29350360_0006",
+      "licence": "Public domain",
+      "author": "George Vancouver",
+      "year": 1801
+    },
+    {
+      "id": "wpv",
+      "title": "Wikipedia: Vancouver Expedition (facts only, no text copied)",
+      "url": "https://en.wikipedia.org/wiki/Vancouver_Expedition",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "wikidata",
+      "title": "Wikidata, coordinate locations (P625)",
+      "url": "https://www.wikidata.org/",
+      "licence": "CC0 1.0"
+    },
+    {
+      "id": "log",
+      "title": "Archibald Menzies's weather diary from Discovery, transcribed for climate research",
+      "author": "ACRE and the Met Office (P. Brohan and others)",
+      "url": "https://github.com/oldweather/Expeditions/tree/master/ToDo/voyages/discovery_1791-5",
+      "licence": "Open Government Licence v2.0"
+    }
+  ],
+  "legs": [
+    {
+      "id": "out",
+      "mode": "sea",
+      "certainty": "documented",
+      "source": "wpv",
+      "waypoints": [
+        {
+          "lon": -5.067,
+          "lat": 50.15,
+          "basis": "gazetteer",
+          "place": "Falmouth",
+          "date": "1791-04-01",
+          "note": "Discovery and Chatham set sail.",
+          "ref": "Vancouver Expedition, 1791",
+          "source": "wpv",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -5.037,
+          "lat": 50.088,
+          "basis": "shaping"
+        },
+        {
+          "lon": -5.58,
+          "lat": 49.5,
+          "basis": "logged",
+          "date": "1791-04-02",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -7.23,
+          "lat": 48.8,
+          "basis": "logged",
+          "date": "1791-04-03",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -8.45,
+          "lat": 46.77,
+          "basis": "logged",
+          "date": "1791-04-04",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -9.17,
+          "lat": 46.18,
+          "basis": "logged",
+          "date": "1791-04-05",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -9.17,
+          "lat": 45.47,
+          "basis": "logged",
+          "date": "1791-04-06",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -10.75,
+          "lat": 45.78,
+          "basis": "logged",
+          "date": "1791-04-08",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -11.83,
+          "lat": 45.37,
+          "basis": "logged",
+          "date": "1791-04-09",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -12.52,
+          "lat": 45.27,
+          "basis": "logged",
+          "date": "1791-04-10",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -12.17,
+          "lat": 44.83,
+          "basis": "logged",
+          "date": "1791-04-11",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -13.03,
+          "lat": 44.37,
+          "basis": "logged",
+          "date": "1791-04-12",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -12.1,
+          "lat": 43.7,
+          "basis": "logged",
+          "date": "1791-04-13",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -12.5,
+          "lat": 43.33,
+          "basis": "logged",
+          "date": "1791-04-14",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -13.42,
+          "lat": 42.83,
+          "basis": "logged",
+          "date": "1791-04-15",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -12.67,
+          "lat": 41.18,
+          "basis": "logged",
+          "date": "1791-04-18",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -13,
+          "lat": 39.52,
+          "basis": "logged",
+          "date": "1791-04-19",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -13.5,
+          "lat": 37.87,
+          "basis": "logged",
+          "date": "1791-04-20",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -15,
+          "lat": 36.32,
+          "basis": "logged",
+          "date": "1791-04-21",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -16.7,
+          "lat": 34.12,
+          "basis": "logged",
+          "date": "1791-04-23",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -16.113,
+          "lat": 28.513,
+          "basis": "shaping"
+        },
+        {
+          "lon": -16.162,
+          "lat": 28.463,
+          "basis": "shaping"
+        },
+        {
+          "lon": -16.213,
+          "lat": 28.463,
+          "basis": "shaping"
+        },
+        {
+          "lon": -16.25,
+          "lat": 28.467,
+          "basis": "gazetteer",
+          "place": "Santa Cruz, Tenerife",
+          "date": "1791-04-28",
+          "ref": "Vancouver Expedition, 1791",
+          "source": "wpv",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -16.238,
+          "lat": 28.412,
+          "basis": "shaping"
+        },
+        {
+          "lon": -16.57,
+          "lat": 27.33,
+          "basis": "logged",
+          "date": "1791-05-08",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -18.58,
+          "lat": 23.75,
+          "basis": "logged",
+          "date": "1791-05-10",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -20.35,
+          "lat": 22.07,
+          "basis": "logged",
+          "date": "1791-05-11",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -22.33,
+          "lat": 20.43,
+          "basis": "logged",
+          "date": "1791-05-12",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -24.37,
+          "lat": 18.98,
+          "basis": "logged",
+          "date": "1791-05-13",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -25.7,
+          "lat": 17.18,
+          "basis": "logged",
+          "date": "1791-05-14",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -25.7,
+          "lat": 15.12,
+          "basis": "logged",
+          "date": "1791-05-15",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -23.92,
+          "lat": 11.18,
+          "basis": "logged",
+          "date": "1791-05-17",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -22.17,
+          "lat": 6.93,
+          "basis": "logged",
+          "date": "1791-05-20",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -22.38,
+          "lat": 6.43,
+          "basis": "logged",
+          "date": "1791-05-21",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -22.5,
+          "lat": 5.73,
+          "basis": "logged",
+          "date": "1791-05-22",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -22.23,
+          "lat": 4.98,
+          "basis": "logged",
+          "date": "1791-05-23",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -23.5,
+          "lat": 3.4,
+          "basis": "logged",
+          "date": "1791-05-25",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -25.9,
+          "lat": -0.95,
+          "basis": "logged",
+          "date": "1791-05-28",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -26.17,
+          "lat": -3.02,
+          "basis": "logged",
+          "date": "1791-05-29",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -27.38,
+          "lat": -5.03,
+          "basis": "logged",
+          "date": "1791-05-30",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -28.7,
+          "lat": -6.62,
+          "basis": "logged",
+          "date": "1791-05-31",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -29.4,
+          "lat": -7.87,
+          "basis": "logged",
+          "date": "1791-06-01",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -28.63,
+          "lat": -12.9,
+          "basis": "logged",
+          "date": "1791-06-04",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -28.23,
+          "lat": -14.65,
+          "basis": "logged",
+          "date": "1791-06-05",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -27.95,
+          "lat": -15.38,
+          "basis": "logged",
+          "date": "1791-06-06",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -27.6,
+          "lat": -19.78,
+          "basis": "logged",
+          "date": "1791-06-09",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -27.38,
+          "lat": -21.68,
+          "basis": "logged",
+          "date": "1791-06-10",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -27.1,
+          "lat": -22.73,
+          "basis": "logged",
+          "date": "1791-06-11",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -24.03,
+          "lat": -25.03,
+          "basis": "logged",
+          "date": "1791-06-13",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -21.93,
+          "lat": -26.43,
+          "basis": "logged",
+          "date": "1791-06-14",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -19.03,
+          "lat": -27.08,
+          "basis": "logged",
+          "date": "1791-06-15",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -17.12,
+          "lat": -27.13,
+          "basis": "logged",
+          "date": "1791-06-16",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -14.38,
+          "lat": -27.95,
+          "basis": "logged",
+          "date": "1791-06-17",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -12.17,
+          "lat": -27.88,
+          "basis": "logged",
+          "date": "1791-06-18",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -12.05,
+          "lat": -28.13,
+          "basis": "logged",
+          "date": "1791-06-19",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -11.27,
+          "lat": -28.58,
+          "basis": "logged",
+          "date": "1791-06-21",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -10.83,
+          "lat": -28.63,
+          "basis": "logged",
+          "date": "1791-06-22",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -10.2,
+          "lat": -29.08,
+          "basis": "logged",
+          "date": "1791-06-23",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -8.65,
+          "lat": -31.28,
+          "basis": "logged",
+          "date": "1791-06-25",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -7.27,
+          "lat": -32,
+          "basis": "logged",
+          "date": "1791-06-26",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -6.05,
+          "lat": -32.48,
+          "basis": "logged",
+          "date": "1791-06-27",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -4.85,
+          "lat": -32.02,
+          "basis": "logged",
+          "date": "1791-06-28",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -4.18,
+          "lat": -31.93,
+          "basis": "logged",
+          "date": "1791-06-29",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -3.22,
+          "lat": -32.68,
+          "basis": "logged",
+          "date": "1791-06-30",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 1.83,
+          "lat": -35.17,
+          "basis": "logged",
+          "date": "1791-07-02",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 6.25,
+          "lat": -35.17,
+          "basis": "logged",
+          "date": "1791-07-04",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 9.22,
+          "lat": -35.75,
+          "basis": "logged",
+          "date": "1791-07-05",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 10.87,
+          "lat": -35.4,
+          "basis": "logged",
+          "date": "1791-07-06",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 16.67,
+          "lat": -35.08,
+          "basis": "logged",
+          "date": "1791-07-08",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 18.45,
+          "lat": -33.85,
+          "basis": "gazetteer",
+          "place": "Table Bay",
+          "date": "1791-07",
+          "ref": "Vancouver Expedition, 1791",
+          "source": "wpv",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 18.363,
+          "lat": -33.887,
+          "basis": "shaping"
+        },
+        {
+          "lon": 18.313,
+          "lat": -33.937,
+          "basis": "shaping"
+        },
+        {
+          "lon": 18.313,
+          "lat": -34.237,
+          "basis": "shaping"
+        },
+        {
+          "lon": 19.35,
+          "lat": -35.87,
+          "basis": "logged",
+          "date": "1791-07-18",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 22.25,
+          "lat": -37.5,
+          "basis": "logged",
+          "date": "1791-07-19",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 25.02,
+          "lat": -37.67,
+          "basis": "logged",
+          "date": "1791-07-20",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 27.22,
+          "lat": -38,
+          "basis": "logged",
+          "date": "1791-07-21",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 29.85,
+          "lat": -38.65,
+          "basis": "logged",
+          "date": "1791-07-22",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 34.33,
+          "lat": -39.47,
+          "basis": "logged",
+          "date": "1791-07-24",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 37.62,
+          "lat": -39.7,
+          "basis": "logged",
+          "date": "1791-07-26",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 40.8,
+          "lat": -39.37,
+          "basis": "logged",
+          "date": "1791-07-27",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 42.47,
+          "lat": -38.93,
+          "basis": "logged",
+          "date": "1791-07-28",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 45.75,
+          "lat": -38.67,
+          "basis": "logged",
+          "date": "1791-07-29",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 48.03,
+          "lat": -37.97,
+          "basis": "logged",
+          "date": "1791-07-30",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 49.03,
+          "lat": -38.32,
+          "basis": "logged",
+          "date": "1791-07-31",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 51.95,
+          "lat": -38.32,
+          "basis": "logged",
+          "date": "1791-09-01",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 55.08,
+          "lat": -38.52,
+          "basis": "logged",
+          "date": "1791-09-02",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 57.73,
+          "lat": -38.48,
+          "basis": "logged",
+          "date": "1791-09-03",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 63.57,
+          "lat": -37.83,
+          "basis": "logged",
+          "date": "1791-09-05",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 69.45,
+          "lat": -38.23,
+          "basis": "logged",
+          "date": "1791-09-07",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 72.57,
+          "lat": -38.55,
+          "basis": "logged",
+          "date": "1791-09-08",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 76.12,
+          "lat": -38.68,
+          "basis": "logged",
+          "date": "1791-09-09",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 79.5,
+          "lat": -38.12,
+          "basis": "logged",
+          "date": "1791-09-10",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 83,
+          "lat": -38.35,
+          "basis": "logged",
+          "date": "1791-09-11",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 85.95,
+          "lat": -38.68,
+          "basis": "logged",
+          "date": "1791-09-12",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 88.72,
+          "lat": -38.82,
+          "basis": "logged",
+          "date": "1791-09-13",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 94.95,
+          "lat": -38.03,
+          "basis": "logged",
+          "date": "1791-09-15",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 100.42,
+          "lat": -37.58,
+          "basis": "logged",
+          "date": "1791-09-17",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 103.47,
+          "lat": -36.82,
+          "basis": "logged",
+          "date": "1791-09-18",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 105.63,
+          "lat": -36.57,
+          "basis": "logged",
+          "date": "1791-09-19",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 107.28,
+          "lat": -35.67,
+          "basis": "logged",
+          "date": "1791-09-20",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 109.62,
+          "lat": -35.53,
+          "basis": "logged",
+          "date": "1791-09-21",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 113.4,
+          "lat": -35.12,
+          "basis": "logged",
+          "date": "1791-09-23",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 114.87,
+          "lat": -35.47,
+          "basis": "logged",
+          "date": "1791-09-24",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 115.37,
+          "lat": -35.73,
+          "basis": "logged",
+          "date": "1791-09-25",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 115.45,
+          "lat": -35.38,
+          "basis": "logged",
+          "date": "1791-09-26",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 116.08,
+          "lat": -35.13,
+          "basis": "logged",
+          "date": "1791-09-27",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 117.813,
+          "lat": -35.137,
+          "basis": "shaping"
+        },
+        {
+          "lon": 117.863,
+          "lat": -35.087,
+          "basis": "shaping"
+        },
+        {
+          "lon": 117.89,
+          "lat": -35.052,
+          "basis": "gazetteer",
+          "place": "King George Sound",
+          "date": "1791-09-29",
+          "note": "Vancouver landed on Menang Noongar country and surveyed the harbour.",
+          "ref": "Vancouver Expedition, 1791",
+          "source": "wpv",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 119.17,
+          "lat": -35.62,
+          "basis": "logged",
+          "date": "1791-10-12",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 119.87,
+          "lat": -34.3,
+          "basis": "logged",
+          "date": "1791-10-13",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 121.35,
+          "lat": -34.57,
+          "basis": "logged",
+          "date": "1791-10-14",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 121.25,
+          "lat": -34.97,
+          "basis": "logged",
+          "date": "1791-10-15",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 122.05,
+          "lat": -35.5,
+          "basis": "logged",
+          "date": "1791-10-16",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 124.05,
+          "lat": -35.95,
+          "basis": "logged",
+          "date": "1791-10-17",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 126.58,
+          "lat": -37.75,
+          "basis": "logged",
+          "date": "1791-10-19",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 128.38,
+          "lat": -38.7,
+          "basis": "logged",
+          "date": "1791-10-20",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 130.73,
+          "lat": -39.7,
+          "basis": "logged",
+          "date": "1791-10-21",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 133.22,
+          "lat": -41.12,
+          "basis": "logged",
+          "date": "1791-10-22",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 136.48,
+          "lat": -42.4,
+          "basis": "logged",
+          "date": "1791-10-23",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 139.98,
+          "lat": -43.3,
+          "basis": "logged",
+          "date": "1791-10-24",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 141.42,
+          "lat": -43.38,
+          "basis": "logged",
+          "date": "1791-10-25",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 143.55,
+          "lat": -43.82,
+          "basis": "logged",
+          "date": "1791-10-26",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 144.6,
+          "lat": -43.93,
+          "basis": "logged",
+          "date": "1791-10-27",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 147.22,
+          "lat": -44.55,
+          "basis": "logged",
+          "date": "1791-10-28",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 157.85,
+          "lat": -44.78,
+          "basis": "logged",
+          "date": "1791-10-31",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 160.73,
+          "lat": -46.2,
+          "basis": "logged",
+          "date": "1791-11-01",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 166.593,
+          "lat": -45.766,
+          "basis": "gazetteer",
+          "place": "Dusky Sound",
+          "date": "1791-11-02",
+          "ref": "Vancouver Expedition, 1791",
+          "source": "wpv",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 166.513,
+          "lat": -45.762,
+          "basis": "shaping"
+        },
+        {
+          "lon": 166.462,
+          "lat": -45.812,
+          "basis": "shaping"
+        },
+        {
+          "lon": 166.33,
+          "lat": -48.1,
+          "basis": "logged",
+          "date": "1791-11-23",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 169.55,
+          "lat": -48.3,
+          "basis": "logged",
+          "date": "1791-11-24",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 177.72,
+          "lat": -44.9,
+          "basis": "logged",
+          "date": "1791-11-27",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -178.63,
+          "lat": -43.58,
+          "basis": "logged",
+          "date": "1791-11-28",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -172.88,
+          "lat": -41.58,
+          "basis": "logged",
+          "date": "1791-11-30",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -170.5,
+          "lat": -41.03,
+          "basis": "logged",
+          "date": "1791-12-01",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -167.73,
+          "lat": -40.1,
+          "basis": "logged",
+          "date": "1791-12-02",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -165.23,
+          "lat": -39.75,
+          "basis": "logged",
+          "date": "1791-12-03",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -159.1,
+          "lat": -39.52,
+          "basis": "logged",
+          "date": "1791-12-05",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -154.07,
+          "lat": -37.8,
+          "basis": "logged",
+          "date": "1791-12-07",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -152.53,
+          "lat": -37.45,
+          "basis": "logged",
+          "date": "1791-12-08",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -148.35,
+          "lat": -38.03,
+          "basis": "logged",
+          "date": "1791-12-10",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -147.07,
+          "lat": -38.78,
+          "basis": "logged",
+          "date": "1791-12-11",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -145.62,
+          "lat": -38.22,
+          "basis": "logged",
+          "date": "1791-12-12",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -145.67,
+          "lat": -31.72,
+          "basis": "logged",
+          "date": "1791-12-15",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -145.93,
+          "lat": -31.92,
+          "basis": "logged",
+          "date": "1791-12-16",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -145.42,
+          "lat": -31,
+          "basis": "logged",
+          "date": "1791-12-17",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -145.43,
+          "lat": -31.3,
+          "basis": "logged",
+          "date": "1791-12-18",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -145.55,
+          "lat": -30.28,
+          "basis": "logged",
+          "date": "1791-12-20",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -145.83,
+          "lat": -29.25,
+          "basis": "logged",
+          "date": "1791-12-21",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -145.52,
+          "lat": -27.9,
+          "basis": "logged",
+          "date": "1791-12-22",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -145.72,
+          "lat": -26.45,
+          "basis": "logged",
+          "date": "1791-12-23",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -146.4,
+          "lat": -24.1,
+          "basis": "logged",
+          "date": "1791-12-24",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -147.92,
+          "lat": -21.07,
+          "basis": "logged",
+          "date": "1791-12-25",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -148.12,
+          "lat": -19.83,
+          "basis": "logged",
+          "date": "1791-12-26",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -149.162,
+          "lat": -17.713,
+          "basis": "shaping"
+        },
+        {
+          "lon": -149.387,
+          "lat": -17.487,
+          "basis": "shaping"
+        },
+        {
+          "lon": -149.437,
+          "lat": -17.463,
+          "basis": "shaping"
+        },
+        {
+          "lon": -149.462,
+          "lat": -17.463,
+          "basis": "shaping"
+        },
+        {
+          "lon": -149.5,
+          "lat": -17.5,
+          "basis": "gazetteer",
+          "place": "Matavai Bay, Tahiti",
+          "date": "1791-12-30",
+          "note": "Towereroo wanted to stay in Tahiti and was made to go on.",
+          "ref": "Vancouver Expedition, 1791",
+          "source": "wpv",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "first-season",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "wpv",
+      "waypoints": [
+        {
+          "lon": -149.5,
+          "lat": -17.5,
+          "basis": "gazetteer",
+          "place": "Matavai Bay, Tahiti",
+          "date": "1792-01-24",
+          "ref": "Menzies diary, January 1792",
+          "source": "wpv",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -149.85,
+          "lat": -16.62,
+          "basis": "logged",
+          "date": "1792-01-26",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -149.75,
+          "lat": -16.23,
+          "basis": "logged",
+          "date": "1792-01-27",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -149.9,
+          "lat": -15.98,
+          "basis": "logged",
+          "date": "1792-01-28",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -149.15,
+          "lat": -14.73,
+          "basis": "logged",
+          "date": "1792-01-30",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -153.4,
+          "lat": 1.37,
+          "basis": "logged",
+          "date": "1792-02-13",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -154.43,
+          "lat": 3.18,
+          "basis": "logged",
+          "date": "1792-02-14",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -155.92,
+          "lat": 4.93,
+          "basis": "logged",
+          "date": "1792-02-15",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -155.9,
+          "lat": 6.23,
+          "basis": "logged",
+          "date": "1792-02-16",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -156.07,
+          "lat": 7.33,
+          "basis": "logged",
+          "date": "1792-02-17",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -154.75,
+          "lat": 6.7,
+          "basis": "logged",
+          "date": "1792-02-18",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -154.47,
+          "lat": 7.22,
+          "basis": "logged",
+          "date": "1792-02-19",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -155.2,
+          "lat": 7.95,
+          "basis": "logged",
+          "date": "1792-02-20",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -155.1,
+          "lat": 8.97,
+          "basis": "logged",
+          "date": "1792-02-21",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -155.5,
+          "lat": 10.77,
+          "basis": "logged",
+          "date": "1792-02-22",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -156.73,
+          "lat": 12.3,
+          "basis": "logged",
+          "date": "1792-02-23",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -156.83,
+          "lat": 13.6,
+          "basis": "logged",
+          "date": "1792-02-24",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -156.38,
+          "lat": 14.6,
+          "basis": "logged",
+          "date": "1792-02-25",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -156.18,
+          "lat": 15.42,
+          "basis": "logged",
+          "date": "1792-02-26",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -156.33,
+          "lat": 15.88,
+          "basis": "logged",
+          "date": "1792-02-27",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -156.9,
+          "lat": 16.33,
+          "basis": "logged",
+          "date": "1792-02-28",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -155.929,
+          "lat": 19.475,
+          "basis": "gazetteer",
+          "place": "Off Hawai'i",
+          "date": "1792-03-01",
+          "ref": "Vancouver Expedition, 1792",
+          "source": "wpv",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -159.662,
+          "lat": 21.912,
+          "basis": "shaping"
+        },
+        {
+          "lon": -159.687,
+          "lat": 21.938,
+          "basis": "shaping"
+        },
+        {
+          "lon": -159.687,
+          "lat": 21.963,
+          "basis": "shaping"
+        },
+        {
+          "lon": -159.669,
+          "lat": 21.957,
+          "basis": "gazetteer",
+          "place": "Waimea, Kaua'i",
+          "date": "1792-03-12",
+          "ref": "Vancouver Expedition, 1792",
+          "source": "wpv",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -159.687,
+          "lat": 21.938,
+          "basis": "shaping"
+        },
+        {
+          "lon": -159.712,
+          "lat": 21.938,
+          "basis": "shaping"
+        },
+        {
+          "lon": -160.6,
+          "lat": 22.25,
+          "basis": "logged",
+          "date": "1792-03-17",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -156.82,
+          "lat": 23.38,
+          "basis": "logged",
+          "date": "1792-03-19",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -155,
+          "lat": 24.08,
+          "basis": "logged",
+          "date": "1792-03-20",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -152.7,
+          "lat": 23.48,
+          "basis": "logged",
+          "date": "1792-03-21",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -151.37,
+          "lat": 24.38,
+          "basis": "logged",
+          "date": "1792-03-22",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -150.68,
+          "lat": 24.72,
+          "basis": "logged",
+          "date": "1792-03-23",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -150.4,
+          "lat": 25.3,
+          "basis": "logged",
+          "date": "1792-03-24",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -148.63,
+          "lat": 25.15,
+          "basis": "logged",
+          "date": "1792-03-25",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -146.22,
+          "lat": 24.77,
+          "basis": "logged",
+          "date": "1792-03-26",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -144.62,
+          "lat": 24.35,
+          "basis": "logged",
+          "date": "1792-03-27",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -145.52,
+          "lat": 25.65,
+          "basis": "logged",
+          "date": "1792-03-28",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -145.85,
+          "lat": 27,
+          "basis": "logged",
+          "date": "1792-03-29",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -143.73,
+          "lat": 28.07,
+          "basis": "logged",
+          "date": "1792-03-30",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -124.5,
+          "lat": 39.083,
+          "basis": "logged",
+          "date": "1792-04-17",
+          "ref": "Vancouver, Voyage, vol. 2 (1801), first landfall on New Albion",
+          "source": "v2"
+        },
+        {
+          "lon": -124.587,
+          "lat": 43.637,
+          "basis": "shaping"
+        },
+        {
+          "lon": -124.712,
+          "lat": 48.387,
+          "basis": "shaping"
+        },
+        {
+          "lon": -124.687,
+          "lat": 48.412,
+          "basis": "shaping"
+        },
+        {
+          "lon": -124.003,
+          "lat": 48.333,
+          "basis": "gazetteer",
+          "place": "Strait of Juan de Fuca",
+          "date": "1792-04-29",
+          "note": "The survey of the inland waters began, in Coast Salish country.",
+          "ref": "Vancouver Expedition, 1792",
+          "source": "wpv",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -123.262,
+          "lat": 48.262,
+          "basis": "shaping"
+        },
+        {
+          "lon": -122.737,
+          "lat": 48.137,
+          "basis": "shaping"
+        },
+        {
+          "lon": -122.661,
+          "lat": 48.071,
+          "basis": "gazetteer",
+          "place": "Admiralty Inlet",
+          "date": "1792-06-04",
+          "ref": "Vancouver Expedition, 1792",
+          "source": "wpv",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -123.012,
+          "lat": 48.287,
+          "basis": "shaping"
+        },
+        {
+          "lon": -123.637,
+          "lat": 48.287,
+          "basis": "shaping"
+        },
+        {
+          "lon": -124.437,
+          "lat": 48.488,
+          "basis": "shaping"
+        },
+        {
+          "lon": -125.112,
+          "lat": 48.713,
+          "basis": "shaping"
+        },
+        {
+          "lon": -125.812,
+          "lat": 49.037,
+          "basis": "shaping"
+        },
+        {
+          "lon": -126.237,
+          "lat": 49.287,
+          "basis": "shaping"
+        },
+        {
+          "lon": -126.562,
+          "lat": 49.412,
+          "basis": "shaping"
+        },
+        {
+          "lon": -126.587,
+          "lat": 49.438,
+          "basis": "shaping"
+        },
+        {
+          "lon": -126.612,
+          "lat": 49.762,
+          "basis": "shaping"
+        },
+        {
+          "lon": -126.633,
+          "lat": 49.783,
+          "basis": "gazetteer",
+          "place": "Nootka Sound",
+          "date": "1792-08-28",
+          "note": "Talks with the Spanish officer Bodega y Quadra ended without agreement.",
+          "ref": "Vancouver Expedition, 1792",
+          "source": "wpv",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -126.587,
+          "lat": 49.563,
+          "basis": "shaping"
+        },
+        {
+          "lon": -126.587,
+          "lat": 49.438,
+          "basis": "shaping"
+        },
+        {
+          "lon": -124.15,
+          "lat": 44.05,
+          "basis": "logged",
+          "date": "1792-10-20",
+          "note": "Position read from a scanned page.",
+          "ref": "Vancouver, Voyage, vol. 2 (1801), October 1792",
+          "source": "v2"
+        },
+        {
+          "lon": -124.587,
+          "lat": 42.813,
+          "basis": "shaping"
+        },
+        {
+          "lon": -124.45,
+          "lat": 40.167,
+          "basis": "logged",
+          "ref": "Vancouver, Voyage, vol. 2 (1801), November 1792, off Cape Mendocino",
+          "source": "v2"
+        },
+        {
+          "lon": -123.687,
+          "lat": 38.863,
+          "basis": "shaping"
+        },
+        {
+          "lon": -123.587,
+          "lat": 38.762,
+          "basis": "shaping"
+        },
+        {
+          "lon": -123.462,
+          "lat": 38.662,
+          "basis": "shaping"
+        },
+        {
+          "lon": -123.437,
+          "lat": 38.662,
+          "basis": "shaping"
+        },
+        {
+          "lon": -123.3,
+          "lat": 38.8,
+          "basis": "logged",
+          "ref": "Vancouver, Voyage, vol. 2 (1801), November 1792",
+          "source": "v2"
+        },
+        {
+          "lon": -123.437,
+          "lat": 38.662,
+          "basis": "shaping"
+        },
+        {
+          "lon": -123.437,
+          "lat": 38.637,
+          "basis": "shaping"
+        },
+        {
+          "lon": -122.987,
+          "lat": 37.963,
+          "basis": "shaping"
+        },
+        {
+          "lon": -122.512,
+          "lat": 37.813,
+          "basis": "shaping"
+        },
+        {
+          "lon": -122.412,
+          "lat": 37.813,
+          "basis": "shaping"
+        },
+        {
+          "lon": -122.419,
+          "lat": 37.775,
+          "basis": "gazetteer",
+          "place": "San Francisco",
+          "date": "1792-11-14",
+          "ref": "Vancouver Expedition, 1792",
+          "source": "wpv",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -122.437,
+          "lat": 37.813,
+          "basis": "shaping"
+        },
+        {
+          "lon": -122.512,
+          "lat": 37.787,
+          "basis": "shaping"
+        },
+        {
+          "lon": -122.537,
+          "lat": 37.763,
+          "basis": "shaping"
+        },
+        {
+          "lon": -122.537,
+          "lat": 37.537,
+          "basis": "shaping"
+        },
+        {
+          "lon": -122.437,
+          "lat": 37.213,
+          "basis": "shaping"
+        },
+        {
+          "lon": -121.962,
+          "lat": 36.738,
+          "basis": "shaping"
+        },
+        {
+          "lon": -121.895,
+          "lat": 36.6,
+          "basis": "gazetteer",
+          "place": "Monterey",
+          "date": "1792-11-26",
+          "ref": "Vancouver Expedition, 1792",
+          "source": "wpv",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "second-season",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "v3",
+      "waypoints": [
+        {
+          "lon": -121.895,
+          "lat": 36.6,
+          "basis": "gazetteer",
+          "place": "Monterey",
+          "date": "1793-01-14",
+          "ref": "Vancouver Expedition, departure in January 1793",
+          "source": "wpv",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -121.912,
+          "lat": 36.613,
+          "basis": "shaping"
+        },
+        {
+          "lon": -122.062,
+          "lat": 36.463,
+          "basis": "shaping"
+        },
+        {
+          "lon": -125.5,
+          "lat": 21.2,
+          "basis": "logged",
+          "ref": "Vancouver, Voyage, vol. 3, January 1793",
+          "source": "v3"
+        },
+        {
+          "lon": -155.712,
+          "lat": 18.938,
+          "basis": "shaping"
+        },
+        {
+          "lon": -155.887,
+          "lat": 19.037,
+          "basis": "shaping"
+        },
+        {
+          "lon": -155.912,
+          "lat": 19.063,
+          "basis": "shaping"
+        },
+        {
+          "lon": -155.962,
+          "lat": 19.463,
+          "basis": "shaping"
+        },
+        {
+          "lon": -155.929,
+          "lat": 19.475,
+          "basis": "gazetteer",
+          "place": "Kealakekua Bay",
+          "date": "1793-02-22",
+          "ref": "Vancouver Expedition, 1793",
+          "source": "wpv",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -159.662,
+          "lat": 21.912,
+          "basis": "shaping"
+        },
+        {
+          "lon": -159.687,
+          "lat": 21.938,
+          "basis": "shaping"
+        },
+        {
+          "lon": -159.687,
+          "lat": 21.963,
+          "basis": "shaping"
+        },
+        {
+          "lon": -159.669,
+          "lat": 21.957,
+          "basis": "gazetteer",
+          "place": "Kaua'i",
+          "date": "1793-03-20",
+          "ref": "Vancouver, Voyage, vol. 3, March 1793",
+          "source": "v3",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -159.687,
+          "lat": 21.938,
+          "basis": "shaping"
+        },
+        {
+          "lon": -159.712,
+          "lat": 21.938,
+          "basis": "shaping"
+        },
+        {
+          "lon": -159.812,
+          "lat": 22.037,
+          "basis": "shaping"
+        },
+        {
+          "lon": -162.567,
+          "lat": 30.583,
+          "basis": "logged",
+          "date": "1793-04-06",
+          "ref": "Vancouver, Voyage, vol. 3, 6 April 1793",
+          "source": "v3"
+        },
+        {
+          "lon": -159.383,
+          "lat": 33.067,
+          "basis": "logged",
+          "date": "1793-04-08",
+          "ref": "Vancouver, Voyage, vol. 3, 8 April 1793",
+          "source": "v3"
+        },
+        {
+          "lon": -150.08,
+          "lat": 35.45,
+          "basis": "logged",
+          "date": "1793-04-13",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -144.13,
+          "lat": 37.55,
+          "basis": "logged",
+          "date": "1793-04-15",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -142.333,
+          "lat": 38.633,
+          "basis": "logged",
+          "date": "1793-04-19",
+          "ref": "Vancouver, Voyage, vol. 3, April 1793",
+          "source": "v3"
+        },
+        {
+          "lon": -125,
+          "lat": 39.9,
+          "basis": "logged",
+          "date": "1793-04-27",
+          "note": "Latitude printed; longitude estimated from the coast described.",
+          "ref": "Vancouver, Voyage, vol. 3, 27 April 1793, longitude from the neighbouring entries",
+          "source": "v3"
+        },
+        {
+          "lon": -124.143,
+          "lat": 41.059,
+          "basis": "gazetteer",
+          "place": "Trinidad Bay",
+          "date": "1793-05-02",
+          "ref": "Vancouver Expedition, 1793",
+          "source": "wpv",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -126.587,
+          "lat": 49.463,
+          "basis": "shaping"
+        },
+        {
+          "lon": -126.612,
+          "lat": 49.762,
+          "basis": "shaping"
+        },
+        {
+          "lon": -126.633,
+          "lat": 49.783,
+          "basis": "gazetteer",
+          "place": "Nootka Sound",
+          "date": "1793-05-20",
+          "ref": "Vancouver Expedition, 1793",
+          "source": "wpv",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -126.712,
+          "lat": 49.863,
+          "basis": "shaping"
+        },
+        {
+          "lon": -126.912,
+          "lat": 49.887,
+          "basis": "shaping"
+        },
+        {
+          "lon": -126.937,
+          "lat": 49.863,
+          "basis": "shaping"
+        },
+        {
+          "lon": -127.012,
+          "lat": 49.838,
+          "basis": "shaping"
+        },
+        {
+          "lon": -127.837,
+          "lat": 50.088,
+          "basis": "shaping"
+        },
+        {
+          "lon": -127.887,
+          "lat": 50.137,
+          "basis": "shaping"
+        },
+        {
+          "lon": -128.387,
+          "lat": 50.713,
+          "basis": "shaping"
+        },
+        {
+          "lon": -127.887,
+          "lat": 51.488,
+          "basis": "shaping"
+        },
+        {
+          "lon": -127.887,
+          "lat": 51.713,
+          "basis": "shaping"
+        },
+        {
+          "lon": -127.93,
+          "lat": 51.75,
+          "basis": "gazetteer",
+          "place": "Fitz Hugh Sound",
+          "date": "1793-05-26",
+          "ref": "Vancouver Expedition, 1793",
+          "source": "wpv",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -128.087,
+          "lat": 51.762,
+          "basis": "shaping"
+        },
+        {
+          "lon": -129.137,
+          "lat": 52.563,
+          "basis": "shaping"
+        },
+        {
+          "lon": -129.212,
+          "lat": 52.637,
+          "basis": "shaping"
+        },
+        {
+          "lon": -129.762,
+          "lat": 53.287,
+          "basis": "shaping"
+        },
+        {
+          "lon": -130.012,
+          "lat": 53.537,
+          "basis": "shaping"
+        },
+        {
+          "lon": -130.062,
+          "lat": 53.537,
+          "basis": "shaping"
+        },
+        {
+          "lon": -130.312,
+          "lat": 53.662,
+          "basis": "shaping"
+        },
+        {
+          "lon": -130.363,
+          "lat": 53.713,
+          "basis": "shaping"
+        },
+        {
+          "lon": -130.262,
+          "lat": 53.912,
+          "basis": "shaping"
+        },
+        {
+          "lon": -130.212,
+          "lat": 53.963,
+          "basis": "shaping"
+        },
+        {
+          "lon": -130.462,
+          "lat": 54.438,
+          "basis": "shaping"
+        },
+        {
+          "lon": -130.387,
+          "lat": 54.688,
+          "basis": "shaping"
+        },
+        {
+          "lon": -129.837,
+          "lat": 55.238,
+          "basis": "shaping"
+        },
+        {
+          "lon": -129.817,
+          "lat": 55.25,
+          "basis": "gazetteer",
+          "place": "Observatory Inlet",
+          "date": "1793-07-23",
+          "note": "Boat parties worked far up the inlets; in one encounter Tlingit attacked Vancouver's boat and two men were hurt.",
+          "ref": "Vancouver Expedition, 1793",
+          "source": "wpv",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -129.962,
+          "lat": 55.113,
+          "basis": "shaping"
+        },
+        {
+          "lon": -130.037,
+          "lat": 55.037,
+          "basis": "shaping"
+        },
+        {
+          "lon": -130.363,
+          "lat": 54.762,
+          "basis": "shaping"
+        },
+        {
+          "lon": -130.462,
+          "lat": 54.738,
+          "basis": "shaping"
+        },
+        {
+          "lon": -130.537,
+          "lat": 54.713,
+          "basis": "shaping"
+        },
+        {
+          "lon": -130.587,
+          "lat": 54.713,
+          "basis": "shaping"
+        },
+        {
+          "lon": -131.437,
+          "lat": 54.887,
+          "basis": "shaping"
+        },
+        {
+          "lon": -131.587,
+          "lat": 54.988,
+          "basis": "shaping"
+        },
+        {
+          "lon": -131.862,
+          "lat": 55.238,
+          "basis": "shaping"
+        },
+        {
+          "lon": -133.062,
+          "lat": 56.363,
+          "basis": "shaping"
+        },
+        {
+          "lon": -133.512,
+          "lat": 56.363,
+          "basis": "shaping"
+        },
+        {
+          "lon": -133.537,
+          "lat": 56.363,
+          "basis": "shaping"
+        },
+        {
+          "lon": -133.587,
+          "lat": 56.363,
+          "basis": "shaping"
+        },
+        {
+          "lon": -133.612,
+          "lat": 56.338,
+          "basis": "shaping"
+        },
+        {
+          "lon": -133.607,
+          "lat": 56.322,
+          "basis": "gazetteer",
+          "place": "Port Protection",
+          "date": "1793-09-08",
+          "ref": "Vancouver Expedition, 1793",
+          "source": "wpv",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -133.612,
+          "lat": 56.338,
+          "basis": "shaping"
+        },
+        {
+          "lon": -133.587,
+          "lat": 56.363,
+          "basis": "shaping"
+        },
+        {
+          "lon": -133.062,
+          "lat": 56.363,
+          "basis": "shaping"
+        },
+        {
+          "lon": -132.037,
+          "lat": 55.387,
+          "basis": "shaping"
+        },
+        {
+          "lon": -130.488,
+          "lat": 53.488,
+          "basis": "shaping"
+        },
+        {
+          "lon": -128.262,
+          "lat": 50.588,
+          "basis": "shaping"
+        },
+        {
+          "lon": -127.837,
+          "lat": 50.088,
+          "basis": "shaping"
+        },
+        {
+          "lon": -127.012,
+          "lat": 49.838,
+          "basis": "shaping"
+        },
+        {
+          "lon": -126.987,
+          "lat": 49.838,
+          "basis": "shaping"
+        },
+        {
+          "lon": -126.912,
+          "lat": 49.887,
+          "basis": "shaping"
+        },
+        {
+          "lon": -126.712,
+          "lat": 49.863,
+          "basis": "shaping"
+        },
+        {
+          "lon": -126.633,
+          "lat": 49.783,
+          "basis": "gazetteer",
+          "place": "Nootka Sound",
+          "date": "1793-10-05",
+          "ref": "Vancouver Expedition, 1793",
+          "source": "wpv",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -126.587,
+          "lat": 49.563,
+          "basis": "shaping"
+        },
+        {
+          "lon": -126.587,
+          "lat": 49.438,
+          "basis": "shaping"
+        },
+        {
+          "lon": -124.362,
+          "lat": 40.262,
+          "basis": "shaping"
+        },
+        {
+          "lon": -123.687,
+          "lat": 38.863,
+          "basis": "shaping"
+        },
+        {
+          "lon": -122.987,
+          "lat": 37.963,
+          "basis": "shaping"
+        },
+        {
+          "lon": -122.512,
+          "lat": 37.813,
+          "basis": "shaping"
+        },
+        {
+          "lon": -122.412,
+          "lat": 37.813,
+          "basis": "shaping"
+        },
+        {
+          "lon": -122.419,
+          "lat": 37.775,
+          "basis": "gazetteer",
+          "place": "San Francisco",
+          "date": "1793-10-19",
+          "ref": "Vancouver Expedition, 1793",
+          "source": "wpv",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -122.437,
+          "lat": 37.813,
+          "basis": "shaping"
+        },
+        {
+          "lon": -122.512,
+          "lat": 37.787,
+          "basis": "shaping"
+        },
+        {
+          "lon": -122.537,
+          "lat": 37.763,
+          "basis": "shaping"
+        },
+        {
+          "lon": -122.537,
+          "lat": 37.537,
+          "basis": "shaping"
+        },
+        {
+          "lon": -122.437,
+          "lat": 37.213,
+          "basis": "shaping"
+        },
+        {
+          "lon": -121.962,
+          "lat": 36.738,
+          "basis": "shaping"
+        },
+        {
+          "lon": -121.895,
+          "lat": 36.6,
+          "basis": "gazetteer",
+          "place": "Monterey",
+          "date": "1793-11-01",
+          "ref": "Vancouver Expedition, 1793",
+          "source": "wpv",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -121.912,
+          "lat": 36.613,
+          "basis": "shaping"
+        },
+        {
+          "lon": -121.962,
+          "lat": 36.563,
+          "basis": "shaping"
+        },
+        {
+          "lon": -121.937,
+          "lat": 36.388,
+          "basis": "shaping"
+        },
+        {
+          "lon": -120.612,
+          "lat": 34.513,
+          "basis": "shaping"
+        },
+        {
+          "lon": -120.537,
+          "lat": 34.463,
+          "basis": "shaping"
+        },
+        {
+          "lon": -120.312,
+          "lat": 34.412,
+          "basis": "shaping"
+        },
+        {
+          "lon": -119.737,
+          "lat": 34.388,
+          "basis": "shaping"
+        },
+        {
+          "lon": -119.712,
+          "lat": 34.412,
+          "basis": "shaping"
+        },
+        {
+          "lon": -119.714,
+          "lat": 34.426,
+          "basis": "gazetteer",
+          "place": "Santa Barbara",
+          "date": "1793-11-10",
+          "ref": "Vancouver Expedition, 1793",
+          "source": "wpv",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -117.237,
+          "lat": 32.638,
+          "basis": "shaping"
+        },
+        {
+          "lon": -117.187,
+          "lat": 32.638,
+          "basis": "shaping"
+        },
+        {
+          "lon": -117.162,
+          "lat": 32.688,
+          "basis": "shaping"
+        },
+        {
+          "lon": -117.162,
+          "lat": 32.715,
+          "basis": "gazetteer",
+          "place": "San Diego",
+          "date": "1793-11-27",
+          "ref": "Vancouver Expedition, 1793",
+          "source": "wpv",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -117.137,
+          "lat": 32.487,
+          "basis": "shaping"
+        },
+        {
+          "lon": -117.112,
+          "lat": 32.362,
+          "basis": "shaping"
+        },
+        {
+          "lon": -116.05,
+          "lat": 30.183,
+          "basis": "logged",
+          "date": "1793-12-15",
+          "ref": "Vancouver, Voyage, vol. 5, 15 December 1793",
+          "source": "v5"
+        },
+        {
+          "lon": -125.967,
+          "lat": 23.383,
+          "basis": "logged",
+          "date": "1793-12-22",
+          "ref": "Vancouver, Voyage, vol. 5, 22 December 1793",
+          "source": "v5"
+        },
+        {
+          "lon": -138.033,
+          "lat": 19.017,
+          "basis": "logged",
+          "date": "1793-12-29",
+          "note": "The scan reads 231° 58′, which does not fit the days either side.",
+          "ref": "Vancouver, Voyage, vol. 5, 29 December 1793",
+          "source": "v5"
+        },
+        {
+          "lon": -146.467,
+          "lat": 18.517,
+          "basis": "logged",
+          "date": "1794-01-03",
+          "ref": "Vancouver, Voyage, vol. 5, 3 January 1794",
+          "source": "v5"
+        },
+        {
+          "lon": -151.2,
+          "lat": 19.317,
+          "basis": "logged",
+          "date": "1794-01-06",
+          "ref": "Vancouver, Voyage, vol. 5, 6 January 1794",
+          "source": "v5"
+        },
+        {
+          "lon": -155.762,
+          "lat": 18.963,
+          "basis": "shaping"
+        },
+        {
+          "lon": -155.887,
+          "lat": 19.037,
+          "basis": "shaping"
+        },
+        {
+          "lon": -155.912,
+          "lat": 19.063,
+          "basis": "shaping"
+        },
+        {
+          "lon": -155.962,
+          "lat": 19.463,
+          "basis": "shaping"
+        },
+        {
+          "lon": -155.929,
+          "lat": 19.475,
+          "basis": "gazetteer",
+          "place": "Kealakekua Bay",
+          "date": "1794-01-12",
+          "note": "Kamehameha agreed to place Hawai'i under British protection, as the British understood it.",
+          "ref": "Vancouver Expedition, 1794",
+          "source": "wpv",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "third-season",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "wpv",
+      "waypoints": [
+        {
+          "lon": -155.929,
+          "lat": 19.475,
+          "basis": "gazetteer",
+          "place": "Kealakekua Bay",
+          "date": "1794-02-26",
+          "ref": "Vancouver Expedition, 1794",
+          "source": "wpv",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -159.762,
+          "lat": 21.987,
+          "basis": "shaping"
+        },
+        {
+          "lon": -159.812,
+          "lat": 22.037,
+          "basis": "shaping"
+        },
+        {
+          "lon": -161.32,
+          "lat": 23.23,
+          "basis": "logged",
+          "date": "1794-03-15",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -162.17,
+          "lat": 24.48,
+          "basis": "logged",
+          "date": "1794-03-16",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -162.5,
+          "lat": 26.7,
+          "basis": "logged",
+          "date": "1794-03-17",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -163,
+          "lat": 28.4,
+          "basis": "logged",
+          "date": "1794-03-18",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -163.68,
+          "lat": 29.93,
+          "basis": "logged",
+          "date": "1794-03-19",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -164.07,
+          "lat": 31.87,
+          "basis": "logged",
+          "date": "1794-03-20",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -163.87,
+          "lat": 34.05,
+          "basis": "logged",
+          "date": "1794-03-21",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -163.55,
+          "lat": 35.57,
+          "basis": "logged",
+          "date": "1794-03-22",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -164.22,
+          "lat": 36.42,
+          "basis": "logged",
+          "date": "1794-03-23",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -164.32,
+          "lat": 37.57,
+          "basis": "logged",
+          "date": "1794-03-24",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -162.03,
+          "lat": 39.17,
+          "basis": "logged",
+          "date": "1794-03-25",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -160.73,
+          "lat": 40.75,
+          "basis": "logged",
+          "date": "1794-03-26",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -156.53,
+          "lat": 47.52,
+          "basis": "logged",
+          "date": "1794-03-29",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -156.13,
+          "lat": 53.75,
+          "basis": "logged",
+          "date": "1794-04-01",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -157.42,
+          "lat": 54.75,
+          "basis": "logged",
+          "date": "1794-04-02",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -156.4,
+          "lat": 55.42,
+          "basis": "logged",
+          "date": "1794-04-03",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -153.63,
+          "lat": 56.67,
+          "basis": "logged",
+          "date": "1794-04-05",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -152.47,
+          "lat": 56.65,
+          "basis": "logged",
+          "date": "1794-04-06",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -152.32,
+          "lat": 56.92,
+          "basis": "logged",
+          "date": "1794-04-07",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -151.45,
+          "lat": 57.32,
+          "basis": "logged",
+          "date": "1794-04-09",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -150.57,
+          "lat": 58.23,
+          "basis": "logged",
+          "date": "1794-04-11",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -150.63,
+          "lat": 59,
+          "basis": "logged",
+          "date": "1794-04-12",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -153.186,
+          "lat": 58.942,
+          "basis": "gazetteer",
+          "place": "Cook Inlet",
+          "date": "1794-04-25",
+          "ref": "Vancouver Expedition, 1794",
+          "source": "wpv",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -150.887,
+          "lat": 59.238,
+          "basis": "shaping"
+        },
+        {
+          "lon": -147.887,
+          "lat": 60.088,
+          "basis": "shaping"
+        },
+        {
+          "lon": -147.168,
+          "lat": 60.615,
+          "basis": "gazetteer",
+          "place": "Prince William Sound",
+          "date": "1794-05-28",
+          "ref": "Vancouver Expedition, 1794",
+          "source": "wpv",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -144.187,
+          "lat": 60.063,
+          "basis": "shaping"
+        },
+        {
+          "lon": -144.112,
+          "lat": 59.988,
+          "basis": "shaping"
+        },
+        {
+          "lon": -136.537,
+          "lat": 58.213,
+          "basis": "shaping"
+        },
+        {
+          "lon": -136.336,
+          "lat": 58.152,
+          "basis": "gazetteer",
+          "place": "Port Althorp",
+          "date": "1794-07-09",
+          "ref": "Vancouver Expedition, 1794",
+          "source": "wpv",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -136.487,
+          "lat": 58.162,
+          "basis": "shaping"
+        },
+        {
+          "lon": -136.587,
+          "lat": 58.063,
+          "basis": "shaping"
+        },
+        {
+          "lon": -136.587,
+          "lat": 57.963,
+          "basis": "shaping"
+        },
+        {
+          "lon": -135.812,
+          "lat": 57.012,
+          "basis": "shaping"
+        },
+        {
+          "lon": -134.762,
+          "lat": 56.213,
+          "basis": "shaping"
+        },
+        {
+          "lon": -134.712,
+          "lat": 56.188,
+          "basis": "shaping"
+        },
+        {
+          "lon": -134.136,
+          "lat": 56.001,
+          "basis": "gazetteer",
+          "place": "Near Port Conclusion, Baranof Island",
+          "date": "1794-08-19",
+          "note": "The last boat parties returned and the survey of the coast was complete.",
+          "ref": "Vancouver Expedition, August 1794; position of nearby Cape Decision",
+          "source": "wpv",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -133.537,
+          "lat": 55.662,
+          "basis": "shaping"
+        },
+        {
+          "lon": -133.287,
+          "lat": 55.563,
+          "basis": "shaping"
+        },
+        {
+          "lon": -133.137,
+          "lat": 55.313,
+          "basis": "shaping"
+        },
+        {
+          "lon": -128.337,
+          "lat": 51.063,
+          "basis": "shaping"
+        },
+        {
+          "lon": -128.387,
+          "lat": 50.713,
+          "basis": "shaping"
+        },
+        {
+          "lon": -127.837,
+          "lat": 50.088,
+          "basis": "shaping"
+        },
+        {
+          "lon": -127.012,
+          "lat": 49.838,
+          "basis": "shaping"
+        },
+        {
+          "lon": -126.862,
+          "lat": 49.887,
+          "basis": "shaping"
+        },
+        {
+          "lon": -126.712,
+          "lat": 49.863,
+          "basis": "shaping"
+        },
+        {
+          "lon": -126.633,
+          "lat": 49.783,
+          "basis": "gazetteer",
+          "place": "Nootka Sound",
+          "date": "1794-09-02",
+          "ref": "Vancouver Expedition, 1794",
+          "source": "wpv",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -126.587,
+          "lat": 49.563,
+          "basis": "shaping"
+        },
+        {
+          "lon": -124.362,
+          "lat": 40.262,
+          "basis": "shaping"
+        },
+        {
+          "lon": -123.687,
+          "lat": 38.863,
+          "basis": "shaping"
+        },
+        {
+          "lon": -122.962,
+          "lat": 37.938,
+          "basis": "shaping"
+        },
+        {
+          "lon": -122.387,
+          "lat": 37.162,
+          "basis": "shaping"
+        },
+        {
+          "lon": -121.895,
+          "lat": 36.6,
+          "basis": "gazetteer",
+          "place": "Monterey",
+          "date": "1794-11-06",
+          "ref": "Vancouver Expedition, 1794",
+          "source": "wpv",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "wpv",
+      "waypoints": [
+        {
+          "lon": -121.895,
+          "lat": 36.6,
+          "basis": "gazetteer",
+          "place": "Monterey",
+          "date": "1794-12-02",
+          "ref": "Vancouver Expedition, 1794",
+          "source": "wpv",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -121.912,
+          "lat": 36.613,
+          "basis": "shaping"
+        },
+        {
+          "lon": -121.962,
+          "lat": 36.563,
+          "basis": "shaping"
+        },
+        {
+          "lon": -121.937,
+          "lat": 36.388,
+          "basis": "shaping"
+        },
+        {
+          "lon": -121.887,
+          "lat": 36.313,
+          "basis": "shaping"
+        },
+        {
+          "lon": -121.57,
+          "lat": 35.88,
+          "basis": "logged",
+          "date": "1794-12-03",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -121.73,
+          "lat": 35.48,
+          "basis": "logged",
+          "date": "1794-12-04",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -119.6,
+          "lat": 32.3,
+          "basis": "logged",
+          "date": "1794-12-06",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -118.47,
+          "lat": 30.23,
+          "basis": "logged",
+          "date": "1794-12-07",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -116.87,
+          "lat": 28.67,
+          "basis": "logged",
+          "date": "1794-12-08",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -115.12,
+          "lat": 27.85,
+          "basis": "logged",
+          "date": "1794-12-09",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -114.28,
+          "lat": 26.8,
+          "basis": "logged",
+          "date": "1794-12-10",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -113.48,
+          "lat": 26.02,
+          "basis": "logged",
+          "date": "1794-12-11",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -112.112,
+          "lat": 25.263,
+          "basis": "shaping"
+        },
+        {
+          "lon": -112.112,
+          "lat": 25.213,
+          "basis": "shaping"
+        },
+        {
+          "lon": -111.8,
+          "lat": 25.18,
+          "basis": "logged",
+          "date": "1794-12-12",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -112.112,
+          "lat": 25.213,
+          "basis": "shaping"
+        },
+        {
+          "lon": -112.137,
+          "lat": 25.287,
+          "basis": "shaping"
+        },
+        {
+          "lon": -112.162,
+          "lat": 25.313,
+          "basis": "shaping"
+        },
+        {
+          "lon": -112.337,
+          "lat": 25.138,
+          "basis": "shaping"
+        },
+        {
+          "lon": -112.337,
+          "lat": 24.787,
+          "basis": "shaping"
+        },
+        {
+          "lon": -112.087,
+          "lat": 24.537,
+          "basis": "shaping"
+        },
+        {
+          "lon": -111.712,
+          "lat": 24.313,
+          "basis": "shaping"
+        },
+        {
+          "lon": -110.98,
+          "lat": 23.7,
+          "basis": "logged",
+          "date": "1794-12-13",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -110.012,
+          "lat": 22.862,
+          "basis": "shaping"
+        },
+        {
+          "lon": -109.887,
+          "lat": 22.862,
+          "basis": "shaping"
+        },
+        {
+          "lon": -109.812,
+          "lat": 22.888,
+          "basis": "shaping"
+        },
+        {
+          "lon": -109.612,
+          "lat": 23.037,
+          "basis": "shaping"
+        },
+        {
+          "lon": -109.562,
+          "lat": 23.088,
+          "basis": "shaping"
+        },
+        {
+          "lon": -109.65,
+          "lat": 23.2,
+          "basis": "logged",
+          "date": "1794-12-14",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -108.65,
+          "lat": 22.22,
+          "basis": "logged",
+          "date": "1794-12-15",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -106.77,
+          "lat": 21.62,
+          "basis": "logged",
+          "date": "1794-12-16",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -105.42,
+          "lat": 21,
+          "basis": "logged",
+          "date": "1794-12-18",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -105.712,
+          "lat": 20.487,
+          "basis": "shaping"
+        },
+        {
+          "lon": -105.712,
+          "lat": 20.388,
+          "basis": "shaping"
+        },
+        {
+          "lon": -105.512,
+          "lat": 19.963,
+          "basis": "shaping"
+        },
+        {
+          "lon": -105.387,
+          "lat": 19.813,
+          "basis": "shaping"
+        },
+        {
+          "lon": -105.05,
+          "lat": 19.25,
+          "basis": "logged",
+          "date": "1794-12-19",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -103.9,
+          "lat": 18.33,
+          "basis": "logged",
+          "date": "1794-12-20",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -103.58,
+          "lat": 17.93,
+          "basis": "logged",
+          "date": "1794-12-21",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -104.72,
+          "lat": 17.83,
+          "basis": "logged",
+          "date": "1794-12-22",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -103.53,
+          "lat": 17.6,
+          "basis": "logged",
+          "date": "1794-12-23",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -101.4,
+          "lat": 15.18,
+          "basis": "logged",
+          "date": "1794-12-26",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -100.62,
+          "lat": 14.65,
+          "basis": "logged",
+          "date": "1794-12-28",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -100.07,
+          "lat": 14.13,
+          "basis": "logged",
+          "date": "1794-12-30",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -98.57,
+          "lat": 13.3,
+          "basis": "logged",
+          "date": "1795-01-01",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -97.85,
+          "lat": 12.55,
+          "basis": "logged",
+          "date": "1795-01-02",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -97.43,
+          "lat": 11.67,
+          "basis": "logged",
+          "date": "1795-01-03",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -97.6,
+          "lat": 10.47,
+          "basis": "logged",
+          "date": "1795-01-04",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -94.63,
+          "lat": 9.45,
+          "basis": "logged",
+          "date": "1795-01-05",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -92.5,
+          "lat": 7.25,
+          "basis": "logged",
+          "date": "1795-01-08",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -91.47,
+          "lat": 6.78,
+          "basis": "logged",
+          "date": "1795-01-11",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -91.23,
+          "lat": 7,
+          "basis": "logged",
+          "date": "1795-01-12",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -90.18,
+          "lat": 6.38,
+          "basis": "logged",
+          "date": "1795-01-13",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -89.73,
+          "lat": 5.62,
+          "basis": "logged",
+          "date": "1795-01-14",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -89.58,
+          "lat": 5.77,
+          "basis": "logged",
+          "date": "1795-01-15",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -89.03,
+          "lat": 5.97,
+          "basis": "logged",
+          "date": "1795-01-16",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -88.05,
+          "lat": 5.77,
+          "basis": "logged",
+          "date": "1795-01-17",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -87.75,
+          "lat": 5.55,
+          "basis": "logged",
+          "date": "1795-01-18",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -87.82,
+          "lat": 5.23,
+          "basis": "logged",
+          "date": "1795-01-19",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -87.15,
+          "lat": 5.27,
+          "basis": "logged",
+          "date": "1795-01-20",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -86.95,
+          "lat": 5.18,
+          "basis": "logged",
+          "date": "1795-01-21",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -87.061,
+          "lat": 5.528,
+          "basis": "gazetteer",
+          "place": "Cocos Island",
+          "date": "1795-01-24",
+          "ref": "Vancouver Expedition, 1795",
+          "source": "wpv",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -86.7,
+          "lat": 4.72,
+          "basis": "logged",
+          "date": "1795-01-28",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -86.65,
+          "lat": 3.48,
+          "basis": "logged",
+          "date": "1795-01-29",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -87.37,
+          "lat": 2.58,
+          "basis": "logged",
+          "date": "1795-01-30",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -87.25,
+          "lat": 2.18,
+          "basis": "logged",
+          "date": "1795-01-31",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -88.73,
+          "lat": 1.52,
+          "basis": "logged",
+          "date": "1795-02-01",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -90.862,
+          "lat": -0.662,
+          "basis": "shaping"
+        },
+        {
+          "lon": -90.887,
+          "lat": -0.662,
+          "basis": "shaping"
+        },
+        {
+          "lon": -91.023,
+          "lat": -0.761,
+          "basis": "gazetteer",
+          "place": "Off Isabela, Galápagos",
+          "date": "1795-02-06",
+          "ref": "Vancouver Expedition, 1795",
+          "source": "wpv",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -90.887,
+          "lat": -0.662,
+          "basis": "shaping"
+        },
+        {
+          "lon": -90.387,
+          "lat": -0.463,
+          "basis": "shaping"
+        },
+        {
+          "lon": -87.67,
+          "lat": 0.12,
+          "basis": "logged",
+          "date": "1795-02-07",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -87.93,
+          "lat": -0.73,
+          "basis": "logged",
+          "date": "1795-02-09",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -88.58,
+          "lat": -1.4,
+          "basis": "logged",
+          "date": "1795-02-10",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -89.27,
+          "lat": -2.53,
+          "basis": "logged",
+          "date": "1795-02-12",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -89.6,
+          "lat": -2.88,
+          "basis": "logged",
+          "date": "1795-02-13",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -90.8,
+          "lat": -3.4,
+          "basis": "logged",
+          "date": "1795-02-14",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -92,
+          "lat": -4.2,
+          "basis": "logged",
+          "date": "1795-02-15",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -96.08,
+          "lat": -8.18,
+          "basis": "logged",
+          "date": "1795-02-18",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -97.58,
+          "lat": -9.8,
+          "basis": "logged",
+          "date": "1795-02-19",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -98.53,
+          "lat": -11.13,
+          "basis": "logged",
+          "date": "1795-02-20",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -99.47,
+          "lat": -12.72,
+          "basis": "logged",
+          "date": "1795-02-21",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -100.18,
+          "lat": -14.47,
+          "basis": "logged",
+          "date": "1795-02-22",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -100.98,
+          "lat": -16.05,
+          "basis": "logged",
+          "date": "1795-02-23",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -101.22,
+          "lat": -17.58,
+          "basis": "logged",
+          "date": "1795-02-24",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -100.68,
+          "lat": -19.93,
+          "basis": "logged",
+          "date": "1795-02-26",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -100.25,
+          "lat": -20.87,
+          "basis": "logged",
+          "date": "1795-02-27",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -99.58,
+          "lat": -23.4,
+          "basis": "logged",
+          "date": "1795-03-01",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -97.72,
+          "lat": -24.5,
+          "basis": "logged",
+          "date": "1795-03-02",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -96.3,
+          "lat": -25.73,
+          "basis": "logged",
+          "date": "1795-03-03",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -95.83,
+          "lat": -26.75,
+          "basis": "logged",
+          "date": "1795-03-04",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -96.13,
+          "lat": -27.8,
+          "basis": "logged",
+          "date": "1795-03-05",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -96.95,
+          "lat": -28.83,
+          "basis": "logged",
+          "date": "1795-03-06",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -94.52,
+          "lat": -28.88,
+          "basis": "logged",
+          "date": "1795-03-08",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -95.87,
+          "lat": -30.02,
+          "basis": "logged",
+          "date": "1795-03-10",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -94.63,
+          "lat": -30.4,
+          "basis": "logged",
+          "date": "1795-03-11",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -94.32,
+          "lat": -30.68,
+          "basis": "logged",
+          "date": "1795-03-12",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -93.53,
+          "lat": -31.88,
+          "basis": "logged",
+          "date": "1795-03-13",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -90.43,
+          "lat": -33.22,
+          "basis": "logged",
+          "date": "1795-03-14",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -87.63,
+          "lat": -33.25,
+          "basis": "logged",
+          "date": "1795-03-15",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -84.9,
+          "lat": -33.67,
+          "basis": "logged",
+          "date": "1795-03-16",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -82.25,
+          "lat": -33.43,
+          "basis": "logged",
+          "date": "1795-03-17",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -79.98,
+          "lat": -33.83,
+          "basis": "logged",
+          "date": "1795-03-18",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -77.72,
+          "lat": -33.7,
+          "basis": "logged",
+          "date": "1795-03-19",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -71.612,
+          "lat": -32.987,
+          "basis": "shaping"
+        },
+        {
+          "lon": -71.62,
+          "lat": -33.046,
+          "basis": "gazetteer",
+          "place": "Valparaíso",
+          "date": "1795-04-01",
+          "note": "The battered ships stopped for repairs.",
+          "ref": "Vancouver Expedition, 1795",
+          "source": "wpv",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -71.662,
+          "lat": -33.012,
+          "basis": "shaping"
+        },
+        {
+          "lon": -75.73,
+          "lat": -32.68,
+          "basis": "logged",
+          "date": "1795-05-07",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -77.25,
+          "lat": -32.8,
+          "basis": "logged",
+          "date": "1795-05-08",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -77.58,
+          "lat": -33.68,
+          "basis": "logged",
+          "date": "1795-05-09",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -77.4,
+          "lat": -34.83,
+          "basis": "logged",
+          "date": "1795-05-10",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -78.12,
+          "lat": -35.38,
+          "basis": "logged",
+          "date": "1795-05-11",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -79.48,
+          "lat": -36.85,
+          "basis": "logged",
+          "date": "1795-05-12",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -80.82,
+          "lat": -38,
+          "basis": "logged",
+          "date": "1795-05-13",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -81,
+          "lat": -39.68,
+          "basis": "logged",
+          "date": "1795-05-14",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -79.73,
+          "lat": -41.23,
+          "basis": "logged",
+          "date": "1795-05-15",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -79.13,
+          "lat": -43.83,
+          "basis": "logged",
+          "date": "1795-05-17",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -79.13,
+          "lat": -45.25,
+          "basis": "logged",
+          "date": "1795-05-18",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -78.55,
+          "lat": -47.9,
+          "basis": "logged",
+          "date": "1795-05-19",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -78.55,
+          "lat": -49.8,
+          "basis": "logged",
+          "date": "1795-05-20",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -78.82,
+          "lat": -50.83,
+          "basis": "logged",
+          "date": "1795-05-21",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -78.28,
+          "lat": -51.9,
+          "basis": "logged",
+          "date": "1795-05-22",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -78.15,
+          "lat": -52.62,
+          "basis": "logged",
+          "date": "1795-05-23",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -76.7,
+          "lat": -54.8,
+          "basis": "logged",
+          "date": "1795-05-24",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -73.45,
+          "lat": -56.07,
+          "basis": "logged",
+          "date": "1795-05-25",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -70.3,
+          "lat": -57.13,
+          "basis": "logged",
+          "date": "1795-05-26",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -67.9,
+          "lat": -56.63,
+          "basis": "logged",
+          "date": "1795-05-27",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -65.67,
+          "lat": -56.95,
+          "basis": "logged",
+          "date": "1795-05-28",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -63.13,
+          "lat": -56.33,
+          "basis": "logged",
+          "date": "1795-05-29",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -60.55,
+          "lat": -55.47,
+          "basis": "logged",
+          "date": "1795-05-30",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -58.78,
+          "lat": -53.57,
+          "basis": "logged",
+          "date": "1795-05-31",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -55.72,
+          "lat": -52.73,
+          "basis": "logged",
+          "date": "1795-06-01",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -52.55,
+          "lat": -47.77,
+          "basis": "logged",
+          "date": "1795-06-03",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -50.35,
+          "lat": -46.27,
+          "basis": "logged",
+          "date": "1795-06-04",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -47.42,
+          "lat": -45.6,
+          "basis": "logged",
+          "date": "1795-06-05",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -46,
+          "lat": -45,
+          "basis": "logged",
+          "date": "1795-06-06",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -45.07,
+          "lat": -43.17,
+          "basis": "logged",
+          "date": "1795-06-07",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -42.4,
+          "lat": -40.33,
+          "basis": "logged",
+          "date": "1795-06-09",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -40.77,
+          "lat": -39.28,
+          "basis": "logged",
+          "date": "1795-06-10",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -38.8,
+          "lat": -38.28,
+          "basis": "logged",
+          "date": "1795-06-11",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -36.43,
+          "lat": -36.75,
+          "basis": "logged",
+          "date": "1795-06-12",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -28.22,
+          "lat": -35.72,
+          "basis": "logged",
+          "date": "1795-06-15",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -24.53,
+          "lat": -35.83,
+          "basis": "logged",
+          "date": "1795-06-16",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -12.83,
+          "lat": -34.63,
+          "basis": "logged",
+          "date": "1795-06-20",
+          "ref": "Vancouver, vol. 6, noon position for 20 June 1795",
+          "source": "v6"
+        },
+        {
+          "lon": -8.75,
+          "lat": -32.05,
+          "basis": "logged",
+          "date": "1795-06-22",
+          "ref": "Vancouver, vol. 6, noon position for 22 June 1795",
+          "source": "v6"
+        },
+        {
+          "lon": -9.98,
+          "lat": -31.67,
+          "basis": "logged",
+          "date": "1795-06-23",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -9.22,
+          "lat": -31.67,
+          "basis": "logged",
+          "date": "1795-06-24",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -7.42,
+          "lat": -30.93,
+          "basis": "logged",
+          "date": "1795-06-25",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -6.17,
+          "lat": -28.42,
+          "basis": "logged",
+          "date": "1795-06-26",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -5.75,
+          "lat": -25.75,
+          "basis": "logged",
+          "date": "1795-06-27",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -5.98,
+          "lat": -22.33,
+          "basis": "logged",
+          "date": "1795-06-29",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -6.23,
+          "lat": -20.57,
+          "basis": "logged",
+          "date": "1795-06-30",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": -5.812,
+          "lat": -15.987,
+          "basis": "shaping"
+        },
+        {
+          "lon": -5.762,
+          "lat": -15.937,
+          "basis": "shaping"
+        },
+        {
+          "lon": -5.738,
+          "lat": -15.937,
+          "basis": "shaping"
+        },
+        {
+          "lon": -5.715,
+          "lat": -15.965,
+          "basis": "gazetteer",
+          "place": "Saint Helena",
+          "date": "1795-07-03",
+          "ref": "Vancouver Expedition, 1795",
+          "source": "wpv",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -5.738,
+          "lat": -15.937,
+          "basis": "shaping"
+        },
+        {
+          "lon": -21.583,
+          "lat": 0,
+          "basis": "logged",
+          "date": "1795-08-25",
+          "ref": "Vancouver, Voyage, vol. 6, 25 August 1795, crossing the equator",
+          "source": "v6"
+        },
+        {
+          "lon": -25.387,
+          "lat": 17.138,
+          "basis": "shaping"
+        },
+        {
+          "lon": -32,
+          "lat": 40.2,
+          "basis": "logged",
+          "note": "Position read from a scanned page.",
+          "ref": "Vancouver, Voyage, vol. 6, September 1795",
+          "source": "v6"
+        },
+        {
+          "lon": -9.488,
+          "lat": 52.613,
+          "basis": "shaping"
+        },
+        {
+          "lon": -9.287,
+          "lat": 52.613,
+          "basis": "shaping"
+        },
+        {
+          "lon": -9.3,
+          "lat": 52.583,
+          "basis": "gazetteer",
+          "place": "Shannon estuary",
+          "date": "1795-09-13",
+          "note": "Vancouver left the ship and went on to London.",
+          "ref": "Vancouver, Voyage, vol. 6, September 1795",
+          "source": "v6",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    }
+  ]
+}

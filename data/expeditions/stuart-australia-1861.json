@@ -1,0 +1,812 @@
+{
+  "id": "stuart-australia-1861",
+  "name": "Stuart's crossing of Australia",
+  "leader": "John McDouall Stuart",
+  "people": [
+    {
+      "name": "William Kekwick",
+      "role": "Second in command"
+    },
+    {
+      "name": "Francis Thring",
+      "role": "Third officer, who often scouted for water"
+    },
+    {
+      "name": "William Patrick Auld",
+      "role": "Assistant"
+    },
+    {
+      "name": "Frederick Waterhouse",
+      "role": "Naturalist"
+    }
+  ],
+  "ships": [],
+  "startYear": 1861,
+  "endYear": 1862,
+  "regions": [
+    "oceania"
+  ],
+  "summary": "On his sixth expedition, John McDouall Stuart set out from Adelaide to cross Australia from south to north after several earlier tries. His small party travelled with horses through the country of many Aboriginal peoples, among them the Arrernte, Warumungu, Jawoyn, Dagoman and Wardaman, and reached the sea at Van Diemen Gulf in July 1862. Some meetings were peaceful; in others spears and boomerangs were met with gunfire.",
+  "outcome": "The party raised a flag on the north coast, and all ten who reached it came home. Stuart was so ill that he was carried between two horses for part of the way back, and he never fully recovered. His route helped open the way for the overland telegraph and for settlers on Aboriginal land.",
+  "photo": {
+    "caption": "Members of the 1861–62 party, photographed after their return.",
+    "by": "Unknown photographer",
+    "licence": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Stuart_Expedition_1861-1862(GN00888).jpg",
+    "width": 554,
+    "height": 603,
+    "focus": 24
+  },
+  "sources": [
+    {
+      "id": "j",
+      "title": "Stuart, Explorations in Australia (journals, ed. Hardman), Project Gutenberg 8911",
+      "url": "https://www.gutenberg.org/ebooks/8911",
+      "licence": "Public domain"
+    },
+    {
+      "id": "wps",
+      "title": "Wikipedia: John McDouall Stuart (facts only, no text copied)",
+      "url": "https://en.wikipedia.org/wiki/John_McDouall_Stuart",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "wpt",
+      "title": "Wikipedia: Tennant Creek (facts only, no text copied)",
+      "url": "https://en.wikipedia.org/wiki/Tennant_Creek",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "wpa",
+      "title": "Wikipedia: Alice Springs (facts only, no text copied)",
+      "url": "https://en.wikipedia.org/wiki/Alice_Springs",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "wpk",
+      "title": "Wikipedia: Katherine, Northern Territory (facts only, no text copied)",
+      "url": "https://en.wikipedia.org/wiki/Katherine%2C_Northern_Territory",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "wikidata",
+      "title": "Wikidata, coordinate locations (P625)",
+      "url": "https://www.wikidata.org/",
+      "licence": "CC0 1.0"
+    }
+  ],
+  "legs": [
+    {
+      "id": "south",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "j",
+      "waypoints": [
+        {
+          "lon": 138.6,
+          "lat": -34.928,
+          "basis": "gazetteer",
+          "place": "Adelaide",
+          "date": "1861-10-26",
+          "note": "The expedition left the city; Stuart, injured by a horse, caught up weeks later.",
+          "ref": "Journal, note left at the north coast",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 138.578,
+          "lat": -30.99,
+          "basis": "gazetteer",
+          "place": "Moolooloo",
+          "date": "1861-12-20",
+          "ref": "Journal, 20 December 1861",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 137.505,
+          "lat": -29.745,
+          "basis": "gazetteer",
+          "place": "Finniss Springs",
+          "date": "1861-12-29",
+          "ref": "Journal, 29 December 1861",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 137.033,
+          "lat": -29.717,
+          "basis": "gazetteer",
+          "place": "Chambers Creek",
+          "date": "1862-01-08",
+          "ref": "Wikipedia, John McDouall Stuart",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 136.075,
+          "lat": -28.484,
+          "basis": "gazetteer",
+          "place": "Mount Margaret",
+          "date": "1862-01-21",
+          "ref": "Journal, editor's account: left Mr. Levi's station on 21 January 1862; the entry of 20 June 1862 places the station at Mount Margaret",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 134.225,
+          "lat": -25.467,
+          "basis": "gazetteer",
+          "place": "Marchant Springs",
+          "date": "1862-02-15",
+          "ref": "Journal, editor's account",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 134.16,
+          "lat": -25.019,
+          "basis": "gazetteer",
+          "place": "Hugh River",
+          "date": "1862-02-23",
+          "ref": "Journal, 23 February 1862",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 133.417,
+          "lat": -24.017,
+          "basis": "gazetteer",
+          "place": "Waterhouse Range",
+          "date": "1862-02-25",
+          "note": "Men set fire to the grass and three barred the way with spears; the party fired warning shots.",
+          "ref": "Journal, 25 February 1862",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 133.085,
+          "lat": -23.465,
+          "basis": "gazetteer",
+          "place": "Mount Hay",
+          "date": "1862-03-05",
+          "note": "Armed men came at the party twice and were driven off by rifle fire.",
+          "ref": "Journal, 5 March 1862",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 132.957,
+          "lat": -22.93,
+          "basis": "gazetteer",
+          "place": "Mount Harris",
+          "date": "1862-03-05",
+          "ref": "Journal, 5 March 1862",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 133.45,
+          "lat": -21.9,
+          "basis": "gazetteer",
+          "place": "Central Mount Stuart",
+          "date": "1862-03-12",
+          "note": "They passed the mountain Stuart had earlier named as marking the centre of the continent.",
+          "ref": "Journal, 12 March 1862",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "north",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "j",
+      "waypoints": [
+        {
+          "lon": 133.45,
+          "lat": -21.9,
+          "basis": "gazetteer",
+          "place": "Central Mount Stuart",
+          "date": "1862-03-12",
+          "ref": "Journal, 12 March 1862",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 133.857,
+          "lat": -20.169,
+          "basis": "gazetteer",
+          "place": "Bonney Creek",
+          "date": "1862-03",
+          "ref": "Journal, editor's account",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 134.146,
+          "lat": -19.015,
+          "basis": "gazetteer",
+          "place": "Attack Creek",
+          "date": "1862-03-28",
+          "ref": "Journal, 28 March 1862",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 133.633,
+          "lat": -18.55,
+          "basis": "gazetteer",
+          "place": "Tomkinson Creek",
+          "date": "1862-03-31",
+          "ref": "Journal, editor's account",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 133.527,
+          "lat": -18.184,
+          "basis": "gazetteer",
+          "place": "Gleeson Creek",
+          "date": "1862-04-03",
+          "ref": "Journal, editor's account",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 133.4,
+          "lat": -17.367,
+          "basis": "gazetteer",
+          "place": "Newcastle Waters",
+          "date": "1862-04-05",
+          "note": "They rested and then spent weeks searching for water towards the north.",
+          "ref": "Journal, 5 April 1862",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 133.365,
+          "lat": -16.927,
+          "basis": "gazetteer",
+          "place": "Frew's water hole",
+          "date": "1862-04-16",
+          "ref": "Journal, 16 April 1862",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 133.283,
+          "lat": -17.104,
+          "basis": "gazetteer",
+          "place": "Howell Ponds",
+          "date": "1862-04-17",
+          "ref": "Journal, 17 April 1862",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 133.365,
+          "lat": -16.927,
+          "basis": "gazetteer",
+          "place": "Frew's water hole",
+          "date": "1862-05-16",
+          "ref": "Journal, 16 May 1862",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 133.325,
+          "lat": -16.46,
+          "basis": "gazetteer",
+          "place": "Auld's Chain of Ponds",
+          "date": "1862-05-21",
+          "ref": "Journal, 21 May 1862",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 133.369,
+          "lat": -16.253,
+          "basis": "gazetteer",
+          "place": "Daly Waters",
+          "date": "1862-05-28",
+          "note": "Finding this water let the party push on to the north.",
+          "ref": "Journal, 28 May 1862",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 133.667,
+          "lat": -15.883,
+          "basis": "gazetteer",
+          "place": "Purdie Ponds",
+          "date": "1862-06-12",
+          "ref": "Journal, 12 June 1862",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 133.74,
+          "lat": -15.256,
+          "basis": "derived",
+          "date": "1862-06-20",
+          "note": "Stuart's latitude; longitude estimated on a line between Purdie Ponds and the Strangways River.",
+          "ref": "Journal, 20 June 1862"
+        },
+        {
+          "lon": 133.79,
+          "lat": -14.851,
+          "basis": "gazetteer",
+          "place": "Strangways River",
+          "date": "1862-06-25",
+          "ref": "Journal, 25 June 1862",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 133.38,
+          "lat": -14.791,
+          "basis": "derived",
+          "place": "Roper River",
+          "date": "1862-06-27",
+          "note": "Near the Roper a horse was bogged; it was killed and dried for meat. Position: his latitude, longitude estimated between the Strangways River and the Chambers River.",
+          "ref": "Journal, 27 June 1862",
+          "stop": true
+        },
+        {
+          "lon": 133.461,
+          "lat": -14.803,
+          "basis": "gazetteer",
+          "place": "Chambers River",
+          "date": "1862-07-01",
+          "ref": "Journal, 1 July 1862",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 133.033,
+          "lat": -14.467,
+          "basis": "gazetteer",
+          "place": "Waterhouse River",
+          "date": "1862-07-06",
+          "ref": "Journal, 6 July 1862",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 132.52,
+          "lat": -13.975,
+          "basis": "derived",
+          "date": "1862-07-08",
+          "note": "Stuart's latitude; longitude estimated on a line between the Waterhouse River and the Mary River.",
+          "ref": "Journal, 8 July 1862"
+        },
+        {
+          "lon": 132.45,
+          "lat": -13.903,
+          "basis": "derived",
+          "place": "Katherine River",
+          "date": "1862-07-09",
+          "note": "They crossed the Katherine River. Position: his latitude, longitude estimated between the Waterhouse River and the Mary River.",
+          "ref": "Journal, 9 July 1862"
+        },
+        {
+          "lon": 132.17,
+          "lat": -13.64,
+          "basis": "derived",
+          "date": "1862-07-11",
+          "note": "Stuart's latitude; longitude estimated on a line between the Waterhouse River and the Mary River.",
+          "ref": "Journal, 11 July 1862"
+        },
+        {
+          "lon": 132.133,
+          "lat": -13.6,
+          "basis": "gazetteer",
+          "place": "Mary River",
+          "date": "1862-07-12",
+          "ref": "Journal, 12 July 1862",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 131.86,
+          "lat": -13.123,
+          "basis": "derived",
+          "date": "1862-07-16",
+          "note": "Stuart's latitude; longitude estimated on a line between the Mary River and Anna Creek.",
+          "ref": "Journal, 16 July 1862"
+        },
+        {
+          "lon": 131.591,
+          "lat": -12.639,
+          "basis": "gazetteer",
+          "place": "Anna Creek",
+          "date": "1862-07-20",
+          "ref": "Journal, 20 July 1862",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 131.902,
+          "lat": -12.233,
+          "basis": "gazetteer",
+          "place": "Thring Creek",
+          "date": "1862-07-24",
+          "ref": "Journal, 24 July 1862",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 131.883,
+          "lat": -12.217,
+          "basis": "gazetteer",
+          "place": "Van Diemen Gulf",
+          "date": "1862-07-24",
+          "note": "Stuart washed his face and hands in the sea; next day they raised a flag nearby.",
+          "ref": "Journal, 24 July 1862",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "return",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "j",
+      "waypoints": [
+        {
+          "lon": 131.883,
+          "lat": -12.217,
+          "basis": "gazetteer",
+          "place": "Van Diemen Gulf",
+          "date": "1862-07-26",
+          "ref": "Journal, 26 July 1862",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 131.902,
+          "lat": -12.233,
+          "basis": "gazetteer",
+          "place": "Thring Creek",
+          "date": "1862-07-27",
+          "ref": "Journal, 27 July 1862",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 132.133,
+          "lat": -13.6,
+          "basis": "gazetteer",
+          "place": "Mary River",
+          "date": "1862-08-01",
+          "ref": "Journal, 1 August 1862",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 133.033,
+          "lat": -14.467,
+          "basis": "gazetteer",
+          "place": "Waterhouse River",
+          "date": "1862-08-07",
+          "ref": "Journal, 7 August 1862",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 133.461,
+          "lat": -14.803,
+          "basis": "gazetteer",
+          "place": "Chambers River",
+          "date": "1862-08-09",
+          "ref": "Journal, 9 August 1862",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 133.79,
+          "lat": -14.851,
+          "basis": "gazetteer",
+          "place": "Strangways River",
+          "date": "1862-08-19",
+          "ref": "Journal, 19 August 1862",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 133.667,
+          "lat": -15.883,
+          "basis": "gazetteer",
+          "place": "Purdie Ponds",
+          "date": "1862-08-24",
+          "ref": "Journal, 24 August 1862",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 133.369,
+          "lat": -16.253,
+          "basis": "gazetteer",
+          "place": "Daly Waters",
+          "date": "1862-08-26",
+          "ref": "Journal, 26 August 1862",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 133.4,
+          "lat": -17.367,
+          "basis": "gazetteer",
+          "place": "Newcastle Waters",
+          "date": "1862-08-31",
+          "ref": "Journal, 31 August 1862",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 133.567,
+          "lat": -17.761,
+          "basis": "gazetteer",
+          "place": "Lawson Creek",
+          "date": "1862-09-03",
+          "ref": "Journal, 3 September 1862",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 133.587,
+          "lat": -17.936,
+          "basis": "gazetteer",
+          "place": "Hawker Creek",
+          "date": "1862-09-04",
+          "ref": "Journal, 4 September 1862",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 133.483,
+          "lat": -18.233,
+          "basis": "gazetteer",
+          "place": "Hunter Creek",
+          "date": "1862-09-06",
+          "ref": "Journal, 6 September 1862",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 133.474,
+          "lat": -18.313,
+          "basis": "gazetteer",
+          "place": "Burke Creek",
+          "date": "1862-09-07",
+          "ref": "Journal, 7 September 1862",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 134.2,
+          "lat": -18.883,
+          "basis": "gazetteer",
+          "place": "Morphett Creek",
+          "date": "1862-09-13",
+          "ref": "Journal, 13 September 1862",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 134.146,
+          "lat": -19.015,
+          "basis": "gazetteer",
+          "place": "Attack Creek",
+          "date": "1862-09-14",
+          "ref": "Journal, 14 September 1862",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 134.183,
+          "lat": -19.133,
+          "basis": "gazetteer",
+          "place": "Hayward Creek",
+          "date": "1862-09-16",
+          "ref": "Journal, 16 September 1862",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 134.2,
+          "lat": -19.633,
+          "basis": "gazetteer",
+          "place": "McDouall Range",
+          "date": "1862-09-17",
+          "ref": "Journal, 17 September 1862",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 134.462,
+          "lat": -20.304,
+          "basis": "gazetteer",
+          "place": "Murchison Range",
+          "date": "1862-09-18",
+          "ref": "Journal, 18 September 1862",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 133.857,
+          "lat": -20.169,
+          "basis": "gazetteer",
+          "place": "Bonney Creek",
+          "date": "1862-09-19",
+          "ref": "Journal, 19 September 1862",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 134.116,
+          "lat": -21.044,
+          "basis": "gazetteer",
+          "place": "Taylor Creek",
+          "date": "1862-09-30",
+          "ref": "Journal, 30 September 1862",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 133.45,
+          "lat": -21.9,
+          "basis": "gazetteer",
+          "place": "The centre",
+          "date": "1862-10-20",
+          "ref": "Journal, 20 October 1862",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 133.15,
+          "lat": -22.633,
+          "basis": "gazetteer",
+          "place": "Anna Reservoir",
+          "date": "1862-10-22",
+          "ref": "Journal, 22 October 1862",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 132.957,
+          "lat": -22.93,
+          "basis": "gazetteer",
+          "place": "Mount Harris",
+          "date": "1862-10-26",
+          "note": "Crippled by scurvy and unable to ride, Stuart was carried on a stretcher between two horses.",
+          "ref": "Journal, 26 October 1862",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 133.085,
+          "lat": -23.465,
+          "basis": "gazetteer",
+          "place": "Mount Hay",
+          "date": "1862-10-28",
+          "ref": "Journal, 28 October 1862",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 133.392,
+          "lat": -23.712,
+          "basis": "gazetteer",
+          "place": "Brinkley Bluff",
+          "date": "1862-11-02",
+          "ref": "Journal, 2 November 1862",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 133.449,
+          "lat": -23.975,
+          "basis": "gazetteer",
+          "place": "Owen Springs",
+          "date": "1862-11-04",
+          "ref": "Journal, 4 November 1862",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 133.833,
+          "lat": -24.933,
+          "basis": "gazetteer",
+          "place": "Pascoe Springs",
+          "date": "1862-11-07",
+          "ref": "Journal, 7 November 1862",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 134.105,
+          "lat": -25.074,
+          "basis": "gazetteer",
+          "place": "Sullivan Creek",
+          "date": "1862-11-09",
+          "ref": "Journal, 9 November 1862",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 134.217,
+          "lat": -25.233,
+          "basis": "gazetteer",
+          "place": "Polly Springs",
+          "date": "1862-11-11",
+          "ref": "Journal, 11 November 1862",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 134.225,
+          "lat": -25.467,
+          "basis": "gazetteer",
+          "place": "Marchant Springs",
+          "date": "1862-11-12",
+          "ref": "Journal, 12 November 1862",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 134.8,
+          "lat": -25.9,
+          "basis": "gazetteer",
+          "place": "Coglin Creek",
+          "date": "1862-11-14",
+          "ref": "Journal, 14 November 1862",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 134.986,
+          "lat": -26.392,
+          "basis": "gazetteer",
+          "place": "The Lindsay",
+          "date": "1862-11-15",
+          "ref": "Journal, 15 November 1862",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 134.65,
+          "lat": -26.583,
+          "basis": "gazetteer",
+          "place": "Bagot Range",
+          "date": "1862-11-18",
+          "ref": "Journal, 18 November 1862",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 135.296,
+          "lat": -26.664,
+          "basis": "gazetteer",
+          "place": "Hamilton River",
+          "date": "1862-11-19",
+          "ref": "Journal, 19 November 1862",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 136.075,
+          "lat": -28.484,
+          "basis": "gazetteer",
+          "place": "Mount Margaret",
+          "date": "1862-11-26",
+          "ref": "Journal, 26 November 1862",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 136.658,
+          "lat": -29.243,
+          "basis": "gazetteer",
+          "place": "Beresford Springs",
+          "date": "1862-12-03",
+          "ref": "Journal, 3 December 1862",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 137.033,
+          "lat": -29.717,
+          "basis": "gazetteer",
+          "place": "Chambers Creek",
+          "date": "1862-12-05",
+          "ref": "Journal, 5 December 1862",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 137.48,
+          "lat": -30.012,
+          "basis": "gazetteer",
+          "place": "Porter Hill",
+          "date": "1862-12-07",
+          "ref": "Journal, 7 December 1862",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 138.046,
+          "lat": -30.227,
+          "basis": "gazetteer",
+          "place": "Termination Hill",
+          "date": "1862-12-08",
+          "ref": "Journal, 8 December 1862",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 138.578,
+          "lat": -30.99,
+          "basis": "gazetteer",
+          "place": "Moolooloo",
+          "date": "1862-12-10",
+          "ref": "Journal, 10 December 1862",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 138.6,
+          "lat": -34.928,
+          "basis": "gazetteer",
+          "place": "Adelaide",
+          "date": "1862-12-18",
+          "note": "The party was back; Stuart wrote his report to the government.",
+          "ref": "Journal, letter dated Adelaide, 18 December 1862",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    }
+  ]
+}
