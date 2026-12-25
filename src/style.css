@@ -170,7 +170,8 @@ canvas:focus-visible { outline-offset: -4px; }
 .stops p { padding-bottom: 8px; font-size: 15px; }
 .people li, .sources li { padding: 3px 0; font-size: 15px; overflow-wrap: anywhere; }
 
-.page-link { display: inline-flex; align-items: center; margin-top: 14px; }
+.page-link { display: inline-flex; align-items: center; margin: 14px 24px 0 0; }
+.page-link + .page-link { margin-top: 0; }
 
 .tip, .chooser { position: fixed; z-index: 4; border-radius: 6px; background: var(--deep); }
 .tip { padding: 6px 10px; font-size: 15px; pointer-events: none; }

@@ -31,7 +31,7 @@ for (const lang of TRANSLATED) {
     expect(violations.map((v) => v.id)).toEqual([]);
     expect(await fits()).toBe(true);
 
-    await page.locator('.page-link').click();
+    await page.locator('.page-link').first().click();
     await expect(page.locator('main h1')).toBeVisible();
     await expect(page.locator('html')).toHaveAttribute('lang', lang);
     expect(await page.locator('main img').evaluate((i: HTMLImageElement) => i.decode().then(() => i.naturalWidth))).toBe(1200);

@@ -1,5 +1,6 @@
 import { eraOf } from '../data/eras.ts';
 import { formatDate, uncertainty } from '../data/format.ts';
+import { reportUrl } from '../data/report.ts';
 import { stopsByParty } from '../data/stops.ts';
 import type { Expedition, ExpeditionSummary } from '../data/types.ts';
 import { lang, t } from '../i18n.ts';
@@ -77,6 +78,7 @@ export class Details {
       h('ul', { class: 'sources' }, ...story.sources.map((s) =>
         h('li', {}, h('a', { href: s.url, target: '_blank', rel: 'noopener' }, s.title), [s.author && `, ${s.author}`, s.year && `, ${s.year}`, `. ${s.licence}.`].filter(Boolean).join('')))),
       h('a', { class: 'link page-link', href: `./expeditions/${story.id}/` }, t('Read this as a page')),
+      h('a', { class: 'link page-link', href: reportUrl(story, t), target: '_blank', rel: 'noopener' }, t('Spotted a mistake? Report it on GitHub')),
     );
     this.body.scrollTop = 0;
   }
