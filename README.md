@@ -20,7 +20,7 @@ npm run dev
 | `npm run e2e` | Browser tests in Chrome and WebKit; build first |
 | `npm run data` | Checks and compiles the expedition files |
 | `npm run basemap` | Rebuilds the land from Natural Earth |
-| `npm run social` | Redraws the preview image for shared links; run `npm run dev` first |
+| `npm run social` | Redraws the preview image and the route map of every expedition; run `npm run dev` first |
 
 Pushing to `main` builds the site and deploys it to GitHub Pages.
 

@@ -1,4 +1,5 @@
 import { expect, test } from '@playwright/test';
+import { angle, toVec } from '../src/geo/sphere.ts';
 import { MERCATOR_LIMIT } from '../src/data/types.ts';
 import { look, open, openWith, pixels, setAll } from './helpers.ts';
 
@@ -90,6 +91,34 @@ test('dashes keep their length from the equator to the pole', async ({ page }) =
   expect(Math.max(...counts) - Math.min(...counts)).toBeLessThanOrEqual(2);
   expect(counts[0]).toBeGreaterThan(12);
 });
+
+for (const [pole, zoom] of [[-90, 0], [90, 0], [-90, 3]] as const) {
+  test(`a drag at zoom ${zoom} goes on over the pole at ${pole}, with the grabbed place under the pointer`, async ({ page }) => {
+    await page.setViewportSize({ width: 800, height: 700 });
+    await openWith(page, [{ points: [[0, -60], [0, 60]] }]);
+    await look(page, [30, pole * (zoom ? 0.995 : 0.9)], zoom);
+    const state = (x: number, y: number) => page.evaluate(([x, y]) => {
+      const { map } = window.atlas;
+      const { lng, lat } = map.unproject([x, y]);
+      return { place: [lng, lat] as [number, number], lat: map.getCenter().lat, bearing: map.getBearing() };
+    }, [x, y]);
+    const step = Math.sign(pole) * 7;
+    let [x, y] = [430, 350 - step * 12];
+    await page.mouse.move(x, y);
+    await page.mouse.down();
+    let grabbed: [number, number] | undefined;
+    for (let i = 0; i < 26; i++) {
+      await page.mouse.move((x += 2), (y += step));
+      await page.evaluate(() => new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(r))));
+      if (i === 2) grabbed = (await state(x, y)).place;
+      if (grabbed) expect(angle(toVec((await state(x, y)).place), toVec(grabbed)) * (180 / Math.PI)).toBeLessThan(0.5);
+    }
+    const { lat, bearing } = await state(x, y);
+    await page.mouse.up();
+    expect(Math.abs(lat)).toBeLessThan(89);
+    expect(Math.abs(bearing)).toBeGreaterThan(90);
+  });
+}
 
 test('the flat map reaches both poles, true to distance along a meridian', async ({ page }) => {
   await openWith(page, [{ points: [[0, -60], [0, -90]] }, { certainty: 'approximate', points: [[20, 70], [20, 90]] }]);

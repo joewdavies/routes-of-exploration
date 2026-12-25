@@ -1,4 +1,4 @@
-import { readFileSync, readdirSync } from 'node:fs';
+import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import type { Plugin } from 'vite';
 import { eraOf } from '../src/data/eras.ts';
 import { formatDate, formatYears, uncertainty } from '../src/data/format.ts';
@@ -22,8 +22,12 @@ interface Page {
   /** Folder below the site root, with a trailing slash. */
   path: string;
   title: string;
+  /** In the browser tab and search results, if not the title with the name of the site. */
+  fullTitle?: string;
   description: string;
   body: Html;
+  /** Below the site root. */
+  image?: string;
   type?: string;
   data?: object;
 }
@@ -37,14 +41,16 @@ function render(page: Page, site: string, fonts: string[]): string {
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>${page.title} | Routes of Exploration</title>
+<title>${page.fullTitle ?? `${page.title} | Routes of Exploration`}</title>
 <meta name="description" content="${page.description}">
 <link rel="canonical" href="${site}${page.path}">
 <meta property="og:type" content="${page.type ?? 'website'}">
 <meta property="og:url" content="${site}${page.path}">
 <meta property="og:title" content="${page.title}">
 <meta property="og:description" content="${page.description}">
-<meta property="og:image" content="${site}social.png">
+<meta property="og:image" content="${site}${page.image ?? 'social.png'}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#08232a">
 <style>${raw(font + css)}</style>
@@ -65,15 +71,36 @@ function sourceItem(s: Expedition['sources'][number]): Html {
   return html`<li><a href="${s.url}">${s.title}</a>${[s.author, s.year].filter(Boolean).map((x) => html`, ${x!}`)}. ${s.licence}.</li>`;
 }
 
-function expeditionPage(e: Expedition, site: string): Page {
+/** Cuts a text between words. */
+const shorten = (text: string, length: number) => (text.length > length ? `${text.slice(0, length).replace(/[\s,;:–-]+\S*$/, '')}…` : text);
+
+/** Google shows about this many characters of a title and a description. */
+const [TITLE, DESCRIPTION] = [60, 160];
+
+/** Those most like it: the same leader first, then shared regions, then the nearest in time. */
+function related(e: Expedition, all: Expedition[]): Expedition[] {
+  const likeness = (o: Expedition) =>
+    (o.leader === e.leader ? 10 : 0) + o.regions.filter((r) => e.regions.includes(r)).length - Math.abs(o.startYear - e.startYear) / 1000;
+  return all.filter((o) => o !== e).sort((a, b) => likeness(b) - likeness(a)).slice(0, 4);
+}
+
+const linkTo = (e: Expedition, folder: string) =>
+  html`<li><a href="${folder}${e.id}/">${e.name}</a> <span class="quiet">${e.leader}, ${formatYears(e)}</span></li>`;
+
+function expeditionPage(e: Expedition, all: Expedition[], site: string): Page {
   const path = `expeditions/${e.id}/`;
   const note = uncertainty(e);
   const sentence = e.summary.match(/^.*?[.!?](?= [A-Z]|$)/)?.[0] ?? e.summary;
-  const description = `${e.name}, ${formatYears(e)}: route, stops and sources. ${sentence}`;
+  const image = `maps/${e.id}.jpg`;
+  if (!existsSync(`public/${image}`)) throw new Error(`public/${image} is missing: run "npm run social"`);
+  const title = `${e.name}: route map`;
+  const dated = `${title}, ${formatYears(e)}`;
   return {
     path,
     title: `${e.name}, ${formatYears(e)}`,
-    description: description.length > 300 ? `${description.slice(0, 297).replace(/\s+\S*$/, '')}…` : description,
+    fullTitle: dated.length > TITLE ? title : dated,
+    description: shorten(`Route map, stops and sources of ${e.name} (${formatYears(e)}). ${sentence}`, DESCRIPTION - 1),
+    image,
     type: 'article',
     data: {
       '@context': 'https://schema.org',
@@ -81,7 +108,8 @@ function expeditionPage(e: Expedition, site: string): Page {
       headline: e.name,
       description: sentence,
       url: `${site}${path}`,
-      image: `${site}social.png`,
+      image: `${site}${image}`,
+      author: { '@type': 'Person', name: 'Joseph Davies', url: new URL('/', site).href },
       inLanguage: 'en-GB',
       about: { '@type': 'Event', name: e.name, startDate: isoYear(e.startYear), endDate: isoYear(e.endYear), performer: e.leader.split(/, | and /).map((name) => ({ '@type': 'Person', name })) },
       isPartOf: { '@type': 'WebSite', name: 'Routes of Exploration', url: site },
@@ -90,6 +118,7 @@ function expeditionPage(e: Expedition, site: string): Page {
     body: html`<h1>${e.name}</h1>
 <p class="byline" style="--era:${eraOf(e.startYear).color}">${e.leader}, ${formatYears(e)}</p>
 <p>${e.summary}</p><p>${e.outcome}</p>
+<a href="../../?expedition=${e.id}"><img src="../../${image}" width="1200" height="630" alt="Map of the route of ${e.name}"></a>
 <p><a class="button" href="../../?expedition=${e.id}">See the route on the map</a></p>
 ${note ? html`<p class="quiet">On the map, some of the route is uncertain. ${note}</p>` : raw('')}
 ${e.ships.length > 0 ? html`<p><strong>${e.ships.length > 1 ? 'Ships' : 'Ship'}</strong> ${e.ships.join(', ')}</p>` : raw('')}
@@ -98,7 +127,9 @@ ${stopsByParty(e).map(({ party, stops }) => html`${party ? html`<h3>${party}</h3
 ${people(e)}
 <h2>Sources</h2>
 <ul>${e.sources.map(sourceItem)}</ul>
-<p><a href="../">All expeditions</a></p>`,
+<h2>Related expeditions</h2>
+<ul class="index">${related(e, all).map((o) => linkTo(o, '../'))}</ul>
+<p><a href="../">All ${all.length} expeditions</a></p>`,
   };
 }
 
@@ -108,10 +139,11 @@ const isoYear = (year: number) => (year < 0 ? `-${String(-year - 1).padStart(6, 
 const listPage = (all: Expedition[]): Page => ({
   path: 'expeditions/',
   title: 'All expeditions',
+  fullTitle: `${all.length} expeditions mapped | Routes of Exploration`,
   description: `${all.length} expeditions from the history of exploration, oldest first, each with its story, stops and sources.`,
   body: html`<h1>All expeditions</h1>
-<p>${all.length} journeys, oldest first. Each page has the story, the stops and the sources.</p>
-<ul class="index">${all.map((e) => html`<li><a href="${e.id}/">${e.name}</a> <span class="quiet">${e.leader}, ${formatYears(e)}</span></li>`)}</ul>`,
+<p>${all.length} journeys, oldest first. Each page has a map of the route, the story, the stops and the sources.</p>
+<ul class="index">${all.map((e) => linkTo(e, ''))}</ul>`,
 });
 
 function aboutPage(all: Expedition[]): Page {
@@ -158,7 +190,7 @@ export function pages(): Plugin {
   const all = () => {
     const records = readdirSync(DIR).map((f): Expedition => JSON.parse(readFileSync(`${DIR}/${f}`, 'utf8')));
     records.sort((a, b) => a.startYear - b.startYear);
-    return [...records.map((e) => expeditionPage(e, site)), listPage(records), aboutPage(records)];
+    return [...records.map((e) => expeditionPage(e, records, site)), listPage(records), aboutPage(records)];
   };
   return {
     name: 'pages',

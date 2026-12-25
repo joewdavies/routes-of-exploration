@@ -46,7 +46,7 @@ export class Browse {
         h('label', { for: 'search', class: 'visually-hidden' }, 'Search by explorer, expedition, ship or place'),
         this.input, this.filtersButton),
       this.summary,
-      h('div', { class: 'scroll' }, this.filters, this.list),
+      h('div', { class: 'scroll' }, this.filters, this.list, h('a', { class: 'link pages-link', href: './expeditions/' }, 'All expeditions as pages')),
     );
     this.summary.append(this.count, this.clear);
     this.showFilters(false);

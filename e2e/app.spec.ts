@@ -132,6 +132,17 @@ test.describe('map', () => {
     await expect(page.locator('.details h2')).toBeVisible();
   });
 
+  test('links lead from the map to a page with a picture for every expedition', async ({ page, request }) => {
+    await visit(page);
+    const count = (await titles(page)).length;
+    await page.getByRole('link', { name: 'All expeditions as pages' }).click();
+    const links = await page.locator('.index a').evaluateAll((all) => all.map((a) => (a as HTMLAnchorElement).href));
+    expect(links).toHaveLength(count);
+    await page.goto(links[0]);
+    const picture = await page.locator('main img').getAttribute('src');
+    expect((await request.get(new URL(picture!, links[0]).href)).headers()['content-type']).toBe('image/jpeg');
+  });
+
   test('without WebGL the list still works', async ({ page }) => {
     await page.addInitScript(() => {
       const original = HTMLCanvasElement.prototype.getContext;

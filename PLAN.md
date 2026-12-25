@@ -26,6 +26,8 @@ Single tracker for the project. Keep under a page; update at each handover.
   `GlobeRoutes` (custom WebGL layer) draws the rest beyond 85.05 and *all* dashed and dotted legs. Native dashes are
   measured in Mercator units, so on the globe they shrink towards the poles (to a quarter at 78 degrees).
 - **Style lives in one place**, `route-style.ts`, read by both renderers. The seam is tested pixel by pixel.
+- **Near the poles** (from 70 degrees) a drag rolls the globe freely, so it can cross the pole; elsewhere north stays up
+  (`src/geo/roll.ts`).
 - **Picking** is done on the CPU for both projections, nearest route first (`src/geo/pick.ts`).
 - **Style setup runs on every `style.load`**, because MapLibre drops custom layers and feature state when a WebGL
   context is lost and restored. `setProjection` and `setStatuses` are safe to call at any time.

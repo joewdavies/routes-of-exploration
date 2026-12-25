@@ -1,4 +1,5 @@
 import { describe, expect, it } from 'vitest';
+import { cameraOf, facing, roll, seen } from '../src/geo/roll.ts';
 import { oceanLines, oceanPoint } from '../src/geo/ocean.ts';
 import { flatToScreen, pick, toScreen, type GlobeView } from '../src/geo/pick.ts';
 import { buildRibbon, FLOATS_PER_VERTEX } from '../src/geo/ribbon.ts';
@@ -131,5 +132,27 @@ describe('ocean map', () => {
     expect(lines).toHaveLength(2);
     for (const [x, y] of [lines[0].at(-1)!, lines[1][0]]) expect(Math.min(x, y, 1 - x, 1 - y)).toBeCloseTo(0, 6);
     for (const line of lines) for (let i = 1; i < line.length; i++) expect(Math.hypot(line[i][0] - line[i - 1][0], line[i][1] - line[i - 1][1])).toBeLessThan(0.2);
+  });
+});
+
+describe('rolling the globe', () => {
+  it('goes from centre and bearing to axes and back', () => {
+    const { center, bearing } = cameraOf(facing([-150, -72], 35));
+    expect(center[0]).toBeCloseTo(-150);
+    expect(center[1]).toBeCloseTo(-72);
+    expect(bearing).toBeCloseTo(35);
+  });
+  it('keeps the grabbed place under the pointer', () => {
+    const axes = facing([20, -80], 0);
+    const place = toVec([60, -75]);
+    const to = seen(axes, toVec([-100, -78]));
+    seen(roll(axes, seen(axes, place), to), place).forEach((n, i) => expect(n).toBeCloseTo(to[i]));
+  });
+  it('comes out on the far side of the pole, turned round', () => {
+    const axes = facing([20, -80], 0);
+    const { center, bearing } = cameraOf(roll(axes, seen(axes, toVec([-160, -80])), [0, 0, 1]));
+    expect(center[0]).toBeCloseTo(-160);
+    expect(center[1]).toBeCloseTo(-80);
+    expect(Math.abs(bearing)).toBeCloseTo(180);
   });
 });

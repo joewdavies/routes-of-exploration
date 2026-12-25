@@ -16,3 +16,4 @@ li { margin: 6px 0; overflow-wrap: anywhere; }
 .index { padding: 0; list-style: none; }
 .index a { display: inline-block; padding: 9px 0; font-weight: 600; }
 .index li { margin: 0; }
+img { display: block; width: 100%; height: auto; margin: 24px 0 16px; border-radius: 6px; }

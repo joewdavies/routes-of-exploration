@@ -6,6 +6,7 @@ import { MERCATOR_LIMIT, type Routes } from '../data/types.ts';
 import { boundingCap, globeRadius, zoomForGlobeRadius } from '../geo/cap.ts';
 import { flatToScreen, pick, toScreen, type FlatView, type Pickable } from '../geo/pick.ts';
 import { PLANES, toLngLat, type Plane, type Projection } from '../geo/plane.ts';
+import { cameraOf, facing, roll, seen, type Facing } from '../geo/roll.ts';
 import { toVec, unwrap, type Vec3 } from '../geo/sphere.ts';
 import { GlobeRoutes } from './globe-routes.ts';
 import type { Status } from './route-style.ts';
@@ -23,6 +24,8 @@ const MAX_ZOOM = 9;
 const MAX_FIT_ZOOM = 6;
 /** In radians. Beyond this the ends of a route are too foreshortened to read. */
 const WIDEST_CAP = 1;
+/** Latitude from which a drag rolls the globe freely. MapLibre's own way starts to swing it round at 73 degrees. */
+const ROLL_FROM = 70;
 /** Pixels to leave beyond the edges of a flat map. */
 const NAME_ROOM = 45;
 const WORLD_COPIES = [-2, -1, 0, 1, 2];
@@ -30,6 +33,14 @@ const HOME: Position = [-28, 12];
 const FLAT_HOME: Position = [10, 0];
 /** How much of the shorter side of the screen the whole ocean map takes up. */
 const OCEAN_SHARE = 0.96;
+
+/** MapLibre's own limits, less the one that keeps a close view away from the poles: it draws nothing there, but we do. */
+function limitGlobe(center: LngLat, zoom: number): { center: LngLat; zoom: number } {
+  const lat = Math.max(-90, Math.min(90, center.lat));
+  // Zoom is counted at the latitude in view, so the same globe has a lower zoom near a pole.
+  const shift = Math.log2(Math.cos((Math.min(Math.abs(lat), MERCATOR_LIMIT) * Math.PI) / 180));
+  return { center: new LngLat(center.lng, lat), zoom: Math.max(shift, Math.min(MAX_ZOOM, zoom)) };
+}
 
 export class AtlasMap {
   readonly map: MapLibreMap;
@@ -48,6 +59,8 @@ export class AtlasMap {
   private readonly onGlobe: Pickable<Vec3>[];
   private readonly onPlane: Partial<Record<Projection, Pickable<[number, number]>[]>> = {};
   private ocean: LandFile | undefined;
+  /** The globe and the pointer at the last step of a drag. */
+  private dragged: { axes: Facing; at: Vec3 } | undefined;
   private wanted: Projection = 'globe';
   /** False until the style has loaded, and again after the WebGL context is lost. */
   private ready = false;
@@ -98,6 +111,8 @@ export class AtlasMap {
     this.map.on('resize', () => this.onResize());
     this.map.on('click', (e) => this.onPick(this.pick(e.point.x, e.point.y), e.point.x, e.point.y));
     this.map.on('movestart', (e) => e.originalEvent && this.onGrab());
+    this.map.on('dragstart', () => (this.dragged = undefined));
+    this.map.on('drag', (e) => e.originalEvent && this.rollNearPole(e.originalEvent));
     // Not MapLibre's mousemove: a tap sends one too, and no finger ever leaves to clear the name again.
     const canvas = this.map.getCanvas();
     canvas.addEventListener('pointermove', (e) => {
@@ -294,6 +309,30 @@ export class AtlasMap {
     return zoom + zoomForGlobeRadius(1, latitude, MERCATOR_LIMIT) - now;
   }
 
+  /**
+   * MapLibre keeps north up, so close to a pole a drag swings the globe round and ends at the pole. There, this lets
+   * the globe roll freely instead: the place under the pointer stays under it, on across the pole.
+   */
+  private rollNearPole(event: MouseEvent | TouchEvent): void {
+    const points = 'touches' in event ? [...event.touches] : [event];
+    // Two fingers also zoom and turn the map, which is best left to MapLibre.
+    if (this.plane || points.length !== 1) {
+      this.dragged = undefined;
+      return;
+    }
+    const { left, top } = this.map.getCanvas().getBoundingClientRect();
+    const { lng, lat } = this.map.getCenter();
+    const moved = facing([lng, lat], this.map.getBearing());
+    const under = this.map.unproject([points[0].clientX - left, points[0].clientY - top]);
+    const at = seen(moved, toVec([under.lng, under.lat]));
+    const last = this.dragged;
+    this.dragged = { axes: moved, at };
+    if (!last || Math.abs(lat) < ROLL_FROM) return;
+    this.dragged.axes = roll(last.axes, last.at, at);
+    const { center, bearing } = cameraOf(this.dragged.axes);
+    this.map.jumpTo({ center: center as [number, number], bearing });
+  }
+
   private move(center: Position, zoom: number, animate: boolean): void {
     if (!this.ready) {
       this.firstView = () => this.move(center, zoom, false);
@@ -341,7 +380,7 @@ export class AtlasMap {
     // The whole ocean map has to fit across a phone.
     this.map.setMinZoom(this.wanted === 'ocean' ? -2 : 0);
     // MapLibre would keep its whole Mercator square on screen, which is far taller than our map.
-    this.map.setTransformConstrain(plane ? (center, zoom) => this.limit(plane, center, zoom) : null);
+    this.map.setTransformConstrain(plane ? (center, zoom) => this.limit(plane, center, zoom) : limitGlobe);
   }
 
   private applyStatuses(): void {

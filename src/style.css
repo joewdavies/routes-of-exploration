@@ -125,6 +125,8 @@ canvas:focus-visible { outline-offset: -4px; }
 .list [data-id] { display: grid; grid-template-columns: 26px 1fr; column-gap: 14px; width: calc(100% + 16px); margin: 0 -8px; padding: 9px 8px; border-radius: 6px; }
 .list [data-id]:hover, .stops button:hover, .chooser button:hover { background: var(--sea); }
 .list .swatch { margin-top: 10px; }
+/* Search engines find the pages through this link; Safari's Tab key skips links, so the list itself stays buttons. */
+.pages-link { display: inline-flex; align-items: center; }
 .list .title { font-size: 17px; font-weight: 600; line-height: 1.3; }
 .list .meta, .list .reason { grid-column: 2; font-size: 15px; color: var(--quiet); }
 .list .reason { color: var(--text); }
