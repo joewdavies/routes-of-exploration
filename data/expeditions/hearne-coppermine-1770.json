@@ -71,12 +71,13 @@
           "coordSource": "wikidata"
         },
         {
-          "lon": -102.42,
-          "lat": 60.75,
-          "basis": "logged",
-          "place": "Island Lake",
+          "lon": -99.834,
+          "lat": 59.999,
+          "basis": "gazetteer",
+          "place": "Island Lake (Nueltin Lake)",
           "date": "1770-12-30",
-          "ref": "Hearne, Journey (Tyrrell ed. 1911), ch. III, footnote on Island Lake (Tyrrell's modern position)"
+          "ref": "Hearne, Journey (Tyrrell ed. 1911), ch. III and Tyrrell's footnote 47, which identifies it as Nueltin Lake",
+          "coordSource": "wikidata"
         },
         {
           "lon": -102.006,
@@ -181,9 +182,9 @@
           "lon": -113.068,
           "lat": 65.25,
           "basis": "gazetteer",
-          "place": "Thaye-chuck-gyed Lake, by Point Lake",
-          "date": "1771-09",
-          "ref": "Hearne, Journey (Tyrrell ed. 1911), ch. VII and Tyrrell's footnotes",
+          "place": "Point Lake",
+          "date": "1771-09-03",
+          "ref": "Hearne, Journey (Tyrrell ed. 1911), ch. VII, 3 September 1771",
           "coordSource": "wikidata"
         },
         {

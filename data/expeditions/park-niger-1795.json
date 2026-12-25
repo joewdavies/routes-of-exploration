@@ -290,24 +290,14 @@
           "coordSource": "osm"
         },
         {
-          "lon": -12.873,
-          "lat": 13.829,
+          "lon": -13.237,
+          "lat": 13.018,
           "basis": "gazetteer",
-          "place": "Baniserile (Bani Israël)",
-          "date": "1797-05-13",
-          "ref": "Park, Travels, vol. 2, 13 May 1797",
+          "place": "Crossing of the Neola Koba (Niokolo Koba)",
+          "date": "1797-05-29",
+          "ref": "Park, Travels, vol. 2, 28-29 May 1797",
           "source": "v2",
           "coordSource": "osm"
-        },
-        {
-          "lon": -13.667,
-          "lat": 13.769,
-          "basis": "gazetteer",
-          "place": "Tambacunda",
-          "date": "1797-05",
-          "ref": "Park, Travels, vol. 2, on the way to the Gambia",
-          "source": "v2",
-          "coordSource": "wikidata"
         },
         {
           "lon": -14.567,

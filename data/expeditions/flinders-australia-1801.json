@@ -1081,13 +1081,12 @@
           "source": "log"
         },
         {
-          "lon": 137.3,
-          "lat": -35.8,
-          "basis": "gazetteer",
-          "place": "Kangaroo Island",
-          "date": "1802-03",
-          "ref": "Flinders, A Voyage to Terra Australis, vol. 1, ch. VII",
-          "coordSource": "wikidata"
+          "lon": 137.975,
+          "lat": -35.717,
+          "basis": "logged",
+          "place": "Kangaroo Head, Kangaroo Island",
+          "date": "1802-03-22",
+          "ref": "Flinders, A Voyage to Terra Australis, vol. 1, ch. VII, observed at the landing place near Kangaroo Head"
         },
         {
           "lon": 138.25,

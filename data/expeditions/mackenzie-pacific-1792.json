@@ -1825,12 +1825,12 @@
         },
         {
           "lon": -126.12,
-          "lat": 52.431,
+          "lat": 52.47,
           "basis": "derived",
           "place": "Friendly Village",
           "date": "1793-07-18",
           "note": "Latitude observed by Mackenzie; longitude is that of the Bella Coola valley at this latitude.",
-          "ref": "Mackenzie, Voyages from Montreal, vol. 2, 18 July 1793, latitude 52°25′52″N"
+          "ref": "Mackenzie, Voyages from Montreal, vol. 2, 18 July 1793, latitude 52°28′11″N"
         },
         {
           "lon": -126.75,
@@ -1899,11 +1899,11 @@
         },
         {
           "lon": -126.12,
-          "lat": 52.431,
+          "lat": 52.47,
           "basis": "derived",
           "place": "Friendly Village",
           "note": "Latitude observed by Mackenzie; longitude is that of the Bella Coola valley at this latitude.",
-          "ref": "Mackenzie, Voyages from Montreal, vol. 2, 18 July 1793, latitude 52°25′52″N"
+          "ref": "Mackenzie, Voyages from Montreal, vol. 2, 18 July 1793, latitude 52°28′11″N"
         },
         {
           "lon": -125.3,
