@@ -1,8 +1,10 @@
 import { ERAS } from '../data/eras.ts';
+import type { Projection } from '../geo/plane.ts';
 import { h, icon, swatch } from './dom.ts';
 
 const GLOBE = 'M3 12a9 9 0 1 0 18 0a9 9 0 1 0-18 0M3 12h18M12 3c-5 5-5 13 0 18M12 3c5 5 5 13 0 18';
 const FOLDED_MAP = 'M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2zM9 4v14M15 6v14';
+const WAVES = 'M2 7q2.5-3 5 0t5 0t5 0t5 0M2 13q2.5-3 5 0t5 0t5 0t5 0M2 19q2.5-3 5 0t5 0t5 0t5 0';
 /** The three line styles the key explains. */
 const LINE_STYLES = 'M3 5h18M3 12h4M10 12h4M17 12h4M3 19h.01M9 19h.01M15 19h.01M21 19h.01';
 
@@ -16,10 +18,44 @@ export function buildView(container: HTMLElement, zoom: (levels: number) => void
   );
 }
 
-/** Projection switch and the key to the lines. */
-export function buildTools(container: HTMLElement, onProjection: () => void): { setFlat: (flat: boolean) => void } {
-  const projection = h('button', { type: 'button', class: 'tool', onclick: onProjection });
-  const key = h('details', { class: 'key' },
+const VIEWS: Record<Projection, { name: string; about: string; note?: string; drawing: string }> = {
+  globe: { name: 'Globe', about: 'One side at a time', drawing: GLOBE },
+  flat: {
+    name: 'Flat', about: 'Everything at once', drawing: FOLDED_MAP,
+    note: 'On this flat map, north–south distances are true. East–west distances stretch towards the poles.',
+  },
+  ocean: {
+    name: 'Ocean', about: 'The seas in one piece', drawing: WAVES,
+    note: 'This map, the Spilhaus projection, keeps the seas in one piece. It is cut through Asia and the Americas, so a route can leave by one edge and return by another. Sizes stretch towards the edges.',
+  },
+};
+
+/** The choice of map, and the key to the lines. */
+export function buildTools(container: HTMLElement, choose: (view: Projection) => void) {
+  const current = h('summary', { class: 'tool' });
+  const options = (Object.keys(VIEWS) as Projection[]).map((view) => {
+    const { name, about, drawing } = VIEWS[view];
+    const pick = () => {
+      views.open = false;
+      current.focus();
+      choose(view);
+    };
+    return { view, button: h('button', { type: 'button', onclick: pick }, icon(drawing), h('span', {}, name, h('small', {}, about))) };
+  });
+  const failure = h('p', { class: 'note', role: 'status', hidden: true });
+  // Sharing a name makes the browser close one when the other opens.
+  const views = h('details', { class: 'views', name: 'tools' }, current, h('div', {}, ...options.map((o) => o.button), failure));
+  views.addEventListener('keydown', (e) => {
+    if (e.key !== 'Escape' || !views.open) return;
+    e.stopPropagation();
+    views.open = false;
+    current.focus();
+  });
+  document.addEventListener('pointerdown', (e) => {
+    if (!views.contains(e.target as Node)) views.open = false;
+  });
+
+  const key = h('details', { class: 'key', name: 'tools' },
     h('summary', { class: 'tool' }, icon(LINE_STYLES), 'Key'),
     h('div', {},
       h('p', {}, 'Colour shows when the journey began'),
@@ -29,13 +65,23 @@ export function buildTools(container: HTMLElement, onProjection: () => void): { 
         h('li', {}, swatch('documented'), 'Documented'),
         h('li', {}, swatch('approximate'), 'Approximate'),
         h('li', {}, swatch('conjectural'), 'Conjectural'))));
-  const flatNote = h('p', { class: 'note' }, 'On this flat map, north–south distances are true. East–west distances stretch towards the poles.');
-  key.querySelector('div')!.append(flatNote, h('a', { class: 'link', href: './about/' }, 'About, sources and credits'));
-  container.append(projection, key);
+  const note = h('p', { class: 'note' });
+  key.querySelector('div')!.append(note, h('a', { class: 'link', href: './about/' }, 'About, sources and credits'));
+  container.append(views, key);
   return {
-    setFlat: (flat) => {
-      projection.replaceChildren(icon(flat ? GLOBE : FOLDED_MAP), flat ? 'Globe' : 'Flat map');
-      flatNote.hidden = !flat;
+    setView: (view: Projection) => {
+      const { name, note: text, drawing } = VIEWS[view];
+      current.replaceChildren(icon(drawing), name);
+      current.setAttribute('aria-label', `Map: ${name}`);
+      for (const o of options) o.button.setAttribute('aria-pressed', String(o.view === view));
+      failure.hidden = true;
+      note.textContent = text ?? '';
+      note.hidden = !text;
+    },
+    explain: (message: string) => {
+      failure.textContent = message;
+      failure.hidden = false;
+      views.open = true;
     },
   };
 }

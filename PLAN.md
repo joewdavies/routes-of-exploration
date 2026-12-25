@@ -14,7 +14,7 @@ Single tracker for the project. Keep under a page; update at each handover.
 ## How it fits together
 
 - `data/expeditions/*.json` -> `scripts/build-data.ts` (schema, checks, compile) -> `public/data` (not committed).
-- `public/data/land.json` is committed; rebuild with `npm run basemap`.
+- `public/data/land.json` and `land-ocean.json` are committed; rebuild with `npm run basemap`.
 - `src/geo` pure geometry. `src/map` all MapLibre code. `src/state` search, filters and URL. `src/ui` the interface.
   `src/data/types.ts` is the contract between build and app; `src/main.ts` joins everything.
 - `npm run dev`, `npm run check` (lint, tests, types, build), `npm run e2e` (needs a build first).
@@ -33,7 +33,9 @@ Single tracker for the project. Keep under a page; update at each handover.
 - **Max zoom 9.** MapLibre's globe turns into Mercator at 11 to 12, and the data does not justify going closer.
 - **Flat map: equidistant cylindrical, not Mercator** (Joe). North-south distances are true, as are east-west ones along
   40 degrees. It shows both poles, so no route is cut and the "continues to the pole" marker is gone. MapLibre can only draw
-  Mercator, so `src/geo/flat.ts` shifts our bundled coordinates; flat layers are copies prefixed `flat-`.
+  Mercator, so `src/geo/plane.ts` shifts our bundled coordinates; flat layers are copies prefixed `flat-`.
+- **Ocean map: Spilhaus** (Joe). `src/geo/ocean.ts` follows PROJ and is tested against it. Routes are cut at the edge in the
+  browser, land at build time; `land-ocean.json` and the `ocean-` layers load only when the map is first chosen.
   East-west distances still stretch towards the poles; the key says so, and the globe stays the default.
 - `basis` on every waypoint records how its coordinate was obtained; `shaping` points are never shown as stops.
 - **Look: deep water.** One petrol hue for space, sea, land and panel, so only the routes have colour. Era runs from ember

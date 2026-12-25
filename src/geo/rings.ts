@@ -77,3 +77,13 @@ export function coastline(ring: Position[]): Position[][] {
   if (line.length > 1) lines.push(line);
   return lines;
 }
+
+/** Whether a point lies inside a ring, in plain coordinates. */
+export function contains(ring: Position[], [x, y]: Position): boolean {
+  let inside = false;
+  for (let i = 0, j = ring.length - 1; i < ring.length; j = i++) {
+    const [xi, yi, xj, yj] = [ring[i][0], ring[i][1], ring[j][0], ring[j][1]];
+    if (yi > y !== yj > y && x < ((xj - xi) * (y - yi)) / (yj - yi) + xi) inside = !inside;
+  }
+  return inside;
+}

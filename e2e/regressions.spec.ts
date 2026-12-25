@@ -80,6 +80,20 @@ test('a selected expedition keeps its solid line above its own casing', async ({
   for (const row of rows) expect(Math.min(...row.map((p) => p[1]))).toBeGreaterThan(150);
 });
 
+test('the ocean map draws and picks a route on both sides of its cut', async ({ page }) => {
+  await openWith(page, [{ points: [[-75, 40], [-122, 40]] }, { certainty: 'approximate', points: [[-80, -10], [150, -20]] }]);
+  await page.locator('.views > summary').click();
+  await page.locator('.views').getByRole('button', { name: 'Ocean' }).click();
+  await page.waitForFunction(() => window.atlas.projection === 'ocean' && window.atlas.map.loaded());
+  for (const [place, expected] of [[[-76, 40.1], 0], [[-121, 40.1], 0], [[-81, -10.4], 1]] as const) {
+    await look(page, [...place], 3, 'ocean');
+    const { x, y } = await page.evaluate((p) => window.atlas.map.project(window.atlas.toMap([...p])), place);
+    expect(await page.evaluate(([x, y]) => window.atlas.pick(x, y), [x, y])).toEqual([expected]);
+    const seen = (await pixels(page, { x: x - 30, y: y - 30, width: 60, height: 60 })).flat();
+    expect(seen.some(([r]) => r > 100)).toBe(true);
+  }
+});
+
 test('the projection can be set straight after the map is created', async ({ page }) => {
   const errors: string[] = [];
   page.on('pageerror', (e) => errors.push(e.message));

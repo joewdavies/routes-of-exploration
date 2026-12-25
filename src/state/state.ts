@@ -1,5 +1,6 @@
 import { ERAS } from '../data/eras.ts';
 import type { ExpeditionSummary } from '../data/types.ts';
+import type { Projection } from '../geo/plane.ts';
 
 export interface State {
   selected: string | undefined;
@@ -7,12 +8,12 @@ export interface State {
   eras: string[];
   regions: string[];
   modes: string[];
-  flat: boolean;
+  view: Projection;
 }
 
 export type Facet = 'eras' | 'regions' | 'modes';
 
-export const EMPTY: State = { selected: undefined, query: '', eras: [], regions: [], modes: [], flat: false };
+export const EMPTY: State = { selected: undefined, query: '', eras: [], regions: [], modes: [], view: 'globe' };
 
 const PARAMS: Record<Facet, string> = { eras: 'era', regions: 'region', modes: 'mode' };
 const FACETS = Object.keys(PARAMS) as Facet[];
@@ -29,7 +30,7 @@ export function fromUrl(search: string, index: ExpeditionSummary[]): State {
     ...EMPTY,
     selected: index.find((e) => e.id === params.get('expedition'))?.id,
     query: params.get('q') ?? '',
-    flat: params.get('map') === 'flat',
+    view: (['flat', 'ocean'] as const).find((v) => v === params.get('map')) ?? 'globe',
   };
   for (const facet of FACETS) state[facet] = (params.get(PARAMS[facet]) ?? '').split(',').filter((v) => known[facet].has(v));
   return state;
@@ -40,7 +41,7 @@ export function toUrl(state: State): string {
   if (state.selected) params.set('expedition', state.selected);
   if (state.query.trim()) params.set('q', state.query.trim());
   for (const facet of FACETS) if (state[facet].length > 0) params.set(PARAMS[facet], state[facet].join(','));
-  if (state.flat) params.set('map', 'flat');
+  if (state.view !== 'globe') params.set('map', state.view);
   // Commas are safe in a query string and keep shared links readable.
   return params.size > 0 ? `?${params.toString().replaceAll('%2C', ',')}` : '';
 }

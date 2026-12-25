@@ -131,11 +131,13 @@ function aboutPage(all: Expedition[]): Page {
 </ul>
 <p>Where a ship's log survives, the line follows its daily positions. Elsewhere it runs straight between known positions, or the shortest way round the land where a ship must have sailed. Journeys by river follow the modern course of the river. None of them is an exact track. A gap means the sources do not say how the travellers got from one place to the next.</p>
 <p>Most positions were printed in the source or looked up from the places it names. Some were worked out from distances, bearings or a latitude alone, and their notes say so. Extra points that only take a line round a coast are never listed as stops. Dates follow the source, so many before the 20th century are in the Julian calendar; dates in the Chinese and Islamic calendars were converted.</p>
-<h2>The flat map</h2>
+<h2>The flat and ocean maps</h2>
 <p>The flat map uses an equidistant cylindrical projection. Distances from north to south are true, and so are distances along 40° north and south. East–west distances stretch towards the poles, so the globe is the better guide there.</p>
+<p>The ocean map uses the Spilhaus projection, which shows the seas as one connected body of water. It is cut through Asia and the Americas, so journeys there can leave by one edge and return by another. Sizes stretch towards the edges.</p>
 <h2>Credits</h2>
 <ul>
 <li>Daily positions of nine voyages: <a href="https://oldweather.github.io/Expeditions/">ship logs transcribed for climate research</a> by ACRE and the Met Office. Contains public sector information licensed under the <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/2/">Open Government Licence v2.0</a></li>
+<li>Ocean map formulas: <a href="https://proj.org/">PROJ</a>, MIT licence</li>
 <li>Land, ice shelves and rivers: <a href="https://www.naturalearthdata.com/">Natural Earth</a>, public domain</li>
 <li>Map drawing: <a href="https://maplibre.org/">MapLibre GL JS</a>, BSD 3-Clause licence</li>
 <li>Typeface: <a href="https://github.com/Familjen-Sthlm/Familjen-Grotesk">Familjen Grotesk</a>, SIL Open Font Licence 1.1</li>

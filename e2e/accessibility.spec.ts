@@ -17,6 +17,10 @@ const views: Record<string, (page: Page) => Promise<unknown>> = {
     await page.goto('/?map=flat');
     await page.getByText('Key', { exact: true }).click();
   },
+  'map menu': async (page) => {
+    await page.goto('/?map=ocean');
+    await page.locator('.views > summary').click();
+  },
   'about page': (page) => page.goto('/about/'),
   'list page': (page) => page.goto('/expeditions/'),
   'expedition page': (page) => page.goto('/expeditions/ross-antarctic-1839/'),

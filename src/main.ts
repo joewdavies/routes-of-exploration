@@ -65,7 +65,7 @@ async function start(): Promise<void> {
   });
   const panel = new Panel(byId('panel'), browse, details);
   const floating = new Floating(byId('floating'));
-  const tools = buildTools(byId('tools'), () => change({ flat: !state.flat }));
+  const tools = buildTools(byId('tools'), (view) => change({ view }));
   buildView(byId('view'), (levels) => {
     roaming = true;
     // A playing journey moves the map on every frame, which would cut an animation short.
@@ -112,7 +112,7 @@ async function start(): Promise<void> {
     const story = state.selected && stories.get(state.selected);
     if (!story || !map) return;
     // Partly drawn routes exist only in the globe renderer.
-    if (state.flat) change({ flat: false });
+    if (state.view !== 'globe') change({ view: 'globe' });
     panel.setOpen(false);
     showStatuses(true);
     stopPlaying = playJourney(map, position.get(story.id)!, story, (caption) => details.setPlaying(true, caption), () => {
@@ -125,15 +125,15 @@ async function start(): Promise<void> {
 
   function update(next: State, history: 'push' | 'replace' | 'none' = next.selected === state.selected ? 'replace' : 'push'): void {
     const previous = state;
-    if (next.selected !== previous.selected || next.flat !== previous.flat) stopPlaying?.();
+    if (next.selected !== previous.selected || next.view !== previous.view) stopPlaying?.();
     state = next;
     // A list item that disappears never reports that the mouse has left it.
     hinted = undefined;
     if (history !== 'none') window.history[`${history}State`](null, '', `${location.pathname}${toUrl(state)}${location.hash}`);
     floating.close();
     browse.render(state, search(index, state));
-    tools.setFlat(state.flat);
-    map?.setProjection(state.flat ? 'flat' : 'globe');
+    tools.setView(state.view);
+    void project();
     if (state.selected !== previous.selected) {
       const summary = index.find((e) => e.id === state.selected);
       document.title = summary ? `${summary.name} | Routes of Exploration` : TITLE;
@@ -148,10 +148,27 @@ async function start(): Promise<void> {
         browse.focus(previous.selected);
       }
       frame();
-    } else if (state.flat !== previous.flat) {
+    } else if (state.view !== previous.view) {
       frame();
     }
     showStatuses();
+  }
+
+  /** Shows the chosen map, first loading the land of the ocean map if it is not here yet. */
+  async function project(): Promise<void> {
+    if (!map) return;
+    if (state.view === 'ocean' && !map.hasOcean) {
+      try {
+        map.addOcean(await load<LandFile>('land-ocean'));
+      } catch {
+        if (state.view === 'ocean') change({ view: 'globe' });
+        return tools.explain('The ocean map did not load. Check your connection and try again.');
+      }
+      if (state.view !== 'ocean' || map.projection === 'ocean') return;
+      map.setProjection('ocean');
+      return frame(false);
+    }
+    map.setProjection(state.view);
   }
 
   /** Points the map at whatever is selected, or at everything. */
@@ -187,7 +204,7 @@ async function start(): Promise<void> {
   const [{ AtlasMap: Atlas }, land, routes] = await mapFiles;
   map = new Atlas(byId('map'), land, unpackRoutes(routes, index));
   map.onProjection = (projection) => {
-    if (state.flat !== (projection === 'flat')) change({ flat: projection === 'flat' });
+    if (state.view !== projection) change({ view: projection });
   };
   map.onGrab = () => {
     roaming = true;
@@ -206,7 +223,7 @@ async function start(): Promise<void> {
     else if (first !== undefined) select(index[first].id);
     else if (!floating.close()) select(undefined);
   };
-  map.setProjection(state.flat ? 'flat' : 'globe');
+  void project();
   showStatuses();
   frame(false);
   details.setMapReady();

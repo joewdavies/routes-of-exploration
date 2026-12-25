@@ -4,17 +4,15 @@ import 'maplibre-gl/dist/maplibre-gl.css';
 import type { Position } from 'geojson';
 import { MERCATOR_LIMIT, type Routes } from '../data/types.ts';
 import { boundingCap, globeRadius, zoomForGlobeRadius } from '../geo/cap.ts';
-import { FLAT_HEIGHT, flatPoint, shiftForFlat } from '../geo/flat.ts';
 import { flatToScreen, pick, toScreen, type FlatView, type Pickable } from '../geo/pick.ts';
+import { PLANES, toLngLat, type Plane, type Projection } from '../geo/plane.ts';
 import { toVec, unwrap, type Vec3 } from '../geo/sphere.ts';
 import { GlobeRoutes } from './globe-routes.ts';
 import type { Status } from './route-style.ts';
 import { StopLabels, type MapStop } from './stop-labels.ts';
-import { buildStyle, DASHES, drawArrow, FLAT, ofExpedition, type LandFile } from './style.ts';
+import { buildOcean, buildStyle, drawArrow, ofExpedition, type LandFile } from './style.ts';
 
 setWorkerUrl(workerUrl);
-
-export type Projection = 'globe' | 'flat';
 
 /** Half the 44px minimum touch target. */
 const HIT_RADIUS = 22;
@@ -25,11 +23,13 @@ const MAX_ZOOM = 9;
 const MAX_FIT_ZOOM = 6;
 /** In radians. Beyond this the ends of a route are too foreshortened to read. */
 const WIDEST_CAP = 1;
-/** Pixels to leave beyond the poles on the flat map. */
+/** Pixels to leave beyond the edges of a flat map. */
 const NAME_ROOM = 45;
 const WORLD_COPIES = [-2, -1, 0, 1, 2];
 const HOME: Position = [-28, 12];
 const FLAT_HOME: Position = [10, 0];
+/** How much of the shorter side of the screen the whole ocean map takes up. */
+const OCEAN_SHARE = 0.96;
 
 export class AtlasMap {
   readonly map: MapLibreMap;
@@ -46,7 +46,8 @@ export class AtlasMap {
   private readonly statuses = new Map<number, Status>();
   private readonly globeRoutes: GlobeRoutes;
   private readonly onGlobe: Pickable<Vec3>[];
-  private readonly onFlat: Pickable<[number, number]>[];
+  private readonly onPlane: Partial<Record<Projection, Pickable<[number, number]>[]>> = {};
+  private ocean: LandFile | undefined;
   private wanted: Projection = 'globe';
   /** False until the style has loaded, and again after the WebGL context is lost. */
   private ready = false;
@@ -59,11 +60,11 @@ export class AtlasMap {
 
   constructor(
     container: HTMLElement,
-    land: LandFile,
+    private readonly land: LandFile,
     private readonly routes: Routes,
   ) {
     this.onGlobe = routes.features.map((f) => ({ id: Number(f.id), lines: f.geometry.coordinates.map((line) => line.map(toVec)) }));
-    this.onFlat = routes.features.map((f) => ({ id: Number(f.id), lines: f.geometry.coordinates.map((line) => line.map(flatPoint)) }));
+    this.onPlane.flat = this.drawnOn(PLANES.flat);
     this.globeRoutes = new GlobeRoutes(routes, (leg) => this.statusOf(leg));
     this.map = new MapLibreMap({
       container,
@@ -81,6 +82,7 @@ export class AtlasMap {
       this.map.addLayer(this.globeRoutes.layer('globe-routes', 'routes'), 'names');
       this.map.addLayer(this.globeRoutes.layer('globe-casing', 'casing'), 'selected-solid');
       this.map.addLayer(this.globeRoutes.layer('globe-selected', 'selected'), 'direction');
+      this.addOceanLayers();
       this.ready = true;
       this.applyProjection();
       this.applyStatuses();
@@ -109,6 +111,20 @@ export class AtlasMap {
 
   get projection(): Projection {
     return this.wanted;
+  }
+
+  get hasOcean(): boolean {
+    return this.ocean !== undefined;
+  }
+
+  /** Needed once before the ocean map can be shown; it is not part of the first download. */
+  addOcean(land: LandFile): void {
+    if (this.ocean) return;
+    this.ocean = land;
+    this.onPlane.ocean = this.drawnOn(PLANES.ocean);
+    if (!this.ready) return;
+    this.addOceanLayers();
+    this.applyStatuses();
   }
 
   setProjection(projection: Projection): void {
@@ -161,11 +177,12 @@ export class AtlasMap {
     this.map.easeTo({ padding: this.padding, duration: 280 });
   }
 
-  /** The whole globe, or the whole world. */
+  /** The whole globe, or the whole map. */
   showAll(animate = true): void {
     const [width, height] = this.freeSize();
     // Both run off the sides of a narrow phone, where they would otherwise be too small to read.
     if (this.wanted === 'globe') this.move(HOME, this.zoomForCap(Math.min(width * 0.56, height * 0.47), Math.PI, HOME[1]), animate);
+    else if (this.wanted === 'ocean') this.move([0, 0], this.zoomForOcean(), animate);
     else this.move(FLAT_HOME, Math.log2(Math.max(width, height) / 512), animate);
   }
 
@@ -184,12 +201,11 @@ export class AtlasMap {
       const zoom = this.zoomForCap(0.46 * Math.min(width, height), cap.radius, center[1]);
       this.move(center, Math.min(MAX_FIT_ZOOM, zoom), animate);
     } else {
-      const flat = unwrap(points).map(flatPoint);
+      const flat = (this.plane!.wraps ? unwrap(points) : points).map(this.plane!.point);
       const [xs, ys] = [flat.map((p) => p[0]), flat.map((p) => p[1])];
       const [west, east, north, south] = [Math.min(...xs), Math.max(...xs), Math.min(...ys), Math.max(...ys)];
       const scale = 0.85 * Math.min(width / Math.max(east - west, 1e-6), height / Math.max(south - north, 1e-6));
-      const { lng, lat } = new MercatorCoordinate((west + east) / 2, (north + south) / 2).toLngLat();
-      this.move([lng, lat], Math.min(MAX_FIT_ZOOM, Math.log2(scale / 512)), animate);
+      this.move(toLngLat([(west + east) / 2, (north + south) / 2]), Math.min(MAX_FIT_ZOOM, Math.log2(scale / 512)), animate);
     }
   }
 
@@ -202,7 +218,7 @@ export class AtlasMap {
 
   /** What MapLibre's own methods need for a place, in the present projection. */
   toMap(point: Position): [number, number] {
-    return this.wanted === 'flat' ? shiftForFlat(point) : [point[0], point[1]];
+    return this.plane ? toLngLat(this.plane.point(point)) : [point[0], point[1]];
   }
 
   /** The keyboard's way back to the map. */
@@ -218,7 +234,7 @@ export class AtlasMap {
   }
 
   pick(x: number, y: number, radius = HIT_RADIUS): number[] {
-    const legs = this.wanted === 'globe' ? this.pickGlobe(x, y, radius) : this.pickFlat(x, y, radius);
+    const legs = this.plane ? this.pickOnPlane(this.plane, x, y, radius) : this.pickGlobe(x, y, radius);
     const visible = legs.filter((leg) => this.statusOf(leg) !== 'hidden');
     return [...new Set(visible.map((leg) => this.routes.features[leg].properties.expedition))];
   }
@@ -228,7 +244,7 @@ export class AtlasMap {
     return view ? pick((p) => toScreen(view, p), this.onGlobe, [x, y], radius) : [];
   }
 
-  private pickFlat(x: number, y: number, radius: number): number[] {
+  private pickOnPlane(plane: Plane, x: number, y: number, radius: number): number[] {
     const center = this.map.getCenter();
     const origin = this.map.project(center);
     const { x: cx, y: cy } = MercatorCoordinate.fromLngLat(center);
@@ -239,7 +255,8 @@ export class AtlasMap {
       bearing: this.map.getBearing(),
     };
     // The flat map repeats sideways; look for the copy of the route that was tapped.
-    const copies = this.onFlat.flatMap(({ id, lines }) =>
+    const drawn = this.onPlane[this.wanted] ?? [];
+    const copies = !plane.wraps ? drawn : drawn.flatMap(({ id, lines }) =>
       WORLD_COPIES.map((shift) => ({ id, lines: lines.map((line) => line.map(([px, py]): [number, number] => [px + shift, py])) })),
     );
     return pick((p) => flatToScreen(view, p), copies, [x, y], radius);
@@ -253,7 +270,7 @@ export class AtlasMap {
     const middle = this.map.getCenter().lng;
     this.stops.update(({ lon, lat }) => {
       if (this.wanted === 'globe') return view && toScreen(view, toVec([lon, lat]));
-      const { x, y } = this.map.project(shiftForFlat([lon + 360 * Math.round((middle - lon) / 360), lat]));
+      const { x, y } = this.map.project(this.toMap(this.plane?.wraps ? [lon + 360 * Math.round((middle - lon) / 360), lat] : [lon, lat]));
       return [x, y];
     }, area);
   }
@@ -286,36 +303,68 @@ export class AtlasMap {
     this.map.easeTo({ center: center as [number, number], zoom, bearing: 0, padding: this.padding, duration: animate ? 1100 : 0 });
   }
 
+  /** The plane the present map is drawn on; none for the globe. */
+  private get plane(): Plane | undefined {
+    return this.wanted === 'globe' ? undefined : PLANES[this.wanted];
+  }
+
+  private prefixOf(layer: string): string {
+    return Object.values(PLANES).find((p) => layer.startsWith(p.prefix))?.prefix ?? '';
+  }
+
+  private drawnOn(plane: Plane): Pickable<[number, number]>[] {
+    return this.routes.features.map((f) => ({ id: Number(f.id), lines: f.geometry.coordinates.flatMap(plane.lines) }));
+  }
+
+  private addOceanLayers(): void {
+    if (!this.ocean || this.map.getSource(`${PLANES.ocean.prefix}sea`)) return;
+    const { sources, layers } = buildOcean(this.ocean, this.land, this.routes);
+    for (const [id, source] of Object.entries(sources)) this.map.addSource(id, source);
+    for (const layer of layers) this.map.addLayer(layer);
+  }
+
+  private zoomForOcean(): number {
+    return Math.log2((OCEAN_SHARE * Math.min(...this.freeSize())) / 512);
+  }
+
   private statusOf(leg: number): Status {
     return this.statuses.get(leg) ?? 'normal';
   }
 
   private applyProjection(): void {
-    const flat = this.wanted === 'flat';
+    const { plane } = this;
     for (const { id, type } of this.map.getStyle().layers) {
-      if (type !== ('custom' as string)) this.map.setLayoutProperty(id, 'visibility', id.startsWith(FLAT) === flat ? 'visible' : 'none');
+      if (type !== ('custom' as string)) this.map.setLayoutProperty(id, 'visibility', this.prefixOf(id) === (plane?.prefix ?? '') ? 'visible' : 'none');
     }
-    this.map.setProjection({ type: flat ? 'mercator' : 'globe' });
+    this.map.setProjection({ type: plane ? 'mercator' : 'globe' });
+    this.map.setRenderWorldCopies(plane?.wraps ?? true);
+    // The whole ocean map has to fit across a phone.
+    this.map.setMinZoom(this.wanted === 'ocean' ? -2 : 0);
     // MapLibre would keep its whole Mercator square on screen, which is far taller than our map.
-    this.map.setTransformConstrain(flat ? (center, zoom) => this.limitFlat(center, zoom) : null);
+    this.map.setTransformConstrain(plane ? (center, zoom) => this.limit(plane, center, zoom) : null);
   }
 
   private applyStatuses(): void {
+    const planes = [PLANES.flat, ...(this.ocean ? [PLANES.ocean] : [])].map((p) => p.prefix);
+    const sources = ['routes', ...planes.flatMap((p) => [`${p}routes`, `${p}dashes`])];
     for (const f of this.routes.features) {
       const id = Number(f.id);
-      for (const source of ['routes', `${FLAT}routes`, DASHES]) this.map.setFeatureState({ source, id }, { status: this.statusOf(id) });
+      for (const source of sources) this.map.setFeatureState({ source, id }, { status: this.statusOf(id) });
     }
-    for (const prefix of ['', FLAT]) this.map.setFilter(`${prefix}direction`, ofExpedition(this.front));
+    for (const prefix of ['', ...planes]) this.map.setFilter(`${prefix}direction`, ofExpedition(this.front));
     this.map.triggerRepaint();
   }
 
-  /** Keeps the free part of the screen filled with map, give or take room for names at the poles. */
-  private limitFlat(center: LngLat, zoom = this.map.getZoom()): { center: LngLat; zoom: number } {
-    const [width, height] = this.freeSize();
-    const limited = Math.max(zoom, Math.log2(width / 512), 0);
-    const spare = Math.max(0, FLAT_HEIGHT / 2 - (height / 2 - NAME_ROOM) / (512 * 2 ** limited));
+  /** Keeps the free part of the screen filled with map, give or take room for names at the edges. */
+  private limit({ height, wraps }: Plane, center: LngLat, zoom = this.map.getZoom()): { center: LngLat; zoom: number } {
+    const [freeWidth, freeHeight] = this.freeSize();
+    const limited = Math.max(zoom, wraps ? Math.max(0, Math.log2(freeWidth / 512)) : this.zoomForOcean());
+    const within = (at: number, length: number, free: number) => {
+      const spare = Math.max(0, length / 2 - (free / 2 - NAME_ROOM) / (512 * 2 ** limited));
+      return Math.max(0.5 - spare, Math.min(0.5 + spare, at));
+    };
     const { x, y } = MercatorCoordinate.fromLngLat(center);
-    const { lat } = new MercatorCoordinate(x, Math.max(0.5 - spare, Math.min(0.5 + spare, y))).toLngLat();
-    return { center: new LngLat(center.lng, lat), zoom: limited };
+    const [lng, lat] = toLngLat([wraps ? x : within(x, 1, freeWidth), within(y, height, freeHeight)]);
+    return { center: new LngLat(lng, lat), zoom: limited };
   }
 }

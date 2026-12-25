@@ -3,7 +3,7 @@ import latin from '@fontsource-variable/familjen-grotesk/files/familjen-grotesk-
 import latinExtended from '@fontsource-variable/familjen-grotesk/files/familjen-grotesk-latin-ext-wght-normal.woff2?url';
 import type { Feature, FeatureCollection, MultiLineString, Polygon, Position } from 'geojson';
 import type { Routes } from '../data/types.ts';
-import { shiftForFlat } from '../geo/flat.ts';
+import { PLANES, toLngLat, type Plane } from '../geo/plane.ts';
 import { withoutRetraced } from '../geo/retrace.ts';
 import { coastline, decodeRing } from '../geo/rings.ts';
 import { byStatus, CASING_COLOR, CASING_WIDTH, colorExpression, dashExpression, OPACITY, WIDTH, type Status } from './route-style.ts';
@@ -38,14 +38,9 @@ const inOnePiece = (routes: Routes): Routes => ({
   })),
 });
 
-/** The flat map has its own copy of every source and layer, because its coordinates differ; see geo/flat.ts. */
-export const FLAT = 'flat-';
-/** Dashed legs of the flat map without the stretches that repeat an earlier one. */
-export const DASHES = `${FLAT}dashes`;
-
 export function buildStyle(file: LandFile, routes: Routes): StyleSpecification {
-  const globe = buildMap(file, withoutPoles(routes), '', (p) => p);
-  const flat = buildMap(file, inOnePiece(routes), FLAT, shiftForFlat);
+  const globe = buildMap({ prefix: '', ground: file, coast: file, routes: withoutPoles(routes), ring: decodeRing, lines: (path) => [path] });
+  const flat = buildPlane(PLANES.flat, file, file, routes);
   return {
     version: 8,
     projection: { type: 'globe' },
@@ -59,14 +54,46 @@ export function buildStyle(file: LandFile, routes: Routes): StyleSpecification {
     layers: [
       { id: 'sea', type: 'background', paint: { 'background-color': COLOR.sea } },
       ...globe.layers,
-      ...flat.layers.map((layer) => ({ ...layer, layout: { ...layer.layout, visibility: 'none' } }) as LayerSpecification),
+      ...flat.layers,
     ],
   };
 }
 
-function buildMap(file: LandFile, routes: Routes, prefix: '' | typeof FLAT, place: (p: Position) => Position): Pick<StyleSpecification, 'sources' | 'layers'> {
-  const isFlat = prefix === FLAT;
-  const ring = (encoded: number[]) => decodeRing(encoded).map(place);
+type Part = Pick<StyleSpecification, 'sources' | 'layers'>;
+
+/** The ocean map, added when it is first asked for. Its land comes already cut and drawn on the square. */
+export const buildOcean = (land: LandFile, file: LandFile, routes: Routes): Part => buildPlane(PLANES.ocean, land, file, routes);
+
+/** Maps on a plane have their own copy of every source and layer, because their coordinates differ. Hidden at first. */
+function buildPlane(plane: Plane, ground: LandFile, coast: LandFile, routes: Routes): Part {
+  const isDrawn = ground !== coast;
+  const { sources, layers } = buildMap({
+    prefix: plane.prefix,
+    ground,
+    coast,
+    routes: inOnePiece(routes),
+    ring: (encoded) => decodeRing(encoded).map((p) => toLngLat(isDrawn ? [p[0] / 360, p[1] / 360] : plane.point(p))),
+    lines: (path) => plane.lines(path).map((line) => line.map(toLngLat)),
+  });
+  const [top, bottom] = [0.5 - plane.height / 2, 0.5 + plane.height / 2];
+  const square = [[0, bottom], [1, bottom], [1, top], [0, top], [0, bottom]].map(([x, y]) => toLngLat([x, y]));
+  const sea = `${plane.prefix}sea`;
+  sources[sea] = { type: 'geojson', data: { type: 'Polygon', coordinates: [square] } };
+  layers.unshift({ id: sea, type: 'fill', source: sea, paint: { 'fill-color': COLOR.sea, 'fill-antialias': false } });
+  return { sources, layers: layers.map((layer) => ({ ...layer, layout: { ...layer.layout, visibility: 'none' } }) as LayerSpecification) };
+}
+
+interface Drawing {
+  prefix: string;
+  ground: LandFile;
+  coast: LandFile;
+  routes: Routes;
+  ring: (encoded: number[]) => Position[];
+  lines: (path: Position[]) => Position[][];
+}
+
+function buildMap({ prefix, ground, coast: file, routes, ring, lines }: Drawing): Part {
+  const isPlane = prefix !== '';
   const fills = (polygons: Position[][][]): FeatureCollection<Polygon> => ({
     type: 'FeatureCollection',
     features: polygons.map((coordinates) => ({ type: 'Feature', properties: {}, geometry: { type: 'Polygon', coordinates } })),
@@ -74,19 +101,20 @@ function buildMap(file: LandFile, routes: Routes, prefix: '' | typeof FLAT, plac
   const coast: Feature<MultiLineString> = {
     type: 'Feature',
     properties: {},
-    geometry: { type: 'MultiLineString', coordinates: file.land.flat().flatMap((r) => coastline(decodeRing(r))).map((line) => line.map(place)) },
+    geometry: { type: 'MultiLineString', coordinates: file.land.flat().flatMap((r) => coastline(decodeRing(r))).flatMap(lines) },
   };
   const placed = (all: Routes): Routes => ({
     ...all,
-    features: all.features.map((f) => ({ ...f, geometry: { ...f.geometry, coordinates: f.geometry.coordinates.map((line) => line.map(place)) } })),
+    features: all.features.map((f) => ({ ...f, geometry: { ...f.geometry, coordinates: f.geometry.coordinates.flatMap(lines) } })),
   });
-  const world = [[-180, -90], [180, -90], [180, 90], [-180, 90], [-180, -90]].map(place);
 
   const source = `${prefix}routes`;
+  /** Dashed legs without the stretches that repeat an earlier one. */
+  const dashes = `${prefix}dashes`;
   const line = (id: string, kind: 'solid' | 'broken', paint: LineLayerSpecification['paint']): LineLayerSpecification => ({
     id: prefix + id,
     type: 'line',
-    source: kind === 'broken' ? DASHES : source,
+    source: kind === 'broken' ? dashes : source,
     filter: [kind === 'solid' ? '==' : '!=', ['get', 'certainty'], 'documented'],
     layout: { 'line-join': 'round', ...(kind === 'broken' && { 'line-cap': ['match', ['get', 'certainty'], 'conjectural', 'round', 'butt'] }) },
     paint: { 'line-color': colorExpression, ...(kind === 'broken' && { 'line-dasharray': dashExpression }), ...paint },
@@ -96,21 +124,19 @@ function buildMap(file: LandFile, routes: Routes, prefix: '' | typeof FLAT, plac
 
   return {
     sources: {
-      ...(isFlat && { [`${prefix}sea`]: { type: 'geojson', data: fills([[world]]) } }),
-      [`${prefix}land`]: { type: 'geojson', data: fills(file.land.map((p) => p.map(ring))) },
-      [`${prefix}ice`]: { type: 'geojson', data: fills(file.iceShelves.map((p) => p.map(ring))) },
+      [`${prefix}land`]: { type: 'geojson', data: fills(ground.land.map((p) => p.map(ring))) },
+      [`${prefix}ice`]: { type: 'geojson', data: fills(ground.iceShelves.map((p) => p.map(ring))) },
       [`${prefix}coast`]: { type: 'geojson', data: coast },
       [source]: { type: 'geojson', data: placed(routes), tolerance: 0.1 },
-      ...(isFlat && { [DASHES]: { type: 'geojson', data: placed(withoutRetraced(routes)), tolerance: 0.1 } }),
+      ...(isPlane && { [dashes]: { type: 'geojson', data: placed(withoutRetraced(routes)), tolerance: 0.1 } }),
     },
     layers: [
-      ...(isFlat ? [{ id: `${prefix}sea`, type: 'fill', source: `${prefix}sea`, paint: { 'fill-color': COLOR.sea, 'fill-antialias': false } } as const] : []),
       { id: `${prefix}land`, type: 'fill', source: `${prefix}land`, paint: { 'fill-color': COLOR.land, 'fill-antialias': false } },
       { id: `${prefix}ice`, type: 'fill', source: `${prefix}ice`, paint: { 'fill-color': COLOR.ice, 'fill-antialias': false } },
       { id: `${prefix}coast`, type: 'line', source: `${prefix}coast`, paint: { 'line-color': COLOR.coast, 'line-width': 0.6 } },
       line('routes-solid', 'solid', base),
-      // Dashed legs are native on the flat map only; GlobeRoutes explains why.
-      ...(isFlat ? [line('routes-broken', 'broken', base)] : []),
+      // Dashed legs are native on a plane only; GlobeRoutes explains why.
+      ...(isPlane ? [line('routes-broken', 'broken', base)] : []),
       {
         id: `${prefix}names`,
         type: 'symbol',
@@ -134,7 +160,7 @@ function buildMap(file: LandFile, routes: Routes, prefix: '' | typeof FLAT, plac
         paint: { 'line-color': CASING_COLOR, 'line-width': CASING_WIDTH, 'line-opacity': only({ selected: 1 }) },
       },
       line('selected-solid', 'solid', selected),
-      ...(isFlat ? [line('selected-broken', 'broken', selected)] : []),
+      ...(isPlane ? [line('selected-broken', 'broken', selected)] : []),
       {
         id: `${prefix}direction`,
         type: 'symbol',

@@ -1,4 +1,5 @@
 import { describe, expect, it } from 'vitest';
+import { oceanLines, oceanPoint } from '../src/geo/ocean.ts';
 import { flatToScreen, pick, toScreen, type GlobeView } from '../src/geo/pick.ts';
 import { buildRibbon, FLOATS_PER_VERTEX } from '../src/geo/ribbon.ts';
 import { coastline, decodeRing, encodeRing, simplify } from '../src/geo/rings.ts';
@@ -109,5 +110,26 @@ describe('picking', () => {
     const [x, y] = flatToScreen({ centre: [0.5, 0.5], origin: [100, 100], worldSize: 1000, bearing: 90 }, [0.51, 0.5]);
     expect(x).toBeCloseTo(100);
     expect(y).toBeCloseTo(90);
+  });
+});
+
+describe('ocean map', () => {
+  it('agrees with PROJ', () => {
+    // +proj=spilhaus +R=1 in PROJ 9.8.1, whose square runs from -1.8540747 to 1.8540747.
+    const reference = [[0, 0, -0.620558, 0.318451], [151.2, -33.9, 0.494594, -0.256251], [-70, -52, -0.356354, -0.748395], [-100, 40, -1.801882, 1.172418], [180, 65, -0.67402, 1.853154], [0, -90, -0.018572, -0.369255], [0, 90, -0.720297, 1.413059], [112, 35, 0.543087, 1.539538]];
+    for (const [lon, lat, x, y] of reference) {
+      const [u, v] = oceanPoint([lon, lat]);
+      expect(u).toBeCloseTo(0.5 + x / 3.7081494, 5);
+      expect(v).toBeCloseTo(0.5 - y / 3.7081494, 5);
+    }
+  });
+  it('keeps a crossing of the Pacific whole', () => {
+    expect(oceanLines([[-80, -5], [-120, -10], [-160, -15], [170, -20], [150, -25]])).toHaveLength(1);
+  });
+  it('cuts a line across America at the edges of the square, without a jump', () => {
+    const lines = oceanLines([[-75, 40], [-100, 40], [-122, 40]]);
+    expect(lines).toHaveLength(2);
+    for (const [x, y] of [lines[0].at(-1)!, lines[1][0]]) expect(Math.min(x, y, 1 - x, 1 - y)).toBeCloseTo(0, 6);
+    for (const line of lines) for (let i = 1; i < line.length; i++) expect(Math.hypot(line[i][0] - line[i - 1][0], line[i][1] - line[i - 1][1])).toBeLessThan(0.2);
   });
 });

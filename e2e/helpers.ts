@@ -1,7 +1,8 @@
 import type { Page } from '@playwright/test';
 import { compile } from '../scripts/compile.ts';
 import type { Expedition } from '../scripts/schema.ts';
-import type { AtlasMap, Projection } from '../src/map/atlas-map.ts';
+import type { Projection } from '../src/geo/plane.ts';
+import type { AtlasMap } from '../src/map/atlas-map.ts';
 import type { Status } from '../src/map/route-style.ts';
 
 declare global {

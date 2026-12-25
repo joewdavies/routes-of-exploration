@@ -208,9 +208,34 @@ test.describe('state', () => {
   test('switching to the flat map ends playback', async ({ page }) => {
     await visit(page, '?expedition=ross-antarctic-1839');
     await page.getByRole('button', { name: 'Play journey' }).click();
-    await page.getByRole('button', { name: 'Flat map' }).click();
+    await page.getByText('Globe', { exact: true }).click();
+    await page.locator('.views').getByRole('button', { name: 'Flat' }).click();
     await expect(page.getByRole('button', { name: 'Play journey' })).toBeVisible();
     await expect(page.locator('.journey-head')).toHaveCount(0);
+  });
+
+  test('the ocean map is chosen from the menu, by keyboard too, and shared by its address', async ({ page }) => {
+    await visit(page);
+    const menu = page.locator('.views > summary');
+    await menu.click();
+    await page.keyboard.press('Escape');
+    await expect(page.locator('.views').getByRole('button', { name: 'Ocean' })).toBeHidden();
+    await expect(menu).toBeFocused();
+    await page.keyboard.press('Enter');
+    await page.locator('.views').getByRole('button', { name: 'Ocean' }).click();
+    await expect(page).toHaveURL(/map=ocean/);
+    await page.waitForFunction(() => window.atlas.projection === 'ocean' && window.atlas.map.loaded());
+    await page.reload();
+    await page.waitForFunction(() => window.atlas?.projection === 'ocean');
+    await expect(menu).toHaveAccessibleName('Map: Ocean');
+  });
+
+  test('says so when the ocean map cannot be downloaded, and keeps the globe', async ({ page }) => {
+    await page.route('**/land-ocean.json', (r) => r.abort());
+    await visit(page, '?map=ocean');
+    await expect(page.getByText('The ocean map did not load.')).toBeVisible();
+    await expect(page).not.toHaveURL(/map=ocean/);
+    expect(await page.evaluate(() => window.atlas.projection)).toBe('globe');
   });
 
   test('no route stays highlighted after going back or filtering it out', async ({ page }) => {

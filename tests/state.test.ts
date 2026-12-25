@@ -3,7 +3,8 @@ import { eraOf } from '../src/data/eras.ts';
 import { formatDate, formatYears } from '../src/data/format.ts';
 import type { ExpeditionSummary } from '../src/data/types.ts';
 import { boundingCap, globeRadius, zoomForGlobeRadius } from '../src/geo/cap.ts';
-import { FLAT_HEIGHT, flatPoint, shiftForFlat } from '../src/geo/flat.ts';
+import { FLAT_HEIGHT, flatPoint } from '../src/geo/flat.ts';
+import { PLANES, toLngLat } from '../src/geo/plane.ts';
 import { buildJourney } from '../src/geo/journey.ts';
 import { search } from '../src/state/search.ts';
 import { EMPTY, fromUrl, toUrl, type State } from '../src/state/state.ts';
@@ -48,7 +49,7 @@ describe('search', () => {
 
 describe('URL', () => {
   it('round-trips the whole state', () => {
-    const state: State = { selected: 'ross', query: 'erebus & terror', eras: ['1800', '1900'], regions: ['arctic'], modes: ['ice'], flat: true };
+    const state: State = { selected: 'ross', query: 'erebus & terror', eras: ['1800', '1900'], regions: ['arctic'], modes: ['ice'], view: 'ocean' };
     expect(fromUrl(toUrl(state), index)).toEqual(state);
     expect(toUrl(EMPTY)).toBe('');
   });
@@ -96,8 +97,8 @@ describe('flat map', () => {
     const [x1, y1] = flatPoint([1, 41]);
     expect((x1 - x0) / (y0 - y1)).toBeCloseTo(Math.cos((40 * Math.PI) / 180));
   });
-  it('shifts latitudes to where Mercator draws them at that height', () => {
-    const [, lat] = shiftForFlat([0, -78]);
+  it('hands Mercator the place it draws at that height', () => {
+    const [, lat] = toLngLat(PLANES.flat.point([0, -78]));
     const mercatorY = 0.5 - Math.asinh(Math.tan((lat * Math.PI) / 180)) / (2 * Math.PI);
     expect(mercatorY).toBeCloseTo(flatPoint([0, -78])[1]);
   });

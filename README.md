@@ -39,6 +39,7 @@ To add one, write the file, run `node scripts/sea-route.ts <id>` to keep sea leg
   Wikidata (CC0). Each expedition lists its own; the site's About page lists them all.
 - Daily positions of nine voyages: ship logs [transcribed for climate research](https://oldweather.github.io/Expeditions/) by ACRE
   and the Met Office, [Open Government Licence v2.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/2/).
+- Ocean map: the Spilhaus formulas follow [PROJ](https://proj.org/), MIT licence (`src/geo/proj-LICENSE.txt`).
 - Land, ice shelves and rivers: [Natural Earth](https://www.naturalearthdata.com/), public domain.
 - Map: [MapLibre GL JS](https://maplibre.org/), BSD 3-Clause.
 - Typeface: [Familjen Grotesk](https://github.com/Familjen-Sthlm/Familjen-Grotesk), SIL Open Font Licence 1.1. The byline is set in
