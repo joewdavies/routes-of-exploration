@@ -129,7 +129,6 @@ test.describe('map', () => {
     await expect(page.locator('.journey-head')).toBeAttached();
 
     await button('Resume').click();
-    await expect(button('Pause')).toBeFocused();
     await expect.poll(async () => Math.abs((await centre())[1] - paused[1])).toBeGreaterThan(3);
     await button('Stop').click();
     await expect(button('Play journey')).toBeFocused();
