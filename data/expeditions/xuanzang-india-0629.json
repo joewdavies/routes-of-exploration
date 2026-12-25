@@ -829,6 +829,24 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 91.75,
+          "lat": 26.181,
+          "basis": "gazetteer",
+          "place": "Kamarupa (near Guwahati)",
+          "note": "King Kumara (Bhaskaravarman) sent for him and kept him as a guest for more than a month. Guwahati stands for the capital, whose exact site the source does not give.",
+          "ref": "Beal, Life, Book V",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 87.838,
+          "lat": 25.049,
+          "basis": "gazetteer",
+          "place": "Kajughira (Kajangala)",
+          "note": "Travelled up the Ganges with Kumara to meet King Harsha here.",
+          "ref": "Beal, Life, Book V",
+          "coordSource": "wikidata"
+        },
+        {
           "lon": 79.922,
           "lat": 27.031,
           "basis": "gazetteer",

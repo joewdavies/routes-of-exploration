@@ -175,7 +175,7 @@
           "lat": 22.146,
           "basis": "gazetteer",
           "place": "Port of Xagua (Cienfuegos)",
-          "ref": "Bandelier 1905: chapter I, April 1528",
+          "ref": "Bandelier 1905: chapter I, February 1528",
           "coordSource": "wikidata"
         },
         {
@@ -250,7 +250,7 @@
           "lat": 30.159,
           "basis": "gazetteer",
           "place": "Aute (near St Marks)",
-          "date": "1528-09",
+          "date": "1528-08",
           "note": "Built barges here and ate their horses.",
           "ref": "Bandelier 1905: chapters on Aute; location inferred",
           "coordSource": "wikidata",

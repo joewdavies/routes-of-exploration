@@ -49,6 +49,12 @@
       "title": "Wikidata, coordinate locations (P625)",
       "url": "https://www.wikidata.org/",
       "licence": "CC0 1.0"
+    },
+    {
+      "id": "osm",
+      "title": "OpenStreetMap place data, searched through Nominatim",
+      "url": "https://www.openstreetmap.org/copyright",
+      "licence": "ODbL 1.0"
     }
   ],
   "legs": [
@@ -251,13 +257,13 @@
           "basis": "shaping"
         },
         {
-          "lon": 51.703,
-          "lat": 28.393,
+          "lon": 51.296,
+          "lat": 28.159,
           "basis": "gazetteer",
           "place": "River Sitacus (Mond)",
           "note": "Stopped 21 days to repair the ships and load stores.",
           "ref": "Indica, ch. 38; note 100",
-          "coordSource": "wikidata",
+          "coordSource": "osm",
           "stop": true
         }
       ]
@@ -269,12 +275,12 @@
       "source": "arrian",
       "waypoints": [
         {
-          "lon": 51.703,
-          "lat": 28.393,
+          "lon": 51.296,
+          "lat": 28.159,
           "basis": "gazetteer",
           "place": "River Sitacus (Mond)",
           "ref": "Indica, ch. 38; note 100",
-          "coordSource": "wikidata"
+          "coordSource": "osm"
         },
         {
           "lon": 51.35,
@@ -347,7 +353,7 @@
           "lat": 31.319,
           "basis": "gazetteer",
           "place": "Bridge on the Pasitigris (near Ahvaz?)",
-          "note": "Rejoined Alexander and his army.",
+          "note": "Rejoined Alexander and his army, and was given a golden crown.",
           "ref": "Indica, ch. 42",
           "coordSource": "wikidata",
           "stop": true
@@ -357,7 +363,7 @@
           "lat": 32.189,
           "basis": "gazetteer",
           "place": "Susa",
-          "note": "Rewarded with a golden crown.",
+          "note": "Alexander led the reunited forces here.",
           "ref": "Indica, ch. 42",
           "source": "wp",
           "coordSource": "wikidata",
