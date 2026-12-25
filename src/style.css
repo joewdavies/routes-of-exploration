@@ -63,6 +63,10 @@ canvas:focus-visible { outline-offset: -4px; }
 .views button[aria-pressed='true'] small { color: inherit; }
 .views button .icon { width: 20px; margin-right: 12px; stroke-width: 2; }
 .views small { display: block; color: var(--quiet); font-size: 14px; font-weight: 400; }
+.views hr { margin: 6px 10px; border: 0; border-top: 1px solid var(--line); }
+.views [role='switch'] { justify-content: space-between; gap: 12px; }
+.views [role='switch']::after { content: ''; flex: none; width: 34px; height: 20px; border: 2px solid var(--quiet); border-radius: 10px; background: radial-gradient(circle at 8px 50%, var(--quiet) 5px, transparent 5.6px); }
+.views [role='switch'][aria-checked='true']::after { border-color: var(--text); background: radial-gradient(circle at 22px 50%, var(--deep) 5px, var(--text) 5.6px); }
 .views .note { padding: 8px 10px; }
 .key p { color: var(--quiet); }
 .key ul { margin: 6px 0 14px; }

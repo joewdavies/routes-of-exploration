@@ -49,7 +49,7 @@ describe('search', () => {
 
 describe('URL', () => {
   it('round-trips the whole state', () => {
-    const state: State = { selected: 'ross', query: 'erebus & terror', eras: ['1800', '1900'], regions: ['arctic'], modes: ['ice'], view: 'ocean' };
+    const state: State = { selected: 'ross', query: 'erebus & terror', eras: ['1800', '1900'], regions: ['arctic'], modes: ['ice'], view: 'ocean', names: true, relief: true };
     expect(fromUrl(toUrl(state), index)).toEqual(state);
     expect(toUrl(EMPTY)).toBe('');
   });

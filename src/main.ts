@@ -5,6 +5,7 @@ import { formatDate } from './data/format.ts';
 import { folder } from './data/languages.ts';
 import { unpackRoutes, type PackedLeg } from './data/routes.ts';
 import type { Expedition, ExpeditionSummary } from './data/types.ts';
+import { unpackPlaces, type PackedPlaces } from './data/places.ts';
 import type { AtlasMap } from './map/atlas-map.ts';
 import type { LandFile } from './map/style.ts';
 import { ROOT, lang, t } from './i18n.ts';
@@ -68,7 +69,7 @@ async function start(): Promise<void> {
   });
   const panel = new Panel(byId('panel'), browse, details);
   const floating = new Floating(byId('floating'));
-  const tools = buildTools(byId('tools'), (view) => change({ view }));
+  const tools = buildTools(byId('tools'), change);
   buildView(byId('view'), (levels) => {
     roaming = true;
     // A playing journey moves the map on every frame, which would cut an animation short.
@@ -135,8 +136,9 @@ async function start(): Promise<void> {
     if (history !== 'none') window.history[`${history}State`](null, '', `${location.pathname}${toUrl(state)}${location.hash}`);
     floating.close();
     browse.render(state, search(index, state));
-    tools.setView(state.view);
+    tools.show(state);
     void project();
+    void drawBackground();
     if (state.selected !== previous.selected) {
       const summary = index.find((e) => e.id === state.selected);
       document.title = summary ? `${summary.name} | Routes of Exploration` : TITLE;
@@ -175,6 +177,23 @@ async function start(): Promise<void> {
     map.setProjection(state.view);
   }
 
+  /** Shows the chosen extras, first loading the picture of the relief if it is not here yet. */
+  async function drawBackground(): Promise<void> {
+    if (!map) return;
+    map.showPlaceNames(state.names);
+    if (state.relief && !map.hasRelief) {
+      try {
+        const response = await fetch(`${ROOT}data/relief.webp`);
+        if (!response.ok) throw new Error(`HTTP ${response.status}`);
+        await map.addReliefPicture(await response.blob());
+      } catch {
+        if (state.relief) change({ relief: false });
+        return tools.explain(t('The relief did not load. Check your connection and try again.'));
+      }
+    }
+    map.showRelief(state.relief);
+  }
+
   /** Points the map at whatever is selected, or at everything. */
   function frame(animate = true): void {
     roaming = false;
@@ -207,7 +226,7 @@ async function start(): Promise<void> {
     return;
   }
   const [{ AtlasMap: Atlas }, land, routes] = await mapFiles;
-  map = new Atlas(byId('map'), land, unpackRoutes(routes, index));
+  map = new Atlas(byId('map'), land, unpackRoutes(routes, index), async (set) => unpackPlaces(await load<PackedPlaces>(`places-${set === 'main' ? lang : set}`)));
   map.onProjection = (projection) => {
     if (state.view !== projection) change({ view: projection });
   };
@@ -229,6 +248,7 @@ async function start(): Promise<void> {
     else if (!floating.close()) select(undefined);
   };
   void project();
+  void drawBackground();
   showStatuses();
   frame(false);
   details.setMapReady();

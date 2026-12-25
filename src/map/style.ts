@@ -14,7 +14,7 @@ export interface LandFile {
 }
 
 export const COLOR = { sea: '#123a43', land: '#1a4751', ice: '#17424c', coast: '#34707b', text: '#eaf4f3' };
-const FONT = ['Familjen Grotesk'];
+export const FONT = ['Familjen Grotesk'];
 
 const only = (values: Partial<Record<Status, number>>) => byStatus({ normal: 0, selected: 0, faded: 0, hidden: 0, playing: 0, ...values });
 

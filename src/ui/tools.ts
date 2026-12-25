@@ -1,5 +1,6 @@
 import { ERAS } from '../data/eras.ts';
 import { LANGS, LANGUAGES, folder } from '../data/languages.ts';
+import type { State } from '../state/state.ts';
 import type { Projection } from '../geo/plane.ts';
 import { ROOT, lang, t } from '../i18n.ts';
 import { h, icon, swatch } from './dom.ts';
@@ -20,6 +21,11 @@ export function buildView(container: HTMLElement, zoom: (levels: number) => void
   );
 }
 
+const EXTRAS = [
+  { name: t('Place names'), about: t('Modern, as you zoom in'), of: 'names' },
+  { name: t('Relief'), about: t('Mountains and sea floor'), of: 'relief' },
+] as const;
+
 const VIEWS: Record<Projection, { name: string; about: string; note?: string; drawing: string }> = {
   globe: { name: t('Globe'), about: t('One side at a time'), drawing: GLOBE },
   flat: {
@@ -33,20 +39,25 @@ const VIEWS: Record<Projection, { name: string; about: string; note?: string; dr
 };
 
 /** The choice of map, and the key to the lines. */
-export function buildTools(container: HTMLElement, choose: (view: Projection) => void) {
+export function buildTools(container: HTMLElement, change: (patch: Partial<State>) => void) {
   const current = h('summary', { class: 'tool' });
   const options = (Object.keys(VIEWS) as Projection[]).map((view) => {
     const { name, about, drawing } = VIEWS[view];
     const pick = () => {
       views.open = false;
       current.focus();
-      choose(view);
+      change({ view });
     };
     return { view, button: h('button', { type: 'button', onclick: pick }, icon(drawing), h('span', {}, name, h('small', {}, about))) };
   });
+  // The menu stays open, to see what each of these does.
+  const extras = EXTRAS.map(({ name, about, of }) => {
+    const button: HTMLElement = h('button', { type: 'button', role: 'switch', onclick: () => change({ [of]: button.getAttribute('aria-checked') !== 'true' }) }, h('span', {}, name, h('small', {}, about)));
+    return { of, button };
+  });
   const failure = h('p', { class: 'note', role: 'status', hidden: true });
   // Sharing a name makes the browser close one when the other opens.
-  const views = h('details', { class: 'views', name: 'tools' }, current, h('div', {}, ...options.map((o) => o.button), failure));
+  const views = h('details', { class: 'views', name: 'tools' }, current, h('div', {}, ...options.map((o) => o.button), h('hr', {}), ...extras.map((e) => e.button), failure));
 
   const key = h('details', { class: 'key', name: 'tools' },
     h('summary', { class: 'tool' }, icon(LINE_STYLES), h('span', { class: 'label' }, t('Key'))),
@@ -85,11 +96,13 @@ export function buildTools(container: HTMLElement, choose: (view: Projection) =>
   });
   container.append(views, key, languages);
   return {
-    setView: (view: Projection) => {
+    show: (state: State) => {
+      const { view } = state;
       const { name, note: text, drawing } = VIEWS[view];
       current.replaceChildren(icon(drawing), h('span', { class: 'label' }, name));
       current.setAttribute('aria-label', `${t('Map')}: ${name}`);
       for (const o of options) o.button.setAttribute('aria-pressed', String(o.view === view));
+      for (const e of extras) e.button.setAttribute('aria-checked', String(state[e.of]));
       failure.hidden = true;
       note.textContent = text ?? '';
       note.hidden = !text;

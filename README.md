@@ -20,6 +20,8 @@ npm run dev
 | `npm run e2e` | Browser tests in Chrome and WebKit; build first |
 | `npm run data` | Checks and compiles the expedition files |
 | `npm run basemap` | Rebuilds the land from Natural Earth |
+| `node scripts/build-places.ts cities5000.txt` | Rebuilds the modern place names; the file comes from [GeoNames](https://download.geonames.org/export/dump/) |
+| `python scripts/build-relief.py GRAY_LR_SR_OB.tif` | Rebuilds the relief picture from Natural Earth's grey raster |
 | `npm run social` | Redraws the preview image and the route map of every expedition; run `npm run dev` first |
 
 Pushing to `main` builds the site and deploys it to GitHub Pages.
@@ -47,7 +49,8 @@ The translations were made by machine and only partly checked; corrections are w
 - Daily positions of nine voyages: ship logs [transcribed for climate research](https://oldweather.github.io/Expeditions/) by ACRE
   and the Met Office, [Open Government Licence v2.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/2/).
 - Ocean map: the Spilhaus formulas follow [PROJ](https://proj.org/), MIT licence (`src/geo/proj-LICENSE.txt`).
-- Land, ice shelves and rivers: [Natural Earth](https://www.naturalearthdata.com/), public domain.
+- Land, ice shelves, rivers, relief and most place names: [Natural Earth](https://www.naturalearthdata.com/), public domain.
+- Smaller towns: [GeoNames](https://www.geonames.org/), CC BY 4.0.
 - Map: [MapLibre GL JS](https://maplibre.org/), BSD 3-Clause.
 - Typeface: [Familjen Grotesk](https://github.com/Familjen-Sthlm/Familjen-Grotesk), SIL Open Font Licence 1.1. The byline is set in
   [Caveat](https://github.com/googlefonts/caveat), under the same licence (`src/assets/caveat-OFL.txt`).

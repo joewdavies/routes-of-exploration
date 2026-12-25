@@ -23,6 +23,16 @@ export function tilt(p: Position): Vec3 {
   return [r * Math.sin(turned), y, r * Math.cos(turned)];
 }
 
+/** The way back: the point of the Earth at a point of the tilted globe. */
+export function untilt([x, y, z]: Vec3): Vec3 {
+  const r = Math.sqrt(Math.max(0, 1 - y * y));
+  const turned = Math.atan2(x, z) - BETA;
+  const [along, across] = [r * Math.cos(turned), r * Math.sin(turned)];
+  const [east, north] = [SIN_ALPHA * along - COS_ALPHA * y, COS_ALPHA * along + SIN_ALPHA * y];
+  const [sin, cos] = [Math.sin(LAMBDA_0), Math.cos(LAMBDA_0)];
+  return [across * cos + east * sin, north, east * cos - across * sin];
+}
+
 /** Elliptic integral of the first kind for k² = 0.5, as a Chebyshev series. */
 function elliptic(phi: number): number {
   const y = 2 * ((phi * 2) / Math.PI) ** 2 - 1;

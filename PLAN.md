@@ -15,6 +15,7 @@ Single tracker for the project. Keep under a page; update at each handover.
 
 - `data/expeditions/*.json` -> `scripts/build-data.ts` (schema, checks, compile) -> `public/data` (not committed).
 - `public/data/land.json` and `land-ocean.json` are committed; rebuild with `npm run basemap`.
+- Place names and relief are extras in the map menu, off by default and loaded on demand; the plain basemap stays the default (Joe). Rebuilding them: README.
 - `src/geo` pure geometry. `src/map` all MapLibre code. `src/state` search, filters and URL. `src/ui` the interface.
   `src/data/types.ts` is the contract between build and app; `src/main.ts` joins everything.
 - `npm run dev`, `npm run check` (lint, tests, types, build), `npm run e2e` (needs a build first).

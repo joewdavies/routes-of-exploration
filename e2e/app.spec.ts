@@ -260,6 +260,65 @@ test.describe('state', () => {
     expect(await page.evaluate(() => window.atlas.projection)).toBe('globe');
   });
 
+  test('place names and relief are extras: off and not downloaded until asked for', async ({ page }) => {
+    const asked: string[] = [];
+    page.on('request', (r) => /places-|relief/.test(r.url()) && asked.push(r.url().replace(/.*data\//, '')));
+    const names = () => page.evaluate(() => window.atlas.map.queryRenderedFeatures(undefined, { layers: ['places-main', 'places-towns'] }).map((f) => f.properties.name));
+    const zoomTo = (center: [number, number], zoom: number) => page.evaluate(([center, zoom]) => {
+      window.atlas.map.jumpTo({ center: window.atlas.toMap(center), zoom });
+    }, [center, zoom] as const);
+    await visit(page);
+    await zoomTo([-3.2, 55.9], 9);
+    await page.waitForFunction(() => window.atlas.map.loaded());
+    expect(await names()).toEqual([]);
+    expect(asked).toEqual([]);
+
+    await page.locator('.views > summary').click();
+    const [places, relief] = [page.getByRole('switch', { name: 'Place names' }), page.getByRole('switch', { name: 'Relief' })];
+    await expect(places).not.toBeChecked();
+    await places.click();
+    await expect(places).toBeChecked();
+    await expect.poll(names).toContain('Edinburgh');
+    await expect.poll(names).toContain('Penicuik');
+    await relief.click();
+    await expect(page).toHaveURL(/names=on&relief=on/);
+    await page.waitForFunction(() => window.atlas.hasRelief);
+    expect(asked.sort()).toEqual(['places-en.json', 'places-towns.json', 'relief.webp']);
+
+    // Both come back after the browser has dropped the graphics context.
+    await page.waitForFunction(() => window.atlas.map.loaded());
+    const before = await page.locator('#map canvas').screenshot();
+    await page.evaluate(async () => {
+      const context = window.atlas.map.getCanvas().getContext('webgl2')!.getExtension('WEBGL_lose_context')!;
+      context.loseContext();
+      await new Promise((resolve) => setTimeout(resolve, 200));
+      context.restoreContext();
+      await new Promise((resolve) => setTimeout(resolve, 1000));
+    });
+    await zoomTo([-3.2, 55.9], 9);
+    await expect.poll(names).toContain('Penicuik');
+    await expect.poll(async () => (await page.locator('#map canvas').screenshot()).equals(before)).toBe(true);
+
+    for (const view of ['flat', 'ocean']) {
+      await page.goto(`/?names=on&map=${view}#test`);
+      await page.reload();
+      await page.waitForFunction((view) => window.atlas?.projection === view && window.atlas.map.loaded(), view);
+      await zoomTo([-3.2, 55.9], 7);
+      await expect.poll(names).toContain('Edinburgh');
+    }
+    await page.locator('.views > summary').click();
+    await places.click();
+    await expect.poll(names).toEqual([]);
+    await expect(page).not.toHaveURL(/names/);
+  });
+
+  test('says so when the relief cannot be downloaded', async ({ page }) => {
+    await page.route('**/relief.webp', (r) => r.abort());
+    await visit(page, '?relief=on');
+    await expect(page.getByText('The relief did not load.')).toBeVisible();
+    await expect(page.getByRole('switch', { name: 'Relief' })).not.toBeChecked();
+  });
+
   test('counts the visit and each expedition opened, but no searches or filters', async ({ page }) => {
     // The real script, told to count on localhost too, with the hits caught before they leave.
     await page.addInitScript(() => Object.assign(window, { goatcounter: { allow_local: true } }));

@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { cameraOf, facing, roll, seen } from '../src/geo/roll.ts';
-import { oceanLines, oceanPoint } from '../src/geo/ocean.ts';
+import { oceanLines, oceanPoint, tilt, untilt } from '../src/geo/ocean.ts';
 import { flatToScreen, pick, toScreen, type GlobeView } from '../src/geo/pick.ts';
 import { buildRibbon, FLOATS_PER_VERTEX } from '../src/geo/ribbon.ts';
 import { coastline, decodeRing, encodeRing, simplify } from '../src/geo/rings.ts';
@@ -155,4 +155,10 @@ describe('rolling the globe', () => {
     expect(center[1]).toBeCloseTo(-80);
     expect(Math.abs(bearing)).toBeCloseTo(180);
   });
+});
+
+it('finds the way back from the tilted globe of the ocean map', () => {
+  for (const p of [[0, 0], [-157, 21], [178, -41], [30, 89.9], [-68, -55]]) {
+    untilt(tilt(p)).forEach((n, i) => expect(n).toBeCloseTo(toVec(p)[i], 9));
+  }
 });

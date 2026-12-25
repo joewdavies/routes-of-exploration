@@ -190,7 +190,8 @@ function aboutPage({ t, expeditions: all }: Edition): Page {
 <ul>
 <li>${raw(t('Daily positions of nine voyages: <a href="https://oldweather.github.io/Expeditions/">ship logs transcribed for climate research</a> by ACRE and the Met Office. Contains public sector information licensed under the <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/2/">Open Government Licence v2.0</a>'))}</li>
 <li>${raw(t('Ocean map formulas: <a href="https://proj.org/">PROJ</a>, MIT licence'))}</li>
-<li>${raw(t('Land, ice shelves and rivers: <a href="https://www.naturalearthdata.com/">Natural Earth</a>, public domain'))}</li>
+<li>${raw(t('Land, ice shelves, rivers, relief and most place names: <a href="https://www.naturalearthdata.com/">Natural Earth</a>, public domain'))}</li>
+<li>${raw(t('Smaller towns: <a href="https://www.geonames.org/">GeoNames</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>'))}</li>
 <li>${raw(t('Map drawing: <a href="https://maplibre.org/">MapLibre GL JS</a>, BSD 3-Clause licence'))}</li>
 <li>${raw(t('Typeface: <a href="https://github.com/Familjen-Sthlm/Familjen-Grotesk">Familjen Grotesk</a>, SIL Open Font Licence 1.1'))}</li>
 <li>${raw(t('Handwriting: <a href="https://github.com/googlefonts/caveat">Caveat</a>, SIL Open Font Licence 1.1'))}</li>

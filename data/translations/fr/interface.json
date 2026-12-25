@@ -33,7 +33,6 @@
 "Credits": "Crédits",
 "Daily positions of nine voyages: <a href=\"https://oldweather.github.io/Expeditions/\">ship logs transcribed for climate research</a> by ACRE and the Met Office. Contains public sector information licensed under the <a href=\"https://www.nationalarchives.gov.uk/doc/open-government-licence/version/2/\">Open Government Licence v2.0</a>": "Positions quotidiennes de neuf voyages : <a href=\"https://oldweather.github.io/Expeditions/\">journaux de bord transcrits pour la recherche climatique</a> par ACRE et le Met Office. Contient des informations du secteur public sous licence <a href=\"https://www.nationalarchives.gov.uk/doc/open-government-licence/version/2/\">Open Government Licence v2.0</a>",
 "Ocean map formulas: <a href=\"https://proj.org/\">PROJ</a>, MIT licence": "Formules de la carte des océans : <a href=\"https://proj.org/\">PROJ</a>, licence MIT",
-"Land, ice shelves and rivers: <a href=\"https://www.naturalearthdata.com/\">Natural Earth</a>, public domain": "Terres, plateformes de glace et cours d’eau : <a href=\"https://www.naturalearthdata.com/\">Natural Earth</a>, domaine public",
 "Map drawing: <a href=\"https://maplibre.org/\">MapLibre GL JS</a>, BSD 3-Clause licence": "Dessin de la carte : <a href=\"https://maplibre.org/\">MapLibre GL JS</a>, licence BSD 3-Clause",
 "Typeface: <a href=\"https://github.com/Familjen-Sthlm/Familjen-Grotesk\">Familjen Grotesk</a>, SIL Open Font Licence 1.1": "Police : <a href=\"https://github.com/Familjen-Sthlm/Familjen-Grotesk\">Familjen Grotesk</a>, SIL Open Font Licence 1.1",
 "Handwriting: <a href=\"https://github.com/googlefonts/caveat\">Caveat</a>, SIL Open Font Licence 1.1": "Écriture manuscrite : <a href=\"https://github.com/googlefonts/caveat\">Caveat</a>, SIL Open Font Licence 1.1",
@@ -122,5 +121,12 @@
 "1600–1799": "1600–1799",
 "1800–1899": "1800–1899",
 "1900 onwards": "Depuis 1900",
-"Where a ship's log survives, the line follows its daily positions. Elsewhere it runs straight between known positions, or the shortest way round the land where a ship must have sailed. Journeys by river follow the modern course of the river. None of them is an exact track. A gap means the sources do not say how the travellers got from one place to the next.": "Lorsque le journal de bord d’un navire est conservé, le tracé suit ses positions quotidiennes. Ailleurs, il relie en ligne droite les positions connues, ou contourne les terres au plus court là où un navire a dû passer par la mer. Les voyages fluviaux suivent le cours actuel du fleuve. Aucun tracé n’est exact. Une interruption signifie que les sources ne disent pas comment les voyageurs sont passés d’un lieu au suivant."
+"Where a ship's log survives, the line follows its daily positions. Elsewhere it runs straight between known positions, or the shortest way round the land where a ship must have sailed. Journeys by river follow the modern course of the river. None of them is an exact track. A gap means the sources do not say how the travellers got from one place to the next.": "Lorsque le journal de bord d’un navire est conservé, le tracé suit ses positions quotidiennes. Ailleurs, il relie en ligne droite les positions connues, ou contourne les terres au plus court là où un navire a dû passer par la mer. Les voyages fluviaux suivent le cours actuel du fleuve. Aucun tracé n’est exact. Une interruption signifie que les sources ne disent pas comment les voyageurs sont passés d’un lieu au suivant.",
+"Place names": "Noms de lieux",
+"Relief": "Relief",
+"Mountains and sea floor": "Montagnes et fonds marins",
+"The relief did not load. Check your connection and try again.": "Le relief n’a pas pu être chargé. Vérifiez votre connexion et réessayez.",
+"Land, ice shelves, rivers, relief and most place names: <a href=\"https://www.naturalearthdata.com/\">Natural Earth</a>, public domain": "Terres, plateformes de glace, cours d’eau, relief et la plupart des noms de lieux : <a href=\"https://www.naturalearthdata.com/\">Natural Earth</a>, domaine public",
+"Smaller towns: <a href=\"https://www.geonames.org/\">GeoNames</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>": "Petites villes : <a href=\"https://www.geonames.org/\">GeoNames</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>",
+"Modern, as you zoom in": "Noms actuels, en zoomant"
 }

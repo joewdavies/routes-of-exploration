@@ -3,27 +3,19 @@
  * latitude, and one already cut and drawn on the square of the ocean map (src/geo/ocean.ts).
  * Rings are delta-encoded by src/geo/rings.ts. Run by hand when the basemap changes; the output is committed.
  */
-import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { writeFileSync } from 'node:fs';
 import { gzipSync } from 'node:zlib';
 import { geoArea, geoProjection, geoStream } from 'd3-geo';
 import type { FeatureCollection, MultiPolygon, Polygon, Position } from 'geojson';
 import { adams, tilt } from '../src/geo/ocean.ts';
 import { contains, encodeRing, simplify } from '../src/geo/rings.ts';
 import { toLonLat } from '../src/geo/sphere.ts';
+import { loadNaturalEarth } from './natural-earth.ts';
 
-const CACHE = '.cache/ne';
-const BASE = 'https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson';
 const TOLERANCE = 0.03;
 
 async function load(name: string): Promise<Position[][][]> {
-  const file = `${CACHE}/${name}.geojson`;
-  if (!existsSync(file)) {
-    const res = await fetch(`${BASE}/${name}.geojson`);
-    if (!res.ok) throw new Error(`${name}: HTTP ${res.status}`);
-    mkdirSync(CACHE, { recursive: true });
-    writeFileSync(file, await res.text());
-  }
-  const fc: FeatureCollection<Polygon | MultiPolygon> = JSON.parse(readFileSync(file, 'utf8'));
+  const fc = (await loadNaturalEarth(name)) as FeatureCollection<Polygon | MultiPolygon>;
   return fc.features.flatMap((f) => (f.geometry.type === 'Polygon' ? [f.geometry.coordinates] : f.geometry.coordinates));
 }
 

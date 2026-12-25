@@ -33,7 +33,6 @@
 "Credits": "Créditos",
 "Daily positions of nine voyages: <a href=\"https://oldweather.github.io/Expeditions/\">ship logs transcribed for climate research</a> by ACRE and the Met Office. Contains public sector information licensed under the <a href=\"https://www.nationalarchives.gov.uk/doc/open-government-licence/version/2/\">Open Government Licence v2.0</a>": "Posiciones diarias de nueve viajes: <a href=\"https://oldweather.github.io/Expeditions/\">cuadernos de bitácora transcritos para la investigación del clima</a> por ACRE y la Met Office. Contiene información del sector público con licencia <a href=\"https://www.nationalarchives.gov.uk/doc/open-government-licence/version/2/\">Open Government Licence v2.0</a>",
 "Ocean map formulas: <a href=\"https://proj.org/\">PROJ</a>, MIT licence": "Fórmulas del mapa oceánico: <a href=\"https://proj.org/\">PROJ</a>, licencia MIT",
-"Land, ice shelves and rivers: <a href=\"https://www.naturalearthdata.com/\">Natural Earth</a>, public domain": "Tierras, plataformas de hielo y ríos: <a href=\"https://www.naturalearthdata.com/\">Natural Earth</a>, dominio público",
 "Map drawing: <a href=\"https://maplibre.org/\">MapLibre GL JS</a>, BSD 3-Clause licence": "Dibujo del mapa: <a href=\"https://maplibre.org/\">MapLibre GL JS</a>, licencia BSD de 3 cláusulas",
 "Typeface: <a href=\"https://github.com/Familjen-Sthlm/Familjen-Grotesk\">Familjen Grotesk</a>, SIL Open Font Licence 1.1": "Tipografía: <a href=\"https://github.com/Familjen-Sthlm/Familjen-Grotesk\">Familjen Grotesk</a>, SIL Open Font Licence 1.1",
 "Handwriting: <a href=\"https://github.com/googlefonts/caveat\">Caveat</a>, SIL Open Font Licence 1.1": "Letra manuscrita: <a href=\"https://github.com/googlefonts/caveat\">Caveat</a>, SIL Open Font Licence 1.1",
@@ -122,5 +121,12 @@
 "1600–1799": "1600–1799",
 "1800–1899": "1800–1899",
 "1900 onwards": "Desde 1900",
-"Where a ship's log survives, the line follows its daily positions. Elsewhere it runs straight between known positions, or the shortest way round the land where a ship must have sailed. Journeys by river follow the modern course of the river. None of them is an exact track. A gap means the sources do not say how the travellers got from one place to the next.": "Donde se conserva el cuaderno de bitácora de un barco, la línea sigue sus posiciones diarias. En el resto va recta entre posiciones conocidas, o por el camino más corto rodeando la tierra allí donde un barco tuvo que navegar. Los viajes fluviales siguen el curso actual del río. Ninguna es un recorrido exacto. Un hueco significa que las fuentes no dicen cómo llegaron los viajeros de un lugar al siguiente."
+"Where a ship's log survives, the line follows its daily positions. Elsewhere it runs straight between known positions, or the shortest way round the land where a ship must have sailed. Journeys by river follow the modern course of the river. None of them is an exact track. A gap means the sources do not say how the travellers got from one place to the next.": "Donde se conserva el cuaderno de bitácora de un barco, la línea sigue sus posiciones diarias. En el resto va recta entre posiciones conocidas, o por el camino más corto rodeando la tierra allí donde un barco tuvo que navegar. Los viajes fluviales siguen el curso actual del río. Ninguna es un recorrido exacto. Un hueco significa que las fuentes no dicen cómo llegaron los viajeros de un lugar al siguiente.",
+"Place names": "Topónimos",
+"Relief": "Relieve",
+"Mountains and sea floor": "Montañas y fondo marino",
+"The relief did not load. Check your connection and try again.": "No se ha cargado el relieve. Comprueba tu conexión e inténtalo de nuevo.",
+"Land, ice shelves, rivers, relief and most place names: <a href=\"https://www.naturalearthdata.com/\">Natural Earth</a>, public domain": "Tierras, plataformas de hielo, ríos, relieve y la mayoría de los topónimos: <a href=\"https://www.naturalearthdata.com/\">Natural Earth</a>, dominio público",
+"Smaller towns: <a href=\"https://www.geonames.org/\">GeoNames</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>": "Localidades menores: <a href=\"https://www.geonames.org/\">GeoNames</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>",
+"Modern, as you zoom in": "Actuales, al acercar"
 }
