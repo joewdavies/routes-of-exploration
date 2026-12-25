@@ -22,8 +22,8 @@ interface Place {
   names: Record<Lang, string>;
 }
 
-/** Natural Earth counts zoom in tiles half as large as MapLibre's, and nothing should clutter the whole globe. */
-const zoomOf = (theirs: number, first: number) => Math.min(8, Math.max(first, Math.round(theirs - 0.6)));
+/** Natural Earth counts zoom in tiles half as large as MapLibre's. A level earlier still, as names that collide are left out. */
+const zoomOf = (theirs: number, first = 0) => Math.min(8, Math.max(first, Math.round(theirs - 1.6)));
 
 type Properties = Record<string, string | number | null>;
 /** Some of the files have their property names in capitals. */
@@ -70,13 +70,13 @@ const townNames = new Set(cities.map(({ p }) => p.name_en));
 const places: Place[] = [
   // Monaco, Djibouti and the like are on the map as towns already; Armenia only shares its name with a town.
   ...countries.filter(({ p }) => !townNames.has(p.name_en) || Number(p.pop_est) > 1.2e6)
-    .map(({ p }): Place => ({ kind: 'country', zoom: zoomOf(Number(p.min_label), isTiny(p) ? 6 : 3), at: [Number(p.label_x), Number(p.label_y)], names: namesOf(p) })),
-  ...seas.map(({ p, geometry }): Place => ({ kind: 'sea', zoom: zoomOf(Number(p.min_label), 3), at: inside(partsOf(geometry)), names: namesOf(p) })),
+    .map(({ p }): Place => ({ kind: 'country', zoom: zoomOf(Number(p.min_label), isTiny(p) ? 5 : 0), at: [Number(p.label_x), Number(p.label_y)], names: namesOf(p) })),
+  ...seas.map(({ p, geometry }): Place => ({ kind: 'sea', zoom: zoomOf(Number(p.min_label)), at: inside(partsOf(geometry)), names: namesOf(p) })),
   ...regions.filter(({ p }) => LANDFORMS.has(String(p.featurecla)))
-    .map(({ p, geometry }): Place => ({ kind: 'land', zoom: zoomOf(Number(p.min_label), 4), at: inside(partsOf(geometry)), names: namesOf(p) })),
+    .map(({ p, geometry }): Place => ({ kind: 'land', zoom: zoomOf(Number(p.min_label)), at: inside(partsOf(geometry)), names: namesOf(p) })),
   ...points.filter(({ p }) => /island|cape/.test(String(p.featurecla)))
-    .map(({ p, geometry }): Place => ({ kind: 'land', zoom: 7, at: (geometry as GeoJSON.Point).coordinates, names: namesOf(p) })),
-  ...cities.map(({ p, geometry }): Place => ({ kind: 'town', zoom: zoomOf(Number(p.min_zoom), 4), at: (geometry as GeoJSON.Point).coordinates, names: namesOf(p) })),
+    .map(({ p, geometry }): Place => ({ kind: 'land', zoom: 6, at: (geometry as GeoJSON.Point).coordinates, names: namesOf(p) })),
+  ...cities.map(({ p, geometry }): Place => ({ kind: 'town', zoom: zoomOf(Number(p.min_zoom), 1), at: (geometry as GeoJSON.Point).coordinates, names: namesOf(p) })),
 ].filter((p) => p.names.en !== 'null');
 
 /** A tenth of a kilometre or so is plenty for a name. */
@@ -101,4 +101,4 @@ const cell = ([lon, lat]: Position) => `${Math.floor(lon)},${Math.floor(lat)}`;
 const known = new Map<string, Position[]>();
 for (const p of places) if (p.kind === 'town') known.set(cell(p.at), [...(known.get(cell(p.at)) ?? []), p.at]);
 const isKnown = (at: Position) => [-1, 0, 1].some((x) => [-1, 0, 1].some((y) => known.get(cell([at[0] + x, at[1] + y]))?.some((k) => distanceKm(k, at) < 8)));
-save('places-towns', towns.filter((town) => !isKnown(town.at)).map(({ name, at, people }) => ({ kind: 'town', zoom: people >= 50000 ? 6 : people >= 15000 ? 7 : 8, at, name })));
+save('places-towns', towns.filter((town) => !isKnown(town.at)).map(({ name, at, people }) => ({ kind: 'town', zoom: people >= 50000 ? 5 : people >= 15000 ? 6 : 7, at, name })));

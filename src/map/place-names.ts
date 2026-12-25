@@ -6,7 +6,7 @@ import { COLOR, FONT } from './style.ts';
 
 /** `main` has names in the language of the page; `towns` adds the smaller towns, needed only close up. */
 export type PlaceSet = 'main' | 'towns';
-const FROM_ZOOM: Record<PlaceSet, number> = { main: 3, towns: 6 };
+const FROM_ZOOM: Record<PlaceSet, number> = { main: 0, towns: 5 };
 const SETS = Object.keys(FROM_ZOOM) as PlaceSet[];
 
 const ID = 'places';
