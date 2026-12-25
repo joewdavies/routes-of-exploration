@@ -8,6 +8,8 @@ import { checkExpedition } from './checks.ts';
 import { compile } from './compile.ts';
 import { loadLandTest } from './land.ts';
 import type { Expedition } from './schema.ts';
+import { readTexts, translateAll } from './translate.ts';
+import { TRANSLATED } from '../src/data/languages.ts';
 
 const DIR = 'data/expeditions';
 const args = process.argv.slice(2);
@@ -34,12 +36,22 @@ if (failed) process.exit(1);
 console.log(`${expeditions.length} expeditions valid`);
 
 if (!checkOnly) {
-  mkdirSync('public/data/stories', { recursive: true });
   const { routes, index, stories } = compile(expeditions);
+  mkdirSync('public/data/stories', { recursive: true });
   for (const [name, content] of Object.entries({ routes, index })) {
     const json = JSON.stringify(content);
     writeFileSync(`public/data/${name}.json`, json);
     console.log(`${name}.json ${(gzipSync(json).length / 1024).toFixed(1)} KB gzipped`);
   }
   for (const story of stories) writeFileSync(`public/data/stories/${story.id}.json`, JSON.stringify(story));
+
+  for (const lang of TRANSLATED) {
+    const { translated, missing, unused } = translateAll(expeditions, readTexts(lang));
+    for (const text of unused) console.warn(`${lang}: warning: translation no longer used: "${text.slice(0, 80)}"`);
+    for (const text of missing) console.error(`${lang}: no translation of "${text.slice(0, 80)}"`);
+    if (missing.length > 0) process.exit(1);
+    mkdirSync(`public/data/${lang}/stories`, { recursive: true });
+    writeFileSync(`public/data/${lang}/index.json`, JSON.stringify(compile(translated).index));
+    for (const story of translated) writeFileSync(`public/data/${lang}/stories/${story.id}.json`, JSON.stringify(story));
+  }
 }

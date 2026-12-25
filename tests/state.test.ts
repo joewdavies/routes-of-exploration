@@ -60,12 +60,19 @@ describe('URL', () => {
 
 describe('labels', () => {
   it('formats partial dates and BCE years', () => {
-    expect(formatDate('1911-12-14')).toBe('14 December 1911');
-    expect(formatDate('1911-12')).toBe('December 1911');
-    expect(formatDate('-0325')).toBe('325 BCE');
-    expect(formatYears({ startYear: 1839, endYear: 1843 })).toBe('1839–1843');
-    expect(formatYears({ startYear: -326, endYear: -324 })).toBe('326–324 BCE');
-    expect(formatYears({ startYear: 1976, endYear: 1976 })).toBe('1976');
+    expect(formatDate('1911-12-14', 'en')).toBe('14 December 1911');
+    expect(formatDate('1911-12', 'en')).toBe('December 1911');
+    expect(formatDate('-0325', 'en')).toBe('325 BCE');
+    expect(formatYears({ startYear: 1839, endYear: 1843 }, 'en')).toBe('1839–1843');
+    expect(formatYears({ startYear: -326, endYear: -324 }, 'en')).toBe('326–324 BCE');
+    expect(formatYears({ startYear: 1976, endYear: 1976 }, 'en')).toBe('1976');
+  });
+  it('writes dates the way each language does', () => {
+    expect(formatDate('1911-12-01', 'fr')).toBe('1er décembre 1911');
+    expect(formatDate('1911-12-14', 'de')).toBe('14. Dezember 1911');
+    expect(formatDate('1911-12-14', 'es')).toBe('14 de diciembre de 1911');
+    expect(formatDate('1700-02-29', 'fr')).toBe('29 février 1700');
+    expect(formatYears({ startYear: -326, endYear: -324 }, 'de')).toBe('326–324 v.\u00a0Chr.');
   });
   it('puts years in eras', () => {
     expect([-325, 1399, 1400, 1799, 1911].map((y) => eraOf(y).id)).toEqual(['before-1400', 'before-1400', '1400', '1600', '1900']);

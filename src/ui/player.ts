@@ -1,6 +1,7 @@
 import type { Expedition } from '../data/types.ts';
 import { formatDate } from '../data/format.ts';
 import { buildJourney } from '../geo/journey.ts';
+import { lang, t } from '../i18n.ts';
 import type { AtlasMap } from '../map/atlas-map.ts';
 
 const SECONDS_PER_STOP = 1.6;
@@ -12,7 +13,7 @@ export function playJourney(map: AtlasMap, expedition: number, story: Expedition
   const journey = buildJourney(story.legs.map((l) => l.waypoints));
   const captions = journey.stops.map(({ leg, index }) => {
     const { place, date } = story.legs[leg].waypoints[index];
-    return [place ?? 'At sea', date && formatDate(date)].filter(Boolean).join(', ');
+    return [place ?? t('At sea'), date && formatDate(date, lang)].filter(Boolean).join(', ');
   });
   const previousOnGrab = map.onGrab;
   let following = true;

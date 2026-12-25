@@ -1,5 +1,7 @@
 import { ERAS } from '../data/eras.ts';
+import { LANGS, LANGUAGES, folder } from '../data/languages.ts';
 import type { Projection } from '../geo/plane.ts';
+import { ROOT, lang, t } from '../i18n.ts';
 import { h, icon, swatch } from './dom.ts';
 
 const GLOBE = 'M3 12a9 9 0 1 0 18 0a9 9 0 1 0-18 0M3 12h18M12 3c-5 5-5 13 0 18M12 3c5 5 5 13 0 18';
@@ -12,21 +14,21 @@ const LINE_STYLES = 'M3 5h18M3 12h4M10 12h4M17 12h4M3 19h.01M9 19h.01M15 19h.01M
 export function buildView(container: HTMLElement, zoom: (levels: number) => void, home: () => void): void {
   const button = (label: string, d: string, onclick: () => void) => h('button', { type: 'button', 'aria-label': label, title: label, onclick }, icon(d));
   container.append(
-    button('Zoom in', 'M12 5v14M5 12h14', () => zoom(1)),
-    button('Zoom out', 'M5 12h14', () => zoom(-1)),
-    button('Show the whole map', 'M4 11l8-7 8 7M6 10v10h12V10M10 20v-6h4v6', home),
+    button(t('Zoom in'), 'M12 5v14M5 12h14', () => zoom(1)),
+    button(t('Zoom out'), 'M5 12h14', () => zoom(-1)),
+    button(t('Show the whole map'), 'M4 11l8-7 8 7M6 10v10h12V10M10 20v-6h4v6', home),
   );
 }
 
 const VIEWS: Record<Projection, { name: string; about: string; note?: string; drawing: string }> = {
-  globe: { name: 'Globe', about: 'One side at a time', drawing: GLOBE },
+  globe: { name: t('Globe'), about: t('One side at a time'), drawing: GLOBE },
   flat: {
-    name: 'Flat', about: 'Everything at once', drawing: FOLDED_MAP,
-    note: 'On this flat map, north–south distances are true. East–west distances stretch towards the poles.',
+    name: t('Flat'), about: t('Everything at once'), drawing: FOLDED_MAP,
+    note: t('On this flat map, north–south distances are true. East–west distances stretch towards the poles.'),
   },
   ocean: {
-    name: 'Ocean', about: 'The seas in one piece', drawing: WAVES,
-    note: 'This map, the Spilhaus projection, keeps the seas in one piece. It is cut through Asia and the Americas, so a route can leave by one edge and return by another. Sizes stretch towards the edges.',
+    name: t('Ocean'), about: t('The seas in one piece'), drawing: WAVES,
+    note: t('This map, the Spilhaus projection, keeps the seas in one piece. It is cut through Asia and the Americas, so a route can leave by one edge and return by another. Sizes stretch towards the edges.'),
   },
 };
 
@@ -45,34 +47,48 @@ export function buildTools(container: HTMLElement, choose: (view: Projection) =>
   const failure = h('p', { class: 'note', role: 'status', hidden: true });
   // Sharing a name makes the browser close one when the other opens.
   const views = h('details', { class: 'views', name: 'tools' }, current, h('div', {}, ...options.map((o) => o.button), failure));
-  views.addEventListener('keydown', (e) => {
-    if (e.key !== 'Escape' || !views.open) return;
-    e.stopPropagation();
-    views.open = false;
-    current.focus();
-  });
-  document.addEventListener('pointerdown', (e) => {
-    if (!views.contains(e.target as Node)) views.open = false;
-  });
 
   const key = h('details', { class: 'key', name: 'tools' },
-    h('summary', { class: 'tool' }, icon(LINE_STYLES), 'Key'),
+    h('summary', { class: 'tool' }, icon(LINE_STYLES), h('span', { class: 'label' }, t('Key'))),
     h('div', {},
-      h('p', {}, 'Colour shows when the journey began'),
-      h('ul', {}, ...ERAS.map((e) => h('li', {}, swatch('documented', e.color), e.label))),
-      h('p', {}, 'Line shows how well we know the route'),
+      h('p', {}, t('Colour shows when the journey began')),
+      h('ul', {}, ...ERAS.map((e) => h('li', {}, swatch('documented', e.color), t(e.label)))),
+      h('p', {}, t('Line shows how well we know the route')),
       h('ul', {},
-        h('li', {}, swatch('documented'), 'Documented'),
-        h('li', {}, swatch('approximate'), 'Approximate'),
-        h('li', {}, swatch('conjectural'), 'Conjectural'))));
+        h('li', {}, swatch('documented'), t('Documented')),
+        h('li', {}, swatch('approximate'), t('Approximate')),
+        h('li', {}, swatch('conjectural'), t('Conjectural')))));
   const note = h('p', { class: 'note' });
-  key.querySelector('div')!.append(note, h('a', { class: 'link', href: './about/' }, 'About, sources and credits'));
-  container.append(views, key);
+  key.querySelector('div')!.append(note, h('a', { class: 'link', href: './about/' }, t('About, sources and credits')));
+
+  const languages = h('details', { class: 'languages', name: 'tools' },
+    h('summary', { class: 'tool', 'aria-label': `${lang.toUpperCase()}, ${t('Language')}: ${LANGUAGES[lang]}` }, lang.toUpperCase()),
+    h('div', {}, ...LANGS.map((l) => h('a', { lang: l, hreflang: l, href: `${ROOT}${folder(l)}`, 'aria-current': l === lang && 'true' }, LANGUAGES[l]))));
+  // The same view in the other language, but without the search, whose words may mean nothing there.
+  languages.addEventListener('toggle', () => {
+    const query = new URLSearchParams(location.search);
+    query.delete('q');
+    for (const link of languages.querySelectorAll('a')) link.search = query.toString().replaceAll('%2C', ',');
+  });
+
+  const menus = [views, languages];
+  for (const menu of menus) {
+    menu.addEventListener('keydown', (e) => {
+      if (e.key !== 'Escape' || !menu.open) return;
+      e.stopPropagation();
+      menu.open = false;
+      menu.querySelector('summary')!.focus();
+    });
+  }
+  document.addEventListener('pointerdown', (e) => {
+    for (const menu of menus) if (!menu.contains(e.target as Node)) menu.open = false;
+  });
+  container.append(views, key, languages);
   return {
     setView: (view: Projection) => {
       const { name, note: text, drawing } = VIEWS[view];
-      current.replaceChildren(icon(drawing), name);
-      current.setAttribute('aria-label', `Map: ${name}`);
+      current.replaceChildren(icon(drawing), h('span', { class: 'label' }, name));
+      current.setAttribute('aria-label', `${t('Map')}: ${name}`);
       for (const o of options) o.button.setAttribute('aria-pressed', String(o.view === view));
       failure.hidden = true;
       note.textContent = text ?? '';

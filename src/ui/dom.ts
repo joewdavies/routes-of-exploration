@@ -1,4 +1,5 @@
 import { formatYears } from '../data/format.ts';
+import { lang } from '../i18n.ts';
 import type { ExpeditionSummary } from '../data/types.ts';
 
 type Child = Node | string | undefined | false;
@@ -35,4 +36,4 @@ export function icon(d: string): SVGSVGElement {
 }
 
 /** "James Cook, 1768–1771", with the years kept on one line. */
-export const byline = (e: ExpeditionSummary): HTMLElement => h('span', {}, `${e.leader}, `, h('span', { class: 'years' }, formatYears(e)));
+export const byline = (e: ExpeditionSummary): HTMLElement => h('span', {}, `${e.leader}, `, h('span', { class: 'years' }, formatYears(e, lang)));

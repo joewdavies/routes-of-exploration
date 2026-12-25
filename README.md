@@ -33,6 +33,13 @@ Points that only take a line round a coast are ours and are marked `shaping`.
 To add one, write the file, run `node scripts/sea-route.ts <id>` to keep sea legs off the land, then
 `node scripts/build-data.ts --check <id>`.
 
+## Languages
+
+English, French, German and Spanish. English is the original; [`data/translations`](data/translations) holds the others, keyed by the
+English text: `interface.json` for the site, `expeditions.json` for the stories. After changing an English text, add its translations:
+`npm run check` names any that are missing. To add a language, add it to `src/data/languages.ts` and give it the two files.
+The translations were made by machine and only partly checked; corrections are welcome.
+
 ## Credits
 
 - Expedition facts and positions: mostly public domain journals and translations, with Wikipedia (CC BY-SA 4.0, facts only) and

@@ -7,3 +7,4 @@ test-results
 playwright-report
 shots
 public/data/routes.json
+public/data/??/

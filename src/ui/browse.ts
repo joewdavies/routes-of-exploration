@@ -2,6 +2,7 @@ import { ERAS, eraOf } from '../data/eras.ts';
 import type { ExpeditionSummary } from '../data/types.ts';
 import type { Result } from '../state/search.ts';
 import { filterCount, isFiltered, type Facet, type State } from '../state/state.ts';
+import { lang, t } from '../i18n.ts';
 import { byline, h, swatch } from './dom.ts';
 import { MODE, REGION } from './labels.ts';
 
@@ -30,23 +31,23 @@ export class Browse {
     private readonly actions: BrowseActions,
   ) {
     this.input = h('input', {
-      type: 'search', id: 'search', placeholder: 'Explorer, ship or place', autocomplete: 'off', enterkeyhint: 'search',
+      type: 'search', id: 'search', placeholder: t('Explorer, ship or place'), autocomplete: 'off', enterkeyhint: 'search',
       oninput: () => actions.change({ query: this.input.value }),
     });
-    this.filtersButton = h('button', { type: 'button', class: 'filters-button', 'aria-controls': 'filters', onclick: () => this.showFilters(this.filters.hidden !== false || this.isCollapsed()) }, 'Filters');
-    this.clear = h('button', { type: 'button', class: 'link', onclick: () => this.reset() }, 'Clear all');
+    this.filtersButton = h('button', { type: 'button', class: 'filters-button', 'aria-controls': 'filters', onclick: () => this.showFilters(this.filters.hidden !== false || this.isCollapsed()) }, t('Filters'));
+    this.clear = h('button', { type: 'button', class: 'link', onclick: () => this.reset() }, t('Clear all'));
     const used = (values: string[]) => [...new Set(values)];
     this.filters = h('div', { id: 'filters', class: 'filters' },
-      this.group('Era', 'eras', ERAS.map((e) => [e.id, e.label, e.color])),
-      this.group('Travelled', 'modes', used(index.flatMap((e) => e.modes)).map((m) => [m, MODE[m]])),
-      this.group('Region', 'regions', used(index.flatMap((e) => e.regions)).map((r): [string, string] => [r, REGION[r]]).sort((a, b) => a[1].localeCompare(b[1]))),
+      this.group(t('Era'), 'eras', ERAS.map((e) => [e.id, t(e.label), e.color])),
+      this.group(t('Travelled'), 'modes', used(index.flatMap((e) => e.modes)).map((m) => [m, MODE[m]])),
+      this.group(t('Region'), 'regions', used(index.flatMap((e) => e.regions)).map((r): [string, string] => [r, REGION[r]]).sort((a, b) => a[1].localeCompare(b[1], lang))),
     );
-    this.element = h('section', { class: 'browse', 'aria-label': 'Find an expedition' },
+    this.element = h('section', { class: 'browse', 'aria-label': t('Find an expedition') },
       h('form', { class: 'search', role: 'search', onsubmit: (e) => { e.preventDefault(); this.input.blur(); } },
-        h('label', { for: 'search', class: 'visually-hidden' }, 'Search by explorer, expedition, ship or place'),
+        h('label', { for: 'search', class: 'visually-hidden' }, t('Search by explorer, expedition, ship or place')),
         this.input, this.filtersButton),
       this.summary,
-      h('div', { class: 'scroll' }, this.filters, this.list, h('a', { class: 'link pages-link', href: './expeditions/' }, 'All expeditions as pages')),
+      h('div', { class: 'scroll' }, this.filters, this.list, h('a', { class: 'link pages-link', href: './expeditions/' }, t('All expeditions as pages'))),
     );
     this.summary.append(this.count, this.clear);
     this.showFilters(false);
@@ -61,8 +62,8 @@ export class Browse {
     if (this.input.value !== state.query) this.input.value = state.query;
     for (const { facet, value, button } of this.chips) button.setAttribute('aria-pressed', String(state[facet].includes(value)));
     const active = filterCount(state);
-    this.filtersButton.textContent = active > 0 ? `Filters (${active})` : 'Filters';
-    this.count.textContent = isFiltered(state) ? `${results.length} of ${this.index.length} expeditions` : `${this.index.length} expeditions, oldest first`;
+    this.filtersButton.textContent = active > 0 ? `${t('Filters')} (${active})` : t('Filters');
+    this.count.textContent = isFiltered(state) ? t('{n} of {total} expeditions', { n: results.length, total: this.index.length }) : t('{total} expeditions, oldest first', { total: this.index.length });
     this.clear.hidden = !isFiltered(state);
     this.summary.classList.toggle('idle', !isFiltered(state));
     this.list.replaceChildren(...(results.length > 0 ? results.map((r) => this.item(r)) : [this.nothing()]));
@@ -116,13 +117,13 @@ export class Browse {
         swatch('documented', eraOf(e.startYear).color),
         h('span', { class: 'title' }, e.name),
         h('span', { class: 'meta' }, byline(e)),
-        reason && h('span', { class: 'reason' }, `Matches ${reason}`)));
+        reason && h('span', { class: 'reason' }, t('Matches {reason}', { reason }))));
   }
 
   private nothing(): HTMLElement {
     return h('li', { class: 'nothing' },
-      h('p', {}, 'No expedition fits that search.'),
-      h('p', {}, 'Try a ship, such as Erebus, or a place, such as Tahiti.'),
-      h('button', { type: 'button', class: 'button', onclick: () => this.reset() }, 'Show all expeditions'));
+      h('p', {}, t('No expedition fits that search.')),
+      h('p', {}, t('Try a ship, such as Erebus, or a place, such as Tahiti.')),
+      h('button', { type: 'button', class: 'button', onclick: () => this.reset() }, t('Show all expeditions')));
   }
 }

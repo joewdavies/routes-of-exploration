@@ -1,6 +1,8 @@
-export const MODE: Record<string, string> = { sea: 'By sea', land: 'Overland', ice: 'Over ice', river: 'By river', air: 'By air' };
+import { t } from '../i18n.ts';
+
+export const MODE: Record<string, string> = { sea: t('By sea'), land: t('Overland'), ice: t('Over ice'), river: t('By river'), air: t('By air') };
 
 export const REGION: Record<string, string> = {
-  arctic: 'Arctic', antarctic: 'Antarctic', 'north-america': 'North America', 'south-america': 'South America', africa: 'Africa',
-  europe: 'Europe', asia: 'Asia', oceania: 'Oceania', atlantic: 'Atlantic', pacific: 'Pacific', 'indian-ocean': 'Indian Ocean',
+  arctic: t('Arctic'), antarctic: t('Antarctic'), 'north-america': t('North America'), 'south-america': t('South America'), africa: t('Africa'),
+  europe: t('Europe'), asia: t('Asia'), oceania: t('Oceania'), atlantic: t('Atlantic'), pacific: t('Pacific'), 'indian-ocean': t('Indian Ocean'),
 };

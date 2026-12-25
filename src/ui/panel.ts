@@ -1,3 +1,4 @@
+import { t } from '../i18n.ts';
 import type { Browse } from './browse.ts';
 import type { Details } from './details.ts';
 import { h } from './dom.ts';
@@ -59,7 +60,7 @@ export class Panel {
     this.element.classList.toggle('open', this.isOpen);
     this.element.classList.toggle('full', size === 'full');
     this.handle.setAttribute('aria-expanded', String(this.isOpen));
-    this.handle.setAttribute('aria-label', size === 'full' ? 'Close the panel' : 'Make the panel larger');
+    this.handle.setAttribute('aria-label', size === 'full' ? t('Close the panel') : t('Make the panel larger'));
     // The map stays framed for the half sheet while a taller one covers it.
     if (changed) this.onResize();
   }

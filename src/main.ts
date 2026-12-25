@@ -2,10 +2,12 @@ import '@fontsource-variable/familjen-grotesk';
 import './style.css';
 import { countOpened, countVisit } from './count.ts';
 import { formatDate } from './data/format.ts';
+import { folder } from './data/languages.ts';
 import { unpackRoutes, type PackedLeg } from './data/routes.ts';
 import type { Expedition, ExpeditionSummary } from './data/types.ts';
 import type { AtlasMap } from './map/atlas-map.ts';
 import type { LandFile } from './map/style.ts';
+import { ROOT, lang, t } from './i18n.ts';
 import { search } from './state/search.ts';
 import { EMPTY, fromUrl, toUrl, type State } from './state/state.ts';
 import { Browse } from './ui/browse.ts';
@@ -19,7 +21,7 @@ import { buildTools, buildView } from './ui/tools.ts';
 const byId = (id: string) => document.getElementById(id)!;
 
 async function load<T>(name: string): Promise<T> {
-  const response = await fetch(`${import.meta.env.BASE_URL}data/${name}.json`);
+  const response = await fetch(`${ROOT}data/${name}.json`);
   if (!response.ok) throw new Error(`Could not load ${name}: HTTP ${response.status}`);
   return response.json();
 }
@@ -32,7 +34,7 @@ async function start(): Promise<void> {
   const mapFiles = Promise.all([import('./map/atlas-map.ts'), load<LandFile>('land'), load<PackedLeg[]>('routes')]);
   // Awaited below, after the list is usable; this only keeps an early failure from being reported as unhandled.
   mapFiles.catch(() => {});
-  const index = await load<ExpeditionSummary[]>('index');
+  const index = await load<ExpeditionSummary[]>(`${folder(lang)}index`);
   const position = new Map(index.map((e, i) => [e.id, i]));
   let state = EMPTY;
   let map: AtlasMap | undefined = undefined;
@@ -93,7 +95,7 @@ async function start(): Promise<void> {
   const stories = new Map<string, Expedition>();
   async function showStory(id: string): Promise<void> {
     try {
-      const story = stories.get(id) ?? (await load<Expedition>(`stories/${id}`));
+      const story = stories.get(id) ?? (await load<Expedition>(`${folder(lang)}stories/${id}`));
       stories.set(id, story);
       if (state.selected !== id) return;
       details.show(story);
@@ -106,7 +108,7 @@ async function start(): Promise<void> {
   function showStops(story: Expedition): void {
     const seen = new Set<string>();
     const stops = story.legs.flatMap((l) => l.waypoints).filter((w) => w.stop && w.place && !seen.has(w.place) && seen.add(w.place));
-    map?.setStops(stops.map((w) => ({ lon: w.lon, lat: w.lat, place: w.place!, date: w.date ? formatDate(w.date) : '' })));
+    map?.setStops(stops.map((w) => ({ lon: w.lon, lat: w.lat, place: w.place!, date: w.date ? formatDate(w.date, lang) : '' })));
   }
 
   async function play(): Promise<void> {
@@ -164,7 +166,7 @@ async function start(): Promise<void> {
         map.addOcean(await load<LandFile>('land-ocean'));
       } catch {
         if (state.view === 'ocean') change({ view: 'globe' });
-        return tools.explain('The ocean map did not load. Check your connection and try again.');
+        return tools.explain(t('The ocean map did not load. Check your connection and try again.'));
       }
       if (state.view !== 'ocean' || map.projection === 'ocean') return;
       map.setProjection('ocean');
@@ -201,7 +203,7 @@ async function start(): Promise<void> {
 
   if (!document.createElement('canvas').getContext('webgl2')) {
     byId('tools').hidden = byId('view').hidden = true;
-    explain('This browser cannot draw the map, because WebGL is switched off or not supported. Every expedition is still in the list.');
+    explain(t('This browser cannot draw the map, because WebGL is switched off or not supported. Every expedition is still in the list.'));
     return;
   }
   const [{ AtlasMap: Atlas }, land, routes] = await mapFiles;
@@ -240,5 +242,5 @@ async function start(): Promise<void> {
 
 start().catch((error) => {
   console.error(error);
-  explain('The map did not load. Check your connection and reload the page.');
+  explain(t('The map did not load. Check your connection and reload the page.'));
 });

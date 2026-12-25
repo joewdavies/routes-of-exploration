@@ -54,6 +54,10 @@ Single tracker for the project. Keep under a page; update at each handover.
   takes sea legs the shortest way round the land.
 - **Points between waypoints every 2 degrees**: own code and data stay under the 200 KB budget (about 187 KB gzipped).
 - **Static pages** come from a Vite plugin, `scripts/pages.ts`. The site address is set once, in `.env`.
+- **Languages** (Joe): French, German and Spanish, each with its own pages (`/fr/` and so on), so search engines find them.
+  English texts are the keys: `t('Filters')` in code, `data/translations/<lang>/*.json` for the rest. The build stops if a text
+  has no translation; names of people, ships and places are listed only where they differ. Machine-translated, spot-checked.
+  Route pictures and source titles stay in English.
 - **Licences** (Joe): MIT for the code, CC BY 4.0 for the data, except 38 OpenStreetMap positions (`data/LICENSE.md`).
 - **`party` on a leg** heads its stops where an expedition split up.
 - TypeScript 6.0, because typescript-eslint does not support 7 yet.

@@ -8,6 +8,7 @@ import { flatToScreen, pick, toScreen, type FlatView, type Pickable } from '../g
 import { PLANES, toLngLat, type Plane, type Projection } from '../geo/plane.ts';
 import { cameraOf, facing, roll, seen, type Facing } from '../geo/roll.ts';
 import { toVec, unwrap, type Vec3 } from '../geo/sphere.ts';
+import { t } from '../i18n.ts';
 import { GlobeRoutes } from './globe-routes.ts';
 import type { Status } from './route-style.ts';
 import { StopLabels, type MapStop } from './stop-labels.ts';
@@ -88,6 +89,7 @@ export class AtlasMap {
       maxZoom: MAX_ZOOM,
       maxPitch: 0,
       attributionControl: false,
+      locale: { 'Map.Title': t('Map') },
     });
     // Also fires after a lost WebGL context is restored, when MapLibre has dropped the custom layers and all feature state.
     this.map.on('style.load', () => {

@@ -15,7 +15,7 @@ const views: Record<string, (page: Page) => Promise<unknown>> = {
   },
   key: async (page) => {
     await page.goto('/?map=flat');
-    await page.getByText('Key', { exact: true }).click();
+    await page.locator('.key > summary').click();
   },
   'map menu': async (page) => {
     await page.goto('/?map=ocean');
@@ -47,7 +47,7 @@ test('every visible control can take keyboard focus', async ({ page }) => {
   for (const path of ['/?map=flat', '/?expedition=kon-tiki-1947']) {
     await page.goto(`${path}#test`);
     await page.waitForFunction(() => window.atlas?.map.loaded());
-    await page.getByText('Key', { exact: true }).click();
+    await page.locator('.key > summary').click();
     const missed = await page.evaluate(() => {
       const controls = [...document.querySelectorAll<HTMLElement>('button, a[href], input, summary')];
       return controls.filter((c) => c.checkVisibility() && (c.tabIndex < 0 || (c as HTMLButtonElement).disabled)).map((c) => c.outerHTML.slice(0, 90));

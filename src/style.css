@@ -51,13 +51,15 @@ canvas:focus-visible { outline-offset: -4px; }
 .view[hidden] { display: none; }
 .view button { display: grid; place-items: center; width: 44px; height: 44px; }
 .view .icon { width: 20px; }
-.key, .views { position: relative; }
-.key > div, .views > div { position: absolute; top: 44px; right: 8px; width: 250px; max-height: calc(100dvh - 60px); overflow-y: auto; padding: 14px 16px; border-radius: 6px; background: var(--deep); font-size: 15px; }
+.key, .views, .languages { position: relative; }
+.key > div, .views > div, .languages > div { position: absolute; top: 44px; right: 8px; width: 250px; max-height: calc(100dvh - 60px); overflow-y: auto; padding: 14px 16px; border-radius: 6px; background: var(--deep); font-size: 15px; }
 /* A small arrow says there is a choice. */
-.views > summary::after { content: ''; width: 6px; height: 6px; margin: -3px 0 0 7px; border: solid currentColor; border-width: 0 2px 2px 0; transform: rotate(45deg); }
+.views > summary::after, .languages > summary::after { content: ''; width: 6px; height: 6px; margin: -3px 0 0 7px; border: solid currentColor; border-width: 0 2px 2px 0; transform: rotate(45deg); }
 .views > div { width: 232px; padding: 6px; }
-.views button { display: flex; align-items: center; width: 100%; padding: 8px 10px; border-radius: 4px; font-weight: 600; }
-.views button[aria-pressed='true'] { background: var(--line); }
+.languages > div { width: 150px; padding: 6px; }
+.languages a { text-decoration: none; }
+.views button, .languages a { display: flex; align-items: center; width: 100%; padding: 8px 10px; border-radius: 4px; font-weight: 600; }
+.views button[aria-pressed='true'], .languages a[aria-current] { background: var(--line); }
 .views button[aria-pressed='true'] small { color: inherit; }
 .views button .icon { width: 20px; margin-right: 12px; stroke-width: 2; }
 .views small { display: block; color: var(--quiet); font-size: 14px; font-weight: 400; }
@@ -180,6 +182,11 @@ canvas:focus-visible { outline-offset: -4px; }
 .stop-labels small { display: block; font-size: 12.5px; }
 .journey-head { width: 18px; height: 18px; border: 4px solid var(--deep); border-radius: 50%; background: var(--text); box-shadow: 0 0 0 2px var(--text); pointer-events: none; }
 
+/* Icons alone leave room for the name of the site; longer words such as Legende would not fit. */
+@media (max-width: 479px) {
+  .tool .label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .tool .icon { width: 22px; margin: 0; }
+}
 @media (min-width: 800px) {
   .wordmark { top: 22px; left: 24px; }
   .wordmark h1 { font-size: 30px; }

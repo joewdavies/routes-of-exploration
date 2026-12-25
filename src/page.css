@@ -17,3 +17,7 @@ li { margin: 6px 0; overflow-wrap: anywhere; }
 .index a { display: inline-block; padding: 9px 0; font-weight: 600; }
 .index li { margin: 0; }
 img { display: block; width: 100%; height: auto; margin: 24px 0 16px; border-radius: 6px; }
+nav { display: flex; flex-wrap: wrap; justify-content: space-between; }
+.languages a { display: inline-block; padding: 10px 6px; font-size: 16px; }
+/* German joins words into ones wider than a phone. */
+h1 { hyphens: auto; }
