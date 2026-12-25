@@ -80,7 +80,10 @@ Single tracker for the project. Keep under a page; update at each handover.
 - MapLibre zoom rises with latitude, so the same zoom shows a far bigger globe at the poles: fit views by size.
 
 ## Route detail
-Joe: "make sure that our routes are as accurate and detailed as possible". Done in two rounds: `routes.json` holds only real points
-and the browser curves them; nine voyages follow transcribed daily logs (Open Government Licence); river legs follow Natural
-Earth (`scripts/river-route.ts`); others were filled in from printed journals. Sourced positions: 2276 to 6048, with 39 of 60
-expeditions fuller. The rest have a thin record or no usable source yet: amundsen-south-pole-1910, bougainville-round-the-world-1766, cabeza-de-vaca-1527, caillie-timbuktu-1827, dias-cape-of-good-hope-1487, franklin-northwest-passage-1845, hanno-west-africa-0500bce, hasekura-embassy-1613, hokulea-tahiti-1976, ibn-battuta-travels-1325, leif-erikson-vinland-1000, lewis-clark-1804, marquette-jolliet-1673, nearchus-0326bce, nikitin-india-1466, norge-airship-1926, orellana-amazon-1541, rabban-bar-sauma-1275, shirase-antarctic-1910, zhang-qian-0138bce, zheng-he-seventh-voyage-1431.
+`routes.json` holds only real points and the browser curves them. Nine voyages follow transcribed daily logs (Open Government
+Licence), river legs follow Natural Earth (`scripts/river-route.ts`), the rest printed journals. Sourced positions, rivers aside: 6455.
+- **Checked December 2026:** every route compared with its sources. Worst errors fixed: Bellingshausen (misread digits, 2,200 km),
+  Amundsen's *Fram* cruise (555 km), Cook 2 (one log a day ahead), La Pérouse (wrong longitude column, 350 km).
+- **Limits of that check:** where a book prints no position, it shows the traveller was there, not that the modern place is right.
+- **Still thin, no usable fuller source:** Hōkūleʻa, Bougainville, Amundsen's march (no printed longitudes), Hanno, Dias, Leif Erikson,
+  Nearchus, Zhang Qian, Hasekura. Scott's sledge positions are printed in Simpson 1923, in UK copyright until 2035: not used.

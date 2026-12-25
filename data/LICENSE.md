@@ -8,7 +8,7 @@ The files in `data/expeditions` and `data/translations`, including summaries and
 The sources listed in each file keep their own terms. The daily ship positions credited to ACRE and the Met Office contain public
 sector information licensed under the [Open Government Licence v2.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/2/).
 
-The positions of 40 places come from OpenStreetMap, © OpenStreetMap contributors, and stay under the
+The positions of 39 places come from OpenStreetMap, © OpenStreetMap contributors, and stay under the
 [Open Database Licence](https://www.openstreetmap.org/copyright). In the files they have `osm` or `openstreetmap` as their source or
 OpenStreetMap in their note:
 
@@ -19,6 +19,6 @@ OpenStreetMap in their note:
 - `nain-singh-lhasa-1865`: Chushul, Nanganche Jong, Pena Jong, Phuncholing
 - `nearchus-0326bce`: the mouth of the Sitacus (Mond)
 - `niebuhr-arabia-1761`: Ghalefka, Hes, Seijan, Mauschid, Lauwar
-- `park-niger-1795`: Baniserile, Jarra, Kolor, Kooniakary, Sibidooloo
+- `park-niger-1795`: Jarra, Kolor, Kooniakary, Sibidooloo
 - `rasmussen-fifth-thule-1921`: Berthie Harbour, Tree River, Atkinson Point
 - `roosevelt-rondon-river-of-doubt-1913`: Utiarity and the six places down the River of Doubt
