@@ -32,6 +32,7 @@ export function translateAll(expeditions: Expedition[], texts: Messages): { tran
     leader: name(e.leader),
     summary: prose(e.summary),
     outcome: prose(e.outcome),
+    photo: e.photo && { ...e.photo, caption: prose(e.photo.caption), by: name(e.photo.by), licence: prose(e.photo.licence) },
     ships: e.ships.map(name),
     people: e.people.map((p) => ({ name: name(p.name), role: prose(p.role) })),
     sources: e.sources.map((s) => ({ ...s, licence: prose(s.licence) })),

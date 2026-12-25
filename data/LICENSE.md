@@ -8,6 +8,8 @@ The files in `data/expeditions` and `data/translations`, including summaries and
 The sources listed in each file keep their own terms. The daily ship positions credited to ACRE and the Met Office contain public
 sector information licensed under the [Open Government Licence v2.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/2/).
 
+The photographs in `public/photos` keep the licence named under `photo` in each file.
+
 The positions of 39 places come from OpenStreetMap, © OpenStreetMap contributors, and stay under the
 [Open Database Licence](https://www.openstreetmap.org/copyright). In the files they have `osm` or `openstreetmap` as their source or
 OpenStreetMap in their note:

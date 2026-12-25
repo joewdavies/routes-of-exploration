@@ -114,6 +114,8 @@ function expeditionPage(e: Expedition, { lang, t, site, expeditions: all }: Edit
   const sentence = e.summary.match(/^.*?(?<!\d| \p{L}{1,2})[.!?](?= \p{Lu}|$)/u)?.[0] ?? e.summary;
   const image = `maps/${e.id}.jpg`;
   if (!existsSync(`public/${image}`)) throw new Error(`public/${image} is missing: run "npm run social"`);
+  const photo = e.photo && `photos/${e.id}.webp`;
+  if (photo && !existsSync(`public/${photo}`)) throw new Error(`public/${photo} is missing`);
   // The fullest title that fits.
   const titles = [t('{name}: route map, {years}', { name: e.name, years }), t('{name}: route map', { name: e.name }), e.name];
   return {
@@ -138,6 +140,7 @@ function expeditionPage(e: Expedition, { lang, t, site, expeditions: all }: Edit
     },
     body: html`<h1>${e.name}</h1>
 <p class="byline" style="--era:${eraOf(e.startYear).color}">${e.leader}, ${years}</p>
+${e.photo ? html`<figure><img src="${root}${photo!}" width="${e.photo.width}" height="${e.photo.height}" alt=""><figcaption>${e.photo.caption} <span class="quiet">${t('Photo: {by}.', { by: e.photo.by })} <a href="${e.photo.url}">${e.photo.licence}</a></span></figcaption></figure>` : raw('')}
 <p>${e.summary}</p><p>${e.outcome}</p>
 <a href="${map}"><img src="${root}${image}" width="1200" height="630" alt="${t('Map of the route of {name}', { name: e.name })}"></a>
 <p><a class="button" href="${map}">${t('See the route on the map')}</a></p>
@@ -198,6 +201,7 @@ function aboutPage({ t, expeditions: all }: Edition): Page {
 <li>${raw(t('Typeface: <a href="https://github.com/Familjen-Sthlm/Familjen-Grotesk">Familjen Grotesk</a>, SIL Open Font Licence 1.1'))}</li>
 <li>${raw(t('Handwriting: <a href="https://github.com/googlefonts/caveat">Caveat</a>, SIL Open Font Licence 1.1'))}</li>
 </ul>
+<p>${t('Each photograph is credited where it is shown, and keeps its own licence.')}</p>
 <h2>${t('Privacy')}</h2>
 <p>${raw(t('Visits, and which expeditions are opened on the map, are counted with <a href="https://www.goatcounter.com/">GoatCounter</a>, which sets no cookies and does not follow you to other sites. Searches and filters are not recorded.'))}</p>
 <h2>${t('Reuse')}</h2>

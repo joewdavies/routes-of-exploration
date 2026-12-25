@@ -1,3 +1,4 @@
+import AxeBuilder from '@axe-core/playwright';
 import { expect, test, type Page } from '@playwright/test';
 
 const PHONE = { width: 360, height: 740 };
@@ -92,6 +93,27 @@ test.describe('map', () => {
     await expect(page.locator('.tip')).toBeVisible();
     await page.getByRole('searchbox').hover();
     await expect(page.locator('.tip')).toBeHidden();
+  });
+
+  test('a photo opens in full and closes again, leaving the story open', async ({ page }) => {
+    await page.setViewportSize(PHONE);
+    await visit(page, '?expedition=peary-henson-north-pole-1908');
+    const strip = page.getByRole('button', { name: /^Show the photo: Ooqueah, Ootah, Matthew Henson/ });
+    await strip.click();
+    const dialog = page.getByRole('dialog');
+    await expect(dialog.getByRole('link', { name: 'Public domain' })).toBeInViewport({ ratio: 1 });
+    const { violations } = await new AxeBuilder({ page }).analyze();
+    expect(violations.map((v) => v.id)).toEqual([]);
+    await page.keyboard.press('Escape');
+    await expect(dialog).toHaveCount(0);
+    await expect(page.locator('.details h2')).toBeVisible();
+    await strip.click();
+    await dialog.getByRole('button', { name: 'Close' }).click();
+    await expect(dialog).toHaveCount(0);
+
+    await visit(page, '?expedition=ross-antarctic-1839');
+    await expect(page.getByRole('heading', { name: 'Sources' })).toBeAttached();
+    await expect(page.locator('.photo')).toHaveCount(0);
   });
 
   test('a journey plays, reports where it is and can be stopped', async ({ page }) => {

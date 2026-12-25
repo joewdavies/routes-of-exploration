@@ -67,6 +67,19 @@ const source = z.strictObject({
   licence: z.string().min(1),
 });
 
+/** Taken on the expedition or of its people at the time; the picture is public/photos/<id>.webp. */
+const photo = z.strictObject({
+  caption: z.string().min(1),
+  /** The photographer, or where the picture was published. */
+  by: z.string().min(1),
+  licence: z.string().min(1),
+  url: z.url(),
+  width: z.number().int(),
+  height: z.number().int(),
+  /** What a shallow strip shows: 0 is the top of the picture, 100 the bottom. */
+  focus: z.number().min(0).max(100),
+});
+
 export const expeditionSchema = z.strictObject({
   id: slug,
   name: z.string().min(1),
@@ -78,6 +91,7 @@ export const expeditionSchema = z.strictObject({
   regions: z.array(z.enum(REGIONS)).min(1),
   summary: z.string().min(80).max(900),
   outcome: z.string().min(20).max(400),
+  photo: photo.optional(),
   sources: z.array(source).min(1),
   legs: z.array(leg).min(1),
 });

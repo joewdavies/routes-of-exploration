@@ -46,6 +46,8 @@ The translations were made by machine and only partly checked; corrections are w
 
 - Expedition facts and positions: mostly public domain journals and translations, with Wikipedia (CC BY-SA 4.0, facts only) and
   Wikidata (CC0). Each expedition lists its own; the site's About page lists them all.
+- Photographs of 15 expeditions (`public/photos`): from Wikimedia Commons and Wikipedia, public domain or CC BY 2.0. Each is credited
+  where it is shown, and in its expedition's data file.
 - Daily positions of nine voyages: ship logs [transcribed for climate research](https://oldweather.github.io/Expeditions/) by ACRE
   and the Met Office, [Open Government Licence v2.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/2/).
 - Ocean map: the Spilhaus formulas follow [PROJ](https://proj.org/), MIT licence (`src/geo/proj-LICENSE.txt`).

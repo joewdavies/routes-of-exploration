@@ -3,7 +3,8 @@ import { formatDate, uncertainty } from '../data/format.ts';
 import { reportUrl } from '../data/report.ts';
 import { stopsByParty } from '../data/stops.ts';
 import type { Expedition, ExpeditionSummary } from '../data/types.ts';
-import { lang, t } from '../i18n.ts';
+import { ROOT, lang, t } from '../i18n.ts';
+import { photoStrip } from './photo.ts';
 import { byline, h, icon, swatch } from './dom.ts';
 
 export interface DetailsActions {
@@ -70,6 +71,7 @@ export class Details {
     this.playButton.disabled = !this.hasMap;
     const note = uncertainty(story, t);
     this.body.replaceChildren(
+      story.photo ? photoStrip(`${ROOT}photos/${story.id}.webp`, story.photo) : '',
       h('p', { class: 'story' }, story.summary),
       h('p', { class: 'story' }, story.outcome),
       note ? h('p', { class: 'quiet' }, note) : '',

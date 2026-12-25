@@ -133,5 +133,10 @@
 "What is wrong, and which source shows it?": "Qu’est-ce qui est faux, et quelle source le montre ?",
 "Pause": "Pause",
 "Resume": "Reprendre",
-"Speed: {speed}": "Vitesse : {speed}"
+"Speed: {speed}": "Vitesse : {speed}",
+"Photo": "Photo",
+"Photo: {by}.": "Photo : {by}.",
+"Show the photo: {caption}": "Afficher la photo : {caption}",
+"Close": "Fermer",
+"Each photograph is credited where it is shown, and keeps its own licence.": "Chaque photographie est créditée là où elle apparaît et conserve sa propre licence."
 }

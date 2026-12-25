@@ -31,6 +31,15 @@
   ],
   "summary": "Nordenskiöld, a Finnish-born scientist living in Sweden, set out in the steamer Vega, commanded by Louis Palander, to sail from Europe along the north coast of Siberia to the Pacific. Ice stopped the ship only a short way from Bering Strait, and the party wintered beside Chukchi villages, whose people visited daily and whose way of life the scientists studied.",
   "outcome": "Vega became the first ship to complete the Northeast Passage and returned by way of Japan, Ceylon and Suez, reaching Stockholm in April 1880.",
+  "photo": {
+    "caption": "The Vega frozen in near Pitlekai, on the coast of Siberia, in the winter of 1878–79.",
+    "by": "Louis Palander",
+    "licence": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:NMA.0077091_Fartyget_Vega_fastfruset_i_isen_vid_Pitlekai.jpg",
+    "width": 912,
+    "height": 583,
+    "focus": 60
+  },
   "sources": [
     {
       "id": "book",

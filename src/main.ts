@@ -214,7 +214,8 @@ async function start(): Promise<void> {
   update(initial, 'none');
   window.addEventListener('popstate', () => update(fromUrl(location.search, index), 'none'));
   document.addEventListener('keydown', (e) => {
-    if (e.key !== 'Escape') return;
+    // An open photo closes itself.
+    if (e.key !== 'Escape' || document.querySelector('dialog[open]')) return;
     if (player) player.stop();
     else if (floating.close()) map?.focus();
     else if (state.selected) select(undefined);

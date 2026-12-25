@@ -87,3 +87,7 @@ Licence), river legs follow Natural Earth (`scripts/river-route.ts`), the rest p
 - **Limits of that check:** where a book prints no position, it shows the traveller was there, not that the modern place is right.
 - **Still thin, no usable fuller source:** Hōkūleʻa, Bougainville, Amundsen's march (no printed longitudes), Hanno, Dias, Leif Erikson,
   Nearchus, Zhang Qian, Hasekura. Scott's sledge positions are printed in Simpson 1923, in UK copyright until 2035: not used.
+
+## Photographs
+One per expedition where a free one of that voyage or its people exists: 15 so far, in `public/photos`, credited under `photo` in the data.
+None used for Livingstone (only later portraits), Hōkūleʻa and Nain Singh (no free one found). No paintings or engravings.
