@@ -4,6 +4,14 @@ import { oceanLines, oceanPoint } from './ocean.ts';
 
 export type Projection = 'globe' | 'flat' | 'ocean';
 
+/** Where the map is looking. On a plane, `lon` and `lat` are MapLibre's own for that spot, not those of the place drawn there. */
+export interface Camera {
+  lat: number;
+  lon: number;
+  zoom: number;
+  bearing: number;
+}
+
 type Point = [number, number];
 
 /** A map drawn on a plane 1 wide, measured from the top left; MapLibre's own world is 1 high as well. */

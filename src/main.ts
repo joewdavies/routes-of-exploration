@@ -80,6 +80,7 @@ async function start(): Promise<void> {
     player?.stop();
     // Otherwise the next change of the panel would go back to the open expedition.
     roaming = state.selected !== undefined;
+    keepCamera(undefined);
     map?.setPadding(panel.padding);
     map?.showAll();
   });
@@ -119,6 +120,7 @@ async function start(): Promise<void> {
     if (!story || !map) return;
     // Partly drawn routes exist only in the globe renderer.
     if (state.view !== 'globe') change({ view: 'globe' });
+    keepCamera(undefined);
     panel.setOpen(false);
     showStatuses(true);
     player = playJourney(map, position.get(story.id)!, story, details.speed, {
@@ -132,13 +134,24 @@ async function start(): Promise<void> {
     });
   }
 
+  function writeUrl(history: 'push' | 'replace'): void {
+    window.history[`${history}State`](null, '', `${location.pathname}${toUrl(state)}${location.hash}`);
+  }
+
+  function keepCamera(at: State['at']): void {
+    state = { ...state, at };
+    writeUrl('replace');
+  }
+
   function update(next: State, history: 'push' | 'replace' | 'none' = next.selected === state.selected ? 'replace' : 'push'): void {
     const previous = state;
     if (next.selected !== previous.selected || next.view !== previous.view) player?.stop();
-    state = next;
+    // The place looked at belongs to the old selection or map, unless the address brings its own.
+    const isMoving = next.selected !== previous.selected || next.view !== previous.view;
+    state = isMoving && history !== 'none' ? { ...next, at: undefined } : next;
     // A list item that disappears never reports that the mouse has left it.
     hinted = undefined;
-    if (history !== 'none') window.history[`${history}State`](null, '', `${location.pathname}${toUrl(state)}${location.hash}`);
+    if (history !== 'none') writeUrl(history);
     floating.close();
     browse.render(state, search(index, state));
     tools.show(state);
@@ -199,10 +212,11 @@ async function start(): Promise<void> {
     map.showRelief(state.relief);
   }
 
-  /** Points the map at whatever is selected, or at everything. */
+  /** Points the map where the address says, or at whatever is selected, or at everything. */
   function frame(animate = true): void {
-    roaming = false;
+    roaming = state.at !== undefined;
     map?.setPadding(panel.padding);
+    if (state.at) return map?.show(state.at, animate);
     const selected = index.find((e) => e.id === state.selected);
     if (selected) map?.fit(position.get(selected.id)!, selected.focus, animate);
     else map?.showAll(animate);
@@ -245,6 +259,15 @@ async function start(): Promise<void> {
     if (!(e.target as Element).closest('#map, #floating')) floating.close();
   });
   map.onResize = () => panel.onResize();
+  let settled = 0;
+  map.onMoved = () => {
+    clearTimeout(settled);
+    // Rolling over a pole ends a move on every frame, and Safari refuses an address that changes that often.
+    settled = window.setTimeout(() => {
+      // The ocean map may still be loading, with the globe in its place.
+      if (map && roaming && !player && map.projection === state.view) keepCamera(map.camera);
+    }, 300);
+  };
   map.onHover = (expedition, x, y) => floating.name(expedition === undefined ? undefined : index[expedition], x, y);
   map.onPick = (hits, x, y) => {
     if (player) return;

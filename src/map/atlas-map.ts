@@ -6,7 +6,7 @@ import type { Place } from '../data/places.ts';
 import { MERCATOR_LIMIT, type Routes } from '../data/types.ts';
 import { boundingCap, globeRadius, zoomForGlobeRadius } from '../geo/cap.ts';
 import { flatToScreen, pick, toScreen, type FlatView, type Pickable } from '../geo/pick.ts';
-import { PLANES, toLngLat, type Plane, type Projection } from '../geo/plane.ts';
+import { PLANES, toLngLat, type Plane, type Projection, type Camera } from '../geo/plane.ts';
 import { cameraOf, facing, roll, seen, type Facing } from '../geo/roll.ts';
 import { toVec, unwrap, type Vec3 } from '../geo/sphere.ts';
 import { t } from '../i18n.ts';
@@ -56,6 +56,7 @@ export class AtlasMap {
   onProjection: (projection: Projection) => void = () => {};
   /** The space available has changed. */
   onResize: () => void = () => {};
+  onMoved: () => void = () => {};
   /** The user moved the map. */
   onGrab: () => void = () => {};
 
@@ -123,6 +124,7 @@ export class AtlasMap {
       this.globeRoutes.view = undefined;
     });
     this.map.on('resize', () => this.onResize());
+    this.map.on('moveend', () => this.onMoved());
     this.map.on('click', (e) => this.onPick(this.pick(e.point.x, e.point.y), e.point.x, e.point.y));
     this.map.on('movestart', (e) => e.originalEvent && this.onGrab());
     this.map.on('dragstart', () => (this.dragged = undefined));
@@ -232,6 +234,15 @@ export class AtlasMap {
   /** The middle of the present view. */
   get center(): Position {
     return this.map.getCenter().toArray();
+  }
+
+  get camera(): Camera {
+    const { lng, lat } = this.map.getCenter().wrap();
+    return { lat, lon: lng, zoom: this.map.getZoom(), bearing: this.map.getBearing() };
+  }
+
+  show({ lat, lon, zoom, bearing }: Camera, animate = true): void {
+    this.move([lon, lat], zoom, animate, bearing);
   }
 
   /** Space covered by the interface, which every view keeps clear. */
@@ -388,13 +399,13 @@ export class AtlasMap {
     this.map.jumpTo({ center: center as [number, number], bearing });
   }
 
-  private move(center: Position, zoom: number, animate: boolean): void {
+  private move(center: Position, zoom: number, animate: boolean, bearing = 0): void {
     if (!this.ready) {
-      this.firstView = () => this.move(center, zoom, false);
+      this.firstView = () => this.move(center, zoom, false, bearing);
       return;
     }
     // MapLibre turns this into a jump by itself when the user prefers reduced motion.
-    this.map.easeTo({ center: center as [number, number], zoom, bearing: 0, padding: this.padding, duration: animate ? 1100 : 0 });
+    this.map.easeTo({ center: center as [number, number], zoom, bearing, padding: this.padding, duration: animate ? 1100 : 0 });
   }
 
   /** The plane the present map is drawn on; none for the globe. */

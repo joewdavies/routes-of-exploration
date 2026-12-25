@@ -71,9 +71,13 @@ describe('search', () => {
 
 describe('URL', () => {
   it('round-trips the whole state', () => {
-    const state: State = { selected: 'ross', query: 'erebus & terror', eras: ['1800', '1900'], regions: ['arctic'], modes: ['ice'], view: 'ocean', names: true, relief: true };
+    const state: State = { selected: 'ross', query: 'erebus & terror', eras: ['1800', '1900'], regions: ['arctic'], modes: ['ice'], view: 'ocean', names: true, relief: true, at: { lat: -77.5, lon: 166.25, zoom: 3.5, bearing: -90 } };
     expect(fromUrl(toUrl(state), index)).toEqual(state);
     expect(toUrl(EMPTY)).toBe('');
+  });
+  it('keeps the place looked at short, and ignores one that makes no sense', () => {
+    expect(toUrl({ ...EMPTY, at: { lat: 51.47751, lon: -0.0004, zoom: 4.25678, bearing: 0.2 } })).toBe('?at=51.478,0,4.26');
+    for (const at of ['', '1', '1,2', 'a,b,c', '95,0,3', '0,0,99', '0,0,3,x']) expect(fromUrl(`?at=${at}`, index).at).toBeUndefined();
   });
   it('ignores values it does not know', () => {
     expect(fromUrl('?expedition=nope&era=1800,x&region=moon&mode=&map=cube', index)).toEqual({ ...EMPTY, eras: ['1800'] });

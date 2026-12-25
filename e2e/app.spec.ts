@@ -95,6 +95,51 @@ test.describe('map', () => {
     await expect(page.locator('.tip')).toBeHidden();
   });
 
+  test('the address keeps the place looked at, for reloading, going back and sharing', async ({ page }) => {
+    await page.setViewportSize({ width: 1280, height: 800 });
+    const camera = () => page.evaluate(() => { const { lat, lon, zoom } = window.atlas.camera; return [lat, lon, zoom]; });
+    const drag = async () => {
+      const before = page.url();
+      await page.mouse.move(800, 400);
+      await page.mouse.down();
+      await page.mouse.move(900, 460, { steps: 6 });
+      await page.waitForTimeout(150);
+      await page.mouse.up();
+      await expect(page).not.toHaveURL(before);
+      await isAt(() => new URL(page.url()).searchParams.get('at')!.split(',').map(Number));
+    };
+    const isAt = async (wanted: () => number[]) => {
+      await expect.poll(async () => {
+        const seen = await camera();
+        return Math.max(...wanted().map((n, i) => Math.abs(n - (seen[i] ?? 0))));
+      }).toBeLessThan(0.02);
+    };
+    for (const map of ['', 'map=flat', 'map=ocean']) {
+      await page.goto(`/?${map}#test`);
+      await page.waitForFunction(() => window.atlas?.map.loaded());
+      await page.waitForFunction((map) => window.atlas.projection === (map.slice(4) || 'globe'), map);
+      expect(page.url()).not.toContain('at=');
+      await page.getByRole('button', { name: 'Zoom in' }).click();
+      await expect(page).toHaveURL(/at=/);
+      await drag();
+      const seen = await camera();
+      await page.reload();
+      await page.waitForFunction(() => window.atlas?.map.loaded());
+      await isAt(() => seen);
+
+      await page.getByRole('button', { name: /^Ross's Antarctic expedition/ }).click();
+      await expect(page).toHaveURL(/expedition=ross/);
+      expect(page.url()).not.toContain('at=');
+      await page.goBack();
+      await isAt(() => seen);
+    }
+    await page.locator('.languages > summary').click();
+    await expect(page.getByRole('link', { name: 'Français' })).toHaveAttribute('href', /map=ocean&at=/);
+    await page.keyboard.press('Escape');
+    await page.getByRole('button', { name: 'Show the whole map' }).click();
+    await expect(page).not.toHaveURL(/at=/);
+  });
+
   test('a photo opens in full and closes again, leaving the story open', async ({ page }) => {
     await page.setViewportSize(PHONE);
     await visit(page, '?expedition=peary-henson-north-pole-1908');
