@@ -89,6 +89,14 @@
       "title": "Wikipedia: Kaniet Islands (facts only, no text copied)",
       "url": "https://en.wikipedia.org/wiki/Kaniet_Islands",
       "licence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "boug1771",
+      "title": "Voyage autour du monde, par la frégate du roi La Boudeuse et la flûte L'Étoile",
+      "url": "https://archive.org/details/voyageautourdumo00boug",
+      "licence": "Public domain",
+      "author": "Louis-Antoine de Bougainville",
+      "year": 1771
     }
   ],
   "legs": [
@@ -327,6 +335,14 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": -76.813,
+          "lat": -52.833,
+          "basis": "logged",
+          "date": "1768-01",
+          "ref": "Voyage (1771), departure bearing on leaving the Strait: 52°50' S, 79°9' W of Paris",
+          "source": "boug1771"
+        },
+        {
           "lon": -101.86,
           "lat": -27.117,
           "basis": "logged",
@@ -468,6 +484,19 @@
           "ref": "Forster translation (1772), part II, chapter VII, August 1768",
           "source": "wpk",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 138.612,
+          "lat": -1.283,
+          "basis": "logged",
+          "date": "1768-08-15",
+          "ref": "Voyage (1771), 15 August at noon: 136°16'30\" E of Paris by lunar distances, 1°17' S",
+          "source": "boug1771"
+        },
+        {
+          "lon": 136.0,
+          "lat": 0.0,
+          "basis": "shaping"
         },
         {
           "lon": 129.875,
