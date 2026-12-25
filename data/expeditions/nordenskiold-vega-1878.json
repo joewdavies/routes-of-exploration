@@ -41,6 +41,14 @@
       "year": 1881
     },
     {
+      "id": "journal",
+      "title": "Vega-expeditionens vetenskapliga iakttagelser, vol. I: H. H. Hildebrandsson, Observations météorologiques (journal positions)",
+      "author": "H. H. Hildebrandsson",
+      "year": 1882,
+      "url": "https://archive.org/details/vegaexpeditionen01nord",
+      "licence": "Public domain"
+    },
+    {
       "id": "wikidata",
       "title": "Wikidata, coordinate locations (P625)",
       "url": "https://www.wikidata.org/",
@@ -124,12 +132,52 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 31.2,
+          "lat": 71.183,
+          "basis": "logged",
+          "date": "1878-07-26",
+          "ref": "Vega-expeditionens vetenskapliga iakttagelser I, Hildebrandsson, meteorological journal, p. 660, noon 26 Jul 1878",
+          "source": "journal"
+        },
+        {
+          "lon": 40.0,
+          "lat": 71.4,
+          "basis": "logged",
+          "date": "1878-07-27",
+          "ref": "Vega-expeditionens vetenskapliga iakttagelser I, Hildebrandsson, meteorological journal, p. 660, noon 27 Jul 1878",
+          "source": "journal"
+        },
+        {
+          "lon": 47.017,
+          "lat": 71.617,
+          "basis": "logged",
+          "date": "1878-07-28",
+          "ref": "Vega-expeditionens vetenskapliga iakttagelser I, Hildebrandsson, meteorological journal, p. 660, noon 28 Jul 1878",
+          "source": "journal"
+        },
+        {
           "lon": 51.9,
           "lat": 70.55,
           "basis": "logged",
           "place": "South Goose Cape",
           "date": "1878-07-28",
           "ref": "Voyage of the Vega, headland at the south of Goose Land, sighted 28 July 1878"
+        },
+        {
+          "lon": 53.117,
+          "lat": 70.717,
+          "basis": "logged",
+          "date": "1878-07-29",
+          "ref": "Vega-expeditionens vetenskapliga iakttagelser I, Hildebrandsson, meteorological journal, p. 660, noon 29 Jul 1878",
+          "source": "journal"
+        },
+        {
+          "lon": 59.117,
+          "lat": 69.767,
+          "basis": "logged",
+          "date": "1878-07-30",
+          "ref": "Vega-expeditionens vetenskapliga iakttagelser I, Hildebrandsson, meteorological journal, p. 660, noon 30 Jul 1878",
+          "source": "journal"
         },
         {
           "lon": 60.5,
@@ -141,9 +189,44 @@
           "coordSource": "wikidata"
         },
         {
-          "lon": 71.875,
-          "lat": 73.875,
-          "basis": "shaping"
+          "lon": 60.7,
+          "lat": 69.933,
+          "basis": "logged",
+          "date": "1878-08-01",
+          "ref": "Vega-expeditionens vetenskapliga iakttagelser I, Hildebrandsson, meteorological journal, p. 661, noon 1 Aug 1878",
+          "source": "journal"
+        },
+        {
+          "lon": 64.533,
+          "lat": 71.383,
+          "basis": "logged",
+          "date": "1878-08-02",
+          "ref": "Vega-expeditionens vetenskapliga iakttagelser I, Hildebrandsson, meteorological journal, p. 661, noon 2 Aug 1878",
+          "source": "journal"
+        },
+        {
+          "lon": 68.233,
+          "lat": 73.0,
+          "basis": "logged",
+          "date": "1878-08-03",
+          "ref": "Vega-expeditionens vetenskapliga iakttagelser I, Hildebrandsson, meteorological journal, p. 661, noon 3 Aug 1878",
+          "source": "journal"
+        },
+        {
+          "lon": 70.683,
+          "lat": 74.15,
+          "basis": "logged",
+          "date": "1878-08-04",
+          "ref": "Vega-expeditionens vetenskapliga iakttagelser I, Hildebrandsson, meteorological journal, p. 661, noon 4 Aug 1878",
+          "source": "journal"
+        },
+        {
+          "lon": 75.25,
+          "lat": 74.15,
+          "basis": "logged",
+          "date": "1878-08-05",
+          "ref": "Vega-expeditionens vetenskapliga iakttagelser I, Hildebrandsson, meteorological journal, p. 661, noon 5 Aug 1878",
+          "source": "journal"
         },
         {
           "lon": 80.524,
@@ -153,6 +236,67 @@
           "date": "1878-08-06",
           "ref": "Voyage of the Vega, table of distances and dates",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 82.117,
+          "lat": 73.8,
+          "basis": "logged",
+          "date": "1878-08-10",
+          "ref": "Vega-expeditionens vetenskapliga iakttagelser I, Hildebrandsson, meteorological journal, p. 662, noon 10 Aug 1878",
+          "source": "journal"
+        },
+        {
+          "lon": 85.05,
+          "lat": 74.85,
+          "basis": "logged",
+          "date": "1878-08-11",
+          "ref": "Vega-expeditionens vetenskapliga iakttagelser I, Hildebrandsson, meteorological journal, p. 662, noon 11 Aug 1878",
+          "source": "journal"
+        },
+        {
+          "lon": 88.667,
+          "lat": 75.95,
+          "basis": "logged",
+          "date": "1878-08-12",
+          "ref": "Vega-expeditionens vetenskapliga iakttagelser I, Hildebrandsson, meteorological journal, p. 662, noon 12 Aug 1878",
+          "source": "journal"
+        },
+        {
+          "lon": 94.05,
+          "lat": 76.3,
+          "basis": "logged",
+          "date": "1878-08-13",
+          "ref": "Vega-expeditionens vetenskapliga iakttagelser I, Hildebrandsson, meteorological journal, p. 662, noon 13 Aug 1878",
+          "source": "journal"
+        },
+        {
+          "lon": 95.8,
+          "lat": 76.317,
+          "basis": "logged",
+          "date": "1878-08-14",
+          "ref": "Vega-expeditionens vetenskapliga iakttagelser I, Hildebrandsson, meteorological journal, p. 662, noon 14 Aug 1878",
+          "source": "journal"
+        },
+        {
+          "lon": 96.0,
+          "lat": 76.383,
+          "basis": "logged",
+          "date": "1878-08-18",
+          "ref": "Vega-expeditionens vetenskapliga iakttagelser I, Hildebrandsson, meteorological journal, p. 663, noon 18 Aug 1878",
+          "source": "journal"
+        },
+        {
+          "lon": 102.167,
+          "lat": 77.4,
+          "basis": "logged",
+          "date": "1878-08-19",
+          "ref": "Vega-expeditionens vetenskapliga iakttagelser I, Hildebrandsson, meteorological journal, p. 663, noon 19 Aug 1878",
+          "source": "journal"
+        },
+        {
+          "lon": 102.6,
+          "lat": 77.65,
+          "basis": "shaping"
         },
         {
           "lon": 103.287,
@@ -165,6 +309,11 @@
           "stop": true
         },
         {
+          "lon": 105.6,
+          "lat": 77.75,
+          "basis": "shaping"
+        },
+        {
           "lon": 109.2,
           "lat": 77.417,
           "basis": "logged",
@@ -173,10 +322,11 @@
         },
         {
           "lon": 116.15,
-          "lat": 76.55,
+          "lat": 76.9,
           "basis": "logged",
           "date": "1878-08-22",
-          "ref": "Voyage of the Vega, noon, 22 August"
+          "ref": "Vega-expeditionens vetenskapliga iakttagelser I, Hildebrandsson, meteorological journal, p. 663, noon 22 Aug 1878",
+          "source": "journal"
         },
         {
           "lon": 115,
@@ -187,11 +337,12 @@
         },
         {
           "lon": 113.55,
-          "lat": 75,
-          "basis": "derived",
+          "lat": 75.0,
+          "basis": "logged",
           "date": "1878-08-24",
           "note": "The table prints 73° 0′ N, but the text puts Preobrazheniye Island 17.5′ to the south-south-west of this noon position, so 75° 0′ is meant.",
-          "ref": "Voyage of the Vega, noon, 24 August"
+          "ref": "Vega-expeditionens vetenskapliga iakttagelser I, Hildebrandsson, meteorological journal, p. 664, noon 24 Aug 1878",
+          "source": "journal"
         },
         {
           "lon": 112.975,
@@ -203,6 +354,54 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 113.883,
+          "lat": 73.733,
+          "basis": "logged",
+          "date": "1878-08-25",
+          "ref": "Vega-expeditionens vetenskapliga iakttagelser I, Hildebrandsson, meteorological journal, p. 664, noon 25 Aug 1878",
+          "source": "journal"
+        },
+        {
+          "lon": 120.367,
+          "lat": 73.75,
+          "basis": "logged",
+          "date": "1878-08-26",
+          "ref": "Vega-expeditionens vetenskapliga iakttagelser I, Hildebrandsson, meteorological journal, p. 664, noon 26 Aug 1878",
+          "source": "journal"
+        },
+        {
+          "lon": 123.433,
+          "lat": 73.783,
+          "basis": "logged",
+          "date": "1878-08-27",
+          "ref": "Vega-expeditionens vetenskapliga iakttagelser I, Hildebrandsson, meteorological journal, p. 664, noon 27 Aug 1878",
+          "source": "journal"
+        },
+        {
+          "lon": 132.0,
+          "lat": 74.25,
+          "basis": "logged",
+          "date": "1878-08-28",
+          "ref": "Vega-expeditionens vetenskapliga iakttagelser I, Hildebrandsson, meteorological journal, p. 664, noon 28 Aug 1878",
+          "source": "journal"
+        },
+        {
+          "lon": 136.3,
+          "lat": 74.083,
+          "basis": "logged",
+          "date": "1878-08-29",
+          "ref": "Vega-expeditionens vetenskapliga iakttagelser I, Hildebrandsson, meteorological journal, p. 664, noon 29 Aug 1878",
+          "source": "journal"
+        },
+        {
+          "lon": 140.267,
+          "lat": 73.667,
+          "basis": "logged",
+          "date": "1878-08-30",
+          "ref": "Vega-expeditionens vetenskapliga iakttagelser I, Hildebrandsson, meteorological journal, p. 665, noon 30 Aug 1878",
+          "source": "journal"
+        },
+        {
           "lon": 140.617,
           "lat": 73.083,
           "basis": "gazetteer",
@@ -212,14 +411,28 @@
           "coordSource": "wikidata"
         },
         {
-          "lon": 143.625,
-          "lat": 73.125,
-          "basis": "shaping"
+          "lon": 143.333,
+          "lat": 73.15,
+          "basis": "logged",
+          "date": "1878-08-31",
+          "ref": "Vega-expeditionens vetenskapliga iakttagelser I, Hildebrandsson, meteorological journal, p. 665, noon 31 Aug 1878",
+          "source": "journal"
         },
         {
-          "lon": 158.375,
-          "lat": 74.125,
-          "basis": "shaping"
+          "lon": 150.0,
+          "lat": 72.55,
+          "basis": "logged",
+          "date": "1878-09-01",
+          "ref": "Vega-expeditionens vetenskapliga iakttagelser I, Hildebrandsson, meteorological journal, p. 665, noon 1 Sep 1878",
+          "source": "journal"
+        },
+        {
+          "lon": 157.183,
+          "lat": 71.667,
+          "basis": "logged",
+          "date": "1878-09-02",
+          "ref": "Vega-expeditionens vetenskapliga iakttagelser I, Hildebrandsson, meteorological journal, p. 665, noon 2 Sep 1878",
+          "source": "journal"
         },
         {
           "lon": 161.5,
@@ -231,6 +444,27 @@
           "date": "1878-09-03"
         },
         {
+          "lon": 163.583,
+          "lat": 70.267,
+          "basis": "logged",
+          "date": "1878-09-04",
+          "ref": "Vega-expeditionens vetenskapliga iakttagelser I, Hildebrandsson, meteorological journal, p. 665, noon 4 Sep 1878",
+          "source": "journal"
+        },
+        {
+          "lon": 167.283,
+          "lat": 69.667,
+          "basis": "logged",
+          "date": "1878-09-05",
+          "ref": "Vega-expeditionens vetenskapliga iakttagelser I, Hildebrandsson, meteorological journal, p. 665, noon 5 Sep 1878",
+          "source": "journal"
+        },
+        {
+          "lon": 169.2,
+          "lat": 70.0,
+          "basis": "shaping"
+        },
+        {
           "lon": 170.6,
           "lat": 70.1,
           "basis": "gazetteer",
@@ -240,8 +474,34 @@
           "date": "1878-09-06"
         },
         {
-          "lon": -179.625,
-          "lat": 69.625,
+          "lon": 172.117,
+          "lat": 70.083,
+          "basis": "logged",
+          "date": "1878-09-06",
+          "ref": "Vega-expeditionens vetenskapliga iakttagelser I, Hildebrandsson, meteorological journal, p. 665, noon 6 Sep 1878",
+          "source": "journal"
+        },
+        {
+          "lon": 176.167,
+          "lat": 69.933,
+          "basis": "logged",
+          "date": "1878-09-07",
+          "ref": "Vega-expeditionens vetenskapliga iakttagelser I, Hildebrandsson, meteorological journal, p. 666, noon 7 Sep 1878",
+          "source": "journal"
+        },
+        {
+          "lon": 177.4,
+          "lat": 69.85,
+          "basis": "shaping"
+        },
+        {
+          "lon": 178.4,
+          "lat": 69.5,
+          "basis": "shaping"
+        },
+        {
+          "lon": 179.9,
+          "lat": 69.25,
           "basis": "shaping"
         },
         {
@@ -254,6 +514,38 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": -177.5,
+          "lat": 68.383,
+          "basis": "logged",
+          "date": "1878-09-19",
+          "ref": "Vega-expeditionens vetenskapliga iakttagelser I, Hildebrandsson, meteorological journal, p. 667, noon 19 Sep 1878",
+          "source": "journal"
+        },
+        {
+          "lon": -176.533,
+          "lat": 68.2,
+          "basis": "logged",
+          "date": "1878-09-20",
+          "ref": "Vega-expeditionens vetenskapliga iakttagelser I, Hildebrandsson, meteorological journal, p. 667, noon 20 Sep 1878",
+          "source": "journal"
+        },
+        {
+          "lon": -176.1,
+          "lat": 67.883,
+          "basis": "logged",
+          "date": "1878-09-24",
+          "ref": "Vega-expeditionens vetenskapliga iakttagelser I, Hildebrandsson, meteorological journal, p. 668, noon 24 Sep 1878",
+          "source": "journal"
+        },
+        {
+          "lon": -174.7,
+          "lat": 67.683,
+          "basis": "logged",
+          "date": "1878-09-26",
+          "ref": "Vega-expeditionens vetenskapliga iakttagelser I, Hildebrandsson, meteorological journal, p. 668, noon 26 Sep 1878",
+          "source": "journal"
+        },
+        {
           "lon": -174.617,
           "lat": 67.467,
           "basis": "gazetteer",
@@ -261,6 +553,14 @@
           "date": "1878-09-27",
           "ref": "Voyage of the Vega, passed Kolyuchin Bay, 27 September 1878",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": -174.2,
+          "lat": 67.267,
+          "basis": "logged",
+          "date": "1878-09-27",
+          "ref": "Vega-expeditionens vetenskapliga iakttagelser I, Hildebrandsson, meteorological journal, p. 668, noon 27 Sep 1878",
+          "source": "journal"
         },
         {
           "lon": -173.384,
@@ -277,7 +577,7 @@
     {
       "id": "to-japan",
       "mode": "sea",
-      "certainty": "approximate",
+      "certainty": "documented",
       "source": "book",
       "waypoints": [
         {
@@ -289,9 +589,12 @@
           "ref": "Voyage of the Vega, left the winter haven, 18 July 1879"
         },
         {
-          "lon": -169.625,
-          "lat": 66.625,
-          "basis": "shaping"
+          "lon": -170.583,
+          "lat": 66.6,
+          "basis": "logged",
+          "date": "1879-07-19",
+          "ref": "Vega-expeditionens vetenskapliga iakttagelser I, Hildebrandsson, meteorological journal, p. 669, noon 19 Jul 1879",
+          "source": "journal"
         },
         {
           "lon": -169.652,
@@ -314,13 +617,13 @@
           "stop": true
         },
         {
-          "lon": -166.852,
-          "lat": 65.266,
-          "basis": "gazetteer",
+          "lon": -166.333,
+          "lat": 65.25,
+          "basis": "logged",
           "place": "Port Clarence",
           "date": "1879-07-22",
-          "ref": "Voyage of the Vega, table of distances and dates",
-          "coordSource": "wikidata"
+          "ref": "Vega-expeditionens vetenskapliga iakttagelser I, Hildebrandsson, meteorological journal, p. 670, noon 22 Jul 1879",
+          "source": "journal"
         },
         {
           "lon": -172.817,
@@ -332,22 +635,214 @@
           "coordSource": "wikidata"
         },
         {
-          "lon": -170.447,
-          "lat": 63.503,
-          "basis": "gazetteer",
+          "lon": -171.417,
+          "lat": 63.8,
+          "basis": "logged",
           "place": "St Lawrence Island",
           "date": "1879-07-31",
-          "ref": "Voyage of the Vega, table of distances and dates",
-          "coordSource": "wikidata"
+          "ref": "Vega-expeditionens vetenskapliga iakttagelser I, Hildebrandsson, meteorological journal, p. 671, noon 31 Jul 1879",
+          "source": "journal"
         },
         {
-          "lon": 166.25,
-          "lat": 55,
-          "basis": "gazetteer",
+          "lon": -174.483,
+          "lat": 63.567,
+          "basis": "logged",
+          "date": "1879-08-03",
+          "ref": "Vega-expeditionens vetenskapliga iakttagelser I, Hildebrandsson, meteorological journal, p. 671, noon 3 Aug 1879",
+          "source": "journal"
+        },
+        {
+          "lon": -175.033,
+          "lat": 63.267,
+          "basis": "logged",
+          "date": "1879-08-04",
+          "ref": "Vega-expeditionens vetenskapliga iakttagelser I, Hildebrandsson, meteorological journal, p. 671, noon 4 Aug 1879",
+          "source": "journal"
+        },
+        {
+          "lon": -176.65,
+          "lat": 62.617,
+          "basis": "logged",
+          "date": "1879-08-05",
+          "ref": "Vega-expeditionens vetenskapliga iakttagelser I, Hildebrandsson, meteorological journal, p. 672, noon 5 Aug 1879",
+          "source": "journal"
+        },
+        {
+          "lon": -179.717,
+          "lat": 61.867,
+          "basis": "logged",
+          "date": "1879-08-06",
+          "ref": "Vega-expeditionens vetenskapliga iakttagelser I, Hildebrandsson, meteorological journal, p. 672, noon 6 Aug 1879",
+          "source": "journal"
+        },
+        {
+          "lon": -179.533,
+          "lat": 60.333,
+          "basis": "logged",
+          "date": "1879-08-07",
+          "ref": "Vega-expeditionens vetenskapliga iakttagelser I, Hildebrandsson, meteorological journal, p. 672, noon 7 Aug 1879",
+          "source": "journal"
+        },
+        {
+          "lon": 177.017,
+          "lat": 60.317,
+          "basis": "logged",
+          "date": "1879-08-08",
+          "ref": "Vega-expeditionens vetenskapliga iakttagelser I, Hildebrandsson, meteorological journal, p. 672, noon 8 Aug 1879",
+          "source": "journal"
+        },
+        {
+          "lon": 173.25,
+          "lat": 58.667,
+          "basis": "logged",
+          "date": "1879-08-09",
+          "ref": "Vega-expeditionens vetenskapliga iakttagelser I, Hildebrandsson, meteorological journal, p. 672, noon 9 Aug 1879",
+          "source": "journal"
+        },
+        {
+          "lon": 172.367,
+          "lat": 57.55,
+          "basis": "logged",
+          "date": "1879-08-10",
+          "ref": "Vega-expeditionens vetenskapliga iakttagelser I, Hildebrandsson, meteorological journal, p. 672, noon 10 Aug 1879",
+          "source": "journal"
+        },
+        {
+          "lon": 171.75,
+          "lat": 56.867,
+          "basis": "logged",
+          "date": "1879-08-11",
+          "ref": "Vega-expeditionens vetenskapliga iakttagelser I, Hildebrandsson, meteorological journal, p. 672, noon 11 Aug 1879",
+          "source": "journal"
+        },
+        {
+          "lon": 169.5,
+          "lat": 56.6,
+          "basis": "logged",
+          "date": "1879-08-12",
+          "ref": "Vega-expeditionens vetenskapliga iakttagelser I, Hildebrandsson, meteorological journal, p. 673, noon 12 Aug 1879",
+          "source": "journal"
+        },
+        {
+          "lon": 165.867,
+          "lat": 55.333,
+          "basis": "logged",
+          "date": "1879-08-13",
+          "ref": "Vega-expeditionens vetenskapliga iakttagelser I, Hildebrandsson, meteorological journal, p. 673, noon 13 Aug 1879",
+          "source": "journal"
+        },
+        {
+          "lon": 165.75,
+          "lat": 55.2,
+          "basis": "logged",
           "place": "Bering Island",
           "date": "1879-08-14",
-          "ref": "Voyage of the Vega, table of distances and dates",
-          "coordSource": "wikidata"
+          "ref": "Vega-expeditionens vetenskapliga iakttagelser I, Hildebrandsson, meteorological journal, p. 673, noon 15 Aug 1879",
+          "source": "journal"
+        },
+        {
+          "lon": 163.883,
+          "lat": 53.533,
+          "basis": "logged",
+          "date": "1879-08-20",
+          "ref": "Vega-expeditionens vetenskapliga iakttagelser I, Hildebrandsson, meteorological journal, p. 674, noon 20 Aug 1879",
+          "source": "journal"
+        },
+        {
+          "lon": 162.75,
+          "lat": 51.417,
+          "basis": "logged",
+          "date": "1879-08-21",
+          "ref": "Vega-expeditionens vetenskapliga iakttagelser I, Hildebrandsson, meteorological journal, p. 674, noon 21 Aug 1879",
+          "source": "journal"
+        },
+        {
+          "lon": 162.033,
+          "lat": 49.9,
+          "basis": "logged",
+          "date": "1879-08-22",
+          "ref": "Vega-expeditionens vetenskapliga iakttagelser I, Hildebrandsson, meteorological journal, p. 674, noon 22 Aug 1879",
+          "source": "journal"
+        },
+        {
+          "lon": 160.95,
+          "lat": 48.867,
+          "basis": "logged",
+          "date": "1879-08-23",
+          "ref": "Vega-expeditionens vetenskapliga iakttagelser I, Hildebrandsson, meteorological journal, p. 674, noon 23 Aug 1879",
+          "source": "journal"
+        },
+        {
+          "lon": 158.067,
+          "lat": 46.533,
+          "basis": "logged",
+          "date": "1879-08-24",
+          "ref": "Vega-expeditionens vetenskapliga iakttagelser I, Hildebrandsson, meteorological journal, p. 674, noon 24 Aug 1879",
+          "source": "journal"
+        },
+        {
+          "lon": 155.667,
+          "lat": 44.317,
+          "basis": "logged",
+          "date": "1879-08-25",
+          "ref": "Vega-expeditionens vetenskapliga iakttagelser I, Hildebrandsson, meteorological journal, p. 674, noon 25 Aug 1879",
+          "source": "journal"
+        },
+        {
+          "lon": 153.367,
+          "lat": 43.067,
+          "basis": "logged",
+          "date": "1879-08-26",
+          "ref": "Vega-expeditionens vetenskapliga iakttagelser I, Hildebrandsson, meteorological journal, p. 674, noon 26 Aug 1879",
+          "source": "journal"
+        },
+        {
+          "lon": 150.033,
+          "lat": 41.483,
+          "basis": "logged",
+          "date": "1879-08-27",
+          "ref": "Vega-expeditionens vetenskapliga iakttagelser I, Hildebrandsson, meteorological journal, p. 675, noon 27 Aug 1879",
+          "source": "journal"
+        },
+        {
+          "lon": 147.683,
+          "lat": 40.0,
+          "basis": "logged",
+          "date": "1879-08-28",
+          "ref": "Vega-expeditionens vetenskapliga iakttagelser I, Hildebrandsson, meteorological journal, p. 675, noon 28 Aug 1879",
+          "source": "journal"
+        },
+        {
+          "lon": 145.15,
+          "lat": 39.0,
+          "basis": "logged",
+          "date": "1879-08-29",
+          "ref": "Vega-expeditionens vetenskapliga iakttagelser I, Hildebrandsson, meteorological journal, p. 675, noon 29 Aug 1879",
+          "source": "journal"
+        },
+        {
+          "lon": 144.1,
+          "lat": 37.317,
+          "basis": "logged",
+          "date": "1879-08-30",
+          "ref": "Vega-expeditionens vetenskapliga iakttagelser I, Hildebrandsson, meteorological journal, p. 675, noon 30 Aug 1879",
+          "source": "journal"
+        },
+        {
+          "lon": 142.633,
+          "lat": 37.75,
+          "basis": "logged",
+          "date": "1879-08-31",
+          "ref": "Vega-expeditionens vetenskapliga iakttagelser I, Hildebrandsson, meteorological journal, p. 675, noon 31 Aug 1879",
+          "source": "journal"
+        },
+        {
+          "lon": 141.5,
+          "lat": 36.583,
+          "basis": "logged",
+          "date": "1879-09-01",
+          "ref": "Vega-expeditionens vetenskapliga iakttagelser I, Hildebrandsson, meteorological journal, p. 675, noon 1 Sep 1879",
+          "source": "journal"
         },
         {
           "lon": 139.875,

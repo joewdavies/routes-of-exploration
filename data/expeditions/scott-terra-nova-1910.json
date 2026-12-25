@@ -124,7 +124,7 @@
     {
       "id": "oceans",
       "mode": "sea",
-      "certainty": "conjectural",
+      "certainty": "approximate",
       "source": "cherry",
       "waypoints": [
         {
@@ -136,14 +136,44 @@
           "coordSource": "wikidata"
         },
         {
-          "lon": -17.375,
-          "lat": 14.125,
-          "basis": "shaping"
+          "lon": -20.35,
+          "lat": 27.167,
+          "basis": "logged",
+          "date": "1910-06-29",
+          "ref": "The Worst Journey in the World, ch. II, noon 29 June 1910",
+          "source": "cherry"
         },
         {
-          "lon": -9.125,
-          "lat": -7.375,
-          "basis": "shaping"
+          "lon": -23.083,
+          "lat": 22.467,
+          "basis": "logged",
+          "date": "1910-07-03",
+          "ref": "The Worst Journey in the World, ch. II, noon on the Sunday two days after 1 July 1910",
+          "source": "cherry"
+        },
+        {
+          "lon": -22.067,
+          "lat": 4.95,
+          "basis": "logged",
+          "date": "1910-07-12",
+          "ref": "The Worst Journey in the World, ch. II, 12 July 1910",
+          "source": "cherry"
+        },
+        {
+          "lon": -21.933,
+          "lat": 0.667,
+          "basis": "logged",
+          "date": "1910-07-15",
+          "ref": "The Worst Journey in the World, ch. II, crossing the Line, 15 July 1910",
+          "source": "cherry"
+        },
+        {
+          "lon": -29.5,
+          "lat": -20.5,
+          "basis": "logged",
+          "date": "1910-07-26",
+          "ref": "The Worst Journey in the World, ch. II, landing on South Trinidad, 26 July 1910; the island's printed position",
+          "source": "cherry"
         },
         {
           "lon": 18.436,
@@ -153,6 +183,37 @@
           "date": "1910-09-02",
           "ref": "The Worst Journey in the World, left Simon's Bay, 2 September 1910",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 20.0,
+          "lat": -35.8,
+          "basis": "shaping"
+        },
+        {
+          "lon": 66.15,
+          "lat": -39.333,
+          "basis": "logged",
+          "date": "1910-09-18",
+          "ref": "The Worst Journey in the World, ch. II, noon 18 September 1910",
+          "source": "cherry"
+        },
+        {
+          "lon": 111.3,
+          "lat": -42.283,
+          "basis": "logged",
+          "date": "1910-10-03",
+          "ref": "The Worst Journey in the World, ch. II, whales seen 3 October 1910",
+          "source": "cherry"
+        },
+        {
+          "lon": 143.5,
+          "lat": -39.1,
+          "basis": "shaping"
+        },
+        {
+          "lon": 144.6,
+          "lat": -38.4,
+          "basis": "shaping"
         },
         {
           "lon": 144.963,
@@ -185,6 +246,14 @@
           "basis": "shaping"
         },
         {
+          "lon": 153.933,
+          "lat": -42.85,
+          "basis": "logged",
+          "date": "1910-10-20",
+          "ref": "The Worst Journey in the World, ch. II, whale seen 20 October 1910",
+          "source": "cherry"
+        },
+        {
           "lon": 170.125,
           "lat": -47.125,
           "basis": "shaping"
@@ -194,8 +263,8 @@
           "lat": -43.6,
           "basis": "gazetteer",
           "place": "Lyttelton",
-          "date": "1910-10-24",
-          "ref": "The Worst Journey in the World, 24 October 1910",
+          "date": "1910-10-28",
+          "ref": "The Worst Journey in the World, sailed through Lyttelton Heads, 28 October 1910",
           "coordSource": "wikidata"
         },
         {

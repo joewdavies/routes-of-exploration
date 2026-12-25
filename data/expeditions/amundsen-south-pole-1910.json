@@ -126,10 +126,10 @@
     },
     {
      "lon": -17.833,
-     "lat": 58.267,
+     "lat": 53.267,
      "basis": "logged",
      "date": "1910-06-27",
-     "ref": "Appendix V, oceanography: 58 16 N 17 50 W"
+     "ref": "Appendix V, oceanography, vol. II p. 410: 53 16 N 17 50 W"
     },
     {
      "lon": -15.133,
@@ -138,9 +138,10 @@
      "ref": "Appendix V, oceanography: 57 59 N 15 8 W"
     },
     {
-     "lon": -4.0,
-     "lat": 59.8,
-     "basis": "shaping"
+     "lon": -4.733,
+     "lat": 59.55,
+     "basis": "logged",
+     "ref": "Appendix V, oceanography, vol. II p. 410: station 25, 59 33 N 4 44 W"
     },
     {
      "lon": 5.323,
@@ -509,10 +510,10 @@
      "lon": -163.617,
      "lat": -82.0,
      "basis": "derived",
-     "date": "1911-11-04",
+     "date": "1911-11-05",
      "note": "Latitude from the text; longitude taken from Framheim (163 37 W), the meridian the party steered along.",
      "place": "Depot at 82° S",
-     "ref": "ch. X, November"
+     "ref": "ch. X, 5 November"
     },
     {
      "lon": -163.617,
