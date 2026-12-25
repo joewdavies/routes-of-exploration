@@ -104,6 +104,17 @@ test.describe('map', () => {
     await expect(page.getByRole('button', { name: 'Play journey' })).toBeVisible();
   });
 
+  test('the zoom buttons leave the map free on a phone, except for keyboard users', async ({ page }) => {
+    await page.setViewportSize(PHONE);
+    await visit(page);
+    const buttons = page.locator('.view');
+    await expect(buttons).toHaveCSS('opacity', '0');
+    const { x, y, width, height } = (await buttons.boundingBox())!;
+    expect(await page.evaluate(([x, y]) => document.elementFromPoint(x, y)?.closest('.view'), [x + width / 2, y + height / 2])).toBeNull();
+    await page.getByRole('button', { name: 'Zoom in' }).focus();
+    await expect(buttons).toHaveCSS('opacity', '1');
+  });
+
   test('the buttons zoom, and bring back the whole map without closing the story', async ({ page }) => {
     await visit(page);
     const view = () => page.evaluate(() => [window.atlas.map.getZoom(), window.atlas.map.getCenter().lat]);
