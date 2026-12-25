@@ -38,6 +38,14 @@
   "outcome": "It was the first flight across the Arctic from Europe to America and is considered by many the first undisputed visit to the North Pole. The airship was taken to pieces at Teller.",
   "sources": [
     {
+      "id": "amundsen1927",
+      "title": "First Crossing of the Polar Sea (New York: Doran)",
+      "author": "Roald Amundsen and Lincoln Ellsworth, with a chapter by Hjalmar Riiser-Larsen and others",
+      "year": 1927,
+      "url": "https://archive.org/details/firstcrossingofp0000roal",
+      "licence": "Public domain"
+    },
+    {
       "id": "wpn",
       "title": "Wikipedia: Norge (airship) (facts only, no text copied)",
       "url": "https://en.wikipedia.org/wiki/Norge_%28airship%29",
@@ -55,7 +63,7 @@
       "id": "to-svalbard",
       "mode": "air",
       "certainty": "approximate",
-      "source": "wpn",
+      "source": "amundsen1927",
       "waypoints": [
         {
           "lon": 12.6,
@@ -66,16 +74,54 @@
           "note": "Norge set off from Italy.",
           "ref": "Article, Polar expedition, 10 April",
           "coordSource": "wikidata",
-          "stop": true
+          "stop": true,
+          "source": "wpn"
+        },
+        {
+          "lon": -0.579,
+          "lat": 44.838,
+          "basis": "gazetteer",
+          "date": "1926-04-10",
+          "ref": "p. 79: over Bordeaux at 10 p.m.",
+          "coordSource": "wikidata",
+          "place": "Bordeaux"
+        },
+        {
+          "lon": -0.364,
+          "lat": 49.181,
+          "basis": "gazetteer",
+          "date": "1926-04-11",
+          "ref": "p. 86: out over the English Channel near Caen, 7 a.m.",
+          "coordSource": "wikidata",
+          "place": "Off Caen"
         },
         {
           "lon": 1.253,
           "lat": 52.42,
           "basis": "gazetteer",
           "place": "Pulham airship station",
-          "date": "1926-04-10",
-          "ref": "Article, Polar expedition",
-          "coordSource": "wikidata"
+          "date": "1926-04-11",
+          "ref": "pp. 86-87: over the Channel 7 a.m. on the 11th, Pulham that afternoon",
+          "coordSource": "wikidata",
+          "source": "amundsen1927"
+        },
+        {
+          "lon": 9.075,
+          "lat": 56.943,
+          "basis": "gazetteer",
+          "date": "1926-04-14",
+          "ref": "p. 90: over Denmark a little south of the Limfjord",
+          "coordSource": "wikidata",
+          "place": "Near the Limfjord"
+        },
+        {
+          "lon": 8.772,
+          "lat": 58.462,
+          "basis": "gazetteer",
+          "date": "1926-04-14",
+          "ref": "p. 90: off Arendal a little before 9 a.m.",
+          "coordSource": "wikidata",
+          "place": "Off Arendal"
         },
         {
           "lon": 10.739,
@@ -84,7 +130,26 @@
           "place": "Oslo",
           "date": "1926-04-15",
           "ref": "Article, Polar expedition",
-          "coordSource": "wikidata"
+          "coordSource": "wikidata",
+          "source": "wpn"
+        },
+        {
+          "lon": 11.203,
+          "lat": 59.291,
+          "basis": "gazetteer",
+          "date": "1926-04-15",
+          "ref": "p. 92: course set eastward at Sarpsborg-Fredrikstad",
+          "coordSource": "wikidata",
+          "place": "Near Sarpsborg"
+        },
+        {
+          "lon": 26.031,
+          "lat": 57.777,
+          "basis": "gazetteer",
+          "date": "1926-04-15",
+          "ref": "p. 93: town read as \"Varga\" on the Russian-Estonian frontier (Valga), 2 p.m.",
+          "coordSource": "wikidata",
+          "place": "Valga"
         },
         {
           "lon": 30.123,
@@ -95,16 +160,81 @@
           "note": "The crew paused near Leningrad to overhaul the engines.",
           "ref": "Article, Polar expedition",
           "coordSource": "wikidata",
-          "stop": true
+          "stop": true,
+          "source": "wpn"
+        },
+        {
+          "lon": 30.317,
+          "lat": 59.95,
+          "basis": "gazetteer",
+          "date": "1926-05-05",
+          "ref": "p. 105: flew over Leningrad",
+          "coordSource": "wikidata",
+          "place": "Leningrad (St Petersburg)"
+        },
+        {
+          "lon": 31.46,
+          "lat": 60.843,
+          "basis": "gazetteer",
+          "date": "1926-05-05",
+          "ref": "p. 105: over Lake Ladoga (lake centre)",
+          "coordSource": "wikidata",
+          "place": "Lake Ladoga"
+        },
+        {
+          "lon": 35.656,
+          "lat": 61.691,
+          "basis": "gazetteer",
+          "date": "1926-05-05",
+          "ref": "p. 105: to Lake Onega, then north along the Murman railway (lake centre)",
+          "coordSource": "wikidata",
+          "place": "Lake Onega"
+        },
+        {
+          "lon": 30.045,
+          "lat": 69.727,
+          "basis": "gazetteer",
+          "date": "1926-05-06",
+          "ref": "p. 105: passed over Kirkenes at 4 a.m.",
+          "coordSource": "wikidata",
+          "place": "Kirkenes"
         },
         {
           "lon": 29.75,
           "lat": 70.073,
           "basis": "gazetteer",
           "place": "Vadsø",
-          "date": "1926-05-05",
-          "ref": "Article, Polar expedition, 5 May",
-          "coordSource": "wikidata"
+          "date": "1926-05-06",
+          "ref": "p. 105: moored at Vadsø about 5.30 a.m. on the 6th",
+          "coordSource": "wikidata",
+          "source": "amundsen1927"
+        },
+        {
+          "lon": 19.047,
+          "lat": 74.44,
+          "basis": "gazetteer",
+          "date": "1926-05-06",
+          "ref": "pp. 106-107: glimpse of Bjørnøya through the haze",
+          "coordSource": "wikidata",
+          "place": "Near Bjørnøya (Bear Island)"
+        },
+        {
+          "lon": 16.563,
+          "lat": 76.482,
+          "basis": "gazetteer",
+          "date": "1926-05-07",
+          "ref": "p. 107: South Cape (Sørkapp) seen at 2 a.m.",
+          "coordSource": "wikidata",
+          "place": "Off Sørkapp"
+        },
+        {
+          "lon": 11.333,
+          "lat": 79.117,
+          "basis": "gazetteer",
+          "date": "1926-05-07",
+          "ref": "p. 109: rounded \"Cape Mintra\" (Kapp Mitra)",
+          "coordSource": "wikidata",
+          "place": "Kapp Mitra"
         },
         {
           "lon": 11.933,
@@ -114,15 +244,17 @@
           "note": "The airship was made ready for the crossing.",
           "ref": "Article, Polar expedition",
           "coordSource": "wikidata",
-          "stop": true
+          "stop": true,
+          "source": "wpn",
+          "date": "1926-05-07"
         }
       ]
     },
     {
       "id": "transpolar",
       "mode": "air",
-      "certainty": "approximate",
-      "source": "wpn",
+      "certainty": "documented",
+      "source": "amundsen1927",
       "waypoints": [
         {
           "lon": 11.933,
@@ -133,7 +265,26 @@
           "note": "Sixteen people and a small dog took off for Alaska.",
           "ref": "Article, Polar expedition, 11 May",
           "coordSource": "wikidata",
-          "stop": true
+          "stop": true,
+          "source": "wpn"
+        },
+        {
+          "lon": 10.833,
+          "lat": 79.75,
+          "basis": "gazetteer",
+          "date": "1926-05-11",
+          "ref": "p. 139: ice reached down to Amsterdam Island",
+          "coordSource": "wikidata",
+          "place": "Amsterdam Island (Amsterdamøya)"
+        },
+        {
+          "lon": 11.933,
+          "lat": 88.5,
+          "basis": "derived",
+          "date": "1926-05-11",
+          "note": "The book prints this latitude; the longitude is the meridian of King's Bay, which they were steering along.",
+          "ref": "pp. 205-206: midnight observation by King's Bay meridian, 88°30′",
+          "source": "amundsen1927"
         },
         {
           "lon": 0,
@@ -144,7 +295,79 @@
           "note": "Norwegian, American and Italian flags were dropped onto the ice.",
           "ref": "Article, Polar expedition, 01:25 GMT on 12 May",
           "coordSource": "wikidata",
-          "stop": true
+          "stop": true,
+          "source": "wpn"
+        },
+        {
+          "lon": -156.6,
+          "lat": 76.767,
+          "basis": "derived",
+          "note": "The book prints this latitude; the longitude is the meridian of Point Barrow, which they were steering along.",
+          "ref": "p. 218: last observation of latitude before the coast, 76°46′",
+          "source": "amundsen1927"
+        },
+        {
+          "lon": -156.361,
+          "lat": 71.392,
+          "basis": "gazetteer",
+          "date": "1926-05-13",
+          "ref": "p. 144: land sighted 6.45 a.m. GMT, judged a few miles west of Point Barrow",
+          "coordSource": "wikidata",
+          "place": "Near Point Barrow"
+        },
+        {
+          "lon": -160.016,
+          "lat": 70.647,
+          "basis": "gazetteer",
+          "date": "1926-05-13",
+          "ref": "p. 144: passed over Wainwright",
+          "coordSource": "wikidata",
+          "place": "Wainwright"
+        },
+        {
+          "lon": -166.21,
+          "lat": 68.881,
+          "basis": "gazetteer",
+          "date": "1926-05-13",
+          "ref": "p. 146: fog at Cape Lisburne",
+          "coordSource": "wikidata",
+          "place": "Cape Lisburne"
+        },
+        {
+          "lon": -171.631,
+          "lat": 66.908,
+          "basis": "gazetteer",
+          "date": "1926-05-13",
+          "ref": "p. 146: about 6 p.m. GMT probably not far from Cape Serdze Kamen, Siberia",
+          "coordSource": "wikidata",
+          "place": "Near Cape Serdze Kamen (probably)"
+        },
+        {
+          "lon": -164.539,
+          "lat": 67.727,
+          "basis": "gazetteer",
+          "date": "1926-05-13",
+          "ref": "p. 146: coast reached near Kivalina, 11 p.m. GMT",
+          "coordSource": "wikidata",
+          "place": "Near Kivalina"
+        },
+        {
+          "lon": -165.54,
+          "lat": 66.148,
+          "basis": "gazetteer",
+          "date": "1926-05-14",
+          "ref": "p. 147: bearings from the Serpentine River (between Kivalina and Cape Prince of Wales)",
+          "coordSource": "wikidata",
+          "place": "Serpentine River"
+        },
+        {
+          "lon": -168.12,
+          "lat": 65.64,
+          "basis": "gazetteer",
+          "date": "1926-05-14",
+          "ref": "p. 147: passed Cape Prince of Wales 3.30 a.m. GMT",
+          "coordSource": "wikidata",
+          "place": "Cape Prince of Wales"
         },
         {
           "lon": -166.354,
@@ -155,7 +378,8 @@
           "note": "Worsening weather forced a landing short of Nome.",
           "ref": "Article, Polar expedition, 14 May",
           "coordSource": "wikidata",
-          "stop": true
+          "stop": true,
+          "source": "wpn"
         }
       ]
     }

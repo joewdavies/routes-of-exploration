@@ -53,13 +53,21 @@
       "title": "Wikidata, coordinate locations (P625)",
       "url": "https://www.wikidata.org/",
       "licence": "CC0 1.0"
+    },
+    {
+      "id": "tada1912",
+      "title": "南極探検日記 (Nankyoku tanken nikki, Antarctic expedition diary)",
+      "author": "Tada Keiichi (多田恵一)",
+      "year": 1912,
+      "url": "https://dl.ndl.go.jp/pid/946158",
+      "licence": "Public domain"
     }
   ],
   "legs": [
     {
       "id": "out",
       "mode": "sea",
-      "certainty": "conjectural",
+      "certainty": "approximate",
       "source": "wpx",
       "waypoints": [
         {
@@ -81,6 +89,46 @@
           "date": "1910-12-01",
           "ref": "Article, To New Zealand, final departure 1 December",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 142.383,
+          "lat": 29.783,
+          "basis": "logged",
+          "date": "1910-12-05",
+          "ref": "Diary, 5 December (frame 30): position where three dogs were buried at sea",
+          "source": "tada1912"
+        },
+        {
+          "lon": 145.75,
+          "lat": 20.167,
+          "basis": "logged",
+          "date": "1910-12-12",
+          "ref": "Diary, 12 December (frame 35): position given on sighting the volcano Asuncion",
+          "source": "tada1912"
+        },
+        {
+          "lon": 149.433,
+          "lat": 12.0,
+          "basis": "logged",
+          "date": "1910-12-21",
+          "ref": "Diary, 21 December (frame 37): position where a dog was buried at sea",
+          "source": "tada1912"
+        },
+        {
+          "lon": 158.0,
+          "lat": -4.0,
+          "basis": "logged",
+          "date": "1911-01-01",
+          "ref": "Diary, 1 January (frame 42): position in the New Year address",
+          "source": "tada1912"
+        },
+        {
+          "lon": 163.0,
+          "lat": -9.083,
+          "basis": "logged",
+          "date": "1911-01-07",
+          "ref": "Diary, 7 January (frames 44-45): noon observation",
+          "source": "tada1912"
         },
         {
           "lon": 174.777,
@@ -111,6 +159,14 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 171.5,
+          "lat": -63.8,
+          "basis": "logged",
+          "date": "1911-03-01",
+          "ref": "Diary, 1 March (frame 75): noon position by dead reckoning",
+          "source": "tada1912"
+        },
+        {
           "lon": 170.375,
           "lat": -72.875,
           "basis": "shaping"
@@ -123,6 +179,14 @@
           "date": "1911-03",
           "ref": "Article, First Antarctic season",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 170.333,
+          "lat": -73.633,
+          "basis": "logged",
+          "date": "1911-03-10",
+          "ref": "Diary, 10 March (frame 84): position where the ship turned back at midnight",
+          "source": "tada1912"
         },
         {
           "lon": 172.117,
@@ -165,6 +229,14 @@
           "date": "1911-11-19",
           "ref": "Article, Winter in Sydney",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 166.0,
+          "lat": -51.0,
+          "basis": "logged",
+          "date": "1911-12-03",
+          "ref": "Diary, 3 December (frame 197): Auckland Islands sighted, position as printed for the islands",
+          "source": "tada1912"
         },
         {
           "lon": 171.125,
@@ -263,6 +335,27 @@
           "note": "A shore party landed on King Edward VII Land while the sledges went south.",
           "ref": "Article, King Edward VII Land",
           "stop": true
+        },
+        {
+          "lon": -154.0,
+          "lat": -76.0,
+          "basis": "logged",
+          "date": "1912-01-26",
+          "ref": "Diary, 26 January (frame 279): noon, where the ship turned back",
+          "source": "tada1912"
+        },
+        {
+          "lon": -159.0,
+          "lat": -76.8,
+          "basis": "shaping"
+        },
+        {
+          "lon": -158.167,
+          "lat": -77.833,
+          "basis": "logged",
+          "date": "1912-01-29",
+          "ref": "Diary, 29 January (frame 280): stopped at 2.30 p.m. to collect rock from an iceberg",
+          "source": "tada1912"
         },
         {
           "lon": -164.333,
