@@ -15,6 +15,8 @@ export interface Player {
   readonly paused: boolean;
   toggle: () => void;
   stop: () => void;
+  /** Zooms without letting go of the travellers. */
+  zoomBy: (levels: number) => void;
   /** 1 is normal. */
   setSpeed: (speed: number) => void;
 }
@@ -33,21 +35,32 @@ export function playJourney(map: AtlasMap, expedition: number, story: Expedition
   });
   // No gliding view for those who asked for less motion: one still picture per stop.
   const stills = REDUCED.matches ? [...new Set([...journey.stops.map((s) => s.at), journey.seconds])] : undefined;
-  const previousOnGrab = map.onGrab;
+  const { onGrab: previousOnGrab, onZoomed: previousOnZoomed } = map;
   let second = 0;
   let still = 0;
   let shown = 0;
   let caption = '';
   let paused = false;
   let following = true;
+  /** Whether the view was on the travellers when the gesture under way began. */
+  let followed = false;
   let over = false;
   let timer = 0;
   let last: number | undefined;
   /** The view on its way to the travellers: at the start, and after the user has looked elsewhere. */
   let approach: { from: Position; passed: number } | undefined;
   map.onGrab = () => {
+    followed = following;
     following = false;
     approach = undefined;
+  };
+
+  // Dragging looks elsewhere, but pinching or scrolling only asks for a closer look.
+  map.onZoomed = () => {
+    if (!followed) return;
+    following = true;
+    if (!stills) approach = { from: map.center, passed: 0 };
+    else if (!paused) show();
   };
 
   const show = () => {
@@ -62,6 +75,7 @@ export function playJourney(map: AtlasMap, expedition: number, story: Expedition
     over = true;
     cancelAnimationFrame(timer);
     map.onGrab = previousOnGrab;
+    map.onZoomed = previousOnZoomed;
     map.endJourney();
     onEnd();
   };
@@ -120,6 +134,7 @@ export function playJourney(map: AtlasMap, expedition: number, story: Expedition
       run();
     },
     stop: end,
+    zoomBy: (levels) => (paused || stills || !following ? map.zoomBy(levels) : map.zoomFollowing(levels)),
     setSpeed: (value) => (speed = value),
   };
 }

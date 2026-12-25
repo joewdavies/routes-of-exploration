@@ -229,9 +229,12 @@ canvas:focus-visible { outline-offset: -4px; }
   .panel { --half: 62dvh; }
 }
 
-/* Phones have pinching and little room, so the zoom buttons show only to someone who reaches them by keyboard. */
+/* Phones have pinching and little room, so the zoom buttons show only to someone who reaches them by keyboard, and during
+   a journey, when one hand can then zoom without letting go of the travellers. */
 @media (max-width: 799px), (max-height: 480px) and (pointer: coarse) {
-  .view:not(:focus-within) { opacity: 0; pointer-events: none; }
+  .view:not(:has(:focus-visible)) { opacity: 0; pointer-events: none; }
+  .panel:has(.playing) ~ .view { opacity: 1; pointer-events: auto; }
+  .panel:has(.playing) ~ .view:not(:has(:focus-visible)) button:last-child { display: none; }
 }
 
 @media (prefers-reduced-motion: reduce) {

@@ -101,7 +101,10 @@ export function buildJourney(legs: JourneyPoint[][]): Journey {
 }
 
 function along(from: Position, to: Position, t: number): Position {
-  // A hundred steps is finer than a pixel at the zooms used for playback.
   const path = greatCircle(from, to, (angle(toVec(from), toVec(to)) * 180) / Math.PI / 100);
-  return path[Math.round(t * (path.length - 1))];
+  // Straight between the steps, which would show as jerks once the user has zoomed in.
+  const step = t * (path.length - 1);
+  const i = Math.min(Math.floor(step), path.length - 2);
+  const [a, b] = [path[i], path[i + 1]];
+  return [a[0] + turn(a, b) * (step - i), a[1] + (b[1] - a[1]) * (step - i)];
 }

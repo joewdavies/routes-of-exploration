@@ -201,6 +201,43 @@ test.describe('map', () => {
     await expect(button('Play journey')).toBeFocused();
   });
 
+  /** How far the traveller is from the middle of the view, in pixels, and the zoom. */
+  const following = (page: Page) => page.evaluate(() => {
+    const { map } = window.atlas;
+    const middle = map.project(map.getCenter());
+    const { x, y, width, height } = document.querySelector('.journey-head')!.getBoundingClientRect();
+    return { off: Math.hypot(x + width / 2 - middle.x, y + height / 2 - middle.y), zoom: map.getZoom() };
+  });
+
+  test('scrolling zooms a playing journey without letting go of the traveller', async ({ page }) => {
+    await visit(page, '?expedition=magellan-elcano-1519');
+    await page.getByRole('button', { name: 'Play journey' }).click();
+    await page.waitForTimeout(1500);
+    const { zoom } = await following(page);
+    await page.mouse.move(1000, 250);
+    for (let i = 0; i < 6; i++) await page.mouse.wheel(0, -120);
+    await expect.poll(async () => (await following(page)).zoom).toBeGreaterThan(zoom + 0.5);
+    await expect.poll(async () => (await following(page)).off).toBeLessThan(8);
+  });
+
+  test('a phone gets zoom buttons only while a journey plays, and they follow the traveller', async ({ page }) => {
+    await page.setViewportSize(PHONE);
+    await visit(page, '?expedition=magellan-elcano-1519');
+    const buttons = page.locator('.view');
+    await expect(buttons).toHaveCSS('opacity', '0');
+    await page.getByRole('button', { name: 'Play journey' }).click();
+    await expect(buttons).toHaveCSS('opacity', '1');
+    await expect(page.getByRole('button', { name: 'Show the whole map' })).toBeHidden();
+    await page.waitForTimeout(1500);
+    const { zoom } = await following(page);
+    await page.getByRole('button', { name: 'Zoom in' }).click();
+    await page.getByRole('button', { name: 'Zoom in' }).click();
+    await expect.poll(async () => (await following(page)).zoom).toBeGreaterThan(zoom + 1.5);
+    await expect.poll(async () => (await following(page)).off).toBeLessThan(8);
+    await page.getByRole('button', { name: 'Stop' }).click();
+    await expect(buttons).toHaveCSS('opacity', '0');
+  });
+
   test('the view never leaps while a journey plays', async ({ page }) => {
     // Gaps of 8,700 km and more between its parties.
     await visit(page, '?expedition=shackleton-endurance-1914');

@@ -60,6 +60,8 @@ export class AtlasMap {
   onMoved: () => void = () => {};
   /** The user moved the map. */
   onGrab: () => void = () => {};
+  /** A gesture that zoomed has ended. */
+  onZoomed: () => void = () => {};
 
   private readonly statuses = new Map<number, Status>();
   private readonly globeRoutes: GlobeRoutes;
@@ -79,6 +81,10 @@ export class AtlasMap {
   private readonly relief = new Relief();
   private reliefPicture: ImageBitmap | undefined;
   private head: Marker | undefined;
+  /** Zoom levels still to come while the view follows a journey. */
+  private zoomLeft = 0;
+  /** The gesture under way has zoomed. */
+  private zoomed = false;
   private padding: Required<PaddingOptions> = { top: 0, right: 0, bottom: 0, left: 0 };
 
   constructor(
@@ -128,7 +134,18 @@ export class AtlasMap {
     this.map.on('resize', () => this.onResize());
     this.map.on('moveend', () => this.onMoved());
     this.map.on('click', (e) => this.onPick(this.pick(e.point.x, e.point.y), e.point.x, e.point.y));
-    this.map.on('movestart', (e) => e.originalEvent && this.onGrab());
+    this.map.on('movestart', (e) => {
+      if (!e.originalEvent) return;
+      this.zoomed = false;
+      this.onGrab();
+    });
+    this.map.on('zoom', (e) => {
+      if (e.originalEvent) this.zoomed = true;
+    });
+    this.map.on('moveend', () => {
+      if (this.zoomed) this.onZoomed();
+      this.zoomed = false;
+    });
     this.map.on('dragstart', () => (this.dragged = undefined));
     this.map.on('drag', (e) => e.originalEvent && this.rollNearPole(e.originalEvent));
     // Not MapLibre's mousemove: a tap sends one too, and no finger ever leaves to clear the name again.
@@ -228,6 +245,7 @@ export class AtlasMap {
 
   endJourney(): void {
     this.globeRoutes.travelled = new Map();
+    this.zoomLeft = 0;
     this.head?.remove();
     this.head = undefined;
     this.map.triggerRepaint();
@@ -266,8 +284,13 @@ export class AtlasMap {
     else this.move(FLAT_HOME, Math.log2(Math.max(width, height) / 512), animate);
   }
 
-  zoomBy(levels: number, animate = true): void {
-    this.map.easeTo({ zoom: this.map.getZoom() + levels, duration: animate ? 300 : 0 });
+  zoomBy(levels: number): void {
+    this.map.easeTo({ zoom: this.map.getZoom() + levels, duration: 300 });
+  }
+
+  /** The same while `follow` moves the view on every frame, which would cut an animation short. */
+  zoomFollowing(levels: number): void {
+    this.zoomLeft += levels;
   }
 
   /** All of one expedition, or the side of the globe around `focus` when it is too long for that. */
@@ -313,7 +336,9 @@ export class AtlasMap {
     const now = this.map.getPadding();
     const step = (side: keyof typeof this.padding) => (now[side] ?? 0) + (this.padding[side] - (now[side] ?? 0)) * (smooth ? 0.12 : 1);
     const padding = { top: step('top'), right: step('right'), bottom: step('bottom'), left: step('left') };
-    this.map.jumpTo({ center: [lon, calm], zoom: this.sameSizeAt(calm), padding });
+    const zoom = this.zoomLeft * (smooth ? 0.12 : 1);
+    this.zoomLeft -= zoom;
+    this.map.jumpTo({ center: [lon, calm], zoom: this.sameSizeAt(calm) + zoom, padding });
   }
 
   pick(x: number, y: number, radius = HIT_RADIUS): number[] {

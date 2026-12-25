@@ -74,8 +74,8 @@ async function start(): Promise<void> {
   const tools = buildTools(byId('tools'), change);
   buildView(byId('view'), (levels) => {
     roaming = true;
-    // A playing journey moves the map on every frame, which would cut an animation short.
-    map?.zoomBy(levels, !player || player.paused);
+    if (player) player.zoomBy(levels);
+    else map?.zoomBy(levels);
   }, () => {
     player?.stop();
     // Otherwise the next change of the panel would go back to the open expedition.
