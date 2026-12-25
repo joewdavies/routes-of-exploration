@@ -13,7 +13,7 @@ import { h } from './ui/dom.ts';
 import { Floating } from './ui/floating.ts';
 import { Panel } from './ui/panel.ts';
 import { playJourney } from './ui/player.ts';
-import { buildTools } from './ui/tools.ts';
+import { buildTools, buildView } from './ui/tools.ts';
 
 const byId = (id: string) => document.getElementById(id)!;
 
@@ -66,6 +66,17 @@ async function start(): Promise<void> {
   const panel = new Panel(byId('panel'), browse, details);
   const floating = new Floating(byId('floating'));
   const tools = buildTools(byId('tools'), () => change({ flat: !state.flat }));
+  buildView(byId('view'), (levels) => {
+    roaming = true;
+    // A playing journey moves the map on every frame, which would cut an animation short.
+    map?.zoomBy(levels, !stopPlaying);
+  }, () => {
+    stopPlaying?.();
+    // Otherwise the next change of the panel would go back to the open expedition.
+    roaming = state.selected !== undefined;
+    map?.setPadding(panel.padding);
+    map?.showAll();
+  });
 
   function showStatuses(playing = false): void {
     const shown = new Set(search(index, state).map((r) => position.get(r.expedition.id)));
@@ -169,7 +180,7 @@ async function start(): Promise<void> {
   };
 
   if (!document.createElement('canvas').getContext('webgl2')) {
-    byId('tools').hidden = true;
+    byId('tools').hidden = byId('view').hidden = true;
     explain('This browser cannot draw the map, because WebGL is switched off or not supported. Every expedition is still in the list.');
     return;
   }

@@ -104,6 +104,23 @@ test.describe('map', () => {
     await expect(page.getByRole('button', { name: 'Play journey' })).toBeVisible();
   });
 
+  test('the buttons zoom, and bring back the whole map without closing the story', async ({ page }) => {
+    await visit(page);
+    const view = () => page.evaluate(() => [window.atlas.map.getZoom(), window.atlas.map.getCenter().lat]);
+    const settled = () => page.waitForFunction(() => !window.atlas.map.isMoving());
+    const [zoom, latitude] = await view();
+    await page.getByRole('button', { name: 'Zoom in' }).click();
+    await expect.poll(async () => (await view())[0]).toBeCloseTo(zoom + 1, 3);
+    await page.getByRole('button', { name: 'Zoom out' }).click();
+    await expect.poll(async () => (await view())[0]).toBeCloseTo(zoom, 3);
+    await page.getByRole('button', { name: /Ross's Antarctic/ }).click();
+    await expect.poll(async () => (await view())[1]).toBeLessThan(-30);
+    await settled();
+    await page.getByRole('button', { name: 'Show the whole map' }).click();
+    await expect.poll(async () => (await view())[1]).toBeCloseTo(latitude, 3);
+    await expect(page.locator('.details h2')).toBeVisible();
+  });
+
   test('without WebGL the list still works', async ({ page }) => {
     await page.addInitScript(() => {
       const original = HTMLCanvasElement.prototype.getContext;

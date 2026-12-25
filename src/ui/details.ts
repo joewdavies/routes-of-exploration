@@ -2,7 +2,7 @@ import { eraOf } from '../data/eras.ts';
 import { formatDate, uncertainty } from '../data/format.ts';
 import { stopsByParty } from '../data/stops.ts';
 import type { Expedition, ExpeditionSummary } from '../data/types.ts';
-import { byline, h, swatch } from './dom.ts';
+import { byline, h, icon, swatch } from './dom.ts';
 
 export interface DetailsActions {
   close: () => void;
@@ -36,7 +36,7 @@ export class Details {
     this.playButton = h('button', { type: 'button', class: 'button play', disabled: true, onclick: this.actions.play }, h('span', { class: 'icon', 'aria-hidden': 'true' }), this.playLabel);
     this.body = h('div', { class: 'scroll' }, h('p', { class: 'quiet' }, 'Loading the story'));
     this.head.replaceChildren(
-      h('button', { type: 'button', class: 'back', onclick: this.actions.close, 'aria-label': 'Back to all expeditions' }, chevron()),
+      h('button', { type: 'button', class: 'back', onclick: this.actions.close, 'aria-label': 'Back to all expeditions' }, icon('M15 4l-8 8 8 8')),
       h('div', { class: 'title' },
         this.heading,
         h('p', { class: 'meta' }, swatch('documented', eraOf(summary.startYear).color), byline(summary)),
@@ -97,14 +97,4 @@ export class Details {
     this.head.classList.toggle('playing', playing);
     if (this.caption.textContent !== caption) this.caption.textContent = caption;
   }
-}
-
-function chevron(): SVGSVGElement {
-  const svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
-  svg.setAttribute('viewBox', '0 0 24 24');
-  svg.setAttribute('aria-hidden', 'true');
-  const path = document.createElementNS('http://www.w3.org/2000/svg', 'path');
-  path.setAttribute('d', 'M15 4l-8 8 8 8');
-  svg.append(path);
-  return svg;
 }

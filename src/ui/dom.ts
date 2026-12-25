@@ -22,5 +22,17 @@ export function swatch(kind: 'documented' | 'approximate' | 'conjectural', color
   return span;
 }
 
+/** A line drawing on a 24 by 24 grid, in the colour of the text beside it. */
+export function icon(d: string): SVGSVGElement {
+  const svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+  svg.setAttribute('viewBox', '0 0 24 24');
+  svg.setAttribute('class', 'icon');
+  svg.setAttribute('aria-hidden', 'true');
+  const path = document.createElementNS('http://www.w3.org/2000/svg', 'path');
+  path.setAttribute('d', d);
+  svg.append(path);
+  return svg;
+}
+
 /** "James Cook, 1768–1771", with the years kept on one line. */
 export const byline = (e: ExpeditionSummary): HTMLElement => h('span', {}, `${e.leader}, `, h('span', { class: 'years' }, formatYears(e)));

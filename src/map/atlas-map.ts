@@ -169,6 +169,10 @@ export class AtlasMap {
     else this.move(FLAT_HOME, Math.log2(Math.max(width, height) / 512), animate);
   }
 
+  zoomBy(levels: number, animate = true): void {
+    this.map.easeTo({ zoom: this.map.getZoom() + levels, duration: animate ? 300 : 0 });
+  }
+
   /** All of one expedition, or the side of the globe around `focus` when it is too long for that. */
   fit(expedition: number, focus: Position, animate = true): void {
     const legs = this.routes.features.filter((f) => f.properties.expedition === expedition);
