@@ -494,6 +494,25 @@ test.describe('state', () => {
     expect(hits.join()).not.toMatch(/erebus|terror|1800/);
   });
 
+  test('places can be searched as soon as they arrive, and a failed download is tried again', async ({ page }) => {
+    let tries = 0;
+    let release = () => {};
+    const held = new Promise<void>((resolve) => (release = resolve));
+    await page.route('**/data/search-places.json', async (r) => {
+      if (++tries === 1) return r.abort();
+      await held;
+      return r.continue();
+    });
+    await visit(page, '?q=kealakeku');
+    await expect.poll(() => tries).toBeGreaterThan(0);
+    await page.getByRole('searchbox').fill('kealakekua');
+    await expect.poll(() => tries).toBe(2);
+    await expect(page.locator('.reason')).toHaveCount(0);
+    release();
+    await expect(page.locator('.reason').first()).toHaveText(/^Matches .*Kealakekua/);
+    await expect(page).toHaveURL(/q=kealakekua/);
+  });
+
   test('no route stays highlighted after going back or filtering it out', async ({ page }) => {
     const legData = await (await page.request.get('/data/routes.json')).json();
     const names = (await (await page.request.get('/data/index.json')).json()).map((e: { name: string }) => e.name);

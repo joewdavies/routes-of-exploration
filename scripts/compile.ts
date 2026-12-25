@@ -7,7 +7,15 @@ import type { Expedition } from './schema.ts';
 /** About 50 degrees: further out, the globe's curve squeezes places together. */
 const VISIBLE_KM = 5600;
 
-export function compile(expeditions: Expedition[]): { routes: PackedLeg[]; index: ExpeditionSummary[]; stories: Expedition[] } {
+interface Compiled {
+  routes: PackedLeg[];
+  index: Omit<ExpeditionSummary, 'places'>[];
+  /** Every place name of each expedition, in the order of the index. */
+  places: string[][];
+  stories: Expedition[];
+}
+
+export function compile(expeditions: Expedition[]): Compiled {
   const routes = expeditions.flatMap((e, expedition) =>
     e.legs.map(({ certainty, mode, waypoints }) => ({ expedition, certainty, mode, path: packPath(waypoints.map((w) => [w.lon, w.lat])) })));
   const index = expeditions.map((e) => ({
@@ -20,10 +28,10 @@ export function compile(expeditions: Expedition[]): { routes: PackedLeg[]; index
     endYear: e.endYear,
     regions: e.regions,
     modes: [...new Set(e.legs.map((l) => l.mode))],
-    places: [...new Set(e.legs.flatMap((l) => l.waypoints.flatMap((w) => (w.place ? [w.place] : []))))],
     focus: busiestSide(e.legs.flatMap((l) => l.waypoints.filter((w) => w.stop).map((w) => [w.lon, w.lat]))).map((n) => Math.round(n)),
   }));
-  return { routes, index, stories: expeditions };
+  const places = expeditions.map((e) => [...new Set(e.legs.flatMap((l) => l.waypoints.flatMap((w) => (w.place ? [w.place] : []))))]);
+  return { routes, index, places, stories: expeditions };
 }
 
 /** Middle of the largest group of stops that can be seen at once. On a voyage round the world, the middle of all stops may show none of them. */

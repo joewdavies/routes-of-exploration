@@ -205,7 +205,7 @@ function aboutPage({ t, expeditions: all }: Edition): Page {
 <h2>${t('Privacy')}</h2>
 <p>${raw(t('Visits, and which expeditions are opened on the map, are counted with <a href="https://www.goatcounter.com/">GoatCounter</a>, which sets no cookies and does not follow you to other sites. Searches and filters are not recorded.'))}</p>
 <h2>${t('Reuse')}</h2>
-<p>${raw(t('You may reuse the expedition data and texts under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, and the code under the MIT licence, both from <a href="https://github.com/joewdavies/routes-of-exploration">GitHub</a>. Please credit Routes of Exploration with a link. The positions of 39 places, named in the data licence, are © OpenStreetMap contributors and stay under the <a href="https://www.openstreetmap.org/copyright">ODbL</a>.'))}</p>
+<p>${raw(t('You may reuse the expedition data and texts under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, and the code under the MIT licence, both from <a href="https://github.com/joewdavies/routes-of-exploration">GitHub</a>. Please credit Routes of Exploration with a link. The positions of some places, named in the data licence, are © OpenStreetMap contributors and stay under the <a href="https://www.openstreetmap.org/copyright">ODbL</a>.'))}</p>
 <p>${t('This site has no connection with the books or websites called “Atlas of Exploration”.')}</p>
 <h2>${t('Every source')}</h2>
 <p>${t('Facts and positions were taken from these; the texts are our own.')}</p>

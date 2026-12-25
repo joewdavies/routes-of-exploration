@@ -33,6 +33,7 @@ export interface ExpeditionSummary {
   endYear: number;
   regions: string[];
   modes: Mode[];
+  /** Empty until they have loaded: only the search needs them, and they outweigh the rest. */
   places: string[];
   /** Where most of its stops are: the side to look at when the route is too long to see at once. */
   focus: Position;

@@ -35,7 +35,7 @@ async function start(): Promise<void> {
   const mapFiles = Promise.all([import('./map/atlas-map.ts'), load<LandFile>('land'), load<PackedLeg[]>('routes')]);
   // Awaited below, after the list is usable; this only keeps an early failure from being reported as unhandled.
   mapFiles.catch(() => {});
-  const index = await load<ExpeditionSummary[]>(`${folder(lang)}index`);
+  const index: ExpeditionSummary[] = (await load<Omit<ExpeditionSummary, 'places'>[]>(`${folder(lang)}index`)).map((e) => ({ ...e, places: [] }));
   const position = new Map(index.map((e, i) => [e.id, i]));
   let state = EMPTY;
   let map: AtlasMap | undefined = undefined;
@@ -96,6 +96,20 @@ async function start(): Promise<void> {
     });
   }
 
+  let places: Promise<void> | undefined;
+  /** Lets the search find places too. If that fails, the next letter typed tries again. */
+  function loadPlaces(): void {
+    places ??= load<string[][]>(`${folder(lang)}search-places`).then(
+      (names) => {
+        names.forEach((list, i) => (index[i].places = list));
+        if (!state.query) return;
+        browse.render(state, search(index, state));
+        showStatuses();
+      },
+      () => { places = undefined; },
+    );
+  }
+
   const stories = new Map<string, Expedition>();
   async function showStory(id: string): Promise<void> {
     try {
@@ -153,6 +167,7 @@ async function start(): Promise<void> {
     hinted = undefined;
     if (history !== 'none') writeUrl(history);
     floating.close();
+    if (state.query) loadPlaces();
     browse.render(state, search(index, state));
     tools.show(state);
     void project();
@@ -281,6 +296,7 @@ async function start(): Promise<void> {
   showStatuses();
   frame(false);
   details.setMapReady();
+  loadPlaces();
   // Its story may have come in first, and may already be being read.
   const story = state.selected && stories.get(state.selected);
   if (story) showStops(story);

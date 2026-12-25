@@ -15,9 +15,10 @@ export type TestRoute = { certainty?: 'documented' | 'approximate' | 'conjectura
 
 /** Opens the app with made-up routes, so rendering tests do not depend on real expeditions. */
 export async function openWith(page: Page, routes: TestRoute[]): Promise<void> {
-  const { routes: collection, index } = compile(routes.map(expedition));
+  const { routes: collection, index, places } = compile(routes.map(expedition));
   await page.route('**/data/routes.json', (r) => r.fulfill({ json: collection }));
   await page.route('**/data/index.json', (r) => r.fulfill({ json: index }));
+  await page.route('**/data/search-places.json', (r) => r.fulfill({ json: places }));
   await open(page);
 }
 

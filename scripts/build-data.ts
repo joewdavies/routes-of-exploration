@@ -36,9 +36,9 @@ if (failed) process.exit(1);
 console.log(`${expeditions.length} expeditions valid`);
 
 if (!checkOnly) {
-  const { routes, index, stories } = compile(expeditions);
+  const { routes, index, places, stories } = compile(expeditions);
   mkdirSync('public/data/stories', { recursive: true });
-  for (const [name, content] of Object.entries({ routes, index })) {
+  for (const [name, content] of Object.entries({ routes, index, 'search-places': places })) {
     const json = JSON.stringify(content);
     writeFileSync(`public/data/${name}.json`, json);
     console.log(`${name}.json ${(gzipSync(json).length / 1024).toFixed(1)} KB gzipped`);
@@ -51,7 +51,9 @@ if (!checkOnly) {
     for (const text of missing) console.error(`${lang}: no translation of "${text.slice(0, 80)}"`);
     if (missing.length > 0) process.exit(1);
     mkdirSync(`public/data/${lang}/stories`, { recursive: true });
-    writeFileSync(`public/data/${lang}/index.json`, JSON.stringify(compile(translated).index));
+    const { index, places } = compile(translated);
+    writeFileSync(`public/data/${lang}/index.json`, JSON.stringify(index));
+    writeFileSync(`public/data/${lang}/search-places.json`, JSON.stringify(places));
     for (const story of translated) writeFileSync(`public/data/${lang}/stories/${story.id}.json`, JSON.stringify(story));
   }
 }
