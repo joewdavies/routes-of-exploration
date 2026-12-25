@@ -143,7 +143,7 @@ canvas:focus-visible { outline-offset: -4px; }
 .button:disabled { opacity: 0.5; cursor: default; }
 
 .head { flex: none; display: grid; grid-template-columns: 44px 1fr auto; padding: 0 var(--edge) 10px 4px; }
-.back { display: grid; place-items: center; width: 44px; height: 44px; }
+.back, .stop { display: grid; place-items: center; width: 44px; height: 44px; }
 .title { min-width: 0; }
 .details h2 { font-size: 20px; line-height: 1.2; letter-spacing: -0.01em; }
 .years { white-space: nowrap; }
@@ -152,10 +152,11 @@ canvas:focus-visible { outline-offset: -4px; }
 /* While playing, the place reached stands in for the leader, with room for two lines so nothing jumps. */
 .playing .meta { display: none; }
 .caption { min-height: 2.5em; font-size: 15px; line-height: 1.25; }
-.head:not(.playing) .caption { display: none; }
-.play { display: grid; place-items: center; width: 44px; height: 44px; margin-left: 10px; padding: 0; border-radius: 50%; }
-.play .icon { width: 14px; height: 16px; margin-left: 3px; background: currentColor; clip-path: polygon(0 0, 100% 50%, 0 100%); }
-.playing .play .icon { width: 14px; height: 14px; margin: 0; clip-path: none; }
+.head:not(.playing) :is(.caption, .stop, .speed), .playing .back { display: none; }
+.controls { display: flex; align-items: flex-start; }
+.speed { min-width: 44px; height: 44px; margin-left: 6px; font-weight: 600; text-align: center; }
+.play { display: grid; place-items: center; width: 44px; height: 44px; margin-left: 6px; padding: 0; border-radius: 50%; }
+.play .icon, .stop .icon { width: 22px; fill: currentColor; stroke: none; }
 .play .label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
 .story { max-width: 62ch; margin-bottom: 12px; }
 .quiet { margin-bottom: 12px; color: var(--quiet); font-size: 15px; }
@@ -207,8 +208,8 @@ canvas:focus-visible { outline-offset: -4px; }
   .handle { display: none; }
   .head { grid-template-columns: 44px 1fr; padding-left: 8px; }
   .details h2 { margin-top: 5px; font-size: 21px; }
-  .play { grid-column: 2; grid-auto-flow: column; gap: 10px; justify-self: start; width: auto; margin: 10px 0 0; padding: 0 18px; border-radius: 6px; }
-  .play .icon, .playing .play .icon { margin: 0; }
+  .controls { grid-column: 2; flex-direction: row-reverse; justify-content: flex-end; margin-top: 10px; }
+  .play { grid-auto-flow: column; gap: 8px; width: auto; margin: 0; padding: 0 18px 0 14px; border-radius: 6px; }
   .play .label { position: static; width: auto; height: auto; clip-path: none; }
   .details .scroll { padding-left: 52px; }
 }

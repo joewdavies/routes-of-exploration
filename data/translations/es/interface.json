@@ -130,5 +130,8 @@
 "Smaller towns: <a href=\"https://www.geonames.org/\">GeoNames</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>": "Localidades menores: <a href=\"https://www.geonames.org/\">GeoNames</a>, <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>",
 "Modern, as you zoom in": "Actuales, al acercar",
 "Spotted a mistake? Report it on GitHub": "¿Has visto un error? Avísanos en GitHub",
-"What is wrong, and which source shows it?": "¿Qué está mal y qué fuente lo demuestra?"
+"What is wrong, and which source shows it?": "¿Qué está mal y qué fuente lo demuestra?",
+"Pause": "Pausar",
+"Resume": "Reanudar",
+"Speed: {speed}": "Velocidad: {speed}"
 }

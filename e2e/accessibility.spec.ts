@@ -73,7 +73,7 @@ test('an expedition can be found, played and closed from the keyboard', async ({
   await page.keyboard.press('Tab');
   expect(await focused()).toBe('Play journey');
   await page.keyboard.press('Enter');
-  await expect(page.getByRole('button', { name: 'Stop' })).toBeFocused();
+  await expect(page.getByRole('button', { name: 'Pause' })).toBeFocused();
   await page.keyboard.press('Escape');
   await expect(page.getByRole('button', { name: 'Play journey' })).toBeVisible();
   await page.keyboard.press('Escape');

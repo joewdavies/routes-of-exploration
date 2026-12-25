@@ -131,7 +131,7 @@ describe('journey', () => {
   ]);
   it('starts and ends at the ends', () => {
     expect(journey.moment(0)).toMatchObject({ head: [0, 0], stop: 0, travelled: [0, 0] });
-    expect(journey.moment(1)).toMatchObject({ head: [40, 0], stop: 1 });
+    expect(journey.moment(journey.seconds)).toMatchObject({ head: [40, 0], stop: 1 });
   });
   it('gives an arrival its own moment before following another party', () => {
     const start = { lon: 0, lat: 0, stop: true };
@@ -139,12 +139,24 @@ describe('journey', () => {
     const [, arrival, restart] = split.stops;
     expect(restart.at).toBeGreaterThan(arrival.at);
     expect(split.moment(arrival.at)).toMatchObject({ head: [10, 0], stop: 1 });
-    expect(split.moment((arrival.at + restart.at) / 2)).toMatchObject({ head: [10, 0], stop: 1 });
-    expect(split.moment(1)).toMatchObject({ head: [-10, 0], stop: 3 });
+    expect(split.moment(split.seconds)).toMatchObject({ head: [-10, 0], stop: 3 });
+  });
+  it('moves the view across a gap without a leap, and shows nobody travelling there', () => {
+    const gap = buildJourney([[{ lon: 160, lat: 0, stop: true }, { lon: 170, lat: 0, stop: true }], [{ lon: -100, lat: 60, stop: true }, { lon: -90, lat: 60, stop: true }]]);
+    const [, arrival, restart] = gap.stops;
+    const crossing = Array.from({ length: 101 }, (_, i) => gap.moment(arrival.at + ((restart.at - arrival.at) * i) / 100));
+    expect(crossing[60]).toMatchObject({ head: undefined, stop: 1 });
+    crossing.slice(1).forEach(({ view }, i) => {
+      // The short way, over the antimeridian.
+      const east = (view[0] - crossing[i].view[0] + 360) % 360;
+      expect(east).toBeLessThan(3);
+      expect(view[1]).toBeGreaterThanOrEqual(crossing[i].view[1]);
+    });
+    expect(gap.moment(restart.at)).toMatchObject({ head: [-100, 60], stop: 2 });
   });
   it('moves by distance, leg by leg', () => {
-    const half = journey.moment(0.5);
-    expect(half.head[0]).toBeCloseTo(20, 0);
+    const half = journey.moment(journey.seconds / 2);
+    expect(half.head![0]).toBeCloseTo(20, 0);
     expect(half.travelled[0]).toBeCloseTo((10 * Math.PI) / 180);
     expect(half.travelled[1]).toBeCloseTo((10 * Math.PI) / 180);
     expect(half.stop).toBe(0);

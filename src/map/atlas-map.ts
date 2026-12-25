@@ -207,7 +207,7 @@ export class AtlasMap {
     this.map.triggerRepaint();
   }
 
-  /** Shows how far a playing expedition has come. Leave out `head` when it is over. */
+  /** Shows how far a playing expedition has come, and where it is now, if that is known. */
   setJourney(expedition: number, travelled: number[], head: Position | undefined): void {
     const legs = this.routes.features.filter((f) => f.properties.expedition === expedition);
     this.globeRoutes.travelled = new Map(legs.map((f, i) => [Number(f.id), travelled[i]]));
@@ -220,6 +220,18 @@ export class AtlasMap {
       this.head = undefined;
     }
     this.map.triggerRepaint();
+  }
+
+  endJourney(): void {
+    this.globeRoutes.travelled = new Map();
+    this.head?.remove();
+    this.head = undefined;
+    this.map.triggerRepaint();
+  }
+
+  /** The middle of the present view. */
+  get center(): Position {
+    return this.map.getCenter().toArray();
   }
 
   /** Space covered by the interface, which every view keeps clear. */
@@ -281,11 +293,14 @@ export class AtlasMap {
     this.map.getCanvas().focus({ preventScroll: true });
   }
 
-  /** Keeps a moving point in the middle; the globe keeps its size. */
-  follow([lon, lat]: Position): void {
+  /** Keeps a moving point in the middle; the globe keeps its size. `smooth` lets it slide when the free space changes. */
+  follow([lon, lat]: Position, smooth: boolean): void {
     // Going right over a pole would spin the globe round.
     const calm = Math.max(-80, Math.min(80, lat));
-    this.map.jumpTo({ center: [lon, calm], zoom: this.sameSizeAt(calm), padding: this.padding });
+    const now = this.map.getPadding();
+    const step = (side: keyof typeof this.padding) => (now[side] ?? 0) + (this.padding[side] - (now[side] ?? 0)) * (smooth ? 0.12 : 1);
+    const padding = { top: step('top'), right: step('right'), bottom: step('bottom'), left: step('left') };
+    this.map.jumpTo({ center: [lon, calm], zoom: this.sameSizeAt(calm), padding });
   }
 
   pick(x: number, y: number, radius = HIT_RADIUS): number[] {

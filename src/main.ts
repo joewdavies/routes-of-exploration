@@ -16,7 +16,7 @@ import { Details } from './ui/details.ts';
 import { h } from './ui/dom.ts';
 import { Floating } from './ui/floating.ts';
 import { Panel } from './ui/panel.ts';
-import { playJourney } from './ui/player.ts';
+import { playJourney, type Player } from './ui/player.ts';
 import { buildTools, buildView } from './ui/tools.ts';
 
 const byId = (id: string) => document.getElementById(id)!;
@@ -40,7 +40,7 @@ async function start(): Promise<void> {
   let state = EMPTY;
   let map: AtlasMap | undefined = undefined;
   let hinted: string | undefined;
-  let stopPlaying: (() => void) | undefined;
+  let player: Player | undefined;
   /** The user has moved the map since it was last framed, so leave the view alone. */
   let roaming = false;
 
@@ -58,9 +58,11 @@ async function start(): Promise<void> {
   });
   const details = new Details({
     close: () => select(undefined),
-    play: () => (stopPlaying ? stopPlaying() : void play()),
+    play: () => (player ? player.toggle() : play()),
+    stop: () => player?.stop(),
+    setSpeed: (speed) => player?.setSpeed(speed),
     goTo: (lon, lat) => {
-      stopPlaying?.();
+      player?.stop();
       roaming = true;
       panel.revealMap();
       map?.flyTo([lon, lat]);
@@ -73,9 +75,9 @@ async function start(): Promise<void> {
   buildView(byId('view'), (levels) => {
     roaming = true;
     // A playing journey moves the map on every frame, which would cut an animation short.
-    map?.zoomBy(levels, !stopPlaying);
+    map?.zoomBy(levels, !player || player.paused);
   }, () => {
-    stopPlaying?.();
+    player?.stop();
     // Otherwise the next change of the panel would go back to the open expedition.
     roaming = state.selected !== undefined;
     map?.setPadding(panel.padding);
@@ -112,24 +114,27 @@ async function start(): Promise<void> {
     map?.setStops(stops.map((w) => ({ lon: w.lon, lat: w.lat, place: w.place!, date: w.date ? formatDate(w.date, lang) : '' })));
   }
 
-  async function play(): Promise<void> {
+  function play(): void {
     const story = state.selected && stories.get(state.selected);
     if (!story || !map) return;
     // Partly drawn routes exist only in the globe renderer.
     if (state.view !== 'globe') change({ view: 'globe' });
     panel.setOpen(false);
     showStatuses(true);
-    stopPlaying = playJourney(map, position.get(story.id)!, story, (caption) => details.setPlaying(true, caption), () => {
-      stopPlaying = undefined;
-      details.setPlaying(false);
-      showStatuses();
-      if (state.selected === story.id) frame();
+    player = playJourney(map, position.get(story.id)!, story, details.speed, {
+      onChange: (paused, caption) => details.setPlaying(paused ? 'paused' : 'playing', caption),
+      onEnd: () => {
+        player = undefined;
+        details.setPlaying(undefined);
+        showStatuses();
+        if (state.selected === story.id) frame();
+      },
     });
   }
 
   function update(next: State, history: 'push' | 'replace' | 'none' = next.selected === state.selected ? 'replace' : 'push'): void {
     const previous = state;
-    if (next.selected !== previous.selected || next.view !== previous.view) stopPlaying?.();
+    if (next.selected !== previous.selected || next.view !== previous.view) player?.stop();
     state = next;
     // A list item that disappears never reports that the mouse has left it.
     hinted = undefined;
@@ -210,14 +215,14 @@ async function start(): Promise<void> {
   window.addEventListener('popstate', () => update(fromUrl(location.search, index), 'none'));
   document.addEventListener('keydown', (e) => {
     if (e.key !== 'Escape') return;
-    if (stopPlaying) stopPlaying();
+    if (player) player.stop();
     else if (floating.close()) map?.focus();
     else if (state.selected) select(undefined);
   });
   panel.onResize = () => {
-    if (!stopPlaying && !roaming) return frame();
+    if (!player && !roaming) return frame();
     map?.setPadding(panel.padding);
-    if (!stopPlaying) map?.recentre();
+    if (!player) map?.recentre();
   };
 
   if (!document.createElement('canvas').getContext('webgl2')) {
@@ -241,7 +246,7 @@ async function start(): Promise<void> {
   map.onResize = () => panel.onResize();
   map.onHover = (expedition, x, y) => floating.name(expedition === undefined ? undefined : index[expedition], x, y);
   map.onPick = (hits, x, y) => {
-    if (stopPlaying) return;
+    if (player) return;
     const [first] = hits;
     if (hits.length > 1) floating.choose(hits.map((e) => index[e]), x, y, select);
     else if (first !== undefined) select(index[first].id);

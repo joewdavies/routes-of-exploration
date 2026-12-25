@@ -104,6 +104,58 @@ test.describe('map', () => {
     await expect(page.getByRole('button', { name: 'Play journey' })).toBeVisible();
   });
 
+  test('a journey can be paused, looked around in, resumed and sped up', async ({ page }) => {
+    await visit(page, '?expedition=amundsen-south-pole-1910');
+    const centre = () => page.evaluate(() => window.atlas.map.getCenter().toArray());
+    const button = (name: string) => page.getByRole('button', { name, exact: true });
+    await button('Play journey').click();
+    await button('Speed: 1×').click();
+    await expect(button('Speed: 2×')).toBeVisible();
+    await expect(page.locator('.caption')).toHaveText(/Madeira|1910/);
+    await page.waitForTimeout(1500);
+    await button('Pause').click();
+    const paused = await centre();
+    const caption = await page.locator('.caption').textContent();
+    await page.waitForTimeout(400);
+    expect(await centre()).toEqual(paused);
+
+    await page.mouse.move(800, 400);
+    await page.mouse.down();
+    await page.mouse.move(1000, 400, { steps: 5 });
+    await page.mouse.up();
+    await page.waitForTimeout(600);
+    expect(Math.abs((await centre())[0] - paused[0])).toBeGreaterThan(5);
+    await expect(page.locator('.caption')).toHaveText(caption!);
+    await expect(page.locator('.journey-head')).toBeAttached();
+
+    await button('Resume').click();
+    await expect(button('Pause')).toBeFocused();
+    await expect.poll(async () => Math.abs((await centre())[1] - paused[1])).toBeGreaterThan(3);
+    await button('Stop').click();
+    await expect(button('Play journey')).toBeFocused();
+  });
+
+  test('the view never leaps while a journey plays', async ({ page }) => {
+    // Gaps of 8,700 km and more between its parties.
+    await visit(page, '?expedition=shackleton-endurance-1914');
+    await page.evaluate(() => {
+      const steps: number[] = [];
+      let before = window.atlas.map.getCenter();
+      window.atlas.map.on('move', () => {
+        const now = window.atlas.map.getCenter();
+        steps.push(before.distanceTo(now) / 1000);
+        before = now;
+      });
+      Object.assign(window, { steps });
+    });
+    await page.getByRole('button', { name: 'Play journey' }).click();
+    await page.getByRole('button', { name: 'Speed: 1×' }).click();
+    await expect(page.getByRole('button', { name: 'Play journey' })).toBeVisible({ timeout: 40_000 });
+    const steps = await page.evaluate(() => (window as unknown as { steps: number[] }).steps);
+    expect(steps.length).toBeGreaterThan(200);
+    expect(Math.max(...steps)).toBeLessThan(1500);
+  });
+
   test('the zoom buttons leave the map free on a phone, except for keyboard users', async ({ page }) => {
     await page.setViewportSize(PHONE);
     await visit(page);
