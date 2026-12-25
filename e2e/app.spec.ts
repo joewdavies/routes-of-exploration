@@ -378,6 +378,23 @@ test.describe('state', () => {
     expect(await page.evaluate(() => window.atlas.projection)).toBe('globe');
   });
 
+  test('place names show even on the whole globe, and neither extra moves the map', async ({ page }) => {
+    await visit(page);
+    const names = () => page.evaluate(() => window.atlas.map.queryRenderedFeatures(undefined, { layers: ['places-main'] }).map((f) => f.properties.name));
+    const camera = () => page.evaluate(() => Object.values(window.atlas.camera));
+    const flip = async (name: string) => {
+      const before = await camera();
+      await page.getByRole('switch', { name }).click();
+      await page.waitForTimeout(600);
+      expect(await camera()).toEqual(before);
+    };
+    await page.locator('.views > summary').click();
+    await flip('Place names');
+    await expect.poll(names).toContain('Brazil');
+    await page.evaluate(() => window.atlas.map.jumpTo({ center: [80, 20], zoom: 4 }));
+    for (const name of ['Relief', 'Place names', 'Relief']) await flip(name);
+  });
+
   test('place names and relief are extras: off and not downloaded until asked for', async ({ page }) => {
     const asked: string[] = [];
     page.on('request', (r) => /places-|relief/.test(r.url()) && asked.push(r.url().replace(/.*data\//, '')));

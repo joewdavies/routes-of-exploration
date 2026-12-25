@@ -32,7 +32,8 @@ const WIDEST_CAP = 1;
 const ROLL_FROM = 70;
 /** Pixels to leave beyond the edges of a flat map. */
 const NAME_ROOM = 45;
-const RELIEF_WIDTH = 6000;
+/** Phones have little memory to spare, and reload the page when it runs out. */
+const RELIEF_WIDTH = matchMedia('(pointer: coarse)').matches ? 4096 : 6000;
 const WORLD_COPIES = [-2, -1, 0, 1, 2];
 const HOME: Position = [-28, 12];
 const FLAT_HOME: Position = [10, 0];

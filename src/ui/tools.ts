@@ -22,7 +22,7 @@ export function buildView(container: HTMLElement, zoom: (levels: number) => void
 }
 
 const EXTRAS = [
-  { name: t('Place names'), about: t('Modern, as you zoom in'), of: 'names' },
+  { name: t('Place names'), about: t('Today’s countries, seas and towns'), of: 'names' },
   { name: t('Relief'), about: t('Mountains and sea floor'), of: 'relief' },
 ] as const;
 
