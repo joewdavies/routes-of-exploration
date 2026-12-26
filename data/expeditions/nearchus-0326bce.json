@@ -129,7 +129,8 @@
           "basis": "gazetteer",
           "place": "Mouth of the Arabis (Porali)",
           "ref": "Indica, ch. 22; note 48",
-          "coordSource": "wikidata"
+          "coordSource": "wikidata",
+          "note": "McCrindle takes the Arabis for the Porali; the Barrington Atlas has the Hab, about 55 km nearer Karachi."
         },
         {
           "lon": 66.563,
@@ -230,11 +231,6 @@
         },
         {
           "lon": 63.512,
-          "lat": 25.263,
-          "basis": "shaping"
-        },
-        {
-          "lon": 63.488,
           "lat": 25.263,
           "basis": "shaping"
         },

@@ -49,6 +49,18 @@
       "licence": "CC BY-SA 4.0"
     },
     {
+      "id": "wptag",
+      "title": "Wikipedia: Taghaza (facts only, no text copied)",
+      "licence": "CC BY-SA 4.0",
+      "url": "https://en.wikipedia.org/wiki/Taghaza"
+    },
+    {
+      "id": "cathay",
+      "title": "H. Yule, Cathay and the Way Thither, vol. 4, revised by H. Cordier (archive.org)",
+      "licence": "Public domain",
+      "url": "https://archive.org/details/cathaywaythither04yule"
+    },
+    {
       "id": "wikidata",
       "title": "Wikidata, coordinate locations (P625)",
       "url": "https://www.wikidata.org/",
@@ -1532,11 +1544,11 @@
           "coordSource": "wikidata"
         },
         {
-          "lon": 47.305,
-          "lat": 24.148,
+          "lon": 46.715,
+          "lat": 24.638,
           "basis": "gazetteer",
-          "place": "Yamama",
-          "note": "Point for the historical region, not a particular town.",
+          "place": "Hajr in Yamama (Riyadh)",
+          "note": "Lee has \"Yemama, which is also called Hajr\"; Hajr was on the site of Riyadh.",
           "ref": "Lee, ch. X",
           "coordSource": "wikidata"
         },
@@ -2451,7 +2463,8 @@
           "place": "Sarai",
           "ref": "Defrémery & Sanguinetti, vol. 2, p. 447",
           "source": "defremery",
-          "coordSource": "wikidata"
+          "coordSource": "wikidata",
+          "note": "Placed at Selitrennoye; others put the Sarai of this time at Tsarev, about 230 km up the Volga."
         },
         {
           "lon": 51.733,
@@ -3338,7 +3351,7 @@
           "lat": 7.165,
           "basis": "gazetteer",
           "place": "Gampola (Kankar)",
-          "note": "Kankar read as Gampola. Modern identification, not given by the source and not checked against a specialist study.",
+          "note": "Tennent read Kankar as Gampola; Yule thought Kurunegala, about 40 km away, more likely.",
           "ref": "Lee, ch. XX",
           "coordSource": "wikidata"
         },
@@ -3779,7 +3792,7 @@
           "lat": 26.077,
           "basis": "gazetteer",
           "place": "Fuzhou (Kanjanfu)",
-          "note": "Identification from modern scholarship.",
+          "note": "Fuzhou is a modern reading; Yule took Kanjanfu to be Jianchang in Jiangxi, about 310 km away.",
           "ref": "Lee, ch. XXIII",
           "source": "wpib",
           "coordSource": "wikidata"
@@ -5030,14 +5043,14 @@
           "coordSource": "wikidata"
         },
         {
-          "lon": -4.2,
-          "lat": 23,
+          "lon": -5.0,
+          "lat": 23.6,
           "basis": "gazetteer",
           "place": "Taghaza",
           "date": "1352",
           "note": "Salt-mining town where houses were built of salt.",
           "ref": "Lee, ch. XXV",
-          "coordSource": "wikidata"
+          "coordSource": "wptag"
         },
         {
           "lon": -7.024,

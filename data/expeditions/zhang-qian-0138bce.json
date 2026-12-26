@@ -36,6 +36,12 @@
       "licence": "CC BY-SA 4.0"
     },
     {
+      "id": "wpkang",
+      "title": "Wikipedia: Kangju (facts only, no text copied)",
+      "licence": "CC BY-SA 4.0",
+      "url": "https://en.wikipedia.org/wiki/Kangju"
+    },
+    {
       "id": "wikidata",
       "title": "Wikidata, coordinate locations (P625)",
       "url": "https://www.wikidata.org/",
@@ -139,12 +145,13 @@
           "coordSource": "wikidata"
         },
         {
-          "lon": 66.976,
-          "lat": 39.655,
+          "lon": 69.28,
+          "lat": 41.311,
           "basis": "gazetteer",
-          "place": "Kangju (Sogdiana)",
+          "place": "Kangju (near Tashkent?)",
           "ref": "Shiji ch. 123, section 9",
-          "coordSource": "wikidata"
+          "coordSource": "wikidata",
+          "note": "The source puts Kangju north-west of Dayuan. Pulleyblank placed its summer capital near Tashkent; Hirth glosses the country as Sogdiana."
         },
         {
           "lon": 67.278,

@@ -457,7 +457,7 @@
           "lat": 29.5,
           "basis": "gazetteer",
           "place": "Matipura (Mandawar)",
-          "note": "Identification follows the usual one since Cunningham; it is not certain.",
+          "note": "Identification follows the usual one since Cunningham; it is not certain. Mandawar is Cunningham's choice; V. A. Smith rejected it for another site in the same district.",
           "ref": "Beal, Life, Book II",
           "source": "life",
           "coordSource": "wikidata"
@@ -527,7 +527,8 @@
           "basis": "gazetteer",
           "place": "Kaushambi",
           "ref": "Beal, Life, Book III",
-          "coordSource": "wikidata"
+          "coordSource": "wikidata",
+          "note": "V. A. Smith doubted that the Kaushambi Xuanzang describes was at Kosam."
         },
         {
           "lon": 82.051,
@@ -748,7 +749,7 @@
           "lat": 16.576,
           "basis": "gazetteer",
           "place": "Amaravati (Dhanyakataka)",
-          "note": "Modern identification, not given by the source and not checked against a specialist study.",
+          "note": "Modern identification, not given by the source and not checked against a specialist study. V. A. Smith preferred Bezwada (Vijayawada), about 28 km away.",
           "ref": "Beal, Life, Book IV",
           "coordSource": "wikidata"
         },
@@ -887,7 +888,8 @@
           "basis": "gazetteer",
           "place": "Kaushambi",
           "ref": "Beal, Life, Book V",
-          "coordSource": "wikidata"
+          "coordSource": "wikidata",
+          "note": "V. A. Smith doubted that the Kaushambi Xuanzang describes was at Kosam."
         },
         {
           "lon": 75.579,
