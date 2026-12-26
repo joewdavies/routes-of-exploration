@@ -307,6 +307,15 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 88.42,
+          "lat": 26.72,
+          "basis": "gazetteer",
+          "place": "Siliguri",
+          "ref": "Three Years in Tibet: by rail, the Ganges ferry, Siliguri and the hill railway",
+          "source": "book",
+          "coordSource": "wikidata"
+        },
+        {
           "lon": 88.263,
           "lat": 27.038,
           "basis": "gazetteer",
@@ -315,6 +324,15 @@
           "ref": "Three Years in Tibet (1909), ch. II",
           "coordSource": "wikidata",
           "stop": true
+        },
+        {
+          "lon": 88.42,
+          "lat": 26.72,
+          "basis": "gazetteer",
+          "place": "Siliguri",
+          "ref": "Three Years in Tibet: by rail, the Ganges ferry, Siliguri and the hill railway",
+          "source": "book",
+          "coordSource": "wikidata"
         },
         {
           "lon": 88.37,
@@ -496,6 +514,15 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 87.692,
+          "lat": 29.155,
+          "basis": "gazetteer",
+          "place": "Lharche (Lhatse)",
+          "ref": "Three Years in Tibet: over the Brahmaputra by boat to Lharche",
+          "source": "book",
+          "coordSource": "wikidata"
+        },
+        {
           "lon": 88.018,
           "lat": 28.905,
           "basis": "gazetteer",
@@ -673,6 +700,15 @@
           "place": "Darjeeling",
           "date": "1902-11",
           "ref": "Three Years in Tibet (1909), ch. XCII",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 88.42,
+          "lat": 26.72,
+          "basis": "gazetteer",
+          "place": "Siliguri",
+          "ref": "Three Years in Tibet: by rail, the Ganges ferry, Siliguri and the hill railway",
+          "source": "book",
           "coordSource": "wikidata"
         },
         {

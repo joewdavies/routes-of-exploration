@@ -65,6 +65,24 @@
           "stop": true
         },
         {
+          "lon": 81.617,
+          "lat": 28.05,
+          "basis": "gazetteer",
+          "place": "Nepalgunj",
+          "ref": "JRGS 38: crossed the frontier at Nepalgunj",
+          "source": "jrgs",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 85.138,
+          "lat": 27.559,
+          "basis": "gazetteer",
+          "place": "Chisapani Garhi",
+          "ref": "JRGS 38: by the Cheesaghurri road to Kathmandu",
+          "source": "jrgs",
+          "coordSource": "osm"
+        },
+        {
           "lon": 85.296,
           "lat": 27.708,
           "basis": "logged",
@@ -355,6 +373,15 @@
           "date": "1866-06-01",
           "note": "Worked out as on the way out.",
           "ref": "Montgomerie 1868, 1 June 1866"
+        },
+        {
+          "lon": 82.437,
+          "lat": 30.606,
+          "basis": "gazetteer",
+          "place": "Mayum La (Mariam La)",
+          "ref": "JRGS 38: over the watershed between the Brahmaputra and the Sutlej",
+          "source": "jrgs",
+          "coordSource": "osm"
         },
         {
           "lon": 81.287,

@@ -143,6 +143,69 @@
           "stop": true
         },
         {
+          "lon": 44.009,
+          "lat": 36.191,
+          "basis": "gazetteer",
+          "place": "Arbil",
+          "ref": "Chabot, ch. III: from there to Arbela",
+          "source": "chabot",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 43.129,
+          "lat": 36.342,
+          "basis": "gazetteer",
+          "place": "Mosul",
+          "ref": "Chabot, ch. III: then Mosul",
+          "source": "chabot",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 41.876,
+          "lat": 36.321,
+          "basis": "gazetteer",
+          "place": "Sinjar",
+          "ref": "Chabot, ch. III: then Singar",
+          "source": "chabot",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 41.217,
+          "lat": 37.083,
+          "basis": "gazetteer",
+          "place": "Nisibis (Nusaybin)",
+          "ref": "Chabot, ch. III: then Nisibis",
+          "source": "chabot",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 40.735,
+          "lat": 37.313,
+          "basis": "gazetteer",
+          "place": "Mardin",
+          "ref": "Chabot, ch. III: then Mardin and the relics of Mar Eugene",
+          "source": "chabot",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 42.185,
+          "lat": 37.33,
+          "basis": "gazetteer",
+          "place": "Cizre (Gozarte of Beth Zabdai)",
+          "ref": "Chabot, ch. III: then Gozarte of Beth Zabdai",
+          "source": "chabot",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 44.009,
+          "lat": 36.191,
+          "basis": "gazetteer",
+          "place": "Monastery of Mar Micael of Tarel, near Arbil",
+          "ref": "Chabot, ch. III: back to the monastery of Mar Micael of Tarel, near Arbela",
+          "source": "chabot",
+          "coordSource": "wikidata"
+        },
+        {
           "lon": 43.573,
           "lat": 40.508,
           "basis": "gazetteer",
@@ -151,6 +214,15 @@
           "ref": "Chabot, ch. III",
           "coordSource": "wikidata",
           "stop": true
+        },
+        {
+          "lon": 44.366,
+          "lat": 33.315,
+          "basis": "gazetteer",
+          "place": "Baghdad",
+          "ref": "Chabot, ch. IV: they went back to the Catholicos, the roads to Jerusalem being cut",
+          "coordSource": "wikidata",
+          "source": "chabot"
         }
       ]
     },

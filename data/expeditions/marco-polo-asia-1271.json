@@ -399,6 +399,15 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 115.055,
+          "lat": 40.607,
+          "basis": "gazetteer",
+          "place": "Sindachu (Xuanhua)",
+          "ref": "Book 1, ch. 59; identified by Yule",
+          "source": "yule1",
+          "coordSource": "wikidata"
+        },
+        {
           "lon": 116.185,
           "lat": 42.358,
           "basis": "gazetteer",

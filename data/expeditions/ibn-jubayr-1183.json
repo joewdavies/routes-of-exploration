@@ -38,6 +38,12 @@
       "title": "Wikidata, coordinate locations (P625)",
       "url": "https://www.wikidata.org/",
       "licence": "CC0 1.0"
+    },
+    {
+      "id": "openstreetmap",
+      "title": "OpenStreetMap, place locations (Nominatim)",
+      "url": "https://www.openstreetmap.org/copyright",
+      "licence": "ODbL 1.0"
     }
   ],
   "legs": [
@@ -401,6 +407,33 @@
           "ref": "Rihla, Rabi II 579",
           "coordSource": "wikidata",
           "stop": true
+        },
+        {
+          "lon": 39.354,
+          "lat": 21.922,
+          "basis": "gazetteer",
+          "place": "Usfan",
+          "ref": "Rihla: by Batn Marr, Usfan, Khulays and Badr to Medina",
+          "source": "rihla",
+          "coordSource": "openstreetmap"
+        },
+        {
+          "lon": 39.318,
+          "lat": 22.154,
+          "basis": "gazetteer",
+          "place": "Khulays",
+          "ref": "Rihla: by Batn Marr, Usfan, Khulays and Badr to Medina",
+          "source": "rihla",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 38.791,
+          "lat": 23.78,
+          "basis": "gazetteer",
+          "place": "Badr",
+          "ref": "Rihla: by Batn Marr, Usfan, Khulays and Badr to Medina",
+          "source": "rihla",
+          "coordSource": "wikidata"
         },
         {
           "lon": 39.61,

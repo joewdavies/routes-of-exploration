@@ -163,6 +163,24 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 45,
+          "lat": 53.2,
+          "basis": "gazetteer",
+          "place": "Penza",
+          "ref": "Through Asia vol. 1: by rail through Ryazan, Tamboff, Penza, Saratoff and Simbirsk",
+          "source": "v1",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 48.467,
+          "lat": 53.167,
+          "basis": "gazetteer",
+          "place": "Syzran, bridge over the Volga",
+          "ref": "Through Asia vol. 1: over the Volga at Syzran",
+          "source": "v1",
+          "coordSource": "wikidata"
+        },
+        {
           "lon": 50.117,
           "lat": 53.183,
           "basis": "gazetteer",
@@ -185,6 +203,15 @@
           "basis": "gazetteer",
           "place": "Orsk",
           "ref": "Through Asia vol. 1, Across the Kirghiz steppes, November 1893",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 61.267,
+          "lat": 48.617,
+          "basis": "gazetteer",
+          "place": "Irghiz",
+          "ref": "Through Asia vol. 1: the post road by Orsk, Irghiz and Kazalinsk",
+          "source": "v1",
           "coordSource": "wikidata"
         },
         {
@@ -473,6 +500,33 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 75.229,
+          "lat": 37.771,
+          "basis": "gazetteer",
+          "place": "Tash-kurgan",
+          "ref": "Through Asia vol. 2: back to Tash-kurgan, September 1895",
+          "coordSource": "wikidata",
+          "source": "v2"
+        },
+        {
+          "lon": 76.517,
+          "lat": 37.989,
+          "basis": "gazetteer",
+          "place": "Kusherab, on the Yarkand-daria",
+          "ref": "Through Asia vol. 2: over the Sarghak and Kandahar passes; the river crossed at Kusherab, end of September 1895",
+          "source": "v2",
+          "coordSource": "openstreetmap"
+        },
+        {
+          "lon": 76.459,
+          "lat": 38.656,
+          "basis": "gazetteer",
+          "place": "Kizil",
+          "ref": "Through Asia vol. 2: Kok-rabat, Kizil, Yanghi-hissar",
+          "source": "v2",
+          "coordSource": "openstreetmap"
+        },
+        {
           "lon": 76.17,
           "lat": 38.932,
           "basis": "gazetteer",
@@ -601,6 +655,15 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 87.692,
+          "lat": 40.642,
+          "basis": "gazetteer",
+          "place": "Tikkenlik",
+          "ref": "Through Asia vol. 2: by Tikkenlik on the lower Koncheh-daria, then partly by canoe to Abdal",
+          "source": "v2",
+          "coordSource": "openstreetmap"
+        },
+        {
           "lon": 89.328,
           "lat": 39.61,
           "basis": "gazetteer",
@@ -614,6 +677,15 @@
           "basis": "gazetteer",
           "place": "Charkhlik",
           "ref": "Through Asia vol. 2, ch. 73, late April 1896",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 87.371,
+          "lat": 38.689,
+          "basis": "gazetteer",
+          "place": "Wash-shahri",
+          "ref": "Through Asia vol. 2: the ruins of Wash-shahri on the way to Cherchen",
+          "source": "v2",
           "coordSource": "wikidata"
         },
         {
@@ -798,6 +870,15 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 103.09,
+          "lat": 38.624,
+          "basis": "gazetteer",
+          "place": "Ching-fan (Minqin)",
+          "ref": "Through Asia vol. 2: a long curve through the desert of Ala-shan",
+          "source": "v2",
+          "coordSource": "wikidata"
+        },
+        {
           "lon": 105.7,
           "lat": 38.856,
           "basis": "gazetteer",
@@ -812,6 +893,15 @@
           "basis": "gazetteer",
           "place": "Ning-sha",
           "ref": "Through Asia vol. 2, ch. 99, January 1897",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 106.369,
+          "lat": 39.01,
+          "basis": "gazetteer",
+          "place": "Shi-tsueh-tsa (Shizuishan)",
+          "ref": "Through Asia vol. 2: over the frozen Hwang-ho at Shi-tsueh-tsa, then across Ordos",
+          "source": "v2",
           "coordSource": "wikidata"
         },
         {
@@ -905,6 +995,56 @@
           "place": "Kansk",
           "ref": "Through Asia vol. 2, ch. 100",
           "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "rail-home",
+      "mode": "land",
+      "certainty": "conjectural",
+      "source": "v2",
+      "waypoints": [
+        {
+          "lon": 95.7,
+          "lat": 56.2,
+          "basis": "gazetteer",
+          "place": "Kansk",
+          "ref": "Through Asia vol. 2, ch. 100",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 82.932,
+          "lat": 55.023,
+          "basis": "shaping"
+        },
+        {
+          "lon": 73.369,
+          "lat": 54.992,
+          "basis": "shaping"
+        },
+        {
+          "lon": 61.429,
+          "lat": 55.161,
+          "basis": "shaping"
+        },
+        {
+          "lon": 50.117,
+          "lat": 53.183,
+          "basis": "shaping"
+        },
+        {
+          "lon": 37.617,
+          "lat": 55.751,
+          "basis": "shaping"
+        },
+        {
+          "lon": 30.317,
+          "lat": 59.95,
+          "basis": "gazetteer",
+          "place": "St Petersburg",
+          "ref": "Through Asia vol. 2: nine days by rail from Kansk",
+          "coordSource": "wikidata",
+          "source": "v2"
         }
       ]
     },

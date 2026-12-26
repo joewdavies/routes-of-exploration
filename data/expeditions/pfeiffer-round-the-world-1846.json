@@ -75,6 +75,239 @@
           "stop": true
         },
         {
+          "lon": 14.421,
+          "lat": 50.087,
+          "basis": "gazetteer",
+          "place": "Prague",
+          "ref": "Pfeiffer, A Woman’s Journey Round the World, ch. I: slight stoppages at Prague, Dresden and Leipsic",
+          "source": "book",
+          "date": "1846-05",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "elbe",
+      "mode": "river",
+      "certainty": "approximate",
+      "source": "book",
+      "waypoints": [
+        {
+          "lon": 14.421,
+          "lat": 50.087,
+          "basis": "gazetteer",
+          "place": "Prague",
+          "ref": "Pfeiffer, A Woman’s Journey Round the World, ch. I: slight stoppages at Prague, Dresden and Leipsic",
+          "source": "book",
+          "date": "1846-05",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 14.417,
+          "lat": 50.088,
+          "basis": "river"
+        },
+        {
+          "lon": 14.457,
+          "lat": 50.109,
+          "basis": "river"
+        },
+        {
+          "lon": 14.397,
+          "lat": 50.124,
+          "basis": "river"
+        },
+        {
+          "lon": 14.404,
+          "lat": 50.165,
+          "basis": "river"
+        },
+        {
+          "lon": 14.356,
+          "lat": 50.172,
+          "basis": "river"
+        },
+        {
+          "lon": 14.377,
+          "lat": 50.199,
+          "basis": "river"
+        },
+        {
+          "lon": 14.306,
+          "lat": 50.261,
+          "basis": "river"
+        },
+        {
+          "lon": 14.343,
+          "lat": 50.315,
+          "basis": "river"
+        },
+        {
+          "lon": 14.47,
+          "lat": 50.328,
+          "basis": "river"
+        },
+        {
+          "lon": 14.456,
+          "lat": 50.394,
+          "basis": "river"
+        },
+        {
+          "lon": 14.387,
+          "lat": 50.429,
+          "basis": "river"
+        },
+        {
+          "lon": 14.36,
+          "lat": 50.47,
+          "basis": "river"
+        },
+        {
+          "lon": 14.322,
+          "lat": 50.471,
+          "basis": "river"
+        },
+        {
+          "lon": 14.283,
+          "lat": 50.432,
+          "basis": "river"
+        },
+        {
+          "lon": 14.242,
+          "lat": 50.435,
+          "basis": "river"
+        },
+        {
+          "lon": 14.213,
+          "lat": 50.52,
+          "basis": "river"
+        },
+        {
+          "lon": 14.149,
+          "lat": 50.534,
+          "basis": "river"
+        },
+        {
+          "lon": 14.074,
+          "lat": 50.519,
+          "basis": "river"
+        },
+        {
+          "lon": 14.028,
+          "lat": 50.583,
+          "basis": "river"
+        },
+        {
+          "lon": 14.075,
+          "lat": 50.609,
+          "basis": "river"
+        },
+        {
+          "lon": 14.046,
+          "lat": 50.648,
+          "basis": "river"
+        },
+        {
+          "lon": 14.182,
+          "lat": 50.681,
+          "basis": "river"
+        },
+        {
+          "lon": 14.198,
+          "lat": 50.699,
+          "basis": "river"
+        },
+        {
+          "lon": 14.189,
+          "lat": 50.755,
+          "basis": "river"
+        },
+        {
+          "lon": 14.24,
+          "lat": 50.802,
+          "basis": "river"
+        },
+        {
+          "lon": 14.219,
+          "lat": 50.853,
+          "basis": "river"
+        },
+        {
+          "lon": 14.23,
+          "lat": 50.884,
+          "basis": "river"
+        },
+        {
+          "lon": 14.202,
+          "lat": 50.909,
+          "basis": "river"
+        },
+        {
+          "lon": 14.062,
+          "lat": 50.926,
+          "basis": "river"
+        },
+        {
+          "lon": 14.089,
+          "lat": 50.946,
+          "basis": "river"
+        },
+        {
+          "lon": 14.07,
+          "lat": 50.96,
+          "basis": "river"
+        },
+        {
+          "lon": 13.897,
+          "lat": 50.966,
+          "basis": "river"
+        },
+        {
+          "lon": 13.804,
+          "lat": 51.066,
+          "basis": "river"
+        },
+        {
+          "lon": 13.753,
+          "lat": 51.063,
+          "basis": "river"
+        },
+        {
+          "lon": 13.738,
+          "lat": 51.049,
+          "basis": "gazetteer",
+          "place": "Dresden",
+          "ref": "Pfeiffer, A Woman’s Journey Round the World, ch. I: on the steamer from Prague to Dresden",
+          "source": "book",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "leipzig",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "book",
+      "waypoints": [
+        {
+          "lon": 13.738,
+          "lat": 51.049,
+          "basis": "gazetteer",
+          "place": "Dresden",
+          "ref": "Pfeiffer, A Woman’s Journey Round the World, ch. I: on the steamer from Prague to Dresden",
+          "source": "book",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 12.375,
+          "lat": 51.341,
+          "basis": "gazetteer",
+          "place": "Leipzig",
+          "ref": "Pfeiffer, A Woman’s Journey Round the World, ch. I: Leipsic",
+          "source": "book",
+          "coordSource": "wikidata"
+        },
+        {
           "lon": 10,
           "lat": 53.55,
           "basis": "gazetteer",

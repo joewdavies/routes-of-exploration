@@ -40,6 +40,12 @@
       "title": "Wikidata, coordinate locations (P625)",
       "url": "https://www.wikidata.org/",
       "licence": "CC0 1.0"
+    },
+    {
+      "id": "openstreetmap",
+      "title": "OpenStreetMap, place locations (Nominatim)",
+      "url": "https://www.openstreetmap.org/copyright",
+      "licence": "ODbL 1.0"
     }
   ],
   "legs": [
@@ -237,6 +243,43 @@
           "date": "1882",
           "note": "The village he calls Giling is taken to be Gelling.",
           "ref": "Kinthup narrative (Records viii.2), the Giling halt and logs made there"
+        },
+        {
+          "lon": 94.948,
+          "lat": 29.488,
+          "basis": "gazetteer",
+          "place": "Doshong La (Doshing pass)",
+          "ref": "Records of the Survey of India: Kinthup's narrative, section 39",
+          "source": "records",
+          "coordSource": "openstreetmap"
+        },
+        {
+          "lon": 93.374,
+          "lat": 28.66,
+          "basis": "gazetteer",
+          "place": "Tsari",
+          "ref": "Records of the Survey of India: Kinthup's narrative, on pilgrimage to Tsari, over the Drolma pass",
+          "source": "records",
+          "note": "He had asked leave for a pilgrimage to Tsari and used it to reach Lhasa.",
+          "coordSource": "openstreetmap"
+        },
+        {
+          "lon": 91.783,
+          "lat": 29.247,
+          "basis": "gazetteer",
+          "place": "Tsetang",
+          "ref": "Records of the Survey of India: Kinthup's narrative, section 51, by Yarlung to Tsetang",
+          "coordSource": "wikidata",
+          "source": "records"
+        },
+        {
+          "lon": 91.504,
+          "lat": 29.326,
+          "basis": "gazetteer",
+          "place": "Samye",
+          "ref": "Records of the Survey of India: Kinthup's narrative, sections 51-52: by Samaye and the Gokhar pass, the last part by boat",
+          "coordSource": "wikidata",
+          "source": "records"
         },
         {
           "lon": 91.118,
