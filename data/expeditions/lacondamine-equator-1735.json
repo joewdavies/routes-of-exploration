@@ -409,7 +409,7 @@
     {
       "id": "lima",
       "mode": "land",
-      "certainty": "conjectural",
+      "certainty": "approximate",
       "source": "journal",
       "waypoints": [
         {
@@ -422,11 +422,20 @@
           "coordSource": "wikidata"
         },
         {
+          "place": "Riobamba",
+          "lon": -78.648,
+          "lat": -1.673,
+          "date": "1737-01",
+          "basis": "gazetteer",
+          "coordSource": "wikidata",
+          "ref": "La Condamine, Journal du voyage (1751), p. 30-31: on the way to Lima he examined the country south of Riobamba"
+        },
+        {
           "lon": -79.004,
           "lat": -2.897,
           "basis": "gazetteer",
           "place": "Cuenca",
-          "ref": "La Condamine, Relation abrégée (1745), the road to Lima, 1737",
+          "ref": "La Condamine, Journal du voyage (1751), p. 31: stayed at Cuenca on the way to Lima to observe the latitude",
           "coordSource": "wikidata"
         },
         {
@@ -434,7 +443,23 @@
           "lat": -3.991,
           "basis": "gazetteer",
           "place": "Loja",
-          "ref": "La Condamine, Relation abrégée (1745), the road to Lima, 1737",
+          "ref": "La Condamine, Journal du voyage (1751), pp. 22 and 31: took the road by Loxa and stayed three days there",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "lima-south",
+      "mode": "land",
+      "certainty": "conjectural",
+      "source": "journal",
+      "waypoints": [
+        {
+          "lon": -79.205,
+          "lat": -3.991,
+          "basis": "gazetteer",
+          "place": "Loja",
+          "ref": "La Condamine, Journal du voyage (1751), pp. 22 and 31: took the road by Loxa and stayed three days there",
           "coordSource": "wikidata"
         },
         {
@@ -446,6 +471,170 @@
           "note": "He travelled here to raise money for the mission.",
           "ref": "La Condamine, Journal du voyage (1751), 28 February 1737",
           "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "lima-port",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "journal",
+      "waypoints": [
+        {
+          "lon": -77.037,
+          "lat": -12.06,
+          "basis": "gazetteer",
+          "place": "Lima",
+          "date": "1737-02-28",
+          "note": "He travelled here to raise money for the mission.",
+          "ref": "La Condamine, Journal du voyage (1751), 28 February 1737",
+          "coordSource": "wikidata"
+        },
+        {
+          "place": "Callao",
+          "lon": -77.139,
+          "lat": -12.052,
+          "date": "1737",
+          "basis": "gazetteer",
+          "coordSource": "wikidata",
+          "ref": "La Condamine, Journal du voyage (1751), preface, list of sea journals: from Callao to Paita and Guayaquil"
+        }
+      ]
+    },
+    {
+      "id": "lima-sea",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "journal",
+      "waypoints": [
+        {
+          "place": "Callao",
+          "lon": -77.139,
+          "lat": -12.052,
+          "date": "1737",
+          "basis": "gazetteer",
+          "coordSource": "wikidata",
+          "ref": "La Condamine, Journal du voyage (1751), preface, list of sea journals: from Callao to Paita and Guayaquil"
+        },
+        {
+          "lon": -77.25,
+          "lat": -12.0,
+          "basis": "shaping"
+        },
+        {
+          "lon": -77.8,
+          "lat": -11.2,
+          "basis": "shaping"
+        },
+        {
+          "lon": -78.5,
+          "lat": -10.1,
+          "basis": "shaping"
+        },
+        {
+          "lon": -79.3,
+          "lat": -8.7,
+          "basis": "shaping"
+        },
+        {
+          "lon": -80.3,
+          "lat": -7.4,
+          "basis": "shaping"
+        },
+        {
+          "lon": -81.35,
+          "lat": -6.1,
+          "basis": "shaping"
+        },
+        {
+          "lon": -81.35,
+          "lat": -5.2,
+          "basis": "shaping"
+        },
+        {
+          "lon": -81.2,
+          "lat": -5.03,
+          "basis": "shaping"
+        },
+        {
+          "place": "Paita",
+          "lon": -81.114,
+          "lat": -5.085,
+          "date": "1737",
+          "basis": "gazetteer",
+          "coordSource": "wikidata",
+          "ref": "La Condamine, Journal du voyage (1751), p. 31: returning by sea, called at Paita and observed its latitude"
+        },
+        {
+          "lon": -81.25,
+          "lat": -5.0,
+          "basis": "shaping"
+        },
+        {
+          "lon": -81.45,
+          "lat": -4.6,
+          "basis": "shaping"
+        },
+        {
+          "lon": -81.2,
+          "lat": -4.0,
+          "basis": "shaping"
+        },
+        {
+          "lon": -80.6,
+          "lat": -3.3,
+          "basis": "shaping"
+        },
+        {
+          "lon": -80.2,
+          "lat": -3.08,
+          "basis": "shaping"
+        },
+        {
+          "lon": -79.98,
+          "lat": -2.93,
+          "basis": "shaping"
+        },
+        {
+          "lon": -79.9,
+          "lat": -2.72,
+          "basis": "shaping"
+        },
+        {
+          "lon": -79.87,
+          "lat": -2.52,
+          "basis": "shaping"
+        },
+        {
+          "lon": -79.87,
+          "lat": -2.35,
+          "basis": "shaping"
+        },
+        {
+          "place": "Guayaquil",
+          "lon": -79.888,
+          "lat": -2.19,
+          "date": "1737",
+          "basis": "gazetteer",
+          "coordSource": "wikidata",
+          "ref": "La Condamine, Journal du voyage (1751), p. 31: two days at Guayaquil on the way back"
+        }
+      ]
+    },
+    {
+      "id": "lima-back",
+      "mode": "land",
+      "certainty": "conjectural",
+      "source": "journal",
+      "waypoints": [
+        {
+          "place": "Guayaquil",
+          "lon": -79.888,
+          "lat": -2.19,
+          "date": "1737",
+          "basis": "gazetteer",
+          "coordSource": "wikidata",
+          "ref": "La Condamine, Journal du voyage (1751), p. 31: two days at Guayaquil on the way back"
         },
         {
           "lon": -78.513,

@@ -228,6 +228,16 @@
           "coordSource": "wikidata"
         },
         {
+          "place": "Noo-shetht Whoie (Hill Island Lake)",
+          "lon": -109.834,
+          "lat": 60.483,
+          "date": "1772-03",
+          "basis": "gazetteer",
+          "coordSource": "wikidata",
+          "ref": "Hearne, Journey (Tyrrell ed. 1911), ch. VIII, late March 1772 (Noo-shetht Whoie, Hill-Island Lake); Tyrrell's footnotes 55 and 112",
+          "note": "Tyrrell takes this to be Hill Island Lake, though Hearne's map places it only vaguely."
+        },
+        {
           "lon": -104.167,
           "lat": 60.717,
           "basis": "gazetteer",
@@ -245,6 +255,16 @@
           "ref": "Hearne, Journey (Tyrrell ed. 1911), ch. VIII, 30 May 1772",
           "source": "hearne",
           "coordSource": "wikidata"
+        },
+        {
+          "place": "Island Lake (Nueltin Lake)",
+          "lon": -99.834,
+          "lat": 59.999,
+          "date": "1772-06",
+          "basis": "gazetteer",
+          "coordSource": "wikidata",
+          "ref": "Hearne, Journey (Tyrrell ed. 1911), Tyrrell's footnote 119 (Island Lake, from Hearne's map)",
+          "note": "Hearne's text does not name this lake on the way back; Tyrrell reads it from Hearne's map. One early copy of the map passes north of the lake."
         },
         {
           "lon": -94.799,

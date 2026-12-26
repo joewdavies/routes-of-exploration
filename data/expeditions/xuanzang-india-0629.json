@@ -38,6 +38,14 @@
       "year": 1911
     },
     {
+      "id": "cunningham",
+      "title": "Alexander Cunningham, The Ancient Geography of India (1871), identifications of places",
+      "url": "https://archive.org/details/cu31924023029485",
+      "licence": "Public domain",
+      "author": "Alexander Cunningham",
+      "year": 1871
+    },
+    {
       "id": "wpx",
       "title": "Wikipedia: Xuanzang (facts only, no text copied)",
       "url": "https://en.wikipedia.org/wiki/Xuanzang",
@@ -816,7 +824,7 @@
       ]
     },
     {
-      "id": "prayag-assembly",
+      "id": "kamarupa",
       "mode": "land",
       "certainty": "approximate",
       "source": "life",
@@ -846,6 +854,787 @@
           "note": "Travelled up the Ganges with Kumara to meet King Harsha here.",
           "ref": "Beal, Life, Book V",
           "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "ganges",
+      "mode": "river",
+      "certainty": "approximate",
+      "source": "life",
+      "waypoints": [
+        {
+          "lon": 87.838,
+          "lat": 25.049,
+          "basis": "gazetteer",
+          "place": "Kajughira (Kajangala)",
+          "ref": "Beal, Life, Book V",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 87.836,
+          "lat": 25.047,
+          "basis": "river"
+        },
+        {
+          "lon": 87.776,
+          "lat": 25.097,
+          "basis": "river"
+        },
+        {
+          "lon": 87.769,
+          "lat": 25.173,
+          "basis": "river"
+        },
+        {
+          "lon": 87.784,
+          "lat": 25.214,
+          "basis": "river"
+        },
+        {
+          "lon": 87.77,
+          "lat": 25.237,
+          "basis": "river"
+        },
+        {
+          "lon": 87.599,
+          "lat": 25.267,
+          "basis": "river"
+        },
+        {
+          "lon": 87.57,
+          "lat": 25.304,
+          "basis": "river"
+        },
+        {
+          "lon": 87.536,
+          "lat": 25.32,
+          "basis": "river"
+        },
+        {
+          "lon": 87.512,
+          "lat": 25.382,
+          "basis": "river"
+        },
+        {
+          "lon": 87.478,
+          "lat": 25.404,
+          "basis": "river"
+        },
+        {
+          "lon": 87.351,
+          "lat": 25.399,
+          "basis": "river"
+        },
+        {
+          "lon": 87.304,
+          "lat": 25.377,
+          "basis": "river"
+        },
+        {
+          "lon": 87.239,
+          "lat": 25.275,
+          "basis": "river"
+        },
+        {
+          "lon": 87.19,
+          "lat": 25.23,
+          "basis": "river"
+        },
+        {
+          "lon": 87.16,
+          "lat": 25.228,
+          "basis": "river"
+        },
+        {
+          "lon": 87.108,
+          "lat": 25.262,
+          "basis": "river"
+        },
+        {
+          "lon": 87.077,
+          "lat": 25.254,
+          "basis": "river"
+        },
+        {
+          "lon": 86.996,
+          "lat": 25.278,
+          "basis": "river"
+        },
+        {
+          "lon": 86.89,
+          "lat": 25.35,
+          "basis": "river"
+        },
+        {
+          "lon": 86.835,
+          "lat": 25.326,
+          "basis": "river"
+        },
+        {
+          "lon": 86.782,
+          "lat": 25.276,
+          "basis": "river"
+        },
+        {
+          "lon": 86.74,
+          "lat": 25.256,
+          "basis": "river"
+        },
+        {
+          "lon": 86.694,
+          "lat": 25.256,
+          "basis": "river"
+        },
+        {
+          "lon": 86.611,
+          "lat": 25.304,
+          "basis": "river"
+        },
+        {
+          "lon": 86.58,
+          "lat": 25.375,
+          "basis": "river"
+        },
+        {
+          "lon": 86.591,
+          "lat": 25.461,
+          "basis": "river"
+        },
+        {
+          "lon": 86.564,
+          "lat": 25.485,
+          "basis": "river"
+        },
+        {
+          "lon": 86.534,
+          "lat": 25.483,
+          "basis": "river"
+        },
+        {
+          "lon": 86.415,
+          "lat": 25.331,
+          "basis": "river"
+        },
+        {
+          "lon": 86.306,
+          "lat": 25.293,
+          "basis": "river"
+        },
+        {
+          "lon": 86.241,
+          "lat": 25.33,
+          "basis": "river"
+        },
+        {
+          "lon": 86.186,
+          "lat": 25.319,
+          "basis": "river"
+        },
+        {
+          "lon": 86.028,
+          "lat": 25.334,
+          "basis": "river"
+        },
+        {
+          "lon": 85.997,
+          "lat": 25.38,
+          "basis": "river"
+        },
+        {
+          "lon": 85.831,
+          "lat": 25.505,
+          "basis": "river"
+        },
+        {
+          "lon": 85.738,
+          "lat": 25.511,
+          "basis": "river"
+        },
+        {
+          "lon": 85.652,
+          "lat": 25.463,
+          "basis": "river"
+        },
+        {
+          "lon": 85.577,
+          "lat": 25.508,
+          "basis": "river"
+        },
+        {
+          "lon": 85.515,
+          "lat": 25.585,
+          "basis": "river"
+        },
+        {
+          "lon": 85.421,
+          "lat": 25.517,
+          "basis": "river"
+        },
+        {
+          "lon": 85.369,
+          "lat": 25.514,
+          "basis": "river"
+        },
+        {
+          "lon": 85.284,
+          "lat": 25.554,
+          "basis": "river"
+        },
+        {
+          "lon": 85.237,
+          "lat": 25.618,
+          "basis": "river"
+        },
+        {
+          "lon": 85.143,
+          "lat": 25.642,
+          "basis": "river"
+        },
+        {
+          "lon": 85.086,
+          "lat": 25.721,
+          "basis": "river"
+        },
+        {
+          "lon": 85.059,
+          "lat": 25.728,
+          "basis": "river"
+        },
+        {
+          "lon": 84.974,
+          "lat": 25.735,
+          "basis": "river"
+        },
+        {
+          "lon": 84.881,
+          "lat": 25.708,
+          "basis": "river"
+        },
+        {
+          "lon": 84.749,
+          "lat": 25.753,
+          "basis": "river"
+        },
+        {
+          "lon": 84.668,
+          "lat": 25.706,
+          "basis": "river"
+        },
+        {
+          "lon": 84.596,
+          "lat": 25.693,
+          "basis": "river"
+        },
+        {
+          "lon": 84.487,
+          "lat": 25.701,
+          "basis": "river"
+        },
+        {
+          "lon": 84.373,
+          "lat": 25.765,
+          "basis": "river"
+        },
+        {
+          "lon": 84.308,
+          "lat": 25.739,
+          "basis": "river"
+        },
+        {
+          "lon": 84.254,
+          "lat": 25.68,
+          "basis": "river"
+        },
+        {
+          "lon": 84.23,
+          "lat": 25.681,
+          "basis": "river"
+        },
+        {
+          "lon": 84.213,
+          "lat": 25.728,
+          "basis": "river"
+        },
+        {
+          "lon": 84.18,
+          "lat": 25.746,
+          "basis": "river"
+        },
+        {
+          "lon": 84.143,
+          "lat": 25.736,
+          "basis": "river"
+        },
+        {
+          "lon": 83.898,
+          "lat": 25.524,
+          "basis": "river"
+        },
+        {
+          "lon": 83.772,
+          "lat": 25.517,
+          "basis": "river"
+        },
+        {
+          "lon": 83.754,
+          "lat": 25.529,
+          "basis": "river"
+        },
+        {
+          "lon": 83.735,
+          "lat": 25.586,
+          "basis": "river"
+        },
+        {
+          "lon": 83.706,
+          "lat": 25.608,
+          "basis": "river"
+        },
+        {
+          "lon": 83.617,
+          "lat": 25.598,
+          "basis": "river"
+        },
+        {
+          "lon": 83.559,
+          "lat": 25.548,
+          "basis": "river"
+        },
+        {
+          "lon": 83.491,
+          "lat": 25.517,
+          "basis": "river"
+        },
+        {
+          "lon": 83.541,
+          "lat": 25.439,
+          "basis": "river"
+        },
+        {
+          "lon": 83.544,
+          "lat": 25.412,
+          "basis": "river"
+        },
+        {
+          "lon": 83.53,
+          "lat": 25.402,
+          "basis": "river"
+        },
+        {
+          "lon": 83.483,
+          "lat": 25.423,
+          "basis": "river"
+        },
+        {
+          "lon": 83.409,
+          "lat": 25.487,
+          "basis": "river"
+        },
+        {
+          "lon": 83.383,
+          "lat": 25.495,
+          "basis": "river"
+        },
+        {
+          "lon": 83.326,
+          "lat": 25.475,
+          "basis": "river"
+        },
+        {
+          "lon": 83.213,
+          "lat": 25.535,
+          "basis": "river"
+        },
+        {
+          "lon": 83.186,
+          "lat": 25.529,
+          "basis": "river"
+        },
+        {
+          "lon": 83.123,
+          "lat": 25.452,
+          "basis": "river"
+        },
+        {
+          "lon": 83.163,
+          "lat": 25.436,
+          "basis": "river"
+        },
+        {
+          "lon": 83.178,
+          "lat": 25.41,
+          "basis": "river"
+        },
+        {
+          "lon": 83.171,
+          "lat": 25.351,
+          "basis": "river"
+        },
+        {
+          "lon": 83.135,
+          "lat": 25.326,
+          "basis": "river"
+        },
+        {
+          "lon": 83.042,
+          "lat": 25.323,
+          "basis": "river"
+        },
+        {
+          "lon": 83.006,
+          "lat": 25.289,
+          "basis": "river"
+        },
+        {
+          "lon": 83.025,
+          "lat": 25.246,
+          "basis": "river"
+        },
+        {
+          "lon": 83.008,
+          "lat": 25.211,
+          "basis": "river"
+        },
+        {
+          "lon": 82.92,
+          "lat": 25.195,
+          "basis": "river"
+        },
+        {
+          "lon": 82.871,
+          "lat": 25.137,
+          "basis": "river"
+        },
+        {
+          "lon": 82.836,
+          "lat": 25.119,
+          "basis": "river"
+        },
+        {
+          "lon": 82.779,
+          "lat": 25.125,
+          "basis": "river"
+        },
+        {
+          "lon": 82.637,
+          "lat": 25.22,
+          "basis": "river"
+        },
+        {
+          "lon": 82.568,
+          "lat": 25.218,
+          "basis": "river"
+        },
+        {
+          "lon": 82.593,
+          "lat": 25.173,
+          "basis": "river"
+        },
+        {
+          "lon": 82.551,
+          "lat": 25.158,
+          "basis": "river"
+        },
+        {
+          "lon": 82.497,
+          "lat": 25.17,
+          "basis": "river"
+        },
+        {
+          "lon": 82.397,
+          "lat": 25.261,
+          "basis": "river"
+        },
+        {
+          "lon": 82.372,
+          "lat": 25.253,
+          "basis": "river"
+        },
+        {
+          "lon": 82.349,
+          "lat": 25.214,
+          "basis": "river"
+        },
+        {
+          "lon": 82.328,
+          "lat": 25.215,
+          "basis": "river"
+        },
+        {
+          "lon": 82.312,
+          "lat": 25.263,
+          "basis": "river"
+        },
+        {
+          "lon": 82.291,
+          "lat": 25.276,
+          "basis": "river"
+        },
+        {
+          "lon": 82.266,
+          "lat": 25.271,
+          "basis": "river"
+        },
+        {
+          "lon": 82.225,
+          "lat": 25.22,
+          "basis": "river"
+        },
+        {
+          "lon": 82.273,
+          "lat": 25.194,
+          "basis": "river"
+        },
+        {
+          "lon": 82.216,
+          "lat": 25.184,
+          "basis": "river"
+        },
+        {
+          "lon": 82.196,
+          "lat": 25.203,
+          "basis": "river"
+        },
+        {
+          "lon": 82.219,
+          "lat": 25.293,
+          "basis": "river"
+        },
+        {
+          "lon": 82.204,
+          "lat": 25.31,
+          "basis": "river"
+        },
+        {
+          "lon": 82.159,
+          "lat": 25.31,
+          "basis": "river"
+        },
+        {
+          "lon": 82.112,
+          "lat": 25.276,
+          "basis": "river"
+        },
+        {
+          "lon": 82.088,
+          "lat": 25.279,
+          "basis": "river"
+        },
+        {
+          "lon": 82.06,
+          "lat": 25.329,
+          "basis": "river"
+        },
+        {
+          "lon": 82.025,
+          "lat": 25.335,
+          "basis": "river"
+        },
+        {
+          "lon": 81.991,
+          "lat": 25.321,
+          "basis": "river"
+        },
+        {
+          "lon": 81.938,
+          "lat": 25.345,
+          "basis": "river"
+        },
+        {
+          "lon": 81.903,
+          "lat": 25.413,
+          "basis": "river"
+        },
+        {
+          "lon": 81.917,
+          "lat": 25.498,
+          "basis": "river"
+        },
+        {
+          "lon": 81.908,
+          "lat": 25.512,
+          "basis": "river"
+        },
+        {
+          "lon": 81.778,
+          "lat": 25.478,
+          "basis": "river"
+        },
+        {
+          "lon": 81.745,
+          "lat": 25.496,
+          "basis": "river"
+        },
+        {
+          "lon": 81.705,
+          "lat": 25.495,
+          "basis": "river"
+        },
+        {
+          "lon": 81.657,
+          "lat": 25.529,
+          "basis": "river"
+        },
+        {
+          "lon": 81.63,
+          "lat": 25.587,
+          "basis": "river"
+        },
+        {
+          "lon": 81.554,
+          "lat": 25.585,
+          "basis": "river"
+        },
+        {
+          "lon": 81.513,
+          "lat": 25.631,
+          "basis": "river"
+        },
+        {
+          "lon": 81.464,
+          "lat": 25.636,
+          "basis": "river"
+        },
+        {
+          "lon": 81.4,
+          "lat": 25.666,
+          "basis": "river"
+        },
+        {
+          "lon": 81.377,
+          "lat": 25.704,
+          "basis": "river"
+        },
+        {
+          "lon": 81.403,
+          "lat": 25.759,
+          "basis": "river"
+        },
+        {
+          "lon": 81.393,
+          "lat": 25.772,
+          "basis": "river"
+        },
+        {
+          "lon": 81.294,
+          "lat": 25.845,
+          "basis": "river"
+        },
+        {
+          "lon": 81.225,
+          "lat": 25.869,
+          "basis": "river"
+        },
+        {
+          "lon": 81.204,
+          "lat": 25.939,
+          "basis": "river"
+        },
+        {
+          "lon": 81.065,
+          "lat": 26,
+          "basis": "river"
+        },
+        {
+          "lon": 81.033,
+          "lat": 26.061,
+          "basis": "river"
+        },
+        {
+          "lon": 80.962,
+          "lat": 26.077,
+          "basis": "river"
+        },
+        {
+          "lon": 80.853,
+          "lat": 26.058,
+          "basis": "river"
+        },
+        {
+          "lon": 80.814,
+          "lat": 26.03,
+          "basis": "river"
+        },
+        {
+          "lon": 80.795,
+          "lat": 26.04,
+          "basis": "river"
+        },
+        {
+          "lon": 80.789,
+          "lat": 26.081,
+          "basis": "river"
+        },
+        {
+          "lon": 80.743,
+          "lat": 26.11,
+          "basis": "river"
+        },
+        {
+          "lon": 80.69,
+          "lat": 26.105,
+          "basis": "river"
+        },
+        {
+          "lon": 80.598,
+          "lat": 26.175,
+          "basis": "river"
+        },
+        {
+          "lon": 80.6,
+          "lat": 26.211,
+          "basis": "river"
+        },
+        {
+          "lon": 80.559,
+          "lat": 26.238,
+          "basis": "river"
+        },
+        {
+          "lon": 80.526,
+          "lat": 26.365,
+          "basis": "river"
+        },
+        {
+          "lon": 80.403,
+          "lat": 26.442,
+          "basis": "river"
+        },
+        {
+          "lon": 80.348,
+          "lat": 26.488,
+          "basis": "river"
+        },
+        {
+          "lon": 80.331,
+          "lat": 26.536,
+          "basis": "river"
+        },
+        {
+          "lon": 80.297,
+          "lat": 26.549,
+          "basis": "river"
+        },
+        {
+          "lon": 80.245,
+          "lat": 26.682,
+          "basis": "river"
+        },
+        {
+          "lon": 80.142,
+          "lat": 26.742,
+          "basis": "river"
+        },
+        {
+          "lon": 80.108,
+          "lat": 26.874,
+          "basis": "river"
+        },
+        {
+          "lon": 80.005,
+          "lat": 26.986,
+          "basis": "river"
         },
         {
           "lon": 79.922,
@@ -853,6 +1642,22 @@
           "basis": "gazetteer",
           "place": "Kannauj",
           "note": "Debated before King Harsha.",
+          "ref": "Beal, Life, Book V: \"advanced up the river\"",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "prayag-assembly",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "life",
+      "waypoints": [
+        {
+          "lon": 79.922,
+          "lat": 27.031,
+          "basis": "gazetteer",
+          "place": "Kannauj",
           "ref": "Beal, Life, Book V",
           "coordSource": "wikidata"
         },
@@ -892,11 +1697,35 @@
           "note": "V. A. Smith doubted that the Kaushambi Xuanzang describes was at Kosam."
         },
         {
+          "lon": 79.271,
+          "lat": 27.334,
+          "basis": "gazetteer",
+          "place": "Sankissa",
+          "ref": "Beal, Life, Book V (back to the \"heavenly ladder\")",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 78.683,
+          "lat": 27.7,
+          "basis": "gazetteer",
+          "place": "Atranji Khera (Pi-lo-na-na)",
+          "ref": "Beal, Life, Book V; identified by Cunningham, Ancient Geography of India",
+          "coordSource": "wikidata"
+        },
+        {
           "lon": 75.579,
           "lat": 31.326,
           "basis": "gazetteer",
           "place": "Jalandhar",
           "ref": "Beal, Life, Book V",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 72.952,
+          "lat": 32.724,
+          "basis": "gazetteer",
+          "place": "Katas, Salt Range (Simhapura)",
+          "ref": "Beal, Life, Book V; identified by Cunningham, Ancient Geography of India",
           "coordSource": "wikidata"
         },
         {
@@ -906,6 +1735,14 @@
           "place": "Taxila",
           "note": "Just beyond here the boat crossing the Indus was nearly swamped and manuscripts were lost.",
           "ref": "Beal, Life, Book V",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 72.433,
+          "lat": 34.017,
+          "basis": "gazetteer",
+          "place": "Hund, Indus crossing (Utakhanda)",
+          "ref": "Beal, Life, Book V; identified by Cunningham, Ancient Geography of India",
           "coordSource": "wikidata"
         },
         {

@@ -35,6 +35,14 @@
       "year": 1886
     },
     {
+      "id": "cunningham",
+      "title": "Alexander Cunningham, The Ancient Geography of India (1871), identifications of places",
+      "url": "https://archive.org/details/cu31924023029485",
+      "licence": "Public domain",
+      "author": "Alexander Cunningham",
+      "year": 1871
+    },
+    {
       "id": "wp",
       "title": "Wikipedia: Faxian (facts only, no text copied)",
       "url": "https://en.wikipedia.org/wiki/Faxian",
@@ -202,6 +210,14 @@
           "ref": "Record, ch. 14",
           "coordSource": "wikidata",
           "stop": true
+        },
+        {
+          "lon": 72.909,
+          "lat": 32.482,
+          "basis": "gazetteer",
+          "place": "Bhera (Pe-t'oo, Bhida)",
+          "ref": "Record, ch. 15; Bhera as Cunningham, Ancient Geography of India, places the crossing",
+          "coordSource": "wikidata"
         },
         {
           "lon": 77.674,
