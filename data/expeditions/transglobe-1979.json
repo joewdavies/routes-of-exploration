@@ -1,0 +1,2446 @@
+{
+  "id": "transglobe-1979",
+  "name": "The Transglobe Expedition",
+  "leader": "Ranulph Fiennes",
+  "people": [
+    {
+      "name": "Ginny Fiennes",
+      "role": "had the original idea; ran the radio and the polar bases"
+    },
+    {
+      "name": "Charles Burton",
+      "role": "crossed both polar regions with Fiennes"
+    },
+    {
+      "name": "Oliver Shepard",
+      "role": "mechanic, medic and weather observer; crossed Antarctica, then left for family reasons"
+    },
+    {
+      "name": "Giles Kershaw",
+      "role": "supply pilot in Antarctica"
+    },
+    {
+      "name": "Karl Zberg",
+      "role": "supply pilot in the Arctic"
+    },
+    {
+      "name": "Les Davis",
+      "role": "captain of the Benjamin Bowring"
+    },
+    {
+      "name": "Anton Bowring",
+      "role": "found the ship and recruited its volunteer crew"
+    },
+    {
+      "name": "Simon Grimes",
+      "role": "base camps and supplies"
+    }
+  ],
+  "ships": [
+    "Benjamin Bowring",
+    "Morgan Stanley"
+  ],
+  "startYear": 1979,
+  "endYear": 1982,
+  "regions": [
+    "arctic",
+    "antarctic",
+    "africa",
+    "atlantic",
+    "pacific",
+    "north-america",
+    "europe"
+  ],
+  "summary": "Ginny Fiennes had the idea in 1972: go round the world from pole to pole without leaving its surface. Seven years later her husband Ranulph led a volunteer team out of Greenwich. They drove across the Sahara, wintered in cardboard huts in Antarctica and crossed it by snowmobile, taking snow samples at each degree of latitude. Two of them then went up the Yukon and through the Northwest Passage in open boats, and over the sea ice to the North Pole. The spring thaw stopped them on the far side, and they drifted south on an ice floe until their ship could reach them.",
+  "outcome": "They reached Greenwich on 29 August 1982, the first people to go round the world by surface through both poles. On the way, pilot Giles Kershaw broke off from supplying them to save four lost South Africans. Poul Andersson of the ship's crew had died of a heart attack in London before they sailed.",
+  "photo": {
+    "caption": "Charles Burton, Ranulph Fiennes and Oliver Shepard at the South Pole with their supply plane, December 1980.",
+    "by": "US Navy",
+    "licence": "Public domain",
+    "url": "https://southpolestation.com/trivia/history/transglobe2.html",
+    "width": 900,
+    "height": 578,
+    "focus": 62
+  },
+  "sources": [
+    {
+      "id": "tg",
+      "title": "Transglobe Expedition: the stages of the journey",
+      "url": "https://transglobe-expedition.org/expedition/",
+      "licence": "Facts only, no text copied",
+      "author": "Transglobe Expedition Trust"
+    },
+    {
+      "id": "sps",
+      "title": "The Transglobe Expedition, from the South Pole Station history pages",
+      "url": "https://southpolestation.com/trivia/history/transglobe.html",
+      "licence": "Facts only, no text copied",
+      "author": "Bill Spindler"
+    },
+    {
+      "id": "spri",
+      "title": "Transglobe Expedition 1979-82, Freeze Frame archive",
+      "url": "https://www.freezeframe.ac.uk/resources/expeditions/trans-globe-expedition-1979-82/transglobe-expedition-1979-82",
+      "licence": "Facts only, no text copied",
+      "author": "Scott Polar Research Institute"
+    },
+    {
+      "id": "wp",
+      "title": "Wikipedia: Transglobe Expedition (facts only, no text copied)",
+      "url": "https://en.wikipedia.org/wiki/Transglobe_Expedition",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "wikidata",
+      "title": "Wikidata, coordinate locations (P625)",
+      "url": "https://www.wikidata.org/",
+      "licence": "CC0 1.0"
+    }
+  ],
+  "legs": [
+    {
+      "id": "to-spain",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "tg",
+      "waypoints": [
+        {
+          "lon": 0,
+          "lat": 51.48,
+          "basis": "gazetteer",
+          "place": "Greenwich",
+          "date": "1979-09-02",
+          "note": "The Benjamin Bowring sailed down the Thames with the team on board.",
+          "ref": "Transglobe Expedition website, The Sahara",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 2.352,
+          "lat": 48.857,
+          "basis": "gazetteer",
+          "place": "Paris",
+          "ref": "Transglobe Expedition website, The Sahara",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 2.177,
+          "lat": 41.383,
+          "basis": "gazetteer",
+          "place": "Barcelona",
+          "ref": "Transglobe Expedition website, The Sahara",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "to-algiers",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "tg",
+      "waypoints": [
+        {
+          "lon": 2.177,
+          "lat": 41.383,
+          "basis": "gazetteer",
+          "place": "Barcelona",
+          "ref": "Transglobe Expedition website, The Sahara",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 2.363,
+          "lat": 39.537,
+          "basis": "shaping"
+        },
+        {
+          "lon": 3.059,
+          "lat": 36.776,
+          "basis": "gazetteer",
+          "place": "Algiers",
+          "note": "The ship landed the team and their three vehicles.",
+          "ref": "Transglobe Expedition website, The Sahara",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "sahara",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "tg",
+      "waypoints": [
+        {
+          "lon": 3.059,
+          "lat": 36.776,
+          "basis": "gazetteer",
+          "place": "Algiers",
+          "ref": "Transglobe Expedition website, The Sahara",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 2.9,
+          "lat": 30.6,
+          "basis": "gazetteer",
+          "place": "El Golea",
+          "ref": "Transglobe Expedition website, The Sahara",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 5.523,
+          "lat": 22.785,
+          "basis": "gazetteer",
+          "place": "Tamanrasset",
+          "ref": "Freeze Frame P2007/16/42, map of the planned route",
+          "source": "spri",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "to-abidjan",
+      "mode": "land",
+      "certainty": "conjectural",
+      "source": "tg",
+      "waypoints": [
+        {
+          "lon": 5.523,
+          "lat": 22.785,
+          "basis": "gazetteer",
+          "place": "Tamanrasset",
+          "ref": "Freeze Frame P2007/16/42, map of the planned route",
+          "source": "spri",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -2.999,
+          "lat": 16.773,
+          "basis": "gazetteer",
+          "place": "Timbuktu",
+          "note": "They stopped here on the way south, collecting animals for a museum as they went.",
+          "ref": "Transglobe Expedition website, The Sahara",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -4.027,
+          "lat": 5.336,
+          "basis": "gazetteer",
+          "place": "Abidjan",
+          "note": "The ship was waiting to take them to Cape Town.",
+          "ref": "Transglobe Expedition website, The Sahara",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "to-antarctica",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "tg",
+      "waypoints": [
+        {
+          "lon": -4.027,
+          "lat": 5.336,
+          "basis": "gazetteer",
+          "place": "Abidjan",
+          "ref": "Transglobe Expedition website, The Sahara",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 18.424,
+          "lat": -33.925,
+          "basis": "gazetteer",
+          "place": "Cape Town",
+          "date": "1979-12-22",
+          "note": "The ship left for the ice with 600 drums of fuel.",
+          "ref": "Transglobe Expedition website, To Antarctica",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 18.387,
+          "lat": -33.887,
+          "basis": "shaping"
+        },
+        {
+          "lon": 18.363,
+          "lat": -33.887,
+          "basis": "shaping"
+        },
+        {
+          "lon": 18.313,
+          "lat": -33.937,
+          "basis": "shaping"
+        },
+        {
+          "lon": -2.367,
+          "lat": -70.3,
+          "basis": "logged",
+          "place": "Ice edge near Sanae",
+          "date": "1980-01-04",
+          "note": "They unloaded onto the sea ice, helped later by the South Africans based here.",
+          "ref": "South Pole Station history, part 1: near Sanae III, 70°18'S 2°22'W",
+          "source": "sps",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "to-ryvingen",
+      "mode": "ice",
+      "certainty": "approximate",
+      "source": "sps",
+      "waypoints": [
+        {
+          "lon": -2.367,
+          "lat": -70.3,
+          "basis": "logged",
+          "place": "Ice edge near Sanae",
+          "date": "1980-01-25",
+          "ref": "South Pole Station history, part 1"
+        },
+        {
+          "lon": -3.483,
+          "lat": -72.917,
+          "basis": "logged",
+          "place": "Ryvingen",
+          "date": "1980-02",
+          "note": "Four people and Bothie the dog wintered here in huts made of cardboard.",
+          "ref": "South Pole Station history, part 1: 72°55'S 3°29'W",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "to-pole",
+      "mode": "ice",
+      "certainty": "approximate",
+      "source": "sps",
+      "waypoints": [
+        {
+          "lon": -3.483,
+          "lat": -72.917,
+          "basis": "logged",
+          "place": "Ryvingen",
+          "date": "1980-10-29",
+          "ref": "South Pole Station history, part 1"
+        },
+        {
+          "lon": -3.483,
+          "lat": -76,
+          "basis": "derived",
+          "note": "They took a snow sample at each degree of latitude; this one is placed on the straight line from Ryvingen to the Pole.",
+          "ref": "South Pole Station history, part 1"
+        },
+        {
+          "lon": -3.483,
+          "lat": -80,
+          "basis": "derived",
+          "note": "Latitude of a fuel camp, on the straight line from Ryvingen to the Pole.",
+          "ref": "Transglobe Expedition website, The Rescue: camp at 80°S"
+        },
+        {
+          "lon": -3.483,
+          "lat": -85,
+          "basis": "derived",
+          "date": "1980-12",
+          "note": "Latitude of a fuel cache the team reached in early December, on the straight line from Ryvingen to the Pole.",
+          "ref": "Transglobe Expedition website, The Rescue: cache at 85°S"
+        },
+        {
+          "lon": 0,
+          "lat": -90,
+          "basis": "gazetteer",
+          "place": "South Pole",
+          "date": "1980-12-15",
+          "note": "Three men on snowmobiles arrived three weeks early.",
+          "ref": "South Pole Station history, part 1",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "to-scott-base",
+      "mode": "ice",
+      "certainty": "approximate",
+      "source": "tg",
+      "waypoints": [
+        {
+          "lon": 0,
+          "lat": -90,
+          "basis": "gazetteer",
+          "place": "South Pole",
+          "date": "1980-12-23",
+          "ref": "South Pole Station history, part 2",
+          "source": "sps",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -150,
+          "lat": -86.8,
+          "basis": "gazetteer",
+          "place": "Klein Glacier",
+          "ref": "Transglobe Expedition website, The Antarctic, 28 December",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -150,
+          "lat": -86.867,
+          "basis": "gazetteer",
+          "place": "Davis Hills",
+          "ref": "Transglobe Expedition website, The Antarctic, 28 December",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -150.95,
+          "lat": -86.317,
+          "basis": "gazetteer",
+          "place": "Mount Gardiner",
+          "ref": "Transglobe Expedition website, The Antarctic",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -151.75,
+          "lat": -86.3,
+          "basis": "gazetteer",
+          "place": "Mount Ruth",
+          "ref": "Transglobe Expedition website, The Antarctic",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -153,
+          "lat": -85.75,
+          "basis": "gazetteer",
+          "place": "Scott Glacier",
+          "date": "1980-12-29",
+          "note": "They came down the glacier through one field of crevasses after another.",
+          "ref": "South Pole Station history, part 2",
+          "source": "sps",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 180,
+          "lat": -82.87,
+          "basis": "derived",
+          "note": "Where the straight line from the Scott Glacier to White Island meets 180°, which they crossed on their seventh day on the ice shelf.",
+          "ref": "Transglobe Expedition website, The Antarctic"
+        },
+        {
+          "lon": 172.91,
+          "lat": -80.85,
+          "basis": "derived",
+          "note": "Printed latitude, on the straight line from the Scott Glacier to White Island.",
+          "ref": "South Pole Station history, part 2: 80°51'S on 8 January",
+          "source": "sps"
+        },
+        {
+          "lon": 167.4,
+          "lat": -78.133,
+          "basis": "gazetteer",
+          "place": "White Island",
+          "date": "1981-01-10",
+          "ref": "Transglobe Expedition website, The Antarctic",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 166.75,
+          "lat": -77.85,
+          "basis": "gazetteer",
+          "place": "Scott Base",
+          "date": "1981-01-11",
+          "note": "A piper and a dog team met them at the end of the crossing.",
+          "ref": "Transglobe Expedition website, The Antarctic",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "pacific",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "tg",
+      "waypoints": [
+        {
+          "lon": 166.65,
+          "lat": -77.845,
+          "basis": "gazetteer",
+          "place": "Winter Quarters Bay",
+          "date": "1981-02-16",
+          "ref": "South Pole Station history, part 2",
+          "source": "sps",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 166.413,
+          "lat": -77.687,
+          "basis": "shaping"
+        },
+        {
+          "lon": 166.363,
+          "lat": -77.637,
+          "basis": "shaping"
+        },
+        {
+          "lon": 166.388,
+          "lat": -77.637,
+          "basis": "shaping"
+        },
+        {
+          "lon": 166.4,
+          "lat": -77.633,
+          "basis": "gazetteer",
+          "place": "Cape Evans",
+          "ref": "Transglobe Expedition website, The Arctic",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 166.288,
+          "lat": -77.612,
+          "basis": "shaping"
+        },
+        {
+          "lon": 166.212,
+          "lat": -77.537,
+          "basis": "shaping"
+        },
+        {
+          "lon": 168.313,
+          "lat": -73.962,
+          "basis": "shaping"
+        },
+        {
+          "lon": 170.363,
+          "lat": -72.462,
+          "basis": "shaping"
+        },
+        {
+          "lon": 170.888,
+          "lat": -71.862,
+          "basis": "shaping"
+        },
+        {
+          "lon": 170.763,
+          "lat": -71.712,
+          "basis": "shaping"
+        },
+        {
+          "lon": 170.613,
+          "lat": -71.562,
+          "basis": "shaping"
+        },
+        {
+          "lon": 170.438,
+          "lat": -71.387,
+          "basis": "shaping"
+        },
+        {
+          "lon": 169.188,
+          "lat": -52.562,
+          "basis": "shaping"
+        },
+        {
+          "lon": 169.167,
+          "lat": -52.534,
+          "basis": "gazetteer",
+          "place": "Campbell Island",
+          "ref": "Transglobe Expedition website, The Arctic",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 169.188,
+          "lat": -52.562,
+          "basis": "shaping"
+        },
+        {
+          "lon": 169.212,
+          "lat": -52.562,
+          "basis": "shaping"
+        },
+        {
+          "lon": 169.238,
+          "lat": -52.562,
+          "basis": "shaping"
+        },
+        {
+          "lon": 173.113,
+          "lat": -43.812,
+          "basis": "shaping"
+        },
+        {
+          "lon": 173.113,
+          "lat": -43.687,
+          "basis": "shaping"
+        },
+        {
+          "lon": 173.063,
+          "lat": -43.637,
+          "basis": "shaping"
+        },
+        {
+          "lon": 172.938,
+          "lat": -43.612,
+          "basis": "shaping"
+        },
+        {
+          "lon": 172.888,
+          "lat": -43.612,
+          "basis": "shaping"
+        },
+        {
+          "lon": 172.863,
+          "lat": -43.612,
+          "basis": "shaping"
+        },
+        {
+          "lon": 172.813,
+          "lat": -43.612,
+          "basis": "shaping"
+        },
+        {
+          "lon": 172.788,
+          "lat": -43.612,
+          "basis": "shaping"
+        },
+        {
+          "lon": 172.717,
+          "lat": -43.6,
+          "basis": "gazetteer",
+          "place": "Lyttelton",
+          "date": "1981-02-27",
+          "ref": "South Pole Station history, part 2",
+          "source": "sps",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 172.788,
+          "lat": -43.512,
+          "basis": "shaping"
+        },
+        {
+          "lon": 174.413,
+          "lat": -41.662,
+          "basis": "shaping"
+        },
+        {
+          "lon": 174.413,
+          "lat": -41.112,
+          "basis": "shaping"
+        },
+        {
+          "lon": 173.738,
+          "lat": -39.287,
+          "basis": "shaping"
+        },
+        {
+          "lon": 174.613,
+          "lat": -37.062,
+          "basis": "shaping"
+        },
+        {
+          "lon": 174.788,
+          "lat": -36.962,
+          "basis": "shaping"
+        },
+        {
+          "lon": 174.837,
+          "lat": -36.862,
+          "basis": "shaping"
+        },
+        {
+          "lon": 174.813,
+          "lat": -36.837,
+          "basis": "shaping"
+        },
+        {
+          "lon": 174.788,
+          "lat": -36.837,
+          "basis": "shaping"
+        },
+        {
+          "lon": 174.765,
+          "lat": -36.849,
+          "basis": "gazetteer",
+          "place": "Auckland",
+          "ref": "Transglobe Expedition website, The Arctic",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 174.813,
+          "lat": -36.837,
+          "basis": "shaping"
+        },
+        {
+          "lon": 174.837,
+          "lat": -36.862,
+          "basis": "shaping"
+        },
+        {
+          "lon": 174.788,
+          "lat": -36.962,
+          "basis": "shaping"
+        },
+        {
+          "lon": 174.688,
+          "lat": -37.012,
+          "basis": "shaping"
+        },
+        {
+          "lon": 151.288,
+          "lat": -33.887,
+          "basis": "shaping"
+        },
+        {
+          "lon": 151.238,
+          "lat": -33.887,
+          "basis": "shaping"
+        },
+        {
+          "lon": 151.21,
+          "lat": -33.868,
+          "basis": "gazetteer",
+          "place": "Sydney",
+          "note": "The ship called here for one of the trade shows that thanked their sponsors.",
+          "ref": "Transglobe Expedition website, The Arctic",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "to-los-angeles",
+      "mode": "sea",
+      "certainty": "conjectural",
+      "source": "tg",
+      "waypoints": [
+        {
+          "lon": 151.21,
+          "lat": -33.868,
+          "basis": "gazetteer",
+          "place": "Sydney",
+          "ref": "Transglobe Expedition website, The Arctic",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 151.413,
+          "lat": -33.887,
+          "basis": "shaping"
+        },
+        {
+          "lon": -159.212,
+          "lat": 3.838,
+          "basis": "shaping"
+        },
+        {
+          "lon": -118.712,
+          "lat": 33.563,
+          "basis": "shaping"
+        },
+        {
+          "lon": -118.262,
+          "lat": 33.713,
+          "basis": "shaping"
+        },
+        {
+          "lon": -118.262,
+          "lat": 33.729,
+          "basis": "gazetteer",
+          "place": "Los Angeles",
+          "date": "1981-05",
+          "ref": "Transglobe Expedition website, The Arctic",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "to-alaska",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "tg",
+      "waypoints": [
+        {
+          "lon": -118.262,
+          "lat": 33.729,
+          "basis": "gazetteer",
+          "place": "Los Angeles",
+          "date": "1981-05",
+          "ref": "Transglobe Expedition website, The Arctic",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -118.312,
+          "lat": 33.688,
+          "basis": "shaping"
+        },
+        {
+          "lon": -118.362,
+          "lat": 33.688,
+          "basis": "shaping"
+        },
+        {
+          "lon": -119.262,
+          "lat": 34.138,
+          "basis": "shaping"
+        },
+        {
+          "lon": -120.537,
+          "lat": 34.463,
+          "basis": "shaping"
+        },
+        {
+          "lon": -120.637,
+          "lat": 34.537,
+          "basis": "shaping"
+        },
+        {
+          "lon": -121.937,
+          "lat": 36.388,
+          "basis": "shaping"
+        },
+        {
+          "lon": -123.737,
+          "lat": 38.938,
+          "basis": "shaping"
+        },
+        {
+          "lon": -124.412,
+          "lat": 40.412,
+          "basis": "shaping"
+        },
+        {
+          "lon": -124.587,
+          "lat": 43.363,
+          "basis": "shaping"
+        },
+        {
+          "lon": -124.737,
+          "lat": 48.363,
+          "basis": "shaping"
+        },
+        {
+          "lon": -124.687,
+          "lat": 48.412,
+          "basis": "shaping"
+        },
+        {
+          "lon": -123.562,
+          "lat": 48.287,
+          "basis": "shaping"
+        },
+        {
+          "lon": -123.287,
+          "lat": 48.412,
+          "basis": "shaping"
+        },
+        {
+          "lon": -123.237,
+          "lat": 48.463,
+          "basis": "shaping"
+        },
+        {
+          "lon": -123.262,
+          "lat": 49.238,
+          "basis": "shaping"
+        },
+        {
+          "lon": -123.212,
+          "lat": 49.287,
+          "basis": "shaping"
+        },
+        {
+          "lon": -123.112,
+          "lat": 49.287,
+          "basis": "shaping"
+        },
+        {
+          "lon": -123.114,
+          "lat": 49.261,
+          "basis": "gazetteer",
+          "place": "Vancouver",
+          "date": "1981-06",
+          "ref": "Transglobe Expedition website, The Arctic",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -123.137,
+          "lat": 49.287,
+          "basis": "shaping"
+        },
+        {
+          "lon": -123.637,
+          "lat": 49.387,
+          "basis": "shaping"
+        },
+        {
+          "lon": -123.937,
+          "lat": 49.488,
+          "basis": "shaping"
+        },
+        {
+          "lon": -124.687,
+          "lat": 49.912,
+          "basis": "shaping"
+        },
+        {
+          "lon": -124.787,
+          "lat": 50.012,
+          "basis": "shaping"
+        },
+        {
+          "lon": -124.987,
+          "lat": 50.262,
+          "basis": "shaping"
+        },
+        {
+          "lon": -125.212,
+          "lat": 50.438,
+          "basis": "shaping"
+        },
+        {
+          "lon": -126.212,
+          "lat": 50.463,
+          "basis": "shaping"
+        },
+        {
+          "lon": -126.287,
+          "lat": 50.488,
+          "basis": "shaping"
+        },
+        {
+          "lon": -126.412,
+          "lat": 50.512,
+          "basis": "shaping"
+        },
+        {
+          "lon": -127.537,
+          "lat": 51.012,
+          "basis": "shaping"
+        },
+        {
+          "lon": -127.587,
+          "lat": 51.037,
+          "basis": "shaping"
+        },
+        {
+          "lon": -132.412,
+          "lat": 54.637,
+          "basis": "shaping"
+        },
+        {
+          "lon": -132.762,
+          "lat": 54.662,
+          "basis": "shaping"
+        },
+        {
+          "lon": -142,
+          "lat": 55.3,
+          "basis": "shaping"
+        },
+        {
+          "lon": -151,
+          "lat": 54.9,
+          "basis": "shaping"
+        },
+        {
+          "lon": -159,
+          "lat": 54.1,
+          "basis": "shaping"
+        },
+        {
+          "lon": -163.2,
+          "lat": 53.95,
+          "basis": "shaping"
+        },
+        {
+          "lon": -165,
+          "lat": 54.25,
+          "basis": "shaping"
+        },
+        {
+          "lon": -166.3,
+          "lat": 55.2,
+          "basis": "shaping"
+        },
+        {
+          "lon": -168,
+          "lat": 57.5,
+          "basis": "shaping"
+        },
+        {
+          "lon": -168,
+          "lat": 60,
+          "basis": "shaping"
+        },
+        {
+          "lon": -167,
+          "lat": 61.8,
+          "basis": "shaping"
+        },
+        {
+          "lon": -165.237,
+          "lat": 62.613,
+          "basis": "shaping"
+        },
+        {
+          "lon": -164.812,
+          "lat": 62.613,
+          "basis": "shaping"
+        },
+        {
+          "lon": -164.762,
+          "lat": 62.613,
+          "basis": "shaping"
+        },
+        {
+          "lon": -164.712,
+          "lat": 62.637,
+          "basis": "shaping"
+        },
+        {
+          "lon": -164.662,
+          "lat": 62.662,
+          "basis": "shaping"
+        },
+        {
+          "lon": -164.545,
+          "lat": 62.777,
+          "basis": "gazetteer",
+          "place": "Yukon Delta",
+          "date": "1981-06-30",
+          "note": "The ship put two rubber boats in the water; a wave turned one over.",
+          "ref": "Transglobe Expedition website, The Arctic",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "yukon",
+      "mode": "river",
+      "certainty": "approximate",
+      "source": "tg",
+      "waypoints": [
+        {
+          "lon": -164.545,
+          "lat": 62.777,
+          "basis": "gazetteer",
+          "place": "Yukon Delta",
+          "date": "1981-07",
+          "ref": "Transglobe Expedition website, The Arctic",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -164.482,
+          "lat": 62.745,
+          "basis": "river"
+        },
+        {
+          "lon": -164.135,
+          "lat": 62.698,
+          "basis": "river"
+        },
+        {
+          "lon": -163.861,
+          "lat": 62.476,
+          "basis": "river"
+        },
+        {
+          "lon": -163.859,
+          "lat": 62.364,
+          "basis": "river"
+        },
+        {
+          "lon": -163.978,
+          "lat": 62.21,
+          "basis": "river"
+        },
+        {
+          "lon": -163.879,
+          "lat": 62.108,
+          "basis": "river"
+        },
+        {
+          "lon": -163.556,
+          "lat": 62.076,
+          "basis": "river"
+        },
+        {
+          "lon": -163.483,
+          "lat": 62.085,
+          "basis": "river"
+        },
+        {
+          "lon": -163.406,
+          "lat": 62.057,
+          "basis": "river"
+        },
+        {
+          "lon": -163.286,
+          "lat": 62.045,
+          "basis": "river"
+        },
+        {
+          "lon": -163.177,
+          "lat": 61.931,
+          "basis": "river"
+        },
+        {
+          "lon": -162.999,
+          "lat": 61.9,
+          "basis": "river"
+        },
+        {
+          "lon": -162.852,
+          "lat": 61.953,
+          "basis": "river"
+        },
+        {
+          "lon": -162.754,
+          "lat": 61.909,
+          "basis": "river"
+        },
+        {
+          "lon": -162.702,
+          "lat": 61.906,
+          "basis": "river"
+        },
+        {
+          "lon": -162.656,
+          "lat": 61.974,
+          "basis": "river"
+        },
+        {
+          "lon": -162.484,
+          "lat": 62.017,
+          "basis": "river"
+        },
+        {
+          "lon": -162.45,
+          "lat": 61.996,
+          "basis": "river"
+        },
+        {
+          "lon": -162.425,
+          "lat": 61.925,
+          "basis": "river"
+        },
+        {
+          "lon": -162.272,
+          "lat": 61.938,
+          "basis": "river"
+        },
+        {
+          "lon": -162.191,
+          "lat": 61.923,
+          "basis": "river"
+        },
+        {
+          "lon": -162.137,
+          "lat": 61.836,
+          "basis": "river"
+        },
+        {
+          "lon": -161.967,
+          "lat": 61.686,
+          "basis": "river"
+        },
+        {
+          "lon": -161.975,
+          "lat": 61.586,
+          "basis": "river"
+        },
+        {
+          "lon": -161.952,
+          "lat": 61.567,
+          "basis": "river"
+        },
+        {
+          "lon": -161.914,
+          "lat": 61.565,
+          "basis": "river"
+        },
+        {
+          "lon": -161.804,
+          "lat": 61.608,
+          "basis": "river"
+        },
+        {
+          "lon": -161.723,
+          "lat": 61.621,
+          "basis": "river"
+        },
+        {
+          "lon": -161.632,
+          "lat": 61.62,
+          "basis": "river"
+        },
+        {
+          "lon": -161.428,
+          "lat": 61.649,
+          "basis": "river"
+        },
+        {
+          "lon": -161.319,
+          "lat": 61.744,
+          "basis": "river"
+        },
+        {
+          "lon": -161.359,
+          "lat": 61.806,
+          "basis": "river"
+        },
+        {
+          "lon": -161.345,
+          "lat": 61.826,
+          "basis": "river"
+        },
+        {
+          "lon": -161.292,
+          "lat": 61.853,
+          "basis": "river"
+        },
+        {
+          "lon": -160.974,
+          "lat": 61.934,
+          "basis": "river"
+        },
+        {
+          "lon": -160.715,
+          "lat": 61.942,
+          "basis": "river"
+        },
+        {
+          "lon": -160.405,
+          "lat": 61.922,
+          "basis": "river"
+        },
+        {
+          "lon": -160.123,
+          "lat": 61.943,
+          "basis": "river"
+        },
+        {
+          "lon": -160.002,
+          "lat": 62.063,
+          "basis": "river"
+        },
+        {
+          "lon": -159.802,
+          "lat": 62.093,
+          "basis": "river"
+        },
+        {
+          "lon": -159.761,
+          "lat": 62.116,
+          "basis": "river"
+        },
+        {
+          "lon": -159.724,
+          "lat": 62.205,
+          "basis": "river"
+        },
+        {
+          "lon": -159.786,
+          "lat": 62.236,
+          "basis": "river"
+        },
+        {
+          "lon": -159.966,
+          "lat": 62.262,
+          "basis": "river"
+        },
+        {
+          "lon": -159.964,
+          "lat": 62.359,
+          "basis": "river"
+        },
+        {
+          "lon": -159.995,
+          "lat": 62.41,
+          "basis": "river"
+        },
+        {
+          "lon": -160.17,
+          "lat": 62.549,
+          "basis": "river"
+        },
+        {
+          "lon": -160.17,
+          "lat": 62.698,
+          "basis": "river"
+        },
+        {
+          "lon": -160.144,
+          "lat": 62.723,
+          "basis": "river"
+        },
+        {
+          "lon": -160.095,
+          "lat": 62.728,
+          "basis": "river"
+        },
+        {
+          "lon": -160.064,
+          "lat": 62.776,
+          "basis": "river"
+        },
+        {
+          "lon": -160.07,
+          "lat": 62.843,
+          "basis": "river"
+        },
+        {
+          "lon": -160.004,
+          "lat": 62.962,
+          "basis": "river"
+        },
+        {
+          "lon": -159.95,
+          "lat": 63,
+          "basis": "river"
+        },
+        {
+          "lon": -159.766,
+          "lat": 63.059,
+          "basis": "river"
+        },
+        {
+          "lon": -159.711,
+          "lat": 63.265,
+          "basis": "river"
+        },
+        {
+          "lon": -159.622,
+          "lat": 63.302,
+          "basis": "river"
+        },
+        {
+          "lon": -159.6,
+          "lat": 63.355,
+          "basis": "river"
+        },
+        {
+          "lon": -159.432,
+          "lat": 63.408,
+          "basis": "river"
+        },
+        {
+          "lon": -159.423,
+          "lat": 63.438,
+          "basis": "river"
+        },
+        {
+          "lon": -159.494,
+          "lat": 63.523,
+          "basis": "river"
+        },
+        {
+          "lon": -159.473,
+          "lat": 63.578,
+          "basis": "river"
+        },
+        {
+          "lon": -159.381,
+          "lat": 63.649,
+          "basis": "river"
+        },
+        {
+          "lon": -159.334,
+          "lat": 63.746,
+          "basis": "river"
+        },
+        {
+          "lon": -159.225,
+          "lat": 63.779,
+          "basis": "river"
+        },
+        {
+          "lon": -159.195,
+          "lat": 63.87,
+          "basis": "river"
+        },
+        {
+          "lon": -159.03,
+          "lat": 63.906,
+          "basis": "river"
+        },
+        {
+          "lon": -158.929,
+          "lat": 63.968,
+          "basis": "river"
+        },
+        {
+          "lon": -158.751,
+          "lat": 64.032,
+          "basis": "river"
+        },
+        {
+          "lon": -158.634,
+          "lat": 64.196,
+          "basis": "river"
+        },
+        {
+          "lon": -158.716,
+          "lat": 64.321,
+          "basis": "river"
+        },
+        {
+          "lon": -158.706,
+          "lat": 64.355,
+          "basis": "river"
+        },
+        {
+          "lon": -158.504,
+          "lat": 64.441,
+          "basis": "river"
+        },
+        {
+          "lon": -158.437,
+          "lat": 64.535,
+          "basis": "river"
+        },
+        {
+          "lon": -158.331,
+          "lat": 64.579,
+          "basis": "river"
+        },
+        {
+          "lon": -158.277,
+          "lat": 64.66,
+          "basis": "river"
+        },
+        {
+          "lon": -158.166,
+          "lat": 64.686,
+          "basis": "river"
+        },
+        {
+          "lon": -158.052,
+          "lat": 64.745,
+          "basis": "river"
+        },
+        {
+          "lon": -157.891,
+          "lat": 64.864,
+          "basis": "river"
+        },
+        {
+          "lon": -157.797,
+          "lat": 64.875,
+          "basis": "river"
+        },
+        {
+          "lon": -157.531,
+          "lat": 64.862,
+          "basis": "river"
+        },
+        {
+          "lon": -157.416,
+          "lat": 64.806,
+          "basis": "river"
+        },
+        {
+          "lon": -157.357,
+          "lat": 64.824,
+          "basis": "river"
+        },
+        {
+          "lon": -157.243,
+          "lat": 64.803,
+          "basis": "river"
+        },
+        {
+          "lon": -157.115,
+          "lat": 64.823,
+          "basis": "river"
+        },
+        {
+          "lon": -157.043,
+          "lat": 64.809,
+          "basis": "river"
+        },
+        {
+          "lon": -156.971,
+          "lat": 64.735,
+          "basis": "river"
+        },
+        {
+          "lon": -156.87,
+          "lat": 64.745,
+          "basis": "river"
+        },
+        {
+          "lon": -156.875,
+          "lat": 64.742,
+          "basis": "gazetteer",
+          "place": "Galena",
+          "ref": "Transglobe Expedition website, The Arctic",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -156.87,
+          "lat": 64.745,
+          "basis": "river"
+        },
+        {
+          "lon": -156.755,
+          "lat": 64.713,
+          "basis": "river"
+        },
+        {
+          "lon": -156.773,
+          "lat": 64.644,
+          "basis": "river"
+        },
+        {
+          "lon": -156.487,
+          "lat": 64.677,
+          "basis": "river"
+        },
+        {
+          "lon": -156.415,
+          "lat": 64.665,
+          "basis": "river"
+        },
+        {
+          "lon": -156.173,
+          "lat": 64.726,
+          "basis": "river"
+        },
+        {
+          "lon": -155.937,
+          "lat": 64.725,
+          "basis": "river"
+        },
+        {
+          "lon": -155.72,
+          "lat": 64.768,
+          "basis": "river"
+        },
+        {
+          "lon": -155.492,
+          "lat": 64.75,
+          "basis": "river"
+        },
+        {
+          "lon": -155.193,
+          "lat": 64.86,
+          "basis": "river"
+        },
+        {
+          "lon": -154.67,
+          "lat": 64.94,
+          "basis": "river"
+        },
+        {
+          "lon": -154.545,
+          "lat": 64.924,
+          "basis": "river"
+        },
+        {
+          "lon": -154.433,
+          "lat": 64.939,
+          "basis": "river"
+        },
+        {
+          "lon": -154.387,
+          "lat": 64.922,
+          "basis": "river"
+        },
+        {
+          "lon": -154.313,
+          "lat": 64.923,
+          "basis": "river"
+        },
+        {
+          "lon": -154.151,
+          "lat": 64.994,
+          "basis": "river"
+        },
+        {
+          "lon": -153.781,
+          "lat": 65.071,
+          "basis": "river"
+        },
+        {
+          "lon": -153.549,
+          "lat": 65.137,
+          "basis": "river"
+        },
+        {
+          "lon": -153.483,
+          "lat": 65.117,
+          "basis": "river"
+        },
+        {
+          "lon": -153.259,
+          "lat": 65.103,
+          "basis": "river"
+        },
+        {
+          "lon": -153.199,
+          "lat": 65.148,
+          "basis": "river"
+        },
+        {
+          "lon": -153.082,
+          "lat": 65.187,
+          "basis": "river"
+        },
+        {
+          "lon": -152.98,
+          "lat": 65.178,
+          "basis": "river"
+        },
+        {
+          "lon": -152.911,
+          "lat": 65.2,
+          "basis": "river"
+        },
+        {
+          "lon": -152.781,
+          "lat": 65.206,
+          "basis": "river"
+        },
+        {
+          "lon": -152.695,
+          "lat": 65.151,
+          "basis": "river"
+        },
+        {
+          "lon": -152.575,
+          "lat": 65.145,
+          "basis": "river"
+        },
+        {
+          "lon": -152.452,
+          "lat": 65.11,
+          "basis": "river"
+        },
+        {
+          "lon": -152.263,
+          "lat": 65.171,
+          "basis": "river"
+        },
+        {
+          "lon": -152.048,
+          "lat": 65.165,
+          "basis": "river"
+        },
+        {
+          "lon": -152.078,
+          "lat": 65.171,
+          "basis": "gazetteer",
+          "place": "Tanana",
+          "ref": "Transglobe Expedition website, The Arctic",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -152.048,
+          "lat": 65.165,
+          "basis": "river"
+        },
+        {
+          "lon": -151.92,
+          "lat": 65.216,
+          "basis": "river"
+        },
+        {
+          "lon": -151.713,
+          "lat": 65.25,
+          "basis": "river"
+        },
+        {
+          "lon": -151.64,
+          "lat": 65.23,
+          "basis": "river"
+        },
+        {
+          "lon": -151.509,
+          "lat": 65.232,
+          "basis": "river"
+        },
+        {
+          "lon": -151.31,
+          "lat": 65.305,
+          "basis": "river"
+        },
+        {
+          "lon": -151.244,
+          "lat": 65.287,
+          "basis": "river"
+        },
+        {
+          "lon": -151.186,
+          "lat": 65.291,
+          "basis": "river"
+        },
+        {
+          "lon": -151.04,
+          "lat": 65.369,
+          "basis": "river"
+        },
+        {
+          "lon": -150.661,
+          "lat": 65.498,
+          "basis": "river"
+        },
+        {
+          "lon": -150.212,
+          "lat": 65.528,
+          "basis": "river"
+        },
+        {
+          "lon": -150.171,
+          "lat": 65.617,
+          "basis": "river"
+        },
+        {
+          "lon": -150.096,
+          "lat": 65.678,
+          "basis": "river"
+        },
+        {
+          "lon": -150.045,
+          "lat": 65.687,
+          "basis": "river"
+        },
+        {
+          "lon": -149.925,
+          "lat": 65.643,
+          "basis": "river"
+        },
+        {
+          "lon": -149.862,
+          "lat": 65.648,
+          "basis": "river"
+        },
+        {
+          "lon": -149.802,
+          "lat": 65.755,
+          "basis": "river"
+        },
+        {
+          "lon": -149.811,
+          "lat": 65.794,
+          "basis": "river"
+        },
+        {
+          "lon": -149.711,
+          "lat": 65.875,
+          "basis": "gazetteer",
+          "place": "Yukon River bridge",
+          "ref": "South Pole Station history, part 2",
+          "source": "sps",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "to-inuvik",
+      "mode": "land",
+      "certainty": "conjectural",
+      "source": "sps",
+      "waypoints": [
+        {
+          "lon": -149.711,
+          "lat": 65.875,
+          "basis": "gazetteer",
+          "place": "Yukon River bridge",
+          "ref": "South Pole Station history, part 2",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -133.731,
+          "lat": 68.362,
+          "basis": "gazetteer",
+          "place": "Inuvik",
+          "date": "1981-07-20",
+          "note": "Ginny Fiennes had driven them here to meet a stronger open boat.",
+          "ref": "South Pole Station history, part 2",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "northwest-passage",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "tg",
+      "waypoints": [
+        {
+          "lon": -133.731,
+          "lat": 68.362,
+          "basis": "gazetteer",
+          "place": "Inuvik",
+          "date": "1981-07-20",
+          "ref": "Transglobe Expedition website, The Arctic",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -133.087,
+          "lat": 69.012,
+          "basis": "shaping"
+        },
+        {
+          "lon": -132.787,
+          "lat": 69.188,
+          "basis": "shaping"
+        },
+        {
+          "lon": -132.787,
+          "lat": 69.213,
+          "basis": "shaping"
+        },
+        {
+          "lon": -133.031,
+          "lat": 69.443,
+          "basis": "gazetteer",
+          "place": "Tuktoyaktuk",
+          "date": "1981-07-21",
+          "note": "Fiennes and Burton set out alone in the open boat.",
+          "ref": "Transglobe Expedition website, The Arctic",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -133.062,
+          "lat": 69.463,
+          "basis": "shaping"
+        },
+        {
+          "lon": -133.087,
+          "lat": 69.488,
+          "basis": "shaping"
+        },
+        {
+          "lon": -133.087,
+          "lat": 69.512,
+          "basis": "shaping"
+        },
+        {
+          "lon": -131.387,
+          "lat": 70.588,
+          "basis": "shaping"
+        },
+        {
+          "lon": -126.187,
+          "lat": 70.588,
+          "basis": "shaping"
+        },
+        {
+          "lon": -115.412,
+          "lat": 69.238,
+          "basis": "shaping"
+        },
+        {
+          "lon": -112.962,
+          "lat": 68.438,
+          "basis": "shaping"
+        },
+        {
+          "lon": -111.387,
+          "lat": 68.488,
+          "basis": "shaping"
+        },
+        {
+          "lon": -109.112,
+          "lat": 68.688,
+          "basis": "shaping"
+        },
+        {
+          "lon": -105.137,
+          "lat": 69.088,
+          "basis": "shaping"
+        },
+        {
+          "lon": -105.053,
+          "lat": 69.117,
+          "basis": "gazetteer",
+          "place": "Cambridge Bay",
+          "ref": "Transglobe Expedition website, The Arctic",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -105.137,
+          "lat": 69.088,
+          "basis": "shaping"
+        },
+        {
+          "lon": -105.212,
+          "lat": 68.963,
+          "basis": "shaping"
+        },
+        {
+          "lon": -105.062,
+          "lat": 68.887,
+          "basis": "shaping"
+        },
+        {
+          "lon": -104.562,
+          "lat": 68.838,
+          "basis": "shaping"
+        },
+        {
+          "lon": -102.662,
+          "lat": 68.762,
+          "basis": "shaping"
+        },
+        {
+          "lon": -101.887,
+          "lat": 68.563,
+          "basis": "shaping"
+        },
+        {
+          "lon": -97.762,
+          "lat": 68.613,
+          "basis": "shaping"
+        },
+        {
+          "lon": -97.718,
+          "lat": 68.634,
+          "basis": "gazetteer",
+          "place": "Gladman Point",
+          "date": "1981-08-11",
+          "ref": "Transglobe Expedition website, The Arctic",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -97.762,
+          "lat": 68.613,
+          "basis": "shaping"
+        },
+        {
+          "lon": -97.762,
+          "lat": 68.588,
+          "basis": "shaping"
+        },
+        {
+          "lon": -97.437,
+          "lat": 68.512,
+          "basis": "shaping"
+        },
+        {
+          "lon": -96.462,
+          "lat": 68.438,
+          "basis": "shaping"
+        },
+        {
+          "lon": -96.312,
+          "lat": 68.463,
+          "basis": "shaping"
+        },
+        {
+          "lon": -95.867,
+          "lat": 68.633,
+          "basis": "gazetteer",
+          "place": "Gjoa Haven",
+          "date": "1981-08-11",
+          "ref": "Transglobe Expedition website, The Arctic",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -95.287,
+          "lat": 68.788,
+          "basis": "shaping"
+        },
+        {
+          "lon": -94.037,
+          "lat": 69.413,
+          "basis": "shaping"
+        },
+        {
+          "lon": -93.527,
+          "lat": 69.537,
+          "basis": "gazetteer",
+          "place": "Spence Bay",
+          "note": "They waited here for the wind to move the ice.",
+          "ref": "Transglobe Expedition website, The Arctic",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -93.862,
+          "lat": 69.438,
+          "basis": "shaping"
+        },
+        {
+          "lon": -94.112,
+          "lat": 69.413,
+          "basis": "shaping"
+        },
+        {
+          "lon": -96.087,
+          "lat": 69.813,
+          "basis": "shaping"
+        },
+        {
+          "lon": -96.537,
+          "lat": 70.137,
+          "basis": "shaping"
+        },
+        {
+          "lon": -96.587,
+          "lat": 70.213,
+          "basis": "shaping"
+        },
+        {
+          "lon": -96.587,
+          "lat": 71.413,
+          "basis": "shaping"
+        },
+        {
+          "lon": -96.5,
+          "lat": 71.5,
+          "basis": "gazetteer",
+          "place": "Franklin Strait",
+          "ref": "Wikipedia, \"North Pole\"",
+          "source": "wp",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -96.412,
+          "lat": 72.637,
+          "basis": "shaping"
+        },
+        {
+          "lon": -96.5,
+          "lat": 73,
+          "basis": "gazetteer",
+          "place": "Peel Sound",
+          "ref": "Wikipedia, \"North Pole\"",
+          "source": "wp",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -94.912,
+          "lat": 74.663,
+          "basis": "shaping"
+        },
+        {
+          "lon": -94.912,
+          "lat": 74.688,
+          "basis": "shaping"
+        },
+        {
+          "lon": -94.832,
+          "lat": 74.698,
+          "basis": "gazetteer",
+          "place": "Resolute",
+          "note": "Ice blocked the planned way north, so they went round Devon Island instead.",
+          "ref": "Transglobe Expedition website, The Arctic",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -94.837,
+          "lat": 74.6,
+          "basis": "shaping"
+        },
+        {
+          "lon": -91.5,
+          "lat": 74.5,
+          "basis": "shaping"
+        },
+        {
+          "lon": -88,
+          "lat": 74.35,
+          "basis": "shaping"
+        },
+        {
+          "lon": -84,
+          "lat": 74.4,
+          "basis": "shaping"
+        },
+        {
+          "lon": -80,
+          "lat": 74.45,
+          "basis": "shaping"
+        },
+        {
+          "lon": -78.8,
+          "lat": 74.9,
+          "basis": "shaping"
+        },
+        {
+          "lon": -78.4,
+          "lat": 75.5,
+          "basis": "shaping"
+        },
+        {
+          "lon": -78.3,
+          "lat": 75.85,
+          "basis": "shaping"
+        },
+        {
+          "lon": -79.5,
+          "lat": 76.05,
+          "basis": "shaping"
+        },
+        {
+          "lon": -82.4,
+          "lat": 76.15,
+          "basis": "shaping"
+        },
+        {
+          "lon": -82.894,
+          "lat": 76.418,
+          "basis": "gazetteer",
+          "place": "Grise Fiord",
+          "date": "1981-08-28",
+          "ref": "Transglobe Expedition website, The Arctic",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -85.087,
+          "lat": 76.288,
+          "basis": "shaping"
+        },
+        {
+          "lon": -88.787,
+          "lat": 76.387,
+          "basis": "shaping"
+        },
+        {
+          "lon": -89.562,
+          "lat": 76.463,
+          "basis": "shaping"
+        },
+        {
+          "lon": -89.612,
+          "lat": 76.512,
+          "basis": "shaping"
+        },
+        {
+          "lon": -89.687,
+          "lat": 76.713,
+          "basis": "shaping"
+        },
+        {
+          "lon": -89.734,
+          "lat": 76.702,
+          "basis": "gazetteer",
+          "place": "Hell Gate",
+          "ref": "Transglobe Expedition website, The Arctic",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -89.687,
+          "lat": 76.713,
+          "basis": "shaping"
+        },
+        {
+          "lon": -86.737,
+          "lat": 78.938,
+          "basis": "shaping"
+        },
+        {
+          "lon": -85,
+          "lat": 79,
+          "basis": "gazetteer",
+          "place": "Eureka Sound",
+          "ref": "Transglobe Expedition website, The Arctic",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -85.012,
+          "lat": 79.288,
+          "basis": "shaping"
+        },
+        {
+          "lon": -85.662,
+          "lat": 79.663,
+          "basis": "shaping"
+        },
+        {
+          "lon": -86.212,
+          "lat": 79.738,
+          "basis": "shaping"
+        },
+        {
+          "lon": -86.462,
+          "lat": 79.863,
+          "basis": "shaping"
+        },
+        {
+          "lon": -86.637,
+          "lat": 80.163,
+          "basis": "shaping"
+        },
+        {
+          "lon": -86.312,
+          "lat": 80.488,
+          "basis": "shaping"
+        },
+        {
+          "lon": -84.337,
+          "lat": 80.488,
+          "basis": "shaping"
+        },
+        {
+          "lon": -81.587,
+          "lat": 80.563,
+          "basis": "shaping"
+        },
+        {
+          "lon": -80.287,
+          "lat": 80.713,
+          "basis": "shaping"
+        },
+        {
+          "lon": -79.637,
+          "lat": 80.838,
+          "basis": "shaping"
+        },
+        {
+          "lon": -79.562,
+          "lat": 80.863,
+          "basis": "shaping"
+        },
+        {
+          "lon": -79.019,
+          "lat": 81.015,
+          "basis": "gazetteer",
+          "place": "Tanquary Fiord",
+          "date": "1981-08-31",
+          "note": "They left the boat as the sea began to freeze.",
+          "ref": "Transglobe Expedition website, The Arctic",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "to-alert",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "tg",
+      "waypoints": [
+        {
+          "lon": -79.019,
+          "lat": 81.015,
+          "basis": "gazetteer",
+          "place": "Tanquary Fiord",
+          "date": "1981-09-11",
+          "ref": "South Pole Station history, part 2",
+          "source": "sps",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -71.017,
+          "lat": 81.797,
+          "basis": "gazetteer",
+          "place": "Lake Hazen",
+          "ref": "Wikipedia, \"North Pole\"",
+          "source": "wp",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -62.352,
+          "lat": 82.499,
+          "basis": "gazetteer",
+          "place": "Alert",
+          "date": "1981-09-26",
+          "note": "They walked here, then waited nearly five months for the light to return.",
+          "ref": "Transglobe Expedition website, The Arctic",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "to-north-pole",
+      "mode": "ice",
+      "certainty": "approximate",
+      "source": "tg",
+      "waypoints": [
+        {
+          "lon": -62.352,
+          "lat": 82.499,
+          "basis": "gazetteer",
+          "place": "Alert",
+          "date": "1982-02-12",
+          "ref": "Transglobe Expedition website, The Arctic",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -67,
+          "lat": 82.75,
+          "basis": "gazetteer",
+          "place": "Clements Markham Inlet",
+          "date": "1982-02-17",
+          "ref": "Transglobe Expedition website, The Arctic",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -67,
+          "lat": 86.67,
+          "basis": "derived",
+          "date": "1982-03-31",
+          "note": "230 miles (370 km) from the Pole, on the straight line from the Ellesmere coast.",
+          "ref": "Transglobe Expedition website, The Arctic: end of March"
+        },
+        {
+          "lon": 0,
+          "lat": 90,
+          "basis": "gazetteer",
+          "place": "North Pole",
+          "date": "1982-04-10",
+          "note": "They arrived just before midnight, having lost a snowmobile and most of a sledge load through the ice.",
+          "ref": "South Pole Station history, part 2",
+          "source": "sps",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "drift",
+      "mode": "ice",
+      "certainty": "approximate",
+      "source": "sps",
+      "waypoints": [
+        {
+          "lon": 0,
+          "lat": 90,
+          "basis": "gazetteer",
+          "place": "North Pole",
+          "date": "1982-04-12",
+          "ref": "Transglobe Expedition website, The Arctic",
+          "source": "tg",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -1,
+          "lat": 86,
+          "basis": "derived",
+          "place": "Ice floe",
+          "date": "1982-04-30",
+          "note": "Too much open water to go on: they camped on a floe and let it carry them south for 99 days. Placed at the printed latitude, on the line from the Pole to where the ship met them.",
+          "ref": "South Pole Station history, part 2: about 86°N at the end of April",
+          "stop": true
+        },
+        {
+          "lon": -1,
+          "lat": 81,
+          "basis": "derived",
+          "date": "1982-07-31",
+          "note": "Printed latitude, on the line from the Pole to where the ship met them.",
+          "ref": "South Pole Station history, part 2: 81°N by the end of July"
+        },
+        {
+          "lon": -0.983,
+          "lat": 80.517,
+          "basis": "logged",
+          "place": "Meeting with the ship",
+          "date": "1982-08-04",
+          "note": "They hauled and paddled two canoes over the broken ice to the ship.",
+          "ref": "Transglobe Expedition website, The Arctic: 80°31'N 0°59'W",
+          "source": "tg",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "tg",
+      "waypoints": [
+        {
+          "lon": -0.983,
+          "lat": 80.517,
+          "basis": "logged",
+          "place": "Meeting with the ship",
+          "date": "1982-08-04",
+          "ref": "Transglobe Expedition website, The Arctic"
+        },
+        {
+          "lon": 11.738,
+          "lat": 78.738,
+          "basis": "shaping"
+        },
+        {
+          "lon": 11.762,
+          "lat": 78.713,
+          "basis": "shaping"
+        },
+        {
+          "lon": 13.088,
+          "lat": 78.213,
+          "basis": "shaping"
+        },
+        {
+          "lon": 14,
+          "lat": 78.167,
+          "basis": "gazetteer",
+          "place": "Spitsbergen",
+          "date": "1982-08",
+          "ref": "Transglobe Expedition website, The Arctic",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 13.412,
+          "lat": 77.938,
+          "basis": "shaping"
+        },
+        {
+          "lon": 1.738,
+          "lat": 52.338,
+          "basis": "shaping"
+        },
+        {
+          "lon": 1.637,
+          "lat": 52.137,
+          "basis": "shaping"
+        },
+        {
+          "lon": 1.537,
+          "lat": 52.037,
+          "basis": "shaping"
+        },
+        {
+          "lon": 1.238,
+          "lat": 51.787,
+          "basis": "shaping"
+        },
+        {
+          "lon": 0.838,
+          "lat": 51.512,
+          "basis": "shaping"
+        },
+        {
+          "lon": 0.613,
+          "lat": 51.488,
+          "basis": "shaping"
+        },
+        {
+          "lon": 0.512,
+          "lat": 51.488,
+          "basis": "shaping"
+        },
+        {
+          "lon": 0.488,
+          "lat": 51.488,
+          "basis": "shaping"
+        },
+        {
+          "lon": 0,
+          "lat": 51.48,
+          "basis": "gazetteer",
+          "place": "Greenwich",
+          "date": "1982-08-29",
+          "note": "Prince Charles joined the ship for the last miles up the Thames.",
+          "ref": "Transglobe Expedition website, Homecoming",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    }
+  ]
+}

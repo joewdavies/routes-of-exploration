@@ -8,7 +8,7 @@ Single tracker for the project. Keep under a page; update at each handover.
 |---|---|
 | 1. Foundation: schema, pipeline, polar rendering | done, reviewed |
 | 2. Sample of ten, visual design, search, filters, playback | done, approved by Joe |
-| 3. Sixty expeditions, then 14 and 9 more | done, reviewed |
+| 3. Sixty expeditions, then 24 more | done, reviewed |
 | 4. Release: accessibility, SEO pages, credits, deploy workflow | done, reviewed; live on GitHub Pages |
 
 ## How it fits together
@@ -55,7 +55,7 @@ Single tracker for the project. Keep under a page; update at each handover.
   takes sea legs the shortest way round the land; run it after any change to one. Lines still touch land where a sourced
   point lies inside our simplified coast, as we never move those.
 - **Address** (Joe): keeps the place looked at (`at=lat,lon,zoom`) once the user has moved the map.
-- **Points between waypoints every 2 degrees**: own code and data stay under the 200 KB budget (about 190 KB gzipped with 74 expeditions, so there is little room for more).
+- **Points between waypoints every 2 degrees**: own code and data stay under the 200 KB budget (about 180 KB gzipped with 84 expeditions).
 - **Static pages** come from a Vite plugin, `scripts/pages.ts`. The site address is set once, in `.env`.
 - **Languages** (Joe): French, German and Spanish, each with its own pages (`/fr/` and so on), so search engines find them.
   English texts are the keys: `t('Filters')` in code, `data/translations/<lang>/*.json` for the rest. The build stops if a text
@@ -94,6 +94,6 @@ Licence), river legs follow Natural Earth (`scripts/river-route.ts`), the rest p
   Nearchus, Zhang Qian, Hasekura. Scott's sledge positions are printed in Simpson 1923, in UK copyright until 2035: not used.
 
 ## Pictures
-One per expedition where a free one exists, in `public/photos`, credited under `photo` in the data: 20 photographs, 32 older pictures.
+One per expedition where a free one exists, in `public/photos`, credited under `photo` in the data: 21 photographs, 32 older pictures.
 Older pictures are by someone on the voyage or of its time, never later imaginings; the caption says if the artist was not there.
 None used for Quirós, Pytheas, Evliya Çelebi, Dezhnev, Livingstone (only later portraits), Hōkūleʻa and Nain Singh (no free one found).
