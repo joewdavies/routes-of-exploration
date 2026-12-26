@@ -1,0 +1,1177 @@
+{
+  "id": "powell-colorado-1869",
+  "name": "Powell's journey down the Green and Colorado rivers",
+  "leader": "John Wesley Powell",
+  "people": [
+    {
+      "name": "John Colton Sumner",
+      "role": "boatman and hunter"
+    },
+    {
+      "name": "George Bradley",
+      "role": "crew member"
+    },
+    {
+      "name": "Walter Powell",
+      "role": "Powell's brother"
+    },
+    {
+      "name": "Oramel Howland",
+      "role": "crew member, killed after leaving"
+    },
+    {
+      "name": "Seneca Howland",
+      "role": "crew member, killed after leaving"
+    },
+    {
+      "name": "William Dunn",
+      "role": "crew member, killed after leaving"
+    },
+    {
+      "name": "William Hawkins",
+      "role": "cook"
+    },
+    {
+      "name": "Andrew Hall",
+      "role": "boatman"
+    },
+    {
+      "name": "Frank Goodman",
+      "role": "left at the Uinta agency"
+    }
+  ],
+  "ships": [
+    "Emma Dean",
+    "Kitty Clyde's Sister",
+    "No Name",
+    "Maid of the Canyon"
+  ],
+  "startYear": 1869,
+  "endYear": 1869,
+  "regions": [
+    "north-america"
+  ],
+  "summary": "John Wesley Powell, a geologist and Union veteran who had lost an arm, took nine men in four wooden boats down the Green and Colorado rivers from Wyoming through the canyons, including the Grand Canyon. The country was home to Ute, Paiute, Navajo, Hualapai, Havasupai and other peoples, and Mormon settlers lived near the lower river. Powell's book also draws on a second trip in 1871-72.",
+  "outcome": "Six men finished. Frank Goodman left early. Oramel and Seneca Howland and Bill Dunn walked out near the end and were killed; Powell was later told that Shivwits Paiutes had killed them, though this is still debated.",
+  "photo": {
+    "caption": "The first camp of Powell’s second river trip, 1871. No photographer went on the first, in 1869.",
+    "by": "E. O. Beaman",
+    "licence": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:First_camp_of_the_John_Wesley_Powell_expedition,_in_the_willows,_Green_River,_Wyo._Terr._By_E._0._Beaman,_1871_-_NARA_-_517819.jpg",
+    "width": 900,
+    "height": 596,
+    "focus": 60
+  },
+  "sources": [
+    {
+      "id": "powell",
+      "title": "Exploration of the Colorado River of the West and its Tributaries",
+      "url": "https://archive.org/details/explorationofcol00smitrich",
+      "licence": "Public domain",
+      "author": "John Wesley Powell",
+      "year": 1875
+    },
+    {
+      "id": "osm",
+      "title": "OpenStreetMap, place coordinates",
+      "url": "https://www.openstreetmap.org/",
+      "licence": "ODbL 1.0",
+      "author": "OpenStreetMap contributors"
+    },
+    {
+      "id": "wikidata",
+      "title": "Wikidata, coordinate locations (P625)",
+      "url": "https://www.wikidata.org/",
+      "licence": "CC0 1.0"
+    }
+  ],
+  "legs": [
+    {
+      "id": "river",
+      "mode": "river",
+      "certainty": "documented",
+      "source": "powell",
+      "waypoints": [
+        {
+          "lon": -109.465,
+          "lat": 41.514,
+          "basis": "gazetteer",
+          "place": "Green River Station",
+          "date": "1869-05-24",
+          "note": "Ten men set off in four boats.",
+          "ref": "Powell 1875, 24 May",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -109.384,
+          "lat": 41.492,
+          "basis": "river"
+        },
+        {
+          "lon": -109.369,
+          "lat": 41.476,
+          "basis": "river"
+        },
+        {
+          "lon": -109.394,
+          "lat": 41.42,
+          "basis": "river"
+        },
+        {
+          "lon": -109.431,
+          "lat": 41.414,
+          "basis": "river"
+        },
+        {
+          "lon": -109.414,
+          "lat": 41.371,
+          "basis": "river"
+        },
+        {
+          "lon": -109.434,
+          "lat": 41.366,
+          "basis": "river"
+        },
+        {
+          "lon": -109.464,
+          "lat": 41.318,
+          "basis": "river"
+        },
+        {
+          "lon": -109.506,
+          "lat": 41.322,
+          "basis": "river"
+        },
+        {
+          "lon": -109.567,
+          "lat": 41.258,
+          "basis": "river"
+        },
+        {
+          "lon": -109.525,
+          "lat": 41.122,
+          "basis": "river"
+        },
+        {
+          "lon": -109.552,
+          "lat": 41.007,
+          "basis": "river"
+        },
+        {
+          "lon": -109.605,
+          "lat": 40.96,
+          "basis": "river"
+        },
+        {
+          "lon": -109.602,
+          "lat": 40.927,
+          "basis": "river"
+        },
+        {
+          "lon": -109.554,
+          "lat": 40.915,
+          "basis": "river"
+        },
+        {
+          "lon": -109.418,
+          "lat": 40.941,
+          "basis": "river"
+        },
+        {
+          "lon": -109.351,
+          "lat": 40.923,
+          "basis": "river"
+        },
+        {
+          "lon": -109.184,
+          "lat": 40.921,
+          "basis": "river"
+        },
+        {
+          "lon": -109.163,
+          "lat": 40.88,
+          "basis": "gazetteer",
+          "place": "Brown's Park",
+          "date": "1869-06-04",
+          "ref": "Powell 1875, 4 June",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -109.105,
+          "lat": 40.871,
+          "basis": "river"
+        },
+        {
+          "lon": -108.969,
+          "lat": 40.841,
+          "basis": "river"
+        },
+        {
+          "lon": -108.911,
+          "lat": 40.811,
+          "basis": "river"
+        },
+        {
+          "lon": -108.862,
+          "lat": 40.762,
+          "basis": "river"
+        },
+        {
+          "lon": -108.881,
+          "lat": 40.72,
+          "basis": "river"
+        },
+        {
+          "lon": -108.893,
+          "lat": 40.713,
+          "basis": "gazetteer",
+          "place": "Canyon of Lodore",
+          "date": "1869-06-08",
+          "note": "Just below, the boat No Name was wrecked and its supplies lost.",
+          "ref": "Powell 1875, 8 June",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -108.881,
+          "lat": 40.72,
+          "basis": "river"
+        },
+        {
+          "lon": -108.989,
+          "lat": 40.537,
+          "basis": "river"
+        },
+        {
+          "lon": -108.993,
+          "lat": 40.52,
+          "basis": "gazetteer",
+          "place": "Echo Park, mouth of the Yampa",
+          "date": "1869-06-17",
+          "ref": "Powell 1875, 17 June",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -108.989,
+          "lat": 40.537,
+          "basis": "river"
+        },
+        {
+          "lon": -109.047,
+          "lat": 40.554,
+          "basis": "river"
+        },
+        {
+          "lon": -109.108,
+          "lat": 40.554,
+          "basis": "river"
+        },
+        {
+          "lon": -109.156,
+          "lat": 40.503,
+          "basis": "river"
+        },
+        {
+          "lon": -109.215,
+          "lat": 40.484,
+          "basis": "river"
+        },
+        {
+          "lon": -109.221,
+          "lat": 40.483,
+          "basis": "gazetteer",
+          "place": "Split Mountain Canyon",
+          "date": "1869-06-25",
+          "ref": "Powell 1875, 25 June",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -109.215,
+          "lat": 40.484,
+          "basis": "river"
+        },
+        {
+          "lon": -109.229,
+          "lat": 40.416,
+          "basis": "river"
+        },
+        {
+          "lon": -109.291,
+          "lat": 40.436,
+          "basis": "river"
+        },
+        {
+          "lon": -109.35,
+          "lat": 40.32,
+          "basis": "river"
+        },
+        {
+          "lon": -109.451,
+          "lat": 40.317,
+          "basis": "river"
+        },
+        {
+          "lon": -109.489,
+          "lat": 40.262,
+          "basis": "river"
+        },
+        {
+          "lon": -109.533,
+          "lat": 40.291,
+          "basis": "river"
+        },
+        {
+          "lon": -109.554,
+          "lat": 40.276,
+          "basis": "river"
+        },
+        {
+          "lon": -109.564,
+          "lat": 40.206,
+          "basis": "river"
+        },
+        {
+          "lon": -109.544,
+          "lat": 40.18,
+          "basis": "river"
+        },
+        {
+          "lon": -109.578,
+          "lat": 40.164,
+          "basis": "river"
+        },
+        {
+          "lon": -109.654,
+          "lat": 40.081,
+          "basis": "river"
+        },
+        {
+          "lon": -109.678,
+          "lat": 40.084,
+          "basis": "river"
+        },
+        {
+          "lon": -109.677,
+          "lat": 40.089,
+          "basis": "gazetteer",
+          "place": "Mouth of the Uinta",
+          "date": "1869-06-28",
+          "note": "They visited the Ute agency, where Frank Goodman left the party.",
+          "ref": "Powell 1875, 28 June to 6 July",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -109.678,
+          "lat": 40.084,
+          "basis": "river"
+        },
+        {
+          "lon": -109.661,
+          "lat": 40.077,
+          "basis": "river"
+        },
+        {
+          "lon": -109.704,
+          "lat": 40.067,
+          "basis": "river"
+        },
+        {
+          "lon": -109.799,
+          "lat": 39.988,
+          "basis": "river"
+        },
+        {
+          "lon": -109.812,
+          "lat": 39.947,
+          "basis": "river"
+        },
+        {
+          "lon": -109.843,
+          "lat": 39.93,
+          "basis": "river"
+        },
+        {
+          "lon": -109.843,
+          "lat": 39.895,
+          "basis": "river"
+        },
+        {
+          "lon": -109.881,
+          "lat": 39.872,
+          "basis": "river"
+        },
+        {
+          "lon": -109.86,
+          "lat": 39.83,
+          "basis": "river"
+        },
+        {
+          "lon": -109.906,
+          "lat": 39.804,
+          "basis": "river"
+        },
+        {
+          "lon": -109.93,
+          "lat": 39.743,
+          "basis": "river"
+        },
+        {
+          "lon": -109.967,
+          "lat": 39.741,
+          "basis": "river"
+        },
+        {
+          "lon": -109.975,
+          "lat": 39.651,
+          "basis": "river"
+        },
+        {
+          "lon": -110.003,
+          "lat": 39.631,
+          "basis": "river"
+        },
+        {
+          "lon": -110.028,
+          "lat": 39.56,
+          "basis": "river"
+        },
+        {
+          "lon": -109.994,
+          "lat": 39.438,
+          "basis": "river"
+        },
+        {
+          "lon": -110.011,
+          "lat": 39.417,
+          "basis": "gazetteer",
+          "place": "Canyon of Desolation",
+          "ref": "Powell 1875, chapter VI, July",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -109.993,
+          "lat": 39.393,
+          "basis": "river"
+        },
+        {
+          "lon": -110.045,
+          "lat": 39.299,
+          "basis": "river"
+        },
+        {
+          "lon": -110.046,
+          "lat": 39.215,
+          "basis": "river"
+        },
+        {
+          "lon": -110.088,
+          "lat": 39.176,
+          "basis": "river"
+        },
+        {
+          "lon": -110.116,
+          "lat": 39.019,
+          "basis": "river"
+        },
+        {
+          "lon": -110.15,
+          "lat": 38.993,
+          "basis": "gazetteer",
+          "place": "Gunnison's Crossing",
+          "date": "1869-07-13",
+          "ref": "Powell 1875, 13 July",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -110.112,
+          "lat": 38.995,
+          "basis": "river"
+        },
+        {
+          "lon": -110.105,
+          "lat": 38.954,
+          "basis": "river"
+        },
+        {
+          "lon": -110.143,
+          "lat": 38.892,
+          "basis": "river"
+        },
+        {
+          "lon": -110.068,
+          "lat": 38.789,
+          "basis": "river"
+        },
+        {
+          "lon": -110.105,
+          "lat": 38.775,
+          "basis": "gazetteer",
+          "place": "Mouth of the San Rafael",
+          "date": "1869-07-14",
+          "ref": "Powell 1875, 14 July",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -110.078,
+          "lat": 38.745,
+          "basis": "river"
+        },
+        {
+          "lon": -110.083,
+          "lat": 38.72,
+          "basis": "river"
+        },
+        {
+          "lon": -110.022,
+          "lat": 38.618,
+          "basis": "river"
+        },
+        {
+          "lon": -109.983,
+          "lat": 38.608,
+          "basis": "river"
+        },
+        {
+          "lon": -110.041,
+          "lat": 38.584,
+          "basis": "river"
+        },
+        {
+          "lon": -109.972,
+          "lat": 38.563,
+          "basis": "river"
+        },
+        {
+          "lon": -109.966,
+          "lat": 38.544,
+          "basis": "river"
+        },
+        {
+          "lon": -110.017,
+          "lat": 38.516,
+          "basis": "river"
+        },
+        {
+          "lon": -109.986,
+          "lat": 38.471,
+          "basis": "river"
+        },
+        {
+          "lon": -109.999,
+          "lat": 38.399,
+          "basis": "river"
+        },
+        {
+          "lon": -109.945,
+          "lat": 38.358,
+          "basis": "river"
+        },
+        {
+          "lon": -109.879,
+          "lat": 38.25,
+          "basis": "river"
+        },
+        {
+          "lon": -109.892,
+          "lat": 38.2,
+          "basis": "river"
+        },
+        {
+          "lon": -109.87,
+          "lat": 38.186,
+          "basis": "river"
+        },
+        {
+          "lon": -109.919,
+          "lat": 38.147,
+          "basis": "river"
+        },
+        {
+          "lon": -109.93,
+          "lat": 38.161,
+          "basis": "gazetteer",
+          "place": "Junction of the Grand and Green (Spanish Bottom)",
+          "date": "1869-07-17",
+          "note": "They camped where the two rivers join and dried their spoiled food.",
+          "ref": "Powell 1875, 17-18 July; placed just below the junction",
+          "stop": true,
+          "coordSource": "osm"
+        },
+        {
+          "lon": -109.919,
+          "lat": 38.147,
+          "basis": "river"
+        },
+        {
+          "lon": -110.018,
+          "lat": 38.082,
+          "basis": "river"
+        },
+        {
+          "lon": -110.068,
+          "lat": 38.001,
+          "basis": "river"
+        },
+        {
+          "lon": -110.134,
+          "lat": 37.998,
+          "basis": "river"
+        },
+        {
+          "lon": -110.209,
+          "lat": 37.894,
+          "basis": "river"
+        },
+        {
+          "lon": -110.294,
+          "lat": 37.877,
+          "basis": "gazetteer",
+          "place": "Cataract Canyon",
+          "date": "1869-07-23",
+          "ref": "Powell 1875, July, below the junction",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -110.392,
+          "lat": 37.892,
+          "basis": "gazetteer",
+          "place": "Mouth of the Dirty Devil",
+          "date": "1869-07-28",
+          "ref": "Powell 1875, 28 July",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -110.382,
+          "lat": 37.895,
+          "basis": "river"
+        },
+        {
+          "lon": -110.408,
+          "lat": 37.845,
+          "basis": "river"
+        },
+        {
+          "lon": -110.455,
+          "lat": 37.814,
+          "basis": "river"
+        },
+        {
+          "lon": -110.428,
+          "lat": 37.764,
+          "basis": "river"
+        },
+        {
+          "lon": -110.475,
+          "lat": 37.706,
+          "basis": "river"
+        },
+        {
+          "lon": -110.478,
+          "lat": 37.672,
+          "basis": "river"
+        },
+        {
+          "lon": -110.586,
+          "lat": 37.599,
+          "basis": "river"
+        },
+        {
+          "lon": -110.647,
+          "lat": 37.53,
+          "basis": "river"
+        },
+        {
+          "lon": -110.652,
+          "lat": 37.502,
+          "basis": "river"
+        },
+        {
+          "lon": -110.727,
+          "lat": 37.49,
+          "basis": "river"
+        },
+        {
+          "lon": -110.688,
+          "lat": 37.439,
+          "basis": "river"
+        },
+        {
+          "lon": -110.725,
+          "lat": 37.393,
+          "basis": "river"
+        },
+        {
+          "lon": -110.733,
+          "lat": 37.348,
+          "basis": "river"
+        },
+        {
+          "lon": -110.812,
+          "lat": 37.318,
+          "basis": "river"
+        },
+        {
+          "lon": -110.881,
+          "lat": 37.203,
+          "basis": "river"
+        },
+        {
+          "lon": -110.918,
+          "lat": 37.174,
+          "basis": "river"
+        },
+        {
+          "lon": -110.924,
+          "lat": 37.163,
+          "basis": "gazetteer",
+          "place": "Music Temple",
+          "date": "1869-08-01",
+          "ref": "Powell 1875, 31 July to 2 August",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -110.933,
+          "lat": 37.153,
+          "basis": "river"
+        },
+        {
+          "lon": -110.988,
+          "lat": 37.12,
+          "basis": "river"
+        },
+        {
+          "lon": -111.149,
+          "lat": 37.112,
+          "basis": "river"
+        },
+        {
+          "lon": -111.207,
+          "lat": 37.067,
+          "basis": "river"
+        },
+        {
+          "lon": -111.274,
+          "lat": 37.08,
+          "basis": "river"
+        },
+        {
+          "lon": -111.292,
+          "lat": 37.026,
+          "basis": "river"
+        },
+        {
+          "lon": -111.417,
+          "lat": 37.027,
+          "basis": "river"
+        },
+        {
+          "lon": -111.473,
+          "lat": 36.932,
+          "basis": "river"
+        },
+        {
+          "lon": -111.562,
+          "lat": 36.866,
+          "basis": "river"
+        },
+        {
+          "lon": -111.585,
+          "lat": 36.867,
+          "basis": "gazetteer",
+          "place": "Mouth of the Paria",
+          "date": "1869-08-04",
+          "ref": "Powell 1875, 4 August",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -111.577,
+          "lat": 36.857,
+          "basis": "river"
+        },
+        {
+          "lon": -111.63,
+          "lat": 36.822,
+          "basis": "river"
+        },
+        {
+          "lon": -111.683,
+          "lat": 36.725,
+          "basis": "river"
+        },
+        {
+          "lon": -111.727,
+          "lat": 36.698,
+          "basis": "river"
+        },
+        {
+          "lon": -111.759,
+          "lat": 36.65,
+          "basis": "river"
+        },
+        {
+          "lon": -111.763,
+          "lat": 36.61,
+          "basis": "river"
+        },
+        {
+          "lon": -111.841,
+          "lat": 36.525,
+          "basis": "river"
+        },
+        {
+          "lon": -111.829,
+          "lat": 36.467,
+          "basis": "river"
+        },
+        {
+          "lon": -111.871,
+          "lat": 36.419,
+          "basis": "river"
+        },
+        {
+          "lon": -111.843,
+          "lat": 36.405,
+          "basis": "river"
+        },
+        {
+          "lon": -111.884,
+          "lat": 36.377,
+          "basis": "river"
+        },
+        {
+          "lon": -111.866,
+          "lat": 36.364,
+          "basis": "river"
+        },
+        {
+          "lon": -111.857,
+          "lat": 36.315,
+          "basis": "river"
+        },
+        {
+          "lon": -111.809,
+          "lat": 36.267,
+          "basis": "river"
+        },
+        {
+          "lon": -111.802,
+          "lat": 36.191,
+          "basis": "river"
+        },
+        {
+          "lon": -111.804,
+          "lat": 36.191,
+          "basis": "gazetteer",
+          "place": "Mouth of the Little Colorado",
+          "date": "1869-08-10",
+          "note": "With food running short, they prepared to enter the Grand Canyon.",
+          "ref": "Powell 1875, 10-12 August",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -111.802,
+          "lat": 36.191,
+          "basis": "river"
+        },
+        {
+          "lon": -111.8,
+          "lat": 36.214,
+          "basis": "river"
+        },
+        {
+          "lon": -111.822,
+          "lat": 36.117,
+          "basis": "river"
+        },
+        {
+          "lon": -111.929,
+          "lat": 36.055,
+          "basis": "river"
+        },
+        {
+          "lon": -112.052,
+          "lat": 36.104,
+          "basis": "river"
+        },
+        {
+          "lon": -112.093,
+          "lat": 36.104,
+          "basis": "river"
+        },
+        {
+          "lon": -112.096,
+          "lat": 36.102,
+          "basis": "gazetteer",
+          "place": "Bright Angel Creek",
+          "date": "1869-08-16",
+          "ref": "Powell 1875, 16 August",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -112.093,
+          "lat": 36.104,
+          "basis": "river"
+        },
+        {
+          "lon": -112.223,
+          "lat": 36.117,
+          "basis": "river"
+        },
+        {
+          "lon": -112.231,
+          "lat": 36.145,
+          "basis": "river"
+        },
+        {
+          "lon": -112.294,
+          "lat": 36.176,
+          "basis": "river"
+        },
+        {
+          "lon": -112.355,
+          "lat": 36.256,
+          "basis": "river"
+        },
+        {
+          "lon": -112.395,
+          "lat": 36.257,
+          "basis": "river"
+        },
+        {
+          "lon": -112.441,
+          "lat": 36.216,
+          "basis": "river"
+        },
+        {
+          "lon": -112.513,
+          "lat": 36.266,
+          "basis": "river"
+        },
+        {
+          "lon": -112.465,
+          "lat": 36.328,
+          "basis": "river"
+        },
+        {
+          "lon": -112.465,
+          "lat": 36.387,
+          "basis": "river"
+        },
+        {
+          "lon": -112.5,
+          "lat": 36.4,
+          "basis": "river"
+        },
+        {
+          "lon": -112.63,
+          "lat": 36.402,
+          "basis": "river"
+        },
+        {
+          "lon": -112.659,
+          "lat": 36.355,
+          "basis": "river"
+        },
+        {
+          "lon": -112.707,
+          "lat": 36.354,
+          "basis": "river"
+        },
+        {
+          "lon": -112.71,
+          "lat": 36.33,
+          "basis": "river"
+        },
+        {
+          "lon": -112.777,
+          "lat": 36.295,
+          "basis": "river"
+        },
+        {
+          "lon": -112.877,
+          "lat": 36.28,
+          "basis": "river"
+        },
+        {
+          "lon": -112.953,
+          "lat": 36.238,
+          "basis": "river"
+        },
+        {
+          "lon": -113.021,
+          "lat": 36.233,
+          "basis": "river"
+        },
+        {
+          "lon": -113.179,
+          "lat": 36.158,
+          "basis": "river"
+        },
+        {
+          "lon": -113.219,
+          "lat": 36.088,
+          "basis": "river"
+        },
+        {
+          "lon": -113.3,
+          "lat": 36.084,
+          "basis": "river"
+        },
+        {
+          "lon": -113.316,
+          "lat": 36.072,
+          "basis": "river"
+        },
+        {
+          "lon": -113.339,
+          "lat": 36.04,
+          "basis": "river"
+        },
+        {
+          "lon": -113.309,
+          "lat": 35.851,
+          "basis": "river"
+        },
+        {
+          "lon": -113.35,
+          "lat": 35.762,
+          "basis": "river"
+        },
+        {
+          "lon": -113.4,
+          "lat": 35.746,
+          "basis": "river"
+        },
+        {
+          "lon": -113.482,
+          "lat": 35.762,
+          "basis": "river"
+        },
+        {
+          "lon": -113.593,
+          "lat": 35.828,
+          "basis": "river"
+        },
+        {
+          "lon": -113.57,
+          "lat": 35.823,
+          "basis": "gazetteer",
+          "place": "Separation Canyon",
+          "date": "1869-08-28",
+          "note": "Three men left the boats to walk out and were never seen again.",
+          "ref": "Powell 1875, 27-28 August; the canyon mouth, named later for this parting",
+          "stop": true,
+          "coordSource": "osm"
+        },
+        {
+          "lon": -113.593,
+          "lat": 35.828,
+          "basis": "river"
+        },
+        {
+          "lon": -113.636,
+          "lat": 35.831,
+          "basis": "river"
+        },
+        {
+          "lon": -113.699,
+          "lat": 35.899,
+          "basis": "river"
+        },
+        {
+          "lon": -113.781,
+          "lat": 36.041,
+          "basis": "river"
+        },
+        {
+          "lon": -113.84,
+          "lat": 36.061,
+          "basis": "river"
+        },
+        {
+          "lon": -113.967,
+          "lat": 35.983,
+          "basis": "gazetteer",
+          "place": "Grand Wash",
+          "date": "1869-08-29",
+          "ref": "Powell 1875, 29 August",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -114.124,
+          "lat": 36.046,
+          "basis": "river"
+        },
+        {
+          "lon": -114.208,
+          "lat": 36.023,
+          "basis": "river"
+        },
+        {
+          "lon": -114.257,
+          "lat": 36.032,
+          "basis": "river"
+        },
+        {
+          "lon": -114.348,
+          "lat": 36.14,
+          "basis": "river"
+        },
+        {
+          "lon": -114.397,
+          "lat": 36.143,
+          "basis": "river"
+        },
+        {
+          "lon": -114.416,
+          "lat": 36.146,
+          "basis": "gazetteer",
+          "place": "Mouth of the Virgin River",
+          "date": "1869-08-30",
+          "note": "Mormon settlers met them at the end of the canyons.",
+          "ref": "Powell 1875, 30 August",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "powell",
+      "waypoints": [
+        {
+          "lon": -114.416,
+          "lat": 36.146,
+          "basis": "gazetteer",
+          "place": "Mouth of the Virgin River",
+          "ref": "Powell 1875, 31 August",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -114.37,
+          "lat": 36.466,
+          "basis": "gazetteer",
+          "place": "St Thomas",
+          "date": "1869-09",
+          "ref": "Powell 1875, 1 September",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -111.883,
+          "lat": 40.75,
+          "basis": "gazetteer",
+          "place": "Salt Lake City",
+          "note": "Powell went home this way; four of the crew carried on down the river.",
+          "ref": "Powell 1875, 1 September",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    }
+  ]
+}

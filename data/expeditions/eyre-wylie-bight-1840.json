@@ -1,0 +1,713 @@
+{
+  "id": "eyre-wylie-bight-1840",
+  "name": "Eyre from Adelaide to King George's Sound",
+  "leader": "Edward John Eyre",
+  "people": [
+    {
+      "name": "Wylie",
+      "role": "Aboriginal companion from King George's Sound, who stayed to the end"
+    },
+    {
+      "name": "John Baxter",
+      "role": "overseer, shot dead on the way"
+    },
+    {
+      "name": "Edward Scott",
+      "role": "assistant who travelled part of the way"
+    },
+    {
+      "name": "Joey",
+      "role": "Aboriginal youth who left after the killing"
+    },
+    {
+      "name": "Yarry",
+      "role": "Aboriginal youth who left after the killing"
+    },
+    {
+      "name": "Captain Rossiter",
+      "role": "master of the whaler that restocked them"
+    }
+  ],
+  "ships": [
+    "Waterwitch",
+    "Hero",
+    "Mississippi",
+    "Truelove"
+  ],
+  "startYear": 1840,
+  "endYear": 1841,
+  "regions": [
+    "oceania"
+  ],
+  "summary": "Eyre left Adelaide to look for a route into the centre of Australia, but salt lakes and dry plains turned him back. He then went west. Wylie, an Aboriginal youth from King George's Sound, joined him by ship at Fowlers Bay in early 1841. On the march along the Great Australian Bight, two of the party, Joey and Yarry, shot the overseer John Baxter dead and left with guns and food. Eyre and Wylie went on alone.",
+  "outcome": "No way north or good grazing land to the west was found. With help from a French whaling ship, Eyre and Wylie reached Albany after more than a year, and Wylie was granted a government food allowance.",
+  "photo": {
+    "kind": "engraving",
+    "caption": "Wylie, who walked with Eyre to the end, from Eyre’s own book, 1845.",
+    "by": "J. Neill",
+    "licence": "Public domain",
+    "url": "https://archive.org/details/journalsofexpedi01eyre",
+    "width": 720,
+    "height": 915,
+    "focus": 30
+  },
+  "sources": [
+    {
+      "id": "j1",
+      "title": "Journals of Expeditions of Discovery into Central Australia, and Overland from Adelaide to King George's Sound, volume 1",
+      "url": "https://www.gutenberg.org/ebooks/5344",
+      "licence": "Public domain",
+      "author": "Edward John Eyre",
+      "year": 1845
+    },
+    {
+      "id": "j2",
+      "title": "Journals of Expeditions of Discovery into Central Australia, and Overland from Adelaide to King George's Sound, volume 2",
+      "url": "https://www.gutenberg.org/ebooks/5345",
+      "licence": "Public domain",
+      "author": "Edward John Eyre",
+      "year": 1845
+    },
+    {
+      "id": "wpb",
+      "title": "Wikipedia: John Baxter (explorer) (facts only, no text copied)",
+      "url": "https://en.wikipedia.org/wiki/John_Baxter_%28explorer%29",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "wikidata",
+      "title": "Wikidata, coordinate locations (P625)",
+      "url": "https://www.wikidata.org/",
+      "licence": "CC0 1.0"
+    }
+  ],
+  "legs": [
+    {
+      "id": "to-depot",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "j1",
+      "waypoints": [
+        {
+          "lon": 138.6,
+          "lat": -34.928,
+          "basis": "gazetteer",
+          "place": "Adelaide",
+          "date": "1840-06-18",
+          "note": "Set out with drays, horses and sheep to search the interior.",
+          "ref": "Eyre, Journals (1845), entry for 1840-06-18",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 138.745,
+          "lat": -34.598,
+          "basis": "gazetteer",
+          "place": "Gawler",
+          "date": "1840-06-19",
+          "ref": "Eyre, Journals (1845), entry for 1840-06-19",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 138.6,
+          "lat": -34.266,
+          "basis": "derived",
+          "place": "Camp on the Light River",
+          "date": "1840-06-22",
+          "note": "Latitude from the journal; the longitude is estimated between known places.",
+          "ref": "Eyre, Journals (1845), entry for 1840-06-22, printed latitude"
+        },
+        {
+          "lon": 138.251,
+          "lat": -33.467,
+          "basis": "derived",
+          "place": "Broughton River crossing",
+          "date": "1840-06-26",
+          "note": "Latitude from the journal; the longitude is estimated between known places.",
+          "ref": "Eyre, Journals (1845), entry for 1840-06-26, printed latitude"
+        },
+        {
+          "lon": 138.191,
+          "lat": -33.3,
+          "basis": "derived",
+          "place": "Crystal Brook",
+          "date": "1840-06-28",
+          "note": "Latitude from the journal; the longitude is estimated between known places.",
+          "ref": "Eyre, Journals (1845), entry for 1840-06-28, printed latitude"
+        },
+        {
+          "lon": 138.158,
+          "lat": -33.121,
+          "basis": "derived",
+          "date": "1840-06-29",
+          "note": "Latitude from the journal; the longitude is estimated between known places.",
+          "ref": "Eyre, Journals (1845), entry for 1840-06-29, printed latitude"
+        },
+        {
+          "lon": 138.133,
+          "lat": -32.986,
+          "basis": "derived",
+          "date": "1840-06-30",
+          "note": "Latitude from the journal; the longitude is estimated between known places.",
+          "ref": "Eyre, Journals (1845), entry for 1840-06-30, printed latitude"
+        },
+        {
+          "lon": 138.078,
+          "lat": -32.691,
+          "basis": "derived",
+          "date": "1840-07-01",
+          "note": "Latitude from the journal; the longitude is estimated between known places.",
+          "ref": "Eyre, Journals (1845), entry for 1840-07-01, printed latitude"
+        },
+        {
+          "lon": 137.979,
+          "lat": -32.233,
+          "basis": "derived",
+          "place": "Depot near Mount Arden",
+          "date": "1840-07-03",
+          "note": "Made a base camp for riding ahead to find water.",
+          "ref": "Eyre, Journals (1845), entry for 1840-07-03, printed latitude of the depot",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "north",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "j1",
+      "waypoints": [
+        {
+          "lon": 137.979,
+          "lat": -32.233,
+          "basis": "derived",
+          "place": "Depot near Mount Arden",
+          "date": "1840-07",
+          "note": "The depot near Mount Arden.",
+          "ref": "Eyre, Journals (1845), entry for 1840-07, printed latitude of the depot"
+        },
+        {
+          "lon": 138.164,
+          "lat": -31.817,
+          "basis": "derived",
+          "place": "Mount Eyre",
+          "date": "1840-07-07",
+          "note": "Position of the hill, from OpenStreetMap.",
+          "ref": "Eyre, Journals (1845), entry for 7 July 1840"
+        },
+        {
+          "lon": 138.198,
+          "lat": -31.417,
+          "basis": "derived",
+          "date": "1840-07-09",
+          "note": "Latitude from the journal; the longitude is estimated between known places.",
+          "ref": "Eyre, Journals (1845), entry for 1840-07-09, printed latitude"
+        },
+        {
+          "lon": 138.235,
+          "lat": -30.967,
+          "basis": "derived",
+          "date": "1840-07-11",
+          "note": "Latitude from the journal; the longitude is estimated between known places.",
+          "ref": "Eyre, Journals (1845), entry for 1840-07-11, printed latitude"
+        },
+        {
+          "lon": 138.24,
+          "lat": -30.917,
+          "basis": "derived",
+          "date": "1840-07-14",
+          "note": "Latitude from the journal; the longitude is estimated between known places.",
+          "ref": "Eyre, Journals (1845), entry for 1840-07-14, printed latitude"
+        },
+        {
+          "lon": 138.245,
+          "lat": -30.85,
+          "basis": "derived",
+          "date": "1840-07-15",
+          "note": "Latitude from the journal; the longitude is estimated between known places.",
+          "ref": "Eyre, Journals (1845), entry for 1840-07-15, printed latitude"
+        },
+        {
+          "lon": 137.979,
+          "lat": -32.233,
+          "basis": "derived",
+          "place": "Depot near Mount Arden",
+          "date": "1840-07-25",
+          "note": "The depot near Mount Arden.",
+          "ref": "Eyre, Journals (1845), entry for 1840-07-25, printed latitude of the depot"
+        },
+        {
+          "lon": 138.272,
+          "lat": -30.533,
+          "basis": "derived",
+          "place": "Waterhole on The Scott",
+          "date": "1840-08-06",
+          "note": "Latitude from the journal; the longitude is estimated between known places.",
+          "ref": "Eyre, Journals (1845), entry for 1840-08-06, printed latitude"
+        },
+        {
+          "lon": 137.86,
+          "lat": -29.5,
+          "basis": "derived",
+          "place": "Edge of Lake Torrens",
+          "date": "1840-08-14",
+          "note": "He saw the lake bed here; latitude about 29 degrees from the journal, longitude that of Lake Torrens.",
+          "ref": "Eyre, Journals (1845), entry for 14 August 1840"
+        },
+        {
+          "lon": 139.683,
+          "lat": -29.683,
+          "basis": "gazetteer",
+          "place": "Mount Hopeless",
+          "date": "1840-09-02",
+          "note": "Climbed a hill, saw only flat salt country, and gave up the north.",
+          "ref": "Eyre, Journals (1845), entry for 1840-09-02",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 137.979,
+          "lat": -32.233,
+          "basis": "derived",
+          "place": "Depot near Mount Arden",
+          "date": "1840-09-09",
+          "note": "The depot near Mount Arden.",
+          "ref": "Eyre, Journals (1845), entry for 1840-09-09, printed latitude of the depot"
+        }
+      ]
+    },
+    {
+      "id": "to-lincoln",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "j1",
+      "waypoints": [
+        {
+          "lon": 137.979,
+          "lat": -32.233,
+          "basis": "derived",
+          "place": "Depot near Mount Arden",
+          "date": "1840-09-12",
+          "note": "The depot near Mount Arden.",
+          "ref": "Eyre, Journals (1845), entry for 1840-09-12, printed latitude of the depot"
+        },
+        {
+          "lon": 137.766,
+          "lat": -32.492,
+          "basis": "gazetteer",
+          "place": "Head of Spencer Gulf",
+          "date": "1840-09-13",
+          "ref": "Eyre, Journals (1845), entry for 1840-09-13",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 137.466,
+          "lat": -32.667,
+          "basis": "derived",
+          "place": "Baxter's Range",
+          "date": "1840-09-15",
+          "note": "Latitude from the journal; the longitude is estimated between known places.",
+          "ref": "Eyre, Journals (1845), entry for 1840-09-15, printed latitude"
+        },
+        {
+          "lon": 136.996,
+          "lat": -33.187,
+          "basis": "derived",
+          "date": "1840-09-23",
+          "note": "Latitude from the journal; the longitude is estimated between known places.",
+          "ref": "Eyre, Journals (1845), entry for 1840-09-23, printed latitude"
+        },
+        {
+          "lon": 136.906,
+          "lat": -33.309,
+          "basis": "derived",
+          "date": "1840-09-25",
+          "note": "Latitude from the journal; the longitude is estimated between known places.",
+          "ref": "Eyre, Journals (1845), entry for 1840-09-25, printed latitude"
+        },
+        {
+          "lon": 136.766,
+          "lat": -33.5,
+          "basis": "derived",
+          "date": "1840-09-26",
+          "note": "Latitude from the journal; the longitude is estimated between known places.",
+          "ref": "Eyre, Journals (1845), entry for 1840-09-26, printed latitude"
+        },
+        {
+          "lon": 136.712,
+          "lat": -33.574,
+          "basis": "derived",
+          "date": "1840-09-27",
+          "note": "Latitude from the journal; the longitude is estimated between known places.",
+          "ref": "Eyre, Journals (1845), entry for 1840-09-27, printed latitude"
+        },
+        {
+          "lon": 136.521,
+          "lat": -33.833,
+          "basis": "derived",
+          "date": "1840-09-28",
+          "note": "Latitude from the journal; the longitude is estimated between known places.",
+          "ref": "Eyre, Journals (1845), entry for 1840-09-28, printed latitude"
+        },
+        {
+          "lon": 136.241,
+          "lat": -34.214,
+          "basis": "derived",
+          "date": "1840-09-30",
+          "note": "Latitude from the journal; the longitude is estimated between known places.",
+          "ref": "Eyre, Journals (1845), entry for 1840-09-30, printed latitude"
+        },
+        {
+          "lon": 135.861,
+          "lat": -34.732,
+          "basis": "gazetteer",
+          "place": "Port Lincoln",
+          "date": "1840-10-03",
+          "note": "Came down for supplies while the overseer took the others across.",
+          "ref": "Eyre, Journals (1845), entry for 1840-10-03",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "to-fowlers",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "j1",
+      "waypoints": [
+        {
+          "lon": 135.861,
+          "lat": -34.732,
+          "basis": "gazetteer",
+          "place": "Port Lincoln",
+          "date": "1840-10-24",
+          "ref": "Eyre, Journals (1845), entry for 1840-10-24",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 135.168,
+          "lat": -34.121,
+          "basis": "derived",
+          "date": "1840-10-27",
+          "note": "Latitude from the journal; the longitude is estimated between known places.",
+          "ref": "Eyre, Journals (1845), entry for 1840-10-27, printed latitude"
+        },
+        {
+          "lon": 134.959,
+          "lat": -33.776,
+          "basis": "derived",
+          "date": "1840-10-29",
+          "note": "Latitude from the journal; the longitude is estimated between known places.",
+          "ref": "Eyre, Journals (1845), entry for 1840-10-29, printed latitude"
+        },
+        {
+          "lon": 134.68,
+          "lat": -33.243,
+          "basis": "derived",
+          "date": "1840-11-01",
+          "note": "Latitude from the journal; the longitude is estimated between known places.",
+          "ref": "Eyre, Journals (1845), entry for 1840-11-01, printed latitude"
+        },
+        {
+          "lon": 134.235,
+          "lat": -32.817,
+          "basis": "derived",
+          "place": "Spring near Streaky Bay",
+          "date": "1840-11-03",
+          "note": "Latitude from the journal; the longitude is estimated between known places.",
+          "ref": "Eyre, Journals (1845), entry for 1840-11-03, printed latitude"
+        },
+        {
+          "lon": 133.933,
+          "lat": -32.367,
+          "basis": "gazetteer",
+          "place": "Smoky Bay",
+          "date": "1840-11",
+          "ref": "Eyre, Journals (1845), entry for November 1840",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 133.533,
+          "lat": -32.083,
+          "basis": "gazetteer",
+          "place": "Denial Bay",
+          "date": "1840-11",
+          "ref": "Eyre, Journals (1845), entry for November 1840",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 132.433,
+          "lat": -31.983,
+          "basis": "gazetteer",
+          "place": "Fowlers Bay",
+          "date": "1840-11-17",
+          "ref": "Eyre, Journals (1845), entry for 1840-11-17",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "bight",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "j1",
+      "waypoints": [
+        {
+          "lon": 132.433,
+          "lat": -31.983,
+          "basis": "gazetteer",
+          "place": "Fowlers Bay",
+          "date": "1840-12",
+          "ref": "Eyre, Journals (1845), entry for 1840-12",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 131.159,
+          "lat": -31.494,
+          "basis": "gazetteer",
+          "place": "Head of the Bight",
+          "date": "1841-01-07",
+          "ref": "Eyre, Journals (1845), entry for 1841-01-07",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 130.4,
+          "lat": -31.57,
+          "basis": "derived",
+          "place": "Furthest point west",
+          "date": "1841-01",
+          "note": "About forty-five miles past the head of the bight, the distance he gives.",
+          "ref": "Eyre, Journals (1845), entry for 17 January 1841"
+        },
+        {
+          "lon": 132.433,
+          "lat": -31.983,
+          "basis": "gazetteer",
+          "place": "Fowlers Bay",
+          "date": "1841-01",
+          "note": "Wylie arrived by ship; wagons were given up for a party on foot.",
+          "ref": "Eyre, Journals (1845), entry for 1841-01",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "cliffs",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "j1",
+      "waypoints": [
+        {
+          "lon": 132.433,
+          "lat": -31.983,
+          "basis": "gazetteer",
+          "place": "Fowlers Bay",
+          "date": "1841-02-25",
+          "ref": "Eyre, Journals (1845), entry for 1841-02-25",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 131.159,
+          "lat": -31.494,
+          "basis": "gazetteer",
+          "place": "Head of the Bight",
+          "date": "1841-03",
+          "ref": "Eyre, Journals (1845), entry for 1841-03",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 130.721,
+          "lat": -31.529,
+          "basis": "derived",
+          "date": "1841-03-08",
+          "note": "Placed along the coast from the distance he gives, between two fixed points.",
+          "ref": "Eyre, Journals (1845), entry for 1841-03-08"
+        },
+        {
+          "lon": 129.304,
+          "lat": -31.641,
+          "basis": "derived",
+          "date": "1841-03-10",
+          "note": "Placed along the coast from the distance he gives, between two fixed points.",
+          "ref": "Eyre, Journals (1845), entry for 1841-03-10"
+        },
+        {
+          "lon": 128.883,
+          "lat": -31.675,
+          "basis": "gazetteer",
+          "place": "Sand hills near Eucla",
+          "date": "1841-03-11",
+          "note": "Dug wells in the sand after days of thirst.",
+          "ref": "Eyre, Journals (1845), entry for 1841-03-11",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 128.124,
+          "lat": -31.843,
+          "basis": "derived",
+          "date": "1841-03-19",
+          "note": "Placed along the coast from the distance he gives, between two fixed points.",
+          "ref": "Eyre, Journals (1845), entry for 1841-03-19"
+        },
+        {
+          "lon": 127.517,
+          "lat": -31.977,
+          "basis": "derived",
+          "date": "1841-03-26",
+          "note": "Placed along the coast from the distance he gives, between two fixed points.",
+          "ref": "Eyre, Journals (1845), entry for 1841-03-26"
+        },
+        {
+          "lon": 126.947,
+          "lat": -32.103,
+          "basis": "derived",
+          "date": "1841-03-27",
+          "note": "Placed along the coast from the distance he gives, between two fixed points.",
+          "ref": "Eyre, Journals (1845), entry for 1841-03-27"
+        },
+        {
+          "lon": 126.492,
+          "lat": -32.204,
+          "basis": "derived",
+          "date": "1841-03-29",
+          "note": "Placed along the coast from the distance he gives, between two fixed points.",
+          "ref": "Eyre, Journals (1845), entry for 1841-03-29"
+        },
+        {
+          "lon": 126.302,
+          "lat": -32.246,
+          "basis": "derived",
+          "place": "Sand hills at the later Eyre station",
+          "date": "1841-03-30",
+          "note": "The sand hills where they dug are placed by the present Eyre Bird Observatory.",
+          "ref": "Eyre, Journals (1845), entry for 30 March 1841"
+        },
+        {
+          "lon": 125.49,
+          "lat": -32.269,
+          "basis": "derived",
+          "place": "Camp where Baxter was killed",
+          "date": "1841-04-29",
+          "note": "Two of the party killed the overseer in the night.",
+          "ref": "Eyre, Journals (1845), entry for 29 April 1841; place as given in Wikipedia on John Baxter",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "alone",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "j2",
+      "waypoints": [
+        {
+          "lon": 125.49,
+          "lat": -32.269,
+          "basis": "derived",
+          "place": "Camp where Baxter was killed",
+          "date": "1841-04-30",
+          "note": "Placed by present Caiguna; the camp lay on the coast to the south, and the exact spot is not fixed here.",
+          "ref": "Eyre, Journals (1845), entry for 29 April 1841; place as given in Wikipedia on John Baxter"
+        },
+        {
+          "lon": 125.16,
+          "lat": -32.561,
+          "basis": "derived",
+          "date": "1841-05-02",
+          "note": "Placed along the coast from the distance he gives, between two fixed points.",
+          "ref": "Eyre, Journals (1845), entry for 1841-05-02"
+        },
+        {
+          "lon": 123.764,
+          "lat": -33.797,
+          "basis": "derived",
+          "place": "Point Malcolm",
+          "date": "1841-05-19",
+          "note": "Position of the point, from OpenStreetMap.",
+          "ref": "Eyre, Journals (1845), entry for 19 May 1841"
+        },
+        {
+          "lon": 123.369,
+          "lat": -33.704,
+          "basis": "gazetteer",
+          "place": "Cape Arid",
+          "date": "1841-05",
+          "ref": "Eyre, Journals (1845), entry for 26 May 1841",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 122.232,
+          "lat": -33.994,
+          "basis": "gazetteer",
+          "place": "Bay near Lucky Bay",
+          "date": "1841-06-02",
+          "note": "Found a French whaler at anchor and rested aboard.",
+          "ref": "Eyre, Journals (1845), entry for 1841-06-02",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 120.025,
+          "lat": -33.923,
+          "basis": "gazetteer",
+          "place": "Mount Barren ranges",
+          "date": "1841-06-27",
+          "ref": "Eyre, Journals (1845), entry for 1841-06-27",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 117.881,
+          "lat": -35.023,
+          "basis": "gazetteer",
+          "place": "Albany",
+          "date": "1841-07-07",
+          "note": "Walked into town through heavy rain.",
+          "ref": "Eyre, Journals (1845), entry for 1841-07-07",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "mode": "sea",
+      "certainty": "conjectural",
+      "source": "j2",
+      "waypoints": [
+        {
+          "lon": 117.881,
+          "lat": -35.023,
+          "basis": "gazetteer",
+          "place": "Albany",
+          "date": "1841-07-13",
+          "ref": "Eyre, Journals (1845), entry for 1841-07-13",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 138.212,
+          "lat": -35.187,
+          "basis": "shaping"
+        },
+        {
+          "lon": 138.488,
+          "lat": -34.937,
+          "basis": "shaping"
+        },
+        {
+          "lon": 138.6,
+          "lat": -34.928,
+          "basis": "gazetteer",
+          "place": "Adelaide",
+          "date": "1841-07-26",
+          "note": "Returned by ship after more than a year away.",
+          "ref": "Eyre, Journals (1845), entry for 1841-07-26",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1746 @@
+{
+  "id": "kotzebue-rurik-1815",
+  "name": "Kotzebue's voyage round the world in the Rurik",
+  "leader": "Otto von Kotzebue",
+  "people": [
+    {
+      "name": "Kadu",
+      "role": "islander from Ulle in the Carolines who joined at Radak and later chose to stay there"
+    },
+    {
+      "name": "Gleb Shishmarev",
+      "role": "lieutenant"
+    },
+    {
+      "name": "Adelbert von Chamisso",
+      "role": "naturalist"
+    },
+    {
+      "name": "Johann Friedrich Eschscholtz",
+      "role": "surgeon and naturalist"
+    },
+    {
+      "name": "Louis Choris",
+      "role": "artist"
+    }
+  ],
+  "ships": [
+    "Rurik"
+  ],
+  "startYear": 1815,
+  "endYear": 1818,
+  "regions": [
+    "pacific",
+    "atlantic",
+    "arctic",
+    "indian-ocean"
+  ],
+  "summary": "A Russian expedition paid for by Count Rumyantsev sent the small brig Rurik to look for a passage from the Pacific through the Arctic. Kotzebue charted the Alaskan sound now named after him and spent two seasons among the atolls of Radak in the Marshall Islands. There Kadu, a man from Ulle in the Caroline Islands who had been carried to Radak by the sea, chose to join the ship, and stayed aboard for some eight months.",
+  "outcome": "No northern passage was found: in 1817 Kotzebue, ill, turned back at St Lawrence Island. The voyage brought home charts, natural history collections and accounts of the Marshall Islanders.",
+  "photo": {
+    "kind": "engraving",
+    "caption": "Rarick, a chief of Otdia in the Marshall Islands who befriended Kotzebue, from the book of the voyage, 1821.",
+    "by": "Otto von Kotzebue, “A Voyage of Discovery”",
+    "licence": "Public domain",
+    "url": "https://archive.org/details/voyageofdiscover02kotz",
+    "width": 720,
+    "height": 1077,
+    "focus": 30
+  },
+  "sources": [
+    {
+      "id": "kotz",
+      "title": "A Voyage of Discovery into the South Sea and Beering's Straits, volume 1",
+      "url": "https://archive.org/details/voyageofdiscover01kotz",
+      "licence": "Public domain",
+      "author": "Otto von Kotzebue",
+      "year": 1821
+    },
+    {
+      "id": "kotz2",
+      "title": "A Voyage of Discovery into the South Sea and Beering's Straits, volume 2",
+      "url": "https://archive.org/details/voyageofdiscover02kotz",
+      "licence": "Public domain",
+      "author": "Otto von Kotzebue",
+      "year": 1821
+    },
+    {
+      "id": "wikidata",
+      "title": "Wikidata, coordinate locations (P625)",
+      "url": "https://www.wikidata.org/",
+      "licence": "CC0 1.0"
+    }
+  ],
+  "legs": [
+    {
+      "id": "atlantic",
+      "mode": "sea",
+      "certainty": "documented",
+      "source": "kotz",
+      "waypoints": [
+        {
+          "lon": 29.775,
+          "lat": 59.991,
+          "basis": "gazetteer",
+          "place": "Kronstadt",
+          "date": "1815-07-30",
+          "note": "The Rurik set out.",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 1, 30 July",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 28.963,
+          "lat": 60.037,
+          "basis": "shaping"
+        },
+        {
+          "lon": 21.963,
+          "lat": 59.162,
+          "basis": "shaping"
+        },
+        {
+          "lon": 18.238,
+          "lat": 56.912,
+          "basis": "shaping"
+        },
+        {
+          "lon": 16.387,
+          "lat": 56.213,
+          "basis": "shaping"
+        },
+        {
+          "lon": 14.063,
+          "lat": 55.363,
+          "basis": "shaping"
+        },
+        {
+          "lon": 13.238,
+          "lat": 55.313,
+          "basis": "shaping"
+        },
+        {
+          "lon": 12.912,
+          "lat": 55.363,
+          "basis": "shaping"
+        },
+        {
+          "lon": 12.637,
+          "lat": 55.688,
+          "basis": "shaping"
+        },
+        {
+          "lon": 12.613,
+          "lat": 55.688,
+          "basis": "shaping"
+        },
+        {
+          "lon": 12.569,
+          "lat": 55.676,
+          "basis": "gazetteer",
+          "place": "Copenhagen",
+          "date": "1815-08-09",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 1, 9 August",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 12.613,
+          "lat": 55.762,
+          "basis": "shaping"
+        },
+        {
+          "lon": 12.637,
+          "lat": 56.037,
+          "basis": "shaping"
+        },
+        {
+          "lon": 12.2,
+          "lat": 56.4,
+          "basis": "shaping"
+        },
+        {
+          "lon": 11.3,
+          "lat": 57.3,
+          "basis": "shaping"
+        },
+        {
+          "lon": 10.7,
+          "lat": 57.85,
+          "basis": "shaping"
+        },
+        {
+          "lon": 9.8,
+          "lat": 57.7,
+          "basis": "shaping"
+        },
+        {
+          "lon": 8.2,
+          "lat": 57.3,
+          "basis": "shaping"
+        },
+        {
+          "lon": 7.2,
+          "lat": 56.6,
+          "basis": "shaping"
+        },
+        {
+          "lon": 3,
+          "lat": 53,
+          "basis": "shaping"
+        },
+        {
+          "lon": 2.2,
+          "lat": 52,
+          "basis": "shaping"
+        },
+        {
+          "lon": 1.438,
+          "lat": 51.412,
+          "basis": "shaping"
+        },
+        {
+          "lon": 1.438,
+          "lat": 51.188,
+          "basis": "shaping"
+        },
+        {
+          "lon": 1.387,
+          "lat": 51.137,
+          "basis": "shaping"
+        },
+        {
+          "lon": 0.912,
+          "lat": 50.887,
+          "basis": "shaping"
+        },
+        {
+          "lon": 0.088,
+          "lat": 50.713,
+          "basis": "shaping"
+        },
+        {
+          "lon": -1.437,
+          "lat": 50.563,
+          "basis": "shaping"
+        },
+        {
+          "lon": -3.787,
+          "lat": 50.188,
+          "basis": "shaping"
+        },
+        {
+          "lon": -3.988,
+          "lat": 50.262,
+          "basis": "shaping"
+        },
+        {
+          "lon": -4.137,
+          "lat": 50.338,
+          "basis": "shaping"
+        },
+        {
+          "lon": -4.142,
+          "lat": 50.371,
+          "basis": "gazetteer",
+          "place": "Plymouth",
+          "date": "1815-09",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 1, September",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -11.633,
+          "lat": 44.817,
+          "basis": "logged",
+          "date": "1815-10-09",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 1, 9 October"
+        },
+        {
+          "lon": -16.088,
+          "lat": 28.537,
+          "basis": "shaping"
+        },
+        {
+          "lon": -16.162,
+          "lat": 28.463,
+          "basis": "shaping"
+        },
+        {
+          "lon": -16.213,
+          "lat": 28.463,
+          "basis": "shaping"
+        },
+        {
+          "lon": -16.25,
+          "lat": 28.467,
+          "basis": "gazetteer",
+          "place": "Santa Cruz de Tenerife",
+          "date": "1815-10-28",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 1, 28 October",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -16.238,
+          "lat": 28.412,
+          "basis": "shaping"
+        },
+        {
+          "lon": -20.467,
+          "lat": 7.517,
+          "basis": "logged",
+          "date": "1815-11-16",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 1, 16 November"
+        },
+        {
+          "lon": -22.733,
+          "lat": 3.617,
+          "basis": "logged",
+          "date": "1815-11-21",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 1, 21 November"
+        },
+        {
+          "lon": -26.433,
+          "lat": 0,
+          "basis": "logged",
+          "date": "1815-11-23",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 1, 23 November, crossing the line"
+        },
+        {
+          "lon": -35.367,
+          "lat": -18.167,
+          "basis": "logged",
+          "date": "1815-12-03",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 1, 3 December"
+        },
+        {
+          "lon": -48.488,
+          "lat": -27.437,
+          "basis": "shaping"
+        },
+        {
+          "lon": -48.562,
+          "lat": -27.537,
+          "basis": "shaping"
+        },
+        {
+          "lon": -48.562,
+          "lat": -27.562,
+          "basis": "shaping"
+        },
+        {
+          "lon": -48.553,
+          "lat": -27.593,
+          "basis": "gazetteer",
+          "place": "St Catherine's Island",
+          "date": "1815-12",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 1, December",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -48.588,
+          "lat": -27.612,
+          "basis": "shaping"
+        },
+        {
+          "lon": -48.613,
+          "lat": -28.662,
+          "basis": "shaping"
+        },
+        {
+          "lon": -57.033,
+          "lat": -45.933,
+          "basis": "logged",
+          "date": "1816-01-10",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 1, 10 January"
+        },
+        {
+          "lon": -63.517,
+          "lat": -49.083,
+          "basis": "logged",
+          "date": "1816-01-16",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 1, 16 January"
+        },
+        {
+          "lon": -65.187,
+          "lat": -54.762,
+          "basis": "shaping"
+        },
+        {
+          "lon": -65.937,
+          "lat": -55.437,
+          "basis": "shaping"
+        },
+        {
+          "lon": -67.289,
+          "lat": -57.55,
+          "basis": "derived",
+          "date": "1816-01-22",
+          "note": "Latitude as printed, on the meridian of Cape Horn; the longitude of the cape is from Wikidata.",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 1, 22 January"
+        },
+        {
+          "lon": -74.162,
+          "lat": -53.362,
+          "basis": "shaping"
+        },
+        {
+          "lon": -75.737,
+          "lat": -51.762,
+          "basis": "shaping"
+        },
+        {
+          "lon": -75.737,
+          "lat": -46.687,
+          "basis": "shaping"
+        },
+        {
+          "lon": -74.337,
+          "lat": -43.037,
+          "basis": "shaping"
+        },
+        {
+          "lon": -74.212,
+          "lat": -42.262,
+          "basis": "shaping"
+        },
+        {
+          "lon": -73.987,
+          "lat": -40.887,
+          "basis": "shaping"
+        },
+        {
+          "lon": -73.712,
+          "lat": -39.962,
+          "basis": "shaping"
+        },
+        {
+          "lon": -74.067,
+          "lat": -36.367,
+          "basis": "logged",
+          "date": "1816-02-09",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 1, 9 February"
+        },
+        {
+          "lon": -73.137,
+          "lat": -36.712,
+          "basis": "shaping"
+        },
+        {
+          "lon": -73.114,
+          "lat": -36.715,
+          "basis": "gazetteer",
+          "place": "Talcahuano, Chile",
+          "date": "1816-02",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 1, 13 February",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "pacific",
+      "mode": "sea",
+      "certainty": "documented",
+      "source": "kotz",
+      "waypoints": [
+        {
+          "lon": -73.114,
+          "lat": -36.715,
+          "basis": "gazetteer",
+          "place": "Talcahuano, Chile",
+          "date": "1816-03",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 1, chapter VI",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -76,
+          "lat": -35.2,
+          "basis": "shaping"
+        },
+        {
+          "lon": -79,
+          "lat": -33.4,
+          "basis": "shaping"
+        },
+        {
+          "lon": -82,
+          "lat": -31.6,
+          "basis": "shaping"
+        },
+        {
+          "lon": -85,
+          "lat": -29.8,
+          "basis": "shaping"
+        },
+        {
+          "lon": -88.683,
+          "lat": -27.333,
+          "basis": "logged",
+          "date": "1816-03-16",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 1, 16 March"
+        },
+        {
+          "lon": -100.45,
+          "lat": -26.483,
+          "basis": "logged",
+          "date": "1816-03-24",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 1, 24 March"
+        },
+        {
+          "lon": -109.387,
+          "lat": -27.037,
+          "basis": "shaping"
+        },
+        {
+          "lon": -109.437,
+          "lat": -27.087,
+          "basis": "shaping"
+        },
+        {
+          "lon": -109.432,
+          "lat": -27.149,
+          "basis": "gazetteer",
+          "place": "Easter Island (Cook's Bay)",
+          "date": "1816-03",
+          "note": "The islanders met the landing party with hostility and it soon left.",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 1, chapter VI",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -125.267,
+          "lat": -18.1,
+          "basis": "logged",
+          "date": "1816-04-08",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 1, 8 April"
+        },
+        {
+          "lon": -130.3,
+          "lat": -16.65,
+          "basis": "logged",
+          "date": "1816-04-10",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 1, 10 April"
+        },
+        {
+          "lon": -138.783,
+          "lat": -14.837,
+          "basis": "logged",
+          "date": "1816-04",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 1, Doubtful Island; the scan reads 14 deg 15 min, but the text puts it 22 minutes from the 15 deg 12 min of Schouten's Dog Island"
+        },
+        {
+          "lon": -144.467,
+          "lat": -14.95,
+          "basis": "logged",
+          "date": "1816-04",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 1, Romanzov's Island"
+        },
+        {
+          "lon": -146.567,
+          "lat": -15.167,
+          "basis": "logged",
+          "date": "1816-04",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 1, Rurik's chain, north point"
+        },
+        {
+          "lon": -148.683,
+          "lat": -15,
+          "basis": "logged",
+          "date": "1816-04",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 1, middle of Krusenstern's islands"
+        },
+        {
+          "lon": -154.633,
+          "lat": -12.033,
+          "basis": "logged",
+          "date": "1816-04-28",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 1, 28 April"
+        },
+        {
+          "lon": -157.575,
+          "lat": -9.027,
+          "basis": "logged",
+          "date": "1816-05",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 1, Penrhyn group"
+        },
+        {
+          "lon": -162.117,
+          "lat": -7.533,
+          "basis": "logged",
+          "date": "1816-05-04",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 1, 4 May"
+        },
+        {
+          "lon": -168.05,
+          "lat": -3.233,
+          "basis": "logged",
+          "date": "1816-05-08",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 1, 8 May"
+        },
+        {
+          "lon": -175.467,
+          "lat": 0,
+          "basis": "logged",
+          "date": "1816-05-11",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 1, 11 May, crossing the line"
+        },
+        {
+          "lon": 172.683,
+          "lat": 8.7,
+          "basis": "logged",
+          "date": "1816-05-19",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 1, 19 May"
+        },
+        {
+          "lon": 169.833,
+          "lat": 11.183,
+          "basis": "logged",
+          "date": "1816-05",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 1, channel between the Kutusov and Suvorov groups"
+        },
+        {
+          "lon": 162.683,
+          "lat": 24.467,
+          "basis": "logged",
+          "date": "1816-05-29",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 1, 29 May"
+        },
+        {
+          "lon": 159.75,
+          "lat": 31.817,
+          "basis": "logged",
+          "date": "1816-06-03",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 1, 3 June"
+        },
+        {
+          "lon": 158.638,
+          "lat": 52.988,
+          "basis": "shaping"
+        },
+        {
+          "lon": 158.65,
+          "lat": 53.017,
+          "basis": "gazetteer",
+          "place": "Petropavlovsk, Kamchatka",
+          "date": "1816-06-19",
+          "note": "The ship was refitted for the north.",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 1, 19 June",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "arctic",
+      "mode": "sea",
+      "certainty": "documented",
+      "source": "kotz",
+      "waypoints": [
+        {
+          "lon": 158.65,
+          "lat": 53.017,
+          "basis": "gazetteer",
+          "place": "Petropavlovsk",
+          "date": "1816-07",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 1, chapter VII",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 158.638,
+          "lat": 52.988,
+          "basis": "shaping"
+        },
+        {
+          "lon": 158.638,
+          "lat": 52.963,
+          "basis": "shaping"
+        },
+        {
+          "lon": 158.688,
+          "lat": 52.912,
+          "basis": "shaping"
+        },
+        {
+          "lon": 158.738,
+          "lat": 52.887,
+          "basis": "shaping"
+        },
+        {
+          "lon": 160.038,
+          "lat": 53.113,
+          "basis": "shaping"
+        },
+        {
+          "lon": 165.933,
+          "lat": 55.367,
+          "basis": "logged",
+          "date": "1816-07",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 1, off Bering Island"
+        },
+        {
+          "lon": -171.717,
+          "lat": 63,
+          "basis": "logged",
+          "date": "1816-07",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 1, west of St Lawrence Island"
+        },
+        {
+          "lon": -171.837,
+          "lat": 63.463,
+          "basis": "shaping"
+        },
+        {
+          "lon": -171.862,
+          "lat": 63.537,
+          "basis": "shaping"
+        },
+        {
+          "lon": -171.787,
+          "lat": 63.688,
+          "basis": "shaping"
+        },
+        {
+          "lon": -166.962,
+          "lat": 66.238,
+          "basis": "shaping"
+        },
+        {
+          "lon": -166.4,
+          "lat": 66.233,
+          "basis": "logged",
+          "date": "1816-07-31",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 1, anchorage, 31 July"
+        },
+        {
+          "lon": -164.833,
+          "lat": 66.7,
+          "basis": "logged",
+          "date": "1816-08-01",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 1, anchorage, 1 August"
+        },
+        {
+          "lon": -162.787,
+          "lat": 66.563,
+          "basis": "shaping"
+        },
+        {
+          "lon": -161.7,
+          "lat": 66.217,
+          "basis": "logged",
+          "place": "Kotzebue Sound",
+          "date": "1816-08",
+          "note": "Kotzebue surveyed the inlet, hoping it led through the continent; people lived all round it.",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 1, anchorage in the sound, August",
+          "stop": true
+        },
+        {
+          "lon": -163.683,
+          "lat": 66.283,
+          "basis": "logged",
+          "date": "1816-08",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 1, anchorage in the sound, August"
+        },
+        {
+          "lon": -163.637,
+          "lat": 66.588,
+          "basis": "shaping"
+        },
+        {
+          "lon": -163.712,
+          "lat": 66.663,
+          "basis": "shaping"
+        },
+        {
+          "lon": -167.387,
+          "lat": 66.387,
+          "basis": "shaping"
+        },
+        {
+          "lon": -168.112,
+          "lat": 65.663,
+          "basis": "shaping"
+        },
+        {
+          "lon": -168.112,
+          "lat": 65.637,
+          "basis": "shaping"
+        },
+        {
+          "lon": -166.162,
+          "lat": 64.063,
+          "basis": "shaping"
+        },
+        {
+          "lon": -169.883,
+          "lat": 59.7,
+          "basis": "logged",
+          "date": "1816-09-02",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 1, 2 September"
+        },
+        {
+          "lon": -166.537,
+          "lat": 53.874,
+          "basis": "gazetteer",
+          "place": "Unalaska",
+          "date": "1816-09",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 1, September",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "to-california",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "kotz",
+      "waypoints": [
+        {
+          "lon": -166.537,
+          "lat": 53.874,
+          "basis": "gazetteer",
+          "place": "Unalaska",
+          "date": "1816-09-14",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 1, 14 September",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -166.562,
+          "lat": 53.887,
+          "basis": "shaping"
+        },
+        {
+          "lon": -166.412,
+          "lat": 54.012,
+          "basis": "shaping"
+        },
+        {
+          "lon": -122.937,
+          "lat": 37.963,
+          "basis": "shaping"
+        },
+        {
+          "lon": -122.512,
+          "lat": 37.813,
+          "basis": "shaping"
+        },
+        {
+          "lon": -122.412,
+          "lat": 37.813,
+          "basis": "shaping"
+        },
+        {
+          "lon": -122.419,
+          "lat": 37.775,
+          "basis": "gazetteer",
+          "place": "San Francisco",
+          "date": "1816-10-02",
+          "note": "They stayed a month at the Spanish post.",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 1, chapter IX",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "winter",
+      "mode": "sea",
+      "certainty": "documented",
+      "source": "kotz",
+      "waypoints": [
+        {
+          "lon": -122.419,
+          "lat": 37.775,
+          "basis": "gazetteer",
+          "place": "San Francisco",
+          "date": "1816-11-01",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 1, left 1 November",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -122.437,
+          "lat": 37.813,
+          "basis": "shaping"
+        },
+        {
+          "lon": -122.587,
+          "lat": 37.787,
+          "basis": "shaping"
+        },
+        {
+          "lon": -138.017,
+          "lat": 25.1,
+          "basis": "logged",
+          "date": "1816-11-11",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 1, 11 November"
+        },
+        {
+          "lon": -140.417,
+          "lat": 22.567,
+          "basis": "logged",
+          "date": "1816-11-16",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 1, 16 November"
+        },
+        {
+          "lon": -157.812,
+          "lat": 21.237,
+          "basis": "shaping"
+        },
+        {
+          "lon": -157.862,
+          "lat": 21.287,
+          "basis": "shaping"
+        },
+        {
+          "lon": -157.857,
+          "lat": 21.305,
+          "basis": "gazetteer",
+          "place": "Honolulu",
+          "date": "1816-11",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 1, November and December",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -160.117,
+          "lat": 19.733,
+          "basis": "logged",
+          "date": "1816-12-17",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 2, 17 December"
+        },
+        {
+          "lon": -169.35,
+          "lat": 16.933,
+          "basis": "logged",
+          "date": "1816-12",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 2, December"
+        },
+        {
+          "lon": -173.167,
+          "lat": 14.7,
+          "basis": "logged",
+          "date": "1816-12-24",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 2, 24 December"
+        },
+        {
+          "lon": 173.433,
+          "lat": 9.867,
+          "basis": "logged",
+          "date": "1816-12-29",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 2, 29 December"
+        },
+        {
+          "lon": 171.45,
+          "lat": 9.833,
+          "basis": "logged",
+          "date": "1816-12-31",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 2, 31 December"
+        },
+        {
+          "lon": 170.017,
+          "lat": 9.433,
+          "basis": "gazetteer",
+          "place": "Otdia (Wotje), Radak",
+          "date": "1817-01-06",
+          "note": "They anchored and came to know the Radak islanders.",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 2, 6 January",
+          "source": "kotz2",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 171.1,
+          "lat": 8.2,
+          "basis": "gazetteer",
+          "place": "Aur",
+          "date": "1817-02",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 2, February",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 169.784,
+          "lat": 11.267,
+          "basis": "gazetteer",
+          "place": "Udirik (Utirik)",
+          "date": "1817-03",
+          "note": "Kadu, having chosen to stay aboard, sailed north with them.",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 2, March",
+          "source": "kotz2",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 163.567,
+          "lat": 11.85,
+          "basis": "logged",
+          "date": "1817-03-14",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 2, 14 March"
+        },
+        {
+          "lon": 164.917,
+          "lat": 20.25,
+          "basis": "logged",
+          "date": "1817-03-23",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 2, 23 March"
+        },
+        {
+          "lon": 161.133,
+          "lat": 31.65,
+          "basis": "logged",
+          "date": "1817-03-29",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 2, 29 March"
+        },
+        {
+          "lon": 165.867,
+          "lat": 34.05,
+          "basis": "logged",
+          "date": "1817-04-02",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 2, 1-2 April"
+        },
+        {
+          "lon": 166.217,
+          "lat": 34.45,
+          "basis": "logged",
+          "date": "1817-04-03",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 2, 3 April"
+        },
+        {
+          "lon": 168.183,
+          "lat": 35.583,
+          "basis": "logged",
+          "date": "1817-04-05",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 2, 5 April"
+        },
+        {
+          "lon": 178.867,
+          "lat": 44.5,
+          "basis": "logged",
+          "date": "1817-04",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 2, April"
+        },
+        {
+          "lon": -167.887,
+          "lat": 53.338,
+          "basis": "shaping"
+        },
+        {
+          "lon": -166.937,
+          "lat": 54.037,
+          "basis": "shaping"
+        },
+        {
+          "lon": -166.637,
+          "lat": 54.037,
+          "basis": "shaping"
+        },
+        {
+          "lon": -166.562,
+          "lat": 53.963,
+          "basis": "shaping"
+        },
+        {
+          "lon": -166.537,
+          "lat": 53.874,
+          "basis": "gazetteer",
+          "place": "Unalaska",
+          "date": "1817-04",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 2, April",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "second-north",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "kotz2",
+      "waypoints": [
+        {
+          "lon": -166.537,
+          "lat": 53.874,
+          "basis": "gazetteer",
+          "place": "Unalaska",
+          "date": "1817-06-29",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 2, left 29 June",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -171.837,
+          "lat": 63.463,
+          "basis": "shaping"
+        },
+        {
+          "lon": -171.862,
+          "lat": 63.537,
+          "basis": "shaping"
+        },
+        {
+          "lon": -171.762,
+          "lat": 63.738,
+          "basis": "shaping"
+        },
+        {
+          "lon": -171.701,
+          "lat": 63.776,
+          "basis": "gazetteer",
+          "place": "St Lawrence Island",
+          "date": "1817-07",
+          "note": "Ill and facing solid ice, Kotzebue gave up the Arctic search.",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 2, July; placed at the north-western cape",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -171.862,
+          "lat": 63.613,
+          "basis": "shaping"
+        },
+        {
+          "lon": -171.862,
+          "lat": 63.512,
+          "basis": "shaping"
+        },
+        {
+          "lon": -171.837,
+          "lat": 63.438,
+          "basis": "shaping"
+        },
+        {
+          "lon": -166.537,
+          "lat": 53.874,
+          "basis": "gazetteer",
+          "place": "Unalaska",
+          "date": "1817-07-22",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 2, arrived 22 July",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -166.562,
+          "lat": 53.887,
+          "basis": "shaping"
+        },
+        {
+          "lon": -166.412,
+          "lat": 54.012,
+          "basis": "shaping"
+        },
+        {
+          "lon": -166.212,
+          "lat": 53.988,
+          "basis": "shaping"
+        },
+        {
+          "lon": -165.962,
+          "lat": 53.738,
+          "basis": "shaping"
+        },
+        {
+          "lon": -152.367,
+          "lat": 27.833,
+          "basis": "logged",
+          "date": "1817-09-22",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 2, 22 September"
+        },
+        {
+          "lon": -152.533,
+          "lat": 26.683,
+          "basis": "logged",
+          "date": "1817-09-23",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 2, 23 September"
+        },
+        {
+          "lon": -157.662,
+          "lat": 21.263,
+          "basis": "shaping"
+        },
+        {
+          "lon": -157.787,
+          "lat": 21.237,
+          "basis": "shaping"
+        },
+        {
+          "lon": -157.812,
+          "lat": 21.237,
+          "basis": "shaping"
+        },
+        {
+          "lon": -157.862,
+          "lat": 21.287,
+          "basis": "shaping"
+        },
+        {
+          "lon": -157.857,
+          "lat": 21.305,
+          "basis": "gazetteer",
+          "place": "Honolulu",
+          "date": "1817-10-01",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 2, 1 to 14 October",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -169.267,
+          "lat": 16.75,
+          "basis": "logged",
+          "date": "1817-10",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 2, October"
+        },
+        {
+          "lon": 170.017,
+          "lat": 9.433,
+          "basis": "gazetteer",
+          "place": "Otdia (Wotje)",
+          "date": "1817-11",
+          "note": "Kadu left the ship to stay in Radak.",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 2, November",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "to-manila",
+      "mode": "sea",
+      "certainty": "documented",
+      "source": "kotz2",
+      "waypoints": [
+        {
+          "lon": 170.017,
+          "lat": 9.433,
+          "basis": "gazetteer",
+          "place": "Otdia (Wotje)",
+          "date": "1817-11",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 2, November",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 162.633,
+          "lat": 9.55,
+          "basis": "logged",
+          "date": "1817-11-09",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 2, 9 November"
+        },
+        {
+          "lon": 155.6,
+          "lat": 8.983,
+          "basis": "logged",
+          "date": "1817-11-13",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 2, 13 November"
+        },
+        {
+          "lon": 144.712,
+          "lat": 13.237,
+          "basis": "shaping"
+        },
+        {
+          "lon": 144.638,
+          "lat": 13.287,
+          "basis": "shaping"
+        },
+        {
+          "lon": 144.613,
+          "lat": 13.313,
+          "basis": "shaping"
+        },
+        {
+          "lon": 144.613,
+          "lat": 13.412,
+          "basis": "shaping"
+        },
+        {
+          "lon": 144.638,
+          "lat": 13.438,
+          "basis": "shaping"
+        },
+        {
+          "lon": 144.667,
+          "lat": 13.433,
+          "basis": "gazetteer",
+          "place": "Guam",
+          "date": "1817-11",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 2, November",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 140.9,
+          "lat": 16.517,
+          "basis": "logged",
+          "date": "1817-12-01",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 2, 1 December"
+        },
+        {
+          "lon": 127.8,
+          "lat": 20,
+          "basis": "logged",
+          "date": "1817-12-06",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 2, 6 December"
+        },
+        {
+          "lon": 122,
+          "lat": 20.2,
+          "basis": "shaping"
+        },
+        {
+          "lon": 120.4,
+          "lat": 19,
+          "basis": "shaping"
+        },
+        {
+          "lon": 120.15,
+          "lat": 17,
+          "basis": "shaping"
+        },
+        {
+          "lon": 119.6,
+          "lat": 16.2,
+          "basis": "shaping"
+        },
+        {
+          "lon": 119.8,
+          "lat": 15,
+          "basis": "shaping"
+        },
+        {
+          "lon": 120.35,
+          "lat": 14.35,
+          "basis": "shaping"
+        },
+        {
+          "lon": 120.7,
+          "lat": 14.5,
+          "basis": "shaping"
+        },
+        {
+          "lon": 120.977,
+          "lat": 14.596,
+          "basis": "gazetteer",
+          "place": "Manila",
+          "date": "1817-12",
+          "note": "The ship was repaired at Cavite.",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 2, December",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "kotz2",
+      "waypoints": [
+        {
+          "lon": 120.977,
+          "lat": 14.596,
+          "basis": "gazetteer",
+          "place": "Manila",
+          "date": "1818-01",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 2, left in January",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 120.962,
+          "lat": 14.612,
+          "basis": "shaping"
+        },
+        {
+          "lon": 120.938,
+          "lat": 14.638,
+          "basis": "shaping"
+        },
+        {
+          "lon": 120.913,
+          "lat": 14.638,
+          "basis": "shaping"
+        },
+        {
+          "lon": 120.313,
+          "lat": 13.763,
+          "basis": "shaping"
+        },
+        {
+          "lon": 120.313,
+          "lat": 13.688,
+          "basis": "shaping"
+        },
+        {
+          "lon": 108.863,
+          "lat": 1.362,
+          "basis": "shaping"
+        },
+        {
+          "lon": 108.262,
+          "lat": -3.088,
+          "basis": "shaping"
+        },
+        {
+          "lon": 107.788,
+          "lat": -3.562,
+          "basis": "shaping"
+        },
+        {
+          "lon": 105.77,
+          "lat": -5.97,
+          "basis": "gazetteer",
+          "place": "Sunda Strait",
+          "date": "1818-02-15",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 2, 15 February",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 70.333,
+          "lat": -22.033,
+          "basis": "logged",
+          "date": "1818-03-02",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 2, 2 March"
+        },
+        {
+          "lon": 46.567,
+          "lat": -29.317,
+          "basis": "logged",
+          "date": "1818-03-12",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 2, 12 March"
+        },
+        {
+          "lon": 20.967,
+          "lat": -34.917,
+          "basis": "logged",
+          "date": "1818-03-29",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 2, 29 March"
+        },
+        {
+          "lon": 18.787,
+          "lat": -34.712,
+          "basis": "shaping"
+        },
+        {
+          "lon": 18.313,
+          "lat": -34.237,
+          "basis": "shaping"
+        },
+        {
+          "lon": 18.313,
+          "lat": -33.937,
+          "basis": "shaping"
+        },
+        {
+          "lon": 18.363,
+          "lat": -33.887,
+          "basis": "shaping"
+        },
+        {
+          "lon": 18.387,
+          "lat": -33.887,
+          "basis": "shaping"
+        },
+        {
+          "lon": 18.424,
+          "lat": -33.925,
+          "basis": "gazetteer",
+          "place": "Cape Town",
+          "date": "1818-03-31",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 2, 31 March to 8 April",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -5.812,
+          "lat": -15.987,
+          "basis": "shaping"
+        },
+        {
+          "lon": -5.762,
+          "lat": -15.937,
+          "basis": "shaping"
+        },
+        {
+          "lon": -5.738,
+          "lat": -15.937,
+          "basis": "shaping"
+        },
+        {
+          "lon": -5.715,
+          "lat": -15.965,
+          "basis": "gazetteer",
+          "place": "Off St Helena",
+          "date": "1818-04",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 2, April",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -5.738,
+          "lat": -15.937,
+          "basis": "shaping"
+        },
+        {
+          "lon": -14.338,
+          "lat": -7.963,
+          "basis": "shaping"
+        },
+        {
+          "lon": -14.35,
+          "lat": -7.95,
+          "basis": "gazetteer",
+          "place": "Off Ascension",
+          "date": "1818-04-30",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 2, 30 April",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -14.312,
+          "lat": -7.912,
+          "basis": "shaping"
+        },
+        {
+          "lon": -14.312,
+          "lat": -7.888,
+          "basis": "shaping"
+        },
+        {
+          "lon": -20.433,
+          "lat": 0,
+          "basis": "logged",
+          "date": "1818-05-06",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 2, 6 May, crossing the line"
+        },
+        {
+          "lon": -24.437,
+          "lat": 16.688,
+          "basis": "shaping"
+        },
+        {
+          "lon": -31.312,
+          "lat": 39.438,
+          "basis": "shaping"
+        },
+        {
+          "lon": -31.312,
+          "lat": 39.463,
+          "basis": "shaping"
+        },
+        {
+          "lon": -31.238,
+          "lat": 39.488,
+          "basis": "shaping"
+        },
+        {
+          "lon": -31.217,
+          "lat": 39.467,
+          "basis": "gazetteer",
+          "place": "Off Flores, Azores",
+          "date": "1818-06-03",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 2, 3 June",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -30.912,
+          "lat": 39.813,
+          "basis": "shaping"
+        },
+        {
+          "lon": -3.637,
+          "lat": 50.238,
+          "basis": "shaping"
+        },
+        {
+          "lon": -1.988,
+          "lat": 50.588,
+          "basis": "shaping"
+        },
+        {
+          "lon": -1.187,
+          "lat": 50.813,
+          "basis": "shaping"
+        },
+        {
+          "lon": -1.087,
+          "lat": 50.806,
+          "basis": "gazetteer",
+          "place": "Portsmouth",
+          "date": "1818-06-16",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 2, 16 June",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -1.037,
+          "lat": 50.787,
+          "basis": "shaping"
+        },
+        {
+          "lon": -0.988,
+          "lat": 50.762,
+          "basis": "shaping"
+        },
+        {
+          "lon": -0.762,
+          "lat": 50.738,
+          "basis": "shaping"
+        },
+        {
+          "lon": 0.262,
+          "lat": 50.738,
+          "basis": "shaping"
+        },
+        {
+          "lon": 0.988,
+          "lat": 50.912,
+          "basis": "shaping"
+        },
+        {
+          "lon": 1.412,
+          "lat": 51.162,
+          "basis": "shaping"
+        },
+        {
+          "lon": 1.9,
+          "lat": 51.6,
+          "basis": "shaping"
+        },
+        {
+          "lon": 3,
+          "lat": 53,
+          "basis": "shaping"
+        },
+        {
+          "lon": 7.2,
+          "lat": 56.6,
+          "basis": "shaping"
+        },
+        {
+          "lon": 8.2,
+          "lat": 57.3,
+          "basis": "shaping"
+        },
+        {
+          "lon": 9.8,
+          "lat": 57.7,
+          "basis": "shaping"
+        },
+        {
+          "lon": 10.7,
+          "lat": 57.85,
+          "basis": "shaping"
+        },
+        {
+          "lon": 11.3,
+          "lat": 57.3,
+          "basis": "shaping"
+        },
+        {
+          "lon": 12.162,
+          "lat": 56.338,
+          "basis": "shaping"
+        },
+        {
+          "lon": 12.613,
+          "lat": 56.063,
+          "basis": "shaping"
+        },
+        {
+          "lon": 12.863,
+          "lat": 55.563,
+          "basis": "shaping"
+        },
+        {
+          "lon": 12.863,
+          "lat": 55.412,
+          "basis": "shaping"
+        },
+        {
+          "lon": 12.912,
+          "lat": 55.363,
+          "basis": "shaping"
+        },
+        {
+          "lon": 13.162,
+          "lat": 55.338,
+          "basis": "shaping"
+        },
+        {
+          "lon": 13.262,
+          "lat": 55.313,
+          "basis": "shaping"
+        },
+        {
+          "lon": 14.162,
+          "lat": 55.363,
+          "basis": "shaping"
+        },
+        {
+          "lon": 15.988,
+          "lat": 56.188,
+          "basis": "shaping"
+        },
+        {
+          "lon": 17.387,
+          "lat": 57.787,
+          "basis": "shaping"
+        },
+        {
+          "lon": 24.563,
+          "lat": 59.512,
+          "basis": "shaping"
+        },
+        {
+          "lon": 24.713,
+          "lat": 59.512,
+          "basis": "shaping"
+        },
+        {
+          "lon": 24.738,
+          "lat": 59.488,
+          "basis": "shaping"
+        },
+        {
+          "lon": 24.738,
+          "lat": 59.463,
+          "basis": "shaping"
+        },
+        {
+          "lon": 24.745,
+          "lat": 59.437,
+          "basis": "gazetteer",
+          "place": "Reval (Tallinn)",
+          "date": "1818-07",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 2, July",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 24.738,
+          "lat": 59.463,
+          "basis": "shaping"
+        },
+        {
+          "lon": 24.738,
+          "lat": 59.512,
+          "basis": "shaping"
+        },
+        {
+          "lon": 27.738,
+          "lat": 60.037,
+          "basis": "shaping"
+        },
+        {
+          "lon": 29.912,
+          "lat": 60.037,
+          "basis": "shaping"
+        },
+        {
+          "lon": 29.938,
+          "lat": 60.012,
+          "basis": "shaping"
+        },
+        {
+          "lon": 30.088,
+          "lat": 59.963,
+          "basis": "shaping"
+        },
+        {
+          "lon": 30.317,
+          "lat": 59.95,
+          "basis": "gazetteer",
+          "place": "St Petersburg",
+          "date": "1818-08-03",
+          "note": "The voyage ended on the Neva.",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 2, 3 August",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    }
+  ]
+}

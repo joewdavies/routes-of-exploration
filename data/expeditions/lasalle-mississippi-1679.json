@@ -1,0 +1,2767 @@
+{
+  "id": "lasalle-mississippi-1679",
+  "name": "La Salle's journeys to the mouth of the Mississippi",
+  "leader": "René-Robert Cavelier, Sieur de La Salle",
+  "people": [
+    {
+      "name": "Henri de Tonti",
+      "role": "La Salle's lieutenant"
+    },
+    {
+      "name": "Zénobe Membré",
+      "role": "Recollect friar who wrote an account"
+    },
+    {
+      "name": "Jacques Bourdon d'Autray",
+      "role": "member of the 1682 party"
+    },
+    {
+      "name": "Pierre Prudhomme",
+      "role": "gunsmith or hunter who was lost on the way; the fort was named after him"
+    },
+    {
+      "name": "Louis Hennepin",
+      "role": "friar on the 1679 voyage"
+    }
+  ],
+  "ships": [
+    "Griffon"
+  ],
+  "startYear": 1679,
+  "endYear": 1682,
+  "regions": [
+    "north-america"
+  ],
+  "summary": "La Salle set out to build a French trading empire from the Great Lakes to the Gulf of Mexico. In 1679 he sailed the Griffon across the lakes and went on by canoe to the Illinois country, but lost the ship and was held back by desertions. In 1682, with Henri de Tonti and a party of French, Mohegan and Abenaki men, women and children, he canoed down the Mississippi, through the lands of the Quapaw, Taensa, Natchez and other peoples.",
+  "outcome": "On 9 April 1682 La Salle claimed the whole river basin for France, though many nations already lived there. A later attempt to settle it from the sea failed and he was killed by his own men in 1687.",
+  "photo": {
+    "kind": "engraving",
+    "caption": "Building the Griffon near Niagara in 1679, from Hennepin’s book of 1697. The palms and mountains are the engraver’s invention.",
+    "by": "Louis Hennepin’s “Nouvelle découverte”",
+    "licence": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Building-le-griffon.jpg",
+    "width": 615,
+    "height": 342,
+    "focus": 68
+  },
+  "sources": [
+    {
+      "id": "cox",
+      "title": "The Journeys of René Robert Cavelier, Sieur de La Salle, volume 1",
+      "url": "https://archive.org/details/journeysofrn01coxiuoft",
+      "licence": "Public domain",
+      "author": "Isaac Joslin Cox (editor)",
+      "year": 1905
+    },
+    {
+      "id": "shea",
+      "title": "Discovery and Exploration of the Mississippi Valley, with the narrative of Zénobe Membré",
+      "url": "https://archive.org/details/discoveryandexpl00sheaiala",
+      "licence": "Public domain",
+      "author": "John Gilmary Shea (editor and translator)",
+      "year": 1852
+    },
+    {
+      "id": "wikidata",
+      "title": "Wikidata, coordinate locations (P625)",
+      "url": "https://www.wikidata.org/",
+      "licence": "CC0 1.0"
+    }
+  ],
+  "legs": [
+    {
+      "id": "griffon",
+      "mode": "river",
+      "certainty": "approximate",
+      "source": "shea",
+      "waypoints": [
+        {
+          "lon": -79.07,
+          "lat": 43.263,
+          "basis": "gazetteer",
+          "place": "Niagara River",
+          "date": "1679-08-07",
+          "note": "La Salle sailed in the Griffon, built above the falls.",
+          "ref": "Membré, in Shea 1852, pages 90-91",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -81,
+          "lat": 42.25,
+          "basis": "gazetteer",
+          "place": "Lake Erie",
+          "ref": "Membré, in Shea 1852, page 92: crossed in three days",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -83.047,
+          "lat": 42.332,
+          "basis": "gazetteer",
+          "place": "Detroit strait",
+          "date": "1679-08-10",
+          "ref": "Membré, in Shea 1852, page 92",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -82.756,
+          "lat": 44.593,
+          "basis": "gazetteer",
+          "place": "Lake Huron",
+          "ref": "Membré, in Shea 1852, page 92: a violent storm",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -84.631,
+          "lat": 45.861,
+          "basis": "gazetteer",
+          "place": "Michilimackinac",
+          "date": "1679-08-27",
+          "ref": "Membré, in Shea 1852, page 92",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -86.896,
+          "lat": 45.377,
+          "basis": "gazetteer",
+          "place": "Island at the mouth of Green Bay",
+          "date": "1679-09",
+          "note": "The Griffon was sent back with furs and was never seen again.",
+          "ref": "Cox 1905 volume 1, narrative of the 1679 voyage: sailed 2 September",
+          "source": "cox",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "canoes-south",
+      "mode": "river",
+      "certainty": "conjectural",
+      "source": "cox",
+      "waypoints": [
+        {
+          "lon": -86.896,
+          "lat": 45.377,
+          "basis": "gazetteer",
+          "place": "Island at the mouth of Green Bay",
+          "date": "1679-09-19",
+          "ref": "Cox 1905 volume 1, narrative of the 1679 voyage: left 19 September and coasted the lake; the shore places are not named, so the line is drawn straight",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -86.484,
+          "lat": 42.098,
+          "basis": "gazetteer",
+          "place": "Mouth of the St Joseph River",
+          "date": "1679-11-01",
+          "note": "The party built a fort and waited for the others.",
+          "ref": "Cox 1905 volume 1, narrative of the 1679 voyage: 1 November",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -89.59,
+          "lat": 40.693,
+          "basis": "gazetteer",
+          "place": "Lake Pimiteoui (Peoria)",
+          "date": "1680-01",
+          "note": "La Salle built Fort Crèvecœur among the Illinois; men deserted.",
+          "ref": "Tonti, memoir (Cox 1905 volume 1), and Cox 1905 volume 1, narrative of the 1679 voyage: by the portage and down the Illinois",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "descent",
+      "mode": "river",
+      "certainty": "approximate",
+      "source": "shea",
+      "waypoints": [
+        {
+          "lon": -86.484,
+          "lat": 42.098,
+          "basis": "gazetteer",
+          "place": "Fort Miami on the St Joseph River",
+          "date": "1681-12-21",
+          "ref": "Membré, in Shea 1852, page 166",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -87.628,
+          "lat": 41.882,
+          "basis": "gazetteer",
+          "place": "Chicago River",
+          "date": "1682-01-04",
+          "note": "The parties met and dragged their canoes on sledges over the frozen river.",
+          "ref": "Membré, in Shea 1852, page 166",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -87.826,
+          "lat": 41.817,
+          "basis": "river"
+        },
+        {
+          "lon": -87.915,
+          "lat": 41.728,
+          "basis": "river"
+        },
+        {
+          "lon": -88.083,
+          "lat": 41.655,
+          "basis": "river"
+        },
+        {
+          "lon": -88.095,
+          "lat": 41.513,
+          "basis": "river"
+        },
+        {
+          "lon": -88.165,
+          "lat": 41.466,
+          "basis": "river"
+        },
+        {
+          "lon": -88.178,
+          "lat": 41.435,
+          "basis": "river"
+        },
+        {
+          "lon": -88.22,
+          "lat": 41.416,
+          "basis": "river"
+        },
+        {
+          "lon": -88.347,
+          "lat": 41.392,
+          "basis": "river"
+        },
+        {
+          "lon": -88.605,
+          "lat": 41.304,
+          "basis": "river"
+        },
+        {
+          "lon": -88.837,
+          "lat": 41.344,
+          "basis": "river"
+        },
+        {
+          "lon": -88.897,
+          "lat": 41.325,
+          "basis": "river"
+        },
+        {
+          "lon": -89.188,
+          "lat": 41.311,
+          "basis": "river"
+        },
+        {
+          "lon": -89.335,
+          "lat": 41.321,
+          "basis": "river"
+        },
+        {
+          "lon": -89.366,
+          "lat": 41.224,
+          "basis": "river"
+        },
+        {
+          "lon": -89.338,
+          "lat": 41.205,
+          "basis": "river"
+        },
+        {
+          "lon": -89.345,
+          "lat": 41.133,
+          "basis": "river"
+        },
+        {
+          "lon": -89.41,
+          "lat": 41.074,
+          "basis": "river"
+        },
+        {
+          "lon": -89.496,
+          "lat": 40.923,
+          "basis": "river"
+        },
+        {
+          "lon": -89.575,
+          "lat": 40.822,
+          "basis": "river"
+        },
+        {
+          "lon": -89.586,
+          "lat": 40.78,
+          "basis": "river"
+        },
+        {
+          "lon": -89.555,
+          "lat": 40.731,
+          "basis": "river"
+        },
+        {
+          "lon": -89.577,
+          "lat": 40.698,
+          "basis": "river"
+        },
+        {
+          "lon": -89.59,
+          "lat": 40.693,
+          "basis": "gazetteer",
+          "place": "Fort Crèvecœur, Lake Pimiteoui",
+          "date": "1682-01",
+          "ref": "Membré, in Shea 1852, page 166",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -89.577,
+          "lat": 40.698,
+          "basis": "river"
+        },
+        {
+          "lon": -89.622,
+          "lat": 40.669,
+          "basis": "river"
+        },
+        {
+          "lon": -89.692,
+          "lat": 40.562,
+          "basis": "river"
+        },
+        {
+          "lon": -89.832,
+          "lat": 40.551,
+          "basis": "river"
+        },
+        {
+          "lon": -89.873,
+          "lat": 40.533,
+          "basis": "river"
+        },
+        {
+          "lon": -89.941,
+          "lat": 40.434,
+          "basis": "river"
+        },
+        {
+          "lon": -90.041,
+          "lat": 40.376,
+          "basis": "river"
+        },
+        {
+          "lon": -90.071,
+          "lat": 40.316,
+          "basis": "river"
+        },
+        {
+          "lon": -90.222,
+          "lat": 40.163,
+          "basis": "river"
+        },
+        {
+          "lon": -90.378,
+          "lat": 40.126,
+          "basis": "river"
+        },
+        {
+          "lon": -90.435,
+          "lat": 40.041,
+          "basis": "river"
+        },
+        {
+          "lon": -90.517,
+          "lat": 39.979,
+          "basis": "river"
+        },
+        {
+          "lon": -90.597,
+          "lat": 39.872,
+          "basis": "river"
+        },
+        {
+          "lon": -90.587,
+          "lat": 39.83,
+          "basis": "river"
+        },
+        {
+          "lon": -90.651,
+          "lat": 39.698,
+          "basis": "river"
+        },
+        {
+          "lon": -90.583,
+          "lat": 39.538,
+          "basis": "river"
+        },
+        {
+          "lon": -90.629,
+          "lat": 39.42,
+          "basis": "river"
+        },
+        {
+          "lon": -90.612,
+          "lat": 39.113,
+          "basis": "river"
+        },
+        {
+          "lon": -90.558,
+          "lat": 38.964,
+          "basis": "river"
+        },
+        {
+          "lon": -90.428,
+          "lat": 38.967,
+          "basis": "river"
+        },
+        {
+          "lon": -90.431,
+          "lat": 38.97,
+          "basis": "gazetteer",
+          "place": "Mouth of the Illinois River",
+          "date": "1682-02-06",
+          "ref": "Membré, in Shea 1852, page 166",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -90.428,
+          "lat": 38.967,
+          "basis": "river"
+        },
+        {
+          "lon": -90.184,
+          "lat": 38.883,
+          "basis": "river"
+        },
+        {
+          "lon": -90.127,
+          "lat": 38.83,
+          "basis": "river"
+        },
+        {
+          "lon": -90.198,
+          "lat": 38.744,
+          "basis": "river"
+        },
+        {
+          "lon": -90.197,
+          "lat": 38.638,
+          "basis": "river"
+        },
+        {
+          "lon": -90.214,
+          "lat": 38.607,
+          "basis": "river"
+        },
+        {
+          "lon": -90.173,
+          "lat": 38.562,
+          "basis": "gazetteer",
+          "place": "Village of the Tamaroa",
+          "date": "1682-02-14",
+          "ref": "Membré, in Shea 1852, page 167; placed at Cahokia",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -90.264,
+          "lat": 38.543,
+          "basis": "river"
+        },
+        {
+          "lon": -90.378,
+          "lat": 38.338,
+          "basis": "river"
+        },
+        {
+          "lon": -90.362,
+          "lat": 38.227,
+          "basis": "river"
+        },
+        {
+          "lon": -90.243,
+          "lat": 38.113,
+          "basis": "river"
+        },
+        {
+          "lon": -90.111,
+          "lat": 38.017,
+          "basis": "river"
+        },
+        {
+          "lon": -90.005,
+          "lat": 37.962,
+          "basis": "river"
+        },
+        {
+          "lon": -89.923,
+          "lat": 37.953,
+          "basis": "river"
+        },
+        {
+          "lon": -89.832,
+          "lat": 37.884,
+          "basis": "river"
+        },
+        {
+          "lon": -89.722,
+          "lat": 37.837,
+          "basis": "river"
+        },
+        {
+          "lon": -89.647,
+          "lat": 37.733,
+          "basis": "river"
+        },
+        {
+          "lon": -89.523,
+          "lat": 37.679,
+          "basis": "river"
+        },
+        {
+          "lon": -89.523,
+          "lat": 37.542,
+          "basis": "river"
+        },
+        {
+          "lon": -89.451,
+          "lat": 37.44,
+          "basis": "river"
+        },
+        {
+          "lon": -89.442,
+          "lat": 37.398,
+          "basis": "river"
+        },
+        {
+          "lon": -89.459,
+          "lat": 37.362,
+          "basis": "river"
+        },
+        {
+          "lon": -89.523,
+          "lat": 37.307,
+          "basis": "river"
+        },
+        {
+          "lon": -89.523,
+          "lat": 37.268,
+          "basis": "river"
+        },
+        {
+          "lon": -89.474,
+          "lat": 37.244,
+          "basis": "river"
+        },
+        {
+          "lon": -89.464,
+          "lat": 37.198,
+          "basis": "river"
+        },
+        {
+          "lon": -89.387,
+          "lat": 37.091,
+          "basis": "river"
+        },
+        {
+          "lon": -89.394,
+          "lat": 37.063,
+          "basis": "river"
+        },
+        {
+          "lon": -89.327,
+          "lat": 37.014,
+          "basis": "river"
+        },
+        {
+          "lon": -89.287,
+          "lat": 37,
+          "basis": "river"
+        },
+        {
+          "lon": -89.27,
+          "lat": 37.011,
+          "basis": "river"
+        },
+        {
+          "lon": -89.18,
+          "lat": 37.013,
+          "basis": "gazetteer",
+          "place": "Mouth of the Ohio",
+          "ref": "Membré, in Shea 1852, page 167",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -89.158,
+          "lat": 37.012,
+          "basis": "river"
+        },
+        {
+          "lon": -89.119,
+          "lat": 36.962,
+          "basis": "river"
+        },
+        {
+          "lon": -89.126,
+          "lat": 36.877,
+          "basis": "river"
+        },
+        {
+          "lon": -89.153,
+          "lat": 36.839,
+          "basis": "river"
+        },
+        {
+          "lon": -89.133,
+          "lat": 36.761,
+          "basis": "river"
+        },
+        {
+          "lon": -89.226,
+          "lat": 36.58,
+          "basis": "river"
+        },
+        {
+          "lon": -89.253,
+          "lat": 36.569,
+          "basis": "river"
+        },
+        {
+          "lon": -89.285,
+          "lat": 36.578,
+          "basis": "river"
+        },
+        {
+          "lon": -89.359,
+          "lat": 36.638,
+          "basis": "river"
+        },
+        {
+          "lon": -89.37,
+          "lat": 36.633,
+          "basis": "river"
+        },
+        {
+          "lon": -89.427,
+          "lat": 36.493,
+          "basis": "river"
+        },
+        {
+          "lon": -89.479,
+          "lat": 36.452,
+          "basis": "river"
+        },
+        {
+          "lon": -89.505,
+          "lat": 36.458,
+          "basis": "river"
+        },
+        {
+          "lon": -89.49,
+          "lat": 36.514,
+          "basis": "river"
+        },
+        {
+          "lon": -89.503,
+          "lat": 36.554,
+          "basis": "river"
+        },
+        {
+          "lon": -89.537,
+          "lat": 36.568,
+          "basis": "river"
+        },
+        {
+          "lon": -89.57,
+          "lat": 36.556,
+          "basis": "river"
+        },
+        {
+          "lon": -89.578,
+          "lat": 36.521,
+          "basis": "river"
+        },
+        {
+          "lon": -89.548,
+          "lat": 36.481,
+          "basis": "river"
+        },
+        {
+          "lon": -89.556,
+          "lat": 36.447,
+          "basis": "river"
+        },
+        {
+          "lon": -89.531,
+          "lat": 36.383,
+          "basis": "river"
+        },
+        {
+          "lon": -89.56,
+          "lat": 36.352,
+          "basis": "river"
+        },
+        {
+          "lon": -89.629,
+          "lat": 36.341,
+          "basis": "river"
+        },
+        {
+          "lon": -89.611,
+          "lat": 36.303,
+          "basis": "river"
+        },
+        {
+          "lon": -89.557,
+          "lat": 36.275,
+          "basis": "river"
+        },
+        {
+          "lon": -89.561,
+          "lat": 36.264,
+          "basis": "river"
+        },
+        {
+          "lon": -89.695,
+          "lat": 36.247,
+          "basis": "river"
+        },
+        {
+          "lon": -89.614,
+          "lat": 36.142,
+          "basis": "river"
+        },
+        {
+          "lon": -89.623,
+          "lat": 36.123,
+          "basis": "river"
+        },
+        {
+          "lon": -89.674,
+          "lat": 36.102,
+          "basis": "river"
+        },
+        {
+          "lon": -89.716,
+          "lat": 36.035,
+          "basis": "river"
+        },
+        {
+          "lon": -89.726,
+          "lat": 35.993,
+          "basis": "river"
+        },
+        {
+          "lon": -89.681,
+          "lat": 35.946,
+          "basis": "river"
+        },
+        {
+          "lon": -89.674,
+          "lat": 35.896,
+          "basis": "river"
+        },
+        {
+          "lon": -89.719,
+          "lat": 35.919,
+          "basis": "river"
+        },
+        {
+          "lon": -89.76,
+          "lat": 35.909,
+          "basis": "river"
+        },
+        {
+          "lon": -89.784,
+          "lat": 35.878,
+          "basis": "river"
+        },
+        {
+          "lon": -89.722,
+          "lat": 35.833,
+          "basis": "river"
+        },
+        {
+          "lon": -89.785,
+          "lat": 35.791,
+          "basis": "river"
+        },
+        {
+          "lon": -89.952,
+          "lat": 35.723,
+          "basis": "river"
+        },
+        {
+          "lon": -89.91,
+          "lat": 35.652,
+          "basis": "river"
+        },
+        {
+          "lon": -89.951,
+          "lat": 35.602,
+          "basis": "river"
+        },
+        {
+          "lon": -89.918,
+          "lat": 35.548,
+          "basis": "river"
+        },
+        {
+          "lon": -90.012,
+          "lat": 35.512,
+          "basis": "river"
+        },
+        {
+          "lon": -90.022,
+          "lat": 35.453,
+          "basis": "river"
+        },
+        {
+          "lon": -90.115,
+          "lat": 35.369,
+          "basis": "river"
+        },
+        {
+          "lon": -90.118,
+          "lat": 35.301,
+          "basis": "river"
+        },
+        {
+          "lon": -90.085,
+          "lat": 35.148,
+          "basis": "river"
+        },
+        {
+          "lon": -90.055,
+          "lat": 35.141,
+          "basis": "gazetteer",
+          "place": "Fort Prudhomme, Chickasaw Bluffs",
+          "date": "1682-02-24",
+          "ref": "Membré, in Shea 1852, pages 167-168; which bluff is disputed",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -90.085,
+          "lat": 35.148,
+          "basis": "river"
+        },
+        {
+          "lon": -90.106,
+          "lat": 35.123,
+          "basis": "river"
+        },
+        {
+          "lon": -90.178,
+          "lat": 35.13,
+          "basis": "river"
+        },
+        {
+          "lon": -90.222,
+          "lat": 35.048,
+          "basis": "river"
+        },
+        {
+          "lon": -90.313,
+          "lat": 35.012,
+          "basis": "river"
+        },
+        {
+          "lon": -90.271,
+          "lat": 34.965,
+          "basis": "river"
+        },
+        {
+          "lon": -90.272,
+          "lat": 34.923,
+          "basis": "river"
+        },
+        {
+          "lon": -90.352,
+          "lat": 34.864,
+          "basis": "river"
+        },
+        {
+          "lon": -90.464,
+          "lat": 34.828,
+          "basis": "river"
+        },
+        {
+          "lon": -90.476,
+          "lat": 34.815,
+          "basis": "river"
+        },
+        {
+          "lon": -90.455,
+          "lat": 34.759,
+          "basis": "river"
+        },
+        {
+          "lon": -90.478,
+          "lat": 34.737,
+          "basis": "river"
+        },
+        {
+          "lon": -90.554,
+          "lat": 34.74,
+          "basis": "river"
+        },
+        {
+          "lon": -90.594,
+          "lat": 34.642,
+          "basis": "river"
+        },
+        {
+          "lon": -90.576,
+          "lat": 34.573,
+          "basis": "river"
+        },
+        {
+          "lon": -90.594,
+          "lat": 34.425,
+          "basis": "river"
+        },
+        {
+          "lon": -90.686,
+          "lat": 34.372,
+          "basis": "river"
+        },
+        {
+          "lon": -90.739,
+          "lat": 34.369,
+          "basis": "river"
+        },
+        {
+          "lon": -90.759,
+          "lat": 34.381,
+          "basis": "river"
+        },
+        {
+          "lon": -90.751,
+          "lat": 34.321,
+          "basis": "river"
+        },
+        {
+          "lon": -90.771,
+          "lat": 34.284,
+          "basis": "river"
+        },
+        {
+          "lon": -90.821,
+          "lat": 34.286,
+          "basis": "river"
+        },
+        {
+          "lon": -90.864,
+          "lat": 34.206,
+          "basis": "river"
+        },
+        {
+          "lon": -90.956,
+          "lat": 34.157,
+          "basis": "river"
+        },
+        {
+          "lon": -90.955,
+          "lat": 34.129,
+          "basis": "river"
+        },
+        {
+          "lon": -90.883,
+          "lat": 34.099,
+          "basis": "river"
+        },
+        {
+          "lon": -90.893,
+          "lat": 34.043,
+          "basis": "river"
+        },
+        {
+          "lon": -91.093,
+          "lat": 33.989,
+          "basis": "river"
+        },
+        {
+          "lon": -91.036,
+          "lat": 33.93,
+          "basis": "river"
+        },
+        {
+          "lon": -91.069,
+          "lat": 33.884,
+          "basis": "river"
+        },
+        {
+          "lon": -91.063,
+          "lat": 33.849,
+          "basis": "river"
+        },
+        {
+          "lon": -91.027,
+          "lat": 33.854,
+          "basis": "gazetteer",
+          "place": "Quapaw (Akansa) village near the Arkansas River",
+          "date": "1682-03-14",
+          "note": "La Salle set up a cross and the French king's arms in a Quapaw village.",
+          "ref": "Membré, in Shea 1852, pages 168-170; placed near the river mouth",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -91.052,
+          "lat": 33.833,
+          "basis": "river"
+        },
+        {
+          "lon": -91.058,
+          "lat": 33.793,
+          "basis": "river"
+        },
+        {
+          "lon": -91.117,
+          "lat": 33.78,
+          "basis": "river"
+        },
+        {
+          "lon": -91.229,
+          "lat": 33.681,
+          "basis": "river"
+        },
+        {
+          "lon": -91.152,
+          "lat": 33.633,
+          "basis": "river"
+        },
+        {
+          "lon": -91.157,
+          "lat": 33.587,
+          "basis": "river"
+        },
+        {
+          "lon": -91.236,
+          "lat": 33.567,
+          "basis": "river"
+        },
+        {
+          "lon": -91.216,
+          "lat": 33.534,
+          "basis": "river"
+        },
+        {
+          "lon": -91.127,
+          "lat": 33.478,
+          "basis": "river"
+        },
+        {
+          "lon": -91.134,
+          "lat": 33.382,
+          "basis": "river"
+        },
+        {
+          "lon": -91.182,
+          "lat": 33.32,
+          "basis": "river"
+        },
+        {
+          "lon": -91.168,
+          "lat": 33.3,
+          "basis": "river"
+        },
+        {
+          "lon": -91.113,
+          "lat": 33.28,
+          "basis": "river"
+        },
+        {
+          "lon": -91.093,
+          "lat": 33.167,
+          "basis": "river"
+        },
+        {
+          "lon": -91.099,
+          "lat": 33.15,
+          "basis": "river"
+        },
+        {
+          "lon": -91.161,
+          "lat": 33.119,
+          "basis": "river"
+        },
+        {
+          "lon": -91.168,
+          "lat": 32.981,
+          "basis": "river"
+        },
+        {
+          "lon": -91.072,
+          "lat": 32.923,
+          "basis": "river"
+        },
+        {
+          "lon": -91.133,
+          "lat": 32.858,
+          "basis": "river"
+        },
+        {
+          "lon": -91.157,
+          "lat": 32.771,
+          "basis": "river"
+        },
+        {
+          "lon": -91.142,
+          "lat": 32.748,
+          "basis": "river"
+        },
+        {
+          "lon": -91.075,
+          "lat": 32.728,
+          "basis": "river"
+        },
+        {
+          "lon": -91.07,
+          "lat": 32.711,
+          "basis": "river"
+        },
+        {
+          "lon": -91.086,
+          "lat": 32.69,
+          "basis": "river"
+        },
+        {
+          "lon": -91.157,
+          "lat": 32.68,
+          "basis": "river"
+        },
+        {
+          "lon": -91.166,
+          "lat": 32.644,
+          "basis": "river"
+        },
+        {
+          "lon": -91.141,
+          "lat": 32.595,
+          "basis": "river"
+        },
+        {
+          "lon": -91.099,
+          "lat": 32.567,
+          "basis": "river"
+        },
+        {
+          "lon": -91.105,
+          "lat": 32.465,
+          "basis": "river"
+        },
+        {
+          "lon": -91.006,
+          "lat": 32.404,
+          "basis": "river"
+        },
+        {
+          "lon": -90.991,
+          "lat": 32.357,
+          "basis": "river"
+        },
+        {
+          "lon": -90.917,
+          "lat": 32.34,
+          "basis": "river"
+        },
+        {
+          "lon": -90.91,
+          "lat": 32.324,
+          "basis": "river"
+        },
+        {
+          "lon": -90.967,
+          "lat": 32.262,
+          "basis": "river"
+        },
+        {
+          "lon": -91.032,
+          "lat": 32.147,
+          "basis": "river"
+        },
+        {
+          "lon": -91.086,
+          "lat": 32.149,
+          "basis": "river"
+        },
+        {
+          "lon": -91.1,
+          "lat": 32.121,
+          "basis": "river"
+        },
+        {
+          "lon": -91.239,
+          "lat": 32.073,
+          "basis": "gazetteer",
+          "place": "Taensa villages (Lake St Joseph)",
+          "date": "1682-03-22",
+          "ref": "Membré, in Shea 1852, pages 170-172; Lake St Joseph identification, Wikipedia: Taensa",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -91.168,
+          "lat": 31.978,
+          "basis": "river"
+        },
+        {
+          "lon": -91.238,
+          "lat": 31.894,
+          "basis": "river"
+        },
+        {
+          "lon": -91.319,
+          "lat": 31.867,
+          "basis": "river"
+        },
+        {
+          "lon": -91.351,
+          "lat": 31.841,
+          "basis": "river"
+        },
+        {
+          "lon": -91.404,
+          "lat": 31.738,
+          "basis": "river"
+        },
+        {
+          "lon": -91.436,
+          "lat": 31.573,
+          "basis": "river"
+        },
+        {
+          "lon": -91.403,
+          "lat": 31.56,
+          "basis": "gazetteer",
+          "place": "Natchez village",
+          "date": "1682-03-26",
+          "ref": "Membré, in Shea 1852, pages 172-173",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -91.436,
+          "lat": 31.573,
+          "basis": "river"
+        },
+        {
+          "lon": -91.529,
+          "lat": 31.501,
+          "basis": "river"
+        },
+        {
+          "lon": -91.525,
+          "lat": 31.457,
+          "basis": "river"
+        },
+        {
+          "lon": -91.496,
+          "lat": 31.411,
+          "basis": "river"
+        },
+        {
+          "lon": -91.529,
+          "lat": 31.293,
+          "basis": "river"
+        },
+        {
+          "lon": -91.648,
+          "lat": 31.271,
+          "basis": "river"
+        },
+        {
+          "lon": -91.639,
+          "lat": 31.235,
+          "basis": "river"
+        },
+        {
+          "lon": -91.605,
+          "lat": 31.205,
+          "basis": "river"
+        },
+        {
+          "lon": -91.628,
+          "lat": 31.142,
+          "basis": "river"
+        },
+        {
+          "lon": -91.579,
+          "lat": 31.056,
+          "basis": "river"
+        },
+        {
+          "lon": -91.662,
+          "lat": 30.997,
+          "basis": "river"
+        },
+        {
+          "lon": -91.652,
+          "lat": 30.948,
+          "basis": "river"
+        },
+        {
+          "lon": -91.546,
+          "lat": 30.915,
+          "basis": "river"
+        },
+        {
+          "lon": -91.521,
+          "lat": 30.882,
+          "basis": "river"
+        },
+        {
+          "lon": -91.525,
+          "lat": 30.817,
+          "basis": "river"
+        },
+        {
+          "lon": -91.579,
+          "lat": 30.785,
+          "basis": "river"
+        },
+        {
+          "lon": -91.582,
+          "lat": 30.757,
+          "basis": "river"
+        },
+        {
+          "lon": -91.495,
+          "lat": 30.737,
+          "basis": "river"
+        },
+        {
+          "lon": -91.369,
+          "lat": 30.752,
+          "basis": "river"
+        },
+        {
+          "lon": -91.245,
+          "lat": 30.569,
+          "basis": "river"
+        },
+        {
+          "lon": -91.282,
+          "lat": 30.511,
+          "basis": "river"
+        },
+        {
+          "lon": -91.209,
+          "lat": 30.518,
+          "basis": "river"
+        },
+        {
+          "lon": -91.192,
+          "lat": 30.445,
+          "basis": "river"
+        },
+        {
+          "lon": -91.204,
+          "lat": 30.405,
+          "basis": "river"
+        },
+        {
+          "lon": -91.244,
+          "lat": 30.364,
+          "basis": "river"
+        },
+        {
+          "lon": -91.233,
+          "lat": 30.35,
+          "basis": "river"
+        },
+        {
+          "lon": -91.157,
+          "lat": 30.344,
+          "basis": "river"
+        },
+        {
+          "lon": -91.148,
+          "lat": 30.326,
+          "basis": "river"
+        },
+        {
+          "lon": -91.213,
+          "lat": 30.312,
+          "basis": "river"
+        },
+        {
+          "lon": -91.223,
+          "lat": 30.291,
+          "basis": "river"
+        },
+        {
+          "lon": -91.161,
+          "lat": 30.289,
+          "basis": "river"
+        },
+        {
+          "lon": -91.117,
+          "lat": 30.267,
+          "basis": "river"
+        },
+        {
+          "lon": -91.151,
+          "lat": 30.224,
+          "basis": "river"
+        },
+        {
+          "lon": -91.148,
+          "lat": 30.196,
+          "basis": "river"
+        },
+        {
+          "lon": -91.046,
+          "lat": 30.21,
+          "basis": "river"
+        },
+        {
+          "lon": -91.014,
+          "lat": 30.179,
+          "basis": "river"
+        },
+        {
+          "lon": -91.025,
+          "lat": 30.137,
+          "basis": "river"
+        },
+        {
+          "lon": -91.013,
+          "lat": 30.126,
+          "basis": "river"
+        },
+        {
+          "lon": -90.921,
+          "lat": 30.127,
+          "basis": "river"
+        },
+        {
+          "lon": -90.813,
+          "lat": 30.009,
+          "basis": "river"
+        },
+        {
+          "lon": -90.735,
+          "lat": 30.022,
+          "basis": "river"
+        },
+        {
+          "lon": -90.668,
+          "lat": 30.059,
+          "basis": "river"
+        },
+        {
+          "lon": -90.623,
+          "lat": 30.045,
+          "basis": "river"
+        },
+        {
+          "lon": -90.589,
+          "lat": 30.066,
+          "basis": "river"
+        },
+        {
+          "lon": -90.501,
+          "lat": 30.06,
+          "basis": "river"
+        },
+        {
+          "lon": -90.483,
+          "lat": 30.055,
+          "basis": "river"
+        },
+        {
+          "lon": -90.466,
+          "lat": 30.009,
+          "basis": "river"
+        },
+        {
+          "lon": -90.408,
+          "lat": 29.997,
+          "basis": "river"
+        },
+        {
+          "lon": -90.354,
+          "lat": 29.948,
+          "basis": "river"
+        },
+        {
+          "lon": -90.246,
+          "lat": 29.972,
+          "basis": "river"
+        },
+        {
+          "lon": -90.194,
+          "lat": 29.938,
+          "basis": "river"
+        },
+        {
+          "lon": -90.14,
+          "lat": 29.949,
+          "basis": "river"
+        },
+        {
+          "lon": -90.106,
+          "lat": 29.922,
+          "basis": "river"
+        },
+        {
+          "lon": -90.048,
+          "lat": 29.956,
+          "basis": "river"
+        },
+        {
+          "lon": -89.937,
+          "lat": 29.927,
+          "basis": "river"
+        },
+        {
+          "lon": -89.918,
+          "lat": 29.876,
+          "basis": "river"
+        },
+        {
+          "lon": -89.974,
+          "lat": 29.884,
+          "basis": "river"
+        },
+        {
+          "lon": -90.024,
+          "lat": 29.786,
+          "basis": "river"
+        },
+        {
+          "lon": -89.956,
+          "lat": 29.656,
+          "basis": "river"
+        },
+        {
+          "lon": -89.79,
+          "lat": 29.579,
+          "basis": "river"
+        },
+        {
+          "lon": -89.689,
+          "lat": 29.49,
+          "basis": "river"
+        },
+        {
+          "lon": -89.61,
+          "lat": 29.464,
+          "basis": "river"
+        },
+        {
+          "lon": -89.603,
+          "lat": 29.408,
+          "basis": "river"
+        },
+        {
+          "lon": -89.507,
+          "lat": 29.36,
+          "basis": "river"
+        },
+        {
+          "lon": -89.408,
+          "lat": 29.349,
+          "basis": "river"
+        },
+        {
+          "lon": -89.272,
+          "lat": 29.202,
+          "basis": "river"
+        },
+        {
+          "lon": -89.257,
+          "lat": 29.155,
+          "basis": "river"
+        },
+        {
+          "lon": -89.254,
+          "lat": 29.157,
+          "basis": "gazetteer",
+          "place": "Where the river divides into three channels",
+          "date": "1682-04-06",
+          "ref": "Membré, in Shea 1852, page 174",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -89.257,
+          "lat": 29.182,
+          "basis": "gazetteer",
+          "place": "Near the mouth of the Mississippi",
+          "date": "1682-04-09",
+          "note": "La Salle claimed the river and all its country for France.",
+          "ref": "Membré, in Shea 1852, page 174; placed below the fork, the spot of the ceremony is not stated",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "return",
+      "mode": "river",
+      "certainty": "approximate",
+      "source": "shea",
+      "waypoints": [
+        {
+          "lon": -89.257,
+          "lat": 29.182,
+          "basis": "gazetteer",
+          "place": "Near the mouth of the Mississippi",
+          "date": "1682-04-10",
+          "ref": "Membré, in Shea 1852, page 175",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -89.265,
+          "lat": 29.187,
+          "basis": "river"
+        },
+        {
+          "lon": -89.408,
+          "lat": 29.349,
+          "basis": "river"
+        },
+        {
+          "lon": -89.507,
+          "lat": 29.36,
+          "basis": "river"
+        },
+        {
+          "lon": -89.603,
+          "lat": 29.408,
+          "basis": "river"
+        },
+        {
+          "lon": -89.61,
+          "lat": 29.464,
+          "basis": "river"
+        },
+        {
+          "lon": -89.689,
+          "lat": 29.49,
+          "basis": "river"
+        },
+        {
+          "lon": -89.79,
+          "lat": 29.579,
+          "basis": "river"
+        },
+        {
+          "lon": -89.956,
+          "lat": 29.656,
+          "basis": "river"
+        },
+        {
+          "lon": -90.024,
+          "lat": 29.786,
+          "basis": "river"
+        },
+        {
+          "lon": -89.974,
+          "lat": 29.884,
+          "basis": "river"
+        },
+        {
+          "lon": -89.918,
+          "lat": 29.876,
+          "basis": "river"
+        },
+        {
+          "lon": -89.937,
+          "lat": 29.927,
+          "basis": "river"
+        },
+        {
+          "lon": -90.048,
+          "lat": 29.956,
+          "basis": "river"
+        },
+        {
+          "lon": -90.106,
+          "lat": 29.922,
+          "basis": "river"
+        },
+        {
+          "lon": -90.14,
+          "lat": 29.949,
+          "basis": "river"
+        },
+        {
+          "lon": -90.194,
+          "lat": 29.938,
+          "basis": "river"
+        },
+        {
+          "lon": -90.246,
+          "lat": 29.972,
+          "basis": "river"
+        },
+        {
+          "lon": -90.354,
+          "lat": 29.948,
+          "basis": "river"
+        },
+        {
+          "lon": -90.408,
+          "lat": 29.997,
+          "basis": "river"
+        },
+        {
+          "lon": -90.466,
+          "lat": 30.009,
+          "basis": "river"
+        },
+        {
+          "lon": -90.483,
+          "lat": 30.055,
+          "basis": "river"
+        },
+        {
+          "lon": -90.501,
+          "lat": 30.06,
+          "basis": "river"
+        },
+        {
+          "lon": -90.589,
+          "lat": 30.066,
+          "basis": "river"
+        },
+        {
+          "lon": -90.623,
+          "lat": 30.045,
+          "basis": "river"
+        },
+        {
+          "lon": -90.668,
+          "lat": 30.059,
+          "basis": "river"
+        },
+        {
+          "lon": -90.735,
+          "lat": 30.022,
+          "basis": "river"
+        },
+        {
+          "lon": -90.813,
+          "lat": 30.009,
+          "basis": "river"
+        },
+        {
+          "lon": -90.921,
+          "lat": 30.127,
+          "basis": "river"
+        },
+        {
+          "lon": -91.013,
+          "lat": 30.126,
+          "basis": "river"
+        },
+        {
+          "lon": -91.025,
+          "lat": 30.137,
+          "basis": "river"
+        },
+        {
+          "lon": -91.014,
+          "lat": 30.179,
+          "basis": "river"
+        },
+        {
+          "lon": -91.046,
+          "lat": 30.21,
+          "basis": "river"
+        },
+        {
+          "lon": -91.148,
+          "lat": 30.196,
+          "basis": "river"
+        },
+        {
+          "lon": -91.151,
+          "lat": 30.224,
+          "basis": "river"
+        },
+        {
+          "lon": -91.117,
+          "lat": 30.267,
+          "basis": "river"
+        },
+        {
+          "lon": -91.161,
+          "lat": 30.289,
+          "basis": "river"
+        },
+        {
+          "lon": -91.223,
+          "lat": 30.291,
+          "basis": "river"
+        },
+        {
+          "lon": -91.213,
+          "lat": 30.312,
+          "basis": "river"
+        },
+        {
+          "lon": -91.148,
+          "lat": 30.326,
+          "basis": "river"
+        },
+        {
+          "lon": -91.157,
+          "lat": 30.344,
+          "basis": "river"
+        },
+        {
+          "lon": -91.233,
+          "lat": 30.35,
+          "basis": "river"
+        },
+        {
+          "lon": -91.244,
+          "lat": 30.364,
+          "basis": "river"
+        },
+        {
+          "lon": -91.204,
+          "lat": 30.405,
+          "basis": "river"
+        },
+        {
+          "lon": -91.192,
+          "lat": 30.445,
+          "basis": "river"
+        },
+        {
+          "lon": -91.209,
+          "lat": 30.518,
+          "basis": "river"
+        },
+        {
+          "lon": -91.282,
+          "lat": 30.511,
+          "basis": "river"
+        },
+        {
+          "lon": -91.245,
+          "lat": 30.569,
+          "basis": "river"
+        },
+        {
+          "lon": -91.369,
+          "lat": 30.752,
+          "basis": "river"
+        },
+        {
+          "lon": -91.495,
+          "lat": 30.737,
+          "basis": "river"
+        },
+        {
+          "lon": -91.582,
+          "lat": 30.757,
+          "basis": "river"
+        },
+        {
+          "lon": -91.579,
+          "lat": 30.785,
+          "basis": "river"
+        },
+        {
+          "lon": -91.525,
+          "lat": 30.817,
+          "basis": "river"
+        },
+        {
+          "lon": -91.521,
+          "lat": 30.882,
+          "basis": "river"
+        },
+        {
+          "lon": -91.546,
+          "lat": 30.915,
+          "basis": "river"
+        },
+        {
+          "lon": -91.652,
+          "lat": 30.948,
+          "basis": "river"
+        },
+        {
+          "lon": -91.662,
+          "lat": 30.997,
+          "basis": "river"
+        },
+        {
+          "lon": -91.579,
+          "lat": 31.056,
+          "basis": "river"
+        },
+        {
+          "lon": -91.628,
+          "lat": 31.142,
+          "basis": "river"
+        },
+        {
+          "lon": -91.605,
+          "lat": 31.205,
+          "basis": "river"
+        },
+        {
+          "lon": -91.639,
+          "lat": 31.235,
+          "basis": "river"
+        },
+        {
+          "lon": -91.648,
+          "lat": 31.271,
+          "basis": "river"
+        },
+        {
+          "lon": -91.529,
+          "lat": 31.293,
+          "basis": "river"
+        },
+        {
+          "lon": -91.496,
+          "lat": 31.411,
+          "basis": "river"
+        },
+        {
+          "lon": -91.525,
+          "lat": 31.457,
+          "basis": "river"
+        },
+        {
+          "lon": -91.529,
+          "lat": 31.501,
+          "basis": "river"
+        },
+        {
+          "lon": -91.436,
+          "lat": 31.573,
+          "basis": "river"
+        },
+        {
+          "lon": -91.403,
+          "lat": 31.56,
+          "basis": "gazetteer",
+          "place": "Koroa and Natchez country",
+          "date": "1682-05-01",
+          "ref": "Membré, in Shea 1852, page 177: arrived at the Koroa",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -91.436,
+          "lat": 31.573,
+          "basis": "river"
+        },
+        {
+          "lon": -91.404,
+          "lat": 31.738,
+          "basis": "river"
+        },
+        {
+          "lon": -91.351,
+          "lat": 31.841,
+          "basis": "river"
+        },
+        {
+          "lon": -91.319,
+          "lat": 31.867,
+          "basis": "river"
+        },
+        {
+          "lon": -91.238,
+          "lat": 31.894,
+          "basis": "river"
+        },
+        {
+          "lon": -91.168,
+          "lat": 31.978,
+          "basis": "river"
+        },
+        {
+          "lon": -91.239,
+          "lat": 32.073,
+          "basis": "gazetteer",
+          "place": "Taensa villages",
+          "ref": "Membré, in Shea 1852, page 178",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -91.1,
+          "lat": 32.121,
+          "basis": "river"
+        },
+        {
+          "lon": -91.086,
+          "lat": 32.149,
+          "basis": "river"
+        },
+        {
+          "lon": -91.032,
+          "lat": 32.147,
+          "basis": "river"
+        },
+        {
+          "lon": -90.967,
+          "lat": 32.262,
+          "basis": "river"
+        },
+        {
+          "lon": -90.91,
+          "lat": 32.324,
+          "basis": "river"
+        },
+        {
+          "lon": -90.917,
+          "lat": 32.34,
+          "basis": "river"
+        },
+        {
+          "lon": -90.991,
+          "lat": 32.357,
+          "basis": "river"
+        },
+        {
+          "lon": -91.006,
+          "lat": 32.404,
+          "basis": "river"
+        },
+        {
+          "lon": -91.105,
+          "lat": 32.465,
+          "basis": "river"
+        },
+        {
+          "lon": -91.099,
+          "lat": 32.567,
+          "basis": "river"
+        },
+        {
+          "lon": -91.141,
+          "lat": 32.595,
+          "basis": "river"
+        },
+        {
+          "lon": -91.166,
+          "lat": 32.644,
+          "basis": "river"
+        },
+        {
+          "lon": -91.157,
+          "lat": 32.68,
+          "basis": "river"
+        },
+        {
+          "lon": -91.086,
+          "lat": 32.69,
+          "basis": "river"
+        },
+        {
+          "lon": -91.07,
+          "lat": 32.711,
+          "basis": "river"
+        },
+        {
+          "lon": -91.075,
+          "lat": 32.728,
+          "basis": "river"
+        },
+        {
+          "lon": -91.142,
+          "lat": 32.748,
+          "basis": "river"
+        },
+        {
+          "lon": -91.157,
+          "lat": 32.771,
+          "basis": "river"
+        },
+        {
+          "lon": -91.133,
+          "lat": 32.858,
+          "basis": "river"
+        },
+        {
+          "lon": -91.072,
+          "lat": 32.923,
+          "basis": "river"
+        },
+        {
+          "lon": -91.168,
+          "lat": 32.981,
+          "basis": "river"
+        },
+        {
+          "lon": -91.161,
+          "lat": 33.119,
+          "basis": "river"
+        },
+        {
+          "lon": -91.099,
+          "lat": 33.15,
+          "basis": "river"
+        },
+        {
+          "lon": -91.093,
+          "lat": 33.167,
+          "basis": "river"
+        },
+        {
+          "lon": -91.113,
+          "lat": 33.28,
+          "basis": "river"
+        },
+        {
+          "lon": -91.168,
+          "lat": 33.3,
+          "basis": "river"
+        },
+        {
+          "lon": -91.182,
+          "lat": 33.32,
+          "basis": "river"
+        },
+        {
+          "lon": -91.134,
+          "lat": 33.382,
+          "basis": "river"
+        },
+        {
+          "lon": -91.127,
+          "lat": 33.478,
+          "basis": "river"
+        },
+        {
+          "lon": -91.216,
+          "lat": 33.534,
+          "basis": "river"
+        },
+        {
+          "lon": -91.236,
+          "lat": 33.567,
+          "basis": "river"
+        },
+        {
+          "lon": -91.157,
+          "lat": 33.587,
+          "basis": "river"
+        },
+        {
+          "lon": -91.152,
+          "lat": 33.633,
+          "basis": "river"
+        },
+        {
+          "lon": -91.229,
+          "lat": 33.681,
+          "basis": "river"
+        },
+        {
+          "lon": -91.117,
+          "lat": 33.78,
+          "basis": "river"
+        },
+        {
+          "lon": -91.058,
+          "lat": 33.793,
+          "basis": "river"
+        },
+        {
+          "lon": -91.052,
+          "lat": 33.833,
+          "basis": "river"
+        },
+        {
+          "lon": -91.027,
+          "lat": 33.854,
+          "basis": "gazetteer",
+          "place": "Quapaw (Akansa)",
+          "date": "1682-05-18",
+          "ref": "Membré, in Shea 1852, page 178",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -91.063,
+          "lat": 33.849,
+          "basis": "river"
+        },
+        {
+          "lon": -91.069,
+          "lat": 33.884,
+          "basis": "river"
+        },
+        {
+          "lon": -91.036,
+          "lat": 33.93,
+          "basis": "river"
+        },
+        {
+          "lon": -91.093,
+          "lat": 33.989,
+          "basis": "river"
+        },
+        {
+          "lon": -90.893,
+          "lat": 34.043,
+          "basis": "river"
+        },
+        {
+          "lon": -90.883,
+          "lat": 34.099,
+          "basis": "river"
+        },
+        {
+          "lon": -90.955,
+          "lat": 34.129,
+          "basis": "river"
+        },
+        {
+          "lon": -90.956,
+          "lat": 34.157,
+          "basis": "river"
+        },
+        {
+          "lon": -90.864,
+          "lat": 34.206,
+          "basis": "river"
+        },
+        {
+          "lon": -90.821,
+          "lat": 34.286,
+          "basis": "river"
+        },
+        {
+          "lon": -90.771,
+          "lat": 34.284,
+          "basis": "river"
+        },
+        {
+          "lon": -90.751,
+          "lat": 34.321,
+          "basis": "river"
+        },
+        {
+          "lon": -90.759,
+          "lat": 34.381,
+          "basis": "river"
+        },
+        {
+          "lon": -90.739,
+          "lat": 34.369,
+          "basis": "river"
+        },
+        {
+          "lon": -90.686,
+          "lat": 34.372,
+          "basis": "river"
+        },
+        {
+          "lon": -90.594,
+          "lat": 34.425,
+          "basis": "river"
+        },
+        {
+          "lon": -90.576,
+          "lat": 34.573,
+          "basis": "river"
+        },
+        {
+          "lon": -90.594,
+          "lat": 34.642,
+          "basis": "river"
+        },
+        {
+          "lon": -90.554,
+          "lat": 34.74,
+          "basis": "river"
+        },
+        {
+          "lon": -90.478,
+          "lat": 34.737,
+          "basis": "river"
+        },
+        {
+          "lon": -90.455,
+          "lat": 34.759,
+          "basis": "river"
+        },
+        {
+          "lon": -90.476,
+          "lat": 34.815,
+          "basis": "river"
+        },
+        {
+          "lon": -90.464,
+          "lat": 34.828,
+          "basis": "river"
+        },
+        {
+          "lon": -90.352,
+          "lat": 34.864,
+          "basis": "river"
+        },
+        {
+          "lon": -90.272,
+          "lat": 34.923,
+          "basis": "river"
+        },
+        {
+          "lon": -90.271,
+          "lat": 34.965,
+          "basis": "river"
+        },
+        {
+          "lon": -90.313,
+          "lat": 35.012,
+          "basis": "river"
+        },
+        {
+          "lon": -90.222,
+          "lat": 35.048,
+          "basis": "river"
+        },
+        {
+          "lon": -90.178,
+          "lat": 35.13,
+          "basis": "river"
+        },
+        {
+          "lon": -90.106,
+          "lat": 35.123,
+          "basis": "river"
+        },
+        {
+          "lon": -90.085,
+          "lat": 35.148,
+          "basis": "river"
+        },
+        {
+          "lon": -90.055,
+          "lat": 35.141,
+          "basis": "gazetteer",
+          "place": "Fort Prudhomme",
+          "date": "1682-06-02",
+          "note": "La Salle lay ill for forty days and sent Tonti ahead.",
+          "ref": "Membré, in Shea 1852, page 178: La Salle fell sick; the others joined him on 2 June",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -90.085,
+          "lat": 35.148,
+          "basis": "river"
+        },
+        {
+          "lon": -90.118,
+          "lat": 35.301,
+          "basis": "river"
+        },
+        {
+          "lon": -90.115,
+          "lat": 35.369,
+          "basis": "river"
+        },
+        {
+          "lon": -90.022,
+          "lat": 35.453,
+          "basis": "river"
+        },
+        {
+          "lon": -90.012,
+          "lat": 35.512,
+          "basis": "river"
+        },
+        {
+          "lon": -89.918,
+          "lat": 35.548,
+          "basis": "river"
+        },
+        {
+          "lon": -89.951,
+          "lat": 35.602,
+          "basis": "river"
+        },
+        {
+          "lon": -89.91,
+          "lat": 35.652,
+          "basis": "river"
+        },
+        {
+          "lon": -89.952,
+          "lat": 35.723,
+          "basis": "river"
+        },
+        {
+          "lon": -89.785,
+          "lat": 35.791,
+          "basis": "river"
+        },
+        {
+          "lon": -89.722,
+          "lat": 35.833,
+          "basis": "river"
+        },
+        {
+          "lon": -89.784,
+          "lat": 35.878,
+          "basis": "river"
+        },
+        {
+          "lon": -89.76,
+          "lat": 35.909,
+          "basis": "river"
+        },
+        {
+          "lon": -89.719,
+          "lat": 35.919,
+          "basis": "river"
+        },
+        {
+          "lon": -89.674,
+          "lat": 35.896,
+          "basis": "river"
+        },
+        {
+          "lon": -89.681,
+          "lat": 35.946,
+          "basis": "river"
+        },
+        {
+          "lon": -89.726,
+          "lat": 35.993,
+          "basis": "river"
+        },
+        {
+          "lon": -89.716,
+          "lat": 36.035,
+          "basis": "river"
+        },
+        {
+          "lon": -89.674,
+          "lat": 36.102,
+          "basis": "river"
+        },
+        {
+          "lon": -89.623,
+          "lat": 36.123,
+          "basis": "river"
+        },
+        {
+          "lon": -89.614,
+          "lat": 36.142,
+          "basis": "river"
+        },
+        {
+          "lon": -89.695,
+          "lat": 36.247,
+          "basis": "river"
+        },
+        {
+          "lon": -89.561,
+          "lat": 36.264,
+          "basis": "river"
+        },
+        {
+          "lon": -89.557,
+          "lat": 36.275,
+          "basis": "river"
+        },
+        {
+          "lon": -89.611,
+          "lat": 36.303,
+          "basis": "river"
+        },
+        {
+          "lon": -89.629,
+          "lat": 36.341,
+          "basis": "river"
+        },
+        {
+          "lon": -89.56,
+          "lat": 36.352,
+          "basis": "river"
+        },
+        {
+          "lon": -89.531,
+          "lat": 36.383,
+          "basis": "river"
+        },
+        {
+          "lon": -89.556,
+          "lat": 36.447,
+          "basis": "river"
+        },
+        {
+          "lon": -89.548,
+          "lat": 36.481,
+          "basis": "river"
+        },
+        {
+          "lon": -89.578,
+          "lat": 36.521,
+          "basis": "river"
+        },
+        {
+          "lon": -89.57,
+          "lat": 36.556,
+          "basis": "river"
+        },
+        {
+          "lon": -89.537,
+          "lat": 36.568,
+          "basis": "river"
+        },
+        {
+          "lon": -89.503,
+          "lat": 36.554,
+          "basis": "river"
+        },
+        {
+          "lon": -89.49,
+          "lat": 36.514,
+          "basis": "river"
+        },
+        {
+          "lon": -89.505,
+          "lat": 36.458,
+          "basis": "river"
+        },
+        {
+          "lon": -89.479,
+          "lat": 36.452,
+          "basis": "river"
+        },
+        {
+          "lon": -89.427,
+          "lat": 36.493,
+          "basis": "river"
+        },
+        {
+          "lon": -89.37,
+          "lat": 36.633,
+          "basis": "river"
+        },
+        {
+          "lon": -89.359,
+          "lat": 36.638,
+          "basis": "river"
+        },
+        {
+          "lon": -89.285,
+          "lat": 36.578,
+          "basis": "river"
+        },
+        {
+          "lon": -89.253,
+          "lat": 36.569,
+          "basis": "river"
+        },
+        {
+          "lon": -89.226,
+          "lat": 36.58,
+          "basis": "river"
+        },
+        {
+          "lon": -89.133,
+          "lat": 36.761,
+          "basis": "river"
+        },
+        {
+          "lon": -89.153,
+          "lat": 36.839,
+          "basis": "river"
+        },
+        {
+          "lon": -89.126,
+          "lat": 36.877,
+          "basis": "river"
+        },
+        {
+          "lon": -89.119,
+          "lat": 36.962,
+          "basis": "river"
+        },
+        {
+          "lon": -89.124,
+          "lat": 36.98,
+          "basis": "river"
+        },
+        {
+          "lon": -89.188,
+          "lat": 36.981,
+          "basis": "river"
+        },
+        {
+          "lon": -89.26,
+          "lat": 37.083,
+          "basis": "river"
+        },
+        {
+          "lon": -89.309,
+          "lat": 37.071,
+          "basis": "river"
+        },
+        {
+          "lon": -89.273,
+          "lat": 37.026,
+          "basis": "river"
+        },
+        {
+          "lon": -89.275,
+          "lat": 37,
+          "basis": "river"
+        },
+        {
+          "lon": -89.377,
+          "lat": 37.047,
+          "basis": "river"
+        },
+        {
+          "lon": -89.402,
+          "lat": 37.12,
+          "basis": "river"
+        },
+        {
+          "lon": -89.472,
+          "lat": 37.214,
+          "basis": "river"
+        },
+        {
+          "lon": -89.474,
+          "lat": 37.244,
+          "basis": "river"
+        },
+        {
+          "lon": -89.523,
+          "lat": 37.268,
+          "basis": "river"
+        },
+        {
+          "lon": -89.523,
+          "lat": 37.307,
+          "basis": "river"
+        },
+        {
+          "lon": -89.459,
+          "lat": 37.362,
+          "basis": "river"
+        },
+        {
+          "lon": -89.442,
+          "lat": 37.398,
+          "basis": "river"
+        },
+        {
+          "lon": -89.451,
+          "lat": 37.44,
+          "basis": "river"
+        },
+        {
+          "lon": -89.523,
+          "lat": 37.542,
+          "basis": "river"
+        },
+        {
+          "lon": -89.523,
+          "lat": 37.679,
+          "basis": "river"
+        },
+        {
+          "lon": -89.647,
+          "lat": 37.733,
+          "basis": "river"
+        },
+        {
+          "lon": -89.722,
+          "lat": 37.837,
+          "basis": "river"
+        },
+        {
+          "lon": -89.832,
+          "lat": 37.884,
+          "basis": "river"
+        },
+        {
+          "lon": -89.923,
+          "lat": 37.953,
+          "basis": "river"
+        },
+        {
+          "lon": -90.005,
+          "lat": 37.962,
+          "basis": "river"
+        },
+        {
+          "lon": -90.111,
+          "lat": 38.017,
+          "basis": "river"
+        },
+        {
+          "lon": -90.243,
+          "lat": 38.113,
+          "basis": "river"
+        },
+        {
+          "lon": -90.362,
+          "lat": 38.227,
+          "basis": "river"
+        },
+        {
+          "lon": -90.378,
+          "lat": 38.338,
+          "basis": "river"
+        },
+        {
+          "lon": -90.197,
+          "lat": 38.638,
+          "basis": "river"
+        },
+        {
+          "lon": -90.198,
+          "lat": 38.744,
+          "basis": "river"
+        },
+        {
+          "lon": -90.127,
+          "lat": 38.83,
+          "basis": "river"
+        },
+        {
+          "lon": -90.184,
+          "lat": 38.883,
+          "basis": "river"
+        },
+        {
+          "lon": -90.428,
+          "lat": 38.967,
+          "basis": "river"
+        },
+        {
+          "lon": -90.431,
+          "lat": 38.97,
+          "basis": "gazetteer",
+          "place": "Mouth of the Illinois River",
+          "date": "1682-08",
+          "ref": "Membré, in Shea 1852, page 178: started at the close of July",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -86.484,
+          "lat": 42.098,
+          "basis": "gazetteer",
+          "place": "Miami (St Joseph) River",
+          "date": "1682-09",
+          "note": "La Salle's party got back at the end of September.",
+          "ref": "Membré, in Shea 1852, page 178",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    }
+  ]
+}

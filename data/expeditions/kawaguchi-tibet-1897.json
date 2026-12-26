@@ -1,0 +1,992 @@
+{
+  "id": "kawaguchi-tibet-1897",
+  "name": "Ekai Kawaguchi's journey to Tibet",
+  "leader": "Ekai Kawaguchi",
+  "people": [
+    {
+      "name": "Sarat Chandra Das",
+      "role": "Bengali scholar who had travelled to Tibet, his host and helper in Darjeeling"
+    },
+    {
+      "name": "Buddha Vajra",
+      "role": "head lama of the Boudhanath stupa, who took him to Kathmandu"
+    },
+    {
+      "name": "Tenba",
+      "role": "carried his luggage on the way out from Lhasa"
+    }
+  ],
+  "ships": [],
+  "startYear": 1897,
+  "endYear": 1903,
+  "regions": [
+    "asia",
+    "pacific",
+    "indian-ocean"
+  ],
+  "summary": "A Japanese Buddhist monk set out to find Sanskrit and Tibetan scriptures. Tibet was closed to foreigners, so he studied Tibetan in Darjeeling, crossed Nepal, waited about a year in Tsarang among its Tibetan-speaking people, and in July 1900 slipped into Tibet by a mountain path, passing himself off as a Chinese monk. He went west to Mount Kailash before turning east, and in March 1901 reached Lhasa, where he studied at Sera monastery and practised as a doctor.",
+  "outcome": "He left in 1902 when his disguise was in danger, and later heard that friends who had helped him had been arrested. A rival claimed he had never been to Tibet; the charge was soon dismissed.",
+  "photo": {
+    "caption": "Kawaguchi dressed as a Tibetan lama, photographed in Darjeeling.",
+    "by": "Unknown photographer",
+    "licence": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Kawaguchi_as_Tibetan_lama,_Darjeeling.jpg",
+    "width": 720,
+    "height": 1139,
+    "focus": 22
+  },
+  "sources": [
+    {
+      "id": "book",
+      "title": "Three Years in Tibet",
+      "url": "https://archive.org/details/cu31924023224292",
+      "licence": "Public domain",
+      "author": "Ekai Kawaguchi",
+      "year": 1909
+    },
+    {
+      "id": "wpek",
+      "title": "Wikipedia: Ekai Kawaguchi (facts only, no text copied)",
+      "url": "https://en.wikipedia.org/wiki/Ekai_Kawaguchi",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "wikidata",
+      "title": "Wikidata, coordinate locations (P625)",
+      "url": "https://www.wikidata.org/",
+      "licence": "CC0 1.0"
+    }
+  ],
+  "legs": [
+    {
+      "id": "voyage-out",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "book",
+      "waypoints": [
+        {
+          "lon": 135.195,
+          "lat": 34.69,
+          "basis": "gazetteer",
+          "place": "Kobe",
+          "date": "1897-06-26",
+          "note": "Sailed for India, seen off by friends.",
+          "ref": "Three Years in Tibet (1909), ch. I",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 135.138,
+          "lat": 34.588,
+          "basis": "shaping"
+        },
+        {
+          "lon": 134.063,
+          "lat": 34.563,
+          "basis": "shaping"
+        },
+        {
+          "lon": 134.013,
+          "lat": 34.513,
+          "basis": "shaping"
+        },
+        {
+          "lon": 133.087,
+          "lat": 34.263,
+          "basis": "shaping"
+        },
+        {
+          "lon": 132.313,
+          "lat": 33.813,
+          "basis": "shaping"
+        },
+        {
+          "lon": 132.113,
+          "lat": 33.813,
+          "basis": "shaping"
+        },
+        {
+          "lon": 130.587,
+          "lat": 33.963,
+          "basis": "shaping"
+        },
+        {
+          "lon": 129.587,
+          "lat": 33.363,
+          "basis": "shaping"
+        },
+        {
+          "lon": 129.462,
+          "lat": 32.938,
+          "basis": "shaping"
+        },
+        {
+          "lon": 119.663,
+          "lat": 25.612,
+          "basis": "shaping"
+        },
+        {
+          "lon": 119.663,
+          "lat": 25.388,
+          "basis": "shaping"
+        },
+        {
+          "lon": 118.413,
+          "lat": 24.388,
+          "basis": "shaping"
+        },
+        {
+          "lon": 117.337,
+          "lat": 23.563,
+          "basis": "shaping"
+        },
+        {
+          "lon": 116.438,
+          "lat": 22.912,
+          "basis": "shaping"
+        },
+        {
+          "lon": 115.813,
+          "lat": 22.763,
+          "basis": "shaping"
+        },
+        {
+          "lon": 115.438,
+          "lat": 22.688,
+          "basis": "shaping"
+        },
+        {
+          "lon": 114.238,
+          "lat": 22.287,
+          "basis": "shaping"
+        },
+        {
+          "lon": 114.159,
+          "lat": 22.278,
+          "basis": "gazetteer",
+          "place": "Hong Kong",
+          "ref": "Three Years in Tibet (1909), ch. I",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 109.438,
+          "lat": 12.563,
+          "basis": "shaping"
+        },
+        {
+          "lon": 109.212,
+          "lat": 11.662,
+          "basis": "shaping"
+        },
+        {
+          "lon": 104.262,
+          "lat": 1.362,
+          "basis": "shaping"
+        },
+        {
+          "lon": 103.837,
+          "lat": 1.237,
+          "basis": "shaping"
+        },
+        {
+          "lon": 103.8,
+          "lat": 1.3,
+          "basis": "gazetteer",
+          "place": "Singapore",
+          "date": "1897-07-12",
+          "ref": "Three Years in Tibet (1909), ch. I",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 103.488,
+          "lat": 1.287,
+          "basis": "shaping"
+        },
+        {
+          "lon": 101.438,
+          "lat": 2.713,
+          "basis": "shaping"
+        },
+        {
+          "lon": 101.262,
+          "lat": 2.888,
+          "basis": "shaping"
+        },
+        {
+          "lon": 100.688,
+          "lat": 4.013,
+          "basis": "shaping"
+        },
+        {
+          "lon": 100.563,
+          "lat": 4.438,
+          "basis": "shaping"
+        },
+        {
+          "lon": 100.329,
+          "lat": 5.415,
+          "basis": "gazetteer",
+          "place": "Penang",
+          "ref": "Three Years in Tibet (1909), ch. I",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 99.663,
+          "lat": 6.313,
+          "basis": "shaping"
+        },
+        {
+          "lon": 98.512,
+          "lat": 8.013,
+          "basis": "shaping"
+        },
+        {
+          "lon": 98.438,
+          "lat": 8.112,
+          "basis": "shaping"
+        },
+        {
+          "lon": 98.387,
+          "lat": 8.162,
+          "basis": "shaping"
+        },
+        {
+          "lon": 98.313,
+          "lat": 8.188,
+          "basis": "shaping"
+        },
+        {
+          "lon": 88.038,
+          "lat": 21.713,
+          "basis": "shaping"
+        },
+        {
+          "lon": 88.113,
+          "lat": 22.013,
+          "basis": "shaping"
+        },
+        {
+          "lon": 88.137,
+          "lat": 22.037,
+          "basis": "shaping"
+        },
+        {
+          "lon": 88.163,
+          "lat": 22.112,
+          "basis": "shaping"
+        },
+        {
+          "lon": 88.038,
+          "lat": 22.237,
+          "basis": "shaping"
+        },
+        {
+          "lon": 88.37,
+          "lat": 22.567,
+          "basis": "gazetteer",
+          "place": "Calcutta",
+          "date": "1897-07-25",
+          "ref": "Three Years in Tibet (1909), ch. I",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "india",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "book",
+      "waypoints": [
+        {
+          "lon": 88.37,
+          "lat": 22.567,
+          "basis": "gazetteer",
+          "place": "Calcutta",
+          "date": "1897-08-02",
+          "ref": "Three Years in Tibet (1909), ch. I",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 88.263,
+          "lat": 27.038,
+          "basis": "gazetteer",
+          "place": "Darjeeling",
+          "note": "Studied Tibetan here for about seventeen months.",
+          "ref": "Three Years in Tibet (1909), ch. II",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 88.37,
+          "lat": 22.567,
+          "basis": "gazetteer",
+          "place": "Calcutta",
+          "date": "1899-01-05",
+          "ref": "Three Years in Tibet (1909), ch. IV",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 84.993,
+          "lat": 24.695,
+          "basis": "gazetteer",
+          "place": "Bodh Gaya",
+          "date": "1899-01-20",
+          "ref": "Three Years in Tibet (1909), ch. V",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 84.733,
+          "lat": 26.783,
+          "basis": "gazetteer",
+          "place": "Sagauli",
+          "date": "1899-01-23",
+          "ref": "Three Years in Tibet (1909), ch. V",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "nepal",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "book",
+      "waypoints": [
+        {
+          "lon": 84.733,
+          "lat": 26.783,
+          "basis": "gazetteer",
+          "place": "Sagauli",
+          "date": "1899-01-25",
+          "ref": "Three Years in Tibet (1909), ch. V",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 84.867,
+          "lat": 27,
+          "basis": "gazetteer",
+          "place": "Birganj",
+          "date": "1899-01-26",
+          "ref": "Three Years in Tibet (1909), ch. V",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 85.362,
+          "lat": 27.721,
+          "basis": "gazetteer",
+          "place": "Boudhanath, Kathmandu",
+          "date": "1899-02-05",
+          "ref": "Three Years in Tibet (1909), ch. V and LXXXIX",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 83.985,
+          "lat": 28.21,
+          "basis": "gazetteer",
+          "place": "Pokhara",
+          "date": "1899-03-11",
+          "ref": "Three Years in Tibet (1909), ch. VII and LXXXIX",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 83.644,
+          "lat": 28.71,
+          "basis": "gazetteer",
+          "place": "Tukuche",
+          "ref": "Three Years in Tibet (1909), ch. VII",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 83.871,
+          "lat": 28.817,
+          "basis": "gazetteer",
+          "place": "Muktinath",
+          "ref": "Three Years in Tibet (1909), ch. VIII",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 83.933,
+          "lat": 29.093,
+          "basis": "gazetteer",
+          "place": "Tsarang",
+          "date": "1899-05",
+          "note": "Spent nearly a year here preparing to cross.",
+          "ref": "Three Years in Tibet (1909), ch. IX",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 83.686,
+          "lat": 28.753,
+          "basis": "gazetteer",
+          "place": "Marpha",
+          "date": "1900-06-12",
+          "ref": "Three Years in Tibet (1909), ch. X",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 83.45,
+          "lat": 29.07,
+          "basis": "gazetteer",
+          "place": "Charka (Thorpo)",
+          "ref": "Three Years in Tibet (1909), ch. X; identified from the name Tsaka",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "western-tibet",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "book",
+      "waypoints": [
+        {
+          "lon": 83.45,
+          "lat": 29.07,
+          "basis": "gazetteer",
+          "place": "Charka (Thorpo)",
+          "ref": "Three Years in Tibet (1909), ch. X",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 81.5,
+          "lat": 30.667,
+          "basis": "gazetteer",
+          "place": "Lake Manasarovar",
+          "date": "1900-08",
+          "note": "Reached the sacred lake after a month of hard travel over the high plains.",
+          "ref": "Three Years in Tibet (1909), ch. XXVI",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 80.597,
+          "lat": 30.756,
+          "basis": "gazetteer",
+          "place": "Gyanima market",
+          "date": "1900-08-17",
+          "ref": "Three Years in Tibet (1909), ch. XXVII",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 81.313,
+          "lat": 31.067,
+          "basis": "gazetteer",
+          "place": "Mount Kailash",
+          "note": "Made the pilgrim circuit of the mountain.",
+          "ref": "Three Years in Tibet (1909), ch. XXIX-XXX",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 84.175,
+          "lat": 29.652,
+          "basis": "gazetteer",
+          "place": "Tradun",
+          "date": "1900-11-01",
+          "ref": "Three Years in Tibet (1909), ch. XXXV",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 85.231,
+          "lat": 29.337,
+          "basis": "gazetteer",
+          "place": "Saga (Sakka Zong)",
+          "date": "1900-11",
+          "ref": "Three Years in Tibet (1909), ch. XXXVII",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 88.018,
+          "lat": 28.905,
+          "basis": "gazetteer",
+          "place": "Sakya monastery",
+          "ref": "Three Years in Tibet (1909), ch. XL",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 88.762,
+          "lat": 29.194,
+          "basis": "gazetteer",
+          "place": "Narthang",
+          "ref": "Three Years in Tibet (1909), ch. XLI",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 88.871,
+          "lat": 29.267,
+          "basis": "gazetteer",
+          "place": "Tashilhunpo, Shigatse",
+          "date": "1900-12-05",
+          "note": "Visited the great monastery of the Panchen Lama.",
+          "ref": "Three Years in Tibet (1909), ch. XLI and LXXXIX",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 90.746,
+          "lat": 28.978,
+          "basis": "gazetteer",
+          "place": "Yamdrok lake",
+          "date": "1901-03-16",
+          "ref": "Three Years in Tibet (1909), ch. XLIV",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 90.741,
+          "lat": 29.352,
+          "basis": "gazetteer",
+          "place": "Chushul (Chaksam ferry)",
+          "date": "1901-03-17",
+          "ref": "Three Years in Tibet (1909), ch. XLIV",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 90.967,
+          "lat": 29.556,
+          "basis": "gazetteer",
+          "place": "Nethang",
+          "ref": "Three Years in Tibet (1909), ch. XLIV",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 91.133,
+          "lat": 29.697,
+          "basis": "gazetteer",
+          "place": "Sera monastery, Lhasa",
+          "date": "1901-03-21",
+          "note": "Entered Sera and lived in Lhasa, disguised, for over a year.",
+          "ref": "Three Years in Tibet (1909), ch. XLV and LXXXIX",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "escape",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "book",
+      "waypoints": [
+        {
+          "lon": 91.133,
+          "lat": 29.697,
+          "basis": "gazetteer",
+          "place": "Sera monastery, Lhasa",
+          "date": "1902-05",
+          "ref": "Three Years in Tibet (1909), ch. LXXIX-LXXXI",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 90.741,
+          "lat": 29.352,
+          "basis": "gazetteer",
+          "place": "Chushul (Chaksam ferry)",
+          "date": "1902-05",
+          "ref": "Three Years in Tibet (1909), ch. LXXXII",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 90.746,
+          "lat": 28.978,
+          "basis": "gazetteer",
+          "place": "Yamdrok lake",
+          "ref": "Three Years in Tibet (1909), ch. LXXXII",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 89.6,
+          "lat": 28.92,
+          "basis": "gazetteer",
+          "place": "Gyantse",
+          "date": "1902-06-01",
+          "ref": "Three Years in Tibet (1909), ch. LXXXIII",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 89.679,
+          "lat": 28.558,
+          "basis": "gazetteer",
+          "place": "Kangmar",
+          "ref": "Three Years in Tibet (1909), ch. LXXXIII",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 89.153,
+          "lat": 27.724,
+          "basis": "gazetteer",
+          "place": "Phari",
+          "date": "1902-06-11",
+          "note": "Began passing the guarded gates towards India.",
+          "ref": "Three Years in Tibet (1909), ch. LXXXV",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 88.928,
+          "lat": 27.43,
+          "basis": "gazetteer",
+          "place": "Rinchengang",
+          "date": "1902-06-14",
+          "ref": "Three Years in Tibet (1909), ch. LXXXVII",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 88.866,
+          "lat": 27.367,
+          "basis": "gazetteer",
+          "place": "Jelep La pass",
+          "note": "Crossed the snow into British India.",
+          "ref": "Three Years in Tibet (1909), ch. LXXXIX",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 88.47,
+          "lat": 27.06,
+          "basis": "gazetteer",
+          "place": "Kalimpong",
+          "date": "1902-07-02",
+          "ref": "Three Years in Tibet (1909), ch. XC",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 88.263,
+          "lat": 27.038,
+          "basis": "gazetteer",
+          "place": "Darjeeling",
+          "date": "1902-07",
+          "ref": "Three Years in Tibet (1909), ch. XC",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "to-bombay",
+      "mode": "land",
+      "certainty": "conjectural",
+      "source": "book",
+      "waypoints": [
+        {
+          "lon": 88.263,
+          "lat": 27.038,
+          "basis": "gazetteer",
+          "place": "Darjeeling",
+          "date": "1902-11",
+          "ref": "Three Years in Tibet (1909), ch. XCII",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 88.37,
+          "lat": 22.567,
+          "basis": "gazetteer",
+          "place": "Calcutta",
+          "ref": "Three Years in Tibet (1909), ch. XCII",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 84.85,
+          "lat": 26.983,
+          "basis": "gazetteer",
+          "place": "Raxaul",
+          "date": "1903-01-11",
+          "ref": "Three Years in Tibet (1909), ch. XCIV",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 85.32,
+          "lat": 27.71,
+          "basis": "gazetteer",
+          "place": "Kathmandu",
+          "date": "1903",
+          "note": "Went back to Nepal and was given Sanskrit texts by its ruler.",
+          "ref": "Three Years in Tibet (1909), ch. XCIV-CI",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 84.85,
+          "lat": 26.983,
+          "basis": "gazetteer",
+          "place": "Raxaul",
+          "date": "1903-03-21",
+          "ref": "Three Years in Tibet (1909), ch. CI",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 88.37,
+          "lat": 22.567,
+          "basis": "gazetteer",
+          "place": "Calcutta",
+          "date": "1903-03",
+          "ref": "Three Years in Tibet (1909), ch. CI",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 72.877,
+          "lat": 19.076,
+          "basis": "gazetteer",
+          "place": "Bombay",
+          "date": "1903-04",
+          "ref": "Three Years in Tibet (1909), ch. CI",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "voyage-home",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "book",
+      "waypoints": [
+        {
+          "lon": 72.877,
+          "lat": 19.076,
+          "basis": "gazetteer",
+          "place": "Bombay",
+          "date": "1903-04-24",
+          "ref": "Three Years in Tibet (1909), ch. CII",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 72.913,
+          "lat": 19.063,
+          "basis": "shaping"
+        },
+        {
+          "lon": 72.838,
+          "lat": 18.612,
+          "basis": "shaping"
+        },
+        {
+          "lon": 73.313,
+          "lat": 16.412,
+          "basis": "shaping"
+        },
+        {
+          "lon": 73.413,
+          "lat": 16.112,
+          "basis": "shaping"
+        },
+        {
+          "lon": 73.963,
+          "lat": 14.987,
+          "basis": "shaping"
+        },
+        {
+          "lon": 75.012,
+          "lat": 12.338,
+          "basis": "shaping"
+        },
+        {
+          "lon": 76.538,
+          "lat": 8.862,
+          "basis": "shaping"
+        },
+        {
+          "lon": 77.012,
+          "lat": 8.338,
+          "basis": "shaping"
+        },
+        {
+          "lon": 77.087,
+          "lat": 8.263,
+          "basis": "shaping"
+        },
+        {
+          "lon": 77.288,
+          "lat": 8.112,
+          "basis": "shaping"
+        },
+        {
+          "lon": 77.462,
+          "lat": 8.063,
+          "basis": "shaping"
+        },
+        {
+          "lon": 77.512,
+          "lat": 8.037,
+          "basis": "shaping"
+        },
+        {
+          "lon": 79.9,
+          "lat": 5.85,
+          "basis": "shaping"
+        },
+        {
+          "lon": 80.6,
+          "lat": 5.75,
+          "basis": "shaping"
+        },
+        {
+          "lon": 81.9,
+          "lat": 5.9,
+          "basis": "shaping"
+        },
+        {
+          "lon": 95,
+          "lat": 6.1,
+          "basis": "shaping"
+        },
+        {
+          "lon": 97.6,
+          "lat": 5.6,
+          "basis": "shaping"
+        },
+        {
+          "lon": 100.2,
+          "lat": 3.4,
+          "basis": "shaping"
+        },
+        {
+          "lon": 101.6,
+          "lat": 2.4,
+          "basis": "shaping"
+        },
+        {
+          "lon": 103.45,
+          "lat": 1.15,
+          "basis": "shaping"
+        },
+        {
+          "lon": 104.4,
+          "lat": 1.3,
+          "basis": "shaping"
+        },
+        {
+          "lon": 105,
+          "lat": 3.5,
+          "basis": "shaping"
+        },
+        {
+          "lon": 109.8,
+          "lat": 11.2,
+          "basis": "shaping"
+        },
+        {
+          "lon": 114.3,
+          "lat": 21.5,
+          "basis": "shaping"
+        },
+        {
+          "lon": 117.5,
+          "lat": 23,
+          "basis": "shaping"
+        },
+        {
+          "lon": 119.663,
+          "lat": 25.412,
+          "basis": "shaping"
+        },
+        {
+          "lon": 119.738,
+          "lat": 26.162,
+          "basis": "shaping"
+        },
+        {
+          "lon": 119.913,
+          "lat": 26.338,
+          "basis": "shaping"
+        },
+        {
+          "lon": 121.637,
+          "lat": 28.338,
+          "basis": "shaping"
+        },
+        {
+          "lon": 121.988,
+          "lat": 29.313,
+          "basis": "shaping"
+        },
+        {
+          "lon": 122.012,
+          "lat": 29.588,
+          "basis": "shaping"
+        },
+        {
+          "lon": 122.012,
+          "lat": 29.763,
+          "basis": "shaping"
+        },
+        {
+          "lon": 122.113,
+          "lat": 29.862,
+          "basis": "shaping"
+        },
+        {
+          "lon": 121.962,
+          "lat": 30.037,
+          "basis": "shaping"
+        },
+        {
+          "lon": 121.938,
+          "lat": 30.138,
+          "basis": "shaping"
+        },
+        {
+          "lon": 121.887,
+          "lat": 32.863,
+          "basis": "shaping"
+        },
+        {
+          "lon": 121.288,
+          "lat": 33.463,
+          "basis": "shaping"
+        },
+        {
+          "lon": 130.96,
+          "lat": 33.941,
+          "basis": "gazetteer",
+          "place": "Moji",
+          "date": "1903-05-19",
+          "ref": "Three Years in Tibet (1909), ch. CII; the book prints 1902 for 1903",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 132.363,
+          "lat": 33.813,
+          "basis": "shaping"
+        },
+        {
+          "lon": 133.513,
+          "lat": 34.412,
+          "basis": "shaping"
+        },
+        {
+          "lon": 133.613,
+          "lat": 34.412,
+          "basis": "shaping"
+        },
+        {
+          "lon": 133.863,
+          "lat": 34.463,
+          "basis": "shaping"
+        },
+        {
+          "lon": 134.013,
+          "lat": 34.513,
+          "basis": "shaping"
+        },
+        {
+          "lon": 134.413,
+          "lat": 34.588,
+          "basis": "shaping"
+        },
+        {
+          "lon": 135.138,
+          "lat": 34.588,
+          "basis": "shaping"
+        },
+        {
+          "lon": 135.195,
+          "lat": 34.69,
+          "basis": "gazetteer",
+          "place": "Kobe",
+          "date": "1903-05-20",
+          "note": "Came home after nearly six years.",
+          "ref": "Three Years in Tibet (1909), ch. CII",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    }
+  ]
+}

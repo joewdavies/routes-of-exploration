@@ -1,0 +1,1548 @@
+{
+  "id": "leichhardt-port-essington-1844",
+  "name": "Leichhardt overland to Port Essington",
+  "leader": "Ludwig Leichhardt",
+  "people": [
+    {
+      "name": "Charley Fisher",
+      "role": "Aboriginal tracker from Bathurst"
+    },
+    {
+      "name": "Harry Brown",
+      "role": "Aboriginal man of the Newcastle people"
+    },
+    {
+      "name": "John Gilbert",
+      "role": "bird and animal collector, killed on the way"
+    },
+    {
+      "name": "James Calvert",
+      "role": "member of the party"
+    },
+    {
+      "name": "John Roper",
+      "role": "member of the party"
+    },
+    {
+      "name": "John Murphy",
+      "role": "youngest member"
+    },
+    {
+      "name": "William Phillips",
+      "role": "a convict"
+    }
+  ],
+  "ships": [
+    "Sovereign",
+    "Heroine"
+  ],
+  "startYear": 1844,
+  "endYear": 1846,
+  "regions": [
+    "oceania"
+  ],
+  "summary": "A German naturalist led a small party from the Darling Downs to the north coast. Charley Fisher and Harry Brown, Aboriginal men from Bathurst and Newcastle, hunted, tracked and found water. Near the Gulf of Carpentaria, Aboriginal people attacked the camp at night and the collector John Gilbert was killed. The journal prints latitudes often and longitudes seldom, so most of the track between fixed points is worked out from his courses and distances.",
+  "outcome": "The party walked into Port Essington after more than fourteen months, having been given up for dead, and returned to Sydney by sea to a public welcome.",
+  "photo": {
+    "kind": "drawing",
+    "caption": "Leichhardt, drawn in May 1846, two months after he returned to Sydney.",
+    "by": "Isobel Fox",
+    "licence": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Ludwig_Leichhardt_by_Isobel_Fox_1846_SL_DG_P1-4.jpg",
+    "width": 720,
+    "height": 899,
+    "focus": 28
+  },
+  "sources": [
+    {
+      "id": "journal",
+      "title": "Journal of an Overland Expedition in Australia, from Moreton Bay to Port Essington (Project Gutenberg eBook 5005)",
+      "url": "https://www.gutenberg.org/ebooks/5005",
+      "licence": "Public domain",
+      "author": "Ludwig Leichhardt",
+      "year": 1847
+    },
+    {
+      "id": "wpl",
+      "title": "Wikipedia: Ludwig Leichhardt (facts only, no text copied)",
+      "url": "https://en.wikipedia.org/wiki/Ludwig_Leichhardt",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "wikidata",
+      "title": "Wikidata, coordinate locations (P625)",
+      "url": "https://www.wikidata.org/",
+      "licence": "CC0 1.0"
+    }
+  ],
+  "legs": [
+    {
+      "id": "to-downs",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "journal",
+      "waypoints": [
+        {
+          "lon": 151.21,
+          "lat": -33.868,
+          "basis": "gazetteer",
+          "place": "Sydney",
+          "date": "1844-08-13",
+          "note": "Left by steamer to begin the journey.",
+          "ref": "Leichhardt, Journal (1847), introduction",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 151.313,
+          "lat": -33.887,
+          "basis": "shaping"
+        },
+        {
+          "lon": 153.663,
+          "lat": -30.937,
+          "basis": "shaping"
+        },
+        {
+          "lon": 153.663,
+          "lat": -28.662,
+          "basis": "shaping"
+        },
+        {
+          "lon": 153.613,
+          "lat": -28.237,
+          "basis": "shaping"
+        },
+        {
+          "lon": 153.388,
+          "lat": -27.662,
+          "basis": "shaping"
+        },
+        {
+          "lon": 153.263,
+          "lat": -27.437,
+          "basis": "shaping"
+        },
+        {
+          "lon": 153.028,
+          "lat": -27.468,
+          "basis": "gazetteer",
+          "place": "Brisbane",
+          "date": "1844-08",
+          "ref": "Leichhardt, Journal (1847), introduction",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "jimbour",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "journal",
+      "waypoints": [
+        {
+          "lon": 153.028,
+          "lat": -27.468,
+          "basis": "gazetteer",
+          "place": "Brisbane",
+          "date": "1844-09",
+          "ref": "Leichhardt, Journal (1847), introduction",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 151.235,
+          "lat": -26.961,
+          "basis": "derived",
+          "place": "Jimbour",
+          "date": "1844-10-01",
+          "note": "Set out from the last station into country unknown to the colonists.",
+          "ref": "Leichhardt, Journal (1847), entry for 1844-10-01",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "to-gulf",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "journal",
+      "waypoints": [
+        {
+          "lon": 151.235,
+          "lat": -26.961,
+          "basis": "derived",
+          "place": "Jimbour",
+          "date": "1844-10-01",
+          "note": "Set out from the last station into country unknown to the colonists.",
+          "ref": "Leichhardt, Journal (1847), entry for 1844-10-01",
+          "stop": true
+        },
+        {
+          "lon": 150.401,
+          "lat": -26.936,
+          "basis": "derived",
+          "date": "1844-10-05",
+          "note": "Longitude worked out from the stated courses and distances between fixed points.",
+          "ref": "Leichhardt, Journal (1847), entry for 1844-10-05"
+        },
+        {
+          "lon": 150.401,
+          "lat": -26.817,
+          "basis": "derived",
+          "date": "1844-10-07",
+          "note": "Longitude worked out from the stated courses and distances between fixed points.",
+          "ref": "Leichhardt, Journal (1847), entry for 1844-10-07"
+        },
+        {
+          "lon": 150.401,
+          "lat": -26.442,
+          "basis": "derived",
+          "date": "1844-10-24",
+          "note": "Longitude worked out from the stated courses and distances between fixed points.",
+          "ref": "Leichhardt, Journal (1847), entry for 1844-10-24"
+        },
+        {
+          "lon": 149.846,
+          "lat": -26.263,
+          "basis": "derived",
+          "date": "1844-10-25",
+          "note": "Longitude worked out from the stated courses and distances between fixed points.",
+          "ref": "Leichhardt, Journal (1847), entry for 1844-10-25"
+        },
+        {
+          "lon": 149.591,
+          "lat": -26.069,
+          "basis": "derived",
+          "date": "1844-11-05",
+          "note": "Longitude worked out from the stated courses and distances between fixed points.",
+          "ref": "Leichhardt, Journal (1847), entry for 1844-11-05"
+        },
+        {
+          "lon": 149.591,
+          "lat": -26.062,
+          "basis": "derived",
+          "date": "1844-11-06",
+          "note": "Longitude worked out from the stated courses and distances between fixed points.",
+          "ref": "Leichhardt, Journal (1847), entry for 1844-11-06"
+        },
+        {
+          "lon": 149.075,
+          "lat": -25.683,
+          "basis": "derived",
+          "date": "1844-11-10",
+          "note": "Longitude taken from the modern Dawson River (Natural Earth) at the printed latitude.",
+          "ref": "Leichhardt, Journal (1847), entry for 1844-11-10"
+        },
+        {
+          "lon": 149.185,
+          "lat": -25.467,
+          "basis": "derived",
+          "date": "1844-11-20",
+          "note": "Longitude worked out from the stated courses and distances between fixed points.",
+          "ref": "Leichhardt, Journal (1847), entry for 1844-11-20"
+        },
+        {
+          "lon": 149.08,
+          "lat": -25.322,
+          "basis": "derived",
+          "date": "1844-11-27",
+          "note": "Placed by the feature named in the journal.",
+          "ref": "Leichhardt, Journal (1847), entry for 1844-11-27"
+        },
+        {
+          "lon": 148.778,
+          "lat": -25.084,
+          "basis": "derived",
+          "date": "1844-12-04",
+          "note": "Longitude worked out from the stated courses and distances between fixed points.",
+          "ref": "Leichhardt, Journal (1847), entry for 1844-12-04"
+        },
+        {
+          "lon": 148.778,
+          "lat": -24.905,
+          "basis": "derived",
+          "date": "1844-12-07",
+          "note": "Longitude worked out from the stated courses and distances between fixed points.",
+          "ref": "Leichhardt, Journal (1847), entry for 1844-12-07"
+        },
+        {
+          "lon": 148.613,
+          "lat": -24.717,
+          "basis": "derived",
+          "date": "1844-12-12",
+          "note": "Longitude worked out from the stated courses and distances between fixed points.",
+          "ref": "Leichhardt, Journal (1847), entry for 1844-12-12"
+        },
+        {
+          "lon": 148.609,
+          "lat": -24.749,
+          "basis": "derived",
+          "date": "1844-12-20",
+          "note": "Longitude worked out from the stated courses and distances between fixed points.",
+          "ref": "Leichhardt, Journal (1847), entry for 1844-12-20"
+        },
+        {
+          "lon": 148.561,
+          "lat": -24.428,
+          "basis": "derived",
+          "date": "1844-12-29",
+          "note": "Longitude worked out from the stated courses and distances between fixed points.",
+          "ref": "Leichhardt, Journal (1847), entry for 1844-12-29"
+        },
+        {
+          "lon": 148.615,
+          "lat": -24.269,
+          "basis": "derived",
+          "date": "1845-01-01",
+          "note": "Longitude taken from the modern Comet River (OpenStreetMap) at the printed latitude.",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-01-01"
+        },
+        {
+          "lon": 148.556,
+          "lat": -24.11,
+          "basis": "derived",
+          "date": "1845-01-03",
+          "note": "Longitude taken from the modern Comet River (OpenStreetMap) at the printed latitude.",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-01-03"
+        },
+        {
+          "lon": 148.507,
+          "lat": -23.985,
+          "basis": "derived",
+          "date": "1845-01-05",
+          "note": "Longitude taken from the modern Comet River (OpenStreetMap) at the printed latitude.",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-01-05"
+        },
+        {
+          "lon": 148.508,
+          "lat": -23.85,
+          "basis": "derived",
+          "date": "1845-01-08",
+          "note": "Longitude taken from the modern Comet River (OpenStreetMap) at the printed latitude.",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-01-08"
+        },
+        {
+          "lon": 148.536,
+          "lat": -23.687,
+          "basis": "derived",
+          "date": "1845-01-09",
+          "note": "Longitude taken from the modern Comet River (OpenStreetMap) at the printed latitude.",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-01-09"
+        },
+        {
+          "lon": 148.539,
+          "lat": -23.561,
+          "basis": "derived",
+          "date": "1845-01-12",
+          "note": "Longitude taken from the modern Comet River (Natural Earth) at the printed latitude.",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-01-12"
+        },
+        {
+          "lon": 148.493,
+          "lat": -23.483,
+          "basis": "derived",
+          "date": "1845-01-13",
+          "note": "Longitude taken from the modern Comet River (Natural Earth) at the printed latitude.",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-01-13"
+        },
+        {
+          "lon": 148.565,
+          "lat": -23.358,
+          "basis": "derived",
+          "date": "1845-01-16",
+          "note": "Longitude worked out from the stated courses and distances between fixed points.",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-01-16"
+        },
+        {
+          "lon": 148.317,
+          "lat": -22.95,
+          "basis": "logged",
+          "date": "1845-01-31",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-01-31: latitude and reckoned longitude"
+        },
+        {
+          "lon": 148.06,
+          "lat": -22.717,
+          "basis": "derived",
+          "date": "1845-02-06",
+          "note": "Placed by the feature named in the journal.",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-02-06"
+        },
+        {
+          "lon": 148.06,
+          "lat": -22.541,
+          "basis": "derived",
+          "date": "1845-02-07",
+          "note": "Longitude worked out from the stated courses and distances between fixed points.",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-02-07"
+        },
+        {
+          "lon": 148.079,
+          "lat": -22.383,
+          "basis": "derived",
+          "date": "1845-02-08",
+          "note": "Longitude worked out from the stated courses and distances between fixed points.",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-02-08"
+        },
+        {
+          "lon": 148.384,
+          "lat": -22.183,
+          "basis": "derived",
+          "date": "1845-02-15",
+          "note": "Longitude taken from the modern Isaac River (Natural Earth) at the printed latitude.",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-02-15"
+        },
+        {
+          "lon": 148.269,
+          "lat": -22.115,
+          "basis": "derived",
+          "date": "1845-02-23",
+          "note": "Longitude taken from the modern Isaac River (Natural Earth) at the printed latitude.",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-02-23"
+        },
+        {
+          "lon": 148.06,
+          "lat": -21.7,
+          "basis": "derived",
+          "place": "Near Skull Creek",
+          "date": "1845-02",
+          "note": "Cut up a bullock and dried the meat as stores ran low.",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-02-29; Longitude taken from the modern Isaac River (Natural Earth) at the printed latitude.",
+          "stop": true
+        },
+        {
+          "lon": 148.059,
+          "lat": -21.383,
+          "basis": "derived",
+          "date": "1845-03-10",
+          "note": "Longitude worked out from the stated courses and distances between fixed points.",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-03-10"
+        },
+        {
+          "lon": 147.742,
+          "lat": -21.36,
+          "basis": "derived",
+          "date": "1845-03-12",
+          "note": "Longitude worked out from the stated courses and distances between fixed points.",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-03-12"
+        },
+        {
+          "lon": 147.742,
+          "lat": -21.417,
+          "basis": "derived",
+          "date": "1845-03-13",
+          "note": "Longitude taken from the modern Suttor River (OpenStreetMap) at the printed latitude.",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-03-13"
+        },
+        {
+          "lon": 147.403,
+          "lat": -21.666,
+          "basis": "derived",
+          "date": "1845-03-15",
+          "note": "Longitude taken from the modern Suttor River (OpenStreetMap) at the printed latitude.",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-03-15"
+        },
+        {
+          "lon": 147.225,
+          "lat": -21.617,
+          "basis": "derived",
+          "date": "1845-03-19",
+          "note": "Longitude taken from the modern Suttor River (OpenStreetMap) at the printed latitude.",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-03-19"
+        },
+        {
+          "lon": 146.988,
+          "lat": -21.521,
+          "basis": "derived",
+          "date": "1845-03-20",
+          "note": "Longitude taken from the modern Suttor River (OpenStreetMap) at the printed latitude.",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-03-20"
+        },
+        {
+          "lon": 146.865,
+          "lat": -21.05,
+          "basis": "derived",
+          "date": "1845-03-25",
+          "note": "Longitude taken from the modern Suttor River (Natural Earth) at the printed latitude.",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-03-25"
+        },
+        {
+          "lon": 146.867,
+          "lat": -20.895,
+          "basis": "derived",
+          "date": "1845-03-26",
+          "note": "Longitude taken from the modern Suttor River (Natural Earth) at the printed latitude.",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-03-26"
+        },
+        {
+          "lon": 146.913,
+          "lat": -20.793,
+          "basis": "derived",
+          "date": "1845-03-27",
+          "note": "Longitude taken from the modern Suttor River (Natural Earth) at the printed latitude.",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-03-27"
+        },
+        {
+          "lon": 146.98,
+          "lat": -20.693,
+          "basis": "derived",
+          "date": "1845-03-28",
+          "note": "Longitude taken from the modern Suttor River (Natural Earth) at the printed latitude.",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-03-28"
+        },
+        {
+          "lon": 147.29,
+          "lat": -20.522,
+          "basis": "derived",
+          "date": "1845-04-03",
+          "note": "Longitude taken from the modern Burdekin River (OpenStreetMap) at the printed latitude.",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-04-03"
+        },
+        {
+          "lon": 147.363,
+          "lat": -20.403,
+          "basis": "derived",
+          "date": "1845-04-04",
+          "note": "Longitude taken from the modern Burdekin River (Natural Earth) at the printed latitude.",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-04-04"
+        },
+        {
+          "lon": 147.347,
+          "lat": -20.383,
+          "basis": "derived",
+          "date": "1845-04-05",
+          "note": "Longitude taken from the modern Burdekin River (OpenStreetMap) at the printed latitude.",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-04-05"
+        },
+        {
+          "lon": 146.789,
+          "lat": -20.233,
+          "basis": "derived",
+          "date": "1845-04-06",
+          "note": "Longitude taken from the modern Burdekin River (OpenStreetMap) at the printed latitude.",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-04-06"
+        },
+        {
+          "lon": 146.58,
+          "lat": -20.153,
+          "basis": "derived",
+          "date": "1845-04-08",
+          "note": "Longitude taken from the modern Burdekin River (OpenStreetMap) at the printed latitude.",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-04-08"
+        },
+        {
+          "lon": 146.569,
+          "lat": -20.141,
+          "basis": "derived",
+          "date": "1845-04-09",
+          "note": "Longitude taken from the modern Burdekin River (OpenStreetMap) at the printed latitude.",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-04-09"
+        },
+        {
+          "lon": 146.404,
+          "lat": -20.01,
+          "basis": "derived",
+          "date": "1845-04-10",
+          "note": "Longitude taken from the modern Burdekin River (OpenStreetMap) at the printed latitude.",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-04-10"
+        },
+        {
+          "lon": 146.313,
+          "lat": -19.97,
+          "basis": "derived",
+          "date": "1845-04-11",
+          "note": "Longitude taken from the modern Burdekin River (OpenStreetMap) at the printed latitude.",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-04-11"
+        },
+        {
+          "lon": 146.097,
+          "lat": -19.828,
+          "basis": "derived",
+          "date": "1845-04-13",
+          "note": "Longitude taken from the modern Burdekin River (OpenStreetMap) at the printed latitude.",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-04-13"
+        },
+        {
+          "lon": 146,
+          "lat": -19.76,
+          "basis": "derived",
+          "date": "1845-04-14",
+          "note": "Longitude taken from the modern Burdekin River (OpenStreetMap) at the printed latitude.",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-04-14"
+        },
+        {
+          "lon": 145.891,
+          "lat": -19.69,
+          "basis": "derived",
+          "date": "1845-04-15",
+          "note": "Longitude taken from the modern Burdekin River (OpenStreetMap) at the printed latitude.",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-04-15"
+        },
+        {
+          "lon": 145.905,
+          "lat": -19.533,
+          "basis": "derived",
+          "date": "1845-04-16",
+          "note": "Longitude taken from the modern Burdekin River (OpenStreetMap) at the printed latitude.",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-04-16"
+        },
+        {
+          "lon": 145.833,
+          "lat": -19.304,
+          "basis": "derived",
+          "date": "1845-04-18",
+          "note": "Longitude taken from the modern Burdekin River (OpenStreetMap) at the printed latitude.",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-04-18"
+        },
+        {
+          "lon": 145.439,
+          "lat": -19.174,
+          "basis": "derived",
+          "date": "1845-04-20",
+          "note": "Longitude taken from the modern Burdekin River (OpenStreetMap) at the printed latitude.",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-04-20"
+        },
+        {
+          "lon": 145.493,
+          "lat": -19.217,
+          "basis": "derived",
+          "date": "1845-04-21",
+          "note": "Longitude taken from the modern Burdekin River (OpenStreetMap) at the printed latitude.",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-04-21"
+        },
+        {
+          "lon": 145.499,
+          "lat": -19.2,
+          "basis": "derived",
+          "date": "1845-04-22",
+          "note": "Longitude taken from the modern Burdekin River (OpenStreetMap) at the printed latitude.",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-04-22"
+        },
+        {
+          "lon": 145.357,
+          "lat": -19.078,
+          "basis": "derived",
+          "date": "1845-04-23",
+          "note": "Longitude taken from the modern Burdekin River (OpenStreetMap) at the printed latitude.",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-04-23"
+        },
+        {
+          "lon": 145.3,
+          "lat": -19.017,
+          "basis": "derived",
+          "date": "1845-04-24",
+          "note": "Longitude taken from the modern Burdekin River (OpenStreetMap) at the printed latitude.",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-04-24"
+        },
+        {
+          "lon": 145.3,
+          "lat": -19.017,
+          "basis": "derived",
+          "date": "1845-04-25",
+          "note": "Longitude taken from the modern Burdekin River (OpenStreetMap) at the printed latitude.",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-04-25"
+        },
+        {
+          "lon": 145.3,
+          "lat": -18.983,
+          "basis": "derived",
+          "date": "1845-04-30",
+          "note": "Longitude worked out from the stated courses and distances between fixed points.",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-04-30"
+        },
+        {
+          "lon": 145.3,
+          "lat": -18.928,
+          "basis": "derived",
+          "date": "1845-05-01",
+          "note": "Longitude worked out from the stated courses and distances between fixed points.",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-05-01"
+        },
+        {
+          "lon": 145.3,
+          "lat": -18.836,
+          "basis": "derived",
+          "date": "1845-05-02",
+          "note": "Longitude worked out from the stated courses and distances between fixed points.",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-05-02"
+        },
+        {
+          "lon": 145.3,
+          "lat": -18.747,
+          "basis": "derived",
+          "date": "1845-05-03",
+          "note": "Longitude worked out from the stated courses and distances between fixed points.",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-05-03"
+        },
+        {
+          "lon": 145.201,
+          "lat": -18.544,
+          "basis": "derived",
+          "date": "1845-05-11",
+          "note": "Longitude worked out from the stated courses and distances between fixed points.",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-05-11"
+        },
+        {
+          "lon": 144.766,
+          "lat": -18.277,
+          "basis": "derived",
+          "date": "1845-05-16",
+          "note": "Longitude worked out from the stated courses and distances between fixed points.",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-05-16"
+        },
+        {
+          "lon": 144.374,
+          "lat": -18.039,
+          "basis": "derived",
+          "date": "1845-05-20",
+          "note": "Longitude worked out from the stated courses and distances between fixed points.",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-05-20"
+        },
+        {
+          "lon": 144.374,
+          "lat": -17.967,
+          "basis": "derived",
+          "date": "1845-05-23",
+          "note": "Longitude worked out from the stated courses and distances between fixed points.",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-05-23"
+        },
+        {
+          "lon": 144.374,
+          "lat": -17.911,
+          "basis": "derived",
+          "date": "1845-05-27",
+          "note": "Followed a westward flowing river, short of flour and sugar.",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-05-27; Longitude worked out from the stated courses and distances between fixed points.",
+          "stop": true
+        },
+        {
+          "lon": 144.374,
+          "lat": -17.761,
+          "basis": "derived",
+          "date": "1845-06-01",
+          "note": "Longitude taken from the modern Lynd River (OpenStreetMap) at the printed latitude.",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-06-01"
+        },
+        {
+          "lon": 144.165,
+          "lat": -17.571,
+          "basis": "derived",
+          "date": "1845-06-03",
+          "note": "Longitude taken from the modern Lynd River (OpenStreetMap) at the printed latitude.",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-06-03"
+        },
+        {
+          "lon": 144.083,
+          "lat": -17.513,
+          "basis": "derived",
+          "date": "1845-06-06",
+          "note": "Longitude taken from the modern Lynd River (OpenStreetMap) at the printed latitude.",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-06-06"
+        },
+        {
+          "lon": 143.537,
+          "lat": -17.155,
+          "basis": "derived",
+          "date": "1845-06-10",
+          "note": "Longitude taken from the modern Lynd River (OpenStreetMap) at the printed latitude.",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-06-10"
+        },
+        {
+          "lon": 143.483,
+          "lat": -16.917,
+          "basis": "derived",
+          "date": "1845-06-12",
+          "note": "Longitude taken from the modern Lynd River (OpenStreetMap) at the printed latitude.",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-06-12"
+        },
+        {
+          "lon": 143.395,
+          "lat": -16.633,
+          "basis": "derived",
+          "date": "1845-06-14",
+          "note": "Longitude taken from the modern Lynd River (OpenStreetMap) at the printed latitude.",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-06-14"
+        },
+        {
+          "lon": 143.314,
+          "lat": -16.5,
+          "basis": "derived",
+          "date": "1845-06-16",
+          "note": "Longitude taken from the modern Lynd River (OpenStreetMap) at the printed latitude.",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-06-16"
+        },
+        {
+          "lon": 143.158,
+          "lat": -16.371,
+          "basis": "derived",
+          "date": "1845-06-19",
+          "note": "Longitude worked out from the stated courses and distances between fixed points.",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-06-19"
+        },
+        {
+          "lon": 142.804,
+          "lat": -16.161,
+          "basis": "derived",
+          "date": "1845-06-21",
+          "note": "Longitude worked out from the stated courses and distances between fixed points.",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-06-21"
+        },
+        {
+          "lon": 142.58,
+          "lat": -16.053,
+          "basis": "derived",
+          "date": "1845-06-22",
+          "note": "Longitude worked out from the stated courses and distances between fixed points.",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-06-22"
+        },
+        {
+          "lon": 142.405,
+          "lat": -16.007,
+          "basis": "derived",
+          "date": "1845-06-23",
+          "note": "Longitude worked out from the stated courses and distances between fixed points.",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-06-23"
+        },
+        {
+          "lon": 142.201,
+          "lat": -15.992,
+          "basis": "derived",
+          "date": "1845-06-24",
+          "note": "Longitude worked out from the stated courses and distances between fixed points.",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-06-24"
+        },
+        {
+          "lon": 142.063,
+          "lat": -15.857,
+          "basis": "derived",
+          "date": "1845-06-25",
+          "note": "Longitude worked out from the stated courses and distances between fixed points.",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-06-25"
+        },
+        {
+          "lon": 142.063,
+          "lat": -15.877,
+          "basis": "derived",
+          "date": "1845-06-26",
+          "note": "Longitude worked out from the stated courses and distances between fixed points.",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-06-26"
+        },
+        {
+          "lon": 141.888,
+          "lat": -15.919,
+          "basis": "derived",
+          "date": "1845-06-27",
+          "note": "Longitude worked out from the stated courses and distances between fixed points.",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-06-27"
+        },
+        {
+          "lon": 141.888,
+          "lat": -15.917,
+          "basis": "derived",
+          "date": "1845-06-28",
+          "note": "Attacked in camp after dark; Gilbert was speared and died.",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-06-28; Longitude worked out from the stated courses and distances between fixed points.",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "gulf",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "journal",
+      "waypoints": [
+        {
+          "lon": 141.888,
+          "lat": -15.917,
+          "basis": "derived",
+          "date": "1845-06-28",
+          "note": "Attacked in camp after dark; Gilbert was speared and died.",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-06-28; Longitude worked out from the stated courses and distances between fixed points.",
+          "stop": true
+        },
+        {
+          "lon": 141.628,
+          "lat": -16.1,
+          "basis": "derived",
+          "date": "1845-07-01",
+          "note": "Longitude worked out from the stated courses and distances between fixed points.",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-07-01"
+        },
+        {
+          "lon": 141.311,
+          "lat": -16.253,
+          "basis": "derived",
+          "date": "1845-07-04",
+          "note": "Longitude worked out from the stated courses and distances between fixed points.",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-07-04"
+        },
+        {
+          "lon": 141.311,
+          "lat": -16.457,
+          "basis": "derived",
+          "date": "1845-07-05",
+          "note": "Longitude worked out from the stated courses and distances between fixed points.",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-07-05"
+        },
+        {
+          "lon": 141.311,
+          "lat": -16.5,
+          "basis": "derived",
+          "date": "1845-07-07",
+          "note": "Longitude worked out from the stated courses and distances between fixed points.",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-07-07"
+        },
+        {
+          "lon": 141.179,
+          "lat": -16.783,
+          "basis": "derived",
+          "date": "1845-07-08",
+          "note": "Longitude worked out from the stated courses and distances between fixed points.",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-07-08"
+        },
+        {
+          "lon": 141.037,
+          "lat": -17.004,
+          "basis": "derived",
+          "date": "1845-07-09",
+          "note": "Longitude worked out from the stated courses and distances between fixed points.",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-07-09"
+        },
+        {
+          "lon": 141.037,
+          "lat": -17.327,
+          "basis": "derived",
+          "date": "1845-07-13",
+          "note": "Longitude worked out from the stated courses and distances between fixed points.",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-07-13"
+        },
+        {
+          "lon": 140.886,
+          "lat": -17.47,
+          "basis": "derived",
+          "date": "1845-07-14",
+          "note": "Longitude worked out from the stated courses and distances between fixed points.",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-07-14"
+        },
+        {
+          "lon": 140.806,
+          "lat": -17.698,
+          "basis": "derived",
+          "date": "1845-07-18",
+          "note": "Longitude worked out from the stated courses and distances between fixed points.",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-07-18"
+        },
+        {
+          "lon": 140.75,
+          "lat": -17.817,
+          "basis": "derived",
+          "date": "1845-07-19",
+          "note": "Longitude worked out from the stated courses and distances between fixed points.",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-07-19"
+        },
+        {
+          "lon": 140.75,
+          "lat": -17.9,
+          "basis": "logged",
+          "date": "1845-07-20",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-07-20: latitude and reckoned longitude"
+        },
+        {
+          "lon": 140.75,
+          "lat": -17.881,
+          "basis": "derived",
+          "date": "1845-07-21",
+          "note": "Longitude worked out from the stated courses and distances between fixed points.",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-07-21"
+        },
+        {
+          "lon": 140.588,
+          "lat": -17.841,
+          "basis": "derived",
+          "date": "1845-07-22",
+          "note": "Longitude worked out from the stated courses and distances between fixed points.",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-07-22"
+        },
+        {
+          "lon": 140.588,
+          "lat": -17.826,
+          "basis": "derived",
+          "date": "1845-07-23",
+          "note": "Longitude worked out from the stated courses and distances between fixed points.",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-07-23"
+        },
+        {
+          "lon": 140.487,
+          "lat": -17.8,
+          "basis": "derived",
+          "date": "1845-07-24",
+          "note": "Longitude worked out from the stated courses and distances between fixed points.",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-07-24"
+        },
+        {
+          "lon": 140.39,
+          "lat": -18.033,
+          "basis": "derived",
+          "date": "1845-07-29",
+          "note": "Longitude worked out from the stated courses and distances between fixed points.",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-07-29"
+        },
+        {
+          "lon": 139.965,
+          "lat": -18.112,
+          "basis": "derived",
+          "date": "1845-07-31",
+          "note": "Longitude worked out from the stated courses and distances between fixed points.",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-07-31"
+        },
+        {
+          "lon": 139.574,
+          "lat": -18.012,
+          "basis": "derived",
+          "date": "1845-08-02",
+          "note": "Longitude worked out from the stated courses and distances between fixed points.",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-08-02"
+        },
+        {
+          "lon": 139.333,
+          "lat": -17.95,
+          "basis": "derived",
+          "date": "1845-08-06",
+          "note": "Longitude worked out from the stated courses and distances between fixed points.",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-08-06"
+        },
+        {
+          "lon": 139.333,
+          "lat": -18.074,
+          "basis": "logged",
+          "date": "1845-08-13",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-08-13: latitude and reckoned longitude"
+        },
+        {
+          "lon": 138.955,
+          "lat": -17.85,
+          "basis": "derived",
+          "date": "1845-08-16",
+          "note": "Longitude worked out from the stated courses and distances between fixed points.",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-08-16"
+        },
+        {
+          "lon": 138.917,
+          "lat": -17.95,
+          "basis": "derived",
+          "date": "1845-08-20",
+          "note": "Longitude as he reckoned it; latitude estimated from nearby camps.",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-08-20"
+        },
+        {
+          "lon": 138.75,
+          "lat": -17.65,
+          "basis": "derived",
+          "date": "1845-08-22",
+          "note": "Longitude worked out from the stated courses and distances between fixed points.",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-08-22"
+        },
+        {
+          "lon": 138.75,
+          "lat": -17.417,
+          "basis": "derived",
+          "date": "1845-08-25",
+          "note": "Longitude worked out from the stated courses and distances between fixed points.",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-08-25"
+        },
+        {
+          "lon": 138.592,
+          "lat": -17.186,
+          "basis": "derived",
+          "date": "1845-08-27",
+          "note": "Longitude worked out from the stated courses and distances between fixed points.",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-08-27"
+        },
+        {
+          "lon": 138.491,
+          "lat": -17.037,
+          "basis": "derived",
+          "date": "1845-08-28",
+          "note": "Longitude worked out from the stated courses and distances between fixed points.",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-08-28"
+        },
+        {
+          "lon": 138.417,
+          "lat": -16.974,
+          "basis": "logged",
+          "date": "1845-08-29",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-08-29: latitude and reckoned longitude"
+        },
+        {
+          "lon": 138.303,
+          "lat": -16.917,
+          "basis": "derived",
+          "date": "1845-08-30",
+          "note": "Longitude worked out from the stated courses and distances between fixed points.",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-08-30"
+        },
+        {
+          "lon": 138.303,
+          "lat": -16.914,
+          "basis": "derived",
+          "date": "1845-09-02",
+          "note": "Longitude worked out from the stated courses and distances between fixed points.",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-09-02"
+        },
+        {
+          "lon": 137.908,
+          "lat": -16.806,
+          "basis": "derived",
+          "date": "1845-09-05",
+          "note": "Longitude worked out from the stated courses and distances between fixed points.",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-09-05"
+        },
+        {
+          "lon": 137.8,
+          "lat": -16.683,
+          "basis": "logged",
+          "date": "1845-09-06",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-09-06: latitude and reckoned longitude"
+        },
+        {
+          "lon": 137.635,
+          "lat": -16.583,
+          "basis": "derived",
+          "date": "1845-09-07",
+          "note": "Longitude worked out from the stated courses and distances between fixed points.",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-09-07"
+        },
+        {
+          "lon": 137.383,
+          "lat": -16.482,
+          "basis": "logged",
+          "date": "1845-09-09",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-09-09: latitude and reckoned longitude"
+        },
+        {
+          "lon": 137.287,
+          "lat": -16.35,
+          "basis": "derived",
+          "date": "1845-09-10",
+          "note": "Longitude worked out from the stated courses and distances between fixed points.",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-09-10"
+        },
+        {
+          "lon": 137.083,
+          "lat": -16.28,
+          "basis": "derived",
+          "date": "1845-09-14",
+          "note": "Longitude as he reckoned it; latitude estimated from nearby camps.",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-09-14"
+        },
+        {
+          "lon": 136.717,
+          "lat": -16.12,
+          "basis": "derived",
+          "date": "1845-09-19",
+          "note": "Longitude as he reckoned it; latitude estimated from nearby camps.",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-09-19"
+        },
+        {
+          "lon": 136.167,
+          "lat": -16.091,
+          "basis": "logged",
+          "date": "1845-09-22",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-09-22: latitude and reckoned longitude"
+        },
+        {
+          "lon": 136.167,
+          "lat": -15.79,
+          "basis": "derived",
+          "date": "1845-09-27",
+          "note": "Longitude worked out from the stated courses and distances between fixed points.",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-09-27"
+        },
+        {
+          "lon": 136,
+          "lat": -15.6,
+          "basis": "derived",
+          "date": "1845-10-01",
+          "note": "Longitude as he reckoned it; latitude estimated from nearby camps.",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-10-01"
+        },
+        {
+          "lon": 135.845,
+          "lat": -15.422,
+          "basis": "derived",
+          "date": "1845-10-02",
+          "note": "Longitude worked out from the stated courses and distances between fixed points.",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-10-02"
+        },
+        {
+          "lon": 135.5,
+          "lat": -15.233,
+          "basis": "derived",
+          "date": "1845-10-06",
+          "note": "Longitude worked out from the stated courses and distances between fixed points.",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-10-06"
+        },
+        {
+          "lon": 135.5,
+          "lat": -15.217,
+          "basis": "logged",
+          "date": "1845-10-12",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-10-12: latitude and reckoned longitude"
+        },
+        {
+          "lon": 135.504,
+          "lat": -15.483,
+          "basis": "derived",
+          "date": "1845-10-13",
+          "note": "Longitude worked out from the stated courses and distances between fixed points.",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-10-13"
+        },
+        {
+          "lon": 135.348,
+          "lat": -15.167,
+          "basis": "derived",
+          "date": "1845-10-15",
+          "note": "Longitude worked out from the stated courses and distances between fixed points.",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-10-15"
+        },
+        {
+          "lon": 135.167,
+          "lat": -14.783,
+          "basis": "logged",
+          "date": "1845-10-20",
+          "note": "Lost horses by drowning and had to leave much of the collection behind.",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-10-20: latitude and reckoned longitude",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "arnhem",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "journal",
+      "waypoints": [
+        {
+          "lon": 135.167,
+          "lat": -14.783,
+          "basis": "logged",
+          "date": "1845-10-20",
+          "note": "Lost horses by drowning and had to leave much of the collection behind.",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-10-20: latitude and reckoned longitude",
+          "stop": true
+        },
+        {
+          "lon": 134.664,
+          "lat": -14.75,
+          "basis": "derived",
+          "date": "1845-10-23",
+          "note": "Longitude worked out from the stated courses and distances between fixed points.",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-10-23"
+        },
+        {
+          "lon": 134.267,
+          "lat": -14.65,
+          "basis": "derived",
+          "date": "1845-10-25",
+          "note": "Longitude worked out from the stated courses and distances between fixed points.",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-10-25"
+        },
+        {
+          "lon": 134.267,
+          "lat": -14.667,
+          "basis": "logged",
+          "date": "1845-10-27",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-10-27: latitude and reckoned longitude"
+        },
+        {
+          "lon": 134.148,
+          "lat": -14.55,
+          "basis": "derived",
+          "date": "1845-10-28",
+          "note": "Longitude worked out from the stated courses and distances between fixed points.",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-10-28"
+        },
+        {
+          "lon": 134.017,
+          "lat": -14.399,
+          "basis": "derived",
+          "date": "1845-10-30",
+          "note": "Longitude worked out from the stated courses and distances between fixed points.",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-10-30"
+        },
+        {
+          "lon": 133.931,
+          "lat": -14.271,
+          "basis": "derived",
+          "date": "1845-11-01",
+          "note": "Longitude worked out from the stated courses and distances between fixed points.",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-11-01"
+        },
+        {
+          "lon": 133.921,
+          "lat": -14.046,
+          "basis": "derived",
+          "date": "1845-11-03",
+          "note": "Longitude worked out from the stated courses and distances between fixed points.",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-11-03"
+        },
+        {
+          "lon": 133.854,
+          "lat": -13.946,
+          "basis": "derived",
+          "date": "1845-11-04",
+          "note": "Longitude worked out from the stated courses and distances between fixed points.",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-11-04"
+        },
+        {
+          "lon": 133.705,
+          "lat": -13.833,
+          "basis": "derived",
+          "date": "1845-11-05",
+          "note": "Longitude worked out from the stated courses and distances between fixed points.",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-11-05"
+        },
+        {
+          "lon": 133.583,
+          "lat": -13.641,
+          "basis": "logged",
+          "date": "1845-11-06",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-11-06: latitude and reckoned longitude"
+        },
+        {
+          "lon": 133.1,
+          "lat": -13.55,
+          "basis": "derived",
+          "date": "1845-11-11",
+          "note": "Longitude as he reckoned it; latitude estimated from nearby camps.",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-11-11"
+        },
+        {
+          "lon": 132.833,
+          "lat": -13.35,
+          "basis": "derived",
+          "date": "1845-11-20",
+          "note": "Longitude as he reckoned it; latitude estimated from nearby camps.",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-11-20"
+        },
+        {
+          "lon": 132.297,
+          "lat": -13.097,
+          "basis": "derived",
+          "date": "1845-11-24",
+          "note": "Longitude taken from the modern South Alligator at the printed latitude.",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-11-24"
+        },
+        {
+          "lon": 132.35,
+          "lat": -13.016,
+          "basis": "derived",
+          "date": "1845-11-25",
+          "note": "Longitude taken from the modern South Alligator at the printed latitude.",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-11-25"
+        },
+        {
+          "lon": 132.531,
+          "lat": -12.866,
+          "basis": "derived",
+          "date": "1845-11-26",
+          "note": "Longitude taken from the modern South Alligator at the printed latitude.",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-11-26"
+        },
+        {
+          "lon": 132.571,
+          "lat": -12.645,
+          "basis": "derived",
+          "date": "1845-11-28",
+          "note": "Longitude worked out from the stated courses and distances between fixed points.",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-11-28"
+        },
+        {
+          "lon": 132.612,
+          "lat": -12.445,
+          "basis": "derived",
+          "date": "1845-11-29",
+          "note": "Longitude worked out from the stated courses and distances between fixed points.",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-11-29"
+        },
+        {
+          "lon": 132.629,
+          "lat": -12.364,
+          "basis": "derived",
+          "date": "1845-11-30",
+          "note": "Longitude worked out from the stated courses and distances between fixed points.",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-11-30"
+        },
+        {
+          "lon": 132.667,
+          "lat": -12.4,
+          "basis": "derived",
+          "date": "1845-12-03",
+          "note": "Reached the river he took for the East Alligator, among helpful local people.",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-12-03; Longitude as he reckoned it; latitude estimated from nearby camps.",
+          "stop": true
+        },
+        {
+          "lon": 132.667,
+          "lat": -12.389,
+          "basis": "derived",
+          "date": "1845-12-05",
+          "note": "Longitude worked out from the stated courses and distances between fixed points.",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-12-05"
+        },
+        {
+          "lon": 132.667,
+          "lat": -12.183,
+          "basis": "derived",
+          "date": "1845-12-07",
+          "note": "Longitude worked out from the stated courses and distances between fixed points.",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-12-07"
+        },
+        {
+          "lon": 132.667,
+          "lat": -12.1,
+          "basis": "derived",
+          "date": "1845-12-08",
+          "note": "Longitude worked out from the stated courses and distances between fixed points.",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-12-08"
+        },
+        {
+          "lon": 132.667,
+          "lat": -11.933,
+          "basis": "derived",
+          "date": "1845-12-09",
+          "note": "Longitude worked out from the stated courses and distances between fixed points.",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-12-09"
+        },
+        {
+          "lon": 132.153,
+          "lat": -11.536,
+          "basis": "derived",
+          "date": "1845-12-14",
+          "note": "Longitude worked out from the stated courses and distances between fixed points.",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-12-14"
+        },
+        {
+          "lon": 132.153,
+          "lat": -11.438,
+          "basis": "derived",
+          "date": "1845-12-15",
+          "note": "Longitude worked out from the stated courses and distances between fixed points.",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-12-15"
+        },
+        {
+          "lon": 132.153,
+          "lat": -11.361,
+          "basis": "derived",
+          "place": "Port Essington",
+          "date": "1845-12-17",
+          "note": "Walked into the settlement, long after being given up.",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-12-17",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "mode": "sea",
+      "certainty": "conjectural",
+      "source": "journal",
+      "waypoints": [
+        {
+          "lon": 132.153,
+          "lat": -11.361,
+          "basis": "gazetteer",
+          "place": "Port Essington",
+          "date": "1846-01",
+          "ref": "Leichhardt, Journal (1847), end of the journal",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 132.188,
+          "lat": -11.237,
+          "basis": "shaping"
+        },
+        {
+          "lon": 132.238,
+          "lat": -11.187,
+          "basis": "shaping"
+        },
+        {
+          "lon": 132.263,
+          "lat": -11.162,
+          "basis": "shaping"
+        },
+        {
+          "lon": 132.288,
+          "lat": -11.162,
+          "basis": "shaping"
+        },
+        {
+          "lon": 132.613,
+          "lat": -11.338,
+          "basis": "shaping"
+        },
+        {
+          "lon": 142.5,
+          "lat": -9.833,
+          "basis": "derived",
+          "place": "Torres Strait",
+          "note": "The ship came by Torres Strait; this point only marks the strait.",
+          "ref": "Leichhardt, Journal (1847), end of the journal"
+        },
+        {
+          "lon": 153.313,
+          "lat": -24.812,
+          "basis": "shaping"
+        },
+        {
+          "lon": 153.337,
+          "lat": -24.888,
+          "basis": "shaping"
+        },
+        {
+          "lon": 153.388,
+          "lat": -24.963,
+          "basis": "shaping"
+        },
+        {
+          "lon": 153.563,
+          "lat": -27.662,
+          "basis": "shaping"
+        },
+        {
+          "lon": 153.663,
+          "lat": -28.812,
+          "basis": "shaping"
+        },
+        {
+          "lon": 152.663,
+          "lat": -32.537,
+          "basis": "shaping"
+        },
+        {
+          "lon": 151.313,
+          "lat": -33.887,
+          "basis": "shaping"
+        },
+        {
+          "lon": 151.263,
+          "lat": -33.887,
+          "basis": "shaping"
+        },
+        {
+          "lon": 151.21,
+          "lat": -33.868,
+          "basis": "gazetteer",
+          "place": "Sydney",
+          "date": "1846-03-29",
+          "note": "Came back by schooner to a public welcome.",
+          "ref": "Leichhardt, Journal (1847), end of the journal",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,533 @@
+{
+  "id": "nansen-greenland-1888",
+  "name": "Nansen's crossing of Greenland",
+  "leader": "Fridtjof Nansen",
+  "people": [
+    {
+      "name": "Samuel Balto",
+      "role": "Sami member of the party"
+    },
+    {
+      "name": "Ole Nielsen Ravna",
+      "role": "Sami member of the party"
+    },
+    {
+      "name": "Otto Sverdrup",
+      "role": "member of the party"
+    },
+    {
+      "name": "Oluf Christian Dietrichson",
+      "role": "army officer who kept the observations and mapped"
+    },
+    {
+      "name": "Kristian Kristiansen Trana",
+      "role": "member of the party"
+    }
+  ],
+  "ships": [
+    "Jason",
+    "Hvidbjørnen"
+  ],
+  "startYear": 1888,
+  "endYear": 1889,
+  "regions": [
+    "arctic",
+    "atlantic",
+    "europe"
+  ],
+  "summary": "Nansen set out to cross the Greenland ice cap on skis, from the sparsely peopled east coast to the west, so that there was no easy way back. His party of six included two Sami, Samuel Balto and Ole Nielsen Ravna. Pack ice carried them far south, and they had to row back north past Inuit camps before starting up the ice.",
+  "outcome": "All six reached the west coast, where Nansen and Sverdrup went ahead in a makeshift boat to Godthaab (Nuuk). They had missed the last ship and spent the winter there.",
+  "photo": {
+    "kind": "engraving",
+    "caption": "Starting out in the morning on the ice, drawn from a photograph for Nansen’s own book, 1890.",
+    "by": "Fridtjof Nansen, “The First Crossing of Greenland”",
+    "licence": "Public domain",
+    "url": "https://archive.org/details/cu31924092514169",
+    "width": 900,
+    "height": 718,
+    "focus": 50
+  },
+  "sources": [
+    {
+      "id": "v1",
+      "title": "The First Crossing of Greenland, volume 1",
+      "url": "https://archive.org/details/cu31924092514151",
+      "licence": "Public domain",
+      "author": "Fridtjof Nansen, translated by Hubert Majendie Gepp",
+      "year": 1890
+    },
+    {
+      "id": "v2",
+      "title": "The First Crossing of Greenland, volume 2",
+      "url": "https://archive.org/details/cu31924092514169",
+      "licence": "Public domain",
+      "author": "Fridtjof Nansen, translated by Hubert Majendie Gepp",
+      "year": 1890
+    },
+    {
+      "id": "osm",
+      "title": "OpenStreetMap, place coordinates",
+      "url": "https://www.openstreetmap.org/",
+      "licence": "ODbL 1.0",
+      "author": "OpenStreetMap contributors"
+    },
+    {
+      "id": "wikidata",
+      "title": "Wikidata, coordinate locations (P625)",
+      "url": "https://www.wikidata.org/",
+      "licence": "CC0 1.0"
+    }
+  ],
+  "legs": [
+    {
+      "id": "jason",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "v1",
+      "waypoints": [
+        {
+          "lon": -23.142,
+          "lat": 66.074,
+          "basis": "gazetteer",
+          "place": "Isafjord, Iceland",
+          "date": "1888-06-04",
+          "note": "The party boarded the sealer Jason.",
+          "ref": "Nansen, The First Crossing of Greenland, volume 1, chapter on the voyage of the Jason",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -23.137,
+          "lat": 66.088,
+          "basis": "shaping"
+        },
+        {
+          "lon": -23.137,
+          "lat": 66.137,
+          "basis": "shaping"
+        },
+        {
+          "lon": -23.463,
+          "lat": 66.213,
+          "basis": "shaping"
+        },
+        {
+          "lon": -34.167,
+          "lat": 65.3,
+          "basis": "logged",
+          "ref": "Nansen, The First Crossing of Greenland, volume 1, noon position from the Jason"
+        },
+        {
+          "lon": -29.75,
+          "lat": 66.4,
+          "basis": "logged",
+          "date": "1888-06-28",
+          "ref": "Nansen, The First Crossing of Greenland, volume 1, 28 June"
+        },
+        {
+          "lon": -37.088,
+          "lat": 65.738,
+          "basis": "shaping"
+        },
+        {
+          "lon": -37.187,
+          "lat": 65.738,
+          "basis": "shaping"
+        },
+        {
+          "lon": -37.463,
+          "lat": 65.613,
+          "basis": "shaping"
+        },
+        {
+          "lon": -37.762,
+          "lat": 65.563,
+          "basis": "shaping"
+        },
+        {
+          "lon": -37.863,
+          "lat": 65.563,
+          "basis": "shaping"
+        },
+        {
+          "lon": -37.937,
+          "lat": 65.588,
+          "basis": "shaping"
+        },
+        {
+          "lon": -38.012,
+          "lat": 65.663,
+          "basis": "shaping"
+        },
+        {
+          "lon": -38.037,
+          "lat": 65.713,
+          "basis": "shaping"
+        },
+        {
+          "lon": -37.867,
+          "lat": 66,
+          "basis": "gazetteer",
+          "place": "Off Sermilik fjord",
+          "date": "1888-07-17",
+          "note": "The six left the Jason in two boats to reach the shore.",
+          "ref": "Nansen, The First Crossing of Greenland, volume 1, 17-19 July; the point is the fjord, the boats left some way offshore",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "drift",
+      "mode": "ice",
+      "certainty": "approximate",
+      "source": "v1",
+      "waypoints": [
+        {
+          "lon": -37.867,
+          "lat": 66,
+          "basis": "gazetteer",
+          "place": "Off Sermilik fjord",
+          "date": "1888-07-17",
+          "ref": "Nansen, The First Crossing of Greenland, volume 1, 17 July",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -38.333,
+          "lat": 65.133,
+          "basis": "logged",
+          "date": "1888-07-20",
+          "ref": "Nansen, The First Crossing of Greenland, volume 1, 20 July"
+        },
+        {
+          "lon": -39.25,
+          "lat": 64.65,
+          "basis": "logged",
+          "date": "1888-07-21",
+          "ref": "Nansen, The First Crossing of Greenland, volume 1, 21 July"
+        },
+        {
+          "lon": -40.25,
+          "lat": 63.3,
+          "basis": "logged",
+          "date": "1888-07-25",
+          "note": "The pack ice was carrying them south, away from land.",
+          "ref": "Nansen, The First Crossing of Greenland, volume 1, 25 July; the longitude was taken later in the day",
+          "stop": true
+        },
+        {
+          "lon": -42.223,
+          "lat": 61.63,
+          "basis": "gazetteer",
+          "place": "Kekertarsuak",
+          "date": "1888-07-29",
+          "note": "They got ashore and turned north.",
+          "ref": "Nansen, The First Crossing of Greenland, volume 1, landing after the drift, 29 July",
+          "stop": true,
+          "coordSource": "osm"
+        }
+      ]
+    },
+    {
+      "id": "coast",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "v1",
+      "waypoints": [
+        {
+          "lon": -42.223,
+          "lat": 61.63,
+          "basis": "gazetteer",
+          "place": "Kekertarsuak",
+          "date": "1888-07-29",
+          "ref": "Nansen, The First Crossing of Greenland, volume 1, 29 July",
+          "coordSource": "osm"
+        },
+        {
+          "lon": -42.062,
+          "lat": 61.863,
+          "basis": "shaping"
+        },
+        {
+          "lon": -42.088,
+          "lat": 61.963,
+          "basis": "shaping"
+        },
+        {
+          "lon": -42.283,
+          "lat": 61.95,
+          "basis": "gazetteer",
+          "place": "Puisortok glacier",
+          "date": "1888-07-30",
+          "ref": "Nansen, The First Crossing of Greenland, volume 1, 30 July",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -42.088,
+          "lat": 61.988,
+          "basis": "shaping"
+        },
+        {
+          "lon": -42.2,
+          "lat": 62.167,
+          "basis": "logged",
+          "place": "Ingerkajarfik",
+          "ref": "Nansen, The First Crossing of Greenland, volume 1, the Eagle's Nest (Ingerkajarfik)"
+        },
+        {
+          "lon": -42.1,
+          "lat": 62.417,
+          "basis": "logged",
+          "place": "Island camp",
+          "date": "1888-08-01",
+          "ref": "Nansen, The First Crossing of Greenland, volume 1, camp on an islet"
+        },
+        {
+          "lon": -41.817,
+          "lat": 62.717,
+          "basis": "logged",
+          "place": "Near Nunarsuak",
+          "date": "1888-08-02",
+          "ref": "Nansen, The First Crossing of Greenland, volume 1, camp near Nunarsuak"
+        },
+        {
+          "lon": -41.3,
+          "lat": 63.05,
+          "basis": "logged",
+          "place": "Uvivak",
+          "date": "1888-08-04",
+          "ref": "Nansen, The First Crossing of Greenland, volume 1, camp off Uvivak"
+        },
+        {
+          "lon": -41,
+          "lat": 63.333,
+          "basis": "logged",
+          "place": "Savsivik",
+          "date": "1888-08-06",
+          "ref": "Nansen, The First Crossing of Greenland, volume 1, camp off Savsivik"
+        },
+        {
+          "lon": -40.533,
+          "lat": 63.733,
+          "basis": "logged",
+          "place": "Past Cape Mosting",
+          "ref": "Nansen, The First Crossing of Greenland, volume 1, camp past Cape Mosting"
+        },
+        {
+          "lon": -40.6,
+          "lat": 64.233,
+          "basis": "gazetteer",
+          "place": "Umivik",
+          "date": "1888-08-10",
+          "note": "They landed to make ready for the ice.",
+          "ref": "Nansen, The First Crossing of Greenland, volume 1, landed 10 August",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "icecap",
+      "mode": "ice",
+      "certainty": "approximate",
+      "source": "v2",
+      "waypoints": [
+        {
+          "lon": -40.6,
+          "lat": 64.233,
+          "basis": "gazetteer",
+          "place": "Umivik",
+          "date": "1888-08-15",
+          "note": "They started up the ice, first aiming for Christianshaab to the north-west.",
+          "ref": "Nansen, The First Crossing of Greenland, volume 2, Nansen's letter from Godthaab: they began the crossing on 15 August",
+          "source": "v2",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -41.642,
+          "lat": 64.801,
+          "basis": "derived",
+          "place": "Change of course for Godthaab",
+          "date": "1888-08-27",
+          "note": "The turn for Godthaab, 27 August. Worked out: the appendix puts 6,600 feet at 50 miles from the place of ascent, about the height reached then; laid off from Umivik towards Christianshaab.",
+          "ref": "Nansen, The First Crossing of Greenland, volume 2, chapter XVIII and appendix",
+          "stop": true
+        },
+        {
+          "lon": -44.26,
+          "lat": 64.6,
+          "basis": "derived",
+          "place": "Highest point of the ice",
+          "ref": "Nansen, The First Crossing of Greenland, volume 2, appendix: about 112 miles from the place of ascent, 2,718 metres",
+          "note": "Placed 112 miles from Umivik, on the line between the change of course and the western edge.",
+          "source": "v2"
+        },
+        {
+          "lon": -49.2,
+          "lat": 64.217,
+          "basis": "derived",
+          "place": "Near the western edge of the ice",
+          "date": "1888-09-21",
+          "note": "First sight of the west coast was on 19 September; the latitude, about 64 deg 13 min N, is Nansen's reckoning of 21 September, the longitude an estimate.",
+          "ref": "Nansen, The First Crossing of Greenland, volume 2, 19 and 21 September",
+          "stop": true
+        },
+        {
+          "lon": -50.05,
+          "lat": 64.167,
+          "basis": "derived",
+          "place": "Descent from the ice",
+          "date": "1888-09-24",
+          "note": "Latitude of the descent as printed (about 64 deg 10 min N); longitude estimated, a march east of the head of Ameralik fjord.",
+          "ref": "Nansen, The First Crossing of Greenland, volume 2, chapter XVIII and the descent"
+        },
+        {
+          "lon": -50.929,
+          "lat": 64.128,
+          "basis": "gazetteer",
+          "place": "Ameralik fjord",
+          "date": "1888-09-29",
+          "note": "Having turned for Godthaab, they came down to the fjord and built a boat.",
+          "ref": "Nansen, The First Crossing of Greenland, volume 2, 29 September, the boat set out; the point is the middle of the fjord",
+          "stop": true,
+          "coordSource": "osm"
+        }
+      ]
+    },
+    {
+      "id": "boat",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "v2",
+      "waypoints": [
+        {
+          "lon": -50.929,
+          "lat": 64.128,
+          "basis": "gazetteer",
+          "place": "Ameralik fjord",
+          "ref": "Nansen, The First Crossing of Greenland, volume 2, Nansen and Sverdrup rowed to Godthaab",
+          "coordSource": "osm"
+        },
+        {
+          "lon": -51.537,
+          "lat": 64.063,
+          "basis": "shaping"
+        },
+        {
+          "lon": -51.662,
+          "lat": 64.137,
+          "basis": "shaping"
+        },
+        {
+          "lon": -51.733,
+          "lat": 64.175,
+          "basis": "gazetteer",
+          "place": "Godthaab (Nuuk)",
+          "date": "1888-10-03",
+          "note": "Nansen and Sverdrup arrived and sent boats for the others.",
+          "ref": "Nansen, The First Crossing of Greenland, volume 2, Nansen's letter: reached Godthaab on 3 October",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "v2",
+      "waypoints": [
+        {
+          "lon": -51.733,
+          "lat": 64.175,
+          "basis": "gazetteer",
+          "place": "Godthaab (Nuuk)",
+          "ref": "Nansen, The First Crossing of Greenland, volume 2, the voyage home",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -53,
+          "lat": 62,
+          "basis": "shaping"
+        },
+        {
+          "lon": -48,
+          "lat": 59.5,
+          "basis": "shaping"
+        },
+        {
+          "lon": -43,
+          "lat": 59,
+          "basis": "shaping"
+        },
+        {
+          "lon": -35,
+          "lat": 59.3,
+          "basis": "shaping"
+        },
+        {
+          "lon": -26,
+          "lat": 59.4,
+          "basis": "shaping"
+        },
+        {
+          "lon": -17,
+          "lat": 59.5,
+          "basis": "shaping"
+        },
+        {
+          "lon": -8,
+          "lat": 59.6,
+          "basis": "shaping"
+        },
+        {
+          "lon": -2.412,
+          "lat": 59.137,
+          "basis": "shaping"
+        },
+        {
+          "lon": 0,
+          "lat": 59,
+          "basis": "shaping"
+        },
+        {
+          "lon": 7,
+          "lat": 57.8,
+          "basis": "shaping"
+        },
+        {
+          "lon": 10.8,
+          "lat": 57.9,
+          "basis": "shaping"
+        },
+        {
+          "lon": 12.637,
+          "lat": 56.037,
+          "basis": "shaping"
+        },
+        {
+          "lon": 12.613,
+          "lat": 55.762,
+          "basis": "shaping"
+        },
+        {
+          "lon": 12.588,
+          "lat": 55.688,
+          "basis": "shaping"
+        },
+        {
+          "lon": 12.569,
+          "lat": 55.676,
+          "basis": "gazetteer",
+          "place": "Copenhagen",
+          "date": "1889-05-21",
+          "note": "The party came back on the Hvidbjørnen.",
+          "ref": "Nansen, The First Crossing of Greenland, volume 2, the voyage home",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    }
+  ]
+}

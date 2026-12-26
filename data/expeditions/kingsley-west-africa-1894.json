@@ -1,0 +1,891 @@
+{
+  "id": "kingsley-west-africa-1894",
+  "name": "Mary Kingsley's journey in West Africa",
+  "leader": "Mary Kingsley",
+  "people": [
+    {
+      "name": "Ngouta",
+      "role": "Igalwa interpreter on the overland journey"
+    },
+    {
+      "name": "Gray Shirt",
+      "role": "Ajumba companion"
+    },
+    {
+      "name": "Singlet",
+      "role": "Ajumba companion"
+    },
+    {
+      "name": "Silence",
+      "role": "Ajumba companion"
+    },
+    {
+      "name": "Pagan",
+      "role": "Ajumba companion"
+    },
+    {
+      "name": "Kiva",
+      "role": "Fang companion"
+    },
+    {
+      "name": "Fika",
+      "role": "Fang companion"
+    },
+    {
+      "name": "Wiki",
+      "role": "Fang companion"
+    },
+    {
+      "name": "Obanjo",
+      "role": "trader who took her down the Rembwe"
+    },
+    {
+      "name": "Kefalla",
+      "role": "one of her men on Mount Cameroon"
+    },
+    {
+      "name": "Bum",
+      "role": "head man on Mount Cameroon"
+    }
+  ],
+  "ships": [
+    "Mové",
+    "Éclaireur"
+  ],
+  "startYear": 1894,
+  "endYear": 1895,
+  "regions": [
+    "africa",
+    "atlantic"
+  ],
+  "summary": "Mary Kingsley, an English traveller with no formal training, went to West Africa to collect fish and study religious beliefs. In Gabon, then part of the French Congo, she went up the Ogowe river, was paddled into its rapids by Igalwa and Fang crewmen, and walked with Ajumba and Fang companions from Lake Ncovi to the Rembwe river. In Cameroon, then under German rule, she climbed Mount Cameroon.",
+  "outcome": "She brought home fish and other specimens, and wrote books that argued for African ways of life and criticised missionaries, while supporting European trade and rule.",
+  "photo": {
+    "caption": "A group of Fang people, from Kingsley’s own book, 1897. It gives none of their names.",
+    "by": "Mary Kingsley, “Travels in West Africa”",
+    "licence": "Public domain",
+    "url": "https://archive.org/details/travelsinwestafr00kinguoft",
+    "width": 900,
+    "height": 816,
+    "focus": 25
+  },
+  "sources": [
+    {
+      "id": "kingsley",
+      "title": "Travels in West Africa: Congo Français, Corisco and Cameroons (abridged edition)",
+      "url": "https://www.gutenberg.org/ebooks/5891",
+      "licence": "Public domain",
+      "author": "Mary H. Kingsley",
+      "year": 1897
+    },
+    {
+      "id": "wpk",
+      "title": "Wikipedia: Mary Kingsley (facts only, no text copied)",
+      "url": "https://en.wikipedia.org/wiki/Mary_Kingsley",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "osm",
+      "title": "OpenStreetMap, place coordinates",
+      "url": "https://www.openstreetmap.org/",
+      "licence": "ODbL 1.0",
+      "author": "OpenStreetMap contributors"
+    },
+    {
+      "id": "wikidata",
+      "title": "Wikidata, coordinate locations (P625)",
+      "url": "https://www.wikidata.org/",
+      "licence": "CC0 1.0"
+    }
+  ],
+  "legs": [
+    {
+      "id": "outward",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "kingsley",
+      "waypoints": [
+        {
+          "lon": -2.992,
+          "lat": 53.407,
+          "basis": "gazetteer",
+          "place": "Liverpool",
+          "date": "1894-12-23",
+          "note": "Kingsley sailed on her second visit to West Africa.",
+          "ref": "Kingsley, Travels in West Africa, introduction",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -3.062,
+          "lat": 53.463,
+          "basis": "shaping"
+        },
+        {
+          "lon": -4.088,
+          "lat": 53.262,
+          "basis": "shaping"
+        },
+        {
+          "lon": -4.137,
+          "lat": 53.213,
+          "basis": "shaping"
+        },
+        {
+          "lon": -4.312,
+          "lat": 53.137,
+          "basis": "shaping"
+        },
+        {
+          "lon": -4.338,
+          "lat": 53.113,
+          "basis": "shaping"
+        },
+        {
+          "lon": -4.662,
+          "lat": 52.912,
+          "basis": "shaping"
+        },
+        {
+          "lon": -5.287,
+          "lat": 51.887,
+          "basis": "shaping"
+        },
+        {
+          "lon": -5.687,
+          "lat": 49.963,
+          "basis": "shaping"
+        },
+        {
+          "lon": -15.437,
+          "lat": 28.162,
+          "basis": "shaping"
+        },
+        {
+          "lon": -15.431,
+          "lat": 28.127,
+          "basis": "gazetteer",
+          "place": "Grand Canary",
+          "ref": "Kingsley, Travels in West Africa, chapter 1",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -15.412,
+          "lat": 28.162,
+          "basis": "shaping"
+        },
+        {
+          "lon": -15.363,
+          "lat": 28.138,
+          "basis": "shaping"
+        },
+        {
+          "lon": -15.838,
+          "lat": 24.388,
+          "basis": "shaping"
+        },
+        {
+          "lon": -17.562,
+          "lat": 20.438,
+          "basis": "shaping"
+        },
+        {
+          "lon": -17.562,
+          "lat": 14.737,
+          "basis": "shaping"
+        },
+        {
+          "lon": -16.738,
+          "lat": 12.338,
+          "basis": "shaping"
+        },
+        {
+          "lon": -15.988,
+          "lat": 11.412,
+          "basis": "shaping"
+        },
+        {
+          "lon": -15.787,
+          "lat": 11.162,
+          "basis": "shaping"
+        },
+        {
+          "lon": -13.236,
+          "lat": 8.487,
+          "basis": "gazetteer",
+          "place": "Sierra Leone (Freetown)",
+          "date": "1895-01-07",
+          "ref": "Kingsley, Travels in West Africa, chapter 1",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -13.262,
+          "lat": 8.513,
+          "basis": "shaping"
+        },
+        {
+          "lon": -13.312,
+          "lat": 8.463,
+          "basis": "shaping"
+        },
+        {
+          "lon": -12.912,
+          "lat": 7.513,
+          "basis": "shaping"
+        },
+        {
+          "lon": -8.863,
+          "lat": 4.862,
+          "basis": "shaping"
+        },
+        {
+          "lon": -8.287,
+          "lat": 4.563,
+          "basis": "shaping"
+        },
+        {
+          "lon": -7.537,
+          "lat": 4.313,
+          "basis": "shaping"
+        },
+        {
+          "lon": -1.963,
+          "lat": 4.737,
+          "basis": "shaping"
+        },
+        {
+          "lon": -1.238,
+          "lat": 5.088,
+          "basis": "shaping"
+        },
+        {
+          "lon": -1.25,
+          "lat": 5.1,
+          "basis": "gazetteer",
+          "place": "Cape Coast",
+          "ref": "Kingsley, Travels in West Africa, chapter 1",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -1.162,
+          "lat": 5.088,
+          "basis": "shaping"
+        },
+        {
+          "lon": -0.812,
+          "lat": 5.188,
+          "basis": "shaping"
+        },
+        {
+          "lon": -0.187,
+          "lat": 5.537,
+          "basis": "shaping"
+        },
+        {
+          "lon": -0.197,
+          "lat": 5.556,
+          "basis": "gazetteer",
+          "place": "Accra",
+          "ref": "Kingsley, Travels in West Africa, chapter 1",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 6.213,
+          "lat": 4.263,
+          "basis": "shaping"
+        },
+        {
+          "lon": 7.238,
+          "lat": 4.362,
+          "basis": "shaping"
+        },
+        {
+          "lon": 8.287,
+          "lat": 4.513,
+          "basis": "shaping"
+        },
+        {
+          "lon": 8.338,
+          "lat": 4.563,
+          "basis": "shaping"
+        },
+        {
+          "lon": 8.363,
+          "lat": 4.688,
+          "basis": "shaping"
+        },
+        {
+          "lon": 8.338,
+          "lat": 4.787,
+          "basis": "shaping"
+        },
+        {
+          "lon": 8.262,
+          "lat": 4.888,
+          "basis": "shaping"
+        },
+        {
+          "lon": 8.325,
+          "lat": 4.95,
+          "basis": "gazetteer",
+          "place": "Old Calabar",
+          "note": "She spent the first months of the year in and around Calabar.",
+          "ref": "Wikipedia: Mary Kingsley; Kingsley, Travels in West Africa, introduction",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 8.262,
+          "lat": 4.888,
+          "basis": "shaping"
+        },
+        {
+          "lon": 8.488,
+          "lat": 4.487,
+          "basis": "shaping"
+        },
+        {
+          "lon": 8.412,
+          "lat": 3.287,
+          "basis": "shaping"
+        },
+        {
+          "lon": 9.338,
+          "lat": 0.487,
+          "basis": "shaping"
+        },
+        {
+          "lon": 9.387,
+          "lat": 0.438,
+          "basis": "shaping"
+        },
+        {
+          "lon": 9.412,
+          "lat": 0.412,
+          "basis": "shaping"
+        },
+        {
+          "lon": 9.44,
+          "lat": 0.408,
+          "basis": "gazetteer",
+          "place": "Gaboon (Libreville)",
+          "date": "1895-05-20",
+          "ref": "Kingsley, Travels in West Africa, chapter 4",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "to-ogowe",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "kingsley",
+      "waypoints": [
+        {
+          "lon": 9.44,
+          "lat": 0.408,
+          "basis": "gazetteer",
+          "place": "Gaboon (Libreville)",
+          "date": "1895-06-05",
+          "ref": "Kingsley, Travels in West Africa, chapter 4: left on the Mové",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 9.313,
+          "lat": 0.338,
+          "basis": "shaping"
+        },
+        {
+          "lon": 9.213,
+          "lat": 0.237,
+          "basis": "shaping"
+        },
+        {
+          "lon": 8.813,
+          "lat": -0.687,
+          "basis": "shaping"
+        },
+        {
+          "lon": 8.783,
+          "lat": -0.717,
+          "basis": "gazetteer",
+          "place": "Nazareth Bay, mouth of the Ogowe",
+          "date": "1895-06-06",
+          "ref": "Kingsley, Travels in West Africa, chapter 4; placed at Port-Gentil",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "ogowe",
+      "mode": "river",
+      "certainty": "approximate",
+      "source": "kingsley",
+      "waypoints": [
+        {
+          "lon": 8.783,
+          "lat": -0.717,
+          "basis": "gazetteer",
+          "place": "Nazareth Bay",
+          "date": "1895-06-06",
+          "ref": "Kingsley, Travels in West Africa, chapter 4",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 10.232,
+          "lat": -0.688,
+          "basis": "gazetteer",
+          "place": "Lambaréné (Kangwe mission)",
+          "date": "1895-06-07",
+          "note": "She stayed at the Kangwe mission and fished.",
+          "ref": "Kingsley, Travels in West Africa, chapter 4",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 10.737,
+          "lat": -0.185,
+          "basis": "gazetteer",
+          "place": "Talagouga",
+          "ref": "Kingsley, Travels in West Africa, chapters 4-5",
+          "coordSource": "osm"
+        },
+        {
+          "lon": 10.75,
+          "lat": -0.183,
+          "basis": "gazetteer",
+          "place": "Njole",
+          "note": "Beyond here an Igalwa and Fang crew took her canoe up the rapids.",
+          "ref": "Kingsley, Travels in West Africa, chapters 4-5",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 10.232,
+          "lat": -0.688,
+          "basis": "gazetteer",
+          "place": "Lambaréné",
+          "ref": "Kingsley, Travels in West Africa, chapters 5-6",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "overland",
+      "mode": "land",
+      "certainty": "conjectural",
+      "source": "kingsley",
+      "waypoints": [
+        {
+          "lon": 10.232,
+          "lat": -0.688,
+          "basis": "gazetteer",
+          "place": "Lambaréné",
+          "date": "1895-07-22",
+          "note": "She set out through Fang country to reach the Rembwe river; the places between cannot be located.",
+          "ref": "Kingsley, Travels in West Africa, chapter 7: left Kangwe by canoe for Lake Ncovi",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 9.909,
+          "lat": -0.1,
+          "basis": "derived",
+          "place": "Rembwe river (Agonjo)",
+          "note": "Agonjo and N'dorko are not located: a point on the Rembwe (OpenStreetMap course), where she reached the river.",
+          "ref": "Kingsley, Travels in West Africa, chapter 9",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "rembwe",
+      "mode": "river",
+      "certainty": "approximate",
+      "source": "kingsley",
+      "waypoints": [
+        {
+          "lon": 9.909,
+          "lat": -0.1,
+          "basis": "derived",
+          "place": "Rembwe river (Agonjo)",
+          "note": "Agonjo and N'dorko are not located: a point on the Rembwe (OpenStreetMap course), where she reached the river.",
+          "ref": "Kingsley, Travels in West Africa, chapter 9"
+        },
+        {
+          "lon": 9.866,
+          "lat": -0.07,
+          "basis": "shaping"
+        },
+        {
+          "lon": 9.853,
+          "lat": -0.044,
+          "basis": "shaping"
+        },
+        {
+          "lon": 9.859,
+          "lat": -0.024,
+          "basis": "shaping"
+        },
+        {
+          "lon": 9.834,
+          "lat": -0.017,
+          "basis": "shaping"
+        },
+        {
+          "lon": 9.847,
+          "lat": 0.015,
+          "basis": "shaping"
+        },
+        {
+          "lon": 9.827,
+          "lat": 0.01,
+          "basis": "shaping"
+        },
+        {
+          "lon": 9.786,
+          "lat": 0.046,
+          "basis": "shaping"
+        },
+        {
+          "lon": 9.734,
+          "lat": 0.17,
+          "basis": "gazetteer",
+          "place": "Mouth of the Rembwe",
+          "ref": "Kingsley, Travels in West Africa, chapter 10: out of the Rembwe into the Gaboon",
+          "coordSource": "osm"
+        }
+      ]
+    },
+    {
+      "id": "gaboon",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "kingsley",
+      "waypoints": [
+        {
+          "lon": 9.734,
+          "lat": 0.17,
+          "basis": "gazetteer",
+          "place": "Mouth of the Rembwe",
+          "ref": "Kingsley, Travels in West Africa, chapter 10",
+          "coordSource": "osm"
+        },
+        {
+          "lon": 9.637,
+          "lat": 0.213,
+          "basis": "shaping"
+        },
+        {
+          "lon": 9.563,
+          "lat": 0.263,
+          "basis": "shaping"
+        },
+        {
+          "lon": 9.463,
+          "lat": 0.362,
+          "basis": "shaping"
+        },
+        {
+          "lon": 9.438,
+          "lat": 0.388,
+          "basis": "shaping"
+        },
+        {
+          "lon": 9.44,
+          "lat": 0.408,
+          "basis": "gazetteer",
+          "place": "Gaboon (Libreville)",
+          "ref": "Kingsley, Travels in West Africa, chapter 10: back to Glass",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "corisco",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "kingsley",
+      "waypoints": [
+        {
+          "lon": 9.44,
+          "lat": 0.408,
+          "basis": "gazetteer",
+          "place": "Gaboon (Libreville)",
+          "ref": "Kingsley, Travels in West Africa, introduction and chapter 17",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 9.412,
+          "lat": 0.412,
+          "basis": "shaping"
+        },
+        {
+          "lon": 9.363,
+          "lat": 0.463,
+          "basis": "shaping"
+        },
+        {
+          "lon": 9.313,
+          "lat": 0.513,
+          "basis": "shaping"
+        },
+        {
+          "lon": 9.287,
+          "lat": 0.537,
+          "basis": "shaping"
+        },
+        {
+          "lon": 9.333,
+          "lat": 0.917,
+          "basis": "gazetteer",
+          "place": "Corisco",
+          "note": "She visited Corisco island before leaving for Cameroon; no date is given here.",
+          "ref": "Kingsley, Travels in West Africa, chapter 17: \"after returning from Corisco\"; the chapter on the trip is left out of this edition",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 9.287,
+          "lat": 0.537,
+          "basis": "shaping"
+        },
+        {
+          "lon": 9.338,
+          "lat": 0.487,
+          "basis": "shaping"
+        },
+        {
+          "lon": 9.387,
+          "lat": 0.438,
+          "basis": "shaping"
+        },
+        {
+          "lon": 9.412,
+          "lat": 0.412,
+          "basis": "shaping"
+        },
+        {
+          "lon": 9.44,
+          "lat": 0.408,
+          "basis": "gazetteer",
+          "place": "Gaboon (Libreville)",
+          "ref": "Kingsley, Travels in West Africa, chapter 17",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "to-cameroon",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "kingsley",
+      "waypoints": [
+        {
+          "lon": 9.44,
+          "lat": 0.408,
+          "basis": "gazetteer",
+          "place": "Gaboon (Libreville)",
+          "ref": "Kingsley, Travels in West Africa, chapter 17",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 9.412,
+          "lat": 0.412,
+          "basis": "shaping"
+        },
+        {
+          "lon": 9.313,
+          "lat": 0.513,
+          "basis": "shaping"
+        },
+        {
+          "lon": 9.287,
+          "lat": 0.537,
+          "basis": "shaping"
+        },
+        {
+          "lon": 9.213,
+          "lat": 3.987,
+          "basis": "shaping"
+        },
+        {
+          "lon": 9.217,
+          "lat": 4.017,
+          "basis": "gazetteer",
+          "place": "Victoria (Limbe)",
+          "ref": "Kingsley, Travels in West Africa, chapter 17",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "mountain",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "kingsley",
+      "waypoints": [
+        {
+          "lon": 9.217,
+          "lat": 4.017,
+          "basis": "gazetteer",
+          "place": "Victoria (Limbe)",
+          "date": "1895-09-20",
+          "ref": "Kingsley, Travels in West Africa, chapter 17",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 9.233,
+          "lat": 4.167,
+          "basis": "gazetteer",
+          "place": "Buea",
+          "date": "1895-09-20",
+          "ref": "Kingsley, Travels in West Africa, chapter 17",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 9.172,
+          "lat": 4.217,
+          "basis": "gazetteer",
+          "place": "Mount Cameroon",
+          "date": "1895-09-26",
+          "note": "She reached the top alone in mist and rain.",
+          "ref": "Kingsley, Travels in West Africa, chapter 20",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 9.217,
+          "lat": 4.017,
+          "basis": "gazetteer",
+          "place": "Victoria (Limbe)",
+          "date": "1895-09-28",
+          "ref": "Kingsley, Travels in West Africa, chapter 20",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "mode": "sea",
+      "certainty": "conjectural",
+      "source": "wpk",
+      "waypoints": [
+        {
+          "lon": 9.217,
+          "lat": 4.017,
+          "basis": "gazetteer",
+          "place": "Victoria (Limbe)",
+          "ref": "Wikipedia: Mary Kingsley",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 5,
+          "lat": 3.5,
+          "basis": "shaping"
+        },
+        {
+          "lon": 1,
+          "lat": 4,
+          "basis": "shaping"
+        },
+        {
+          "lon": -3.5,
+          "lat": 4,
+          "basis": "shaping"
+        },
+        {
+          "lon": -8,
+          "lat": 3.9,
+          "basis": "shaping"
+        },
+        {
+          "lon": -12,
+          "lat": 6,
+          "basis": "shaping"
+        },
+        {
+          "lon": -15,
+          "lat": 9,
+          "basis": "shaping"
+        },
+        {
+          "lon": -18,
+          "lat": 14,
+          "basis": "shaping"
+        },
+        {
+          "lon": -18,
+          "lat": 19,
+          "basis": "shaping"
+        },
+        {
+          "lon": -17,
+          "lat": 23,
+          "basis": "shaping"
+        },
+        {
+          "lon": -14,
+          "lat": 28,
+          "basis": "shaping"
+        },
+        {
+          "lon": -13.412,
+          "lat": 29.112,
+          "basis": "shaping"
+        },
+        {
+          "lon": -13.387,
+          "lat": 29.188,
+          "basis": "shaping"
+        },
+        {
+          "lon": -12,
+          "lat": 33,
+          "basis": "shaping"
+        },
+        {
+          "lon": -11,
+          "lat": 38,
+          "basis": "shaping"
+        },
+        {
+          "lon": -10,
+          "lat": 44,
+          "basis": "shaping"
+        },
+        {
+          "lon": -7,
+          "lat": 49,
+          "basis": "shaping"
+        },
+        {
+          "lon": -6,
+          "lat": 52,
+          "basis": "shaping"
+        },
+        {
+          "lon": -4.5,
+          "lat": 53.8,
+          "basis": "shaping"
+        },
+        {
+          "lon": -3.012,
+          "lat": 53.438,
+          "basis": "shaping"
+        },
+        {
+          "lon": -2.992,
+          "lat": 53.407,
+          "basis": "gazetteer",
+          "place": "Liverpool",
+          "date": "1895-11-30",
+          "note": "She came home to newspaper attention.",
+          "ref": "Wikipedia: Mary Kingsley",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    }
+  ]
+}

@@ -8,7 +8,7 @@ Single tracker for the project. Keep under a page; update at each handover.
 |---|---|
 | 1. Foundation: schema, pipeline, polar rendering | done, reviewed |
 | 2. Sample of ten, visual design, search, filters, playback | done, approved by Joe |
-| 3. Sixty expeditions, then 24 more | done, reviewed |
+| 3. Sixty expeditions, then 36 more | done, reviewed |
 | 4. Release: accessibility, SEO pages, credits, deploy workflow | done, reviewed; live on GitHub Pages |
 
 ## How it fits together
@@ -72,13 +72,15 @@ Single tracker for the project. Keep under a page; update at each handover.
   from Gough Island to 150 E is conjectural.
 - Franklin: Stromness and Whalefish dates are weakly sourced. Nansen's spring 1895 longitudes are kept as printed, about
   6 degrees too far west. Mackenzie overland and Bellingshausen in the ice are rough.
-- Ibn Battuta follows an abridged 1829 translation: the order of places is not always a true itinerary. Several medieval
+- Several medieval
   place names are only partly matched to modern ones. Zheng He's detached squadrons rest on Dreyer as cited by Wikipedia.
 - Weakest routes: Hanno, Nearchus and Leif Erikson (places disputed); Ibn Fadlan, Hasekura, Shirase, Norge (Wikipedia
   only); Magellan's Pacific longitudes are our dead reckoning; Peary's and Scott's ice marches use an assumed meridian.
-- Last batch: Pytheas is mostly conjecture (rival theories drawn side by side); Hedin's 1896 Tibet crossing has no locatable points;
+- Pytheas is mostly conjecture (rival theories drawn side by side); Hedin's 1896 Tibet crossing has no locatable points;
   Stanley's printed longitudes near Lake Tanganyika are moved 0.47 degrees west, by his error at Ujiji. David-Néel left out: her book is
-  in EU copyright and free sources give no itinerary. Joe agreed to stop adding after this batch.
+  in EU copyright and free sources give no itinerary.
+- Last 12 (Joe asked for more): Coronado's plains route is debated; Nansen's Greenland longitudes, Kingsley's Agonjo and most of Leichhardt's
+  longitudes are estimates; Kinthup recalled his journey two years later; Przhevalsky has gaps of 1,000 km.
 - No physical phone or screen reader tested.
 - Gaps are left open where a source names no stations (Dunhuang to Chang'an, Ibn Battuta's Sumatra to China).
 - Ross and Amundsen were checked against OCR text, not page scans.
@@ -90,10 +92,12 @@ Licence), river legs follow Natural Earth (`scripts/river-route.ts`), the rest p
 - **Checked December 2026:** every route compared with its sources. Worst errors fixed: Bellingshausen (misread digits, 2,200 km),
   Amundsen's *Fram* cruise (555 km), Cook 2 (one log a day ahead), La Pérouse (wrong longitude column, 350 km).
 - **Limits of that check:** where a book prints no position, it shows the traveller was there, not that the modern place is right.
+- **Ancient and medieval places** (13 routes, 685 places) compared with scholarly gazetteers: 3 were wrong and are moved, 22 are
+  contested, and the main rival locations are named in the notes; 93 could not be checked.
 - **Still thin, no usable fuller source:** Hōkūleʻa, Bougainville, Amundsen's march (no printed longitudes), Hanno, Dias, Leif Erikson,
   Nearchus, Zhang Qian, Hasekura. Scott's sledge positions are printed in Simpson 1923, in UK copyright until 2035: not used.
 
 ## Pictures
-One per expedition where a free one exists, in `public/photos`, credited under `photo` in the data: 21 photographs, 32 older pictures.
+One per expedition where a free one exists, in `public/photos`, credited under `photo` in the data: 25 photographs, 37 older pictures.
 Older pictures are by someone on the voyage or of its time, never later imaginings; the caption says if the artist was not there.
-None used for Quirós, Pytheas, Evliya Çelebi, Dezhnev, Livingstone (only later portraits), Hōkūleʻa and Nain Singh (no free one found).
+None used for Coronado, Ibn Jubayr, Kinthup, Quirós, Pytheas, Evliya Çelebi, Dezhnev, Livingstone (only later portraits), Hōkūleʻa and Nain Singh (no free one found).

@@ -1,0 +1,990 @@
+{
+  "id": "ibn-jubayr-1183",
+  "name": "Ibn Jubayr's journey to Mecca and back",
+  "leader": "Ibn Jubayr",
+  "people": [
+    {
+      "name": "Ahmad ibn Hassan",
+      "role": "physician from Granada who travelled with him"
+    }
+  ],
+  "ships": [],
+  "startYear": 1183,
+  "endYear": 1185,
+  "regions": [
+    "europe",
+    "africa",
+    "asia"
+  ],
+  "summary": "A secretary to the ruler of Granada made the pilgrimage to Mecca and kept a dated journal. He crossed the Mediterranean in a Genoese ship, went up the Nile and over the desert to the Red Sea, stayed eight months in Mecca, then travelled with pilgrim caravans to Baghdad, Mosul, Aleppo and Damascus. He passed through Saladin's lands and the crusader states, and came home by way of Sicily.",
+  "outcome": "He was back in Granada after a little over two years. His journal became a model for later Arabic travel writing and is a first-hand view of Egypt, Syria and Sicily in the age of Saladin.",
+  "sources": [
+    {
+      "id": "rihla",
+      "title": "Rihla (Travels of Ibn Jubayr), Arabic text edited by William Wright, Leiden, 1852",
+      "url": "https://archive.org/details/rilatalktibibnju00ibnjuoft",
+      "licence": "Public domain",
+      "author": "Ibn Jubayr",
+      "year": 1852
+    },
+    {
+      "id": "wpij",
+      "title": "Wikipedia: Ibn Jubayr (facts only, no text copied)",
+      "url": "https://en.wikipedia.org/wiki/Ibn_Jubayr",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "wikidata",
+      "title": "Wikidata, coordinate locations (P625)",
+      "url": "https://www.wikidata.org/",
+      "licence": "CC0 1.0"
+    }
+  ],
+  "legs": [
+    {
+      "id": "spain",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "rihla",
+      "waypoints": [
+        {
+          "lon": -3.6,
+          "lat": 37.175,
+          "basis": "gazetteer",
+          "place": "Granada",
+          "date": "1183-02-03",
+          "note": "Set out on the pilgrimage.",
+          "ref": "Rihla, Shawwal 578",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -3.789,
+          "lat": 37.77,
+          "basis": "gazetteer",
+          "place": "Jaén",
+          "date": "1183-02-14",
+          "ref": "Rihla, Shawwal 578",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -4.434,
+          "lat": 37.472,
+          "basis": "gazetteer",
+          "place": "Cabra",
+          "ref": "Rihla, Shawwal 578",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -5.079,
+          "lat": 37.541,
+          "basis": "gazetteer",
+          "place": "Écija",
+          "ref": "Rihla, Shawwal 578",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -5.103,
+          "lat": 37.237,
+          "basis": "gazetteer",
+          "place": "Osuna",
+          "ref": "Rihla, Shawwal 578",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -5.806,
+          "lat": 36.748,
+          "basis": "gazetteer",
+          "place": "Arcos",
+          "ref": "Rihla, Shawwal 578",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -5.927,
+          "lat": 36.458,
+          "basis": "gazetteer",
+          "place": "Medina Sidonia district",
+          "ref": "Rihla, Shawwal 578",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -5.606,
+          "lat": 36.015,
+          "basis": "gazetteer",
+          "place": "Tarifa",
+          "date": "1183-02-21",
+          "ref": "Rihla, Shawwal 578",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "strait",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "rihla",
+      "waypoints": [
+        {
+          "lon": -5.606,
+          "lat": 36.015,
+          "basis": "gazetteer",
+          "place": "Tarifa",
+          "date": "1183-02-22",
+          "ref": "Rihla, Shawwal 578",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -5.562,
+          "lat": 35.938,
+          "basis": "shaping"
+        },
+        {
+          "lon": -5.562,
+          "lat": 35.863,
+          "basis": "shaping"
+        },
+        {
+          "lon": -5.557,
+          "lat": 35.843,
+          "basis": "gazetteer",
+          "place": "Qasr Masmuda",
+          "date": "1183-02-22",
+          "ref": "Rihla, Shawwal 578",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -5.562,
+          "lat": 35.863,
+          "basis": "shaping"
+        },
+        {
+          "lon": -5.562,
+          "lat": 35.888,
+          "basis": "shaping"
+        },
+        {
+          "lon": -5.463,
+          "lat": 35.963,
+          "basis": "shaping"
+        },
+        {
+          "lon": -5.338,
+          "lat": 35.963,
+          "basis": "shaping"
+        },
+        {
+          "lon": -5.287,
+          "lat": 35.912,
+          "basis": "shaping"
+        },
+        {
+          "lon": -5.3,
+          "lat": 35.887,
+          "basis": "gazetteer",
+          "place": "Ceuta",
+          "date": "1183-02-24",
+          "note": "Boarded a Genoese ship bound for Egypt.",
+          "ref": "Rihla, Shawwal 578",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 9.988,
+          "lat": 37.363,
+          "basis": "shaping"
+        },
+        {
+          "lon": 29.892,
+          "lat": 31.198,
+          "basis": "gazetteer",
+          "place": "Alexandria",
+          "date": "1183-03-26",
+          "note": "Landed after a month with heavy storms off Sardinia.",
+          "ref": "Rihla, Dhu al-Qada 578",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "delta",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "rihla",
+      "waypoints": [
+        {
+          "lon": 29.892,
+          "lat": 31.198,
+          "basis": "gazetteer",
+          "place": "Alexandria",
+          "date": "1183-04-03",
+          "ref": "Rihla, Dhu al-Hijja 578",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 30.467,
+          "lat": 31.05,
+          "basis": "gazetteer",
+          "place": "Damanhur",
+          "date": "1183-04-03",
+          "ref": "Rihla, Dhu al-Hijja 578",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 31,
+          "lat": 30.783,
+          "basis": "gazetteer",
+          "place": "Tanta",
+          "date": "1183-04-05",
+          "ref": "Rihla, Dhu al-Hijja 578",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 31.205,
+          "lat": 30.2,
+          "basis": "gazetteer",
+          "place": "Qalyub",
+          "date": "1183-04-06",
+          "ref": "Rihla, Dhu al-Hijja 578",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 31.236,
+          "lat": 30.044,
+          "basis": "gazetteer",
+          "place": "Cairo",
+          "date": "1183-04-06",
+          "note": "Saw the city Saladin was fortifying, partly with prisoners' labour.",
+          "ref": "Rihla, Dhu al-Hijja 578",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "nile",
+      "mode": "river",
+      "certainty": "approximate",
+      "source": "rihla",
+      "waypoints": [
+        {
+          "lon": 31.236,
+          "lat": 30.044,
+          "basis": "gazetteer",
+          "place": "Cairo",
+          "date": "1183-05",
+          "ref": "Rihla, Muharram 579",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 30.75,
+          "lat": 28.083,
+          "basis": "gazetteer",
+          "place": "Minya",
+          "date": "1183-05-08",
+          "ref": "Rihla, Muharram 579",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 31.171,
+          "lat": 27.187,
+          "basis": "gazetteer",
+          "place": "Asyut",
+          "ref": "Rihla, Muharram 579",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 31.746,
+          "lat": 26.564,
+          "basis": "gazetteer",
+          "place": "Akhmim",
+          "ref": "Rihla, Muharram 579",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 32.75,
+          "lat": 25.917,
+          "basis": "gazetteer",
+          "place": "Qus",
+          "date": "1183-05",
+          "ref": "Rihla, Safar 579",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "desert",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "rihla",
+      "waypoints": [
+        {
+          "lon": 32.75,
+          "lat": 25.917,
+          "basis": "gazetteer",
+          "place": "Qus",
+          "date": "1183-06-06",
+          "ref": "Rihla, Safar 579",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 36.49,
+          "lat": 22.331,
+          "basis": "gazetteer",
+          "place": "Aydhab",
+          "date": "1183-06-25",
+          "note": "Reached the Red Sea port by camel across the desert.",
+          "ref": "Rihla, Rabi I 579",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "red-sea",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "rihla",
+      "waypoints": [
+        {
+          "lon": 36.49,
+          "lat": 22.331,
+          "basis": "gazetteer",
+          "place": "Aydhab",
+          "date": "1183-07-19",
+          "ref": "Rihla, Rabi I 579",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 36.988,
+          "lat": 22.237,
+          "basis": "shaping"
+        },
+        {
+          "lon": 39.137,
+          "lat": 21.537,
+          "basis": "shaping"
+        },
+        {
+          "lon": 39.161,
+          "lat": 21.529,
+          "basis": "gazetteer",
+          "place": "Jedda",
+          "date": "1183-07-26",
+          "ref": "Rihla, Rabi II 579",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "hajj-and-east",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "rihla",
+      "waypoints": [
+        {
+          "lon": 39.161,
+          "lat": 21.529,
+          "basis": "gazetteer",
+          "place": "Jedda",
+          "date": "1183-08-02",
+          "ref": "Rihla, Rabi II 579",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 39.826,
+          "lat": 21.422,
+          "basis": "gazetteer",
+          "place": "Mecca",
+          "date": "1183-08-04",
+          "note": "Stayed eight months and performed the pilgrimage.",
+          "ref": "Rihla, Rabi II 579",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 39.61,
+          "lat": 24.47,
+          "basis": "gazetteer",
+          "place": "Medina",
+          "date": "1184-04-16",
+          "ref": "Rihla, Muharram 580",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 41.435,
+          "lat": 25.572,
+          "basis": "gazetteer",
+          "place": "al-Nuqra",
+          "date": "1184-04-25",
+          "ref": "Rihla, Muharram 580",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 42.125,
+          "lat": 26.494,
+          "basis": "gazetteer",
+          "place": "Samira",
+          "date": "1184-04-27",
+          "ref": "Rihla, Muharram 580",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 42.523,
+          "lat": 27.12,
+          "basis": "gazetteer",
+          "place": "Fayd",
+          "date": "1184-04-29",
+          "ref": "Rihla, Muharram 580",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 42.999,
+          "lat": 27.473,
+          "basis": "derived",
+          "place": "al-Ajfar",
+          "date": "1184-05-01",
+          "note": "Position of the present town, from OpenStreetMap.",
+          "ref": "Rihla, Muharram 580"
+        },
+        {
+          "lon": 43.24,
+          "lat": 28.274,
+          "basis": "derived",
+          "place": "al-Tha'labiyya",
+          "date": "1184-05-03",
+          "note": "Position of the site on the pilgrim road, from OpenStreetMap.",
+          "ref": "Rihla, Muharram 580"
+        },
+        {
+          "lon": 43.558,
+          "lat": 29.391,
+          "basis": "derived",
+          "place": "Zubala",
+          "date": "1184-05-06",
+          "note": "Position of the present village, from OpenStreetMap.",
+          "ref": "Rihla, Muharram 580"
+        },
+        {
+          "lon": 43.767,
+          "lat": 30.581,
+          "basis": "gazetteer",
+          "place": "Waqisa",
+          "date": "1184-05-08",
+          "ref": "Rihla, Muharram 580",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 44.4,
+          "lat": 32.03,
+          "basis": "gazetteer",
+          "place": "Kufa",
+          "date": "1184-05-11",
+          "ref": "Rihla, Muharram 580",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 44.433,
+          "lat": 32.483,
+          "basis": "gazetteer",
+          "place": "Hilla",
+          "date": "1184-05-13",
+          "ref": "Rihla, Muharram 580",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 44.581,
+          "lat": 33.094,
+          "basis": "gazetteer",
+          "place": "Ctesiphon",
+          "date": "1184-05-16",
+          "ref": "Rihla, Safar 580",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 44.366,
+          "lat": 33.315,
+          "basis": "gazetteer",
+          "place": "Baghdad",
+          "date": "1184-05-16",
+          "note": "Visited the capital of the caliph, much of it in ruins or decline.",
+          "ref": "Rihla, Safar 580",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 43.886,
+          "lat": 34.196,
+          "basis": "gazetteer",
+          "place": "opposite Samarra",
+          "ref": "Rihla, Safar 580",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 43.683,
+          "lat": 34.6,
+          "basis": "gazetteer",
+          "place": "Tikrit",
+          "date": "1184-06-01",
+          "ref": "Rihla, Safar 580",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 43.29,
+          "lat": 35.8,
+          "basis": "gazetteer",
+          "place": "Qayyara",
+          "date": "1184-06-04",
+          "ref": "Rihla, Safar 580",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 43.129,
+          "lat": 36.342,
+          "basis": "gazetteer",
+          "place": "Mosul",
+          "date": "1184-06-05",
+          "ref": "Rihla, Safar 580",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 41.217,
+          "lat": 37.083,
+          "basis": "gazetteer",
+          "place": "Nisibis",
+          "date": "1184-06-12",
+          "ref": "Rihla, Rabi I 580",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 40.586,
+          "lat": 37.2,
+          "basis": "gazetteer",
+          "place": "Dunaysir",
+          "date": "1184-06-13",
+          "ref": "Rihla, Rabi I 580",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 40.071,
+          "lat": 36.85,
+          "basis": "gazetteer",
+          "place": "Ras al-Ayn",
+          "date": "1184-06-16",
+          "ref": "Rihla, Rabi I 580",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 39.025,
+          "lat": 36.871,
+          "basis": "gazetteer",
+          "place": "Harran",
+          "date": "1184-06-18",
+          "ref": "Rihla, Rabi I 580",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 37.95,
+          "lat": 36.533,
+          "basis": "gazetteer",
+          "place": "Manbij",
+          "date": "1184-06-22",
+          "ref": "Rihla, Rabi I 580",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 37.16,
+          "lat": 36.2,
+          "basis": "gazetteer",
+          "place": "Aleppo",
+          "date": "1184-06-24",
+          "ref": "Rihla, Rabi I 580",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 36.998,
+          "lat": 35.999,
+          "basis": "gazetteer",
+          "place": "Qinnasrin",
+          "date": "1184-06-28",
+          "ref": "Rihla, Rabi I 580",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 36.75,
+          "lat": 35.135,
+          "basis": "gazetteer",
+          "place": "Hama",
+          "date": "1184-06-30",
+          "ref": "Rihla, Rabi I 580",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 36.717,
+          "lat": 34.733,
+          "basis": "gazetteer",
+          "place": "Homs",
+          "date": "1184-07-01",
+          "ref": "Rihla, Rabi I 580",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 36.292,
+          "lat": 33.513,
+          "basis": "gazetteer",
+          "place": "Damascus",
+          "date": "1184-07-05",
+          "note": "Spent about two months in the city.",
+          "ref": "Rihla, Rabi I 580",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 36.237,
+          "lat": 33.459,
+          "basis": "gazetteer",
+          "place": "Darayya",
+          "date": "1184-09-13",
+          "ref": "Rihla, Jumada II 580",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 35.919,
+          "lat": 33.311,
+          "basis": "gazetteer",
+          "place": "Bayt Jann",
+          "date": "1184-09-14",
+          "ref": "Rihla, Jumada II 580",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 35.694,
+          "lat": 33.247,
+          "basis": "gazetteer",
+          "place": "Baniyas",
+          "date": "1184-09-15",
+          "ref": "Rihla, Jumada II 580",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 35.411,
+          "lat": 33.193,
+          "basis": "gazetteer",
+          "place": "Tibnin",
+          "date": "1184-09-17",
+          "ref": "Rihla, Jumada II 580",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 35.084,
+          "lat": 32.926,
+          "basis": "gazetteer",
+          "place": "Acre",
+          "date": "1184-09-18",
+          "note": "Entered the crusader port with a Muslim merchant caravan.",
+          "ref": "Rihla, Jumada II 580",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 35.2,
+          "lat": 33.267,
+          "basis": "gazetteer",
+          "place": "Tyre",
+          "date": "1184-09",
+          "ref": "Rihla, Jumada II 580",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 35.084,
+          "lat": 32.926,
+          "basis": "gazetteer",
+          "place": "Acre",
+          "date": "1184-10-01",
+          "ref": "Rihla, Jumada II 580",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "to-sicily",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "rihla",
+      "waypoints": [
+        {
+          "lon": 35.084,
+          "lat": 32.926,
+          "basis": "gazetteer",
+          "place": "Acre",
+          "date": "1184-10-18",
+          "ref": "Rihla, Rajab 580",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 35.063,
+          "lat": 32.963,
+          "basis": "shaping"
+        },
+        {
+          "lon": 27.088,
+          "lat": 35.438,
+          "basis": "shaping"
+        },
+        {
+          "lon": 22.813,
+          "lat": 36.412,
+          "basis": "shaping"
+        },
+        {
+          "lon": 22.488,
+          "lat": 36.412,
+          "basis": "shaping"
+        },
+        {
+          "lon": 15.688,
+          "lat": 37.938,
+          "basis": "shaping"
+        },
+        {
+          "lon": 15.637,
+          "lat": 37.988,
+          "basis": "shaping"
+        },
+        {
+          "lon": 15.554,
+          "lat": 38.194,
+          "basis": "gazetteer",
+          "place": "Messina",
+          "date": "1184-12",
+          "note": "His ship was wrecked off the port; King William II paid for poorer Muslims to be brought ashore.",
+          "ref": "Rihla, Ramadan 580",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 15.588,
+          "lat": 38.188,
+          "basis": "shaping"
+        },
+        {
+          "lon": 15.662,
+          "lat": 38.262,
+          "basis": "shaping"
+        },
+        {
+          "lon": 15.613,
+          "lat": 38.313,
+          "basis": "shaping"
+        },
+        {
+          "lon": 14.113,
+          "lat": 38.137,
+          "basis": "shaping"
+        },
+        {
+          "lon": 14.037,
+          "lat": 38.063,
+          "basis": "shaping"
+        },
+        {
+          "lon": 14.022,
+          "lat": 38.039,
+          "basis": "gazetteer",
+          "place": "Cefalù",
+          "date": "1184-12",
+          "ref": "Rihla, Ramadan 580",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 13.963,
+          "lat": 38.063,
+          "basis": "shaping"
+        },
+        {
+          "lon": 13.762,
+          "lat": 38.037,
+          "basis": "shaping"
+        },
+        {
+          "lon": 13.738,
+          "lat": 38.012,
+          "basis": "shaping"
+        },
+        {
+          "lon": 13.7,
+          "lat": 37.983,
+          "basis": "gazetteer",
+          "place": "Termini",
+          "date": "1184-12-20",
+          "ref": "Rihla, Ramadan 580",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "sicily",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "rihla",
+      "waypoints": [
+        {
+          "lon": 13.7,
+          "lat": 37.983,
+          "basis": "gazetteer",
+          "place": "Termini",
+          "date": "1184-12",
+          "ref": "Rihla, Ramadan 580",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 13.361,
+          "lat": 38.116,
+          "basis": "gazetteer",
+          "place": "Palermo",
+          "date": "1184-12-22",
+          "ref": "Rihla, Ramadan 580",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 12.967,
+          "lat": 37.967,
+          "basis": "gazetteer",
+          "place": "Alcamo",
+          "date": "1184-12-28",
+          "ref": "Rihla, Ramadan 580",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 12.515,
+          "lat": 38.017,
+          "basis": "gazetteer",
+          "place": "Trapani",
+          "date": "1184-12-29",
+          "note": "Waited three months for a ship to Spain.",
+          "ref": "Rihla, Ramadan 580",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "to-spain",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "rihla",
+      "waypoints": [
+        {
+          "lon": 12.515,
+          "lat": 38.017,
+          "basis": "gazetteer",
+          "place": "Trapani",
+          "date": "1185-03-25",
+          "ref": "Rihla, Dhu al-Hijja 580",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 8.929,
+          "lat": 37.527,
+          "basis": "gazetteer",
+          "place": "Galite island",
+          "date": "1185-04-01",
+          "ref": "Rihla, Dhu al-Hijja 580",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -0.963,
+          "lat": 37.537,
+          "basis": "shaping"
+        },
+        {
+          "lon": -0.988,
+          "lat": 37.563,
+          "basis": "shaping"
+        },
+        {
+          "lon": -0.984,
+          "lat": 37.602,
+          "basis": "gazetteer",
+          "place": "Cartagena",
+          "date": "1185-04-18",
+          "ref": "Rihla, Muharram 581",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "rihla",
+      "waypoints": [
+        {
+          "lon": -0.984,
+          "lat": 37.602,
+          "basis": "gazetteer",
+          "place": "Cartagena",
+          "date": "1185-04-19",
+          "ref": "Rihla, Muharram 581",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -1.13,
+          "lat": 37.983,
+          "basis": "gazetteer",
+          "place": "Murcia",
+          "date": "1185-04-20",
+          "ref": "Rihla, Muharram 581",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -1.35,
+          "lat": 37.883,
+          "basis": "gazetteer",
+          "place": "Librilla",
+          "date": "1185-04-20",
+          "ref": "Rihla, Muharram 581",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -1.7,
+          "lat": 37.683,
+          "basis": "gazetteer",
+          "place": "Lorca",
+          "date": "1185-04-21",
+          "ref": "Rihla, Muharram 581",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -2.725,
+          "lat": 37.434,
+          "basis": "gazetteer",
+          "place": "Caniles de Baza",
+          "date": "1185-04-23",
+          "ref": "Rihla, Muharram 581",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -3.135,
+          "lat": 37.301,
+          "basis": "gazetteer",
+          "place": "Guadix",
+          "date": "1185-04-24",
+          "ref": "Rihla, Muharram 581",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -3.6,
+          "lat": 37.175,
+          "basis": "gazetteer",
+          "place": "Granada",
+          "date": "1185-04-25",
+          "note": "Got home.",
+          "ref": "Rihla, Muharram 581",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    }
+  ]
+}

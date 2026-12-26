@@ -1,0 +1,477 @@
+{
+  "id": "przhevalsky-central-asia-1870",
+  "name": "Przhevalsky's first Central Asian expedition",
+  "leader": "Nikolai Przhevalsky",
+  "people": [
+    {
+      "name": "Mikhail Pyltsov",
+      "role": "young companion throughout"
+    },
+    {
+      "name": "Pamfil Chebayev",
+      "role": "Cossack on the second and third journeys"
+    },
+    {
+      "name": "Dondok Irinchinov",
+      "role": "Buryat Cossack on the second and third journeys"
+    },
+    {
+      "name": "Chutun-dzamba",
+      "role": "Mongol guide towards Tibet, nine times to Lhasa"
+    }
+  ],
+  "ships": [],
+  "startYear": 1870,
+  "endYear": 1873,
+  "regions": [
+    "asia"
+  ],
+  "summary": "A Russian army officer set out from the Siberian border to survey Mongolia and northern China and collect their animals and plants, hoping to reach Lhasa. With a few companions and camels he crossed the Gobi, went round the Ordos bend of the Yellow River, reached Koko Nor and pushed onto the Tibetan plateau. He despised many of the Mongols and Chinese he met, wrote that they respected only force, and relied on his firearms.",
+  "outcome": "Short of money and animals, he turned back at the upper Yangtze without seeing Lhasa. His route survey and large collections made his name and led to three more expeditions.",
+  "photo": {
+    "caption": "Przhevalsky, seated on the left, with two fellow officers, about 1870. One of them, Pyltsov, went with him to Mongolia and Tibet.",
+    "by": "Unknown photographer",
+    "licence": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Pyltsov_Yagunov.jpg",
+    "width": 720,
+    "height": 1039,
+    "focus": 28
+  },
+  "sources": [
+    {
+      "id": "vol1",
+      "title": "Mongolia, the Tangut Country, and the Solitudes of Northern Tibet, vol. I, translated by E. Delmar Morgan",
+      "url": "https://archive.org/details/mongoliatangutco01przh",
+      "licence": "Public domain",
+      "author": "Nikolai Przhevalsky",
+      "year": 1876
+    },
+    {
+      "id": "vol2",
+      "title": "Mongolia, the Tangut Country, and the Solitudes of Northern Tibet, vol. II",
+      "url": "https://archive.org/details/mongoliatangutco02przh",
+      "licence": "Public domain",
+      "author": "Nikolai Przhevalsky",
+      "year": 1876
+    },
+    {
+      "id": "wikidata",
+      "title": "Wikidata, coordinate locations (P625)",
+      "url": "https://www.wikidata.org/",
+      "licence": "CC0 1.0"
+    }
+  ],
+  "legs": [
+    {
+      "id": "to-peking",
+      "mode": "land",
+      "certainty": "conjectural",
+      "source": "vol1",
+      "waypoints": [
+        {
+          "lon": 106.45,
+          "lat": 50.35,
+          "basis": "gazetteer",
+          "place": "Kyakhta",
+          "date": "1870-11-29",
+          "note": "Set out by camel cart with one young companion.",
+          "ref": "Mongolia, the Tangut Country (1876), vol. I, ch. I",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 106.906,
+          "lat": 47.921,
+          "basis": "gazetteer",
+          "place": "Urga (Ulaanbaatar)",
+          "date": "1870-12",
+          "ref": "Mongolia, the Tangut Country (1876), vol. I, ch. I",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 114.881,
+          "lat": 40.811,
+          "basis": "gazetteer",
+          "place": "Kalgan",
+          "ref": "Mongolia, the Tangut Country (1876), vol. I, ch. I",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 116.408,
+          "lat": 39.904,
+          "basis": "gazetteer",
+          "place": "Peking",
+          "note": "Obtained a Chinese passport and equipment.",
+          "ref": "Mongolia, the Tangut Country (1876), vol. I, ch. I",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "spring-1871",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "vol1",
+      "waypoints": [
+        {
+          "lon": 116.408,
+          "lat": 39.904,
+          "basis": "gazetteer",
+          "place": "Peking",
+          "date": "1871-03-09",
+          "ref": "Mongolia, the Tangut Country (1876), vol. I, ch. III",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 117.157,
+          "lat": 40.69,
+          "basis": "gazetteer",
+          "place": "Gubeikou gate",
+          "ref": "Mongolia, the Tangut Country (1876), vol. I, ch. III",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 116.471,
+          "lat": 42.197,
+          "basis": "gazetteer",
+          "place": "Dolon Nor",
+          "date": "1871-03-29",
+          "ref": "Mongolia, the Tangut Country (1876), vol. I, ch. III",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 116.63,
+          "lat": 43.3,
+          "basis": "gazetteer",
+          "place": "Dalai Nor lake",
+          "date": "1871-04",
+          "ref": "Mongolia, the Tangut Country (1876), vol. I, ch. III",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 114.881,
+          "lat": 40.811,
+          "basis": "gazetteer",
+          "place": "Kalgan",
+          "date": "1871-05-06",
+          "ref": "Mongolia, the Tangut Country (1876), vol. I, ch. III",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "ordos-1871",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "vol1",
+      "waypoints": [
+        {
+          "lon": 114.881,
+          "lat": 40.811,
+          "basis": "gazetteer",
+          "place": "Kalgan",
+          "date": "1871-05-15",
+          "note": "Started west with a new caravan.",
+          "ref": "Mongolia, the Tangut Country (1876), vol. I, ch. IV",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 109.835,
+          "lat": 40.656,
+          "basis": "gazetteer",
+          "place": "Baotou",
+          "ref": "Mongolia, the Tangut Country (1876), vol. I, ch. IV",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 107.002,
+          "lat": 40.328,
+          "basis": "gazetteer",
+          "place": "Dengkou (Ding-hu)",
+          "ref": "Mongolia, the Tangut Country (1876), vol. I, ch. V",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 105.7,
+          "lat": 38.856,
+          "basis": "gazetteer",
+          "place": "Bayanhot (Din-yuan-ing)",
+          "date": "1871-09-26",
+          "note": "Welcomed by the prince of Alashan; lack of money then forced him back.",
+          "ref": "Mongolia, the Tangut Country (1876), vol. I, ch. VI",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 105.7,
+          "lat": 38.856,
+          "basis": "gazetteer",
+          "place": "Bayanhot (Din-yuan-ing)",
+          "date": "1871-10-27",
+          "ref": "Mongolia, the Tangut Country (1876), vol. II, ch. I",
+          "source": "vol2",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 105.754,
+          "lat": 39.758,
+          "basis": "gazetteer",
+          "place": "Jartai salt lake",
+          "ref": "Mongolia, the Tangut Country (1876), vol. II, ch. I",
+          "source": "vol2",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 114.881,
+          "lat": 40.811,
+          "basis": "gazetteer",
+          "place": "Kalgan",
+          "date": "1872-01-12",
+          "ref": "Mongolia, the Tangut Country (1876), vol. II, ch. I",
+          "source": "vol2",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "to-kokonor",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "vol2",
+      "waypoints": [
+        {
+          "lon": 114.881,
+          "lat": 40.811,
+          "basis": "gazetteer",
+          "place": "Kalgan",
+          "date": "1872-03-17",
+          "ref": "Mongolia, the Tangut Country (1876), vol. II, ch. II",
+          "source": "vol2",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 109.835,
+          "lat": 40.656,
+          "basis": "gazetteer",
+          "place": "near the Muni-ula mountains",
+          "date": "1872-05-04",
+          "ref": "Mongolia, the Tangut Country (1876), vol. II, ch. II",
+          "source": "vol2",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 105.7,
+          "lat": 38.856,
+          "basis": "gazetteer",
+          "place": "Bayanhot (Din-yuan-ing)",
+          "date": "1872-06-07",
+          "note": "Joined a caravan of Tangut traders going to Gansu.",
+          "ref": "Mongolia, the Tangut Country (1876), vol. II, ch. II",
+          "source": "vol2",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 103.408,
+          "lat": 37.476,
+          "basis": "gazetteer",
+          "place": "Dajing (Ta-jing)",
+          "date": "1872-06-20",
+          "ref": "Mongolia, the Tangut Country (1876), vol. II, ch. II",
+          "source": "vol2",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 102.509,
+          "lat": 36.946,
+          "basis": "gazetteer",
+          "place": "Chortentang monastery (Chertinton)",
+          "date": "1872-07",
+          "ref": "Mongolia, the Tangut Country (1876), vol. II, ch. III",
+          "source": "vol2",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 101.97,
+          "lat": 37.05,
+          "basis": "derived",
+          "place": "Chobsen monastery",
+          "date": "1872-09-01",
+          "note": "His base for collecting; position as printed, with an unclear degree of longitude read as 101.",
+          "ref": "Mongolia, the Tangut Country (1876), vol. II, ch. III; 40 miles NNE of Xining, 37° 3′ N, 101° 58′ E",
+          "source": "vol2",
+          "stop": true
+        },
+        {
+          "lon": 100,
+          "lat": 37,
+          "basis": "gazetteer",
+          "place": "Koko Nor lake",
+          "date": "1872-10-24",
+          "note": "Camped on the shore of the great lake.",
+          "ref": "Mongolia, the Tangut Country (1876), vol. II, ch. III",
+          "source": "vol2",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 98.09,
+          "lat": 36.3,
+          "basis": "gazetteer",
+          "place": "Dulan (Dulan-kit)",
+          "date": "1872-11",
+          "ref": "Mongolia, the Tangut Country (1876), vol. II, ch. V",
+          "source": "vol2",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 96.474,
+          "lat": 36.611,
+          "basis": "gazetteer",
+          "place": "Nomo-khun stream (Nuomuhong)",
+          "date": "1872-12",
+          "ref": "Mongolia, the Tangut Country (1876), vol. II, ch. VI",
+          "source": "vol2",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "to-yangtze",
+      "mode": "land",
+      "certainty": "conjectural",
+      "source": "vol2",
+      "waypoints": [
+        {
+          "lon": 96.474,
+          "lat": 36.611,
+          "basis": "gazetteer",
+          "place": "Nomo-khun stream (Nuomuhong)",
+          "date": "1872-12",
+          "ref": "Mongolia, the Tangut Country (1876), vol. II, ch. VI",
+          "source": "vol2",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 94.931,
+          "lat": 34.67,
+          "basis": "derived",
+          "place": "upper Yangtze (Murui-ussu)",
+          "date": "1873-01-22",
+          "note": "Turned back here; placed with Wikidata's point for the Chumar River, taken to be his Napchitai-ulan-muren.",
+          "ref": "Mongolia, the Tangut Country (1876), vol. II, ch. VI: confluence of the Murui-ussu and Napchitai-ulan-muren",
+          "source": "vol2",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "return-gansu",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "vol2",
+      "waypoints": [
+        {
+          "lon": 94.931,
+          "lat": 34.67,
+          "basis": "derived",
+          "place": "upper Yangtze (Murui-ussu)",
+          "date": "1873-01",
+          "note": "Same point as where he turned back, identified as there.",
+          "ref": "Mongolia, the Tangut Country (1876), vol. II, ch. VI"
+        },
+        {
+          "lon": 96.474,
+          "lat": 36.611,
+          "basis": "gazetteer",
+          "place": "Nomo-khun stream (Nuomuhong)",
+          "date": "1873-02",
+          "ref": "Mongolia, the Tangut Country (1876), vol. II, ch. VII",
+          "source": "vol2",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 100,
+          "lat": 37,
+          "basis": "gazetteer",
+          "place": "Koko Nor lake",
+          "date": "1873-03",
+          "ref": "Mongolia, the Tangut Country (1876), vol. II, ch. VII",
+          "source": "vol2",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 101.97,
+          "lat": 37.05,
+          "basis": "derived",
+          "place": "Chobsen monastery",
+          "date": "1873-04-27",
+          "note": "Printed position, as at the earlier visit.",
+          "ref": "Mongolia, the Tangut Country (1876), vol. II, ch. VII"
+        },
+        {
+          "lon": 102.509,
+          "lat": 36.946,
+          "basis": "gazetteer",
+          "place": "Chortentang monastery (Chertinton)",
+          "date": "1873-05",
+          "ref": "Mongolia, the Tangut Country (1876), vol. II, ch. VII",
+          "source": "vol2",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 105.7,
+          "lat": 38.856,
+          "basis": "gazetteer",
+          "place": "Bayanhot (Din-yuan-ing)",
+          "ref": "Mongolia, the Tangut Country (1876), vol. II, ch. VIII",
+          "source": "vol2",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "gobi",
+      "mode": "land",
+      "certainty": "conjectural",
+      "source": "vol2",
+      "waypoints": [
+        {
+          "lon": 105.7,
+          "lat": 38.856,
+          "basis": "gazetteer",
+          "place": "Bayanhot (Din-yuan-ing)",
+          "date": "1873-07-26",
+          "note": "Set off north across the middle of the Gobi in summer heat.",
+          "ref": "Mongolia, the Tangut Country (1876), vol. II, ch. VIII-IX",
+          "source": "vol2",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 106.906,
+          "lat": 47.921,
+          "basis": "gazetteer",
+          "place": "Urga (Ulaanbaatar)",
+          "date": "1873-09-17",
+          "ref": "Mongolia, the Tangut Country (1876), vol. II, ch. IX",
+          "source": "vol2",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 106.45,
+          "lat": 50.35,
+          "basis": "gazetteer",
+          "place": "Kyakhta",
+          "date": "1873-10-01",
+          "note": "Returned after nearly three years.",
+          "ref": "Mongolia, the Tangut Country (1876), vol. II, ch. IX",
+          "source": "vol2",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,383 @@
+{
+  "id": "kinthup-tsangpo-1880",
+  "name": "Kinthup down the Tsangpo",
+  "leader": "Kinthup",
+  "people": [
+    {
+      "name": "Chinese lama",
+      "role": "leader of the party, who sold Kinthup into slavery"
+    },
+    {
+      "name": "Nem Singh",
+      "role": "Survey of India explorer whom Kinthup had accompanied before"
+    }
+  ],
+  "ships": [],
+  "startYear": 1880,
+  "endYear": 1884,
+  "regions": [
+    "asia"
+  ],
+  "summary": "Kinthup, a Lepcha from Sikkim, was sent with a Chinese lama to float marked logs down the Tsangpo and show whether it became the Brahmaputra. The lama sold him into slavery. He escaped, was claimed again, served a monastery, and still went back to carry out his task. He was not a trained surveyor: the whole story rests on what he recalled two years after coming home.",
+  "outcome": "He followed the river to within about 35 miles of the Indian plains, but nobody was watching for the logs when he threw them in. His account was doubted until surveyors confirmed much of it in 1913.",
+  "sources": [
+    {
+      "id": "records",
+      "title": "Records of the Survey of India, volume VIII part 2: Kinthup's narrative, compiled by H. C. B. Tanner",
+      "url": "https://archive.org/details/recordssurveyindia1879vol8pt2",
+      "licence": "Public domain",
+      "author": "Survey of India",
+      "year": 1915
+    },
+    {
+      "id": "wpk",
+      "title": "Wikipedia: Kinthup (facts only, no text copied)",
+      "url": "https://en.wikipedia.org/wiki/Kinthup",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "wikidata",
+      "title": "Wikidata, coordinate locations (P625)",
+      "url": "https://www.wikidata.org/",
+      "licence": "CC0 1.0"
+    }
+  ],
+  "legs": [
+    {
+      "id": "to-lhasa",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "records",
+      "waypoints": [
+        {
+          "lon": 88.263,
+          "lat": 27.038,
+          "basis": "gazetteer",
+          "place": "Darjeeling",
+          "date": "1880",
+          "note": "Set out as servant to a lama.",
+          "ref": "Kinthup narrative (Records viii.2), title and preface",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 88.767,
+          "lat": 27.988,
+          "basis": "gazetteer",
+          "place": "Donkhya pass",
+          "date": "1880-08-07",
+          "ref": "Kinthup narrative (Records viii.2), para 1",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 89.6,
+          "lat": 28.92,
+          "basis": "gazetteer",
+          "place": "Gyantse",
+          "date": "1880-08-17",
+          "ref": "Kinthup narrative (Records viii.2), para 1",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 91.118,
+          "lat": 29.654,
+          "basis": "gazetteer",
+          "place": "Lhasa",
+          "date": "1880-09-01",
+          "note": "Stayed while the lama visited a great monastery.",
+          "ref": "Kinthup narrative (Records viii.2), para 1",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "tsangpo",
+      "mode": "river",
+      "certainty": "approximate",
+      "source": "records",
+      "waypoints": [
+        {
+          "lon": 91.118,
+          "lat": 29.654,
+          "basis": "gazetteer",
+          "place": "Lhasa",
+          "date": "1880-09",
+          "ref": "Kinthup narrative (Records viii.2), para 1",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 90.741,
+          "lat": 29.352,
+          "basis": "gazetteer",
+          "place": "Chu-shul",
+          "ref": "Kinthup narrative (Records viii.2), para 1",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 91.504,
+          "lat": 29.326,
+          "basis": "gazetteer",
+          "place": "Samye",
+          "ref": "Kinthup narrative (Records viii.2), para 1",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 91.783,
+          "lat": 29.247,
+          "basis": "gazetteer",
+          "place": "Tsetang",
+          "note": "Waited twenty days while the lama was ill.",
+          "ref": "Kinthup narrative (Records viii.2), para 1",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "east",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "records",
+      "waypoints": [
+        {
+          "lon": 91.783,
+          "lat": 29.247,
+          "basis": "gazetteer",
+          "place": "Tsetang",
+          "ref": "Kinthup narrative (Records viii.2), para 1",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 92.2,
+          "lat": 29.067,
+          "basis": "derived",
+          "place": "Lhagyari",
+          "date": "1880-10",
+          "note": "Lhagyari Dzong is placed at present Qusum.",
+          "ref": "Kinthup narrative (Records viii.2), para 2"
+        },
+        {
+          "lon": 93.073,
+          "lat": 29.049,
+          "basis": "derived",
+          "place": "Nang Dzong",
+          "date": "1880-10",
+          "note": "Nang Dzong is placed by the present Nang county, not the old fort.",
+          "ref": "Kinthup narrative (Records viii.2), paras 8 to 10"
+        },
+        {
+          "lon": 94.904,
+          "lat": 29.705,
+          "basis": "derived",
+          "place": "Gyala",
+          "date": "1881",
+          "note": "Searched down the gorge for a road and had to turn back.",
+          "ref": "Kinthup narrative (Records viii.2), para 21; position of the present village from OpenStreetMap",
+          "stop": true
+        },
+        {
+          "lon": 94.726,
+          "lat": 29.734,
+          "basis": "gazetteer",
+          "place": "Kongbo Lunang",
+          "date": "1881",
+          "ref": "Kinthup narrative (Records viii.2), para 27",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 95.085,
+          "lat": 30.103,
+          "basis": "derived",
+          "place": "Tongyuk Dzong",
+          "date": "1881-05",
+          "note": "Tongyuk Dzong is placed at Tongmai, the nearest named place we could match; the fort itself may have stood some distance away.",
+          "ref": "Kinthup narrative (Records viii.2), para 28",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "escape",
+      "mode": "land",
+      "certainty": "conjectural",
+      "source": "records",
+      "waypoints": [
+        {
+          "lon": 95.085,
+          "lat": 30.103,
+          "basis": "derived",
+          "place": "Tongyuk Dzong",
+          "date": "1882-03-07",
+          "note": "Tongyuk Dzong is placed at Tongmai, the nearest named place we could match; the fort itself may have stood some distance away.",
+          "ref": "Kinthup narrative (Records viii.2), para 28"
+        },
+        {
+          "lon": 94.978,
+          "lat": 29.135,
+          "basis": "derived",
+          "place": "Giling",
+          "date": "1882",
+          "note": "The village he calls Giling is taken to be Gelling.",
+          "ref": "Kinthup narrative (Records viii.2), the Giling halt and logs made there"
+        }
+      ]
+    },
+    {
+      "id": "back-to-lhasa",
+      "mode": "land",
+      "certainty": "conjectural",
+      "source": "records",
+      "waypoints": [
+        {
+          "lon": 94.978,
+          "lat": 29.135,
+          "basis": "derived",
+          "place": "Giling",
+          "date": "1882",
+          "note": "The village he calls Giling is taken to be Gelling.",
+          "ref": "Kinthup narrative (Records viii.2), the Giling halt and logs made there"
+        },
+        {
+          "lon": 91.118,
+          "lat": 29.654,
+          "basis": "gazetteer",
+          "place": "Lhasa",
+          "date": "1883",
+          "note": "Had a letter sent to warn the survey when the logs would come.",
+          "ref": "Kinthup narrative (Records viii.2), para 52",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "logs",
+      "mode": "land",
+      "certainty": "conjectural",
+      "source": "records",
+      "waypoints": [
+        {
+          "lon": 91.118,
+          "lat": 29.654,
+          "basis": "gazetteer",
+          "place": "Lhasa",
+          "date": "1883",
+          "ref": "Kinthup narrative (Records viii.2), para 53",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 93.078,
+          "lat": 30.001,
+          "basis": "derived",
+          "place": "Kongbo Giamda",
+          "date": "1883",
+          "note": "Position of the present place, from OpenStreetMap.",
+          "ref": "Kinthup narrative (Records viii.2), para 54"
+        },
+        {
+          "lon": 95.175,
+          "lat": 29.245,
+          "basis": "derived",
+          "place": "Bipung",
+          "date": "1883",
+          "note": "Bipung is taken to be Beibeng.",
+          "ref": "Kinthup narrative (Records viii.2), para 60"
+        }
+      ]
+    },
+    {
+      "id": "lower",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "records",
+      "waypoints": [
+        {
+          "lon": 95.175,
+          "lat": 29.245,
+          "basis": "derived",
+          "place": "Bipung",
+          "date": "1883",
+          "note": "Bipung is taken to be Beibeng.",
+          "ref": "Kinthup narrative (Records viii.2), para 60"
+        },
+        {
+          "lon": 94.978,
+          "lat": 29.135,
+          "basis": "derived",
+          "place": "Giling",
+          "date": "1883",
+          "note": "The village he calls Giling is taken to be Gelling.",
+          "ref": "Kinthup narrative (Records viii.2), the Giling halt and logs made there"
+        },
+        {
+          "lon": 95.07,
+          "lat": 28.602,
+          "basis": "derived",
+          "place": "Shimong (Simong)",
+          "date": "1883",
+          "note": "Furthest halt we can map; he went a little further before turning back.",
+          "ref": "Kinthup narrative (Records viii.2), para 71; position of the present village from OpenStreetMap",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "mode": "land",
+      "certainty": "conjectural",
+      "source": "records",
+      "waypoints": [
+        {
+          "lon": 95.07,
+          "lat": 28.602,
+          "basis": "derived",
+          "place": "Shimong (Simong)",
+          "date": "1884",
+          "note": "Position of the present place, from OpenStreetMap.",
+          "ref": "Kinthup narrative (Records viii.2), para 71"
+        },
+        {
+          "lon": 91.118,
+          "lat": 29.654,
+          "basis": "gazetteer",
+          "place": "Lhasa",
+          "date": "1884",
+          "ref": "Kinthup narrative (Records viii.2), last paragraph",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 88.28,
+          "lat": 27.307,
+          "basis": "gazetteer",
+          "place": "Tasheding",
+          "date": "1884",
+          "note": "Came home to find that his mother had died.",
+          "ref": "Kinthup narrative (Records viii.2), last paragraph",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 88.35,
+          "lat": 27.17,
+          "basis": "gazetteer",
+          "place": "Namchi",
+          "date": "1884-10",
+          "ref": "Kinthup narrative (Records viii.2), last paragraph",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 88.263,
+          "lat": 27.038,
+          "basis": "gazetteer",
+          "place": "Darjeeling",
+          "date": "1884-11-17",
+          "note": "Reported back after four years away.",
+          "ref": "Kinthup narrative (Records viii.2), last paragraph",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    }
+  ]
+}
