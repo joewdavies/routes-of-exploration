@@ -559,6 +559,54 @@
           "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 506"
         },
         {
+          "lon": 32.028,
+          "lat": -4.119,
+          "basis": "gazetteer",
+          "place": "Ubagwe",
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 1, ch. XIX",
+          "source": "v1",
+          "date": "1876-04",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 31.884,
+          "lat": -4.467,
+          "basis": "derived",
+          "place": "Msene",
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 1, pp. 503-506",
+          "source": "v1",
+          "date": "1876-05-05",
+          "note": "Worked out from the miles and bearings Stanley gives from Ubagwe; it may be some 20 km out."
+        },
+        {
+          "lon": 31.6,
+          "lat": -4.858,
+          "basis": "derived",
+          "place": "Usenda, by the flooded Gombe",
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 1, pp. 503-506",
+          "source": "v1",
+          "note": "Worked out from the miles and bearings Stanley gives from Ubagwe; it may be some 20 km out."
+        },
+        {
+          "lon": 31.328,
+          "lat": -5.059,
+          "basis": "derived",
+          "place": "Ugara",
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 1, pp. 503-506",
+          "source": "v1",
+          "note": "Worked out from the miles and bearings Stanley gives from Ubagwe; it may be some 20 km out."
+        },
+        {
+          "lon": 30.965,
+          "lat": -5.059,
+          "basis": "derived",
+          "place": "Zegi, near the Malagarazi crossing",
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 1, pp. 503-506",
+          "source": "v1",
+          "date": "1876-05-18",
+          "note": "Worked out from the miles and bearings Stanley gives from Ubagwe; it may be some 20 km out."
+        },
+        {
           "lon": 29.683,
           "lat": -4.917,
           "basis": "gazetteer",

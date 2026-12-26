@@ -104,6 +104,55 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": -82.676,
+          "lat": 42.45,
+          "basis": "gazetteer",
+          "place": "Lake St Clair",
+          "ref": "Cox 1905 volume 1, narrative of the 1679 voyage: the strait widens into the lake of St. Clair",
+          "source": "cox",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -82.645,
+          "lat": 42.558,
+          "basis": "river"
+        },
+        {
+          "lon": -82.577,
+          "lat": 42.572,
+          "basis": "river"
+        },
+        {
+          "lon": -82.512,
+          "lat": 42.647,
+          "basis": "river"
+        },
+        {
+          "lon": -82.472,
+          "lat": 42.78,
+          "basis": "river"
+        },
+        {
+          "lon": -82.483,
+          "lat": 42.835,
+          "basis": "river"
+        },
+        {
+          "lon": -82.415,
+          "lat": 42.983,
+          "basis": "river"
+        },
+        {
+          "lon": -82.424,
+          "lat": 42.975,
+          "basis": "gazetteer",
+          "place": "Entrance to Lake Huron (Port Huron)",
+          "ref": "Cox 1905 volume 1, narrative of the 1679 voyage: into Lake Huron on 23 August",
+          "source": "cox",
+          "date": "1679-08-23",
+          "coordSource": "wikidata"
+        },
+        {
           "lon": -82.756,
           "lat": 44.593,
           "basis": "gazetteer",
@@ -146,8 +195,48 @@
           "basis": "gazetteer",
           "place": "Island at the mouth of Green Bay",
           "date": "1679-09-19",
-          "ref": "Cox 1905 volume 1, narrative of the 1679 voyage: left 19 September and coasted the lake; the shore places are not named, so the line is drawn straight",
+          "ref": "Cox 1905 volume 1, narrative of the 1679 voyage: left 19 September, coasted the lake to its southern parts; the shore places are not named",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": -87.3,
+          "lat": 44.8,
+          "basis": "shaping"
+        },
+        {
+          "lon": -87.45,
+          "lat": 44.2,
+          "basis": "shaping"
+        },
+        {
+          "lon": -87.65,
+          "lat": 43.6,
+          "basis": "shaping"
+        },
+        {
+          "lon": -87.8,
+          "lat": 43.05,
+          "basis": "shaping"
+        },
+        {
+          "lon": -87.75,
+          "lat": 42.4,
+          "basis": "shaping"
+        },
+        {
+          "lon": -87.5,
+          "lat": 41.9,
+          "basis": "shaping"
+        },
+        {
+          "lon": -87.2,
+          "lat": 41.72,
+          "basis": "shaping"
+        },
+        {
+          "lon": -86.8,
+          "lat": 41.85,
+          "basis": "shaping"
         },
         {
           "lon": -86.484,
@@ -159,6 +248,76 @@
           "ref": "Cox 1905 volume 1, narrative of the 1679 voyage: 1 November",
           "coordSource": "wikidata",
           "stop": true
+        },
+        {
+          "lon": -86.462,
+          "lat": 42.092,
+          "basis": "river"
+        },
+        {
+          "lon": -86.464,
+          "lat": 42.075,
+          "basis": "river"
+        },
+        {
+          "lon": -86.403,
+          "lat": 42.047,
+          "basis": "river"
+        },
+        {
+          "lon": -86.362,
+          "lat": 41.971,
+          "basis": "river"
+        },
+        {
+          "lon": -86.331,
+          "lat": 41.953,
+          "basis": "river"
+        },
+        {
+          "lon": -86.358,
+          "lat": 41.911,
+          "basis": "river"
+        },
+        {
+          "lon": -86.355,
+          "lat": 41.844,
+          "basis": "river"
+        },
+        {
+          "lon": -86.321,
+          "lat": 41.829,
+          "basis": "river"
+        },
+        {
+          "lon": -86.278,
+          "lat": 41.853,
+          "basis": "river"
+        },
+        {
+          "lon": -86.257,
+          "lat": 41.825,
+          "basis": "river"
+        },
+        {
+          "lon": -86.269,
+          "lat": 41.75,
+          "basis": "river"
+        },
+        {
+          "lon": -86.248,
+          "lat": 41.676,
+          "basis": "river"
+        },
+        {
+          "lon": -86.25,
+          "lat": 41.676,
+          "basis": "gazetteer",
+          "place": "Portage to the Kankakee (South Bend)",
+          "ref": "Cox 1905 volume 1, narrative of the 1679 voyage: up the Miamis, then overland to the head of the Illinois",
+          "source": "cox",
+          "date": "1679-12",
+          "coordSource": "wikidata"
         },
         {
           "lon": -89.59,
@@ -2749,6 +2908,263 @@
           "date": "1682-08",
           "ref": "Membré, in Shea 1852, page 178: started at the close of July",
           "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "to-miami",
+      "mode": "river",
+      "certainty": "conjectural",
+      "source": "shea",
+      "waypoints": [
+        {
+          "lon": -90.431,
+          "lat": 38.97,
+          "basis": "gazetteer",
+          "place": "Mouth of the Illinois River",
+          "date": "1682-08",
+          "ref": "Membré, in Shea 1852, page 178: started at the close of July",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -90.428,
+          "lat": 38.967,
+          "basis": "river"
+        },
+        {
+          "lon": -90.558,
+          "lat": 38.964,
+          "basis": "river"
+        },
+        {
+          "lon": -90.612,
+          "lat": 39.113,
+          "basis": "river"
+        },
+        {
+          "lon": -90.629,
+          "lat": 39.42,
+          "basis": "river"
+        },
+        {
+          "lon": -90.583,
+          "lat": 39.538,
+          "basis": "river"
+        },
+        {
+          "lon": -90.651,
+          "lat": 39.698,
+          "basis": "river"
+        },
+        {
+          "lon": -90.587,
+          "lat": 39.83,
+          "basis": "river"
+        },
+        {
+          "lon": -90.597,
+          "lat": 39.872,
+          "basis": "river"
+        },
+        {
+          "lon": -90.517,
+          "lat": 39.979,
+          "basis": "river"
+        },
+        {
+          "lon": -90.435,
+          "lat": 40.041,
+          "basis": "river"
+        },
+        {
+          "lon": -90.378,
+          "lat": 40.126,
+          "basis": "river"
+        },
+        {
+          "lon": -90.222,
+          "lat": 40.163,
+          "basis": "river"
+        },
+        {
+          "lon": -90.071,
+          "lat": 40.316,
+          "basis": "river"
+        },
+        {
+          "lon": -90.041,
+          "lat": 40.376,
+          "basis": "river"
+        },
+        {
+          "lon": -89.941,
+          "lat": 40.434,
+          "basis": "river"
+        },
+        {
+          "lon": -89.873,
+          "lat": 40.533,
+          "basis": "river"
+        },
+        {
+          "lon": -89.832,
+          "lat": 40.551,
+          "basis": "river"
+        },
+        {
+          "lon": -89.692,
+          "lat": 40.562,
+          "basis": "river"
+        },
+        {
+          "lon": -89.622,
+          "lat": 40.669,
+          "basis": "river"
+        },
+        {
+          "lon": -89.577,
+          "lat": 40.698,
+          "basis": "river"
+        },
+        {
+          "lon": -89.59,
+          "lat": 40.693,
+          "basis": "gazetteer",
+          "place": "Lake Pimiteoui (Peoria)",
+          "ref": "Membré, in Shea 1852, page 178: by slow journeys to the Miami river",
+          "coordSource": "wikidata",
+          "note": "Membré does not name the way back; the river he had come down by is drawn.",
+          "source": "shea"
+        },
+        {
+          "lon": -89.577,
+          "lat": 40.698,
+          "basis": "river"
+        },
+        {
+          "lon": -89.555,
+          "lat": 40.731,
+          "basis": "river"
+        },
+        {
+          "lon": -89.586,
+          "lat": 40.78,
+          "basis": "river"
+        },
+        {
+          "lon": -89.575,
+          "lat": 40.822,
+          "basis": "river"
+        },
+        {
+          "lon": -89.496,
+          "lat": 40.923,
+          "basis": "river"
+        },
+        {
+          "lon": -89.41,
+          "lat": 41.074,
+          "basis": "river"
+        },
+        {
+          "lon": -89.345,
+          "lat": 41.133,
+          "basis": "river"
+        },
+        {
+          "lon": -89.338,
+          "lat": 41.205,
+          "basis": "river"
+        },
+        {
+          "lon": -89.366,
+          "lat": 41.224,
+          "basis": "river"
+        },
+        {
+          "lon": -89.335,
+          "lat": 41.321,
+          "basis": "river"
+        },
+        {
+          "lon": -89.188,
+          "lat": 41.311,
+          "basis": "river"
+        },
+        {
+          "lon": -88.897,
+          "lat": 41.325,
+          "basis": "river"
+        },
+        {
+          "lon": -88.837,
+          "lat": 41.344,
+          "basis": "river"
+        },
+        {
+          "lon": -88.605,
+          "lat": 41.304,
+          "basis": "river"
+        },
+        {
+          "lon": -88.347,
+          "lat": 41.392,
+          "basis": "river"
+        },
+        {
+          "lon": -88.22,
+          "lat": 41.416,
+          "basis": "river"
+        },
+        {
+          "lon": -88.178,
+          "lat": 41.435,
+          "basis": "river"
+        },
+        {
+          "lon": -88.165,
+          "lat": 41.466,
+          "basis": "river"
+        },
+        {
+          "lon": -88.095,
+          "lat": 41.513,
+          "basis": "river"
+        },
+        {
+          "lon": -88.083,
+          "lat": 41.655,
+          "basis": "river"
+        },
+        {
+          "lon": -87.915,
+          "lat": 41.728,
+          "basis": "river"
+        },
+        {
+          "lon": -87.826,
+          "lat": 41.817,
+          "basis": "river"
+        },
+        {
+          "lon": -87.628,
+          "lat": 41.882,
+          "basis": "gazetteer",
+          "place": "Chicago River",
+          "ref": "Membré, in Shea 1852, page 178: by slow journeys to the Miami river",
+          "coordSource": "wikidata",
+          "note": "Membré does not name the way back; the river he had come down by is drawn.",
+          "source": "shea"
+        },
+        {
+          "lon": -87.2,
+          "lat": 41.72,
+          "basis": "shaping"
+        },
+        {
+          "lon": -86.8,
+          "lat": 41.85,
+          "basis": "shaping"
         },
         {
           "lon": -86.484,

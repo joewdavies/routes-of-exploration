@@ -325,6 +325,26 @@
           "coordSource": "osm"
         },
         {
+          "lon": -8.611,
+          "lat": 11.957,
+          "basis": "gazetteer",
+          "place": "Mansia (perhaps Mansaya)",
+          "ref": "Park, Travels, vol. 2, 17 September 1796, the day before Kamalia",
+          "source": "v2",
+          "note": "Matched by its name, the direction and the gold workings; not certain. He stayed at Kamalia, a day further on, until April 1797.",
+          "coordSource": "osm"
+        },
+        {
+          "lon": -11.415,
+          "lat": 12.612,
+          "basis": "gazetteer",
+          "place": "Satadoo (Satadougou), on the Falémé",
+          "ref": "Park, Travels, vol. 2, 11 May 1797",
+          "source": "v2",
+          "date": "1797-05-11",
+          "coordSource": "osm"
+        },
+        {
           "lon": -13.237,
           "lat": 13.018,
           "basis": "gazetteer",

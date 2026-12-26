@@ -76,6 +76,12 @@
       "title": "Wikidata, coordinate locations (P625)",
       "url": "https://www.wikidata.org/",
       "licence": "CC0 1.0"
+    },
+    {
+      "id": "openstreetmap",
+      "title": "OpenStreetMap, place locations (Nominatim)",
+      "url": "https://www.openstreetmap.org/copyright",
+      "licence": "ODbL 1.0"
     }
   ],
   "legs": [
@@ -140,6 +146,16 @@
           "basis": "gazetteer",
           "place": "Sinaloa River",
           "ref": "Jaramillo, the river called Cinaloa; placed at the town of Sinaloa, the crossing is not stated",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -110.389,
+          "lat": 29.428,
+          "basis": "gazetteer",
+          "place": "Corazones (Village of the Hearts)",
+          "ref": "Jaramillo, the stream and village called Hearts, two days",
+          "source": "winship",
+          "note": "Perhaps near Ures; the same village where Cabeza de Vaca had been given deer hearts.",
           "coordSource": "wikidata"
         },
         {
@@ -289,6 +305,17 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": -101.242,
+          "lat": 33.802,
+          "basis": "gazetteer",
+          "place": "Great ravine on the plains (Blanco Canyon)",
+          "ref": "Castañeda, part 1, chapter 19-20, the ravine where the army divided; Jaramillo, led off to the east, then more than thirty days north",
+          "source": "winship",
+          "date": "1541-05",
+          "note": "Crossbow points of the period were found in Blanco Canyon, Texas, so the army is thought to have camped there; the way across the plains is not known.",
+          "coordSource": "openstreetmap"
+        },
+        {
           "lon": -98.765,
           "lat": 38.364,
           "basis": "gazetteer",
@@ -326,6 +353,15 @@
           "ref": "Jaramillo, return with guides from Quivira",
           "source": "wpq",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": -98.765,
+          "lat": 38.364,
+          "basis": "gazetteer",
+          "place": "Arkansas River near Great Bend",
+          "ref": "Jaramillo, back by the same road to the river of St Peter and St Paul, then to the right",
+          "coordSource": "wikidata",
+          "source": "winship"
         },
         {
           "lon": -105.689,
@@ -369,6 +405,32 @@
           "basis": "gazetteer",
           "place": "Cíbola",
           "ref": "Castañeda, part 3, chapters 4-5",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -110.166,
+          "lat": 30.335,
+          "basis": "gazetteer",
+          "place": "Ispa (Arizpe)",
+          "ref": "Castañeda, part 3: the army went home by the way it had come",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -110.389,
+          "lat": 29.428,
+          "basis": "gazetteer",
+          "place": "Corazones (Village of the Hearts)",
+          "ref": "Castañeda, part 3: the army went home by the way it had come",
+          "source": "winship",
+          "note": "Perhaps near Ures; the same village where Cabeza de Vaca had been given deer hearts.",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -108.223,
+          "lat": 25.823,
+          "basis": "gazetteer",
+          "place": "Sinaloa River",
+          "ref": "Castañeda, part 3: the army went home by the way it had come",
           "coordSource": "wikidata"
         },
         {

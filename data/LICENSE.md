@@ -10,13 +10,14 @@ sector information licensed under the [Open Government Licence v2.0](https://www
 
 The pictures in `public/photos` keep the licence named under `photo` in each file.
 
-The positions of 129 places come from OpenStreetMap, © OpenStreetMap contributors, and stay under the
+The positions of 132 places come from OpenStreetMap, © OpenStreetMap contributors, and stay under the
 [Open Database Licence](https://www.openstreetmap.org/copyright). In the files they have `osm` or `openstreetmap` as their source or
 OpenStreetMap in their note:
 
 - `barth-west-africa-1850`: Ghariya, E'deri, Tasawa, wells of Asiu, Auderas, Uba, Yo, Boso, Ngegimi, Marte, Ala, Bogo, Badarawa, Ansongo, Sinder, well Bedwaram, Dibbela, Mashena, A'shenumma, A'nay, Siggedim, well El War or Temmi, Madrusa, Gatron, Ghodwa, Temahint, Zighen, Wadi Ghirza
 - `burke-wills-1860`: Camp 104, Camp 105, Camp 112, Junction of the Cloncurry and Flinders rivers
 - `caillie-timbuktu-1827`: Sambatikila, Soforo, Bounou
+- `coronado-southwest-1540`: Blanco Canyon
 - `eyre-wylie-bight-1840`: Mount Eyre, Point Malcolm
 - `faxian-india-0399`: Darel, Gurupada
 - `hasekura-embassy-1613`: Tsukinoura
@@ -31,7 +32,7 @@ OpenStreetMap in their note:
 - `nansen-greenland-1888`: Kekertarsuak, Ameralik fjord
 - `nearchus-0326bce`: the mouth of the Sitacus (Mond)
 - `niebuhr-arabia-1761`: Ghalefka, Hes, Seijan, Mauschid, Lauwar
-- `park-niger-1795`: Jarra, Kolor, Kooniakary, Sibidooloo
+- `park-niger-1795`: Jarra, Kolor, Kooniakary, Sibidooloo, Mansia, Satadoo
 - `pfeiffer-round-the-world-1846`: Marand
 - `powell-colorado-1869`: Junction of the Grand and Green (Spanish Bottom), Separation Canyon
 - `rasmussen-fifth-thule-1921`: Berthie Harbour, Tree River, Atkinson Point

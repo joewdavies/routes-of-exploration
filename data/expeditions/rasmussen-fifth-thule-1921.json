@@ -362,9 +362,9 @@
       ]
     },
     {
-      "id": "unrecorded-west",
+      "id": "to-chesterfield",
       "mode": "ice",
-      "certainty": "conjectural",
+      "certainty": "approximate",
       "source": "book",
       "waypoints": [
         {
@@ -377,12 +377,158 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": -90.706,
+          "lat": 63.341,
+          "basis": "gazetteer",
+          "place": "Chesterfield Inlet",
+          "ref": "Across Arctic America, ch. VII, \"Between Two Winters\", 31 July 1922",
+          "source": "book",
+          "date": "1922-07-31",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "schooner",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "book",
+      "waypoints": [
+        {
+          "lon": -90.706,
+          "lat": 63.341,
+          "basis": "gazetteer",
+          "place": "Chesterfield Inlet",
+          "ref": "Across Arctic America, ch. VII, \"Between Two Winters\", 31 July 1922",
+          "source": "book",
+          "date": "1922-07-31",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -88.012,
+          "lat": 64.188,
+          "basis": "shaping"
+        },
+        {
+          "lon": -87.662,
+          "lat": 64.512,
+          "basis": "shaping"
+        },
+        {
+          "lon": -87.287,
+          "lat": 64.787,
+          "basis": "shaping"
+        },
+        {
+          "lon": -87.137,
+          "lat": 64.912,
+          "basis": "shaping"
+        },
+        {
+          "lon": -86.337,
+          "lat": 65.713,
+          "basis": "shaping"
+        },
+        {
+          "lon": -86.062,
+          "lat": 65.963,
+          "basis": "shaping"
+        },
+        {
+          "lon": -85.937,
+          "lat": 66.088,
+          "basis": "shaping"
+        },
+        {
+          "lon": -85.962,
+          "lat": 66.238,
+          "basis": "shaping"
+        },
+        {
+          "lon": -86.235,
+          "lat": 66.522,
+          "basis": "gazetteer",
+          "place": "Repulse Bay (Naujaat)",
+          "ref": "Across Arctic America, ch. VII, \"Between Two Winters\": three days by motor schooner",
+          "source": "book",
+          "date": "1922-08",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "whaleboat",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "book",
+      "waypoints": [
+        {
+          "lon": -86.235,
+          "lat": 66.522,
+          "basis": "gazetteer",
+          "place": "Repulse Bay (Naujaat)",
+          "ref": "Across Arctic America, ch. VII, \"Between Two Winters\": three days by motor schooner",
+          "source": "book",
+          "date": "1922-08",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -84.487,
+          "lat": 66.163,
+          "basis": "shaping"
+        },
+        {
+          "lon": -83.787,
+          "lat": 66.038,
+          "basis": "shaping"
+        },
+        {
+          "lon": -83.662,
+          "lat": 65.913,
+          "basis": "shaping"
+        },
+        {
+          "lon": -83.712,
+          "lat": 65.863,
+          "basis": "shaping"
+        },
+        {
+          "lon": -83.893,
+          "lat": 65.874,
+          "basis": "gazetteer",
+          "place": "Vansittart Island (Nagjuttuuq)",
+          "ref": "Across Arctic America, ch. VII, \"Between Two Winters\": by Hurd Channel to Vansittart Island",
+          "source": "book",
+          "date": "1922-09",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -83.712,
+          "lat": 65.863,
+          "basis": "shaping"
+        },
+        {
+          "lon": -83.662,
+          "lat": 65.913,
+          "basis": "shaping"
+        },
+        {
+          "lon": -83.887,
+          "lat": 66.137,
+          "basis": "shaping"
+        },
+        {
+          "lon": -85.062,
+          "lat": 66.137,
+          "basis": "shaping"
+        },
+        {
           "lon": -85.833,
           "lat": 65.9,
           "basis": "logged",
           "place": "Danish Island",
-          "date": "1923-03",
-          "ref": "Across Arctic America, ch. XII, about 10 March 1923"
+          "ref": "Across Arctic America, ch. VII, \"Between Two Winters\": through to headquarters about mid-September 1922",
+          "date": "1922-09"
         }
       ]
     },
@@ -588,6 +734,11 @@
           "date": "1924-08-07",
           "ref": "Across Arctic America, 7 August 1924",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": -165.687,
+          "lat": 66.413,
+          "basis": "shaping"
         },
         {
           "lon": -165.787,
