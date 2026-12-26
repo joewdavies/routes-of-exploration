@@ -97,13 +97,125 @@
           "stop": true
         },
         {
-          "lon": -121.5,
+          "lon": -79.507,
+          "lat": -13,
+          "basis": "derived",
+          "date": "1605-12-25",
+          "note": "Latitude from the pilot's journal; longitude worked out by us from his courses and leagues between identified places, the error spread along the way.",
+          "ref": "Leza, pilot's journal (Markham vol. 2), 25 December 1605"
+        },
+        {
+          "lon": -81.23,
+          "lat": -14,
+          "basis": "derived",
+          "date": "1605-12-27",
+          "note": "Latitude from the pilot's journal; longitude worked out by us from his courses and leagues between identified places, the error spread along the way.",
+          "ref": "Leza, pilot's journal (Markham vol. 2), 27 December 1605"
+        },
+        {
+          "lon": -82.977,
+          "lat": -15,
+          "basis": "derived",
+          "date": "1605-12-29",
+          "note": "Latitude from the pilot's journal; longitude worked out by us from his courses and leagues between identified places, the error spread along the way.",
+          "ref": "Leza, pilot's journal (Markham vol. 2), 29 December 1605"
+        },
+        {
+          "lon": -84.344,
+          "lat": -15.75,
+          "basis": "derived",
+          "date": "1605-12-31",
+          "note": "Latitude from the pilot's journal; longitude worked out by us from his courses and leagues between identified places, the error spread along the way.",
+          "ref": "Leza, pilot's journal (Markham vol. 2), 31 December 1605"
+        },
+        {
+          "lon": -88.081,
+          "lat": -16.833,
+          "basis": "derived",
+          "date": "1606-01-03",
+          "note": "Latitude from the pilot's journal; longitude worked out by us from his courses and leagues between identified places, the error spread along the way.",
+          "ref": "Leza, pilot's journal (Markham vol. 2), 3 January 1606"
+        },
+        {
+          "lon": -89.96,
+          "lat": -17.5,
+          "basis": "derived",
+          "date": "1606-01-04",
+          "note": "Latitude from the pilot's journal; longitude worked out by us from his courses and leagues between identified places, the error spread along the way.",
+          "ref": "Leza, pilot's journal (Markham vol. 2), 4 January 1606"
+        },
+        {
+          "lon": -92.161,
+          "lat": -18.5,
+          "basis": "derived",
+          "date": "1606-01-06",
+          "note": "Latitude from the pilot's journal; longitude worked out by us from his courses and leagues between identified places, the error spread along the way.",
+          "ref": "Leza, pilot's journal (Markham vol. 2), 6 January 1606"
+        },
+        {
+          "lon": -95.387,
+          "lat": -19.5,
+          "basis": "derived",
+          "date": "1606-01-08",
+          "note": "Latitude from the pilot's journal; longitude worked out by us from his courses and leagues between identified places, the error spread along the way.",
+          "ref": "Leza, pilot's journal (Markham vol. 2), 8 January 1606"
+        },
+        {
+          "lon": -97.366,
+          "lat": -20.5,
+          "basis": "derived",
+          "date": "1606-01-09",
+          "note": "Latitude from the pilot's journal; longitude worked out by us from his courses and leagues between identified places, the error spread along the way.",
+          "ref": "Leza, pilot's journal (Markham vol. 2), 9 January 1606"
+        },
+        {
+          "lon": -99.357,
+          "lat": -21.5,
+          "basis": "derived",
+          "date": "1606-01-10",
+          "note": "Latitude from the pilot's journal; longitude worked out by us from his courses and leagues between identified places, the error spread along the way.",
+          "ref": "Leza, pilot's journal (Markham vol. 2), 10 January 1606"
+        },
+        {
+          "lon": -107.239,
+          "lat": -22.5,
+          "basis": "derived",
+          "date": "1606-01-14",
+          "note": "Latitude from the pilot's journal; longitude worked out by us from his courses and leagues between identified places, the error spread along the way.",
+          "ref": "Leza, pilot's journal (Markham vol. 2), 14 January 1606"
+        },
+        {
+          "lon": -113.97,
+          "lat": -24,
+          "basis": "derived",
+          "date": "1606-01-19",
+          "note": "Latitude from the pilot's journal; longitude worked out by us from his courses and leagues between identified places, the error spread along the way.",
+          "ref": "Leza, pilot's journal (Markham vol. 2), 19 January 1606"
+        },
+        {
+          "lon": -114.309,
+          "lat": -25.25,
+          "basis": "derived",
+          "date": "1606-01-20",
+          "note": "Latitude from the pilot's journal; longitude worked out by us from his courses and leagues between identified places, the error spread along the way.",
+          "ref": "Leza, pilot's journal (Markham vol. 2), 20 January 1606"
+        },
+        {
+          "lon": -118.676,
           "lat": -26,
           "basis": "derived",
-          "place": "Furthest south",
           "date": "1606-01-22",
-          "note": "Latitude from the pilot's journal. Longitude worked back from Ducie Island along the west-north-west course that followed; it was not measured.",
-          "ref": "Leza, pilot's journal (Markham vol. 2), 22-23 January"
+          "note": "Latitude from the pilot's journal; longitude worked out by us from his courses and leagues between identified places, the error spread along the way.",
+          "ref": "Leza, pilot's journal (Markham vol. 2), 22 January 1606",
+          "place": "Furthest south"
+        },
+        {
+          "lon": -122.102,
+          "lat": -24.75,
+          "basis": "derived",
+          "date": "1606-01-25",
+          "note": "Latitude from the pilot's journal; longitude worked out by us from his courses and leagues between identified places, the error spread along the way.",
+          "ref": "Leza, pilot's journal (Markham vol. 2), 25 January 1606"
         },
         {
           "lon": -124.785,
@@ -115,6 +227,14 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": -125.974,
+          "lat": -24.833,
+          "basis": "derived",
+          "date": "1606-01-27",
+          "note": "Latitude from the pilot's journal; longitude worked out by us from his courses and leagues between identified places, the error spread along the way.",
+          "ref": "Leza, pilot's journal (Markham vol. 2), 27 January 1606"
+        },
+        {
           "lon": -128.325,
           "lat": -24.375,
           "basis": "gazetteer",
@@ -122,6 +242,30 @@
           "date": "1606-01-29",
           "ref": "Leza, pilot's journal (Markham vol. 2), 29 January; identified by Markham",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": -129.504,
+          "lat": -24,
+          "basis": "derived",
+          "date": "1606-01-30",
+          "note": "Latitude from the pilot's journal; longitude worked out by us from his courses and leagues between identified places, the error spread along the way.",
+          "ref": "Leza, pilot's journal (Markham vol. 2), 30 January 1606"
+        },
+        {
+          "lon": -132.078,
+          "lat": -22.833,
+          "basis": "derived",
+          "date": "1606-02-01",
+          "note": "Latitude from the pilot's journal; longitude worked out by us from his courses and leagues between identified places, the error spread along the way.",
+          "ref": "Leza, pilot's journal (Markham vol. 2), 1 February 1606"
+        },
+        {
+          "lon": -133.24,
+          "lat": -21.75,
+          "basis": "derived",
+          "date": "1606-02-02",
+          "note": "Latitude from the pilot's journal; longitude worked out by us from his courses and leagues between identified places, the error spread along the way.",
+          "ref": "Leza, pilot's journal (Markham vol. 2), 2 February 1606"
         },
         {
           "lon": -135.583,
@@ -142,6 +286,22 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": -137.661,
+          "lat": -20.75,
+          "basis": "derived",
+          "date": "1606-02-08",
+          "note": "Latitude from the pilot's journal; longitude worked out by us from his courses and leagues between identified places, the error spread along the way.",
+          "ref": "Leza, pilot's journal (Markham vol. 2), 8 February 1606"
+        },
+        {
+          "lon": -139.135,
+          "lat": -19,
+          "basis": "derived",
+          "date": "1606-02-09",
+          "note": "Latitude from the pilot's journal; longitude worked out by us from his courses and leagues between identified places, the error spread along the way.",
+          "ref": "Leza, pilot's journal (Markham vol. 2), 9 February 1606"
+        },
+        {
           "lon": -140.737,
           "lat": -18.312,
           "basis": "shaping"
@@ -159,6 +319,22 @@
           "stop": true
         },
         {
+          "lon": -142.259,
+          "lat": -16.25,
+          "basis": "derived",
+          "date": "1606-02-13",
+          "note": "Latitude from the pilot's journal; longitude worked out by us from his courses and leagues between identified places, the error spread along the way.",
+          "ref": "Leza, pilot's journal (Markham vol. 2), 13 February 1606"
+        },
+        {
+          "lon": -144.818,
+          "lat": -12.833,
+          "basis": "derived",
+          "date": "1606-02-16",
+          "note": "Latitude from the pilot's journal; longitude worked out by us from his courses and leagues between identified places, the error spread along the way.",
+          "ref": "Leza, pilot's journal (Markham vol. 2), 16 February 1606"
+        },
+        {
           "lon": -146.5,
           "lat": -10.75,
           "basis": "derived",
@@ -166,6 +342,22 @@
           "date": "1606-02-18",
           "note": "Latitude of 18 February, when the ships turned west. Longitude estimated from the daily runs towards Caroline Island; not measured.",
           "ref": "Leza, pilot's journal (Markham vol. 2), 18-19 February"
+        },
+        {
+          "lon": -147.847,
+          "lat": -10.75,
+          "basis": "derived",
+          "date": "1606-02-19",
+          "note": "Latitude from the pilot's journal; longitude worked out by us from his courses and leagues between identified places, the error spread along the way.",
+          "ref": "Leza, pilot's journal (Markham vol. 2), 19 February 1606"
+        },
+        {
+          "lon": -148.922,
+          "lat": -10.5,
+          "basis": "derived",
+          "date": "1606-02-20",
+          "note": "Latitude from the pilot's journal; longitude worked out by us from his courses and leagues between identified places, the error spread along the way.",
+          "ref": "Leza, pilot's journal (Markham vol. 2), 20 February 1606"
         },
         {
           "lon": -150.213,
@@ -178,6 +370,38 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": -153.016,
+          "lat": -10.5,
+          "basis": "derived",
+          "date": "1606-02-24",
+          "note": "Latitude from the pilot's journal; longitude worked out by us from his courses and leagues between identified places, the error spread along the way.",
+          "ref": "Leza, pilot's journal (Markham vol. 2), 24 February 1606"
+        },
+        {
+          "lon": -155.82,
+          "lat": -10,
+          "basis": "derived",
+          "date": "1606-02-26",
+          "note": "Latitude from the pilot's journal; longitude worked out by us from his courses and leagues between identified places, the error spread along the way.",
+          "ref": "Leza, pilot's journal (Markham vol. 2), 26 February 1606"
+        },
+        {
+          "lon": -157.163,
+          "lat": -10,
+          "basis": "derived",
+          "date": "1606-02-27",
+          "note": "Latitude from the pilot's journal; longitude worked out by us from his courses and leagues between identified places, the error spread along the way.",
+          "ref": "Leza, pilot's journal (Markham vol. 2), 27 February 1606"
+        },
+        {
+          "lon": -158.562,
+          "lat": -10,
+          "basis": "derived",
+          "date": "1606-02-28",
+          "note": "Latitude from the pilot's journal; longitude worked out by us from his courses and leagues between identified places, the error spread along the way.",
+          "ref": "Leza, pilot's journal (Markham vol. 2), 28 February 1606"
+        },
+        {
           "lon": -161.083,
           "lat": -10.033,
           "basis": "gazetteer",
@@ -188,6 +412,222 @@
           "source": "wpr",
           "coordSource": "wikidata",
           "stop": true
+        },
+        {
+          "lon": -162.887,
+          "lat": -10.5,
+          "basis": "derived",
+          "date": "1606-03-05",
+          "note": "Latitude from the pilot's journal; longitude worked out by us from his courses and leagues between identified places, the error spread along the way.",
+          "ref": "Leza, pilot's journal (Markham vol. 2), 5 March 1606"
+        },
+        {
+          "lon": -163.979,
+          "lat": -10.333,
+          "basis": "derived",
+          "date": "1606-03-06",
+          "note": "Latitude from the pilot's journal; longitude worked out by us from his courses and leagues between identified places, the error spread along the way.",
+          "ref": "Leza, pilot's journal (Markham vol. 2), 6 March 1606"
+        },
+        {
+          "lon": -165.783,
+          "lat": -10.333,
+          "basis": "derived",
+          "date": "1606-03-07",
+          "note": "Latitude from the pilot's journal; longitude worked out by us from his courses and leagues between identified places, the error spread along the way.",
+          "ref": "Leza, pilot's journal (Markham vol. 2), 7 March 1606"
+        },
+        {
+          "lon": -166.875,
+          "lat": -10.333,
+          "basis": "derived",
+          "date": "1606-03-08",
+          "note": "Latitude from the pilot's journal; longitude worked out by us from his courses and leagues between identified places, the error spread along the way.",
+          "ref": "Leza, pilot's journal (Markham vol. 2), 8 March 1606"
+        },
+        {
+          "lon": -169.25,
+          "lat": -10.333,
+          "basis": "derived",
+          "date": "1606-03-10",
+          "note": "Latitude from the pilot's journal; longitude worked out by us from his courses and leagues between identified places, the error spread along the way.",
+          "ref": "Leza, pilot's journal (Markham vol. 2), 10 March 1606"
+        },
+        {
+          "lon": -170.555,
+          "lat": -10.333,
+          "basis": "derived",
+          "date": "1606-03-11",
+          "note": "Latitude from the pilot's journal; longitude worked out by us from his courses and leagues between identified places, the error spread along the way.",
+          "ref": "Leza, pilot's journal (Markham vol. 2), 11 March 1606"
+        },
+        {
+          "lon": -173.429,
+          "lat": -10.5,
+          "basis": "derived",
+          "date": "1606-03-13",
+          "note": "Latitude from the pilot's journal; longitude worked out by us from his courses and leagues between identified places, the error spread along the way.",
+          "ref": "Leza, pilot's journal (Markham vol. 2), 13 March 1606"
+        },
+        {
+          "lon": -174.521,
+          "lat": -10.25,
+          "basis": "derived",
+          "date": "1606-03-14",
+          "note": "Latitude from the pilot's journal; longitude worked out by us from his courses and leagues between identified places, the error spread along the way.",
+          "ref": "Leza, pilot's journal (Markham vol. 2), 14 March 1606"
+        },
+        {
+          "lon": -175.257,
+          "lat": -10.333,
+          "basis": "derived",
+          "date": "1606-03-15",
+          "note": "Latitude from the pilot's journal; longitude worked out by us from his courses and leagues between identified places, the error spread along the way.",
+          "ref": "Leza, pilot's journal (Markham vol. 2), 15 March 1606"
+        },
+        {
+          "lon": -176.348,
+          "lat": -10.25,
+          "basis": "derived",
+          "date": "1606-03-17",
+          "note": "Latitude from the pilot's journal; longitude worked out by us from his courses and leagues between identified places, the error spread along the way.",
+          "ref": "Leza, pilot's journal (Markham vol. 2), 17 March 1606"
+        },
+        {
+          "lon": -179.79,
+          "lat": -10.167,
+          "basis": "derived",
+          "date": "1606-03-20",
+          "note": "Latitude from the pilot's journal; longitude worked out by us from his courses and leagues between identified places, the error spread along the way.",
+          "ref": "Leza, pilot's journal (Markham vol. 2), 20 March 1606"
+        },
+        {
+          "lon": 179.831,
+          "lat": -10.5,
+          "basis": "derived",
+          "date": "1606-03-21",
+          "note": "Latitude from the pilot's journal; longitude worked out by us from his courses and leagues between identified places, the error spread along the way.",
+          "ref": "Leza, pilot's journal (Markham vol. 2), 21 March 1606"
+        },
+        {
+          "lon": 179.238,
+          "lat": -10,
+          "basis": "derived",
+          "date": "1606-03-22",
+          "note": "Latitude from the pilot's journal; longitude worked out by us from his courses and leagues between identified places, the error spread along the way.",
+          "ref": "Leza, pilot's journal (Markham vol. 2), 22 March 1606"
+        },
+        {
+          "lon": 178.147,
+          "lat": -10.167,
+          "basis": "derived",
+          "date": "1606-03-23",
+          "note": "Latitude from the pilot's journal; longitude worked out by us from his courses and leagues between identified places, the error spread along the way.",
+          "ref": "Leza, pilot's journal (Markham vol. 2), 23 March 1606"
+        },
+        {
+          "lon": 177.554,
+          "lat": -10.333,
+          "basis": "derived",
+          "date": "1606-03-24",
+          "note": "Latitude from the pilot's journal; longitude worked out by us from his courses and leagues between identified places, the error spread along the way.",
+          "ref": "Leza, pilot's journal (Markham vol. 2), 24 March 1606"
+        },
+        {
+          "lon": 176.961,
+          "lat": -10.333,
+          "basis": "derived",
+          "date": "1606-03-25",
+          "note": "Latitude from the pilot's journal; longitude worked out by us from his courses and leagues between identified places, the error spread along the way.",
+          "ref": "Leza, pilot's journal (Markham vol. 2), 25 March 1606"
+        },
+        {
+          "lon": 175.656,
+          "lat": -10.333,
+          "basis": "derived",
+          "date": "1606-03-26",
+          "note": "Latitude from the pilot's journal; longitude worked out by us from his courses and leagues between identified places, the error spread along the way.",
+          "ref": "Leza, pilot's journal (Markham vol. 2), 26 March 1606"
+        },
+        {
+          "lon": 174.564,
+          "lat": -10.333,
+          "basis": "derived",
+          "date": "1606-03-27",
+          "note": "Latitude from the pilot's journal; longitude worked out by us from his courses and leagues between identified places, the error spread along the way.",
+          "ref": "Leza, pilot's journal (Markham vol. 2), 27 March 1606"
+        },
+        {
+          "lon": 173.045,
+          "lat": -10.333,
+          "basis": "derived",
+          "date": "1606-03-29",
+          "note": "Latitude from the pilot's journal; longitude worked out by us from his courses and leagues between identified places, the error spread along the way.",
+          "ref": "Leza, pilot's journal (Markham vol. 2), 29 March 1606"
+        },
+        {
+          "lon": 172.666,
+          "lat": -10.167,
+          "basis": "derived",
+          "date": "1606-03-30",
+          "note": "Latitude from the pilot's journal; longitude worked out by us from his courses and leagues between identified places, the error spread along the way.",
+          "ref": "Leza, pilot's journal (Markham vol. 2), 30 March 1606"
+        },
+        {
+          "lon": 171.788,
+          "lat": -10.5,
+          "basis": "derived",
+          "date": "1606-03-31",
+          "note": "Latitude from the pilot's journal; longitude worked out by us from his courses and leagues between identified places, the error spread along the way.",
+          "ref": "Leza, pilot's journal (Markham vol. 2), 31 March 1606"
+        },
+        {
+          "lon": 170.696,
+          "lat": -10.333,
+          "basis": "derived",
+          "date": "1606-04-01",
+          "note": "Latitude from the pilot's journal; longitude worked out by us from his courses and leagues between identified places, the error spread along the way.",
+          "ref": "Leza, pilot's journal (Markham vol. 2), 1 April 1606"
+        },
+        {
+          "lon": 170.377,
+          "lat": -10.75,
+          "basis": "derived",
+          "date": "1606-04-02",
+          "note": "Latitude from the pilot's journal; longitude worked out by us from his courses and leagues between identified places, the error spread along the way.",
+          "ref": "Leza, pilot's journal (Markham vol. 2), 2 April 1606"
+        },
+        {
+          "lon": 169.997,
+          "lat": -10.75,
+          "basis": "derived",
+          "date": "1606-04-04",
+          "note": "Latitude from the pilot's journal; longitude worked out by us from his courses and leagues between identified places, the error spread along the way.",
+          "ref": "Leza, pilot's journal (Markham vol. 2), 4 April 1606"
+        },
+        {
+          "lon": 169.618,
+          "lat": -10.833,
+          "basis": "derived",
+          "date": "1606-04-05",
+          "note": "Latitude from the pilot's journal; longitude worked out by us from his courses and leagues between identified places, the error spread along the way.",
+          "ref": "Leza, pilot's journal (Markham vol. 2), 5 April 1606"
+        },
+        {
+          "lon": 169.024,
+          "lat": -10.75,
+          "basis": "derived",
+          "date": "1606-04-06",
+          "note": "Latitude from the pilot's journal; longitude worked out by us from his courses and leagues between identified places, the error spread along the way.",
+          "ref": "Leza, pilot's journal (Markham vol. 2), 6 April 1606"
+        },
+        {
+          "lon": 168.342,
+          "lat": -10.75,
+          "basis": "derived",
+          "date": "1606-04-07",
+          "note": "Latitude from the pilot's journal; longitude worked out by us from his courses and leagues between identified places, the error spread along the way.",
+          "ref": "Leza, pilot's journal (Markham vol. 2), 7 April 1606"
         },
         {
           "lon": 167.179,
@@ -208,6 +648,14 @@
           "date": "1606-04-22",
           "ref": "Leza, pilot's journal (Markham vol. 2), 21-22 April; Torres to the King, Manila, 12 July 1607 (Markham vol. 2, p. 455-466)",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 168.721,
+          "lat": -14,
+          "basis": "derived",
+          "date": "1606-04-24",
+          "note": "Latitude from the pilot's journal; longitude worked out by us from his courses and leagues between identified places, the error spread along the way.",
+          "ref": "Leza, pilot's journal (Markham vol. 2), 24 April 1606"
         },
         {
           "lon": 168.038,
@@ -237,6 +685,11 @@
         {
           "lon": 167.513,
           "lat": -14.287,
+          "basis": "shaping"
+        },
+        {
+          "lon": 167.513,
+          "lat": -14.388,
           "basis": "shaping"
         },
         {
@@ -301,8 +754,16 @@
           "basis": "shaping"
         },
         {
-          "lon": 166.188,
-          "lat": -10.687,
+          "lon": 166.4,
+          "lat": -12,
+          "basis": "derived",
+          "date": "1606-06-13",
+          "note": "Latitude from the pilot's journal, after the wind had carried them north-west; longitude estimated by us.",
+          "ref": "Leza, pilot's journal (Markham vol. 2), 13 June 1606"
+        },
+        {
+          "lon": 165.5,
+          "lat": -11,
           "basis": "shaping"
         },
         {
@@ -312,6 +773,62 @@
           "date": "1606-06-21",
           "note": "Latitude of Santa Cruz, reached on 21 June with no land in sight. Longitude assumed close to Espiritu Santo and the Santa Cruz group; not measured.",
           "ref": "Leza, pilot's journal (Markham vol. 2), 21 June"
+        },
+        {
+          "lon": 166.069,
+          "lat": -4.833,
+          "basis": "derived",
+          "date": "1606-06-24",
+          "note": "Latitude from the pilot's journal; longitude worked out by us from his courses and leagues between identified places, the error spread along the way.",
+          "ref": "Leza, pilot's journal (Markham vol. 2), 24 June 1606"
+        },
+        {
+          "lon": 166.139,
+          "lat": -4,
+          "basis": "derived",
+          "date": "1606-06-25",
+          "note": "Latitude from the pilot's journal; longitude worked out by us from his courses and leagues between identified places, the error spread along the way.",
+          "ref": "Leza, pilot's journal (Markham vol. 2), 25 June 1606"
+        },
+        {
+          "lon": 166.775,
+          "lat": -2.333,
+          "basis": "derived",
+          "date": "1606-06-27",
+          "note": "Latitude from the pilot's journal; longitude worked out by us from his courses and leagues between identified places, the error spread along the way.",
+          "ref": "Leza, pilot's journal (Markham vol. 2), 27 June 1606"
+        },
+        {
+          "lon": 167.125,
+          "lat": -1.5,
+          "basis": "derived",
+          "date": "1606-07-01",
+          "note": "Latitude from the pilot's journal; longitude worked out by us from his courses and leagues between identified places, the error spread along the way.",
+          "ref": "Leza, pilot's journal (Markham vol. 2), 1 July 1606"
+        },
+        {
+          "lon": 167.531,
+          "lat": -0.5,
+          "basis": "derived",
+          "date": "1606-07-02",
+          "note": "Latitude from the pilot's journal; longitude worked out by us from his courses and leagues between identified places, the error spread along the way.",
+          "ref": "Leza, pilot's journal (Markham vol. 2), 2 July 1606"
+        },
+        {
+          "lon": 169.862,
+          "lat": 1.5,
+          "basis": "derived",
+          "date": "1606-07-05",
+          "note": "Latitude from the pilot's journal; longitude worked out by us from his courses and leagues between identified places, the error spread along the way.",
+          "ref": "Leza, pilot's journal (Markham vol. 2), 5 July 1606"
+        },
+        {
+          "lon": 171.201,
+          "lat": 2.25,
+          "basis": "derived",
+          "date": "1606-07-06",
+          "note": "Latitude from the pilot's journal; longitude worked out by us from his courses and leagues between identified places, the error spread along the way.",
+          "ref": "Leza, pilot's journal (Markham vol. 2), 6 July 1606"
         },
         {
           "lon": 172.826,
@@ -329,7 +846,7 @@
     {
       "id": "quiros-east",
       "mode": "sea",
-      "certainty": "conjectural",
+      "certainty": "approximate",
       "source": "markham",
       "waypoints": [
         {
@@ -343,6 +860,126 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 174.216,
+          "lat": 4,
+          "basis": "derived",
+          "date": "1606-07-11",
+          "note": "Latitude from the pilot's journal; longitude worked out by us from his courses and leagues between identified places, the error spread along the way.",
+          "ref": "Leza, pilot's journal (Markham vol. 2), 11 July 1606"
+        },
+        {
+          "lon": 174.954,
+          "lat": 5,
+          "basis": "derived",
+          "date": "1606-07-13",
+          "note": "Latitude from the pilot's journal; longitude worked out by us from his courses and leagues between identified places, the error spread along the way.",
+          "ref": "Leza, pilot's journal (Markham vol. 2), 13 July 1606"
+        },
+        {
+          "lon": 175.207,
+          "lat": 6.25,
+          "basis": "derived",
+          "date": "1606-07-16",
+          "note": "Latitude from the pilot's journal; longitude worked out by us from his courses and leagues between identified places, the error spread along the way.",
+          "ref": "Leza, pilot's journal (Markham vol. 2), 16 July 1606"
+        },
+        {
+          "lon": 174.691,
+          "lat": 7.5,
+          "basis": "derived",
+          "date": "1606-07-18",
+          "note": "Latitude from the pilot's journal; longitude worked out by us from his courses and leagues between identified places, the error spread along the way.",
+          "ref": "Leza, pilot's journal (Markham vol. 2), 18 July 1606"
+        },
+        {
+          "lon": 176.222,
+          "lat": 9,
+          "basis": "derived",
+          "date": "1606-07-20",
+          "note": "Latitude from the pilot's journal; longitude worked out by us from his courses and leagues between identified places, the error spread along the way.",
+          "ref": "Leza, pilot's journal (Markham vol. 2), 20 July 1606"
+        },
+        {
+          "lon": 173.193,
+          "lat": 13.5,
+          "basis": "derived",
+          "date": "1606-07-23",
+          "note": "Latitude from the pilot's journal; longitude worked out by us from his courses and leagues between identified places, the error spread along the way.",
+          "ref": "Leza, pilot's journal (Markham vol. 2), 23 July 1606"
+        },
+        {
+          "lon": 172.855,
+          "lat": 15.167,
+          "basis": "derived",
+          "date": "1606-07-24",
+          "note": "Latitude from the pilot's journal; longitude worked out by us from his courses and leagues between identified places, the error spread along the way.",
+          "ref": "Leza, pilot's journal (Markham vol. 2), 24 July 1606"
+        },
+        {
+          "lon": 172.273,
+          "lat": 18,
+          "basis": "derived",
+          "date": "1606-07-26",
+          "note": "Latitude from the pilot's journal; longitude worked out by us from his courses and leagues between identified places, the error spread along the way.",
+          "ref": "Leza, pilot's journal (Markham vol. 2), 26 July 1606"
+        },
+        {
+          "lon": 171.1,
+          "lat": 20,
+          "basis": "derived",
+          "date": "1606-07-28",
+          "note": "Latitude from the pilot's journal; longitude worked out by us from his courses and leagues between identified places, the error spread along the way.",
+          "ref": "Leza, pilot's journal (Markham vol. 2), 28 July 1606"
+        },
+        {
+          "lon": 171.101,
+          "lat": 21.5,
+          "basis": "derived",
+          "date": "1606-07-30",
+          "note": "Latitude from the pilot's journal; longitude worked out by us from his courses and leagues between identified places, the error spread along the way.",
+          "ref": "Leza, pilot's journal (Markham vol. 2), 30 July 1606"
+        },
+        {
+          "lon": 171.102,
+          "lat": 25.75,
+          "basis": "derived",
+          "date": "1606-08-03",
+          "note": "Latitude from the pilot's journal; longitude worked out by us from his courses and leagues between identified places, the error spread along the way.",
+          "ref": "Leza, pilot's journal (Markham vol. 2), 3 August 1606"
+        },
+        {
+          "lon": 171.103,
+          "lat": 29.5,
+          "basis": "derived",
+          "date": "1606-08-05",
+          "note": "Latitude from the pilot's journal; longitude worked out by us from his courses and leagues between identified places, the error spread along the way.",
+          "ref": "Leza, pilot's journal (Markham vol. 2), 5 August 1606"
+        },
+        {
+          "lon": 172.856,
+          "lat": 31,
+          "basis": "derived",
+          "date": "1606-08-07",
+          "note": "Latitude from the pilot's journal; longitude worked out by us from his courses and leagues between identified places, the error spread along the way.",
+          "ref": "Leza, pilot's journal (Markham vol. 2), 7 August 1606"
+        },
+        {
+          "lon": 173.194,
+          "lat": 31,
+          "basis": "derived",
+          "date": "1606-08-08",
+          "note": "Latitude from the pilot's journal; longitude worked out by us from his courses and leagues between identified places, the error spread along the way.",
+          "ref": "Leza, pilot's journal (Markham vol. 2), 8 August 1606"
+        },
+        {
+          "lon": 176.404,
+          "lat": 35,
+          "basis": "derived",
+          "date": "1606-08-15",
+          "note": "Latitude from the pilot's journal; longitude worked out by us from his courses and leagues between identified places, the error spread along the way.",
+          "ref": "Leza, pilot's journal (Markham vol. 2), 15 August 1606"
+        },
+        {
           "lon": 178,
           "lat": 38,
           "basis": "derived",
@@ -352,12 +989,108 @@
           "ref": "Leza, pilot's journal (Markham vol. 2), 19 August and the closing note"
         },
         {
-          "lon": -167,
+          "lon": 178.988,
           "lat": 38,
           "basis": "derived",
-          "date": "1606-09-04",
-          "note": "Latitude from the journal. Longitude from the pilot's own reckoning of 700 leagues to the coast of New Spain; not measured.",
-          "ref": "Leza, pilot's journal (Markham vol. 2), 23 August to 5 September and the closing note"
+          "date": "1606-08-20",
+          "note": "Latitude from the pilot's journal; longitude worked out by us from his courses and leagues between identified places, the error spread along the way.",
+          "ref": "Leza, pilot's journal (Markham vol. 2), 20 August 1606"
+        },
+        {
+          "lon": -175.066,
+          "lat": 38,
+          "basis": "derived",
+          "date": "1606-08-23",
+          "note": "Latitude from the pilot's journal; longitude worked out by us from his courses and leagues between identified places, the error spread along the way.",
+          "ref": "Leza, pilot's journal (Markham vol. 2), 23 August 1606"
+        },
+        {
+          "lon": -168.47,
+          "lat": 38,
+          "basis": "derived",
+          "date": "1606-08-26",
+          "note": "Latitude from the pilot's journal; longitude worked out by us from his courses and leagues between identified places, the error spread along the way.",
+          "ref": "Leza, pilot's journal (Markham vol. 2), 26 August 1606"
+        },
+        {
+          "lon": -162.686,
+          "lat": 38,
+          "basis": "derived",
+          "date": "1606-08-30",
+          "note": "Latitude from the pilot's journal; longitude worked out by us from his courses and leagues between identified places, the error spread along the way.",
+          "ref": "Leza, pilot's journal (Markham vol. 2), 30 August 1606"
+        },
+        {
+          "lon": -161.454,
+          "lat": 38,
+          "basis": "derived",
+          "date": "1606-09-01",
+          "note": "Latitude from the pilot's journal; longitude worked out by us from his courses and leagues between identified places, the error spread along the way.",
+          "ref": "Leza, pilot's journal (Markham vol. 2), 1 September 1606"
+        },
+        {
+          "lon": -149.921,
+          "lat": 37.5,
+          "basis": "derived",
+          "date": "1606-09-05",
+          "note": "Latitude from the pilot's journal; longitude worked out by us from his courses and leagues between identified places, the error spread along the way.",
+          "ref": "Leza, pilot's journal (Markham vol. 2), 5 September 1606"
+        },
+        {
+          "lon": -142.183,
+          "lat": 37,
+          "basis": "derived",
+          "date": "1606-09-12",
+          "note": "Latitude from the pilot's journal; longitude worked out by us from his courses and leagues between identified places, the error spread along the way.",
+          "ref": "Leza, pilot's journal (Markham vol. 2), 12 September 1606"
+        },
+        {
+          "lon": -136.94,
+          "lat": 37.5,
+          "basis": "derived",
+          "date": "1606-09-14",
+          "note": "Latitude from the pilot's journal; longitude worked out by us from his courses and leagues between identified places, the error spread along the way.",
+          "ref": "Leza, pilot's journal (Markham vol. 2), 14 September 1606"
+        },
+        {
+          "lon": -130.497,
+          "lat": 36.833,
+          "basis": "derived",
+          "date": "1606-09-18",
+          "note": "Latitude from the pilot's journal; longitude worked out by us from his courses and leagues between identified places, the error spread along the way.",
+          "ref": "Leza, pilot's journal (Markham vol. 2), 18 September 1606"
+        },
+        {
+          "lon": -128.254,
+          "lat": 36.167,
+          "basis": "derived",
+          "date": "1606-09-19",
+          "note": "Latitude from the pilot's journal; longitude worked out by us from his courses and leagues between identified places, the error spread along the way.",
+          "ref": "Leza, pilot's journal (Markham vol. 2), 19 September 1606"
+        },
+        {
+          "lon": -126.052,
+          "lat": 35.5,
+          "basis": "derived",
+          "date": "1606-09-20",
+          "note": "Latitude from the pilot's journal; longitude worked out by us from his courses and leagues between identified places, the error spread along the way.",
+          "ref": "Leza, pilot's journal (Markham vol. 2), 20 September 1606"
+        },
+        {
+          "lon": -123.679,
+          "lat": 35.5,
+          "basis": "derived",
+          "date": "1606-09-21",
+          "note": "Latitude from the pilot's journal; longitude worked out by us from his courses and leagues between identified places, the error spread along the way.",
+          "ref": "Leza, pilot's journal (Markham vol. 2), 21 September 1606"
+        },
+        {
+          "lon": -122.283,
+          "lat": 34.667,
+          "basis": "derived",
+          "date": "1606-09-22",
+          "note": "Latitude from the pilot's journal; longitude worked out by us from his courses and leagues between identified places, the error spread along the way.",
+          "ref": "Leza, pilot's journal (Markham vol. 2), 22 September 1606"
         },
         {
           "lon": -120.9,
@@ -365,7 +1098,8 @@
           "basis": "derived",
           "place": "Off California",
           "note": "Land sighted at 34° N, 5 or 6 leagues off. Longitude taken from the modern Californian coast.",
-          "ref": "Leza, pilot's journal (Markham vol. 2), September, land in 34° N"
+          "ref": "Leza, pilot's journal (Markham vol. 2), September, land in 34° N",
+          "date": "1606-09-23"
         }
       ],
       "party": "Quirós"
@@ -382,7 +1116,16 @@
           "basis": "derived",
           "place": "Off California",
           "note": "Latitude from the journal; longitude from the modern coast.",
-          "ref": "Leza, pilot's journal (Markham vol. 2), September"
+          "ref": "Leza, pilot's journal (Markham vol. 2), September",
+          "date": "1606-09-23"
+        },
+        {
+          "lon": -120.2,
+          "lat": 33.5,
+          "basis": "derived",
+          "date": "1606-09-24",
+          "note": "Latitude of an island they passed on the landward side; longitude estimated by us from the south-east course.",
+          "ref": "Leza, pilot's journal (Markham vol. 2), after 23 September 1606"
         },
         {
           "lon": -115.7,

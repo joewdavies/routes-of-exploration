@@ -59,6 +59,14 @@
       "year": 1874
     },
     {
+      "id": "navarrete",
+      "title": "M. F. de Navarrete, Colección de los viages y descubrimientos, vol. 4: Francisco Albo's log, the Spanish text",
+      "url": "https://archive.org/details/coleccindelosv_04nava",
+      "licence": "Public domain",
+      "author": "Francisco Albo",
+      "year": 1837
+    },
+    {
       "id": "wp",
       "title": "Wikipedia: Magellan expedition (facts only, no text copied)",
       "url": "https://en.wikipedia.org/wiki/Magellan_expedition",
@@ -156,7 +164,7 @@
       "id": "atlantic",
       "mode": "sea",
       "certainty": "approximate",
-      "source": "stanley",
+      "source": "navarrete",
       "waypoints": [
         {
           "lon": -6.354,
@@ -189,7 +197,8 @@
           "basis": "gazetteer",
           "place": "Tenerife",
           "ref": "Pigafetta, Stanley 1874, first book",
-          "coordSource": "wikidata"
+          "coordSource": "wikidata",
+          "source": "stanley"
         },
         {
           "lon": -16.238,
@@ -213,15 +222,88 @@
           "place": "Off Cape St Augustine",
           "date": "1519-11-29",
           "note": "Placed just offshore: the log begins near this cape.",
-          "ref": "Albo's log, Stanley 1874, 29 November 1519"
+          "ref": "Albo's log, Stanley 1874, 29 November 1519",
+          "source": "stanley"
         },
         {
-          "lon": -39.3,
-          "lat": -19.98,
+          "lon": -34.746,
+          "lat": -8.983,
+          "basis": "derived",
+          "date": "1519-11-30",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 30 November 1519"
+        },
+        {
+          "lon": -35.367,
+          "lat": -11.067,
+          "basis": "derived",
+          "date": "1519-12-01",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 1 December 1519"
+        },
+        {
+          "lon": -35.945,
+          "lat": -13,
+          "basis": "derived",
+          "date": "1519-12-02",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 2 December 1519"
+        },
+        {
+          "lon": -36.538,
+          "lat": -14.967,
+          "basis": "derived",
+          "date": "1519-12-03",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 3 December 1519"
+        },
+        {
+          "lon": -36.926,
+          "lat": -16.283,
+          "basis": "derived",
+          "date": "1519-12-04",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 4 December 1519"
+        },
+        {
+          "lon": -37.378,
+          "lat": -17.217,
+          "basis": "derived",
+          "date": "1519-12-05",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 5 December 1519"
+        },
+        {
+          "lon": -37.973,
+          "lat": -18.417,
+          "basis": "derived",
+          "date": "1519-12-06",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 6 December 1519"
+        },
+        {
+          "lon": -39.191,
+          "lat": -18.95,
+          "basis": "derived",
+          "date": "1519-12-07",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 7 December 1519"
+        },
+        {
+          "lon": -39.977,
+          "lat": -19.983,
           "basis": "derived",
           "date": "1519-12-08",
-          "note": "Latitude from the log; longitude placed just off the coast.",
-          "ref": "Albo's log, Stanley 1874, 8 December"
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 8 December 1519"
+        },
+        {
+          "lon": -40.45,
+          "lat": -21.517,
+          "basis": "derived",
+          "date": "1519-12-09",
+          "note": "Latitude from Albo's log; longitude placed by us just off the coast.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 9 December 1519"
         },
         {
           "lon": -42.125,
@@ -239,7 +321,8 @@
           "basis": "gazetteer",
           "place": "Cape Frio",
           "ref": "Albo's log, Stanley 1874, December",
-          "coordSource": "wikidata"
+          "coordSource": "wikidata",
+          "source": "stanley"
         },
         {
           "lon": -42.012,
@@ -265,7 +348,8 @@
           "note": "Traded fish hooks and bells for food with the people there.",
           "ref": "Albo's log, Stanley 1874, 13-27 December",
           "coordSource": "wikidata",
-          "stop": true
+          "stop": true,
+          "source": "stanley"
         }
       ]
     },
@@ -273,7 +357,7 @@
       "id": "patagonia",
       "mode": "sea",
       "certainty": "approximate",
-      "source": "stanley",
+      "source": "navarrete",
       "waypoints": [
         {
           "lon": -43.206,
@@ -282,7 +366,8 @@
           "place": "Bay of Santa Lucia",
           "date": "1519-12-27",
           "ref": "Albo's log, Stanley 1874, 27 December",
-          "coordSource": "wikidata"
+          "coordSource": "wikidata",
+          "source": "stanley"
         },
         {
           "lon": -43.162,
@@ -290,13 +375,64 @@
           "basis": "shaping"
         },
         {
-          "lon": -54.213,
-          "lat": -34.812,
-          "basis": "shaping"
+          "lon": -47.4,
+          "lat": -25.217,
+          "basis": "derived",
+          "date": "1519-12-31",
+          "note": "Latitude from Albo's log; longitude placed by us just off the coast.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 31 December 1519"
         },
         {
-          "lon": -54.875,
-          "lat": -35.375,
+          "lon": -47.9,
+          "lat": -27.667,
+          "basis": "derived",
+          "date": "1520-01-01",
+          "note": "Latitude from Albo's log; longitude placed by us just off the coast.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 1 January 1520"
+        },
+        {
+          "lon": -47.8,
+          "lat": -27.483,
+          "basis": "derived",
+          "date": "1520-01-04",
+          "note": "Latitude from Albo's log; longitude placed by us just off the coast.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 4 January 1520"
+        },
+        {
+          "lon": -49.45,
+          "lat": -29.817,
+          "basis": "derived",
+          "date": "1520-01-05",
+          "note": "Latitude from Albo's log; longitude placed by us just off the coast.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 5 January 1520"
+        },
+        {
+          "lon": -50.15,
+          "lat": -31,
+          "basis": "derived",
+          "date": "1520-01-06",
+          "note": "Latitude from Albo's log; longitude placed by us just off the coast.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 6 January 1520"
+        },
+        {
+          "lon": -52,
+          "lat": -32.933,
+          "basis": "derived",
+          "date": "1520-01-07",
+          "note": "Latitude from Albo's log; longitude placed by us just off the coast.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 7 January 1520"
+        },
+        {
+          "lon": -53.35,
+          "lat": -34.5,
+          "basis": "derived",
+          "date": "1520-01-09",
+          "note": "Latitude from Albo's log; longitude placed by us just off the coast.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 9 January 1520"
+        },
+        {
+          "lon": -54.6,
+          "lat": -35.2,
           "basis": "shaping"
         },
         {
@@ -306,16 +442,110 @@
           "place": "Off Montevideo, River Plate",
           "date": "1520-01-10",
           "ref": "Albo's log, Stanley 1874, January 1520",
-          "coordSource": "wikidata"
+          "coordSource": "wikidata",
+          "source": "stanley"
         },
         {
-          "lon": -56.875,
-          "lat": -38.125,
+          "lon": -55.8,
+          "lat": -36.4,
           "basis": "shaping"
         },
         {
-          "lon": -63.875,
-          "lat": -41.625,
+          "lon": -57.3,
+          "lat": -38.5,
+          "basis": "derived",
+          "date": "1520-02-09",
+          "note": "Latitude from Albo's log; longitude placed by us just off the coast.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 9 February 1520"
+        },
+        {
+          "lon": -58.55,
+          "lat": -38.8,
+          "basis": "derived",
+          "date": "1520-02-10",
+          "note": "Latitude from Albo's log; longitude placed by us just off the coast.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 10 February 1520"
+        },
+        {
+          "lon": -58.5,
+          "lat": -38.783,
+          "basis": "derived",
+          "date": "1520-02-11",
+          "note": "Latitude from Albo's log; longitude placed by us just off the coast.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 11 February 1520"
+        },
+        {
+          "lon": -60.8,
+          "lat": -39.183,
+          "basis": "derived",
+          "date": "1520-02-14",
+          "note": "Latitude from Albo's log; longitude placed by us just off the coast.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 14 February 1520"
+        },
+        {
+          "lon": -61.1,
+          "lat": -39.317,
+          "basis": "derived",
+          "date": "1520-02-15",
+          "note": "Latitude from Albo's log; longitude placed by us just off the coast.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 15 February 1520"
+        },
+        {
+          "lon": -61.2,
+          "lat": -39.25,
+          "basis": "derived",
+          "date": "1520-02-18",
+          "note": "Latitude from Albo's log; longitude placed by us just off the coast.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 18 February 1520"
+        },
+        {
+          "lon": -61.05,
+          "lat": -39.333,
+          "basis": "derived",
+          "date": "1520-02-19",
+          "note": "Latitude from Albo's log; longitude placed by us just off the coast.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 19 February 1520"
+        },
+        {
+          "lon": -61.35,
+          "lat": -40.283,
+          "basis": "derived",
+          "date": "1520-02-20",
+          "note": "Latitude from Albo's log; longitude placed by us just off the coast.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 20 February 1520"
+        },
+        {
+          "lon": -62.8,
+          "lat": -42.067,
+          "basis": "derived",
+          "date": "1520-02-21",
+          "note": "Latitude from Albo's log; longitude placed by us just off the coast.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 21 February 1520"
+        },
+        {
+          "lon": -63,
+          "lat": -43.433,
+          "basis": "derived",
+          "date": "1520-02-22",
+          "note": "Latitude from Albo's log; longitude placed by us just off the coast.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 22 February 1520"
+        },
+        {
+          "lon": -63.35,
+          "lat": -43.05,
+          "basis": "derived",
+          "date": "1520-02-23",
+          "note": "Latitude from Albo's log; longitude placed by us just off the coast.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 23 February 1520"
+        },
+        {
+          "lon": -63,
+          "lat": -42.6,
+          "basis": "shaping"
+        },
+        {
+          "lon": -63.3,
+          "lat": -42.1,
           "basis": "shaping"
         },
         {
@@ -325,21 +555,67 @@
           "place": "Bay of St Matthias",
           "date": "1520-02-24",
           "ref": "Albo's log, Stanley 1874, 24 February",
-          "coordSource": "wikidata"
+          "coordSource": "wikidata",
+          "source": "stanley"
         },
         {
-          "lon": -63.588,
-          "lat": -42.312,
+          "lon": -63.35,
+          "lat": -42,
           "basis": "shaping"
         },
         {
-          "lon": -63.562,
-          "lat": -42.387,
+          "lon": -63.3,
+          "lat": -42.6,
           "basis": "shaping"
         },
         {
-          "lon": -63.562,
-          "lat": -42.712,
+          "lon": -63.3,
+          "lat": -42.9,
+          "basis": "shaping"
+        },
+        {
+          "lon": -64.25,
+          "lat": -43.45,
+          "basis": "derived",
+          "date": "1520-02-26",
+          "note": "Latitude from Albo's log; longitude placed by us just off the coast.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 26 February 1520"
+        },
+        {
+          "lon": -64.4,
+          "lat": -44,
+          "basis": "derived",
+          "date": "1520-02-27",
+          "note": "Latitude from Albo's log; longitude placed by us just off the coast.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 27 February 1520"
+        },
+        {
+          "lon": -64.45,
+          "lat": -44.35,
+          "basis": "derived",
+          "date": "1520-02-28",
+          "note": "Latitude from Albo's log; longitude placed by us just off the coast.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 28 February 1520"
+        },
+        {
+          "lon": -66.3,
+          "lat": -45.5,
+          "basis": "derived",
+          "date": "1520-02-29",
+          "note": "Latitude from Albo's log; longitude placed by us just off the coast.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 29 February 1520"
+        },
+        {
+          "lon": -65.9,
+          "lat": -47,
+          "basis": "derived",
+          "date": "1520-03-02",
+          "note": "Latitude from Albo's log; longitude placed by us just off the coast.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 2 March 1520"
+        },
+        {
+          "lon": -65.3,
+          "lat": -47,
           "basis": "shaping"
         },
         {
@@ -366,7 +642,8 @@
           "note": "Wintered here, where Magellan crushed a mutiny by some of his captains.",
           "ref": "Albo's log, Stanley 1874, 31 March - 24 August",
           "coordSource": "wikidata",
-          "stop": true
+          "stop": true,
+          "source": "stanley"
         },
         {
           "lon": -67.637,
@@ -395,12 +672,21 @@
           "place": "River Santa Cruz",
           "date": "1520-08-26",
           "ref": "Albo's log, Stanley 1874, 26 August - 18 October",
-          "coordSource": "wikidata"
+          "coordSource": "wikidata",
+          "source": "stanley"
         },
         {
           "lon": -68.387,
           "lat": -50.162,
           "basis": "shaping"
+        },
+        {
+          "lon": -68.55,
+          "lat": -50.667,
+          "basis": "derived",
+          "date": "1520-10-20",
+          "note": "Latitude from Albo's log; longitude placed by us just off the coast.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 20 October 1520"
         },
         {
           "lon": -68.354,
@@ -411,7 +697,8 @@
           "note": "Found the entrance to the strait.",
           "ref": "Albo's log, Stanley 1874, 21 October",
           "coordSource": "wikidata",
-          "stop": true
+          "stop": true,
+          "source": "stanley"
         },
         {
           "lon": -68.687,
@@ -424,7 +711,8 @@
           "basis": "gazetteer",
           "place": "First Narrows",
           "ref": "Albo's log, Stanley 1874, October",
-          "coordSource": "wikidata"
+          "coordSource": "wikidata",
+          "source": "stanley"
         },
         {
           "lon": -70.33,
@@ -432,7 +720,8 @@
           "basis": "gazetteer",
           "place": "Second Narrows",
           "ref": "Albo's log, Stanley 1874, October",
-          "coordSource": "wikidata"
+          "coordSource": "wikidata",
+          "source": "stanley"
         },
         {
           "lon": -70.362,
@@ -470,7 +759,8 @@
           "basis": "gazetteer",
           "place": "Southern part of the strait (Cape Froward)",
           "ref": "Albo's log, Stanley 1874, October-November",
-          "coordSource": "wikidata"
+          "coordSource": "wikidata",
+          "source": "stanley"
         },
         {
           "lon": -72.212,
@@ -525,7 +815,7 @@
       "id": "pacific",
       "mode": "sea",
       "certainty": "approximate",
-      "source": "stanley",
+      "source": "navarrete",
       "waypoints": [
         {
           "lon": -75.087,
@@ -543,281 +833,719 @@
           "basis": "derived",
           "date": "1520-12-01",
           "note": "Albo puts them in 48°S off the land that day; the longitude is our estimate, a little off the Chilean coast.",
-          "ref": "Albo's log, Stanley 1874, 1 December"
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 1 December 1520"
         },
         {
-          "lon": -77.875,
-          "lat": -32.875,
-          "basis": "shaping"
+          "lon": -76.116,
+          "lat": -47.25,
+          "basis": "derived",
+          "date": "1520-12-02",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 2 December 1520"
         },
         {
-          "lon": -77.77,
-          "lat": -30.67,
+          "lon": -77.372,
+          "lat": -46.5,
+          "basis": "derived",
+          "date": "1520-12-03",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 3 December 1520"
+        },
+        {
+          "lon": -79.013,
+          "lat": -45.5,
+          "basis": "derived",
+          "date": "1520-12-04",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 4 December 1520"
+        },
+        {
+          "lon": -79.427,
+          "lat": -44.25,
+          "basis": "derived",
+          "date": "1520-12-05",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 5 December 1520"
+        },
+        {
+          "lon": -78.991,
+          "lat": -44,
+          "basis": "derived",
+          "date": "1520-12-06",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 6 December 1520"
+        },
+        {
+          "lon": -78.406,
+          "lat": -43.667,
+          "basis": "derived",
+          "date": "1520-12-07",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 7 December 1520"
+        },
+        {
+          "lon": -78.09,
+          "lat": -43.25,
+          "basis": "derived",
+          "date": "1520-12-08",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 8 December 1520"
+        },
+        {
+          "lon": -77.821,
+          "lat": -42.667,
+          "basis": "derived",
+          "date": "1520-12-09",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 9 December 1520"
+        },
+        {
+          "lon": -77.013,
+          "lat": -42.2,
+          "basis": "derived",
+          "date": "1520-12-10",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 10 December 1520"
+        },
+        {
+          "lon": -76.096,
+          "lat": -41.667,
+          "basis": "derived",
+          "date": "1520-12-11",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 11 December 1520"
+        },
+        {
+          "lon": -75.387,
+          "lat": -41.25,
+          "basis": "derived",
+          "date": "1520-12-12",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 12 December 1520"
+        },
+        {
+          "lon": -74.445,
+          "lat": -40,
+          "basis": "derived",
+          "date": "1520-12-13",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 13 December 1520"
+        },
+        {
+          "lon": -74.464,
+          "lat": -38.75,
+          "basis": "derived",
+          "date": "1520-12-14",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 14 December 1520"
+        },
+        {
+          "lon": -74.317,
+          "lat": -38,
+          "basis": "derived",
+          "date": "1520-12-15",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 15 December 1520"
+        },
+        {
+          "lon": -74.758,
+          "lat": -36.5,
+          "basis": "derived",
+          "date": "1520-12-16",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 16 December 1520"
+        },
+        {
+          "lon": -76.627,
+          "lat": -34.5,
+          "basis": "derived",
+          "date": "1520-12-17",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 17 December 1520"
+        },
+        {
+          "lon": -77.183,
+          "lat": -32.5,
+          "basis": "derived",
+          "date": "1520-12-18",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 18 December 1520"
+        },
+        {
+          "lon": -78.2,
+          "lat": -31.75,
+          "basis": "derived",
+          "date": "1520-12-20",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 20 December 1520"
+        },
+        {
+          "lon": -79.646,
+          "lat": -30.667,
           "basis": "derived",
           "date": "1520-12-21",
-          "note": "Latitude from Albo's log. His longitudes are unreliable, so the longitude is our estimate from his daily courses and latitudes, stretched to end at Guam.",
-          "ref": "Albo's log, Stanley 1874, 21 December"
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 21 December 1520"
         },
         {
-          "lon": -80.25,
-          "lat": -30.67,
+          "lon": -82.234,
+          "lat": -30.667,
           "basis": "derived",
           "date": "1520-12-22",
-          "note": "Latitude from Albo's log. His longitudes are unreliable, so the longitude is our estimate from his daily courses and latitudes, stretched to end at Guam.",
-          "ref": "Albo's log, Stanley 1874, 22 December"
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 22 December 1520"
         },
         {
-          "lon": -82.59,
+          "lon": -84.665,
           "lat": -30,
           "basis": "derived",
           "date": "1520-12-23",
-          "note": "Latitude from Albo's log. His longitudes are unreliable, so the longitude is our estimate from his daily courses and latitudes, stretched to end at Guam.",
-          "ref": "Albo's log, Stanley 1874, 23 December"
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 23 December 1520"
         },
         {
-          "lon": -87.22,
+          "lon": -87.085,
+          "lat": -29.75,
+          "basis": "derived",
+          "date": "1520-12-24",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 24 December 1520"
+        },
+        {
+          "lon": -89.499,
           "lat": -29.5,
           "basis": "derived",
           "date": "1520-12-25",
-          "note": "Latitude from Albo's log. His longitudes are unreliable, so the longitude is our estimate from his daily courses and latitudes, stretched to end at Guam.",
-          "ref": "Albo's log, Stanley 1874, 25 December"
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 25 December 1520"
         },
         {
-          "lon": -92.36,
-          "lat": -26.75,
+          "lon": -90.966,
+          "lat": -28.75,
+          "basis": "derived",
+          "date": "1520-12-26",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 26 December 1520"
+        },
+        {
+          "lon": -93.057,
+          "lat": -27.667,
+          "basis": "derived",
+          "date": "1520-12-27",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 27 December 1520"
+        },
+        {
+          "lon": -94.972,
+          "lat": -26.667,
           "basis": "derived",
           "date": "1520-12-28",
-          "note": "Latitude from Albo's log. His longitudes are unreliable, so the longitude is our estimate from his daily courses and latitudes, stretched to end at Guam.",
-          "ref": "Albo's log, Stanley 1874, 28 December"
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 28 December 1520"
         },
         {
-          "lon": -100.02,
+          "lon": -97.317,
+          "lat": -26.333,
+          "basis": "derived",
+          "date": "1520-12-29",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 29 December 1520"
+        },
+        {
+          "lon": -98.379,
+          "lat": -25.5,
+          "basis": "derived",
+          "date": "1520-12-31",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 31 December 1520"
+        },
+        {
+          "lon": -100.842,
           "lat": -25,
           "basis": "derived",
           "date": "1521-01-01",
-          "note": "Latitude from Albo's log. His longitudes are unreliable, so the longitude is our estimate from his daily courses and latitudes, stretched to end at Guam.",
-          "ref": "Albo's log, Stanley 1874, 1 January"
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 1 January 1521"
         },
         {
-          "lon": -102.37,
+          "lon": -103.149,
           "lat": -24,
           "basis": "derived",
           "date": "1521-01-02",
-          "note": "Latitude from Albo's log. His longitudes are unreliable, so the longitude is our estimate from his daily courses and latitudes, stretched to end at Guam.",
-          "ref": "Albo's log, Stanley 1874, 2 January"
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 2 January 1521"
         },
         {
-          "lon": -105.45,
+          "lon": -104.089,
+          "lat": -23.5,
+          "basis": "derived",
+          "date": "1521-01-03",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 3 January 1521"
+        },
+        {
+          "lon": -106.365,
           "lat": -22,
           "basis": "derived",
           "date": "1521-01-04",
-          "note": "Latitude from Albo's log. His longitudes are unreliable, so the longitude is our estimate from his daily courses and latitudes, stretched to end at Guam.",
-          "ref": "Albo's log, Stanley 1874, 4 January"
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 4 January 1521"
         },
         {
-          "lon": -107.76,
+          "lon": -108.777,
           "lat": -23,
           "basis": "derived",
           "date": "1521-01-05",
-          "note": "Latitude from Albo's log. His longitudes are unreliable, so the longitude is our estimate from his daily courses and latitudes, stretched to end at Guam.",
-          "ref": "Albo's log, Stanley 1874, 5 January"
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 5 January 1521"
         },
         {
-          "lon": -110.07,
+          "lon": -111.188,
           "lat": -22,
           "basis": "derived",
           "date": "1521-01-06",
-          "note": "Latitude from Albo's log. His longitudes are unreliable, so the longitude is our estimate from his daily courses and latitudes, stretched to end at Guam.",
-          "ref": "Albo's log, Stanley 1874, 6 January"
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 6 January 1521"
         },
         {
-          "lon": -117.09,
+          "lon": -113.593,
           "lat": -22.25,
           "basis": "derived",
           "date": "1521-01-09",
-          "note": "Latitude from Albo's log. His longitudes are unreliable, so the longitude is our estimate from his daily courses and latitudes, stretched to end at Guam.",
-          "ref": "Albo's log, Stanley 1874, 9 January"
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 9 January 1521"
         },
         {
-          "lon": -124,
-          "lat": -21.5,
+          "lon": -115.997,
+          "lat": -22,
+          "basis": "derived",
+          "date": "1521-01-10",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 10 January 1521"
+        },
+        {
+          "lon": -118.398,
+          "lat": -21.75,
+          "basis": "derived",
+          "date": "1521-01-11",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 11 January 1521"
+        },
+        {
+          "lon": -120.793,
+          "lat": -21.333,
           "basis": "derived",
           "date": "1521-01-12",
-          "note": "Latitude from Albo's log. His longitudes are unreliable, so the longitude is our estimate from his daily courses and latitudes, stretched to end at Guam.",
-          "ref": "Albo's log, Stanley 1874, 12 January"
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 12 January 1521"
         },
         {
-          "lon": -126.29,
+          "lon": -123.182,
           "lat": -21,
           "basis": "derived",
           "date": "1521-01-13",
-          "note": "Latitude from Albo's log. His longitudes are unreliable, so the longitude is our estimate from his daily courses and latitudes, stretched to end at Guam.",
-          "ref": "Albo's log, Stanley 1874, 13 January"
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 13 January 1521"
         },
         {
-          "lon": -127.61,
-          "lat": -20.25,
+          "lon": -124.103,
+          "lat": -20.5,
           "basis": "derived",
           "date": "1521-01-14",
-          "note": "Latitude from Albo's log. His longitudes are unreliable, so the longitude is our estimate from his daily courses and latitudes, stretched to end at Guam.",
-          "ref": "Albo's log, Stanley 1874, 14 January"
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 14 January 1521"
         },
         {
-          "lon": -134.01,
-          "lat": -18.5,
+          "lon": -126.337,
+          "lat": -19.5,
+          "basis": "derived",
+          "date": "1521-01-15",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 15 January 1521"
+        },
+        {
+          "lon": -128.561,
+          "lat": -19,
+          "basis": "derived",
+          "date": "1521-01-16",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 16 January 1521"
+        },
+        {
+          "lon": -130.777,
+          "lat": -18.25,
           "basis": "derived",
           "date": "1521-01-17",
-          "note": "Latitude from Albo's log. His longitudes are unreliable, so the longitude is our estimate from his daily courses and latitudes, stretched to end at Guam.",
-          "ref": "Albo's log, Stanley 1874, 17 January"
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 17 January 1521"
         },
         {
-          "lon": -136.13,
+          "lon": -132.984,
           "lat": -17.5,
           "basis": "derived",
           "date": "1521-01-18",
-          "note": "Latitude from Albo's log. His longitudes are unreliable, so the longitude is our estimate from his daily courses and latitudes, stretched to end at Guam.",
-          "ref": "Albo's log, Stanley 1874, 18 January"
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 18 January 1521"
         },
         {
-          "lon": -140.41,
+          "lon": -135.205,
+          "lat": -16.25,
+          "basis": "derived",
+          "date": "1521-01-19",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 19 January 1521"
+        },
+        {
+          "lon": -137.413,
           "lat": -15,
           "basis": "derived",
           "date": "1521-01-20",
-          "note": "Latitude from Albo's log. His longitudes are unreliable, so the longitude is our estimate from his daily courses and latitudes, stretched to end at Guam.",
-          "ref": "Albo's log, Stanley 1874, 20 January"
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 20 January 1521"
         },
         {
-          "lon": -142.41,
+          "lon": -138.211,
+          "lat": -15.667,
+          "basis": "derived",
+          "date": "1521-01-21",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 21 January 1521"
+        },
+        {
+          "lon": -139.501,
           "lat": -16.75,
           "basis": "derived",
           "date": "1521-01-22",
-          "note": "Latitude from Albo's log. His longitudes are unreliable, so the longitude is our estimate from his daily courses and latitudes, stretched to end at Guam.",
-          "ref": "Albo's log, Stanley 1874, 22 January"
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 22 January 1521"
         },
         {
-          "lon": -143.962,
-          "lat": -16.687,
-          "basis": "shaping"
+          "lon": -141.826,
+          "lat": -16.5,
+          "basis": "derived",
+          "date": "1521-01-23",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 23 January 1521"
         },
         {
-          "lon": -146.87,
+          "lon": -144.149,
           "lat": -16.25,
           "basis": "derived",
           "date": "1521-01-24",
-          "note": "Latitude from Albo's log. His longitudes are unreliable, so the longitude is our estimate from his daily courses and latitudes, stretched to end at Guam.",
-          "ref": "Albo's log, Stanley 1874, 24 January, islet of San Pablo"
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way. The islet they named San Pablo.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 24 January 1521"
         },
         {
-          "lon": -149.26,
+          "lon": -145.045,
+          "lat": -15.75,
+          "basis": "derived",
+          "date": "1521-01-25",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 25 January 1521"
+        },
+        {
+          "lon": -145.794,
+          "lat": -15.333,
+          "basis": "derived",
+          "date": "1521-01-26",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 26 January 1521"
+        },
+        {
+          "lon": -146.395,
           "lat": -15,
           "basis": "derived",
           "date": "1521-01-27",
-          "note": "Latitude from Albo's log. His longitudes are unreliable, so the longitude is our estimate from his daily courses and latitudes, stretched to end at Guam.",
-          "ref": "Albo's log, Stanley 1874, 27 January"
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 27 January 1521"
         },
         {
-          "lon": -155.62,
+          "lon": -148.566,
+          "lat": -14.5,
+          "basis": "derived",
+          "date": "1521-01-28",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 28 January 1521"
+        },
+        {
+          "lon": -150.732,
+          "lat": -13.75,
+          "basis": "derived",
+          "date": "1521-01-29",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 29 January 1521"
+        },
+        {
+          "lon": -153.025,
           "lat": -13.5,
           "basis": "derived",
           "date": "1521-01-30",
-          "note": "Latitude from Albo's log. His longitudes are unreliable, so the longitude is our estimate from his daily courses and latitudes, stretched to end at Guam.",
-          "ref": "Albo's log, Stanley 1874, 30 January"
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 30 January 1521"
         },
         {
-          "lon": -160.36,
-          "lat": -10.67,
+          "lon": -155.316,
+          "lat": -13.333,
+          "basis": "derived",
+          "date": "1521-01-31",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 31 January 1521"
+        },
+        {
+          "lon": -155.721,
+          "lat": -13,
+          "basis": "derived",
+          "date": "1521-02-01",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 1 February 1521"
+        },
+        {
+          "lon": -156.317,
+          "lat": -12.5,
+          "basis": "derived",
+          "date": "1521-02-02",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 2 February 1521"
+        },
+        {
+          "lon": -157.201,
+          "lat": -11.75,
+          "basis": "derived",
+          "date": "1521-02-03",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 3 February 1521"
+        },
+        {
+          "lon": -158.464,
+          "lat": -10.667,
           "basis": "derived",
           "date": "1521-02-04",
-          "note": "Latitude from Albo's log. His longitudes are unreliable, so the longitude is our estimate from his daily courses and latitudes, stretched to end at Guam.",
-          "ref": "Albo's log, Stanley 1874, 4 February, Tiburones"
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way. Latitude of the island of sharks (Tiburones).",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 4 February 1521"
         },
         {
-          "lon": -167.2,
+          "lon": -159.246,
+          "lat": -10,
+          "basis": "derived",
+          "date": "1521-02-05",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 5 February 1521"
+        },
+        {
+          "lon": -160.123,
+          "lat": -9.25,
+          "basis": "derived",
+          "date": "1521-02-06",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 6 February 1521"
+        },
+        {
+          "lon": -160.806,
+          "lat": -8.667,
+          "basis": "derived",
+          "date": "1521-02-07",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 7 February 1521"
+        },
+        {
+          "lon": -161.964,
+          "lat": -7.667,
+          "basis": "derived",
+          "date": "1521-02-08",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 8 February 1521"
+        },
+        {
+          "lon": -163.966,
+          "lat": -6.5,
+          "basis": "derived",
+          "date": "1521-02-09",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 9 February 1521"
+        },
+        {
+          "lon": -165.683,
           "lat": -5,
           "basis": "derived",
           "date": "1521-02-10",
-          "note": "Latitude from Albo's log. His longitudes are unreliable, so the longitude is our estimate from his daily courses and latitudes, stretched to end at Guam.",
-          "ref": "Albo's log, Stanley 1874, 10 February"
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 10 February 1521"
         },
         {
-          "lon": -174.55,
-          "lat": 1.67,
+          "lon": -169.651,
+          "lat": -1,
+          "basis": "derived",
+          "date": "1521-02-12",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 12 February 1521"
+        },
+        {
+          "lon": -171.36,
+          "lat": 0.5,
+          "basis": "derived",
+          "date": "1521-02-13",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 13 February 1521"
+        },
+        {
+          "lon": -171.943,
+          "lat": 1,
+          "basis": "derived",
+          "date": "1521-02-14",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 14 February 1521"
+        },
+        {
+          "lon": -172.807,
+          "lat": 1.75,
           "basis": "derived",
           "date": "1521-02-15",
-          "note": "Latitude from Albo's log. His longitudes are unreliable, so the longitude is our estimate from his daily courses and latitudes, stretched to end at Guam.",
-          "ref": "Albo's log, Stanley 1874, 15 February"
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 15 February 1521"
         },
         {
-          "lon": -176.57,
+          "lon": -174.909,
           "lat": 2.5,
           "basis": "derived",
           "date": "1521-02-16",
-          "note": "Latitude from Albo's log. His longitudes are unreliable, so the longitude is our estimate from his daily courses and latitudes, stretched to end at Guam.",
-          "ref": "Albo's log, Stanley 1874, 16 February"
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 16 February 1521"
         },
         {
-          "lon": 179.4,
+          "lon": -177.013,
+          "lat": 3.5,
+          "basis": "derived",
+          "date": "1521-02-17",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 17 February 1521"
+        },
+        {
+          "lon": -179.119,
           "lat": 5,
           "basis": "derived",
           "date": "1521-02-18",
-          "note": "Latitude from Albo's log. His longitudes are unreliable, so the longitude is our estimate from his daily courses and latitudes, stretched to end at Guam.",
-          "ref": "Albo's log, Stanley 1874, 18 February"
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 18 February 1521"
         },
         {
-          "lon": 173.32,
+          "lon": 178.77,
+          "lat": 5.75,
+          "basis": "derived",
+          "date": "1521-02-19",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 19 February 1521"
+        },
+        {
+          "lon": 176.658,
+          "lat": 6.5,
+          "basis": "derived",
+          "date": "1521-02-20",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 20 February 1521"
+        },
+        {
+          "lon": 174.54,
           "lat": 8,
           "basis": "derived",
           "date": "1521-02-21",
-          "note": "Latitude from Albo's log. His longitudes are unreliable, so the longitude is our estimate from his daily courses and latitudes, stretched to end at Guam.",
-          "ref": "Albo's log, Stanley 1874, 21 February"
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 21 February 1521"
         },
         {
-          "lon": 171.28,
+          "lon": 172.415,
           "lat": 9.5,
           "basis": "derived",
           "date": "1521-02-22",
-          "note": "Latitude from Albo's log. His longitudes are unreliable, so the longitude is our estimate from his daily courses and latitudes, stretched to end at Guam.",
-          "ref": "Albo's log, Stanley 1874, 22 February"
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 22 February 1521"
         },
         {
-          "lon": 169.23,
+          "lon": 170.278,
           "lat": 11.5,
           "basis": "derived",
           "date": "1521-02-23",
-          "note": "Latitude from Albo's log. His longitudes are unreliable, so the longitude is our estimate from his daily courses and latitudes, stretched to end at Guam.",
-          "ref": "Albo's log, Stanley 1874, 23 February"
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 23 February 1521"
         },
         {
-          "lon": 164.86,
-          "lat": 12.25,
+          "lon": 168.002,
+          "lat": 12,
+          "basis": "derived",
+          "date": "1521-02-24",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 24 February 1521"
+        },
+        {
+          "lon": 165.722,
+          "lat": 12.333,
           "basis": "derived",
           "date": "1521-02-25",
-          "note": "Latitude from Albo's log. His longitudes are unreliable, so the longitude is our estimate from his daily courses and latitudes, stretched to end at Guam.",
-          "ref": "Albo's log, Stanley 1874, 25 February"
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 25 February 1521"
         },
         {
-          "lon": 160.41,
+          "lon": 163.398,
+          "lat": 12,
+          "basis": "derived",
+          "date": "1521-02-26",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 26 February 1521"
+        },
+        {
+          "lon": 161.075,
           "lat": 12,
           "basis": "derived",
           "date": "1521-02-27",
-          "note": "Latitude from Albo's log. His longitudes are unreliable, so the longitude is our estimate from his daily courses and latitudes, stretched to end at Guam.",
-          "ref": "Albo's log, Stanley 1874, 27 February"
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 27 February 1521"
         },
         {
-          "lon": 158.22,
+          "lon": 158.792,
           "lat": 13,
           "basis": "derived",
           "date": "1521-02-28",
-          "note": "Latitude from Albo's log. His longitudes are unreliable, so the longitude is our estimate from his daily courses and latitudes, stretched to end at Guam.",
-          "ref": "Albo's log, Stanley 1874, 28 February"
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 28 February 1521"
         },
         {
-          "lon": 147.04,
+          "lon": 156.461,
+          "lat": 13,
+          "basis": "derived",
+          "date": "1521-03-01",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 1 March 1521"
+        },
+        {
+          "lon": 154.129,
+          "lat": 13,
+          "basis": "derived",
+          "date": "1521-03-02",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 2 March 1521"
+        },
+        {
+          "lon": 151.797,
+          "lat": 13,
+          "basis": "derived",
+          "date": "1521-03-03",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 3 March 1521"
+        },
+        {
+          "lon": 149.466,
+          "lat": 13,
+          "basis": "derived",
+          "date": "1521-03-04",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 4 March 1521"
+        },
+        {
+          "lon": 147.134,
           "lat": 13,
           "basis": "derived",
           "date": "1521-03-05",
-          "note": "Latitude from Albo's log. His longitudes are unreliable, so the longitude is our estimate from his daily courses and latitudes, stretched to end at Guam.",
-          "ref": "Albo's log, Stanley 1874, 5 March"
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 5 March 1521"
         },
         {
           "lon": 144.837,
@@ -830,6 +1558,11 @@
           "basis": "shaping"
         },
         {
+          "lon": 144.788,
+          "lat": 13.588,
+          "basis": "shaping"
+        },
+        {
           "lon": 144.8,
           "lat": 13.5,
           "basis": "gazetteer",
@@ -838,7 +1571,8 @@
           "note": "After taking a ship's boat, islanders suffered a Spanish raid on their village.",
           "ref": "Albo's log, Stanley 1874, 6 March",
           "coordSource": "wikidata",
-          "stop": true
+          "stop": true,
+          "source": "stanley"
         }
       ]
     },
@@ -846,7 +1580,7 @@
       "id": "philippines",
       "mode": "sea",
       "certainty": "approximate",
-      "source": "stanley",
+      "source": "navarrete",
       "waypoints": [
         {
           "lon": 144.8,
@@ -855,12 +1589,66 @@
           "place": "Guam",
           "date": "1521-03-09",
           "ref": "Albo's log, Stanley 1874, 9 March",
-          "coordSource": "wikidata"
+          "coordSource": "wikidata",
+          "source": "stanley"
+        },
+        {
+          "lon": 144.788,
+          "lat": 13.537,
+          "basis": "shaping"
         },
         {
           "lon": 144.263,
           "lat": 13.513,
           "basis": "shaping"
+        },
+        {
+          "lon": 142.108,
+          "lat": 12.333,
+          "basis": "derived",
+          "date": "1521-03-10",
+          "note": "Latitude from Albo's log; longitude spaced evenly by us between Guam and Suluan, as he steered west by south.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 10 March 1521"
+        },
+        {
+          "lon": 139.416,
+          "lat": 12,
+          "basis": "derived",
+          "date": "1521-03-11",
+          "note": "Latitude from Albo's log; longitude spaced evenly by us between Guam and Suluan, as he steered west by south.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 11 March 1521"
+        },
+        {
+          "lon": 136.724,
+          "lat": 11.5,
+          "basis": "derived",
+          "date": "1521-03-12",
+          "note": "Latitude from Albo's log; longitude spaced evenly by us between Guam and Suluan, as he steered west by south.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 12 March 1521"
+        },
+        {
+          "lon": 134.032,
+          "lat": 11,
+          "basis": "derived",
+          "date": "1521-03-13",
+          "note": "Latitude from Albo's log; longitude spaced evenly by us between Guam and Suluan, as he steered west by south.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 13 March 1521"
+        },
+        {
+          "lon": 131.34,
+          "lat": 10.667,
+          "basis": "derived",
+          "date": "1521-03-14",
+          "note": "Latitude from Albo's log; longitude spaced evenly by us between Guam and Suluan, as he steered west by south.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 14 March 1521"
+        },
+        {
+          "lon": 128.648,
+          "lat": 10,
+          "basis": "derived",
+          "date": "1521-03-15",
+          "note": "Latitude from Albo's log; longitude spaced evenly by us between Guam and Suluan, as he steered west by south.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 15 March 1521"
         },
         {
           "lon": 125.956,
@@ -869,7 +1657,8 @@
           "place": "Suluan",
           "date": "1521-03-16",
           "ref": "Albo's log, Stanley 1874, 16 March",
-          "coordSource": "wikidata"
+          "coordSource": "wikidata",
+          "source": "stanley"
         },
         {
           "lon": 125.587,
@@ -897,7 +1686,8 @@
           "basis": "gazetteer",
           "place": "Mazaba (usually taken as Limasawa)",
           "ref": "Albo's log, Stanley 1874, March",
-          "coordSource": "wikidata"
+          "coordSource": "wikidata",
+          "source": "stanley"
         },
         {
           "lon": 124.038,
@@ -913,7 +1703,8 @@
           "note": "The ruler and many people were baptised.",
           "ref": "Pigafetta, Stanley 1874, 7 April",
           "coordSource": "wikidata",
-          "stop": true
+          "stop": true,
+          "source": "stanley"
         },
         {
           "lon": 123.967,
@@ -924,7 +1715,8 @@
           "note": "Magellan was killed attacking the island.",
           "ref": "Pigafetta, Stanley 1874, 27 April",
           "coordSource": "wikidata",
-          "stop": true
+          "stop": true,
+          "source": "stanley"
         }
       ]
     },
@@ -943,7 +1735,8 @@
           "note": "Enrique, denied his freedom, was accused of helping plan an attack that killed many officers.",
           "ref": "Pigafetta, Stanley 1874, 1 May",
           "coordSource": "wikidata",
-          "stop": true
+          "stop": true,
+          "source": "stanley"
         },
         {
           "lon": 123.7,
@@ -951,7 +1744,8 @@
           "basis": "derived",
           "place": "Off Bohol",
           "note": "Placed off the west side of Bohol, where the log says the ships anchored.",
-          "ref": "Albo's log, Stanley 1874, May"
+          "ref": "Albo's log, Stanley 1874, May",
+          "source": "stanley"
         },
         {
           "lon": 123.212,
@@ -979,7 +1773,8 @@
           "basis": "gazetteer",
           "place": "Palawan (Poluan)",
           "ref": "Albo's log, Stanley 1874, June",
-          "coordSource": "wikidata"
+          "coordSource": "wikidata",
+          "source": "stanley"
         },
         {
           "lon": 118.762,
@@ -1023,7 +1818,8 @@
           "place": "Brunei",
           "date": "1521-07",
           "ref": "Pigafetta, Stanley 1874, July",
-          "coordSource": "wikidata"
+          "coordSource": "wikidata",
+          "source": "stanley"
         },
         {
           "lon": 114.887,
@@ -1051,7 +1847,8 @@
           "basis": "gazetteer",
           "place": "Sarangani",
           "ref": "Albo's log, Stanley 1874, October",
-          "coordSource": "wikidata"
+          "coordSource": "wikidata",
+          "source": "stanley"
         },
         {
           "lon": 127.438,
@@ -1081,7 +1878,7 @@
       "id": "home",
       "mode": "sea",
       "certainty": "approximate",
-      "source": "stanley",
+      "source": "navarrete",
       "waypoints": [
         {
           "lon": 127.4,
@@ -1090,7 +1887,8 @@
           "place": "Tidore",
           "date": "1521-12-21",
           "ref": "Albo's log, Stanley 1874, 21 December",
-          "coordSource": "wikidata"
+          "coordSource": "wikidata",
+          "source": "stanley"
         },
         {
           "lon": 127.438,
@@ -1103,16 +1901,97 @@
           "basis": "shaping"
         },
         {
-          "lon": 125.9,
-          "lat": -3.4,
+          "lon": 127.1,
+          "lat": 0.2,
+          "basis": "shaping"
+        },
+        {
+          "lon": 127,
+          "lat": -1,
+          "basis": "shaping"
+        },
+        {
+          "lon": 126.8,
+          "lat": -2.4,
+          "basis": "shaping"
+        },
+        {
+          "lon": 127.5,
+          "lat": -3.2,
+          "basis": "shaping"
+        },
+        {
+          "lon": 127.462,
+          "lat": -3.312,
+          "basis": "shaping"
+        },
+        {
+          "lon": 127.6,
+          "lat": -3.85,
           "basis": "derived",
-          "place": "Off Buru",
-          "note": "Placed off the west end of Buru, which the log says they coasted.",
-          "ref": "Albo's log, Stanley 1874, December"
+          "date": "1521-12-29",
+          "note": "Latitude from Albo's log; placed by us off Ambon, which he says they were abreast of.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 29 December 1521"
+        },
+        {
+          "lon": 127.062,
+          "lat": -4.75,
+          "basis": "derived",
+          "date": "1522-01-01",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 1 January 1522"
+        },
+        {
+          "lon": 126.623,
+          "lat": -5.5,
+          "basis": "derived",
+          "date": "1522-01-02",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 2 January 1522"
+        },
+        {
+          "lon": 126.471,
+          "lat": -6.25,
+          "basis": "derived",
+          "date": "1522-01-03",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 3 January 1522"
+        },
+        {
+          "lon": 126.194,
+          "lat": -5.75,
+          "basis": "derived",
+          "date": "1522-01-04",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 4 January 1522"
+        },
+        {
+          "lon": 125.929,
+          "lat": -6.233,
+          "basis": "derived",
+          "date": "1522-01-05",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 5 January 1522"
+        },
+        {
+          "lon": 125.455,
+          "lat": -7.033,
+          "basis": "derived",
+          "date": "1522-01-06",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 6 January 1522"
+        },
+        {
+          "lon": 125.199,
+          "lat": -7.5,
+          "basis": "derived",
+          "date": "1522-01-07",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 7 January 1522"
         },
         {
           "lon": 124.738,
-          "lat": -8.187,
+          "lat": -8.138,
           "basis": "shaping"
         },
         {
@@ -1122,7 +2001,8 @@
           "place": "Malua (probably Alor)",
           "date": "1522-01-08",
           "ref": "Albo's log, Stanley 1874, 8 January 1522",
-          "coordSource": "wikidata"
+          "coordSource": "wikidata",
+          "source": "stanley"
         },
         {
           "lon": 124.788,
@@ -1135,7 +2015,8 @@
           "basis": "derived",
           "date": "1522-02-05",
           "note": "Albo gives 9°24′S on the north coast of Timor; longitude estimated by us.",
-          "ref": "Albo's log, Stanley 1874, 5 February 1522"
+          "ref": "Albo's log, Stanley 1874, 5 February 1522",
+          "source": "stanley"
         },
         {
           "lon": 123.663,
@@ -1153,15 +2034,16 @@
           "basis": "derived",
           "date": "1522-02-13",
           "note": "Albo gives 10°32′S off the western end of Timor, where they set course for the Cape; longitude estimated by us.",
-          "ref": "Albo's log, Stanley 1874, 13 February 1522"
+          "ref": "Albo's log, Stanley 1874, 13 February 1522",
+          "source": "stanley"
         }
       ]
     },
     {
-      "id": "unrecorded-cape",
+      "id": "indian",
       "mode": "sea",
-      "certainty": "conjectural",
-      "source": "stanley",
+      "certainty": "approximate",
+      "source": "navarrete",
       "waypoints": [
         {
           "lon": 123.45,
@@ -1169,7 +2051,8 @@
           "basis": "derived",
           "date": "1522-02-13",
           "note": "Albo gives 10°32′S off the western end of Timor, where they set course for the Cape; longitude estimated by us.",
-          "ref": "Albo's log, Stanley 1874, 13 February 1522"
+          "ref": "Albo's log, Stanley 1874, 13 February 1522",
+          "source": "stanley"
         },
         {
           "lon": 123.462,
@@ -1182,13 +2065,222 @@
           "basis": "shaping"
         },
         {
+          "lon": 122.086,
+          "lat": -11,
+          "basis": "derived",
+          "date": "1522-02-14",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 14 February 1522"
+        },
+        {
+          "lon": 120.719,
+          "lat": -11.883,
+          "basis": "derived",
+          "date": "1522-02-15",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 15 February 1522"
+        },
+        {
+          "lon": 119.348,
+          "lat": -12.517,
+          "basis": "derived",
+          "date": "1522-02-16",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 16 February 1522"
+        },
+        {
+          "lon": 117.974,
+          "lat": -13.067,
+          "basis": "derived",
+          "date": "1522-02-17",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 17 February 1522"
+        },
+        {
+          "lon": 116.596,
+          "lat": -13.667,
+          "basis": "derived",
+          "date": "1522-02-18",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 18 February 1522"
+        },
+        {
+          "lon": 114.513,
+          "lat": -14.5,
+          "basis": "derived",
+          "date": "1522-02-19",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 19 February 1522"
+        },
+        {
+          "lon": 112.542,
+          "lat": -15,
+          "basis": "derived",
+          "date": "1522-02-20",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 20 February 1522"
+        },
+        {
+          "lon": 110.209,
+          "lat": -16.2,
+          "basis": "derived",
+          "date": "1522-02-21",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 21 February 1522"
+        },
+        {
+          "lon": 107.862,
+          "lat": -17.25,
+          "basis": "derived",
+          "date": "1522-02-22",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 22 February 1522"
+        },
+        {
+          "lon": 106.217,
+          "lat": -18,
+          "basis": "derived",
+          "date": "1522-02-23",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 23 February 1522"
+        },
+        {
+          "lon": 104.565,
+          "lat": -18.833,
+          "basis": "derived",
+          "date": "1522-02-24",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 24 February 1522"
+        },
+        {
+          "lon": 103.136,
+          "lat": -21.667,
+          "basis": "derived",
+          "date": "1522-02-25",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 25 February 1522"
+        },
+        {
+          "lon": 101.688,
+          "lat": -22.667,
+          "basis": "derived",
+          "date": "1522-02-26",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 26 February 1522"
+        },
+        {
+          "lon": 100.219,
+          "lat": -25.45,
+          "basis": "derived",
+          "date": "1522-02-27",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 27 February 1522"
+        },
+        {
+          "lon": 98.731,
+          "lat": -25.667,
+          "basis": "derived",
+          "date": "1522-02-28",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 28 February 1522"
+        },
+        {
+          "lon": 97.239,
+          "lat": -26.333,
+          "basis": "derived",
+          "date": "1522-03-01",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way. The printed 16⅓° is taken as a misprint for 26⅓°.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 1 March 1522"
+        },
+        {
+          "lon": 95.247,
+          "lat": -27.333,
+          "basis": "derived",
+          "date": "1522-03-02",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 2 March 1522"
+        },
+        {
+          "lon": 93.715,
+          "lat": -30.333,
+          "basis": "derived",
+          "date": "1522-03-03",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 3 March 1522"
+        },
+        {
+          "lon": 92.053,
+          "lat": -31.35,
+          "basis": "derived",
+          "date": "1522-03-04",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 4 March 1522"
+        },
+        {
+          "lon": 89.811,
+          "lat": -32,
+          "basis": "derived",
+          "date": "1522-03-05",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 5 March 1522"
+        },
+        {
+          "lon": 86.401,
+          "lat": -33.333,
+          "basis": "derived",
+          "date": "1522-03-06",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 6 March 1522"
+        },
+        {
+          "lon": 84.79,
+          "lat": -33.6,
+          "basis": "derived",
+          "date": "1522-03-07",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 7 March 1522"
+        },
+        {
+          "lon": 83.171,
+          "lat": -34.333,
+          "basis": "derived",
+          "date": "1522-03-08",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 8 March 1522"
+        },
+        {
+          "lon": 81.392,
+          "lat": -35.867,
+          "basis": "derived",
+          "date": "1522-03-09",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 9 March 1522"
+        },
+        {
+          "lon": 81.11,
+          "lat": -35.717,
+          "basis": "derived",
+          "date": "1522-03-10",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 10 March 1522"
+        },
+        {
+          "lon": 79.345,
+          "lat": -36.367,
+          "basis": "derived",
+          "date": "1522-03-16",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 16 March 1522"
+        },
+        {
           "lon": 77.555,
           "lat": -37.826,
           "basis": "gazetteer",
           "place": "Amsterdam Island",
           "date": "1522-03-18",
           "ref": "Albo's log, Stanley 1874, 18 March",
-          "coordSource": "wikidata"
+          "coordSource": "wikidata",
+          "source": "stanley"
         }
       ]
     },
@@ -1196,7 +2288,7 @@
       "id": "cape",
       "mode": "sea",
       "certainty": "approximate",
-      "source": "stanley",
+      "source": "navarrete",
       "waypoints": [
         {
           "lon": 77.555,
@@ -1205,7 +2297,248 @@
           "place": "Amsterdam Island",
           "date": "1522-03-18",
           "ref": "Albo's log, Stanley 1874, 18 March",
-          "coordSource": "wikidata"
+          "coordSource": "wikidata",
+          "source": "stanley"
+        },
+        {
+          "lon": 76.786,
+          "lat": -36.3,
+          "basis": "derived",
+          "date": "1522-03-22",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 22 March 1522"
+        },
+        {
+          "lon": 75.958,
+          "lat": -36.65,
+          "basis": "derived",
+          "date": "1522-03-23",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 23 March 1522"
+        },
+        {
+          "lon": 73.881,
+          "lat": -36.4,
+          "basis": "derived",
+          "date": "1522-03-25",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 25 March 1522"
+        },
+        {
+          "lon": 71.807,
+          "lat": -36.367,
+          "basis": "derived",
+          "date": "1522-03-26",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 26 March 1522"
+        },
+        {
+          "lon": 69.779,
+          "lat": -36,
+          "basis": "derived",
+          "date": "1522-03-27",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 27 March 1522"
+        },
+        {
+          "lon": 67.423,
+          "lat": -35.667,
+          "basis": "derived",
+          "date": "1522-03-28",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 28 March 1522"
+        },
+        {
+          "lon": 65.37,
+          "lat": -35.5,
+          "basis": "derived",
+          "date": "1522-04-01",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 1 April 1522"
+        },
+        {
+          "lon": 63.07,
+          "lat": -37.4,
+          "basis": "derived",
+          "date": "1522-04-02",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 2 April 1522"
+        },
+        {
+          "lon": 62.512,
+          "lat": -37.533,
+          "basis": "derived",
+          "date": "1522-04-03",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 3 April 1522"
+        },
+        {
+          "lon": 61.252,
+          "lat": -37.4,
+          "basis": "derived",
+          "date": "1522-04-04",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 4 April 1522"
+        },
+        {
+          "lon": 59.3,
+          "lat": -38.167,
+          "basis": "derived",
+          "date": "1522-04-05",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 5 April 1522"
+        },
+        {
+          "lon": 57.166,
+          "lat": -38.967,
+          "basis": "derived",
+          "date": "1522-04-06",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 6 April 1522"
+        },
+        {
+          "lon": 55.163,
+          "lat": -40.3,
+          "basis": "derived",
+          "date": "1522-04-07",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 7 April 1522"
+        },
+        {
+          "lon": 52.985,
+          "lat": -39.633,
+          "basis": "derived",
+          "date": "1522-04-12",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 12 April 1522"
+        },
+        {
+          "lon": 50.811,
+          "lat": -40.05,
+          "basis": "derived",
+          "date": "1522-04-13",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 13 April 1522"
+        },
+        {
+          "lon": 48.665,
+          "lat": -40.5,
+          "basis": "derived",
+          "date": "1522-04-14",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 14 April 1522"
+        },
+        {
+          "lon": 46.471,
+          "lat": -40.4,
+          "basis": "derived",
+          "date": "1522-04-15",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 15 April 1522"
+        },
+        {
+          "lon": 45.502,
+          "lat": -39.333,
+          "basis": "derived",
+          "date": "1522-04-21",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 21 April 1522"
+        },
+        {
+          "lon": 44.71,
+          "lat": -38.5,
+          "basis": "derived",
+          "date": "1522-04-22",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 22 April 1522"
+        },
+        {
+          "lon": 44.172,
+          "lat": -37.5,
+          "basis": "derived",
+          "date": "1522-04-23",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 23 April 1522"
+        },
+        {
+          "lon": 44.176,
+          "lat": -36.867,
+          "basis": "derived",
+          "date": "1522-04-24",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 24 April 1522"
+        },
+        {
+          "lon": 42.297,
+          "lat": -37,
+          "basis": "derived",
+          "date": "1522-04-28",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 28 April 1522"
+        },
+        {
+          "lon": 40.251,
+          "lat": -36.717,
+          "basis": "derived",
+          "date": "1522-04-29",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 29 April 1522"
+        },
+        {
+          "lon": 38.212,
+          "lat": -36.45,
+          "basis": "derived",
+          "date": "1522-04-30",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 30 April 1522"
+        },
+        {
+          "lon": 36.518,
+          "lat": -36.333,
+          "basis": "derived",
+          "date": "1522-05-02",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 2 May 1522"
+        },
+        {
+          "lon": 34.602,
+          "lat": -36.5,
+          "basis": "derived",
+          "date": "1522-05-03",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 3 May 1522"
+        },
+        {
+          "lon": 33.453,
+          "lat": -36.5,
+          "basis": "derived",
+          "date": "1522-05-04",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 4 May 1522"
+        },
+        {
+          "lon": 32.221,
+          "lat": -35.817,
+          "basis": "derived",
+          "date": "1522-05-05",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 5 May 1522"
+        },
+        {
+          "lon": 30.958,
+          "lat": -35.5,
+          "basis": "derived",
+          "date": "1522-05-06",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 6 May 1522"
+        },
+        {
+          "lon": 29.142,
+          "lat": -33.967,
+          "basis": "derived",
+          "date": "1522-05-07",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 7 May 1522"
         },
         {
           "lon": 27.13,
@@ -1214,7 +2547,32 @@
           "place": "Off the Great Fish River",
           "date": "1522-05-08",
           "note": "Placed about eight leagues off the Great Fish River, as the log states.",
-          "ref": "Albo's log, Stanley 1874, 8 May"
+          "ref": "Albo's log, Stanley 1874, 8 May",
+          "source": "stanley"
+        },
+        {
+          "lon": 29,
+          "lat": -32.85,
+          "basis": "derived",
+          "date": "1522-05-11",
+          "note": "Latitude from Albo's log; placed by us about ten leagues out to sea beyond the Great Fish River, as he says.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 11 May 1522"
+        },
+        {
+          "lon": 26,
+          "lat": -33.967,
+          "basis": "derived",
+          "date": "1522-05-13",
+          "note": "Latitude from Albo's log; placed by us off Algoa Bay, which he says lay north of them.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 13 May 1522"
+        },
+        {
+          "lon": 20.1,
+          "lat": -35.583,
+          "basis": "derived",
+          "date": "1522-05-15",
+          "note": "Latitude from Albo's log; placed by us almost due south of Cape Agulhas, as he says.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 15 May 1522"
         },
         {
           "lon": 19.3,
@@ -1222,47 +2580,403 @@
           "basis": "derived",
           "date": "1522-05-16",
           "note": "Albo gives 35°39′S with the Cape of Good Hope twenty leagues off, east-south-east and west-north-west.",
-          "ref": "Albo's log, Stanley 1874, 16 May 1522"
+          "ref": "Albo's log, Stanley 1874, 16 May 1522",
+          "source": "stanley"
         },
         {
-          "lon": 18.875,
-          "lat": -34.875,
-          "basis": "shaping"
+          "lon": 19,
+          "lat": -35.05,
+          "basis": "derived",
+          "date": "1522-05-17",
+          "note": "Latitude from Albo's log; longitude from his bearing and ten leagues from the Cape.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 17 May 1522"
         },
         {
-          "lon": 18.472,
-          "lat": -34.358,
-          "basis": "gazetteer",
-          "place": "Cape of Good Hope",
+          "lon": 18.7,
+          "lat": -35.05,
+          "basis": "derived",
+          "date": "1522-05-18",
+          "note": "Latitude from Albo's log; longitude from his distance of eight leagues from the Cape.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 18 May 1522"
+        },
+        {
+          "lon": 17.2,
+          "lat": -34.8,
+          "basis": "derived",
           "date": "1522-05-19",
-          "ref": "Albo's log, Stanley 1874, May",
-          "coordSource": "wikidata"
+          "note": "Placed by us from the log: the Cape of Good Hope twenty leagues off, east-north-east.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 19 May 1522"
         }
       ]
     },
     {
-      "id": "unrecorded-north",
+      "id": "atlantic-home",
       "mode": "sea",
-      "certainty": "conjectural",
-      "source": "stanley",
+      "certainty": "approximate",
+      "source": "navarrete",
       "waypoints": [
         {
-          "lon": 18.472,
-          "lat": -34.358,
-          "basis": "gazetteer",
-          "place": "Cape of Good Hope",
-          "date": "1522-05",
-          "ref": "Albo's log, Stanley 1874, May",
-          "coordSource": "wikidata"
+          "lon": 17.2,
+          "lat": -34.8,
+          "basis": "derived",
+          "date": "1522-05-19",
+          "note": "Placed by us from the log: the Cape of Good Hope twenty leagues off, east-north-east.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 19 May 1522"
         },
         {
-          "lon": 18.387,
-          "lat": -34.362,
+          "lon": 15.828,
+          "lat": -33.4,
+          "basis": "derived",
+          "date": "1522-05-20",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 20 May 1522"
+        },
+        {
+          "lon": 14.429,
+          "lat": -31.95,
+          "basis": "derived",
+          "date": "1522-05-22",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 22 May 1522"
+        },
+        {
+          "lon": 13.087,
+          "lat": -30.6,
+          "basis": "derived",
+          "date": "1522-05-23",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 23 May 1522"
+        },
+        {
+          "lon": 10.819,
+          "lat": -28.183,
+          "basis": "derived",
+          "date": "1522-05-24",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 24 May 1522"
+        },
+        {
+          "lon": 9.52,
+          "lat": -26.05,
+          "basis": "derived",
+          "date": "1522-05-25",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 25 May 1522"
+        },
+        {
+          "lon": 6.714,
+          "lat": -22.933,
+          "basis": "derived",
+          "date": "1522-05-26",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 26 May 1522"
+        },
+        {
+          "lon": 4.775,
+          "lat": -18.5,
+          "basis": "derived",
+          "date": "1522-05-28",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 28 May 1522"
+        },
+        {
+          "lon": 3.563,
+          "lat": -16.333,
+          "basis": "derived",
+          "date": "1522-05-29",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 29 May 1522"
+        },
+        {
+          "lon": 2.029,
+          "lat": -14.333,
+          "basis": "derived",
+          "date": "1522-05-30",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 30 May 1522"
+        },
+        {
+          "lon": 0.509,
+          "lat": -12.5,
+          "basis": "derived",
+          "date": "1522-05-31",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 31 May 1522"
+        },
+        {
+          "lon": -0.829,
+          "lat": -10.75,
+          "basis": "derived",
+          "date": "1522-06-01",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 1 June 1522"
+        },
+        {
+          "lon": -2.021,
+          "lat": -9.3,
+          "basis": "derived",
+          "date": "1522-06-02",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 2 June 1522"
+        },
+        {
+          "lon": -3.097,
+          "lat": -7.983,
+          "basis": "derived",
+          "date": "1522-06-03",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 3 June 1522"
+        },
+        {
+          "lon": -5,
+          "lat": -5.667,
+          "basis": "derived",
+          "date": "1522-06-04",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 4 June 1522"
+        },
+        {
+          "lon": -6.123,
+          "lat": -4.283,
+          "basis": "derived",
+          "date": "1522-06-05",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 5 June 1522"
+        },
+        {
+          "lon": -6.8,
+          "lat": -2.233,
+          "basis": "derived",
+          "date": "1522-06-06",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 6 June 1522"
+        },
+        {
+          "lon": -7.438,
+          "lat": -1.033,
+          "basis": "derived",
+          "date": "1522-06-07",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 7 June 1522"
+        },
+        {
+          "lon": -8.387,
+          "lat": 0.733,
+          "basis": "derived",
+          "date": "1522-06-08",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 8 June 1522"
+        },
+        {
+          "lon": -9.2,
+          "lat": 2.25,
+          "basis": "derived",
+          "date": "1522-06-09",
+          "note": "Latitude from Albo's log; longitude from his bearing and distance (43 leagues) to Cape Palmas.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 9 June 1522"
+        },
+        {
+          "lon": -10.214,
+          "lat": 3.283,
+          "basis": "derived",
+          "date": "1522-06-10",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 10 June 1522"
+        },
+        {
+          "lon": -11.406,
+          "lat": 4.5,
+          "basis": "derived",
+          "date": "1522-06-11",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 11 June 1522"
+        },
+        {
+          "lon": -12.575,
+          "lat": 5.5,
+          "basis": "derived",
+          "date": "1522-06-12",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 12 June 1522"
+        },
+        {
+          "lon": -14.717,
+          "lat": 7.667,
+          "basis": "derived",
+          "date": "1522-06-13",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 13 June 1522"
+        },
+        {
+          "lon": -16.569,
+          "lat": 9.533,
+          "basis": "derived",
+          "date": "1522-06-14",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 14 June 1522"
+        },
+        {
+          "lon": -16.8,
+          "lat": 9.767,
+          "basis": "derived",
+          "date": "1522-06-15",
+          "note": "Latitude from Albo's log; placed by us just seaward of the shoals of the Rio Grande, as he says.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 15 June 1522"
+        },
+        {
+          "lon": -16.814,
+          "lat": 10.25,
+          "basis": "derived",
+          "date": "1522-06-16",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 16 June 1522"
+        },
+        {
+          "lon": -16.84,
+          "lat": 10.783,
+          "basis": "derived",
+          "date": "1522-06-17",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 17 June 1522"
+        },
+        {
+          "lon": -16.802,
+          "lat": 10.383,
+          "basis": "derived",
+          "date": "1522-06-19",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 19 June 1522"
+        },
+        {
+          "lon": -16.764,
+          "lat": 10.067,
+          "basis": "derived",
+          "date": "1522-06-20",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 20 June 1522"
+        },
+        {
+          "lon": -16.727,
+          "lat": 10.95,
+          "basis": "derived",
+          "date": "1522-06-22",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 22 June 1522"
+        },
+        {
+          "lon": -16.711,
+          "lat": 11.05,
+          "basis": "derived",
+          "date": "1522-06-24",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 24 June 1522"
+        },
+        {
+          "lon": -16.698,
+          "lat": 11.333,
+          "basis": "derived",
+          "date": "1522-06-25",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 25 June 1522"
+        },
+        {
+          "lon": -16.8,
+          "lat": 11.883,
+          "basis": "derived",
+          "date": "1522-06-26",
+          "note": "Latitude from Albo's log; longitude from his bearing on Cape Roxo.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 26 June 1522"
+        },
+        {
+          "lon": -16.812,
+          "lat": 12.05,
+          "basis": "derived",
+          "date": "1522-06-27",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 27 June 1522"
+        },
+        {
+          "lon": -16.812,
+          "lat": 12.662,
           "basis": "shaping"
         },
         {
-          "lon": -23.488,
-          "lat": 15.088,
+          "lon": -16.787,
+          "lat": 12.688,
+          "basis": "shaping"
+        },
+        {
+          "lon": -16.773,
+          "lat": 12.683,
+          "basis": "derived",
+          "date": "1522-06-28",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 28 June 1522"
+        },
+        {
+          "lon": -17.071,
+          "lat": 12.583,
+          "basis": "derived",
+          "date": "1522-06-29",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 29 June 1522"
+        },
+        {
+          "lon": -17.735,
+          "lat": 14.5,
+          "basis": "derived",
+          "date": "1522-07-02",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 2 July 1522"
+        },
+        {
+          "lon": -18.9,
+          "lat": 14.733,
+          "basis": "derived",
+          "date": "1522-07-03",
+          "note": "Latitude from Albo's log; longitude from his 24 leagues due west of Cape Verde.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 3 July 1522"
+        },
+        {
+          "lon": -19.117,
+          "lat": 14.583,
+          "basis": "derived",
+          "date": "1522-07-04",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 4 July 1522"
+        },
+        {
+          "lon": -20.553,
+          "lat": 14.783,
+          "basis": "derived",
+          "date": "1522-07-05",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 5 July 1522"
+        },
+        {
+          "lon": -21.962,
+          "lat": 14.867,
+          "basis": "derived",
+          "date": "1522-07-06",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 6 July 1522"
+        },
+        {
+          "lon": -23.399,
+          "lat": 14.783,
+          "basis": "derived",
+          "date": "1522-07-08",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way. The ship's dates were by now one day behind the calendar.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 8 July 1522"
+        },
+        {
+          "lon": -23.45,
+          "lat": 14.85,
+          "basis": "shaping"
+        },
+        {
+          "lon": -23.412,
+          "lat": 15.013,
           "basis": "shaping"
         },
         {
@@ -1280,8 +2994,8 @@
           "lat": 15.078,
           "basis": "gazetteer",
           "place": "Santiago, Cape Verde",
-          "date": "1522-07",
-          "ref": "Albo's log, Stanley 1874, July",
+          "date": "1522-07-09",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 9 July 1522",
           "coordSource": "wikidata"
         }
       ]
@@ -1290,7 +3004,7 @@
       "id": "north",
       "mode": "sea",
       "certainty": "approximate",
-      "source": "stanley",
+      "source": "navarrete",
       "waypoints": [
         {
           "lon": -23.625,
@@ -1301,7 +3015,8 @@
           "note": "Portuguese officials seized some of the starving men who went ashore.",
           "ref": "Albo's log, Stanley 1874, July",
           "coordSource": "wikidata",
-          "stop": true
+          "stop": true,
+          "source": "stanley"
         },
         {
           "lon": -23.562,
@@ -1309,9 +3024,408 @@
           "basis": "shaping"
         },
         {
-          "lon": -9.088,
-          "lat": 36.938,
+          "lon": -23.537,
+          "lat": 15.138,
           "basis": "shaping"
+        },
+        {
+          "lon": -23.412,
+          "lat": 15.013,
+          "basis": "shaping"
+        },
+        {
+          "lon": -23.412,
+          "lat": 14.987,
+          "basis": "shaping"
+        },
+        {
+          "lon": -23.512,
+          "lat": 14.888,
+          "basis": "shaping"
+        },
+        {
+          "lon": -24.153,
+          "lat": 14.233,
+          "basis": "derived",
+          "date": "1522-07-16",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 16 July 1522"
+        },
+        {
+          "lon": -25.092,
+          "lat": 14.267,
+          "basis": "derived",
+          "date": "1522-07-17",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 17 July 1522"
+        },
+        {
+          "lon": -25.275,
+          "lat": 14.5,
+          "basis": "derived",
+          "date": "1522-07-18",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 18 July 1522"
+        },
+        {
+          "lon": -25.708,
+          "lat": 15.067,
+          "basis": "derived",
+          "date": "1522-07-19",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 19 July 1522"
+        },
+        {
+          "lon": -25.953,
+          "lat": 15.333,
+          "basis": "derived",
+          "date": "1522-07-20",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 20 July 1522"
+        },
+        {
+          "lon": -26.157,
+          "lat": 15.583,
+          "basis": "derived",
+          "date": "1522-07-21",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 21 July 1522"
+        },
+        {
+          "lon": -26.338,
+          "lat": 16,
+          "basis": "derived",
+          "date": "1522-07-22",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 22 July 1522"
+        },
+        {
+          "lon": -26.79,
+          "lat": 18.1,
+          "basis": "derived",
+          "date": "1522-07-23",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 23 July 1522"
+        },
+        {
+          "lon": -26.9,
+          "lat": 19.567,
+          "basis": "derived",
+          "date": "1522-07-24",
+          "note": "Latitude from Albo's log; longitude from his bearing on the island of Santo Antão.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 24 July 1522"
+        },
+        {
+          "lon": -27.404,
+          "lat": 19.817,
+          "basis": "derived",
+          "date": "1522-07-25",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 25 July 1522"
+        },
+        {
+          "lon": -28.049,
+          "lat": 20.25,
+          "basis": "derived",
+          "date": "1522-07-26",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 26 July 1522"
+        },
+        {
+          "lon": -28.422,
+          "lat": 21.167,
+          "basis": "derived",
+          "date": "1522-07-27",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 27 July 1522"
+        },
+        {
+          "lon": -28.8,
+          "lat": 22.017,
+          "basis": "derived",
+          "date": "1522-07-28",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 28 July 1522"
+        },
+        {
+          "lon": -29.27,
+          "lat": 22.667,
+          "basis": "derived",
+          "date": "1522-07-29",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 29 July 1522"
+        },
+        {
+          "lon": -29.865,
+          "lat": 24.117,
+          "basis": "derived",
+          "date": "1522-07-30",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 30 July 1522"
+        },
+        {
+          "lon": -30.533,
+          "lat": 25.583,
+          "basis": "derived",
+          "date": "1522-07-31",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 31 July 1522"
+        },
+        {
+          "lon": -31.688,
+          "lat": 27.133,
+          "basis": "derived",
+          "date": "1522-08-01",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 1 August 1522"
+        },
+        {
+          "lon": -32.341,
+          "lat": 28,
+          "basis": "derived",
+          "date": "1522-08-02",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 2 August 1522"
+        },
+        {
+          "lon": -32.454,
+          "lat": 28.5,
+          "basis": "derived",
+          "date": "1522-08-03",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 3 August 1522"
+        },
+        {
+          "lon": -33,
+          "lat": 29.217,
+          "basis": "derived",
+          "date": "1522-08-04",
+          "note": "Latitude from Albo's log; longitude from his bearing on the peak of Pico.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 4 August 1522"
+        },
+        {
+          "lon": -33.469,
+          "lat": 29.917,
+          "basis": "derived",
+          "date": "1522-08-05",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 5 August 1522"
+        },
+        {
+          "lon": -33.712,
+          "lat": 31,
+          "basis": "derived",
+          "date": "1522-08-06",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 6 August 1522"
+        },
+        {
+          "lon": -33.312,
+          "lat": 32.1,
+          "basis": "derived",
+          "date": "1522-08-07",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 7 August 1522"
+        },
+        {
+          "lon": -33.912,
+          "lat": 32.95,
+          "basis": "derived",
+          "date": "1522-08-08",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 8 August 1522"
+        },
+        {
+          "lon": -33.247,
+          "lat": 33.133,
+          "basis": "derived",
+          "date": "1522-08-09",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 9 August 1522"
+        },
+        {
+          "lon": -33.392,
+          "lat": 33.75,
+          "basis": "derived",
+          "date": "1522-08-10",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 10 August 1522"
+        },
+        {
+          "lon": -33.041,
+          "lat": 34.667,
+          "basis": "derived",
+          "date": "1522-08-11",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 11 August 1522"
+        },
+        {
+          "lon": -32.2,
+          "lat": 35.817,
+          "basis": "derived",
+          "date": "1522-08-12",
+          "note": "Latitude from Albo's log; longitude from his bearing on Faial.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 12 August 1522"
+        },
+        {
+          "lon": -32.005,
+          "lat": 37.067,
+          "basis": "derived",
+          "date": "1522-08-13",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 13 August 1522"
+        },
+        {
+          "lon": -31.154,
+          "lat": 38.467,
+          "basis": "derived",
+          "date": "1522-08-14",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 14 August 1522"
+        },
+        {
+          "lon": -30.546,
+          "lat": 39.467,
+          "basis": "derived",
+          "date": "1522-08-15",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 15 August 1522"
+        },
+        {
+          "lon": -29.885,
+          "lat": 40.533,
+          "basis": "derived",
+          "date": "1522-08-16",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 16 August 1522"
+        },
+        {
+          "lon": -29.552,
+          "lat": 41.433,
+          "basis": "derived",
+          "date": "1522-08-17",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 17 August 1522"
+        },
+        {
+          "lon": -29.318,
+          "lat": 42.083,
+          "basis": "derived",
+          "date": "1522-08-18",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 18 August 1522"
+        },
+        {
+          "lon": -29.278,
+          "lat": 42.467,
+          "basis": "derived",
+          "date": "1522-08-19",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 19 August 1522"
+        },
+        {
+          "lon": -29.863,
+          "lat": 42.6,
+          "basis": "derived",
+          "date": "1522-08-20",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 20 August 1522"
+        },
+        {
+          "lon": -29.779,
+          "lat": 42,
+          "basis": "derived",
+          "date": "1522-08-22",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 22 August 1522"
+        },
+        {
+          "lon": -28.749,
+          "lat": 42.117,
+          "basis": "derived",
+          "date": "1522-08-23",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 23 August 1522"
+        },
+        {
+          "lon": -27.653,
+          "lat": 41.917,
+          "basis": "derived",
+          "date": "1522-08-24",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 24 August 1522"
+        },
+        {
+          "lon": -26.097,
+          "lat": 41.55,
+          "basis": "derived",
+          "date": "1522-08-25",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 25 August 1522"
+        },
+        {
+          "lon": -24.55,
+          "lat": 41.167,
+          "basis": "derived",
+          "date": "1522-08-26",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 26 August 1522"
+        },
+        {
+          "lon": -23.018,
+          "lat": 40.3,
+          "basis": "derived",
+          "date": "1522-08-27",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 27 August 1522"
+        },
+        {
+          "lon": -21.5,
+          "lat": 39.917,
+          "basis": "derived",
+          "date": "1522-08-28",
+          "note": "Latitude from Albo's log; longitude from his bearing on São Miguel.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 28 August 1522"
+        },
+        {
+          "lon": -19.099,
+          "lat": 39.283,
+          "basis": "derived",
+          "date": "1522-08-29",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 29 August 1522"
+        },
+        {
+          "lon": -16.998,
+          "lat": 38.667,
+          "basis": "derived",
+          "date": "1522-08-30",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 30 August 1522"
+        },
+        {
+          "lon": -14.8,
+          "lat": 37.233,
+          "basis": "derived",
+          "date": "1522-09-01",
+          "note": "Latitude from Albo's log; longitude from his 81 leagues to Cape St Vincent.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 1 September 1522"
+        },
+        {
+          "lon": -13.063,
+          "lat": 37.183,
+          "basis": "derived",
+          "date": "1522-09-02",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 2 September 1522"
+        },
+        {
+          "lon": -11.328,
+          "lat": 37.133,
+          "basis": "derived",
+          "date": "1522-09-03",
+          "note": "Latitude from Albo's log; longitude worked out by us from his courses and distances between known landfalls, the error spread along the way.",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 3 September 1522"
         },
         {
           "lon": -9.012,
@@ -1323,8 +3437,8 @@
           "lat": 37.025,
           "basis": "gazetteer",
           "place": "Cape St Vincent",
-          "date": "1522-09",
-          "ref": "Albo's log, Stanley 1874, September",
+          "date": "1522-09-04",
+          "ref": "Albo's log, Navarrete 1837, vol. 4, 4 September 1522",
           "coordSource": "wikidata"
         },
         {

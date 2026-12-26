@@ -65,6 +65,14 @@
       "year": 1821
     },
     {
+      "id": "kotz3",
+      "title": "A Voyage of Discovery into the South Sea and Beering's Straits, volume 3",
+      "url": "https://archive.org/details/voyageofdiscover03kotz",
+      "licence": "Public domain",
+      "author": "Otto von Kotzebue",
+      "year": 1821
+    },
+    {
       "id": "wikidata",
       "title": "Wikidata, coordinate locations (P625)",
       "url": "https://www.wikidata.org/",
@@ -107,6 +115,11 @@
         {
           "lon": 16.387,
           "lat": 56.213,
+          "basis": "shaping"
+        },
+        {
+          "lon": 14.088,
+          "lat": 55.363,
           "basis": "shaping"
         },
         {
@@ -632,7 +645,7 @@
       "id": "arctic",
       "mode": "sea",
       "certainty": "documented",
-      "source": "kotz",
+      "source": "kotz3",
       "waypoints": [
         {
           "lon": 158.65,
@@ -669,57 +682,143 @@
           "basis": "shaping"
         },
         {
-          "lon": 165.933,
-          "lat": 55.367,
+          "lon": 159.617,
+          "lat": 52.827,
           "basis": "logged",
-          "date": "1816-07",
-          "ref": "Kotzebue, A Voyage of Discovery, volume 1, off Bering Island"
+          "date": "1816-07-18",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 403"
         },
         {
-          "lon": -171.717,
-          "lat": 63,
+          "lon": 163.075,
+          "lat": 53.713,
           "basis": "logged",
-          "date": "1816-07",
-          "ref": "Kotzebue, A Voyage of Discovery, volume 1, west of St Lawrence Island"
+          "date": "1816-07-19",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 403"
         },
         {
-          "lon": -171.837,
-          "lat": 63.463,
+          "lon": 165.931,
+          "lat": 55.413,
+          "basis": "logged",
+          "date": "1816-07-20",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 403"
+        },
+        {
+          "lon": 169.861,
+          "lat": 56.876,
+          "basis": "logged",
+          "date": "1816-07-21",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 403"
+        },
+        {
+          "lon": 173.736,
+          "lat": 58.265,
+          "basis": "logged",
+          "date": "1816-07-22",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 403"
+        },
+        {
+          "lon": 176.946,
+          "lat": 59.538,
+          "basis": "logged",
+          "date": "1816-07-23",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 403"
+        },
+        {
+          "lon": -179.284,
+          "lat": 60.975,
+          "basis": "logged",
+          "date": "1816-07-24",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 403"
+        },
+        {
+          "lon": -174.61,
+          "lat": 62.188,
+          "basis": "logged",
+          "date": "1816-07-25",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 403"
+        },
+        {
+          "lon": -171.774,
+          "lat": 63.004,
+          "basis": "logged",
+          "date": "1816-07-26",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 403"
+        },
+        {
+          "lon": -172.803,
+          "lat": 63.255,
+          "basis": "logged",
+          "date": "1816-07-27",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 403"
+        },
+        {
+          "lon": -173.785,
+          "lat": 63.136,
+          "basis": "logged",
+          "date": "1816-07-28",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 403"
+        },
+        {
+          "lon": -173.297,
+          "lat": 64.101,
+          "basis": "logged",
+          "date": "1816-07-29",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 403"
+        },
+        {
+          "lon": -172.337,
+          "lat": 64.438,
           "basis": "shaping"
         },
         {
-          "lon": -171.862,
-          "lat": 63.537,
+          "lon": -171.082,
+          "lat": 65.461,
+          "basis": "logged",
+          "date": "1816-07-30",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 403"
+        },
+        {
+          "lon": -170.537,
+          "lat": 65.637,
           "basis": "shaping"
         },
         {
-          "lon": -171.787,
-          "lat": 63.688,
+          "lon": -169.712,
+          "lat": 66.038,
           "basis": "shaping"
         },
         {
-          "lon": -166.962,
-          "lat": 66.238,
-          "basis": "shaping"
-        },
-        {
-          "lon": -166.4,
-          "lat": 66.233,
+          "lon": -169.287,
+          "lat": 66.234,
           "basis": "logged",
           "date": "1816-07-31",
-          "ref": "Kotzebue, A Voyage of Discovery, volume 1, anchorage, 31 July"
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 403"
         },
         {
-          "lon": -164.833,
-          "lat": 66.7,
+          "lon": -164.795,
+          "lat": 66.632,
           "basis": "logged",
           "date": "1816-08-01",
-          "ref": "Kotzebue, A Voyage of Discovery, volume 1, anchorage, 1 August"
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 403"
         },
         {
-          "lon": -162.787,
-          "lat": 66.563,
+          "lon": -163.212,
+          "lat": 66.663,
           "basis": "shaping"
+        },
+        {
+          "lon": -162.683,
+          "lat": 66.588,
+          "basis": "logged",
+          "date": "1816-08-02",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 403"
+        },
+        {
+          "lon": -162.147,
+          "lat": 66.24,
+          "basis": "logged",
+          "date": "1816-08-03",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 403"
         },
         {
           "lon": -161.7,
@@ -732,11 +831,18 @@
           "stop": true
         },
         {
-          "lon": -163.683,
-          "lat": 66.283,
+          "lon": -163.338,
+          "lat": 66.258,
           "basis": "logged",
-          "date": "1816-08",
-          "ref": "Kotzebue, A Voyage of Discovery, volume 1, anchorage in the sound, August"
+          "date": "1816-08-11",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 403"
+        },
+        {
+          "lon": -163.733,
+          "lat": 66.278,
+          "basis": "logged",
+          "date": "1816-08-13",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 403"
         },
         {
           "lon": -163.637,
@@ -744,36 +850,264 @@
           "basis": "shaping"
         },
         {
-          "lon": -163.712,
-          "lat": 66.663,
+          "lon": -163.862,
+          "lat": 66.813,
           "basis": "shaping"
         },
         {
-          "lon": -167.387,
-          "lat": 66.387,
+          "lon": -163.944,
+          "lat": 66.813,
+          "basis": "logged",
+          "date": "1816-08-14",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 404"
+        },
+        {
+          "lon": -165.112,
+          "lat": 66.609,
+          "basis": "logged",
+          "date": "1816-08-15",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 404"
+        },
+        {
+          "lon": -166.349,
+          "lat": 66.65,
+          "basis": "logged",
+          "date": "1816-08-16",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 404"
+        },
+        {
+          "lon": -167.983,
+          "lat": 66.34,
+          "basis": "logged",
+          "date": "1816-08-17",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 404"
+        },
+        {
+          "lon": -169.8,
+          "lat": 66.3,
           "basis": "shaping"
         },
         {
-          "lon": -168.112,
-          "lat": 65.663,
+          "lon": -169.687,
+          "lat": 66.063,
           "basis": "shaping"
         },
         {
-          "lon": -168.112,
-          "lat": 65.637,
+          "lon": -169.737,
+          "lat": 66.012,
           "basis": "shaping"
         },
         {
-          "lon": -166.162,
-          "lat": 64.063,
+          "lon": -169.837,
+          "lat": 65.963,
           "basis": "shaping"
         },
         {
-          "lon": -169.883,
-          "lat": 59.7,
+          "lon": -170.187,
+          "lat": 65.963,
+          "basis": "shaping"
+        },
+        {
+          "lon": -170.212,
+          "lat": 65.988,
+          "basis": "shaping"
+        },
+        {
+          "lon": -170.287,
+          "lat": 66.063,
+          "basis": "shaping"
+        },
+        {
+          "lon": -170.318,
+          "lat": 66.068,
+          "basis": "logged",
+          "date": "1816-08-18",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 404"
+        },
+        {
+          "lon": -170.237,
+          "lat": 66.012,
+          "basis": "shaping"
+        },
+        {
+          "lon": -170.212,
+          "lat": 65.988,
+          "basis": "shaping"
+        },
+        {
+          "lon": -170.137,
+          "lat": 65.963,
+          "basis": "shaping"
+        },
+        {
+          "lon": -169.812,
+          "lat": 65.963,
+          "basis": "shaping"
+        },
+        {
+          "lon": -169.737,
+          "lat": 66.012,
+          "basis": "shaping"
+        },
+        {
+          "lon": -169.687,
+          "lat": 66.063,
+          "basis": "shaping"
+        },
+        {
+          "lon": -169.812,
+          "lat": 66.213,
+          "basis": "shaping"
+        },
+        {
+          "lon": -170.387,
+          "lat": 66.313,
+          "basis": "shaping"
+        },
+        {
+          "lon": -170.538,
+          "lat": 66.271,
+          "basis": "logged",
+          "date": "1816-08-19",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 404"
+        },
+        {
+          "lon": -170.112,
+          "lat": 66.313,
+          "basis": "shaping"
+        },
+        {
+          "lon": -170,
+          "lat": 66.25,
+          "basis": "shaping"
+        },
+        {
+          "lon": -169.35,
+          "lat": 66.05,
+          "basis": "shaping"
+        },
+        {
+          "lon": -169.6,
+          "lat": 65.75,
+          "basis": "shaping"
+        },
+        {
+          "lon": -171,
+          "lat": 65.5,
+          "basis": "shaping"
+        },
+        {
+          "lon": -171.087,
+          "lat": 65.613,
+          "basis": "shaping"
+        },
+        {
+          "lon": -171.287,
+          "lat": 65.738,
+          "basis": "shaping"
+        },
+        {
+          "lon": -171.495,
+          "lat": 65.636,
+          "basis": "logged",
+          "date": "1816-08-20",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 404"
+        },
+        {
+          "lon": -171.187,
+          "lat": 65.688,
+          "basis": "shaping"
+        },
+        {
+          "lon": -171.087,
+          "lat": 65.613,
+          "basis": "shaping"
+        },
+        {
+          "lon": -171.037,
+          "lat": 65.563,
+          "basis": "shaping"
+        },
+        {
+          "lon": -171.07,
+          "lat": 64.433,
+          "basis": "logged",
+          "date": "1816-08-30",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 404"
+        },
+        {
+          "lon": -172.2,
+          "lat": 63.6,
+          "basis": "shaping"
+        },
+        {
+          "lon": -171.2,
+          "lat": 62.95,
+          "basis": "shaping"
+        },
+        {
+          "lon": -169.837,
+          "lat": 63.113,
+          "basis": "shaping"
+        },
+        {
+          "lon": -169.668,
+          "lat": 63.218,
+          "basis": "logged",
+          "date": "1816-08-31",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 404"
+        },
+        {
+          "lon": -169.862,
+          "lat": 63.088,
+          "basis": "shaping"
+        },
+        {
+          "lon": -170.194,
+          "lat": 61.468,
+          "basis": "logged",
+          "date": "1816-09-01",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 404"
+        },
+        {
+          "lon": -172.083,
+          "lat": 59.704,
           "basis": "logged",
           "date": "1816-09-02",
-          "ref": "Kotzebue, A Voyage of Discovery, volume 1, 2 September"
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 404"
+        },
+        {
+          "lon": -172.295,
+          "lat": 58.246,
+          "basis": "logged",
+          "date": "1816-09-03",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 404"
+        },
+        {
+          "lon": -171.06,
+          "lat": 55.724,
+          "basis": "logged",
+          "date": "1816-09-04",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 404"
+        },
+        {
+          "lon": -169.962,
+          "lat": 54.129,
+          "basis": "logged",
+          "date": "1816-09-05",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 404"
+        },
+        {
+          "lon": -169.555,
+          "lat": 54.543,
+          "basis": "logged",
+          "date": "1816-09-06",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 404"
+        },
+        {
+          "lon": -166.612,
+          "lat": 54.012,
+          "basis": "shaping"
         },
         {
           "lon": -166.537,
@@ -789,8 +1123,8 @@
     {
       "id": "to-california",
       "mode": "sea",
-      "certainty": "approximate",
-      "source": "kotz",
+      "certainty": "documented",
+      "source": "kotz3",
       "waypoints": [
         {
           "lon": -166.537,
@@ -810,6 +1144,137 @@
           "lon": -166.412,
           "lat": 54.012,
           "basis": "shaping"
+        },
+        {
+          "lon": -165.537,
+          "lat": 54.412,
+          "basis": "shaping"
+        },
+        {
+          "lon": -165.157,
+          "lat": 54.415,
+          "basis": "logged",
+          "date": "1816-09-15",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 404"
+        },
+        {
+          "lon": -164.705,
+          "lat": 54.053,
+          "basis": "logged",
+          "date": "1816-09-16",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 404"
+        },
+        {
+          "lon": -164.401,
+          "lat": 52.546,
+          "basis": "logged",
+          "date": "1816-09-17",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 404"
+        },
+        {
+          "lon": -161.119,
+          "lat": 50.417,
+          "basis": "logged",
+          "date": "1816-09-18",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 404"
+        },
+        {
+          "lon": -158.371,
+          "lat": 48.338,
+          "basis": "logged",
+          "date": "1816-09-19",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 404"
+        },
+        {
+          "lon": -156.231,
+          "lat": 46.942,
+          "basis": "logged",
+          "date": "1816-09-20",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 404"
+        },
+        {
+          "lon": -153.411,
+          "lat": 45.784,
+          "basis": "logged",
+          "date": "1816-09-21",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 404"
+        },
+        {
+          "lon": -150.435,
+          "lat": 44.494,
+          "basis": "logged",
+          "date": "1816-09-22",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 404"
+        },
+        {
+          "lon": -147.13,
+          "lat": 43.227,
+          "basis": "logged",
+          "date": "1816-09-23",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 405"
+        },
+        {
+          "lon": -143.869,
+          "lat": 42.348,
+          "basis": "logged",
+          "date": "1816-09-24",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 405"
+        },
+        {
+          "lon": -140.466,
+          "lat": 41.647,
+          "basis": "logged",
+          "date": "1816-09-25",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 405"
+        },
+        {
+          "lon": -139.966,
+          "lat": 41.437,
+          "basis": "logged",
+          "date": "1816-09-26",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 405"
+        },
+        {
+          "lon": -136.812,
+          "lat": 40.882,
+          "basis": "logged",
+          "date": "1816-09-27",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 405"
+        },
+        {
+          "lon": -134.149,
+          "lat": 40.283,
+          "basis": "logged",
+          "date": "1816-09-28",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 405"
+        },
+        {
+          "lon": -131.595,
+          "lat": 39.661,
+          "basis": "logged",
+          "date": "1816-09-29",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 405"
+        },
+        {
+          "lon": -128.343,
+          "lat": 39.167,
+          "basis": "logged",
+          "date": "1816-09-30",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 405"
+        },
+        {
+          "lon": -124.671,
+          "lat": 38.137,
+          "basis": "logged",
+          "date": "1816-10-01",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 405"
+        },
+        {
+          "lon": -122.83,
+          "lat": 37.854,
+          "basis": "logged",
+          "date": "1816-10-02",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 405"
         },
         {
           "lon": -122.937,
@@ -843,7 +1308,7 @@
       "id": "winter",
       "mode": "sea",
       "certainty": "documented",
-      "source": "kotz",
+      "source": "kotz3",
       "waypoints": [
         {
           "lon": -122.419,
@@ -865,18 +1330,180 @@
           "basis": "shaping"
         },
         {
-          "lon": -138.017,
-          "lat": 25.1,
+          "lon": -124.957,
+          "lat": 35.626,
           "basis": "logged",
-          "date": "1816-11-11",
-          "ref": "Kotzebue, A Voyage of Discovery, volume 1, 11 November"
+          "date": "1816-11-02",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 405"
         },
         {
-          "lon": -140.417,
-          "lat": 22.567,
+          "lon": -127.241,
+          "lat": 33.353,
+          "basis": "logged",
+          "date": "1816-11-03",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 405"
+        },
+        {
+          "lon": -129.417,
+          "lat": 31.739,
+          "basis": "logged",
+          "date": "1816-11-04",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 405"
+        },
+        {
+          "lon": -130.997,
+          "lat": 30.421,
+          "basis": "logged",
+          "date": "1816-11-05",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 405"
+        },
+        {
+          "lon": -132.876,
+          "lat": 28.94,
+          "basis": "logged",
+          "date": "1816-11-06",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 405"
+        },
+        {
+          "lon": -135.018,
+          "lat": 27.817,
+          "basis": "logged",
+          "date": "1816-11-07",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 405"
+        },
+        {
+          "lon": -135.445,
+          "lat": 26.782,
+          "basis": "logged",
+          "date": "1816-11-08",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 405"
+        },
+        {
+          "lon": -135.847,
+          "lat": 26.185,
+          "basis": "logged",
+          "date": "1816-11-09",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 405"
+        },
+        {
+          "lon": -136.814,
+          "lat": 25.704,
+          "basis": "logged",
+          "date": "1816-11-10",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 405"
+        },
+        {
+          "lon": -138.021,
+          "lat": 25.099,
+          "basis": "logged",
+          "date": "1816-11-11",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 405"
+        },
+        {
+          "lon": -139.038,
+          "lat": 24.102,
+          "basis": "logged",
+          "date": "1816-11-12",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 405"
+        },
+        {
+          "lon": -140.29,
+          "lat": 23.77,
+          "basis": "logged",
+          "date": "1816-11-13",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 405"
+        },
+        {
+          "lon": -139.321,
+          "lat": 22.829,
+          "basis": "logged",
+          "date": "1816-11-14",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 405"
+        },
+        {
+          "lon": -139.86,
+          "lat": 23.165,
+          "basis": "logged",
+          "date": "1816-11-15",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 405"
+        },
+        {
+          "lon": -140.447,
+          "lat": 22.568,
           "basis": "logged",
           "date": "1816-11-16",
-          "ref": "Kotzebue, A Voyage of Discovery, volume 1, 16 November"
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 406"
+        },
+        {
+          "lon": -142.318,
+          "lat": 22.022,
+          "basis": "logged",
+          "date": "1816-11-17",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 406"
+        },
+        {
+          "lon": -145.163,
+          "lat": 21.307,
+          "basis": "logged",
+          "date": "1816-11-18",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 406"
+        },
+        {
+          "lon": -148.059,
+          "lat": 20.639,
+          "basis": "logged",
+          "date": "1816-11-19",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 406"
+        },
+        {
+          "lon": -151.008,
+          "lat": 19.84,
+          "basis": "logged",
+          "date": "1816-11-20",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 406"
+        },
+        {
+          "lon": -153.971,
+          "lat": 20.022,
+          "basis": "logged",
+          "date": "1816-11-21",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 406"
+        },
+        {
+          "lon": -155.262,
+          "lat": 20.321,
+          "basis": "logged",
+          "date": "1816-11-22",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 406"
+        },
+        {
+          "lon": -155.85,
+          "lat": 20.37,
+          "basis": "shaping"
+        },
+        {
+          "lon": -156.15,
+          "lat": 20,
+          "basis": "shaping"
+        },
+        {
+          "lon": -155.979,
+          "lat": 20.094,
+          "basis": "logged",
+          "date": "1816-11-25",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 406"
+        },
+        {
+          "lon": -156.962,
+          "lat": 21.013,
+          "basis": "shaping"
+        },
+        {
+          "lon": -157.05,
+          "lat": 21.013,
+          "basis": "logged",
+          "date": "1816-11-26",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 406"
         },
         {
           "lon": -157.812,
@@ -898,39 +1525,165 @@
           "coordSource": "wikidata"
         },
         {
-          "lon": -160.117,
+          "lon": -157.987,
+          "lat": 21.156,
+          "basis": "logged",
+          "date": "1816-12-14",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 406"
+        },
+        {
+          "lon": -158.989,
+          "lat": 20.476,
+          "basis": "logged",
+          "date": "1816-12-15",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 406"
+        },
+        {
+          "lon": -159.383,
+          "lat": 20.265,
+          "basis": "logged",
+          "date": "1816-12-16",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 406"
+        },
+        {
+          "lon": -160.119,
           "lat": 19.733,
           "basis": "logged",
           "date": "1816-12-17",
-          "ref": "Kotzebue, A Voyage of Discovery, volume 2, 17 December"
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 406"
         },
         {
-          "lon": -169.35,
-          "lat": 16.933,
+          "lon": -161.711,
+          "lat": 18.249,
           "basis": "logged",
-          "date": "1816-12",
-          "ref": "Kotzebue, A Voyage of Discovery, volume 2, December"
+          "date": "1816-12-18",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 406"
         },
         {
-          "lon": -173.167,
-          "lat": 14.7,
+          "lon": -163.875,
+          "lat": 16.716,
+          "basis": "logged",
+          "date": "1816-12-19",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 406"
+        },
+        {
+          "lon": -166.684,
+          "lat": 17.255,
+          "basis": "logged",
+          "date": "1816-12-20",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 406"
+        },
+        {
+          "lon": -168.727,
+          "lat": 16.896,
+          "basis": "logged",
+          "date": "1816-12-21",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 406"
+        },
+        {
+          "lon": -170.022,
+          "lat": 17.05,
+          "basis": "logged",
+          "date": "1816-12-22",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 406"
+        },
+        {
+          "lon": -170.97,
+          "lat": 16.214,
+          "basis": "logged",
+          "date": "1816-12-23",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 406"
+        },
+        {
+          "lon": -173.312,
+          "lat": 14.729,
           "basis": "logged",
           "date": "1816-12-24",
-          "ref": "Kotzebue, A Voyage of Discovery, volume 2, 24 December"
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 406"
         },
         {
-          "lon": 173.433,
-          "lat": 9.867,
+          "lon": -175.407,
+          "lat": 12.827,
+          "basis": "logged",
+          "date": "1816-12-25",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 406"
+        },
+        {
+          "lon": -177.577,
+          "lat": 11.242,
+          "basis": "logged",
+          "date": "1816-12-26",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 406"
+        },
+        {
+          "lon": -179.629,
+          "lat": 11.058,
+          "basis": "logged",
+          "date": "1816-12-27",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 407"
+        },
+        {
+          "lon": 178.122,
+          "lat": 9.621,
+          "basis": "logged",
+          "date": "1816-12-28",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 407"
+        },
+        {
+          "lon": 175.724,
+          "lat": 9.872,
           "basis": "logged",
           "date": "1816-12-29",
-          "ref": "Kotzebue, A Voyage of Discovery, volume 2, 29 December"
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 407"
         },
         {
-          "lon": 171.45,
-          "lat": 9.833,
+          "lon": 173.139,
+          "lat": 9.816,
+          "basis": "logged",
+          "date": "1816-12-30",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 407"
+        },
+        {
+          "lon": 171.755,
+          "lat": 9.832,
           "basis": "logged",
           "date": "1816-12-31",
-          "ref": "Kotzebue, A Voyage of Discovery, volume 2, 31 December"
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 407"
+        },
+        {
+          "lon": 171.227,
+          "lat": 9.794,
+          "basis": "logged",
+          "date": "1817-01-01",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 407"
+        },
+        {
+          "lon": 171.163,
+          "lat": 10.084,
+          "basis": "logged",
+          "date": "1817-01-02",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 407"
+        },
+        {
+          "lon": 170.634,
+          "lat": 9.996,
+          "basis": "logged",
+          "date": "1817-01-03",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 407"
+        },
+        {
+          "lon": 170.438,
+          "lat": 9.723,
+          "basis": "logged",
+          "date": "1817-01-04",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 407"
+        },
+        {
+          "lon": 170.224,
+          "lat": 9.465,
+          "basis": "logged",
+          "date": "1817-01-05",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 407"
         },
         {
           "lon": 170.017,
@@ -945,6 +1698,27 @@
           "stop": true
         },
         {
+          "lon": 170,
+          "lat": 9.476,
+          "basis": "logged",
+          "date": "1817-01-12",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 407"
+        },
+        {
+          "lon": 170.146,
+          "lat": 9.164,
+          "basis": "logged",
+          "date": "1817-02-08",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 407"
+        },
+        {
+          "lon": 170.555,
+          "lat": 8.888,
+          "basis": "logged",
+          "date": "1817-02-09",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 407"
+        },
+        {
           "lon": 171.1,
           "lat": 8.2,
           "basis": "gazetteer",
@@ -952,6 +1726,13 @@
           "date": "1817-02",
           "ref": "Kotzebue, A Voyage of Discovery, volume 2, February",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 170.026,
+          "lat": 10.457,
+          "basis": "logged",
+          "date": "1817-03-05",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 407"
         },
         {
           "lon": 169.784,
@@ -966,46 +1747,179 @@
           "stop": true
         },
         {
-          "lon": 163.567,
-          "lat": 11.85,
+          "lon": 169.265,
+          "lat": 13.038,
           "basis": "logged",
-          "date": "1817-03-14",
-          "ref": "Kotzebue, A Voyage of Discovery, volume 2, 14 March"
+          "date": "1817-03-17",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 407"
         },
         {
-          "lon": 164.917,
-          "lat": 20.25,
+          "lon": 169.354,
+          "lat": 13.753,
+          "basis": "logged",
+          "date": "1817-03-18",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 407"
+        },
+        {
+          "lon": 169.014,
+          "lat": 14.658,
+          "basis": "logged",
+          "date": "1817-03-19",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 407"
+        },
+        {
+          "lon": 167.77,
+          "lat": 16.645,
+          "basis": "logged",
+          "date": "1817-03-20",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 407"
+        },
+        {
+          "lon": 166.612,
+          "lat": 17.935,
+          "basis": "logged",
+          "date": "1817-03-21",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 407"
+        },
+        {
+          "lon": 165.644,
+          "lat": 19.093,
+          "basis": "logged",
+          "date": "1817-03-22",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 407"
+        },
+        {
+          "lon": 164.911,
+          "lat": 20.256,
           "basis": "logged",
           "date": "1817-03-23",
-          "ref": "Kotzebue, A Voyage of Discovery, volume 2, 23 March"
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 407"
         },
         {
-          "lon": 161.133,
-          "lat": 31.65,
+          "lon": 164.501,
+          "lat": 22.101,
+          "basis": "logged",
+          "date": "1817-03-24",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 407"
+        },
+        {
+          "lon": 163.935,
+          "lat": 24.283,
+          "basis": "logged",
+          "date": "1817-03-25",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 408"
+        },
+        {
+          "lon": 163.483,
+          "lat": 24.853,
+          "basis": "logged",
+          "date": "1817-03-26",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 408"
+        },
+        {
+          "lon": 162.681,
+          "lat": 26.405,
+          "basis": "logged",
+          "date": "1817-03-27",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 408"
+        },
+        {
+          "lon": 161.637,
+          "lat": 28.8,
+          "basis": "logged",
+          "date": "1817-03-28",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 408"
+        },
+        {
+          "lon": 161.089,
+          "lat": 31.297,
           "basis": "logged",
           "date": "1817-03-29",
-          "ref": "Kotzebue, A Voyage of Discovery, volume 2, 29 March"
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 408"
         },
         {
-          "lon": 165.867,
-          "lat": 34.05,
+          "lon": 162.311,
+          "lat": 33.013,
+          "basis": "logged",
+          "date": "1817-03-30",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 408"
+        },
+        {
+          "lon": 163.757,
+          "lat": 33.727,
+          "basis": "logged",
+          "date": "1817-03-31",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 408"
+        },
+        {
+          "lon": 164.778,
+          "lat": 34.397,
+          "basis": "logged",
+          "date": "1817-04-01",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 408"
+        },
+        {
+          "lon": 165.864,
+          "lat": 34.047,
           "basis": "logged",
           "date": "1817-04-02",
-          "ref": "Kotzebue, A Voyage of Discovery, volume 2, 1-2 April"
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 408"
         },
         {
-          "lon": 166.217,
-          "lat": 34.45,
+          "lon": 166.122,
+          "lat": 34.453,
           "basis": "logged",
           "date": "1817-04-03",
-          "ref": "Kotzebue, A Voyage of Discovery, volume 2, 3 April"
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 408"
         },
         {
-          "lon": 168.183,
-          "lat": 35.583,
+          "lon": 167.682,
+          "lat": 36.082,
+          "basis": "logged",
+          "date": "1817-04-04",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 408"
+        },
+        {
+          "lon": 168.182,
+          "lat": 35.588,
           "basis": "logged",
           "date": "1817-04-05",
-          "ref": "Kotzebue, A Voyage of Discovery, volume 2, 5 April"
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 408"
+        },
+        {
+          "lon": 169.231,
+          "lat": 37.909,
+          "basis": "logged",
+          "date": "1817-04-06",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 408"
+        },
+        {
+          "lon": 170.611,
+          "lat": 40.361,
+          "basis": "logged",
+          "date": "1817-04-07",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 408"
+        },
+        {
+          "lon": 171.341,
+          "lat": 41.362,
+          "basis": "logged",
+          "date": "1817-04-08",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 408"
+        },
+        {
+          "lon": 173.675,
+          "lat": 41.984,
+          "basis": "logged",
+          "date": "1817-04-09",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 408"
+        },
+        {
+          "lon": 176.018,
+          "lat": 43.05,
+          "basis": "logged",
+          "date": "1817-04-10",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 408"
         },
         {
           "lon": 178.867,
@@ -1015,8 +1929,95 @@
           "ref": "Kotzebue, A Voyage of Discovery, volume 2, April"
         },
         {
-          "lon": -167.887,
-          "lat": 53.338,
+          "lon": -179.198,
+          "lat": 45.419,
+          "basis": "logged",
+          "date": "1817-04-14",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 408"
+        },
+        {
+          "lon": -176.353,
+          "lat": 46.406,
+          "basis": "logged",
+          "date": "1817-04-15",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 408"
+        },
+        {
+          "lon": -173.634,
+          "lat": 48.373,
+          "basis": "logged",
+          "date": "1817-04-16",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 408"
+        },
+        {
+          "lon": -171.627,
+          "lat": 50.522,
+          "basis": "logged",
+          "date": "1817-04-17",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 408"
+        },
+        {
+          "lon": -170.206,
+          "lat": 51.715,
+          "basis": "logged",
+          "date": "1817-04-18",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 408"
+        },
+        {
+          "lon": -169.874,
+          "lat": 52.181,
+          "basis": "logged",
+          "date": "1817-04-19",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 408"
+        },
+        {
+          "lon": -168.639,
+          "lat": 52.348,
+          "basis": "logged",
+          "date": "1817-04-20",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 408"
+        },
+        {
+          "lon": -167.344,
+          "lat": 52.867,
+          "basis": "logged",
+          "date": "1817-04-21",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 408"
+        },
+        {
+          "lon": -166.087,
+          "lat": 53.122,
+          "basis": "logged",
+          "date": "1817-04-22",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 409"
+        },
+        {
+          "lon": -166.039,
+          "lat": 53.486,
+          "basis": "logged",
+          "date": "1817-04-23",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 409"
+        },
+        {
+          "lon": -165.64,
+          "lat": 53.754,
+          "basis": "logged",
+          "date": "1817-04-24",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 409"
+        },
+        {
+          "lon": -166.087,
+          "lat": 54.063,
+          "basis": "shaping"
+        },
+        {
+          "lon": -166.137,
+          "lat": 54.113,
+          "basis": "shaping"
+        },
+        {
+          "lon": -166.2,
+          "lat": 54.2,
           "basis": "shaping"
         },
         {
@@ -1048,8 +2049,8 @@
     {
       "id": "second-north",
       "mode": "sea",
-      "certainty": "approximate",
-      "source": "kotz2",
+      "certainty": "documented",
+      "source": "kotz3",
       "waypoints": [
         {
           "lon": -166.537,
@@ -1061,44 +2062,165 @@
           "coordSource": "wikidata"
         },
         {
-          "lon": -171.837,
-          "lat": 63.463,
-          "basis": "shaping"
+          "lon": -167.892,
+          "lat": 56.082,
+          "basis": "logged",
+          "date": "1817-06-30",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 409"
         },
         {
-          "lon": -171.862,
-          "lat": 63.537,
-          "basis": "shaping"
+          "lon": -169.124,
+          "lat": 56.699,
+          "basis": "logged",
+          "date": "1817-07-01",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 409"
         },
         {
-          "lon": -171.762,
-          "lat": 63.738,
-          "basis": "shaping"
+          "lon": -169.657,
+          "lat": 57.094,
+          "basis": "logged",
+          "date": "1817-07-02",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 409"
         },
         {
-          "lon": -171.701,
-          "lat": 63.776,
-          "basis": "gazetteer",
+          "lon": -170.028,
+          "lat": 57.069,
+          "basis": "logged",
+          "date": "1817-07-03",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 409"
+        },
+        {
+          "lon": -172.044,
+          "lat": 56.509,
+          "basis": "logged",
+          "date": "1817-07-04",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 409"
+        },
+        {
+          "lon": -172.338,
+          "lat": 57.039,
+          "basis": "logged",
+          "date": "1817-07-05",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 409"
+        },
+        {
+          "lon": -171.712,
+          "lat": 58.714,
+          "basis": "logged",
+          "date": "1817-07-06",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 409"
+        },
+        {
+          "lon": -171.257,
+          "lat": 60.064,
+          "basis": "logged",
+          "date": "1817-07-07",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 409"
+        },
+        {
+          "lon": -170.054,
+          "lat": 60.403,
+          "basis": "logged",
+          "date": "1817-07-08",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 409"
+        },
+        {
+          "lon": -170.008,
+          "lat": 61.172,
+          "basis": "logged",
+          "date": "1817-07-09",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 409"
+        },
+        {
+          "lon": -169.914,
+          "lat": 62.813,
+          "basis": "logged",
+          "date": "1817-07-10",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 409"
+        },
+        {
+          "lon": -169.605,
+          "lat": 62.985,
+          "basis": "logged",
           "place": "St Lawrence Island",
           "date": "1817-07",
           "note": "Ill and facing solid ice, Kotzebue gave up the Arctic search.",
-          "ref": "Kotzebue, A Voyage of Discovery, volume 2, July; placed at the north-western cape",
-          "coordSource": "wikidata",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 409 (11 July); volume 2: he turned back off the northern point",
           "stop": true
         },
         {
-          "lon": -171.862,
-          "lat": 63.613,
-          "basis": "shaping"
+          "lon": -169.477,
+          "lat": 62.796,
+          "basis": "logged",
+          "date": "1817-07-12",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 409"
         },
         {
-          "lon": -171.862,
-          "lat": 63.512,
-          "basis": "shaping"
+          "lon": -170.452,
+          "lat": 62.554,
+          "basis": "logged",
+          "date": "1817-07-13",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 409"
         },
         {
-          "lon": -171.837,
-          "lat": 63.438,
+          "lon": -171.433,
+          "lat": 61.718,
+          "basis": "logged",
+          "date": "1817-07-14",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 409"
+        },
+        {
+          "lon": -171.379,
+          "lat": 61.363,
+          "basis": "logged",
+          "date": "1817-07-15",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 409"
+        },
+        {
+          "lon": -171.772,
+          "lat": 60.151,
+          "basis": "logged",
+          "date": "1817-07-16",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 409"
+        },
+        {
+          "lon": -172.276,
+          "lat": 59.483,
+          "basis": "logged",
+          "date": "1817-07-17",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 409"
+        },
+        {
+          "lon": -171.247,
+          "lat": 58.197,
+          "basis": "logged",
+          "date": "1817-07-18",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 409"
+        },
+        {
+          "lon": -169.846,
+          "lat": 56.426,
+          "basis": "logged",
+          "date": "1817-07-19",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 409"
+        },
+        {
+          "lon": -168.299,
+          "lat": 55.081,
+          "basis": "logged",
+          "date": "1817-07-20",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 409"
+        },
+        {
+          "lon": -167.488,
+          "lat": 54.401,
+          "basis": "logged",
+          "date": "1817-07-21",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 410"
+        },
+        {
+          "lon": -166.587,
+          "lat": 53.988,
           "basis": "shaping"
         },
         {
@@ -1131,18 +2253,309 @@
           "basis": "shaping"
         },
         {
-          "lon": -152.367,
-          "lat": 27.833,
-          "basis": "logged",
-          "date": "1817-09-22",
-          "ref": "Kotzebue, A Voyage of Discovery, volume 2, 22 September"
+          "lon": -166.137,
+          "lat": 54.137,
+          "basis": "shaping"
         },
         {
-          "lon": -152.533,
-          "lat": 26.683,
+          "lon": -166.073,
+          "lat": 54.537,
+          "basis": "logged",
+          "date": "1817-08-19",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 410"
+        },
+        {
+          "lon": -165.513,
+          "lat": 54.012,
+          "basis": "logged",
+          "date": "1817-08-20",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 410"
+        },
+        {
+          "lon": -164.4,
+          "lat": 54.106,
+          "basis": "logged",
+          "date": "1817-08-21",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 410"
+        },
+        {
+          "lon": -164.741,
+          "lat": 52.366,
+          "basis": "logged",
+          "date": "1817-08-22",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 410"
+        },
+        {
+          "lon": -165.832,
+          "lat": 51.033,
+          "basis": "logged",
+          "date": "1817-08-23",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 410"
+        },
+        {
+          "lon": -166.1,
+          "lat": 49.31,
+          "basis": "logged",
+          "date": "1817-08-24",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 410"
+        },
+        {
+          "lon": -166.249,
+          "lat": 48.781,
+          "basis": "logged",
+          "date": "1817-08-25",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 410"
+        },
+        {
+          "lon": -166.394,
+          "lat": 47.805,
+          "basis": "logged",
+          "date": "1817-08-26",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 410"
+        },
+        {
+          "lon": -165.773,
+          "lat": 47.172,
+          "basis": "logged",
+          "date": "1817-08-27",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 410"
+        },
+        {
+          "lon": -163.733,
+          "lat": 46.647,
+          "basis": "logged",
+          "date": "1817-08-28",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 410"
+        },
+        {
+          "lon": -161.551,
+          "lat": 46.346,
+          "basis": "logged",
+          "date": "1817-08-29",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 410"
+        },
+        {
+          "lon": -159.779,
+          "lat": 45.683,
+          "basis": "logged",
+          "date": "1817-08-30",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 410"
+        },
+        {
+          "lon": -156.208,
+          "lat": 46.29,
+          "basis": "logged",
+          "date": "1817-08-31",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 410"
+        },
+        {
+          "lon": -154.502,
+          "lat": 45.948,
+          "basis": "logged",
+          "date": "1817-09-01",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 410"
+        },
+        {
+          "lon": -155.205,
+          "lat": 45.468,
+          "basis": "logged",
+          "date": "1817-09-02",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 410"
+        },
+        {
+          "lon": -155.213,
+          "lat": 44.598,
+          "basis": "logged",
+          "date": "1817-09-03",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 410"
+        },
+        {
+          "lon": -155.308,
+          "lat": 43.351,
+          "basis": "logged",
+          "date": "1817-09-04",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 410"
+        },
+        {
+          "lon": -154.285,
+          "lat": 42.647,
+          "basis": "logged",
+          "date": "1817-09-05",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 410"
+        },
+        {
+          "lon": -151.573,
+          "lat": 42.02,
+          "basis": "logged",
+          "date": "1817-09-06",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 410"
+        },
+        {
+          "lon": -151.364,
+          "lat": 41.276,
+          "basis": "logged",
+          "date": "1817-09-08",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 410"
+        },
+        {
+          "lon": -150.237,
+          "lat": 40.881,
+          "basis": "logged",
+          "date": "1817-09-09",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 410"
+        },
+        {
+          "lon": -147.3,
+          "lat": 40.172,
+          "basis": "logged",
+          "date": "1817-09-10",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 410"
+        },
+        {
+          "lon": -147.776,
+          "lat": 38.82,
+          "basis": "logged",
+          "date": "1817-09-11",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 410"
+        },
+        {
+          "lon": -148.536,
+          "lat": 36.911,
+          "basis": "logged",
+          "date": "1817-09-12",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 411"
+        },
+        {
+          "lon": -148.15,
+          "lat": 36.146,
+          "basis": "logged",
+          "date": "1817-09-13",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 411"
+        },
+        {
+          "lon": -147.633,
+          "lat": 35.846,
+          "basis": "logged",
+          "date": "1817-09-14",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 411"
+        },
+        {
+          "lon": -147.784,
+          "lat": 35.469,
+          "basis": "logged",
+          "date": "1817-09-15",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 411"
+        },
+        {
+          "lon": -148.265,
+          "lat": 34.149,
+          "basis": "logged",
+          "date": "1817-09-16",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 411"
+        },
+        {
+          "lon": -148.906,
+          "lat": 32.053,
+          "basis": "logged",
+          "date": "1817-09-17",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 411"
+        },
+        {
+          "lon": -150.686,
+          "lat": 29.909,
+          "basis": "logged",
+          "date": "1817-09-18",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 411"
+        },
+        {
+          "lon": -152.167,
+          "lat": 28.859,
+          "basis": "logged",
+          "date": "1817-09-19",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 411"
+        },
+        {
+          "lon": -152.692,
+          "lat": 28.28,
+          "basis": "logged",
+          "date": "1817-09-20",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 411"
+        },
+        {
+          "lon": -152.445,
+          "lat": 27.963,
+          "basis": "logged",
+          "date": "1817-09-21",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 411"
+        },
+        {
+          "lon": -152.361,
+          "lat": 27.841,
+          "basis": "logged",
+          "date": "1817-09-22",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 411"
+        },
+        {
+          "lon": -152.541,
+          "lat": 26.679,
           "basis": "logged",
           "date": "1817-09-23",
-          "ref": "Kotzebue, A Voyage of Discovery, volume 2, 23 September"
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 411"
+        },
+        {
+          "lon": -152.848,
+          "lat": 24.227,
+          "basis": "logged",
+          "date": "1817-09-24",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 411"
+        },
+        {
+          "lon": -153.772,
+          "lat": 21.672,
+          "basis": "logged",
+          "date": "1817-09-25",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 411"
+        },
+        {
+          "lon": -155.041,
+          "lat": 20.222,
+          "basis": "logged",
+          "date": "1817-09-26",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 411"
+        },
+        {
+          "lon": -155.837,
+          "lat": 20.313,
+          "basis": "shaping"
+        },
+        {
+          "lon": -155.912,
+          "lat": 20.237,
+          "basis": "shaping"
+        },
+        {
+          "lon": -155.912,
+          "lat": 20.188,
+          "basis": "shaping"
+        },
+        {
+          "lon": -155.838,
+          "lat": 20.16,
+          "basis": "logged",
+          "date": "1817-09-27",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 411"
+        },
+        {
+          "lon": -155.937,
+          "lat": 20.213,
+          "basis": "shaping"
+        },
+        {
+          "lon": -156.664,
+          "lat": 20.471,
+          "basis": "logged",
+          "date": "1817-09-29",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 411"
         },
         {
           "lon": -157.662,
@@ -1174,11 +2587,123 @@
           "coordSource": "wikidata"
         },
         {
-          "lon": -169.267,
-          "lat": 16.75,
+          "lon": -158.221,
+          "lat": 21.173,
           "basis": "logged",
-          "date": "1817-10",
-          "ref": "Kotzebue, A Voyage of Discovery, volume 2, October"
+          "date": "1817-10-14",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 411"
+        },
+        {
+          "lon": -159.695,
+          "lat": 19.952,
+          "basis": "logged",
+          "date": "1817-10-15",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 411"
+        },
+        {
+          "lon": -161.564,
+          "lat": 19.383,
+          "basis": "logged",
+          "date": "1817-10-16",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 411"
+        },
+        {
+          "lon": -163.882,
+          "lat": 18.438,
+          "basis": "logged",
+          "date": "1817-10-17",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 411"
+        },
+        {
+          "lon": -165.658,
+          "lat": 17.555,
+          "basis": "logged",
+          "date": "1817-10-18",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 411"
+        },
+        {
+          "lon": -167.385,
+          "lat": 16.791,
+          "basis": "logged",
+          "date": "1817-10-19",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 411"
+        },
+        {
+          "lon": -169.277,
+          "lat": 16.753,
+          "basis": "logged",
+          "date": "1817-10-20",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 412"
+        },
+        {
+          "lon": -170.871,
+          "lat": 16.006,
+          "basis": "logged",
+          "date": "1817-10-21",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 412"
+        },
+        {
+          "lon": -172.536,
+          "lat": 15.201,
+          "basis": "logged",
+          "date": "1817-10-22",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 412"
+        },
+        {
+          "lon": -174.23,
+          "lat": 14.529,
+          "basis": "logged",
+          "date": "1817-10-23",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 412"
+        },
+        {
+          "lon": -176.092,
+          "lat": 13.812,
+          "basis": "logged",
+          "date": "1817-10-24",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 412"
+        },
+        {
+          "lon": -178.621,
+          "lat": 12.801,
+          "basis": "logged",
+          "date": "1817-10-25",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 412"
+        },
+        {
+          "lon": 179.07,
+          "lat": 11.978,
+          "basis": "logged",
+          "date": "1817-10-26",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 412"
+        },
+        {
+          "lon": 176.657,
+          "lat": 11.965,
+          "basis": "logged",
+          "date": "1817-10-27",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 412"
+        },
+        {
+          "lon": 174.422,
+          "lat": 10.514,
+          "basis": "logged",
+          "date": "1817-10-28",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 412"
+        },
+        {
+          "lon": 171.903,
+          "lat": 9.289,
+          "basis": "logged",
+          "date": "1817-10-29",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 412"
+        },
+        {
+          "lon": 170.776,
+          "lat": 9.305,
+          "basis": "logged",
+          "date": "1817-10-30",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 412"
         },
         {
           "lon": 170.017,
@@ -1197,7 +2722,7 @@
       "id": "to-manila",
       "mode": "sea",
       "certainty": "documented",
-      "source": "kotz2",
+      "source": "kotz3",
       "waypoints": [
         {
           "lon": 170.017,
@@ -1209,18 +2734,159 @@
           "coordSource": "wikidata"
         },
         {
-          "lon": 162.633,
-          "lat": 9.55,
+          "lon": 169.939,
+          "lat": 9.316,
           "basis": "logged",
-          "date": "1817-11-09",
-          "ref": "Kotzebue, A Voyage of Discovery, volume 2, 9 November"
+          "date": "1817-11-04",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 412"
         },
         {
-          "lon": 155.6,
-          "lat": 8.983,
+          "lon": 169.385,
+          "lat": 9.808,
+          "basis": "logged",
+          "date": "1817-11-05",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 412"
+        },
+        {
+          "lon": 168.122,
+          "lat": 9.716,
+          "basis": "logged",
+          "date": "1817-11-06",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 412"
+        },
+        {
+          "lon": 166.542,
+          "lat": 9.729,
+          "basis": "logged",
+          "date": "1817-11-07",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 412"
+        },
+        {
+          "lon": 164.868,
+          "lat": 9.675,
+          "basis": "logged",
+          "date": "1817-11-08",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 412"
+        },
+        {
+          "lon": 162.627,
+          "lat": 9.548,
+          "basis": "logged",
+          "date": "1817-11-09",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 412"
+        },
+        {
+          "lon": 160.325,
+          "lat": 9.37,
+          "basis": "logged",
+          "date": "1817-11-10",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 412"
+        },
+        {
+          "lon": 158.581,
+          "lat": 9.332,
+          "basis": "logged",
+          "date": "1817-11-11",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 412"
+        },
+        {
+          "lon": 157.113,
+          "lat": 9.126,
+          "basis": "logged",
+          "date": "1817-11-12",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 412"
+        },
+        {
+          "lon": 155.592,
+          "lat": 8.985,
           "basis": "logged",
           "date": "1817-11-13",
-          "ref": "Kotzebue, A Voyage of Discovery, volume 2, 13 November"
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 412"
+        },
+        {
+          "lon": 155.259,
+          "lat": 9.35,
+          "basis": "logged",
+          "date": "1817-11-14",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 412"
+        },
+        {
+          "lon": 154.988,
+          "lat": 9.43,
+          "basis": "logged",
+          "date": "1817-11-15",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 412"
+        },
+        {
+          "lon": 154.406,
+          "lat": 9.401,
+          "basis": "logged",
+          "date": "1817-11-16",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 412"
+        },
+        {
+          "lon": 153.285,
+          "lat": 10.043,
+          "basis": "logged",
+          "date": "1817-11-17",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 413"
+        },
+        {
+          "lon": 152.116,
+          "lat": 10.683,
+          "basis": "logged",
+          "date": "1817-11-18",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 413"
+        },
+        {
+          "lon": 150.933,
+          "lat": 11.082,
+          "basis": "logged",
+          "date": "1817-11-19",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 413"
+        },
+        {
+          "lon": 150.144,
+          "lat": 11.708,
+          "basis": "logged",
+          "date": "1817-11-20",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 413"
+        },
+        {
+          "lon": 149.101,
+          "lat": 12.473,
+          "basis": "logged",
+          "date": "1817-11-21",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 413"
+        },
+        {
+          "lon": 147.302,
+          "lat": 13.476,
+          "basis": "logged",
+          "date": "1817-11-22",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 413"
+        },
+        {
+          "lon": 145.183,
+          "lat": 13.877,
+          "basis": "logged",
+          "date": "1817-11-23",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 413"
+        },
+        {
+          "lon": 144.938,
+          "lat": 13.537,
+          "basis": "shaping"
+        },
+        {
+          "lon": 144.763,
+          "lat": 13.237,
+          "basis": "shaping"
+        },
+        {
+          "lon": 144.738,
+          "lat": 13.213,
+          "basis": "shaping"
         },
         {
           "lon": 144.712,
@@ -1257,43 +2923,116 @@
           "coordSource": "wikidata"
         },
         {
-          "lon": 140.9,
-          "lat": 16.517,
+          "lon": 144.279,
+          "lat": 13.784,
+          "basis": "logged",
+          "date": "1817-11-29",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 413"
+        },
+        {
+          "lon": 142.33,
+          "lat": 15.618,
+          "basis": "logged",
+          "date": "1817-11-30",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 413"
+        },
+        {
+          "lon": 140.89,
+          "lat": 16.526,
           "basis": "logged",
           "date": "1817-12-01",
-          "ref": "Kotzebue, A Voyage of Discovery, volume 2, 1 December"
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 413"
         },
         {
-          "lon": 127.8,
-          "lat": 20,
+          "lon": 139.229,
+          "lat": 17.389,
+          "basis": "logged",
+          "date": "1817-12-02",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 413"
+        },
+        {
+          "lon": 137.101,
+          "lat": 18.409,
+          "basis": "logged",
+          "date": "1817-12-03",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 413"
+        },
+        {
+          "lon": 134.535,
+          "lat": 19.336,
+          "basis": "logged",
+          "date": "1817-12-04",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 413"
+        },
+        {
+          "lon": 132.071,
+          "lat": 19.747,
+          "basis": "logged",
+          "date": "1817-12-05",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 413"
+        },
+        {
+          "lon": 130.578,
+          "lat": 19.739,
           "basis": "logged",
           "date": "1817-12-06",
-          "ref": "Kotzebue, A Voyage of Discovery, volume 2, 6 December"
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 413"
         },
         {
-          "lon": 122,
-          "lat": 20.2,
-          "basis": "shaping"
+          "lon": 127.791,
+          "lat": 20.001,
+          "basis": "logged",
+          "date": "1817-12-07",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 413"
         },
         {
-          "lon": 120.4,
-          "lat": 19,
-          "basis": "shaping"
+          "lon": 124.926,
+          "lat": 20.18,
+          "basis": "logged",
+          "date": "1817-12-08",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 413"
         },
         {
-          "lon": 120.15,
-          "lat": 17,
-          "basis": "shaping"
+          "lon": 122.368,
+          "lat": 20.036,
+          "basis": "logged",
+          "date": "1817-12-09",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 413"
         },
         {
-          "lon": 119.6,
-          "lat": 16.2,
-          "basis": "shaping"
+          "lon": 120.273,
+          "lat": 19.21,
+          "basis": "logged",
+          "date": "1817-12-10",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 413"
         },
         {
-          "lon": 119.8,
-          "lat": 15,
-          "basis": "shaping"
+          "lon": 119.877,
+          "lat": 18.01,
+          "basis": "logged",
+          "date": "1817-12-11",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 413"
+        },
+        {
+          "lon": 119.431,
+          "lat": 16.716,
+          "basis": "logged",
+          "date": "1817-12-12",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 413"
+        },
+        {
+          "lon": 119.594,
+          "lat": 15.849,
+          "basis": "logged",
+          "date": "1817-12-13",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 413"
+        },
+        {
+          "lon": 119.961,
+          "lat": 14.747,
+          "basis": "logged",
+          "date": "1817-12-14",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 413"
         },
         {
           "lon": 120.35,
@@ -1303,6 +3042,21 @@
         {
           "lon": 120.7,
           "lat": 14.5,
+          "basis": "shaping"
+        },
+        {
+          "lon": 120.913,
+          "lat": 14.638,
+          "basis": "shaping"
+        },
+        {
+          "lon": 120.938,
+          "lat": 14.638,
+          "basis": "shaping"
+        },
+        {
+          "lon": 120.962,
+          "lat": 14.612,
           "basis": "shaping"
         },
         {
@@ -1321,8 +3075,8 @@
     {
       "id": "home",
       "mode": "sea",
-      "certainty": "approximate",
-      "source": "kotz2",
+      "certainty": "documented",
+      "source": "kotz3",
       "waypoints": [
         {
           "lon": 120.977,
@@ -1349,59 +3103,419 @@
           "basis": "shaping"
         },
         {
-          "lon": 120.313,
-          "lat": 13.763,
+          "lon": 120.5,
+          "lat": 14.35,
           "basis": "shaping"
         },
         {
-          "lon": 120.313,
-          "lat": 13.688,
+          "lon": 120.3,
+          "lat": 14.1,
           "basis": "shaping"
         },
         {
-          "lon": 108.863,
-          "lat": 1.362,
+          "lon": 118.117,
+          "lat": 13.817,
+          "basis": "logged",
+          "date": "1818-01-30",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 414"
+        },
+        {
+          "lon": 114.951,
+          "lat": 13.391,
+          "basis": "logged",
+          "date": "1818-01-31",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 414"
+        },
+        {
+          "lon": 112.311,
+          "lat": 13.129,
+          "basis": "logged",
+          "date": "1818-02-01",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 414"
+        },
+        {
+          "lon": 110.754,
+          "lat": 11.647,
+          "basis": "logged",
+          "date": "1818-02-02",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 414"
+        },
+        {
+          "lon": 108.998,
+          "lat": 9.684,
+          "basis": "logged",
+          "date": "1818-02-03",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 414"
+        },
+        {
+          "lon": 106.979,
+          "lat": 7.556,
+          "basis": "logged",
+          "date": "1818-02-04",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 414"
+        },
+        {
+          "lon": 105.46,
+          "lat": 5.167,
+          "basis": "logged",
+          "date": "1818-02-05",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 414"
+        },
+        {
+          "lon": 104.678,
+          "lat": 2.766,
+          "basis": "logged",
+          "date": "1818-02-06",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 414"
+        },
+        {
+          "lon": 105.617,
+          "lat": 1.332,
+          "basis": "logged",
+          "date": "1818-02-07",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 414"
+        },
+        {
+          "lon": 107.167,
+          "lat": -0.431,
+          "basis": "logged",
+          "date": "1818-02-08",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 414"
+        },
+        {
+          "lon": 107.136,
+          "lat": -1.886,
+          "basis": "logged",
+          "date": "1818-02-09",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 414"
+        },
+        {
+          "lon": 106.994,
+          "lat": -3.067,
+          "basis": "logged",
+          "date": "1818-02-10",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 414"
+        },
+        {
+          "lon": 106.583,
+          "lat": -4.355,
+          "basis": "logged",
+          "date": "1818-02-11",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 414"
+        },
+        {
+          "lon": 106.1,
+          "lat": -5.056,
+          "basis": "logged",
+          "date": "1818-02-12",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 414"
+        },
+        {
+          "lon": 105.863,
+          "lat": -5.487,
           "basis": "shaping"
         },
         {
-          "lon": 108.262,
-          "lat": -3.088,
+          "lon": 105.844,
+          "lat": -5.483,
+          "basis": "logged",
+          "date": "1818-02-13",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 414"
+        },
+        {
+          "lon": 105.863,
+          "lat": -5.513,
           "basis": "shaping"
         },
         {
-          "lon": 107.788,
-          "lat": -3.562,
+          "lon": 105.88,
+          "lat": -5.9,
           "basis": "shaping"
         },
         {
-          "lon": 105.77,
-          "lat": -5.97,
-          "basis": "gazetteer",
-          "place": "Sunda Strait",
+          "lon": 105.725,
+          "lat": -6.111,
+          "basis": "logged",
+          "date": "1818-02-14",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 414"
+        },
+        {
+          "lon": 105.154,
+          "lat": -6.282,
+          "basis": "logged",
           "date": "1818-02-15",
-          "ref": "Kotzebue, A Voyage of Discovery, volume 2, 15 February",
-          "coordSource": "wikidata"
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 414"
         },
         {
-          "lon": 70.333,
-          "lat": -22.033,
+          "lon": 104.246,
+          "lat": -6.606,
+          "basis": "logged",
+          "date": "1818-02-16",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 414"
+        },
+        {
+          "lon": 102.832,
+          "lat": -7.332,
+          "basis": "logged",
+          "date": "1818-02-17",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 414"
+        },
+        {
+          "lon": 100.844,
+          "lat": -8.925,
+          "basis": "logged",
+          "date": "1818-02-18",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 414"
+        },
+        {
+          "lon": 98.426,
+          "lat": -10.181,
+          "basis": "logged",
+          "date": "1818-02-19",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 414"
+        },
+        {
+          "lon": 95.583,
+          "lat": -11.709,
+          "basis": "logged",
+          "date": "1818-02-20",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 414"
+        },
+        {
+          "lon": 93.133,
+          "lat": -13.194,
+          "basis": "logged",
+          "date": "1818-02-21",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 414"
+        },
+        {
+          "lon": 90.2,
+          "lat": -14.67,
+          "basis": "logged",
+          "date": "1818-02-22",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 414"
+        },
+        {
+          "lon": 87.667,
+          "lat": -16.04,
+          "basis": "logged",
+          "date": "1818-02-23",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 414"
+        },
+        {
+          "lon": 85.022,
+          "lat": -17.235,
+          "basis": "logged",
+          "date": "1818-02-24",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 415"
+        },
+        {
+          "lon": 82.58,
+          "lat": -18.384,
+          "basis": "logged",
+          "date": "1818-02-25",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 415"
+        },
+        {
+          "lon": 80.383,
+          "lat": -19.16,
+          "basis": "logged",
+          "date": "1818-02-26",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 415"
+        },
+        {
+          "lon": 77.628,
+          "lat": -20.116,
+          "basis": "logged",
+          "date": "1818-02-27",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 415"
+        },
+        {
+          "lon": 75.204,
+          "lat": -20.992,
+          "basis": "logged",
+          "date": "1818-02-28",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 415"
+        },
+        {
+          "lon": 72.702,
+          "lat": -21.579,
+          "basis": "logged",
+          "date": "1818-03-01",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 415"
+        },
+        {
+          "lon": 70.325,
+          "lat": -22.038,
           "basis": "logged",
           "date": "1818-03-02",
-          "ref": "Kotzebue, A Voyage of Discovery, volume 2, 2 March"
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 415"
         },
         {
-          "lon": 46.567,
-          "lat": -29.317,
+          "lon": 68.273,
+          "lat": -22.848,
+          "basis": "logged",
+          "date": "1818-03-03",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 415"
+        },
+        {
+          "lon": 66.556,
+          "lat": -23.131,
+          "basis": "logged",
+          "date": "1818-03-04",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 415"
+        },
+        {
+          "lon": 63.433,
+          "lat": -23.994,
+          "basis": "logged",
+          "date": "1818-03-05",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 415"
+        },
+        {
+          "lon": 61.081,
+          "lat": -24.529,
+          "basis": "logged",
+          "date": "1818-03-06",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 415"
+        },
+        {
+          "lon": 57.9,
+          "lat": -25.416,
+          "basis": "logged",
+          "date": "1818-03-07",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 415"
+        },
+        {
+          "lon": 55.697,
+          "lat": -26.142,
+          "basis": "logged",
+          "date": "1818-03-08",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 415"
+        },
+        {
+          "lon": 52.69,
+          "lat": -27.073,
+          "basis": "logged",
+          "date": "1818-03-09",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 415"
+        },
+        {
+          "lon": 50.317,
+          "lat": -28.032,
+          "basis": "logged",
+          "date": "1818-03-10",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 415"
+        },
+        {
+          "lon": 47.582,
+          "lat": -29.087,
+          "basis": "logged",
+          "date": "1818-03-11",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 415"
+        },
+        {
+          "lon": 46.564,
+          "lat": -29.309,
           "basis": "logged",
           "date": "1818-03-12",
-          "ref": "Kotzebue, A Voyage of Discovery, volume 2, 12 March"
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 415"
         },
         {
-          "lon": 20.967,
-          "lat": -34.917,
+          "lon": 41.283,
+          "lat": -31.07,
+          "basis": "logged",
+          "date": "1818-03-14",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 415"
+        },
+        {
+          "lon": 38.872,
+          "lat": -31.794,
+          "basis": "logged",
+          "date": "1818-03-15",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 415"
+        },
+        {
+          "lon": 36.783,
+          "lat": -32.353,
+          "basis": "logged",
+          "date": "1818-03-16",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 415"
+        },
+        {
+          "lon": 34.139,
+          "lat": -31.334,
+          "basis": "logged",
+          "date": "1818-03-21",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 415"
+        },
+        {
+          "lon": 32.078,
+          "lat": -32.275,
+          "basis": "logged",
+          "date": "1818-03-22",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 415"
+        },
+        {
+          "lon": 30.541,
+          "lat": -32.849,
+          "basis": "logged",
+          "date": "1818-03-23",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 415"
+        },
+        {
+          "lon": 29.979,
+          "lat": -33.237,
+          "basis": "logged",
+          "date": "1818-03-24",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 415"
+        },
+        {
+          "lon": 29.55,
+          "lat": -33.459,
+          "basis": "logged",
+          "date": "1818-03-25",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 416"
+        },
+        {
+          "lon": 28.194,
+          "lat": -34.027,
+          "basis": "logged",
+          "date": "1818-03-26",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 416"
+        },
+        {
+          "lon": 22.928,
+          "lat": -35.297,
+          "basis": "logged",
+          "date": "1818-03-27",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 416"
+        },
+        {
+          "lon": 21.429,
+          "lat": -35.326,
+          "basis": "logged",
+          "date": "1818-03-28",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 416"
+        },
+        {
+          "lon": 20.969,
+          "lat": -34.913,
           "basis": "logged",
           "date": "1818-03-29",
-          "ref": "Kotzebue, A Voyage of Discovery, volume 2, 29 March"
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 416"
+        },
+        {
+          "lon": 20,
+          "lat": -35.05,
+          "basis": "shaping"
+        },
+        {
+          "lon": 18.242,
+          "lat": -34.389,
+          "basis": "logged",
+          "date": "1818-03-30",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 416"
         },
         {
           "lon": 18.787,
@@ -1436,6 +3550,56 @@
           "date": "1818-03-31",
           "ref": "Kotzebue, A Voyage of Discovery, volume 2, 31 March to 8 April",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 17.35,
+          "lat": -33.357,
+          "basis": "logged",
+          "date": "1818-04-09",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 416"
+        },
+        {
+          "lon": 17.212,
+          "lat": -32.903,
+          "basis": "logged",
+          "date": "1818-04-10",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 416"
+        },
+        {
+          "lon": 16.033,
+          "lat": -31.961,
+          "basis": "logged",
+          "date": "1818-04-11",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 416"
+        },
+        {
+          "lon": 15.246,
+          "lat": -31.228,
+          "basis": "logged",
+          "date": "1818-04-12",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 416"
+        },
+        {
+          "lon": 14.442,
+          "lat": -30.651,
+          "basis": "logged",
+          "date": "1818-04-13",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 416"
+        }
+      ]
+    },
+    {
+      "id": "home-atlantic",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "kotz2",
+      "waypoints": [
+        {
+          "lon": 14.442,
+          "lat": -30.651,
+          "basis": "logged",
+          "date": "1818-04-13",
+          "ref": "Kotzebue, A Voyage of Discovery, volume 3, areometrical table, p. 416"
         },
         {
           "lon": -5.812,
@@ -1525,6 +3689,11 @@
           "date": "1818-06-03",
           "ref": "Kotzebue, A Voyage of Discovery, volume 2, 3 June",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": -30.937,
+          "lat": 39.813,
+          "basis": "shaping"
         },
         {
           "lon": -30.912,
@@ -1686,11 +3855,6 @@
           "basis": "shaping"
         },
         {
-          "lon": 24.738,
-          "lat": 59.463,
-          "basis": "shaping"
-        },
-        {
           "lon": 24.745,
           "lat": 59.437,
           "basis": "gazetteer",
@@ -1706,7 +3870,17 @@
         },
         {
           "lon": 24.738,
+          "lat": 59.488,
+          "basis": "shaping"
+        },
+        {
+          "lon": 24.738,
           "lat": 59.512,
+          "basis": "shaping"
+        },
+        {
+          "lon": 26.512,
+          "lat": 59.838,
           "basis": "shaping"
         },
         {

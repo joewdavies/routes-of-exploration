@@ -75,7 +75,7 @@ Single tracker for the project. Keep under a page; update at each handover.
 - Several medieval
   place names are only partly matched to modern ones. Zheng He's detached squadrons rest on Dreyer as cited by Wikipedia.
 - Weakest routes: Hanno, Nearchus and Leif Erikson (places disputed); Ibn Fadlan, Hasekura, Shirase, Norge (Wikipedia
-  only); Magellan's Pacific longitudes are our dead reckoning; Peary's and Scott's ice marches use an assumed meridian.
+  only); Magellan's and Quirós's ocean longitudes are our dead reckoning from the pilots' logs; Peary's and Scott's ice marches use an assumed meridian.
 - Pytheas is mostly conjecture (rival theories drawn side by side); Hedin's 1896 Tibet crossing has no locatable points;
   Stanley's printed longitudes near Lake Tanganyika are moved 0.47 degrees west, by his error at Ujiji. David-Néel left out: her book is
   in EU copyright and free sources give no itinerary.
@@ -94,7 +94,7 @@ Licence), river legs follow Natural Earth (`scripts/river-route.ts`), the rest p
 - **Limits of that check:** where a book prints no position, it shows the traveller was there, not that the modern place is right.
 - **Ancient and medieval places** (13 routes, 685 places) compared with scholarly gazetteers: 3 were wrong and are moved, 22 are
   contested, and the main rival locations are named in the notes; 93 could not be checked.
-- **Still thin, no usable fuller source:** Hōkūleʻa, Bougainville, Amundsen's march (no printed longitudes), Hanno, Dias, Leif Erikson,
+- **Still thin, no usable fuller source:** Hōkūleʻa, Przhevalsky (18 latitudes taken, not printed), Bougainville, Amundsen's march (no printed longitudes), Hanno, Dias, Leif Erikson,
   Nearchus, Zhang Qian, Hasekura. Scott's sledge positions are printed in Simpson 1923, in UK copyright until 2035: not used.
 
 ## Pictures
