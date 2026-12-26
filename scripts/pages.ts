@@ -194,7 +194,7 @@ function aboutPage({ t, expeditions: all }: Edition): Page {
 <p>${t('The ocean map uses the Spilhaus projection, which shows the seas as one connected body of water. It is cut through Asia and the Americas, so journeys there can leave by one edge and return by another. Sizes stretch towards the edges.')}</p>
 <h2>${t('Credits')}</h2>
 <ul>
-<li>${raw(t('Daily positions of nine voyages: <a href="https://oldweather.github.io/Expeditions/">ship logs transcribed for climate research</a> by ACRE and the Met Office. Contains public sector information licensed under the <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/2/">Open Government Licence v2.0</a>'))}</li>
+<li>${raw(t('Daily positions of many voyages: <a href="https://oldweather.github.io/Expeditions/">ship logs transcribed for climate research</a> by ACRE and the Met Office. Contains public sector information licensed under the <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/2/">Open Government Licence v2.0</a>'))}</li>
 <li>${raw(t('Ocean map formulas: <a href="https://proj.org/">PROJ</a>, MIT licence'))}</li>
 <li>${raw(t('Land, ice shelves, rivers, relief and most place names: <a href="https://www.naturalearthdata.com/">Natural Earth</a>, public domain'))}</li>
 <li>${raw(t('Smaller towns: <a href="https://www.geonames.org/">GeoNames</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>'))}</li>

@@ -68,13 +68,20 @@
       "title": "Wikidata, coordinate locations (P625)",
       "url": "https://www.wikidata.org/",
       "licence": "CC0 1.0"
+    },
+    {
+      "id": "log",
+      "title": "Daily weather and position log of Aurora, transcribed for climate research",
+      "author": "ACRE and the Met Office (P. Brohan and others)",
+      "url": "https://oldweather.github.io/Expeditions/voyages/Aurora_1911-14.html",
+      "licence": "Open Government Licence v2.0"
     }
   ],
   "legs": [
     {
       "id": "south",
       "mode": "sea",
-      "certainty": "approximate",
+      "certainty": "documented",
       "source": "book",
       "waypoints": [
         {
@@ -104,16 +111,62 @@
           "basis": "shaping"
         },
         {
-          "lon": 147.488,
-          "lat": -43.237,
+          "lon": 147.388,
+          "lat": -42.987,
           "basis": "shaping"
         },
         {
-          "lon": 152.467,
-          "lat": -49.933,
+          "lon": 147.962,
+          "lat": -43.437,
+          "basis": "shaping"
+        },
+        {
+          "lon": 152.77,
+          "lat": -45.08,
+          "basis": "logged",
+          "date": "1911-12-05",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 152.35,
+          "lat": -46.32,
+          "basis": "logged",
+          "date": "1911-12-07",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 152.24,
+          "lat": -48.54,
           "basis": "logged",
           "date": "1911-12-08",
-          "ref": "Mawson, The Home of the Blizzard, ch. II, 8 December"
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 153.27,
+          "lat": -50.86,
+          "basis": "logged",
+          "date": "1911-12-09",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 155.14,
+          "lat": -52.76,
+          "basis": "logged",
+          "date": "1911-12-10",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 156.9,
+          "lat": -53.92,
+          "basis": "logged",
+          "date": "1911-12-11",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
         },
         {
           "lon": 158.86,
@@ -125,6 +178,99 @@
           "ref": "Mawson, The Home of the Blizzard, ch. II, 11-23 December 1911",
           "coordSource": "wikidata",
           "stop": true
+        },
+        {
+          "lon": 158.02,
+          "lat": -55.76,
+          "basis": "logged",
+          "date": "1911-12-26",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 157.38,
+          "lat": -58.44,
+          "basis": "logged",
+          "date": "1911-12-27",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 157.26,
+          "lat": -60.8,
+          "basis": "logged",
+          "date": "1911-12-28",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 155.86,
+          "lat": -65.45,
+          "basis": "logged",
+          "date": "1911-12-31",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 153.72,
+          "lat": -65.48,
+          "basis": "logged",
+          "date": "1912-01-01",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 149.88,
+          "lat": -65.4,
+          "basis": "logged",
+          "date": "1912-01-02",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 144.85,
+          "lat": -65.68,
+          "basis": "logged",
+          "date": "1912-01-03",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 143.45,
+          "lat": -65.87,
+          "basis": "logged",
+          "date": "1912-01-04",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 143.83,
+          "lat": -65.76,
+          "basis": "logged",
+          "date": "1912-01-05",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 144.64,
+          "lat": -66.3,
+          "basis": "logged",
+          "date": "1912-01-06",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 144.9,
+          "lat": -66.82,
+          "basis": "logged",
+          "date": "1912-01-07",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 143.413,
+          "lat": -66.837,
+          "basis": "shaping"
         },
         {
           "lon": 142.667,
@@ -143,7 +289,7 @@
     {
       "id": "west",
       "mode": "sea",
-      "certainty": "approximate",
+      "certainty": "documented",
       "source": "book",
       "waypoints": [
         {
@@ -161,37 +307,196 @@
           "basis": "shaping"
         },
         {
-          "lon": 132.433,
-          "lat": -65.033,
+          "lon": 141.54,
+          "lat": -66.71,
+          "basis": "logged",
+          "date": "1912-01-20",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 139.47,
+          "lat": -65.83,
+          "basis": "logged",
+          "date": "1912-01-21",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 136.53,
+          "lat": -65.18,
+          "basis": "logged",
+          "date": "1912-01-22",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 133.38,
+          "lat": -65.03,
           "basis": "logged",
           "date": "1912-01-23",
-          "ref": "Mawson, The Home of the Blizzard, ch. IV"
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
         },
         {
-          "lon": 132.667,
-          "lat": -65.75,
+          "lon": 132.49,
+          "lat": -65.3,
           "basis": "logged",
-          "date": "1912-01-23",
-          "ref": "Mawson, The Home of the Blizzard, ch. IV"
+          "date": "1912-01-24",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
         },
         {
-          "lon": 107.333,
-          "lat": -65.083,
+          "lon": 130.27,
+          "lat": -65.32,
           "basis": "logged",
-          "date": "1912-02",
-          "ref": "Mawson, The Home of the Blizzard, ch. IV"
+          "date": "1912-01-25",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
         },
         {
-          "lon": 100.512,
-          "lat": -65.737,
-          "basis": "shaping"
+          "lon": 129.17,
+          "lat": -64.96,
+          "basis": "logged",
+          "date": "1912-01-26",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
         },
         {
-          "lon": 94.417,
-          "lat": -65.908,
+          "lon": 127.72,
+          "lat": -64.26,
+          "basis": "logged",
+          "date": "1912-01-27",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 127.15,
+          "lat": -64.45,
+          "basis": "logged",
+          "date": "1912-01-28",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 127.14,
+          "lat": -64.83,
+          "basis": "logged",
+          "date": "1912-01-29",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 125.69,
+          "lat": -65.35,
+          "basis": "logged",
+          "date": "1912-01-30",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 121.28,
+          "lat": -65.86,
+          "basis": "logged",
+          "date": "1912-01-31",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 117.12,
+          "lat": -65.21,
+          "basis": "logged",
+          "date": "1912-02-01",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 113.09,
+          "lat": -65.04,
+          "basis": "logged",
+          "date": "1912-02-02",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 109.1,
+          "lat": -65.55,
+          "basis": "logged",
+          "date": "1912-02-04",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 107.29,
+          "lat": -65.29,
+          "basis": "logged",
+          "date": "1912-02-05",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 106.53,
+          "lat": -64.72,
+          "basis": "logged",
+          "date": "1912-02-06",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 99.35,
+          "lat": -64.18,
+          "basis": "logged",
+          "date": "1912-02-08",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 97.45,
+          "lat": -64.38,
+          "basis": "logged",
+          "date": "1912-02-09",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 97.18,
+          "lat": -64.47,
+          "basis": "logged",
+          "date": "1912-02-10",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 97.23,
+          "lat": -64.41,
+          "basis": "logged",
+          "date": "1912-02-11",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 95.5,
+          "lat": -64.61,
+          "basis": "logged",
+          "date": "1912-02-12",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 94.5,
+          "lat": -65.51,
           "basis": "logged",
           "date": "1912-02-13",
-          "ref": "Mawson, The Home of the Blizzard, ch. IV, 13 February"
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 94.31,
+          "lat": -66.08,
+          "basis": "logged",
+          "date": "1912-02-14",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
         },
         {
           "lon": 95,
@@ -205,6 +510,196 @@
         }
       ],
       "party": "Aurora to the Western Base"
+    },
+    {
+      "id": "back-1912",
+      "mode": "sea",
+      "certainty": "documented",
+      "source": "log",
+      "party": "Aurora",
+      "waypoints": [
+        {
+          "lon": 95,
+          "lat": -66.3,
+          "basis": "derived",
+          "place": "Western Base, Shackleton Ice Shelf",
+          "date": "1912-02-21",
+          "ref": "Transcribed log of the Aurora, 21 February 1912",
+          "note": "Estimated position of the Western Base; see the voyage of the Aurora to it."
+        },
+        {
+          "lon": 95.64,
+          "lat": -64.73,
+          "basis": "logged",
+          "date": "1912-02-22",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 97.54,
+          "lat": -62.91,
+          "basis": "logged",
+          "date": "1912-02-24",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 101.06,
+          "lat": -62.24,
+          "basis": "logged",
+          "date": "1912-02-25",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 105.97,
+          "lat": -61.63,
+          "basis": "logged",
+          "date": "1912-02-26",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 110.6,
+          "lat": -60.83,
+          "basis": "logged",
+          "date": "1912-02-27",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 115.86,
+          "lat": -60.21,
+          "basis": "logged",
+          "date": "1912-02-28",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 121.27,
+          "lat": -59.67,
+          "basis": "logged",
+          "date": "1912-02-29",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 125.02,
+          "lat": -58.94,
+          "basis": "logged",
+          "date": "1912-03-01",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 128.2,
+          "lat": -58.69,
+          "basis": "logged",
+          "date": "1912-03-02",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 130.48,
+          "lat": -58.65,
+          "basis": "logged",
+          "date": "1912-03-03",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 132.46,
+          "lat": -57.84,
+          "basis": "logged",
+          "date": "1912-03-04",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 133.66,
+          "lat": -55.77,
+          "basis": "logged",
+          "date": "1912-03-05",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 136.83,
+          "lat": -52.87,
+          "basis": "logged",
+          "date": "1912-03-07",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 139.41,
+          "lat": -50.7,
+          "basis": "logged",
+          "date": "1912-03-08",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 141.26,
+          "lat": -48.69,
+          "basis": "logged",
+          "date": "1912-03-09",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 142.39,
+          "lat": -46.92,
+          "basis": "logged",
+          "date": "1912-03-10",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 146.962,
+          "lat": -43.537,
+          "basis": "shaping"
+        },
+        {
+          "lon": 147.212,
+          "lat": -43.287,
+          "basis": "shaping"
+        },
+        {
+          "lon": 147.288,
+          "lat": -43.212,
+          "basis": "shaping"
+        },
+        {
+          "lon": 147.288,
+          "lat": -43.112,
+          "basis": "shaping"
+        },
+        {
+          "lon": 147.388,
+          "lat": -42.912,
+          "basis": "shaping"
+        },
+        {
+          "lon": 147.363,
+          "lat": -42.887,
+          "basis": "shaping"
+        },
+        {
+          "lon": 147.337,
+          "lat": -42.887,
+          "basis": "shaping"
+        },
+        {
+          "lon": 147.317,
+          "lat": -42.883,
+          "basis": "gazetteer",
+          "place": "Hobart",
+          "date": "1912-03-12",
+          "ref": "The Home of the Blizzard, ch. IV, March 1912",
+          "coordSource": "wikidata"
+        }
+      ]
     },
     {
       "id": "far-east",
@@ -421,10 +916,624 @@
       "party": "Western Base"
     },
     {
-      "id": "home",
+      "id": "relief-1913",
       "mode": "sea",
-      "certainty": "approximate",
-      "source": "book",
+      "certainty": "documented",
+      "source": "log",
+      "party": "Aurora",
+      "waypoints": [
+        {
+          "lon": 147.317,
+          "lat": -42.883,
+          "basis": "gazetteer",
+          "place": "Hobart",
+          "date": "1912-12-26",
+          "ref": "The Home of the Blizzard, December 1912",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 147.337,
+          "lat": -42.887,
+          "basis": "shaping"
+        },
+        {
+          "lon": 147.363,
+          "lat": -42.887,
+          "basis": "shaping"
+        },
+        {
+          "lon": 147.388,
+          "lat": -42.912,
+          "basis": "shaping"
+        },
+        {
+          "lon": 147.288,
+          "lat": -43.112,
+          "basis": "shaping"
+        },
+        {
+          "lon": 147.288,
+          "lat": -43.212,
+          "basis": "shaping"
+        },
+        {
+          "lon": 147.063,
+          "lat": -43.437,
+          "basis": "shaping"
+        },
+        {
+          "lon": 146.43,
+          "lat": -44.37,
+          "basis": "logged",
+          "date": "1912-12-27",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 145.91,
+          "lat": -44.9,
+          "basis": "logged",
+          "date": "1912-12-28",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 145.55,
+          "lat": -46.54,
+          "basis": "logged",
+          "date": "1912-12-29",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 145.35,
+          "lat": -48.34,
+          "basis": "logged",
+          "date": "1912-12-30",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 144.47,
+          "lat": -50.86,
+          "basis": "logged",
+          "date": "1913-01-01",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 145.81,
+          "lat": -52.66,
+          "basis": "logged",
+          "date": "1913-01-02",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 146.6,
+          "lat": -54.07,
+          "basis": "logged",
+          "date": "1913-01-03",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 146.87,
+          "lat": -59.59,
+          "basis": "logged",
+          "date": "1913-01-07",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 146.76,
+          "lat": -64.92,
+          "basis": "logged",
+          "date": "1913-01-11",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 142.667,
+          "lat": -67,
+          "basis": "gazetteer",
+          "place": "Cape Denison, Commonwealth Bay",
+          "date": "1913-01-13",
+          "ref": "Transcribed log of the Aurora, 13 January 1913",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "west-relief",
+      "mode": "sea",
+      "certainty": "documented",
+      "source": "log",
+      "party": "Aurora",
+      "waypoints": [
+        {
+          "lon": 142.667,
+          "lat": -67,
+          "basis": "gazetteer",
+          "place": "Cape Denison, Commonwealth Bay",
+          "date": "1913-02-08",
+          "ref": "The Home of the Blizzard, 8 February 1913",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 142.76,
+          "lat": -66.06,
+          "basis": "logged",
+          "date": "1913-02-10",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 141.51,
+          "lat": -64.87,
+          "basis": "logged",
+          "date": "1913-02-11",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 139.38,
+          "lat": -64.36,
+          "basis": "logged",
+          "date": "1913-02-12",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 133.37,
+          "lat": -64.55,
+          "basis": "logged",
+          "date": "1913-02-14",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 127.1,
+          "lat": -64.62,
+          "basis": "logged",
+          "date": "1913-02-15",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 120.29,
+          "lat": -64.8,
+          "basis": "logged",
+          "date": "1913-02-16",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 107.26,
+          "lat": -64.42,
+          "basis": "logged",
+          "date": "1913-02-18",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 101.76,
+          "lat": -64.05,
+          "basis": "logged",
+          "date": "1913-02-19",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 98.24,
+          "lat": -63.5,
+          "basis": "logged",
+          "date": "1913-02-20",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 95.87,
+          "lat": -63.24,
+          "basis": "logged",
+          "date": "1913-02-21",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 95.24,
+          "lat": -63.95,
+          "basis": "logged",
+          "date": "1913-02-22",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 95,
+          "lat": -66.3,
+          "basis": "derived",
+          "place": "Western Base, Shackleton Ice Shelf",
+          "date": "1913-02-23",
+          "ref": "Transcribed log of the Aurora, 23 February 1913",
+          "note": "Estimated position of the Western Base; see the voyage of the Aurora to it."
+        }
+      ]
+    },
+    {
+      "id": "west-home",
+      "mode": "sea",
+      "certainty": "documented",
+      "source": "log",
+      "party": "Aurora",
+      "waypoints": [
+        {
+          "lon": 95,
+          "lat": -66.3,
+          "basis": "derived",
+          "place": "Western Base, Shackleton Ice Shelf",
+          "date": "1913-02-23",
+          "ref": "Transcribed log of the Aurora, 23 February 1913",
+          "note": "Estimated position of the Western Base; see the voyage of the Aurora to it."
+        },
+        {
+          "lon": 94.72,
+          "lat": -63.84,
+          "basis": "logged",
+          "date": "1913-02-25",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 95.06,
+          "lat": -61.45,
+          "basis": "logged",
+          "date": "1913-02-26",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 96.4,
+          "lat": -59.01,
+          "basis": "logged",
+          "date": "1913-02-27",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 99.86,
+          "lat": -55.17,
+          "basis": "logged",
+          "date": "1913-03-01",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 103.81,
+          "lat": -54.11,
+          "basis": "logged",
+          "date": "1913-03-02",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 108.62,
+          "lat": -53.21,
+          "basis": "logged",
+          "date": "1913-03-03",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 113.78,
+          "lat": -52.46,
+          "basis": "logged",
+          "date": "1913-03-04",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 118.87,
+          "lat": -51.56,
+          "basis": "logged",
+          "date": "1913-03-05",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 126.37,
+          "lat": -48.7,
+          "basis": "logged",
+          "date": "1913-03-07",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 130.44,
+          "lat": -47.62,
+          "basis": "logged",
+          "date": "1913-03-08",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 137.66,
+          "lat": -45.54,
+          "basis": "logged",
+          "date": "1913-03-10",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 140.04,
+          "lat": -45.15,
+          "basis": "logged",
+          "date": "1913-03-11",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 141.7,
+          "lat": -45.01,
+          "basis": "logged",
+          "date": "1913-03-12",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 143.75,
+          "lat": -44.71,
+          "basis": "logged",
+          "date": "1913-03-13",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 146.26,
+          "lat": -43.88,
+          "basis": "logged",
+          "date": "1913-03-14",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 147.14,
+          "lat": -43.5,
+          "basis": "logged",
+          "date": "1913-03-15",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 147.113,
+          "lat": -43.487,
+          "basis": "shaping"
+        },
+        {
+          "lon": 147.063,
+          "lat": -43.437,
+          "basis": "shaping"
+        },
+        {
+          "lon": 147.288,
+          "lat": -43.212,
+          "basis": "shaping"
+        },
+        {
+          "lon": 147.288,
+          "lat": -43.112,
+          "basis": "shaping"
+        },
+        {
+          "lon": 147.388,
+          "lat": -42.912,
+          "basis": "shaping"
+        },
+        {
+          "lon": 147.363,
+          "lat": -42.887,
+          "basis": "shaping"
+        },
+        {
+          "lon": 147.337,
+          "lat": -42.887,
+          "basis": "shaping"
+        },
+        {
+          "lon": 147.317,
+          "lat": -42.883,
+          "basis": "gazetteer",
+          "place": "Hobart",
+          "date": "1913-03-15",
+          "ref": "The Home of the Blizzard, 15 March 1913",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "last-out",
+      "mode": "sea",
+      "certainty": "documented",
+      "source": "log",
+      "party": "Aurora",
+      "waypoints": [
+        {
+          "lon": 147.317,
+          "lat": -42.883,
+          "basis": "gazetteer",
+          "place": "Hobart",
+          "date": "1913-11-19",
+          "ref": "The Home of the Blizzard, 19 November 1913",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 147.337,
+          "lat": -42.887,
+          "basis": "shaping"
+        },
+        {
+          "lon": 147.363,
+          "lat": -42.887,
+          "basis": "shaping"
+        },
+        {
+          "lon": 147.388,
+          "lat": -42.912,
+          "basis": "shaping"
+        },
+        {
+          "lon": 147.288,
+          "lat": -43.112,
+          "basis": "shaping"
+        },
+        {
+          "lon": 147.288,
+          "lat": -43.212,
+          "basis": "shaping"
+        },
+        {
+          "lon": 147.063,
+          "lat": -43.437,
+          "basis": "shaping"
+        },
+        {
+          "lon": 146.9,
+          "lat": -44.43,
+          "basis": "logged",
+          "date": "1913-11-20",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 147.11,
+          "lat": -46.36,
+          "basis": "logged",
+          "date": "1913-11-21",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 147.77,
+          "lat": -48.46,
+          "basis": "logged",
+          "date": "1913-11-22",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 148.03,
+          "lat": -50,
+          "basis": "logged",
+          "date": "1913-11-23",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 148.26,
+          "lat": -53.78,
+          "basis": "logged",
+          "date": "1913-11-25",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 150.13,
+          "lat": -54.56,
+          "basis": "logged",
+          "date": "1913-11-26",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 156.15,
+          "lat": -54.42,
+          "basis": "logged",
+          "date": "1913-11-28",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 158.86,
+          "lat": -54.63,
+          "basis": "gazetteer",
+          "place": "Macquarie Island",
+          "date": "1913-11-29",
+          "ref": "Transcribed log of the Aurora, 29 November 1913",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "last-south",
+      "mode": "sea",
+      "certainty": "documented",
+      "source": "log",
+      "party": "Aurora",
+      "waypoints": [
+        {
+          "lon": 158.86,
+          "lat": -54.63,
+          "basis": "gazetteer",
+          "place": "Macquarie Island",
+          "date": "1913-12-05",
+          "ref": "Transcribed log of the Aurora, 5 December 1913",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 156.85,
+          "lat": -57.02,
+          "basis": "logged",
+          "date": "1913-12-07",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 152.95,
+          "lat": -60.71,
+          "basis": "logged",
+          "date": "1913-12-09",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 150.84,
+          "lat": -62.9,
+          "basis": "logged",
+          "date": "1913-12-10",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 148.55,
+          "lat": -64.4,
+          "basis": "logged",
+          "date": "1913-12-11",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 146.02,
+          "lat": -65.73,
+          "basis": "logged",
+          "date": "1913-12-12",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 142.667,
+          "lat": -67,
+          "basis": "gazetteer",
+          "place": "Cape Denison, Commonwealth Bay",
+          "date": "1913-12-13",
+          "ref": "The Home of the Blizzard, December 1913",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "west-again",
+      "mode": "sea",
+      "certainty": "documented",
+      "source": "log",
       "waypoints": [
         {
           "lon": 142.667,
@@ -436,24 +1545,101 @@
           "coordSource": "wikidata"
         },
         {
-          "lon": 141.913,
-          "lat": -66.762,
-          "basis": "shaping"
+          "lon": 140.77,
+          "lat": -66.07,
+          "basis": "logged",
+          "date": "1914-01-01",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
         },
         {
-          "lon": 135.063,
-          "lat": -66.087,
-          "basis": "shaping"
+          "lon": 138.43,
+          "lat": -65.79,
+          "basis": "logged",
+          "date": "1914-01-02",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
         },
         {
-          "lon": 133.238,
-          "lat": -66.037,
-          "basis": "shaping"
+          "lon": 133.18,
+          "lat": -64.42,
+          "basis": "logged",
+          "date": "1914-01-04",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
         },
         {
-          "lon": 125.613,
-          "lat": -66.362,
-          "basis": "shaping"
+          "lon": 130.84,
+          "lat": -64.21,
+          "basis": "logged",
+          "date": "1914-01-05",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 126.32,
+          "lat": -64.57,
+          "basis": "logged",
+          "date": "1914-01-07",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 124.09,
+          "lat": -64.88,
+          "basis": "logged",
+          "date": "1914-01-08",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 121.5,
+          "lat": -65.35,
+          "basis": "logged",
+          "date": "1914-01-09",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 118.21,
+          "lat": -64.87,
+          "basis": "logged",
+          "date": "1914-01-10",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 110.27,
+          "lat": -64.69,
+          "basis": "logged",
+          "date": "1914-01-12",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        },
+        {
+          "lon": 105.96,
+          "lat": -64.36,
+          "basis": "logged",
+          "date": "1914-01-13",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
+        }
+      ],
+      "party": "Aurora"
+    },
+    {
+      "id": "home",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "book",
+      "waypoints": [
+        {
+          "lon": 105.96,
+          "lat": -64.36,
+          "basis": "logged",
+          "date": "1914-01-13",
+          "ref": "Noon position in the transcribed log",
+          "source": "log"
         },
         {
           "lon": 95.15,

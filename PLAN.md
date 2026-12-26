@@ -87,7 +87,7 @@ Single tracker for the project. Keep under a page; update at each handover.
 - MapLibre zoom rises with latitude, so the same zoom shows a far bigger globe at the poles: fit views by size.
 
 ## Route detail
-`routes.json` holds only real points and the browser curves them. Nine voyages follow transcribed daily logs (Open Government
+`routes.json` holds only real points and the browser curves them. 14 expeditions follow transcribed daily logs (Open Government
 Licence), river legs follow Natural Earth (`scripts/river-route.ts`), the rest printed journals. Sourced positions, rivers aside: 6455 in the first 60.
 - **Checked December 2026:** every route compared with its sources. Worst errors fixed: Bellingshausen (misread digits, 2,200 km),
   Amundsen's *Fram* cruise (555 km), Cook 2 (one log a day ahead), La Pérouse (wrong longitude column, 350 km).
