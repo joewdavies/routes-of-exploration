@@ -94,7 +94,7 @@ Licence), river legs follow Natural Earth (`scripts/river-route.ts`), the rest p
 - **Limits of that check:** where a book prints no position, it shows the traveller was there, not that the modern place is right.
 - **Ancient and medieval places** (13 routes, 685 places) compared with scholarly gazetteers: 3 were wrong and are moved, 22 are
   contested, and the main rival locations are named in the notes; 93 could not be checked.
-- **Still thin, no usable fuller source:** Hōkūleʻa, Przhevalsky (18 latitudes taken, not printed), Bougainville, Amundsen's march (no printed longitudes), Hanno, Dias, Leif Erikson,
+- **Still thin, no usable fuller source:** Hōkūleʻa, Przhevalsky (18 latitudes taken, not printed; both Gobi crossings unnamed), Bougainville, Amundsen's march (no printed longitudes), Hanno, Dias, Leif Erikson,
   Nearchus, Zhang Qian, Hasekura. Scott's sledge positions are printed in Simpson 1923, in UK copyright until 2035: not used.
 
 ## Pictures

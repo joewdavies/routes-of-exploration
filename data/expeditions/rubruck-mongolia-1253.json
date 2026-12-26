@@ -278,6 +278,16 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 42.369,
+          "lat": 40.195,
+          "date": "1255-02-15",
+          "basis": "gazetteer",
+          "place": "Marsengen (Micingirt)",
+          "ref": "Rockhill 1900, p. 273: identifies it with Medshingert, between Kars and Erzerum",
+          "coordSource": "wikidata",
+          "source": "rockhill"
+        },
+        {
           "lon": 39.036,
           "lat": 39.603,
           "basis": "gazetteer",

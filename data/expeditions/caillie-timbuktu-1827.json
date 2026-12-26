@@ -60,6 +60,12 @@
       "title": "OpenStreetMap place data, searched through Nominatim",
       "url": "https://www.openstreetmap.org/copyright",
       "licence": "ODbL 1.0"
+    },
+    {
+      "id": "wptaghaza",
+      "title": "Wikipedia: Taghaza (coordinates only)",
+      "url": "https://en.wikipedia.org/wiki/Taghaza",
+      "licence": "CC BY-SA 4.0"
     }
   ],
   "legs": [
@@ -561,6 +567,38 @@
           "date": "1828-05-19",
           "ref": "Caillié, Travels (1830), volume 2, departure on 19 May 1828",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": -3.759,
+          "lat": 22.632,
+          "basis": "derived",
+          "place": "Wells of Telig",
+          "date": "1828-05-26",
+          "note": "Placed about 20 km east of Taoudenni: Caillié puts Toudeyni a little less than half a day west of the wells.",
+          "ref": "Caillié, Travels through Central Africa to Timbuctoo, vol. 2 (1830), pp. 117–119",
+          "source": "book2",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -5.0,
+          "lat": 23.6,
+          "basis": "gazetteer",
+          "place": "Wells of Trasas (Taghaza)",
+          "date": "1828-06-01",
+          "note": "Jomard’s station list gives the wells as Trazas or Tghazah.",
+          "ref": "Caillié, Travels through Central Africa to Timbuctoo, vol. 2 (1830), pp. 128–129; Jomard’s table of stations, French edition vol. 3",
+          "source": "book2",
+          "coordSource": "wptaghaza"
+        },
+        {
+          "lon": -5.668,
+          "lat": 29.829,
+          "basis": "gazetteer",
+          "place": "Bounou",
+          "date": "1828-07-14",
+          "ref": "Caillié, Travels through Central Africa to Timbuctoo, vol. 2 (1830), 14 July 1828",
+          "source": "book2",
+          "coordSource": "osm"
         },
         {
           "lon": -4.264,

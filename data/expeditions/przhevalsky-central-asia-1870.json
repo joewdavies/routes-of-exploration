@@ -178,6 +178,16 @@
           "stop": true
         },
         {
+          "lon": 110.308,
+          "lat": 40.791,
+          "date": "1871-06",
+          "basis": "gazetteer",
+          "place": "Bathar Sheilun monastery (Wudangzhao)",
+          "ref": "Mongolia, vol. I, pp. 155-158",
+          "coordSource": "wikidata",
+          "source": "vol1"
+        },
+        {
           "lon": 109.835,
           "lat": 40.656,
           "basis": "gazetteer",
@@ -224,6 +234,28 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 109.833,
+          "lat": 40.64,
+          "date": "1871",
+          "basis": "gazetteer",
+          "place": "Kunduling-gol, where the outward track was rejoined",
+          "ref": "Mongolia, vol. II, p. 13",
+          "coordSource": "wikidata",
+          "note": "Placed at the Kundulun district of Baotou, named after this river.",
+          "source": "vol2"
+        },
+        {
+          "lon": 111.224,
+          "lat": 41.323,
+          "date": "1871-12-12",
+          "basis": "gazetteer",
+          "place": "Shireti-tsu temple",
+          "ref": "Mongolia, vol. II, pp. 16-19",
+          "coordSource": "wikidata",
+          "note": "Identified with the Puhui temple at Xilamuren, the summer monastery of the Xilitu (Shiretu) lama, north of Hohhot, about the 53 miles the book gives.",
+          "source": "vol2"
+        },
+        {
           "lon": 114.881,
           "lat": 40.811,
           "basis": "gazetteer",
@@ -250,6 +282,17 @@
           "ref": "Mongolia, the Tangut Country (1876), vol. II, ch. II",
           "source": "vol2",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 111.224,
+          "lat": 41.323,
+          "date": "1872",
+          "basis": "gazetteer",
+          "place": "Shireti-tsu temple",
+          "ref": "Mongolia, vol. II, ch. II: the same road as the winter return",
+          "coordSource": "wikidata",
+          "note": "Identified with the Puhui temple at Xilamuren, the summer monastery of the Xilitu (Shiretu) lama, north of Hohhot, about the 53 miles the book gives.",
+          "source": "vol2"
         },
         {
           "lon": 109.835,

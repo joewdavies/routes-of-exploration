@@ -81,10 +81,23 @@
       "licence": "CC BY-SA 4.0"
     },
     {
+      "id": "wpplant",
+      "title": "Wikipedia: Burke and Wills Plant Camp (facts only, no text copied)",
+      "url": "https://en.wikipedia.org/wiki/Burke_and_Wills_Plant_Camp",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
       "id": "wikidata",
       "title": "Wikidata, coordinate locations (P625)",
       "url": "https://www.wikidata.org/",
       "licence": "CC0 1.0"
+    },
+    {
+      "id": "osm",
+      "title": "OpenStreetMap, place coordinates",
+      "url": "https://www.openstreetmap.org/",
+      "licence": "ODbL 1.0",
+      "author": "OpenStreetMap contributors"
     }
   ],
   "legs": [
@@ -286,6 +299,16 @@
           "ref": "Successful Exploration (Wills), left 16 December 1860; position of Camp 65"
         },
         {
+          "lon": 139.352,
+          "lat": -25.899,
+          "basis": "gazetteer",
+          "place": "Birdsville, Camp 76",
+          "date": "1860-12",
+          "ref": "Wikipedia: List of places associated with the Burke and Wills expedition, Camp 76; Wills's Field Book 2, camps 72 to 78, 22 to 26 December 1860",
+          "coordSource": "wikidata",
+          "source": "wplist"
+        },
+        {
           "lon": 139.9,
           "lat": -22.9,
           "basis": "gazetteer",
@@ -293,6 +316,43 @@
           "ref": "Wikipedia, Camp 89, Boulia",
           "source": "wplist",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 140.4,
+          "lat": -20.361,
+          "place": "Camp 104, Corella River",
+          "ref": "Wills's journal, 7 March 1861: latitude observed on the way down",
+          "note": "Latitude 20°21'40\" S, observed by Wills. Placed where the river, as mapped by OpenStreetMap, crosses that latitude.",
+          "basis": "derived",
+          "coordSource": "osm"
+        },
+        {
+          "lon": 140.59,
+          "lat": -20.25,
+          "place": "Camp 105, Corella River",
+          "ref": "Wills's Field Book 7, 27 January 1861",
+          "note": "Field Book 7 starts here, at latitude 20¼° S. Placed where the river, as mapped by OpenStreetMap, crosses that latitude.",
+          "basis": "derived",
+          "coordSource": "osm",
+          "date": "1861-01-27"
+        },
+        {
+          "lon": 140.71,
+          "lat": -19.25,
+          "place": "Camp 112, Cloncurry River",
+          "ref": "Wills's Field Book 7, latitude range and camps",
+          "note": "Field Book 7 ends here, at latitude 19¼° S. Placed where the river, as mapped by OpenStreetMap, crosses that latitude.",
+          "basis": "derived",
+          "coordSource": "osm"
+        },
+        {
+          "lon": 140.675,
+          "lat": -18.601,
+          "place": "Junction of the Cloncurry and Flinders rivers",
+          "ref": "Field Books 7 and 8: camps 112 to 119, down the lower Cloncurry",
+          "note": "They followed the river down; the junction is where OpenStreetMap maps it.",
+          "basis": "derived",
+          "coordSource": "osm"
         },
         {
           "lon": 140.827,
@@ -325,6 +385,43 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 140.675,
+          "lat": -18.601,
+          "place": "Junction of the Cloncurry and Flinders rivers",
+          "ref": "Field Books 7 and 8: camps 112 to 119, down the lower Cloncurry",
+          "note": "They followed the river down; the junction is where OpenStreetMap maps it.",
+          "basis": "derived",
+          "coordSource": "osm"
+        },
+        {
+          "lon": 140.71,
+          "lat": -19.25,
+          "place": "Camp 112, Cloncurry River",
+          "ref": "Wills's Field Book 7, latitude range and camps",
+          "note": "Field Book 7 ends here, at latitude 19¼° S. Placed where the river, as mapped by OpenStreetMap, crosses that latitude.",
+          "basis": "derived",
+          "coordSource": "osm"
+        },
+        {
+          "lon": 140.59,
+          "lat": -20.25,
+          "place": "Camp 105, Corella River",
+          "ref": "Wills's Field Book 7, 27 January 1861",
+          "note": "Field Book 7 starts here, at latitude 20¼° S. Placed where the river, as mapped by OpenStreetMap, crosses that latitude.",
+          "basis": "derived",
+          "coordSource": "osm"
+        },
+        {
+          "lon": 140.4,
+          "lat": -20.361,
+          "place": "Camp 104, Corella River",
+          "ref": "Wills's journal, 7 March 1861: latitude observed on the way down",
+          "note": "Latitude 20°21'40\" S, observed by Wills. Placed where the river, as mapped by OpenStreetMap, crosses that latitude.",
+          "basis": "derived",
+          "coordSource": "osm",
+          "date": "1861-03-07"
+        },
+        {
           "lon": 139.9,
           "lat": -22.9,
           "basis": "gazetteer",
@@ -332,6 +429,16 @@
           "date": "1861-03-25",
           "ref": "Wikipedia, 25 March, Gray's punishment",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 139.866,
+          "lat": -25.153,
+          "basis": "gazetteer",
+          "place": "Plant Camp, return Camp 46",
+          "date": "1861-04-03",
+          "ref": "Wikipedia: Burke and Wills Plant Camp, site confirmed as Camp 46R by Nick Hadnutt (University of Queensland, 2010)",
+          "coordSource": "wikidata",
+          "source": "wpplant"
         },
         {
           "lon": 139.352,

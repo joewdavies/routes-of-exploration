@@ -69,6 +69,14 @@
       "year": 1911
     },
     {
+      "id": "reise3",
+      "title": "Carsten Niebuhr, Reisebeschreibung nach Arabien und andern umliegenden Ländern, vol. 3 (Reisen durch Syrien und Palästina)",
+      "url": "https://archive.org/details/bub_gb_df5PAAAAYAAJ",
+      "licence": "Public domain",
+      "author": "Carsten Niebuhr",
+      "year": 1837
+    },
+    {
       "id": "wpn",
       "title": "Wikipedia: Carsten Niebuhr (facts only, no text copied)",
       "url": "https://en.wikipedia.org/wiki/Carsten_Niebuhr",
@@ -1973,18 +1981,130 @@
       ]
     },
     {
-      "id": "home",
+      "id": "levant-north",
       "mode": "land",
-      "certainty": "conjectural",
-      "source": "eb",
+      "certainty": "approximate",
+      "source": "reise3",
       "waypoints": [
         {
           "lon": 37.16,
           "lat": 36.2,
           "basis": "gazetteer",
           "place": "Aleppo",
-          "ref": "Britannica 1911, Niebuhr return journey (Wikisource)",
-          "source": "eb",
+          "date": "1766-06",
+          "ref": "Niebuhr, Reisebeschreibung vol. 3 (1837), p. 13",
+          "source": "reise3",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 36.161,
+          "lat": 36.203,
+          "basis": "gazetteer",
+          "place": "Antakya (Antioch)",
+          "date": "1766-06",
+          "ref": "Niebuhr, Reisebeschreibung vol. 3 (1837), p. 13–16",
+          "source": "reise3",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 36.192,
+          "lat": 36.492,
+          "basis": "gazetteer",
+          "place": "Belen (Beilan)",
+          "date": "1766-07",
+          "ref": "Niebuhr, Reisebeschreibung vol. 3 (1837), p. 19",
+          "source": "reise3",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 36.173,
+          "lat": 36.587,
+          "basis": "gazetteer",
+          "place": "İskenderun (Scanderoon)",
+          "date": "1766-07-13",
+          "ref": "Niebuhr, Reisebeschreibung vol. 3 (1837), p. 20",
+          "source": "reise3",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "cyprus",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "reise3",
+      "waypoints": [
+        {
+          "lon": 36.173,
+          "lat": 36.587,
+          "basis": "gazetteer",
+          "place": "İskenderun (Scanderoon)",
+          "date": "1766-07-13",
+          "ref": "Niebuhr, Reisebeschreibung vol. 3 (1837), p. 20",
+          "source": "reise3",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 35.75,
+          "lat": 36.45,
+          "basis": "shaping"
+        },
+        {
+          "lon": 34.75,
+          "lat": 35.8,
+          "basis": "shaping"
+        },
+        {
+          "lon": 34.2,
+          "lat": 34.92,
+          "basis": "shaping"
+        },
+        {
+          "lon": 33.633,
+          "lat": 34.917,
+          "basis": "gazetteer",
+          "place": "Larnaca",
+          "date": "1766-07-18",
+          "ref": "Niebuhr, Reisebeschreibung vol. 3 (1837), p. 20",
+          "source": "reise3",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 34.753,
+          "lat": 32.052,
+          "basis": "gazetteer",
+          "place": "Jaffa",
+          "date": "1766-07-30",
+          "ref": "Niebuhr, Reisebeschreibung vol. 3 (1837), p. 36",
+          "source": "reise3",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "palestine",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "reise3",
+      "waypoints": [
+        {
+          "lon": 34.753,
+          "lat": 32.052,
+          "basis": "gazetteer",
+          "place": "Jaffa",
+          "date": "1766-07-30",
+          "ref": "Niebuhr, Reisebeschreibung vol. 3 (1837), p. 36",
+          "source": "reise3",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 34.862,
+          "lat": 31.927,
+          "basis": "gazetteer",
+          "place": "Ramla",
+          "date": "1766-07",
+          "ref": "Niebuhr, Reisebeschreibung vol. 3 (1837), p. 43",
+          "source": "reise3",
           "coordSource": "wikidata"
         },
         {
@@ -1992,27 +2112,595 @@
           "lat": 31.777,
           "basis": "gazetteer",
           "place": "Jerusalem",
-          "ref": "Britannica 1911, Niebuhr return journey (Wikisource)",
-          "source": "eb",
+          "date": "1766-08",
+          "ref": "Niebuhr, Reisebeschreibung vol. 3 (1837), p. 43–71",
+          "source": "reise3",
           "coordSource": "wikidata"
         },
         {
-          "lon": 33.002,
-          "lat": 36.996,
+          "lon": 34.862,
+          "lat": 31.927,
           "basis": "gazetteer",
-          "place": "Mount Taurus",
-          "ref": "Britannica 1911, Niebuhr return journey (Wikisource)",
-          "source": "eb",
+          "place": "Ramla",
+          "date": "1766-08-13",
+          "ref": "Niebuhr, Reisebeschreibung vol. 3 (1837), p. 71",
+          "source": "reise3",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 34.753,
+          "lat": 32.052,
+          "basis": "gazetteer",
+          "place": "Jaffa",
+          "date": "1766-08-14",
+          "ref": "Niebuhr, Reisebeschreibung vol. 3 (1837), p. 71",
+          "source": "reise3",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "to-sidon",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "reise3",
+      "waypoints": [
+        {
+          "lon": 34.753,
+          "lat": 32.052,
+          "basis": "gazetteer",
+          "place": "Jaffa",
+          "date": "1766-08-14",
+          "ref": "Niebuhr, Reisebeschreibung vol. 3 (1837), p. 71",
+          "source": "reise3",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 34.65,
+          "lat": 32.3,
+          "basis": "shaping"
+        },
+        {
+          "lon": 34.9,
+          "lat": 32.92,
+          "basis": "shaping"
+        },
+        {
+          "lon": 35.084,
+          "lat": 32.926,
+          "basis": "gazetteer",
+          "place": "Acre",
+          "date": "1766-08-15",
+          "ref": "Niebuhr, Reisebeschreibung vol. 3 (1837), p. 71",
+          "source": "reise3",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 35.0,
+          "lat": 33.05,
+          "basis": "shaping"
+        },
+        {
+          "lon": 35.1,
+          "lat": 33.27,
+          "basis": "shaping"
+        },
+        {
+          "lon": 35.2,
+          "lat": 33.267,
+          "basis": "gazetteer",
+          "place": "Tyre",
+          "date": "1766-08-17",
+          "ref": "Niebuhr, Reisebeschreibung vol. 3 (1837), p. 77",
+          "source": "reise3",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 35.18,
+          "lat": 33.42,
+          "basis": "shaping"
+        },
+        {
+          "lon": 35.376,
+          "lat": 33.561,
+          "basis": "gazetteer",
+          "place": "Sidon",
+          "date": "1766-08-17",
+          "ref": "Niebuhr, Reisebeschreibung vol. 3 (1837), p. 77",
+          "source": "reise3",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "damascus",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "reise3",
+      "waypoints": [
+        {
+          "lon": 35.376,
+          "lat": 33.561,
+          "basis": "gazetteer",
+          "place": "Sidon",
+          "date": "1766-08-17",
+          "ref": "Niebuhr, Reisebeschreibung vol. 3 (1837), p. 77",
+          "source": "reise3",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 35.485,
+          "lat": 33.624,
+          "basis": "gazetteer",
+          "place": "Chhim",
+          "date": "1766-08",
+          "ref": "Niebuhr, Reisebeschreibung vol. 3 (1837), p. 82",
+          "source": "reise3",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 36.292,
+          "lat": 33.513,
+          "basis": "gazetteer",
+          "place": "Damascus",
+          "date": "1766-08",
+          "ref": "Niebuhr, Reisebeschreibung vol. 3 (1837), p. 83–90",
+          "source": "reise3",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 35.376,
+          "lat": 33.561,
+          "basis": "gazetteer",
+          "place": "Sidon",
+          "date": "1766-08-27",
+          "ref": "Niebuhr, Reisebeschreibung vol. 3 (1837), p. 91",
+          "source": "reise3",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "to-latakia",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "reise3",
+      "waypoints": [
+        {
+          "lon": 35.376,
+          "lat": 33.561,
+          "basis": "gazetteer",
+          "place": "Sidon",
+          "date": "1766-08-27",
+          "ref": "Niebuhr, Reisebeschreibung vol. 3 (1837), p. 91",
+          "source": "reise3",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 35.3,
+          "lat": 33.65,
+          "basis": "shaping"
+        },
+        {
+          "lon": 35.33,
+          "lat": 33.93,
+          "basis": "shaping"
+        },
+        {
+          "lon": 35.55,
+          "lat": 34.3,
+          "basis": "shaping"
+        },
+        {
+          "lon": 35.75,
+          "lat": 34.48,
+          "basis": "shaping"
+        },
+        {
+          "lon": 35.834,
+          "lat": 34.437,
+          "basis": "gazetteer",
+          "place": "Tripoli",
+          "date": "1766-08-28",
+          "ref": "Niebuhr, Reisebeschreibung vol. 3 (1837), p. 91",
+          "source": "reise3",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 35.75,
+          "lat": 34.6,
+          "basis": "shaping"
+        },
+        {
+          "lon": 35.73,
+          "lat": 34.9,
+          "basis": "shaping"
+        },
+        {
+          "lon": 35.7,
+          "lat": 35.4,
+          "basis": "shaping"
+        },
+        {
+          "lon": 35.778,
+          "lat": 35.52,
+          "basis": "gazetteer",
+          "place": "Latakia",
+          "date": "1766-08-29",
+          "ref": "Niebuhr, Reisebeschreibung vol. 3 (1837), p. 93–94",
+          "source": "reise3",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "to-aleppo",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "reise3",
+      "waypoints": [
+        {
+          "lon": 35.778,
+          "lat": 35.52,
+          "basis": "gazetteer",
+          "place": "Latakia",
+          "date": "1766-08-29",
+          "ref": "Niebuhr, Reisebeschreibung vol. 3 (1837), p. 93–94",
+          "source": "reise3",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 36.318,
+          "lat": 35.813,
+          "basis": "gazetteer",
+          "place": "Jisr ash-Shughur",
+          "date": "1766-09-02",
+          "ref": "Niebuhr, Reisebeschreibung vol. 3 (1837), p. 94",
+          "source": "reise3",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 36.567,
+          "lat": 35.791,
+          "basis": "gazetteer",
+          "place": "Urum al-Jawz",
+          "date": "1766-09-03",
+          "ref": "Niebuhr, Reisebeschreibung vol. 3 (1837), p. 94",
+          "source": "reise3",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 36.717,
+          "lat": 35.9,
+          "basis": "gazetteer",
+          "place": "Sarmin",
+          "date": "1766-09-04",
+          "ref": "Niebuhr, Reisebeschreibung vol. 3 (1837), p. 94",
+          "source": "reise3",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 37.16,
+          "lat": 36.2,
+          "basis": "gazetteer",
+          "place": "Aleppo",
+          "date": "1766-09-05",
+          "ref": "Niebuhr, Reisebeschreibung vol. 3 (1837), p. 94",
+          "source": "reise3",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "anatolia",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "reise3",
+      "waypoints": [
+        {
+          "lon": 37.16,
+          "lat": 36.2,
+          "basis": "gazetteer",
+          "place": "Aleppo",
+          "date": "1766-09-05",
+          "ref": "Niebuhr, Reisebeschreibung vol. 3 (1837), p. 94",
+          "source": "reise3",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 37.051,
+          "lat": 36.117,
+          "basis": "gazetteer",
+          "place": "Khan Tuman",
+          "date": "1766-11-20",
+          "ref": "Niebuhr, Reisebeschreibung vol. 3 (1837), p. 100",
+          "source": "reise3",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 36.672,
+          "lat": 36.011,
+          "basis": "gazetteer",
+          "place": "Maarrat Misrin",
+          "date": "1766-11-20",
+          "ref": "Niebuhr, Reisebeschreibung vol. 3 (1837), p. 100",
+          "source": "reise3",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 36.454,
+          "lat": 36.139,
+          "basis": "gazetteer",
+          "place": "Salqin",
+          "date": "1766-11-21",
+          "ref": "Niebuhr, Reisebeschreibung vol. 3 (1837), p. 100",
+          "source": "reise3",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 36.161,
+          "lat": 36.203,
+          "basis": "gazetteer",
+          "place": "Antakya",
+          "date": "1766-11-22",
+          "ref": "Niebuhr, Reisebeschreibung vol. 3 (1837), p. 100",
+          "source": "reise3",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 36.192,
+          "lat": 36.492,
+          "basis": "gazetteer",
+          "place": "Belen (Beilan)",
+          "date": "1766-11-24",
+          "ref": "Niebuhr, Reisebeschreibung vol. 3 (1837), p. 100",
+          "source": "reise3",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 36.173,
+          "lat": 36.587,
+          "basis": "gazetteer",
+          "place": "İskenderun",
+          "date": "1766-11-25",
+          "ref": "Niebuhr, Reisebeschreibung vol. 3 (1837), p. 100",
+          "source": "reise3",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 36.217,
+          "lat": 36.75,
+          "basis": "gazetteer",
+          "place": "Payas",
+          "date": "1766-11-25",
+          "ref": "Niebuhr, Reisebeschreibung vol. 3 (1837), p. 100",
+          "source": "reise3",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 35.886,
+          "lat": 36.924,
+          "basis": "gazetteer",
+          "place": "Kurtkulağı",
+          "date": "1766-11-26",
+          "ref": "Niebuhr, Reisebeschreibung vol. 3 (1837), p. 100",
+          "source": "reise3",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 35.619,
+          "lat": 36.958,
+          "basis": "gazetteer",
+          "place": "Misis",
+          "date": "1766-11-27",
+          "ref": "Niebuhr, Reisebeschreibung vol. 3 (1837), p. 100",
+          "source": "reise3",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 35.325,
+          "lat": 36.986,
+          "basis": "gazetteer",
+          "place": "Adana",
+          "date": "1766-11-28",
+          "ref": "Niebuhr, Reisebeschreibung vol. 3 (1837), p. 100",
+          "source": "reise3",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 34.769,
+          "lat": 37.512,
+          "basis": "gazetteer",
+          "place": "Çiftehan",
+          "date": "1766-12-03",
+          "ref": "Niebuhr, Reisebeschreibung vol. 3 (1837), p. 101",
+          "source": "reise3",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 34.484,
+          "lat": 37.547,
+          "basis": "gazetteer",
+          "place": "Ulukışla",
+          "date": "1766-12-04",
+          "ref": "Niebuhr, Reisebeschreibung vol. 3 (1837), p. 101",
+          "source": "reise3",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 34.048,
+          "lat": 37.514,
+          "basis": "gazetteer",
+          "place": "Ereğli",
+          "date": "1766-12-05",
+          "ref": "Niebuhr, Reisebeschreibung vol. 3 (1837), p. 101",
+          "source": "reise3",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 33.551,
+          "lat": 37.715,
+          "basis": "gazetteer",
+          "place": "Karapınar",
+          "date": "1766-12-08",
+          "ref": "Niebuhr, Reisebeschreibung vol. 3 (1837), p. 101",
+          "source": "reise3",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 33.05,
+          "lat": 37.717,
+          "basis": "gazetteer",
+          "place": "İsmil",
+          "date": "1766-12-09",
+          "ref": "Niebuhr, Reisebeschreibung vol. 3 (1837), p. 101",
+          "source": "reise3",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 32.492,
+          "lat": 37.873,
+          "basis": "gazetteer",
+          "place": "Konya",
+          "date": "1766-12-11",
+          "ref": "Niebuhr, Reisebeschreibung vol. 3 (1837), p. 101",
+          "source": "reise3",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 32.417,
+          "lat": 37.933,
+          "basis": "gazetteer",
+          "place": "Sille",
+          "date": "1766-12-22",
+          "ref": "Niebuhr, Reisebeschreibung vol. 3 (1837), p. 126",
+          "source": "reise3",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 31.914,
+          "lat": 38.279,
+          "basis": "gazetteer",
+          "place": "Ilgın",
+          "date": "1766-12-25",
+          "ref": "Niebuhr, Reisebeschreibung vol. 3 (1837), p. 128–134",
+          "source": "reise3",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 31.416,
+          "lat": 38.359,
+          "basis": "gazetteer",
+          "place": "Akşehir",
+          "date": "1766-12-26",
+          "ref": "Niebuhr, Reisebeschreibung vol. 3 (1837), p. 128–134",
+          "source": "reise3",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 31.027,
+          "lat": 38.593,
+          "basis": "gazetteer",
+          "place": "Çay",
+          "date": "1766-12-27",
+          "ref": "Niebuhr, Reisebeschreibung vol. 3 (1837), p. 128–134",
+          "source": "reise3",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 30.539,
+          "lat": 38.758,
+          "basis": "gazetteer",
+          "place": "Afyonkarahisar",
+          "date": "1766-12-29",
+          "ref": "Niebuhr, Reisebeschreibung vol. 3 (1837), p. 128–134",
+          "source": "reise3",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 30.347,
+          "lat": 38.954,
+          "basis": "gazetteer",
+          "place": "Anıtkaya (Eğret)",
+          "date": "1767-01-05",
+          "ref": "Niebuhr, Reisebeschreibung vol. 3 (1837), p. 134",
+          "source": "reise3",
+          "coordSource": "wikidata",
+          "note": "Niebuhr writes Eriet."
+        },
+        {
+          "lon": 29.983,
+          "lat": 39.424,
+          "basis": "gazetteer",
+          "place": "Kütahya",
+          "date": "1767-01-07",
+          "ref": "Niebuhr, Reisebeschreibung vol. 3 (1837), p. 128–134",
+          "source": "reise3",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 29.89,
+          "lat": 39.615,
+          "basis": "gazetteer",
+          "place": "Seyitömer",
+          "date": "1767-01-09",
+          "ref": "Niebuhr, Reisebeschreibung vol. 3 (1837), p. 128–134",
+          "source": "reise3",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 29.316,
+          "lat": 40.166,
+          "basis": "gazetteer",
+          "place": "Aksu",
+          "date": "1767-01-12",
+          "note": "Taken to be the Aksu east of Bursa, a day before he reached the city.",
+          "ref": "Niebuhr, Reisebeschreibung vol. 3 (1837), p. 128–134",
+          "source": "reise3",
           "coordSource": "wikidata"
         },
         {
           "lon": 29.081,
           "lat": 40.191,
           "basis": "gazetteer",
-          "place": "Brussa",
-          "ref": "Britannica 1911, Niebuhr return journey (Wikisource)",
-          "source": "eb",
+          "place": "Bursa",
+          "date": "1767-01-13",
+          "ref": "Niebuhr, Reisebeschreibung vol. 3 (1837), p. 128–134",
+          "source": "reise3",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 28.884,
+          "lat": 40.375,
+          "basis": "gazetteer",
+          "place": "Mudanya",
+          "date": "1767-02-14",
+          "ref": "Niebuhr, Reisebeschreibung vol. 3 (1837), p. 153",
+          "source": "reise3",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "marmara",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "reise3",
+      "waypoints": [
+        {
+          "lon": 28.884,
+          "lat": 40.375,
+          "basis": "gazetteer",
+          "place": "Mudanya",
+          "date": "1767-02-14",
+          "ref": "Niebuhr, Reisebeschreibung vol. 3 (1837), p. 153",
+          "source": "reise3",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 28.75,
+          "lat": 40.55,
+          "basis": "shaping"
         },
         {
           "lon": 28.96,
@@ -2025,16 +2713,526 @@
           "source": "eb",
           "coordSource": "wikidata",
           "stop": true
+        }
+      ]
+    },
+    {
+      "id": "europe",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "reise3",
+      "waypoints": [
+        {
+          "lon": 28.96,
+          "lat": 41.01,
+          "basis": "gazetteer",
+          "place": "Constantinople",
+          "date": "1767-02",
+          "ref": "Britannica 1911, Niebuhr return journey (Wikisource)",
+          "source": "eb",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 28.777,
+          "lat": 41.022,
+          "basis": "gazetteer",
+          "place": "Küçükçekmece",
+          "date": "1767-06-08",
+          "ref": "Niebuhr, Reisebeschreibung vol. 3 (1837), p. 159",
+          "source": "reise3",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 28.548,
+          "lat": 41.031,
+          "basis": "gazetteer",
+          "place": "Büyükçekmece",
+          "date": "1767-06",
+          "ref": "Niebuhr, Reisebeschreibung vol. 3 (1837), p. 160",
+          "source": "reise3",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 28.367,
+          "lat": 41.054,
+          "basis": "gazetteer",
+          "place": "Selimpaşa",
+          "date": "1767-06",
+          "note": "Niebuhr writes Biwados, the old Epibatos.",
+          "ref": "Niebuhr, Reisebeschreibung vol. 3 (1837), p. 160",
+          "source": "reise3",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 28.246,
+          "lat": 41.074,
+          "basis": "gazetteer",
+          "place": "Silivri",
+          "date": "1767-06",
+          "ref": "Niebuhr, Reisebeschreibung vol. 3 (1837), p. 160",
+          "source": "reise3",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 27.803,
+          "lat": 41.16,
+          "basis": "gazetteer",
+          "place": "Çorlu",
+          "date": "1767-06",
+          "ref": "Niebuhr, Reisebeschreibung vol. 3 (1837), p. 160",
+          "source": "reise3",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 27.544,
+          "lat": 41.299,
+          "basis": "gazetteer",
+          "place": "Büyükkarıştıran",
+          "date": "1767-06",
+          "ref": "Niebuhr, Reisebeschreibung vol. 3 (1837), p. 160",
+          "source": "reise3",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 27.357,
+          "lat": 41.406,
+          "basis": "gazetteer",
+          "place": "Lüleburgaz",
+          "date": "1767-06",
+          "ref": "Niebuhr, Reisebeschreibung vol. 3 (1837), p. 160",
+          "source": "reise3",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 27.093,
+          "lat": 41.432,
+          "basis": "gazetteer",
+          "place": "Babaeski",
+          "date": "1767-06",
+          "ref": "Niebuhr, Reisebeschreibung vol. 3 (1837), p. 160",
+          "source": "reise3",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 26.817,
+          "lat": 41.55,
+          "basis": "gazetteer",
+          "place": "Havsa",
+          "date": "1767-06",
+          "ref": "Niebuhr, Reisebeschreibung vol. 3 (1837), p. 160",
+          "source": "reise3",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 26.574,
+          "lat": 41.673,
+          "basis": "gazetteer",
+          "place": "Edirne",
+          "date": "1767-06-12",
+          "ref": "Niebuhr, Reisebeschreibung vol. 3 (1837), p. 160",
+          "source": "reise3",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 26.924,
+          "lat": 42.978,
+          "basis": "gazetteer",
+          "place": "Rish",
+          "date": "1767-06-20",
+          "note": "Niebuhr writes Tschalikovak, the old Chalykavak; his latitude 42°59′ agrees.",
+          "ref": "Niebuhr, Reisebeschreibung vol. 3 (1837), p. 159–228",
+          "source": "reise3",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 26.812,
+          "lat": 43.161,
+          "basis": "gazetteer",
+          "place": "Veliki Preslav",
+          "date": "1767-06-21",
+          "note": "Niebuhr writes Eski Stambul.",
+          "ref": "Niebuhr, Reisebeschreibung vol. 3 (1837), p. 159–228",
+          "source": "reise3",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 26.529,
+          "lat": 43.541,
+          "basis": "gazetteer",
+          "place": "Razgrad",
+          "date": "1767-06-22",
+          "ref": "Niebuhr, Reisebeschreibung vol. 3 (1837), p. 159–228",
+          "source": "reise3",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 26.264,
+          "lat": 43.704,
+          "basis": "gazetteer",
+          "place": "Vetovo",
+          "date": "1767-06-23",
+          "ref": "Niebuhr, Reisebeschreibung vol. 3 (1837), p. 159–228",
+          "source": "reise3",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 26.099,
+          "lat": 43.806,
+          "basis": "gazetteer",
+          "place": "Chervena Voda",
+          "date": "1767-06-23",
+          "note": "Niebuhr writes Tschernovada; read here as Chervena Voda, just before Ruse.",
+          "ref": "Niebuhr, Reisebeschreibung vol. 3 (1837), p. 159–228",
+          "source": "reise3",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 25.954,
+          "lat": 43.845,
+          "basis": "gazetteer",
+          "place": "Ruse",
+          "date": "1767-06-24",
+          "ref": "Niebuhr, Reisebeschreibung vol. 3 (1837), p. 159–228",
+          "source": "reise3",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 25.967,
+          "lat": 43.9,
+          "basis": "gazetteer",
+          "place": "Giurgiu",
+          "date": "1767-06-24",
+          "ref": "Niebuhr, Reisebeschreibung vol. 3 (1837), p. 159–228",
+          "source": "reise3",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 26.101,
+          "lat": 44.267,
+          "basis": "gazetteer",
+          "place": "Copăceni",
+          "date": "1767-06-27",
+          "ref": "Niebuhr, Reisebeschreibung vol. 3 (1837), p. 159–228",
+          "source": "reise3",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 26.098,
+          "lat": 44.413,
+          "basis": "gazetteer",
+          "place": "Bucharest",
+          "date": "1767-06",
+          "ref": "Niebuhr, Reisebeschreibung vol. 3 (1837), p. 159–228",
+          "source": "reise3",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 26.817,
+          "lat": 45.152,
+          "basis": "gazetteer",
+          "place": "Buzău",
+          "date": "1767-07",
+          "ref": "Niebuhr, Reisebeschreibung vol. 3 (1837), p. 159–228",
+          "source": "reise3",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 27.06,
+          "lat": 45.38,
+          "basis": "gazetteer",
+          "place": "Râmnicu Sărat",
+          "date": "1767-07",
+          "ref": "Niebuhr, Reisebeschreibung vol. 3 (1837), p. 159–228",
+          "source": "reise3",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 27.18,
+          "lat": 45.7,
+          "basis": "gazetteer",
+          "place": "Focșani",
+          "date": "1767-07-07",
+          "ref": "Niebuhr, Reisebeschreibung vol. 3 (1837), p. 159–228",
+          "source": "reise3",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 27.667,
+          "lat": 46.217,
+          "basis": "gazetteer",
+          "place": "Bârlad",
+          "date": "1767-07-08",
+          "ref": "Niebuhr, Reisebeschreibung vol. 3 (1837), p. 159–228",
+          "source": "reise3",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 27.589,
+          "lat": 47.162,
+          "basis": "gazetteer",
+          "place": "Iași",
+          "date": "1767-07",
+          "ref": "Niebuhr, Reisebeschreibung vol. 3 (1837), p. 159–228",
+          "source": "reise3",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 27.201,
+          "lat": 47.792,
+          "basis": "gazetteer",
+          "place": "Ștefănești",
+          "date": "1767-07-15",
+          "ref": "Niebuhr, Reisebeschreibung vol. 3 (1837), p. 159–228",
+          "source": "reise3",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 26.486,
+          "lat": 48.508,
+          "basis": "gazetteer",
+          "place": "Khotyn",
+          "date": "1767-07-17",
+          "ref": "Niebuhr, Reisebeschreibung vol. 3 (1837), p. 159–228",
+          "source": "reise3",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 26.488,
+          "lat": 48.55,
+          "basis": "gazetteer",
+          "place": "Zhvanets",
+          "date": "1767-07",
+          "ref": "Niebuhr, Reisebeschreibung vol. 3 (1837), p. 159–228",
+          "source": "reise3",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 26.581,
+          "lat": 48.681,
+          "basis": "gazetteer",
+          "place": "Kamianets-Podilskyi",
+          "date": "1767-07",
+          "ref": "Niebuhr, Reisebeschreibung vol. 3 (1837), p. 159–228",
+          "source": "reise3",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 25.618,
+          "lat": 49.388,
+          "basis": "gazetteer",
+          "place": "Mykulyntsi",
+          "date": "1767-07-30",
+          "ref": "Niebuhr, Reisebeschreibung vol. 3 (1837), p. 159–228",
+          "source": "reise3",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 25.147,
+          "lat": 49.662,
+          "basis": "gazetteer",
+          "place": "Zboriv",
+          "date": "1767-07-31",
+          "ref": "Niebuhr, Reisebeschreibung vol. 3 (1837), p. 159–228",
+          "source": "reise3",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 24.032,
+          "lat": 49.842,
+          "basis": "gazetteer",
+          "place": "Lviv",
+          "date": "1767-08-01",
+          "ref": "Niebuhr, Reisebeschreibung vol. 3 (1837), p. 159–228",
+          "source": "reise3",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 23.723,
+          "lat": 49.919,
+          "basis": "gazetteer",
+          "place": "Ivano-Frankove",
+          "date": "1767-08-08",
+          "ref": "Niebuhr, Reisebeschreibung vol. 3 (1837), p. 159–228",
+          "source": "reise3",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 23.617,
+          "lat": 50.25,
+          "basis": "gazetteer",
+          "place": "Rava-Ruska",
+          "date": "1767-08-09",
+          "ref": "Niebuhr, Reisebeschreibung vol. 3 (1837), p. 159–228",
+          "source": "reise3",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 23.259,
+          "lat": 50.721,
+          "basis": "gazetteer",
+          "place": "Zamość",
+          "date": "1767-08-11",
+          "ref": "Niebuhr, Reisebeschreibung vol. 3 (1837), p. 159–228",
+          "source": "reise3",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 22.567,
+          "lat": 51.25,
+          "basis": "gazetteer",
+          "place": "Lublin",
+          "date": "1767-08-13",
+          "ref": "Niebuhr, Reisebeschreibung vol. 3 (1837), p. 159–228",
+          "source": "reise3",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 21.969,
+          "lat": 51.417,
+          "basis": "gazetteer",
+          "place": "Puławy",
+          "date": "1767-08-15",
+          "ref": "Niebuhr, Reisebeschreibung vol. 3 (1837), p. 159–228",
+          "source": "reise3",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 21.421,
+          "lat": 51.69,
+          "basis": "gazetteer",
+          "place": "Ryczywół",
+          "date": "1767-08-16",
+          "ref": "Niebuhr, Reisebeschreibung vol. 3 (1837), p. 159–228",
+          "source": "reise3",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 21.214,
+          "lat": 51.984,
+          "basis": "gazetteer",
+          "place": "Góra Kalwaria",
+          "date": "1767-08-17",
+          "ref": "Niebuhr, Reisebeschreibung vol. 3 (1837), p. 159–228",
+          "source": "reise3",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 21.117,
+          "lat": 52.083,
+          "basis": "gazetteer",
+          "place": "Konstancin-Jeziorna",
+          "date": "1767-08-17",
+          "ref": "Niebuhr, Reisebeschreibung vol. 3 (1837), p. 159–228",
+          "source": "reise3",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 21.011,
+          "lat": 52.23,
+          "basis": "gazetteer",
+          "place": "Warsaw",
+          "date": "1767-08-18",
+          "ref": "Niebuhr, Reisebeschreibung vol. 3 (1837), p. 159–228",
+          "source": "reise3",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 20.527,
+          "lat": 51.974,
+          "basis": "gazetteer",
+          "place": "Mszczonów",
+          "date": "1767-09-06",
+          "ref": "Niebuhr, Reisebeschreibung vol. 3 (1837), p. 159–228",
+          "source": "reise3",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 20.25,
+          "lat": 51.767,
+          "basis": "gazetteer",
+          "place": "Rawa Mazowiecka",
+          "date": "1767-09-07",
+          "ref": "Niebuhr, Reisebeschreibung vol. 3 (1837), p. 159–228",
+          "source": "reise3",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 19.683,
+          "lat": 51.4,
+          "basis": "gazetteer",
+          "place": "Piotrków Trybunalski",
+          "date": "1767-09-08",
+          "ref": "Niebuhr, Reisebeschreibung vol. 3 (1837), p. 159–228",
+          "source": "reise3",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 19.333,
+          "lat": 51.433,
+          "basis": "gazetteer",
+          "place": "Rożniatowice",
+          "date": "1767-09-09",
+          "ref": "Niebuhr, Reisebeschreibung vol. 3 (1837), p. 159–228",
+          "source": "reise3",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 18.933,
+          "lat": 51.433,
+          "basis": "gazetteer",
+          "place": "Widawa",
+          "date": "1767-09-09",
+          "ref": "Niebuhr, Reisebeschreibung vol. 3 (1837), p. 159–228",
+          "source": "reise3",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 18.15,
+          "lat": 51.3,
+          "basis": "gazetteer",
+          "place": "Wieruszów",
+          "date": "1767-09-10",
+          "ref": "Niebuhr, Reisebeschreibung vol. 3 (1837), p. 159–228",
+          "source": "reise3",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 17.032,
+          "lat": 51.11,
+          "basis": "gazetteer",
+          "place": "Wrocław",
+          "date": "1767-09",
+          "ref": "Niebuhr, Reisebeschreibung vol. 3 (1837), p. 159–228",
+          "source": "reise3",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "to-denmark",
+      "mode": "land",
+      "certainty": "conjectural",
+      "source": "eb",
+      "waypoints": [
+        {
+          "lon": 17.032,
+          "lat": 51.11,
+          "basis": "gazetteer",
+          "place": "Wrocław",
+          "date": "1767-09",
+          "ref": "Niebuhr, Reisebeschreibung vol. 3 (1837), p. 159–228",
+          "source": "reise3",
+          "coordSource": "wikidata"
         },
         {
           "lon": 12.569,
           "lat": 55.676,
           "basis": "gazetteer",
           "place": "Copenhagen",
-          "date": "1767-11",
+          "date": "1767-11-20",
           "note": "Niebuhr reached home almost seven years after leaving.",
-          "ref": "Britannica 1911, Niebuhr return journey (Wikisource)",
-          "source": "eb",
+          "ref": "Niebuhr, Reisebeschreibung vol. 3 (1837), p. 228",
+          "source": "reise3",
           "coordSource": "wikidata",
           "stop": true
         }

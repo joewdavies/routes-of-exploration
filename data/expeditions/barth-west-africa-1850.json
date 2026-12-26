@@ -224,10 +224,37 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 8.67,
+          "lat": 14.54,
+          "basis": "gazetteer",
+          "place": "Tagelel",
+          "date": "1851-01",
+          "ref": "Vol. 1, journal January 1851",
+          "coordSource": "wikidata"
+        },
+        {
           "lon": 7.987,
           "lat": 13.757,
           "basis": "gazetteer",
           "place": "Tasawa",
+          "ref": "Vol. 1, journal January 1851",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 7.914,
+          "lat": 13.526,
+          "basis": "gazetteer",
+          "place": "Gazawa",
+          "date": "1851-01-18",
+          "ref": "Vol. 1, journal 18 January 1851",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 7.795,
+          "lat": 13.298,
+          "basis": "gazetteer",
+          "place": "Dankama",
+          "date": "1851-01",
           "ref": "Vol. 1, journal January 1851",
           "coordSource": "wikidata"
         },
@@ -259,6 +286,15 @@
           "date": "1851-03",
           "ref": "Vol. 1, journal March 1851",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 10.049,
+          "lat": 13.137,
+          "basis": "gazetteer",
+          "place": "Mashena",
+          "date": "1851-03-20",
+          "ref": "Vol. 1, journal 20 March 1851",
+          "coordSource": "osm"
         },
         {
           "lon": 13.566,
@@ -533,12 +569,30 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 10.141,
+          "lat": 13.517,
+          "basis": "gazetteer",
+          "place": "Bune",
+          "date": "1852-12-14",
+          "ref": "Vol. 3, journal 14 December 1852",
+          "coordSource": "wikidata"
+        },
+        {
           "lon": 10.266,
           "lat": 13.987,
           "basis": "gazetteer",
           "place": "Gure",
           "date": "1852-12",
           "ref": "Vol. 3, journal 17 to 19 December 1852",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 9.155,
+          "lat": 13.71,
+          "basis": "gazetteer",
+          "place": "Mirriya",
+          "date": "1852-12-24",
+          "ref": "Vol. 3, journal 24 December 1852",
           "coordSource": "wikidata"
         },
         {
@@ -759,6 +813,15 @@
           "date": "1854-11",
           "ref": "Vol. 3, journal November 1854",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 10.049,
+          "lat": 13.137,
+          "basis": "gazetteer",
+          "place": "Mashena",
+          "date": "1854-11",
+          "ref": "Vol. 3, journal November 1854",
+          "coordSource": "osm"
         },
         {
           "lon": 13.566,
