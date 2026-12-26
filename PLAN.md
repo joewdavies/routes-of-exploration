@@ -55,7 +55,7 @@ Single tracker for the project. Keep under a page; update at each handover.
   takes sea legs the shortest way round the land; run it after any change to one. Lines still touch land where a sourced
   point lies inside our simplified coast, as we never move those.
 - **Address** (Joe): keeps the place looked at (`at=lat,lon,zoom`) once the user has moved the map.
-- **Points between waypoints every 2 degrees**: own code and data stay under the 200 KB budget (about 180 KB gzipped with 84 expeditions).
+- **Points between waypoints every 2 degrees**: own code and data stay under the 200 KB budget (about 185 KB gzipped with 96 expeditions).
 - **Static pages** come from a Vite plugin, `scripts/pages.ts`. The site address is set once, in `.env`.
 - **Languages** (Joe): French, German and Spanish, each with its own pages (`/fr/` and so on), so search engines find them.
   English texts are the keys: `t('Filters')` in code, `data/translations/<lang>/*.json` for the rest. The build stops if a text
