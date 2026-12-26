@@ -65,6 +65,14 @@
       "title": "Wikidata, coordinate locations (P625)",
       "url": "https://www.wikidata.org/",
       "licence": "CC0 1.0"
+    },
+    {
+      "id": "yule2",
+      "title": "The Book of Ser Marco Polo, ed. Yule and Cordier, volume 2 (Project Gutenberg)",
+      "url": "https://www.gutenberg.org/ebooks/12410",
+      "licence": "Public domain",
+      "author": "Marco Polo; trans. Henry Yule, rev. Henri Cordier",
+      "year": 1903
     }
   ],
   "legs": [
@@ -370,6 +378,15 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 34.636,
+          "lat": 24.201,
+          "basis": "gazetteer",
+          "place": "Humaithara (tomb of al-Shadhili)",
+          "ref": "Defrémery & Sanguinetti, vol. 1: the station of Homaïthirà, on the way from Edfu",
+          "source": "defremery",
+          "coordSource": "wikidata"
+        },
+        {
           "lon": 36.49,
           "lat": 22.331,
           "basis": "gazetteer",
@@ -386,6 +403,398 @@
           "ref": "Defrémery & Sanguinetti, vol. 1, p. 111",
           "source": "defremery",
           "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "nile-1326",
+      "mode": "river",
+      "certainty": "approximate",
+      "source": "defremery",
+      "waypoints": [
+        {
+          "lon": 32.75,
+          "lat": 25.917,
+          "basis": "gazetteer",
+          "place": "Qus",
+          "ref": "Defrémery & Sanguinetti, vol. 1, p. 111",
+          "source": "defremery",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 32.74,
+          "lat": 25.921,
+          "basis": "river"
+        },
+        {
+          "lon": 32.786,
+          "lat": 26.007,
+          "basis": "river"
+        },
+        {
+          "lon": 32.763,
+          "lat": 26.112,
+          "basis": "river"
+        },
+        {
+          "lon": 32.649,
+          "lat": 26.18,
+          "basis": "river"
+        },
+        {
+          "lon": 32.625,
+          "lat": 26.174,
+          "basis": "river"
+        },
+        {
+          "lon": 32.606,
+          "lat": 26.14,
+          "basis": "river"
+        },
+        {
+          "lon": 32.552,
+          "lat": 26.121,
+          "basis": "river"
+        },
+        {
+          "lon": 32.434,
+          "lat": 26.112,
+          "basis": "river"
+        },
+        {
+          "lon": 32.375,
+          "lat": 26.068,
+          "basis": "river"
+        },
+        {
+          "lon": 32.324,
+          "lat": 26.084,
+          "basis": "river"
+        },
+        {
+          "lon": 32.291,
+          "lat": 26.036,
+          "basis": "river"
+        },
+        {
+          "lon": 32.266,
+          "lat": 26.03,
+          "basis": "river"
+        },
+        {
+          "lon": 32.248,
+          "lat": 26.036,
+          "basis": "river"
+        },
+        {
+          "lon": 32.227,
+          "lat": 26.102,
+          "basis": "river"
+        },
+        {
+          "lon": 32.166,
+          "lat": 26.143,
+          "basis": "river"
+        },
+        {
+          "lon": 32.117,
+          "lat": 26.218,
+          "basis": "river"
+        },
+        {
+          "lon": 32.06,
+          "lat": 26.222,
+          "basis": "river"
+        },
+        {
+          "lon": 32.042,
+          "lat": 26.17,
+          "basis": "river"
+        },
+        {
+          "lon": 32.016,
+          "lat": 26.181,
+          "basis": "river"
+        },
+        {
+          "lon": 32.013,
+          "lat": 26.259,
+          "basis": "river"
+        },
+        {
+          "lon": 31.824,
+          "lat": 26.413,
+          "basis": "river"
+        },
+        {
+          "lon": 31.808,
+          "lat": 26.541,
+          "basis": "river"
+        },
+        {
+          "lon": 31.776,
+          "lat": 26.567,
+          "basis": "river"
+        },
+        {
+          "lon": 31.704,
+          "lat": 26.544,
+          "basis": "river"
+        },
+        {
+          "lon": 31.714,
+          "lat": 26.626,
+          "basis": "river"
+        },
+        {
+          "lon": 31.703,
+          "lat": 26.641,
+          "basis": "river"
+        },
+        {
+          "lon": 31.636,
+          "lat": 26.65,
+          "basis": "river"
+        },
+        {
+          "lon": 31.628,
+          "lat": 26.691,
+          "basis": "river"
+        },
+        {
+          "lon": 31.523,
+          "lat": 26.799,
+          "basis": "river"
+        },
+        {
+          "lon": 31.482,
+          "lat": 26.907,
+          "basis": "river"
+        },
+        {
+          "lon": 31.353,
+          "lat": 27.024,
+          "basis": "river"
+        },
+        {
+          "lon": 31.28,
+          "lat": 27.158,
+          "basis": "river"
+        },
+        {
+          "lon": 31.198,
+          "lat": 27.174,
+          "basis": "river"
+        },
+        {
+          "lon": 31.164,
+          "lat": 27.219,
+          "basis": "river"
+        },
+        {
+          "lon": 31.115,
+          "lat": 27.202,
+          "basis": "river"
+        },
+        {
+          "lon": 31.111,
+          "lat": 27.27,
+          "basis": "river"
+        },
+        {
+          "lon": 31.035,
+          "lat": 27.284,
+          "basis": "river"
+        },
+        {
+          "lon": 30.966,
+          "lat": 27.347,
+          "basis": "river"
+        },
+        {
+          "lon": 30.974,
+          "lat": 27.372,
+          "basis": "river"
+        },
+        {
+          "lon": 30.878,
+          "lat": 27.421,
+          "basis": "river"
+        },
+        {
+          "lon": 30.849,
+          "lat": 27.46,
+          "basis": "river"
+        },
+        {
+          "lon": 30.865,
+          "lat": 27.5,
+          "basis": "river"
+        },
+        {
+          "lon": 30.851,
+          "lat": 27.578,
+          "basis": "river"
+        },
+        {
+          "lon": 30.899,
+          "lat": 27.678,
+          "basis": "river"
+        },
+        {
+          "lon": 30.886,
+          "lat": 27.801,
+          "basis": "river"
+        },
+        {
+          "lon": 30.844,
+          "lat": 27.852,
+          "basis": "river"
+        },
+        {
+          "lon": 30.837,
+          "lat": 28.038,
+          "basis": "river"
+        },
+        {
+          "lon": 30.746,
+          "lat": 28.133,
+          "basis": "river"
+        },
+        {
+          "lon": 30.742,
+          "lat": 28.179,
+          "basis": "river"
+        },
+        {
+          "lon": 30.756,
+          "lat": 28.208,
+          "basis": "river"
+        },
+        {
+          "lon": 30.738,
+          "lat": 28.262,
+          "basis": "river"
+        },
+        {
+          "lon": 30.741,
+          "lat": 28.322,
+          "basis": "river"
+        },
+        {
+          "lon": 30.769,
+          "lat": 28.38,
+          "basis": "river"
+        },
+        {
+          "lon": 30.817,
+          "lat": 28.415,
+          "basis": "river"
+        },
+        {
+          "lon": 30.835,
+          "lat": 28.448,
+          "basis": "river"
+        },
+        {
+          "lon": 30.82,
+          "lat": 28.508,
+          "basis": "river"
+        },
+        {
+          "lon": 30.844,
+          "lat": 28.598,
+          "basis": "river"
+        },
+        {
+          "lon": 30.837,
+          "lat": 28.627,
+          "basis": "river"
+        },
+        {
+          "lon": 30.907,
+          "lat": 28.76,
+          "basis": "river"
+        },
+        {
+          "lon": 30.91,
+          "lat": 28.83,
+          "basis": "river"
+        },
+        {
+          "lon": 31.011,
+          "lat": 28.942,
+          "basis": "river"
+        },
+        {
+          "lon": 31.053,
+          "lat": 29.029,
+          "basis": "river"
+        },
+        {
+          "lon": 31.118,
+          "lat": 29.072,
+          "basis": "river"
+        },
+        {
+          "lon": 31.159,
+          "lat": 29.123,
+          "basis": "river"
+        },
+        {
+          "lon": 31.221,
+          "lat": 29.233,
+          "basis": "river"
+        },
+        {
+          "lon": 31.212,
+          "lat": 29.348,
+          "basis": "river"
+        },
+        {
+          "lon": 31.228,
+          "lat": 29.394,
+          "basis": "river"
+        },
+        {
+          "lon": 31.213,
+          "lat": 29.429,
+          "basis": "river"
+        },
+        {
+          "lon": 31.28,
+          "lat": 29.547,
+          "basis": "river"
+        },
+        {
+          "lon": 31.27,
+          "lat": 29.625,
+          "basis": "river"
+        },
+        {
+          "lon": 31.304,
+          "lat": 29.669,
+          "basis": "river"
+        },
+        {
+          "lon": 31.269,
+          "lat": 29.733,
+          "basis": "river"
+        },
+        {
+          "lon": 31.297,
+          "lat": 29.805,
+          "basis": "river"
+        },
+        {
+          "lon": 31.289,
+          "lat": 29.885,
+          "basis": "river"
+        },
+        {
+          "lon": 31.221,
+          "lat": 30.008,
+          "basis": "river"
         },
         {
           "lon": 31.236,
@@ -419,6 +828,15 @@
           "basis": "gazetteer",
           "place": "Bilbeis",
           "ref": "Lee, ch. IV",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 33.8,
+          "lat": 31.133,
+          "basis": "gazetteer",
+          "place": "Arish",
+          "ref": "Defrémery & Sanguinetti, vol. 1: stations of the desert road, Al’arîch",
+          "source": "defremery",
           "coordSource": "wikidata"
         },
         {
@@ -688,11 +1106,38 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 35.95,
+          "lat": 31.7,
+          "basis": "gazetteer",
+          "place": "Al-Jizah (Birkat Ziza)",
+          "ref": "Defrémery & Sanguinetti, vol. 1: a day at Birket Zîza",
+          "source": "defremery",
+          "coordSource": "wikidata"
+        },
+        {
           "lon": 35.705,
           "lat": 31.184,
           "basis": "gazetteer",
           "place": "Karak",
           "ref": "Defrémery & Sanguinetti, vol. 1, p. 255",
+          "source": "defremery",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 35.733,
+          "lat": 30.193,
+          "basis": "gazetteer",
+          "place": "Ma'an",
+          "ref": "Defrémery & Sanguinetti, vol. 1: Mo’an, the end of Syria",
+          "source": "defremery",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 36.169,
+          "lat": 29.047,
+          "basis": "gazetteer",
+          "place": "Dhat al-Hajj",
+          "ref": "Defrémery & Sanguinetti, vol. 1: two days into the desert, Dhât Haddj",
           "source": "defremery",
           "coordSource": "wikidata"
         },
@@ -706,11 +1151,29 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 37.947,
+          "lat": 26.814,
+          "basis": "gazetteer",
+          "place": "Al-Hijr (Mada'in Salih)",
+          "ref": "Defrémery & Sanguinetti, vol. 1: the well of Hidjr, fifth day from Tabuk",
+          "source": "defremery",
+          "coordSource": "wikidata"
+        },
+        {
           "lon": 37.924,
           "lat": 26.609,
           "basis": "gazetteer",
           "place": "Al-Ula",
           "ref": "Defrémery & Sanguinetti, vol. 1, p. 260",
+          "source": "defremery",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 38.75,
+          "lat": 25.532,
+          "basis": "gazetteer",
+          "place": "Hadiyah",
+          "ref": "Defrémery & Sanguinetti, vol. 1: camp at Hadiyah",
           "source": "defremery",
           "coordSource": "wikidata"
         },
@@ -769,11 +1232,38 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 39.318,
+          "lat": 22.154,
+          "basis": "gazetteer",
+          "place": "Khulais",
+          "ref": "Defrémery & Sanguinetti, vol. 1: from Bathn Marr by Osfân and Kholays",
+          "source": "defremery",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 38.791,
+          "lat": 23.78,
+          "basis": "gazetteer",
+          "place": "Badr",
+          "ref": "Defrémery & Sanguinetti, vol. 1: Bedr, then Safrâ",
+          "source": "defremery",
+          "coordSource": "wikidata"
+        },
+        {
           "lon": 39.61,
           "lat": 24.47,
           "basis": "gazetteer",
           "place": "Medina",
           "ref": "Lee, ch. VI",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 42.523,
+          "lat": 27.12,
+          "basis": "gazetteer",
+          "place": "Faid",
+          "ref": "Defrémery & Sanguinetti, vol. 1: the castle of Faïd, on the pilgrim road from Iraq",
+          "source": "defremery",
           "coordSource": "wikidata"
         },
         {
@@ -1094,6 +1584,11 @@
           "basis": "shaping"
         },
         {
+          "lon": 37.438,
+          "lat": 19.112,
+          "basis": "shaping"
+        },
+        {
           "lon": 37.463,
           "lat": 19.112,
           "basis": "shaping"
@@ -1114,7 +1609,7 @@
           "basis": "shaping"
         },
         {
-          "lon": 43.137,
+          "lon": 43.113,
           "lat": 14.213,
           "basis": "shaping"
         },
@@ -1277,6 +1772,11 @@
           "place": "Mombasa",
           "ref": "Lee, ch. IX",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 39.713,
+          "lat": -4.162,
+          "basis": "shaping"
         },
         {
           "lon": 39.713,
@@ -1526,7 +2026,70 @@
           "ref": "Defrémery & Sanguinetti, vol. 2, p. 244",
           "source": "defremery",
           "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "bahrain",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "defremery",
+      "waypoints": [
+        {
+          "lon": 52.346,
+          "lat": 27.666,
+          "basis": "gazetteer",
+          "place": "Siraf",
+          "ref": "Defrémery & Sanguinetti, vol. 2, p. 244",
+          "source": "defremery",
+          "coordSource": "wikidata"
         },
+        {
+          "lon": 50.613,
+          "lat": 26.213,
+          "basis": "shaping"
+        },
+        {
+          "lon": 50.583,
+          "lat": 26.217,
+          "basis": "gazetteer",
+          "place": "Bahrain (Manama)",
+          "ref": "Defrémery & Sanguinetti, vol. 2: from Sîrâf to the city of Bahraïn",
+          "source": "defremery",
+          "coordSource": "wikidata",
+          "note": "He names only the city of Bahrain; Manama stands for it."
+        },
+        {
+          "lon": 50.613,
+          "lat": 26.213,
+          "basis": "shaping"
+        },
+        {
+          "lon": 50.637,
+          "lat": 26.237,
+          "basis": "shaping"
+        },
+        {
+          "lon": 50.063,
+          "lat": 26.563,
+          "basis": "shaping"
+        },
+        {
+          "lon": 50.009,
+          "lat": 26.568,
+          "basis": "gazetteer",
+          "place": "Qatif",
+          "ref": "Lee, ch. X",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "arabia-1332",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "lee",
+      "waypoints": [
         {
           "lon": 50.009,
           "lat": 26.568,
@@ -1617,6 +2180,24 @@
           "ref": "Defrémery & Sanguinetti, vol. 2, p. 252",
           "source": "defremery",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 34.636,
+          "lat": 24.201,
+          "basis": "gazetteer",
+          "place": "Humaithara (tomb of al-Shadhili)",
+          "ref": "Defrémery & Sanguinetti, vol. 2: a second visit to Homaïthira",
+          "source": "defremery",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 32.879,
+          "lat": 24.978,
+          "basis": "gazetteer",
+          "place": "Edfu",
+          "ref": "Defrémery & Sanguinetti, vol. 2: he reached the Nile opposite Edfu",
+          "coordSource": "wikidata",
+          "source": "defremery"
         },
         {
           "lon": 32.556,
@@ -2225,11 +2806,6 @@
         },
         {
           "lon": 36.537,
-          "lat": 45.338,
-          "basis": "shaping"
-        },
-        {
-          "lon": 36.512,
           "lat": 45.338,
           "basis": "shaping"
         },
@@ -2904,6 +3480,11 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 72.563,
+          "lat": 22.213,
+          "basis": "shaping"
+        },
+        {
           "lon": 72.512,
           "lat": 22.162,
           "basis": "shaping"
@@ -2995,11 +3576,6 @@
           "ref": "Defrémery & Sanguinetti, vol. 4, p. 77",
           "source": "defremery",
           "coordSource": "wikidata"
-        },
-        {
-          "lon": 74.688,
-          "lat": 13.638,
-          "basis": "shaping"
         },
         {
           "lon": 74.637,
@@ -3287,6 +3863,11 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 75.762,
+          "lat": 11.213,
+          "basis": "shaping"
+        },
+        {
           "lon": 73.538,
           "lat": 4.188,
           "basis": "shaping"
@@ -3399,8 +3980,8 @@
       ]
     },
     {
-      "id": "coromandel",
-      "mode": "land",
+      "id": "to-mabar",
+      "mode": "sea",
       "certainty": "conjectural",
       "source": "defremery",
       "waypoints": [
@@ -3414,11 +3995,154 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 79.788,
+          "lat": 8.063,
+          "basis": "shaping"
+        },
+        {
+          "lon": 79.788,
+          "lat": 8.213,
+          "basis": "shaping"
+        },
+        {
+          "lon": 79.363,
+          "lat": 9.263,
+          "basis": "shaping"
+        },
+        {
+          "lon": 78.938,
+          "lat": 9.487,
+          "basis": "shaping"
+        },
+        {
+          "lon": 78.896,
+          "lat": 9.477,
+          "basis": "gazetteer",
+          "place": "Coast of Ma’bar",
+          "ref": "Defrémery & Sanguinetti, vol. 4: shipwrecked, he came ashore in the country of Ma’bar",
+          "source": "defremery",
+          "coordSource": "wikidata",
+          "note": "He was shipwrecked and came ashore at a place he does not name; the port of Madurai stands for it. The port of Madurai. Yule looks for it near Ramnad, at Devipatam or Kilakarai; the place is not certain."
+        }
+      ]
+    },
+    {
+      "id": "coromandel",
+      "mode": "land",
+      "certainty": "conjectural",
+      "source": "defremery",
+      "waypoints": [
+        {
+          "lon": 78.896,
+          "lat": 9.477,
+          "basis": "gazetteer",
+          "place": "Coast of Ma’bar",
+          "ref": "Defrémery & Sanguinetti, vol. 4: shipwrecked, he came ashore in the country of Ma’bar",
+          "source": "defremery",
+          "coordSource": "wikidata"
+        },
+        {
           "lon": 78.119,
           "lat": 9.92,
           "basis": "gazetteer",
           "place": "Madurai (Mutra)",
           "ref": "Defrémery & Sanguinetti, vol. 4, p. 198",
+          "source": "defremery",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 78.896,
+          "lat": 9.477,
+          "basis": "gazetteer",
+          "place": "Fattan (Devipattinam)",
+          "ref": "Defrémery & Sanguinetti, vol. 4: back to Fattan from Madurai",
+          "source": "defremery",
+          "coordSource": "wikidata",
+          "note": "The port of Madurai. Yule looks for it near Ramnad, at Devipatam or Kilakarai; the place is not certain."
+        }
+      ]
+    },
+    {
+      "id": "mabar-kollam",
+      "mode": "sea",
+      "certainty": "conjectural",
+      "source": "defremery",
+      "waypoints": [
+        {
+          "lon": 78.896,
+          "lat": 9.477,
+          "basis": "gazetteer",
+          "place": "Fattan (Devipattinam)",
+          "ref": "Defrémery & Sanguinetti, vol. 4: he embarked at Fattan",
+          "source": "defremery",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 78.913,
+          "lat": 9.487,
+          "basis": "shaping"
+        },
+        {
+          "lon": 79.038,
+          "lat": 9.487,
+          "basis": "shaping"
+        },
+        {
+          "lon": 79.387,
+          "lat": 9.237,
+          "basis": "shaping"
+        },
+        {
+          "lon": 79.413,
+          "lat": 9.213,
+          "basis": "shaping"
+        },
+        {
+          "lon": 77.837,
+          "lat": 8.213,
+          "basis": "shaping"
+        },
+        {
+          "lon": 77.512,
+          "lat": 8.037,
+          "basis": "shaping"
+        },
+        {
+          "lon": 77.288,
+          "lat": 8.112,
+          "basis": "shaping"
+        },
+        {
+          "lon": 77.063,
+          "lat": 8.287,
+          "basis": "shaping"
+        },
+        {
+          "lon": 77.012,
+          "lat": 8.338,
+          "basis": "shaping"
+        },
+        {
+          "lon": 76.962,
+          "lat": 8.388,
+          "basis": "shaping"
+        },
+        {
+          "lon": 76.563,
+          "lat": 8.838,
+          "basis": "shaping"
+        },
+        {
+          "lon": 76.563,
+          "lat": 8.862,
+          "basis": "shaping"
+        },
+        {
+          "lon": 76.586,
+          "lat": 8.885,
+          "basis": "gazetteer",
+          "place": "Kollam (Kawlam)",
+          "ref": "Defrémery & Sanguinetti, vol. 4, p. 206",
           "source": "defremery",
           "coordSource": "wikidata"
         }
@@ -3577,6 +4301,322 @@
           "note": "Went to meet the holy man Shah Jalal.",
           "ref": "Lee, ch. XXI",
           "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "meghna",
+      "mode": "river",
+      "certainty": "approximate",
+      "source": "defremery",
+      "waypoints": [
+        {
+          "lon": 91.867,
+          "lat": 24.9,
+          "basis": "gazetteer",
+          "place": "Sylhet (mountains of Kamru)",
+          "ref": "Lee, ch. XXI",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 91.863,
+          "lat": 24.882,
+          "basis": "river"
+        },
+        {
+          "lon": 91.79,
+          "lat": 24.905,
+          "basis": "river"
+        },
+        {
+          "lon": 91.772,
+          "lat": 24.878,
+          "basis": "river"
+        },
+        {
+          "lon": 91.706,
+          "lat": 24.926,
+          "basis": "river"
+        },
+        {
+          "lon": 91.699,
+          "lat": 24.981,
+          "basis": "river"
+        },
+        {
+          "lon": 91.669,
+          "lat": 24.995,
+          "basis": "river"
+        },
+        {
+          "lon": 91.697,
+          "lat": 24.995,
+          "basis": "river"
+        },
+        {
+          "lon": 91.676,
+          "lat": 25.022,
+          "basis": "river"
+        },
+        {
+          "lon": 91.689,
+          "lat": 25.029,
+          "basis": "river"
+        },
+        {
+          "lon": 91.665,
+          "lat": 25.033,
+          "basis": "river"
+        },
+        {
+          "lon": 91.617,
+          "lat": 25.008,
+          "basis": "river"
+        },
+        {
+          "lon": 91.575,
+          "lat": 25.026,
+          "basis": "river"
+        },
+        {
+          "lon": 91.566,
+          "lat": 25.05,
+          "basis": "river"
+        },
+        {
+          "lon": 91.552,
+          "lat": 25.043,
+          "basis": "river"
+        },
+        {
+          "lon": 91.529,
+          "lat": 25.057,
+          "basis": "river"
+        },
+        {
+          "lon": 91.514,
+          "lat": 25.083,
+          "basis": "river"
+        },
+        {
+          "lon": 91.479,
+          "lat": 25.065,
+          "basis": "river"
+        },
+        {
+          "lon": 91.451,
+          "lat": 25.095,
+          "basis": "river"
+        },
+        {
+          "lon": 91.4,
+          "lat": 25.069,
+          "basis": "river"
+        },
+        {
+          "lon": 91.371,
+          "lat": 25.015,
+          "basis": "river"
+        },
+        {
+          "lon": 91.394,
+          "lat": 24.988,
+          "basis": "river"
+        },
+        {
+          "lon": 91.395,
+          "lat": 24.961,
+          "basis": "river"
+        },
+        {
+          "lon": 91.374,
+          "lat": 24.96,
+          "basis": "river"
+        },
+        {
+          "lon": 91.349,
+          "lat": 24.894,
+          "basis": "river"
+        },
+        {
+          "lon": 91.379,
+          "lat": 24.836,
+          "basis": "river"
+        },
+        {
+          "lon": 91.359,
+          "lat": 24.796,
+          "basis": "river"
+        },
+        {
+          "lon": 91.389,
+          "lat": 24.767,
+          "basis": "river"
+        },
+        {
+          "lon": 91.379,
+          "lat": 24.718,
+          "basis": "river"
+        },
+        {
+          "lon": 91.347,
+          "lat": 24.67,
+          "basis": "river"
+        },
+        {
+          "lon": 91.305,
+          "lat": 24.652,
+          "basis": "river"
+        },
+        {
+          "lon": 91.291,
+          "lat": 24.601,
+          "basis": "river"
+        },
+        {
+          "lon": 91.243,
+          "lat": 24.576,
+          "basis": "river"
+        },
+        {
+          "lon": 91.196,
+          "lat": 24.499,
+          "basis": "river"
+        },
+        {
+          "lon": 91.182,
+          "lat": 24.488,
+          "basis": "river"
+        },
+        {
+          "lon": 91.175,
+          "lat": 24.502,
+          "basis": "river"
+        },
+        {
+          "lon": 91.161,
+          "lat": 24.48,
+          "basis": "river"
+        },
+        {
+          "lon": 91.189,
+          "lat": 24.461,
+          "basis": "river"
+        },
+        {
+          "lon": 91.174,
+          "lat": 24.455,
+          "basis": "river"
+        },
+        {
+          "lon": 91.202,
+          "lat": 24.44,
+          "basis": "river"
+        },
+        {
+          "lon": 91.202,
+          "lat": 24.422,
+          "basis": "river"
+        },
+        {
+          "lon": 91.161,
+          "lat": 24.377,
+          "basis": "river"
+        },
+        {
+          "lon": 91.172,
+          "lat": 24.361,
+          "basis": "river"
+        },
+        {
+          "lon": 91.156,
+          "lat": 24.27,
+          "basis": "river"
+        },
+        {
+          "lon": 91.143,
+          "lat": 24.258,
+          "basis": "river"
+        },
+        {
+          "lon": 91.081,
+          "lat": 24.253,
+          "basis": "river"
+        },
+        {
+          "lon": 91.073,
+          "lat": 24.229,
+          "basis": "river"
+        },
+        {
+          "lon": 91,
+          "lat": 24.162,
+          "basis": "river"
+        },
+        {
+          "lon": 91.041,
+          "lat": 24.093,
+          "basis": "river"
+        },
+        {
+          "lon": 91.033,
+          "lat": 24.063,
+          "basis": "river"
+        },
+        {
+          "lon": 90.953,
+          "lat": 23.984,
+          "basis": "river"
+        },
+        {
+          "lon": 90.847,
+          "lat": 23.956,
+          "basis": "river"
+        },
+        {
+          "lon": 90.85,
+          "lat": 23.88,
+          "basis": "river"
+        },
+        {
+          "lon": 90.785,
+          "lat": 23.871,
+          "basis": "river"
+        },
+        {
+          "lon": 90.76,
+          "lat": 23.853,
+          "basis": "river"
+        },
+        {
+          "lon": 90.76,
+          "lat": 23.802,
+          "basis": "river"
+        },
+        {
+          "lon": 90.721,
+          "lat": 23.722,
+          "basis": "river"
+        },
+        {
+          "lon": 90.749,
+          "lat": 23.695,
+          "basis": "river"
+        },
+        {
+          "lon": 90.743,
+          "lat": 23.667,
+          "basis": "river"
+        },
+        {
+          "lon": 90.7,
+          "lat": 23.649,
+          "basis": "river"
+        },
+        {
+          "lon": 90.643,
+          "lat": 23.662,
+          "basis": "river"
         },
         {
           "lon": 90.617,
@@ -3640,7 +4680,7 @@
         },
         {
           "lon": 97.212,
-          "lat": 5.162,
+          "lat": 5.188,
           "basis": "shaping"
         },
         {
@@ -3705,8 +4745,8 @@
           "basis": "shaping"
         },
         {
-          "lon": 113.387,
-          "lat": 23.138,
+          "lon": 113.488,
+          "lat": 23.037,
           "basis": "shaping"
         },
         {
@@ -3810,7 +4850,7 @@
     },
     {
       "id": "china-khan-balik",
-      "mode": "land",
+      "mode": "river",
       "certainty": "conjectural",
       "source": "defremery",
       "waypoints": [
@@ -3824,6 +4864,71 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 120.619,
+          "lat": 31.3,
+          "basis": "gazetteer",
+          "place": "Suzhou",
+          "ref": "The Book of Ser Marco Polo, ed. Yule and Cordier, vol. 2: towns on the Great Canal",
+          "source": "yule2",
+          "coordSource": "wikidata",
+          "note": "He says he went by boat but names no town on the way; this one stood on the Great Canal."
+        },
+        {
+          "lon": 119.455,
+          "lat": 32.211,
+          "basis": "gazetteer",
+          "place": "Zhenjiang",
+          "ref": "The Book of Ser Marco Polo, ed. Yule and Cordier, vol. 2: towns on the Great Canal",
+          "source": "yule2",
+          "coordSource": "wikidata",
+          "note": "He says he went by boat but names no town on the way; this one stood on the Great Canal."
+        },
+        {
+          "lon": 119.453,
+          "lat": 32.233,
+          "basis": "river"
+        },
+        {
+          "lon": 119.436,
+          "lat": 32.391,
+          "basis": "gazetteer",
+          "place": "Yangzhou",
+          "ref": "The Book of Ser Marco Polo, ed. Yule and Cordier, vol. 2: towns on the Great Canal",
+          "source": "yule2",
+          "coordSource": "wikidata",
+          "note": "He says he went by boat but names no town on the way; this one stood on the Great Canal."
+        },
+        {
+          "lon": 119.139,
+          "lat": 33.506,
+          "basis": "gazetteer",
+          "place": "Huai'an",
+          "ref": "The Book of Ser Marco Polo, ed. Yule and Cordier, vol. 2: towns on the Great Canal",
+          "source": "yule2",
+          "coordSource": "wikidata",
+          "note": "He says he went by boat but names no town on the way; this one stood on the Great Canal."
+        },
+        {
+          "lon": 116.567,
+          "lat": 35.4,
+          "basis": "gazetteer",
+          "place": "Jining",
+          "ref": "The Book of Ser Marco Polo, ed. Yule and Cordier, vol. 2: towns on the Great Canal",
+          "source": "yule2",
+          "coordSource": "wikidata",
+          "note": "He says he went by boat but names no town on the way; this one stood on the Great Canal."
+        },
+        {
+          "lon": 116.845,
+          "lat": 38.304,
+          "basis": "gazetteer",
+          "place": "Cangzhou",
+          "ref": "The Book of Ser Marco Polo, ed. Yule and Cordier, vol. 2: towns on the Great Canal",
+          "source": "yule2",
+          "coordSource": "wikidata",
+          "note": "He says he went by boat but names no town on the way; this one stood on the Great Canal."
+        },
+        {
           "lon": 116.408,
           "lat": 39.904,
           "basis": "gazetteer",
@@ -3831,6 +4936,71 @@
           "ref": "Defrémery & Sanguinetti, vol. 4, p. 295",
           "source": "defremery",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 116.845,
+          "lat": 38.304,
+          "basis": "gazetteer",
+          "place": "Cangzhou",
+          "ref": "The Book of Ser Marco Polo, ed. Yule and Cordier, vol. 2: towns on the Great Canal",
+          "source": "yule2",
+          "coordSource": "wikidata",
+          "note": "He says he went by boat but names no town on the way; this one stood on the Great Canal."
+        },
+        {
+          "lon": 116.567,
+          "lat": 35.4,
+          "basis": "gazetteer",
+          "place": "Jining",
+          "ref": "The Book of Ser Marco Polo, ed. Yule and Cordier, vol. 2: towns on the Great Canal",
+          "source": "yule2",
+          "coordSource": "wikidata",
+          "note": "He says he went by boat but names no town on the way; this one stood on the Great Canal."
+        },
+        {
+          "lon": 119.139,
+          "lat": 33.506,
+          "basis": "gazetteer",
+          "place": "Huai'an",
+          "ref": "The Book of Ser Marco Polo, ed. Yule and Cordier, vol. 2: towns on the Great Canal",
+          "source": "yule2",
+          "coordSource": "wikidata",
+          "note": "He says he went by boat but names no town on the way; this one stood on the Great Canal."
+        },
+        {
+          "lon": 119.436,
+          "lat": 32.391,
+          "basis": "gazetteer",
+          "place": "Yangzhou",
+          "ref": "The Book of Ser Marco Polo, ed. Yule and Cordier, vol. 2: towns on the Great Canal",
+          "source": "yule2",
+          "coordSource": "wikidata",
+          "note": "He says he went by boat but names no town on the way; this one stood on the Great Canal."
+        },
+        {
+          "lon": 119.453,
+          "lat": 32.233,
+          "basis": "river"
+        },
+        {
+          "lon": 119.455,
+          "lat": 32.211,
+          "basis": "gazetteer",
+          "place": "Zhenjiang",
+          "ref": "The Book of Ser Marco Polo, ed. Yule and Cordier, vol. 2: towns on the Great Canal",
+          "source": "yule2",
+          "coordSource": "wikidata",
+          "note": "He says he went by boat but names no town on the way; this one stood on the Great Canal."
+        },
+        {
+          "lon": 120.619,
+          "lat": 31.3,
+          "basis": "gazetteer",
+          "place": "Suzhou",
+          "ref": "The Book of Ser Marco Polo, ed. Yule and Cordier, vol. 2: towns on the Great Canal",
+          "source": "yule2",
+          "coordSource": "wikidata",
+          "note": "He says he went by boat but names no town on the way; this one stood on the Great Canal."
         },
         {
           "lon": 120.168,
@@ -3938,7 +5108,7 @@
         },
         {
           "lon": 97.212,
-          "lat": 5.162,
+          "lat": 5.188,
           "basis": "shaping"
         },
         {
@@ -4126,6 +5296,16 @@
           "place": "Muscat",
           "ref": "Lee, ch. XXIV",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 58.588,
+          "lat": 23.638,
+          "basis": "shaping"
+        },
+        {
+          "lon": 58.463,
+          "lat": 23.938,
+          "basis": "shaping"
         },
         {
           "lon": 58.438,
@@ -4568,6 +5748,51 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 37.924,
+          "lat": 26.609,
+          "basis": "gazetteer",
+          "place": "Al-Ula",
+          "ref": "Defrémery & Sanguinetti, vol. 4, pp. 325-326: ’Ola, Tabouc, Jerusalem, Hebron, Gaza, Cairo",
+          "source": "defremery",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 36.579,
+          "lat": 28.397,
+          "basis": "gazetteer",
+          "place": "Tabuk",
+          "ref": "Defrémery & Sanguinetti, vol. 4, pp. 325-326: ’Ola, Tabouc, Jerusalem, Hebron, Gaza, Cairo",
+          "source": "defremery",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 35.234,
+          "lat": 31.777,
+          "basis": "gazetteer",
+          "place": "Jerusalem",
+          "ref": "Defrémery & Sanguinetti, vol. 4, pp. 325-326: ’Ola, Tabouc, Jerusalem, Hebron, Gaza, Cairo",
+          "coordSource": "wikidata",
+          "source": "defremery"
+        },
+        {
+          "lon": 35.099,
+          "lat": 31.535,
+          "basis": "gazetteer",
+          "place": "Hebron",
+          "ref": "Defrémery & Sanguinetti, vol. 4, pp. 325-326: ’Ola, Tabouc, Jerusalem, Hebron, Gaza, Cairo",
+          "coordSource": "wikidata",
+          "source": "defremery"
+        },
+        {
+          "lon": 34.46,
+          "lat": 31.508,
+          "basis": "gazetteer",
+          "place": "Gaza",
+          "ref": "Defrémery & Sanguinetti, vol. 4, pp. 325-326: ’Ola, Tabouc, Jerusalem, Hebron, Gaza, Cairo",
+          "coordSource": "wikidata",
+          "source": "defremery"
+        },
+        {
           "lon": 31.236,
           "lat": 30.044,
           "basis": "gazetteer",
@@ -4745,18 +5970,33 @@
           "basis": "shaping"
         },
         {
-          "lon": 11.2,
-          "lat": 37.3,
+          "lon": 10.363,
+          "lat": 36.838,
           "basis": "shaping"
         },
         {
-          "lon": 9.2,
-          "lat": 38.7,
+          "lon": 10.162,
+          "lat": 37.363,
           "basis": "shaping"
         },
         {
-          "lon": 5,
-          "lat": 37.6,
+          "lon": 9.117,
+          "lat": 39.217,
+          "basis": "gazetteer",
+          "place": "Sardinia (Cagliari)",
+          "ref": "Defrémery & Sanguinetti, vol. 4: with Catalans to the island of Sardinia",
+          "source": "defremery",
+          "coordSource": "wikidata",
+          "note": "He names only the island and describes its harbour; Cagliari stands for it."
+        },
+        {
+          "lon": 8.988,
+          "lat": 38.938,
+          "basis": "shaping"
+        },
+        {
+          "lon": 8.863,
+          "lat": 38.863,
           "basis": "shaping"
         },
         {
@@ -4791,6 +6031,15 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 0.877,
+          "lat": 36.126,
+          "basis": "gazetteer",
+          "place": "Mazouna",
+          "ref": "Defrémery & Sanguinetti, vol. 4: Ténès, Mâzoûnah, Mostaghânim",
+          "source": "defremery",
+          "coordSource": "wikidata"
+        },
+        {
           "lon": 0.09,
           "lat": 35.933,
           "basis": "gazetteer",
@@ -4805,6 +6054,15 @@
           "basis": "gazetteer",
           "place": "Tlemcen",
           "ref": "Lee, ch. XXIV",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -1.748,
+          "lat": 35.013,
+          "basis": "gazetteer",
+          "place": "Nedroma",
+          "ref": "Defrémery & Sanguinetti, vol. 4: by the road of Nedroûmah",
+          "source": "defremery",
           "coordSource": "wikidata"
         },
         {
@@ -5043,7 +6301,7 @@
           "coordSource": "wikidata"
         },
         {
-          "lon": -5.0,
+          "lon": -5,
           "lat": 23.6,
           "basis": "gazetteer",
           "place": "Taghaza",
@@ -5098,7 +6356,7 @@
     },
     {
       "id": "niger-home",
-      "mode": "land",
+      "mode": "river",
       "certainty": "approximate",
       "source": "lee",
       "waypoints": [
@@ -5110,6 +6368,242 @@
           "ref": "Lee, ch. XXV",
           "coordSource": "wikidata"
         },
+        {
+          "lon": -2.87,
+          "lat": 16.684,
+          "basis": "river"
+        },
+        {
+          "lon": -2.75,
+          "lat": 16.702,
+          "basis": "river"
+        },
+        {
+          "lon": -2.679,
+          "lat": 16.734,
+          "basis": "river"
+        },
+        {
+          "lon": -2.609,
+          "lat": 16.728,
+          "basis": "river"
+        },
+        {
+          "lon": -2.543,
+          "lat": 16.742,
+          "basis": "river"
+        },
+        {
+          "lon": -2.486,
+          "lat": 16.778,
+          "basis": "river"
+        },
+        {
+          "lon": -2.454,
+          "lat": 16.769,
+          "basis": "river"
+        },
+        {
+          "lon": -2.38,
+          "lat": 16.791,
+          "basis": "river"
+        },
+        {
+          "lon": -2.302,
+          "lat": 16.795,
+          "basis": "river"
+        },
+        {
+          "lon": -2.246,
+          "lat": 16.843,
+          "basis": "river"
+        },
+        {
+          "lon": -2.148,
+          "lat": 16.829,
+          "basis": "river"
+        },
+        {
+          "lon": -2.099,
+          "lat": 16.84,
+          "basis": "river"
+        },
+        {
+          "lon": -2.053,
+          "lat": 16.821,
+          "basis": "river"
+        },
+        {
+          "lon": -2.033,
+          "lat": 16.866,
+          "basis": "river"
+        },
+        {
+          "lon": -2.013,
+          "lat": 16.878,
+          "basis": "river"
+        },
+        {
+          "lon": -1.826,
+          "lat": 16.927,
+          "basis": "river"
+        },
+        {
+          "lon": -1.751,
+          "lat": 16.974,
+          "basis": "river"
+        },
+        {
+          "lon": -1.679,
+          "lat": 16.979,
+          "basis": "river"
+        },
+        {
+          "lon": -1.633,
+          "lat": 17.01,
+          "basis": "river"
+        },
+        {
+          "lon": -1.548,
+          "lat": 17.025,
+          "basis": "river"
+        },
+        {
+          "lon": -1.389,
+          "lat": 17.009,
+          "basis": "river"
+        },
+        {
+          "lon": -1.301,
+          "lat": 17.018,
+          "basis": "river"
+        },
+        {
+          "lon": -1.151,
+          "lat": 17.067,
+          "basis": "river"
+        },
+        {
+          "lon": -1.099,
+          "lat": 17.065,
+          "basis": "river"
+        },
+        {
+          "lon": -1.018,
+          "lat": 16.989,
+          "basis": "river"
+        },
+        {
+          "lon": -0.936,
+          "lat": 17.011,
+          "basis": "river"
+        },
+        {
+          "lon": -0.868,
+          "lat": 16.988,
+          "basis": "river"
+        },
+        {
+          "lon": -0.803,
+          "lat": 17.014,
+          "basis": "river"
+        },
+        {
+          "lon": -0.673,
+          "lat": 16.929,
+          "basis": "river"
+        },
+        {
+          "lon": -0.603,
+          "lat": 16.932,
+          "basis": "river"
+        },
+        {
+          "lon": -0.543,
+          "lat": 16.974,
+          "basis": "river"
+        },
+        {
+          "lon": -0.494,
+          "lat": 16.962,
+          "basis": "river"
+        },
+        {
+          "lon": -0.407,
+          "lat": 16.968,
+          "basis": "river"
+        },
+        {
+          "lon": -0.385,
+          "lat": 16.964,
+          "basis": "river"
+        },
+        {
+          "lon": -0.346,
+          "lat": 16.918,
+          "basis": "river"
+        },
+        {
+          "lon": -0.354,
+          "lat": 16.849,
+          "basis": "river"
+        },
+        {
+          "lon": -0.291,
+          "lat": 16.804,
+          "basis": "river"
+        },
+        {
+          "lon": -0.282,
+          "lat": 16.72,
+          "basis": "river"
+        },
+        {
+          "lon": -0.243,
+          "lat": 16.67,
+          "basis": "river"
+        },
+        {
+          "lon": -0.23,
+          "lat": 16.599,
+          "basis": "river"
+        },
+        {
+          "lon": -0.12,
+          "lat": 16.511,
+          "basis": "river"
+        },
+        {
+          "lon": -0.107,
+          "lat": 16.417,
+          "basis": "river"
+        },
+        {
+          "lon": -0.064,
+          "lat": 16.366,
+          "basis": "river"
+        },
+        {
+          "lon": -0.055,
+          "lat": 16.271,
+          "basis": "river"
+        },
+        {
+          "lon": -0.05,
+          "lat": 16.267,
+          "basis": "gazetteer",
+          "place": "Gao",
+          "ref": "Lee, ch. XXV",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "takedda",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "lee",
+      "waypoints": [
         {
           "lon": -0.05,
           "lat": 16.267,
