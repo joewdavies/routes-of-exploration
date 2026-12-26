@@ -8,7 +8,7 @@ Single tracker for the project. Keep under a page; update at each handover.
 |---|---|
 | 1. Foundation: schema, pipeline, polar rendering | done, reviewed |
 | 2. Sample of ten, visual design, search, filters, playback | done, approved by Joe |
-| 3. Sixty expeditions, then 14 more | done, reviewed |
+| 3. Sixty expeditions, then 14 and 9 more | done, reviewed |
 | 4. Release: accessibility, SEO pages, credits, deploy workflow | done, reviewed; live on GitHub Pages |
 
 ## How it fits together
@@ -61,7 +61,7 @@ Single tracker for the project. Keep under a page; update at each handover.
   English texts are the keys: `t('Filters')` in code, `data/translations/<lang>/*.json` for the rest. The build stops if a text
   has no translation; names of people, ships and places are listed only where they differ. Machine-translated, spot-checked.
   Route pictures and source titles stay in English.
-- **Licences** (Joe): MIT for the code, CC BY 4.0 for the data, except 38 OpenStreetMap positions (`data/LICENSE.md`).
+- **Licences** (Joe): MIT for the code, CC BY 4.0 for the data, except the OpenStreetMap positions (`data/LICENSE.md`).
 - **`party` on a leg** heads its stops where an expedition split up.
 - TypeScript 6.0, because typescript-eslint does not support 7 yet.
 - Browser tests use installed Chrome for real GPU timings. Playwright's full Chromium does not start on this machine.
@@ -76,6 +76,9 @@ Single tracker for the project. Keep under a page; update at each handover.
   place names are only partly matched to modern ones. Zheng He's detached squadrons rest on Dreyer as cited by Wikipedia.
 - Weakest routes: Hanno, Nearchus and Leif Erikson (places disputed); Ibn Fadlan, Hasekura, Shirase, Norge (Wikipedia
   only); Magellan's Pacific longitudes are our dead reckoning; Peary's and Scott's ice marches use an assumed meridian.
+- Last batch: Pytheas is mostly conjecture (rival theories drawn side by side); Hedin's 1896 Tibet crossing has no locatable points;
+  Stanley's printed longitudes near Lake Tanganyika are moved 0.47 degrees west, by his error at Ujiji. David-Néel left out: her book is
+  in EU copyright and free sources give no itinerary. Joe agreed to stop adding after this batch.
 - No physical phone or screen reader tested.
 - Gaps are left open where a source names no stations (Dunhuang to Chang'an, Ibn Battuta's Sumatra to China).
 - Ross and Amundsen were checked against OCR text, not page scans.
@@ -83,7 +86,7 @@ Single tracker for the project. Keep under a page; update at each handover.
 
 ## Route detail
 `routes.json` holds only real points and the browser curves them. Nine voyages follow transcribed daily logs (Open Government
-Licence), river legs follow Natural Earth (`scripts/river-route.ts`), the rest printed journals. Sourced positions, rivers aside: 6455.
+Licence), river legs follow Natural Earth (`scripts/river-route.ts`), the rest printed journals. Sourced positions, rivers aside: 6455 in the first 60.
 - **Checked December 2026:** every route compared with its sources. Worst errors fixed: Bellingshausen (misread digits, 2,200 km),
   Amundsen's *Fram* cruise (555 km), Cook 2 (one log a day ahead), La Pérouse (wrong longitude column, 350 km).
 - **Limits of that check:** where a book prints no position, it shows the traveller was there, not that the modern place is right.
@@ -91,6 +94,6 @@ Licence), river legs follow Natural Earth (`scripts/river-route.ts`), the rest p
   Nearchus, Zhang Qian, Hasekura. Scott's sledge positions are printed in Simpson 1923, in UK copyright until 2035: not used.
 
 ## Pictures
-One per expedition where a free one exists, in `public/photos`, credited under `photo` in the data: 18 photographs, 29 older pictures.
+One per expedition where a free one exists, in `public/photos`, credited under `photo` in the data: 20 photographs, 32 older pictures.
 Older pictures are by someone on the voyage or of its time, never later imaginings; the caption says if the artist was not there.
-None used for Livingstone (only later portraits), Hōkūleʻa and Nain Singh (no free one found).
+None used for Quirós, Pytheas, Evliya Çelebi, Dezhnev, Livingstone (only later portraits), Hōkūleʻa and Nain Singh (no free one found).

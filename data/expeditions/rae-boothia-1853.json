@@ -1,0 +1,543 @@
+{
+  "id": "rae-boothia-1853",
+  "name": "John Rae's Arctic expedition",
+  "leader": "John Rae",
+  "people": [
+    {
+      "name": "William Ouligbuck",
+      "role": "Inuit interpreter"
+    },
+    {
+      "name": "Thomas Mistegan",
+      "role": "Cree caribou hunter and sledge hauler; went farthest along the coast"
+    }
+  ],
+  "ships": [],
+  "startYear": 1853,
+  "endYear": 1854,
+  "regions": [
+    "arctic",
+    "north-america"
+  ],
+  "summary": "John Rae of the Hudson's Bay Company set out with two boats to finish mapping the west coast of Boothia. He wintered in snow houses at Repulse Bay and walked north with sledges in spring 1854. Inuit whose homeland this was told him that Franklin's missing men had starved, far to the west, and that some had eaten the dead. He bought from them silver and other things that had belonged to the expedition.",
+  "outcome": "The Inuit account was true. In Britain it was attacked, among others by Charles Dickens, who dismissed it as wild tales of savages. Later archaeology confirmed the cannibalism.",
+  "photo": {
+    "kind": "painting",
+    "caption": "John Rae, painted in 1853, the year he set out.",
+    "by": "Stephen Pearce",
+    "licence": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Stephen_Pearce_(1819-1904)_-_John_Rae_(1813%E2%80%931893),_Arctic_Explorer_-_PG_1488_-_National_Galleries_of_Scotland.jpg",
+    "width": 672,
+    "height": 800,
+    "focus": 30
+  },
+  "sources": [
+    {
+      "id": "report",
+      "title": "Further papers relative to the recent Arctic expeditions (parliamentary papers, 1855)",
+      "url": "https://archive.org/details/furtherpapersrel00grea",
+      "licence": "Public domain",
+      "author": "John Rae and others",
+      "year": 1855
+    },
+    {
+      "id": "dickens",
+      "title": "Household Words, vol. 10, no. 245: The Lost Arctic Voyagers",
+      "url": "https://archive.org/details/sim_household-words-a-weekly-journal-by-charles-dickens_1854-12-02_10_245",
+      "licence": "Public domain",
+      "author": "Charles Dickens",
+      "year": 1854
+    },
+    {
+      "id": "wp",
+      "title": "Wikipedia: John Rae (explorer) (facts only, no text copied)",
+      "url": "https://en.wikipedia.org/wiki/John_Rae_%28explorer%29",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "wikidata",
+      "title": "Wikidata, coordinate locations (P625)",
+      "url": "https://www.wikidata.org/",
+      "licence": "CC0 1.0"
+    }
+  ],
+  "legs": [
+    {
+      "id": "out",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "wp",
+      "waypoints": [
+        {
+          "lon": -92.305,
+          "lat": 57.003,
+          "basis": "gazetteer",
+          "place": "York Factory",
+          "date": "1853-06-24",
+          "note": "He left with two boats.",
+          "ref": "Wikipedia: John Rae (explorer), Gulf of Boothia",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -90.662,
+          "lat": 63.162,
+          "basis": "shaping"
+        },
+        {
+          "lon": -90.662,
+          "lat": 63.287,
+          "basis": "shaping"
+        },
+        {
+          "lon": -90.937,
+          "lat": 63.563,
+          "basis": "shaping"
+        },
+        {
+          "lon": -91.862,
+          "lat": 63.713,
+          "basis": "shaping"
+        },
+        {
+          "lon": -92,
+          "lat": 63.717,
+          "basis": "gazetteer",
+          "place": "Chesterfield Inlet",
+          "date": "1853-07-17",
+          "note": "He tried a river route inland from here, then turned back.",
+          "ref": "Wikipedia: John Rae (explorer), Gulf of Boothia",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -92,
+          "lat": 63.717,
+          "basis": "gazetteer",
+          "place": "Chesterfield Inlet",
+          "date": "1853-08-09",
+          "ref": "Rae's report to the Hudson's Bay Company, 1 September 1854, referring to his letter of 9 August 1853",
+          "source": "report",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -91.762,
+          "lat": 63.713,
+          "basis": "shaping"
+        },
+        {
+          "lon": -91.712,
+          "lat": 63.688,
+          "basis": "shaping"
+        },
+        {
+          "lon": -90.887,
+          "lat": 63.563,
+          "basis": "shaping"
+        },
+        {
+          "lon": -90.337,
+          "lat": 63.588,
+          "basis": "shaping"
+        },
+        {
+          "lon": -88.112,
+          "lat": 64.137,
+          "basis": "shaping"
+        },
+        {
+          "lon": -88.062,
+          "lat": 64.162,
+          "basis": "shaping"
+        },
+        {
+          "lon": -88.012,
+          "lat": 64.188,
+          "basis": "shaping"
+        },
+        {
+          "lon": -87.662,
+          "lat": 64.512,
+          "basis": "shaping"
+        },
+        {
+          "lon": -87.562,
+          "lat": 64.588,
+          "basis": "shaping"
+        },
+        {
+          "lon": -87.487,
+          "lat": 64.637,
+          "basis": "shaping"
+        },
+        {
+          "lon": -87.412,
+          "lat": 64.688,
+          "basis": "shaping"
+        },
+        {
+          "lon": -87.312,
+          "lat": 64.762,
+          "basis": "shaping"
+        },
+        {
+          "lon": -87.137,
+          "lat": 64.912,
+          "basis": "shaping"
+        },
+        {
+          "lon": -86.337,
+          "lat": 65.713,
+          "basis": "shaping"
+        },
+        {
+          "lon": -86.062,
+          "lat": 65.963,
+          "basis": "shaping"
+        },
+        {
+          "lon": -85.937,
+          "lat": 66.088,
+          "basis": "shaping"
+        },
+        {
+          "lon": -85.962,
+          "lat": 66.238,
+          "basis": "shaping"
+        },
+        {
+          "lon": -86.235,
+          "lat": 66.522,
+          "basis": "gazetteer",
+          "place": "Repulse Bay",
+          "date": "1853-08-14",
+          "note": "His party wintered here in snow houses, living by hunting and fishing.",
+          "ref": "Rae's report to the Hudson's Bay Company, 1 September 1854, 14-15 August 1853",
+          "source": "report",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "north",
+      "mode": "ice",
+      "certainty": "documented",
+      "source": "report",
+      "waypoints": [
+        {
+          "lon": -86.235,
+          "lat": 66.522,
+          "basis": "gazetteer",
+          "place": "Repulse Bay",
+          "date": "1854-03-31",
+          "ref": "Rae's report to the Hudson's Bay Company, 1 September 1854, 31 March 1854",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -88.248,
+          "lat": 68.218,
+          "basis": "logged",
+          "place": "Colvill Bay",
+          "date": "1854-04-10",
+          "ref": "Rae's report to the Hudson's Bay Company, 1 September 1854, 10 April"
+        },
+        {
+          "lon": -89.065,
+          "lat": 68.392,
+          "basis": "logged",
+          "date": "1854-04-13",
+          "ref": "Rae's report to the Hudson's Bay Company, 1 September 1854, 13 April"
+        },
+        {
+          "lon": -89.58,
+          "lat": 68.748,
+          "basis": "logged",
+          "place": "Pelly Bay",
+          "date": "1854-04-17",
+          "ref": "Rae's report to the Hudson's Bay Company, 1 September 1854, 17 April"
+        },
+        {
+          "lon": -90.309,
+          "lat": 68.491,
+          "basis": "logged",
+          "place": "Head of Pelly Bay",
+          "date": "1854-04-20",
+          "note": "Inuit told him here and next day that white men had starved far to the west.",
+          "ref": "Rae's report to the Hudson's Bay Company, 1 September 1854, 20 April",
+          "stop": true
+        },
+        {
+          "lon": -92.887,
+          "lat": 68.424,
+          "basis": "logged",
+          "date": "1854-04-26",
+          "ref": "Rae's report to the Hudson's Bay Company, 1 September 1854, 26 April"
+        },
+        {
+          "lon": -93.333,
+          "lat": 68.533,
+          "basis": "logged",
+          "place": "Mouth of the Murchison River",
+          "date": "1854-04-27",
+          "ref": "Rae's report to the Hudson's Bay Company, 1 September 1854, 27 April, mouth of the river"
+        },
+        {
+          "lon": -93.7,
+          "lat": 68.477,
+          "basis": "logged",
+          "place": "Castor and Pollux River",
+          "date": "1854-04-28",
+          "note": "He found a stone pillar that Inuit had not built.",
+          "ref": "Rae's report to the Hudson's Bay Company, 1 September 1854, 27-28 April, his own latitude and longitude",
+          "stop": true
+        },
+        {
+          "lon": -94,
+          "lat": 68.733,
+          "basis": "logged",
+          "place": "Point Sir H. Dryden",
+          "ref": "Rae's report to the Hudson's Bay Company, 1 September 1854, between 29 April and 6 May"
+        },
+        {
+          "lon": -94.464,
+          "lat": 68.75,
+          "basis": "logged",
+          "place": "Cape Colvile",
+          "ref": "Rae's report to the Hudson's Bay Company, 1 September 1854, between 29 April and 6 May"
+        },
+        {
+          "lon": -94.366,
+          "lat": 68.964,
+          "basis": "logged",
+          "place": "Point de la Guiche",
+          "date": "1854-05-06",
+          "note": "He turned back here, with too little time to finish the survey.",
+          "ref": "Rae's report to the Hudson's Bay Company, 1 September 1854, 6 May",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "back",
+      "mode": "ice",
+      "certainty": "documented",
+      "source": "report",
+      "waypoints": [
+        {
+          "lon": -94.366,
+          "lat": 68.964,
+          "basis": "logged",
+          "place": "Point de la Guiche",
+          "date": "1854-05-06",
+          "ref": "Rae's report to the Hudson's Bay Company, 1 September 1854, 6 May"
+        },
+        {
+          "lon": -93.222,
+          "lat": 68.534,
+          "basis": "logged",
+          "place": "Cache Island",
+          "date": "1854-05-11",
+          "ref": "Rae's report to the Hudson's Bay Company, 1 September 1854, 11 May"
+        },
+        {
+          "lon": -89.978,
+          "lat": 68.386,
+          "basis": "logged",
+          "place": "East side of Pelly Bay",
+          "ref": "Rae's report to the Hudson's Bay Company, 1 September 1854, east side of Pelly Bay, after 17 May"
+        },
+        {
+          "lon": -89.414,
+          "lat": 68.205,
+          "basis": "logged",
+          "ref": "Rae's report to the Hudson's Bay Company, 1 September 1854, on a long lake, before 21 May"
+        },
+        {
+          "lon": -86.235,
+          "lat": 66.522,
+          "basis": "gazetteer",
+          "place": "Repulse Bay",
+          "date": "1854-05-26",
+          "note": "More Inuit added to the account and sold him further relics.",
+          "ref": "Rae's report to the Hudson's Bay Company, 1 September 1854, 26 May",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "boat-home",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "report",
+      "waypoints": [
+        {
+          "lon": -86.235,
+          "lat": 66.522,
+          "basis": "gazetteer",
+          "place": "Repulse Bay",
+          "date": "1854-08-04",
+          "ref": "Rae's report to the Hudson's Bay Company, 1 September 1854, 4 August",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -85.937,
+          "lat": 66.163,
+          "basis": "shaping"
+        },
+        {
+          "lon": -85.937,
+          "lat": 66.088,
+          "basis": "shaping"
+        },
+        {
+          "lon": -86.062,
+          "lat": 65.963,
+          "basis": "shaping"
+        },
+        {
+          "lon": -87.137,
+          "lat": 64.912,
+          "basis": "shaping"
+        },
+        {
+          "lon": -88.062,
+          "lat": 64.162,
+          "basis": "shaping"
+        },
+        {
+          "lon": -88.767,
+          "lat": 63.967,
+          "basis": "gazetteer",
+          "place": "Cape Fullerton",
+          "ref": "Rae's report to the Hudson's Bay Company, 1 September 1854, August 1854",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -94.169,
+          "lat": 58.769,
+          "basis": "gazetteer",
+          "place": "Churchill",
+          "date": "1854-08-28",
+          "note": "William Ouligbuck was landed here.",
+          "ref": "Rae's report to the Hudson's Bay Company, 1 September 1854, 28 August",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -93.762,
+          "lat": 58.813,
+          "basis": "shaping"
+        },
+        {
+          "lon": -93.187,
+          "lat": 58.762,
+          "basis": "shaping"
+        },
+        {
+          "lon": -92.262,
+          "lat": 57.287,
+          "basis": "shaping"
+        },
+        {
+          "lon": -92.262,
+          "lat": 57.037,
+          "basis": "shaping"
+        },
+        {
+          "lon": -92.305,
+          "lat": 57.003,
+          "basis": "gazetteer",
+          "place": "York Factory",
+          "date": "1854-08-31",
+          "note": "He wrote his report.",
+          "ref": "Rae's report to the Hudson's Bay Company, 1 September 1854, 31 August",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "to-england",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "report",
+      "waypoints": [
+        {
+          "lon": -92.305,
+          "lat": 57.003,
+          "basis": "gazetteer",
+          "place": "York Factory",
+          "ref": "Rae's report to the Hudson's Bay Company, 1 September 1854, September 1854",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -78.512,
+          "lat": 61.938,
+          "basis": "shaping"
+        },
+        {
+          "lon": -77.837,
+          "lat": 62.613,
+          "basis": "shaping"
+        },
+        {
+          "lon": -66.612,
+          "lat": 61.912,
+          "basis": "shaping"
+        },
+        {
+          "lon": -66.587,
+          "lat": 61.887,
+          "basis": "shaping"
+        },
+        {
+          "lon": -66.312,
+          "lat": 61.838,
+          "basis": "shaping"
+        },
+        {
+          "lon": -64.3,
+          "lat": 60.9,
+          "basis": "shaping"
+        },
+        {
+          "lon": -44,
+          "lat": 59.3,
+          "basis": "shaping"
+        },
+        {
+          "lon": -7,
+          "lat": 49.4,
+          "basis": "shaping"
+        },
+        {
+          "lon": -2,
+          "lat": 50.1,
+          "basis": "shaping"
+        },
+        {
+          "lon": 0.9,
+          "lat": 50.75,
+          "basis": "shaping"
+        },
+        {
+          "lon": 1.45,
+          "lat": 51.05,
+          "basis": "shaping"
+        },
+        {
+          "lon": 1.401,
+          "lat": 51.223,
+          "basis": "gazetteer",
+          "place": "Deal",
+          "date": "1854-10-22",
+          "note": "He landed with the news and the relics.",
+          "ref": "Rae to the Hudson's Bay Company, London, 22 October 1854",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    }
+  ]
+}

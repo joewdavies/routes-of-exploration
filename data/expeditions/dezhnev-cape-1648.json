@@ -1,0 +1,220 @@
+{
+  "id": "dezhnev-cape-1648",
+  "name": "Dezhnev's voyage round the tip of Asia",
+  "leader": "Semyon Dezhnev",
+  "people": [
+    {
+      "name": "Fedot Alekseyev (Popov)",
+      "role": "Merchant's agent who organised the voyage and did not survive it"
+    },
+    {
+      "name": "Gerasim Ankudinov",
+      "role": "Cossack leader whose boat was wrecked"
+    },
+    {
+      "name": "A Yakut woman",
+      "role": "Alekseyev's companion, later found among the Koryaks; her name is not given"
+    }
+  ],
+  "ships": [],
+  "startYear": 1648,
+  "endYear": 1654,
+  "regions": [
+    "arctic",
+    "asia",
+    "pacific"
+  ],
+  "summary": "In 1648 the Cossack Semyon Dezhnev and the merchant's agent Fedot Alekseyev left the Kolyma in small boats to seek furs and tribute on the Anadyr, after a failed try in 1647. Chukchi, Yupik and Yukaghir peoples lived along the way. Dezhnev's reports suggest he passed the strait between Asia and America, 80 years before Bering, but the historian F. A. Golder argued that he did not, and much of the course is uncertain.",
+  "outcome": "Most of the men died. Dezhnev built a winter post on the Anadyr, fought the Anauli and forced tribute from local people, and gathered walrus ivory. His reports lay little noticed until Müller found them in the 18th century.",
+  "sources": [
+    {
+      "id": "golder",
+      "title": "Russian Expansion on the Pacific 1641-1850 (archive.org full text)",
+      "url": "https://archive.org/details/cu31924086365388",
+      "licence": "Public domain",
+      "author": "F. A. Golder",
+      "year": 1914
+    },
+    {
+      "id": "wp",
+      "title": "Wikipedia: Semyon Dezhnev (facts only, no text copied)",
+      "url": "https://en.wikipedia.org/wiki/Semyon_Dezhnev",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "wikidata",
+      "title": "Wikidata, coordinate locations (P625)",
+      "url": "https://www.wikidata.org/",
+      "licence": "CC0 1.0"
+    }
+  ],
+  "legs": [
+    {
+      "id": "arctic-coast",
+      "mode": "sea",
+      "certainty": "conjectural",
+      "source": "golder",
+      "waypoints": [
+        {
+          "lon": 162.283,
+          "lat": 69.617,
+          "basis": "gazetteer",
+          "place": "Mouth of the Kolyma",
+          "date": "1648-06-20",
+          "note": "Small boats set out to find the Anadyr by sea.",
+          "ref": "Golder 1914, chapter III; Dezhnev names only the Kolyma, so the mouth is taken from Golder",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 164.313,
+          "lat": 70.137,
+          "basis": "shaping"
+        },
+        {
+          "lon": -172.512,
+          "lat": 68.938,
+          "basis": "shaping"
+        },
+        {
+          "lon": -169.652,
+          "lat": 66.079,
+          "basis": "gazetteer",
+          "place": "Great Stone Cape",
+          "note": "Ankudinov's boat was wrecked on a great cape, usually taken to be the one now named after Dezhnev.",
+          "ref": "Golder 1914, Appendix B, Deshnef's report: a cape with islands opposite; Golder argues it was much nearer the Kolyma",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "storm",
+      "mode": "sea",
+      "certainty": "conjectural",
+      "source": "golder",
+      "waypoints": [
+        {
+          "lon": -169.652,
+          "lat": 66.079,
+          "basis": "gazetteer",
+          "place": "Great Stone Cape",
+          "ref": "Golder 1914, Appendix B, Deshnef's report",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -172.437,
+          "lat": 64.387,
+          "basis": "shaping"
+        },
+        {
+          "lon": -173.162,
+          "lat": 64.262,
+          "basis": "shaping"
+        },
+        {
+          "lon": 178.962,
+          "lat": 62.287,
+          "basis": "shaping"
+        },
+        {
+          "lon": 170.212,
+          "lat": 59.938,
+          "basis": "shaping"
+        },
+        {
+          "lon": 168.411,
+          "lat": 60.2,
+          "basis": "gazetteer",
+          "place": "Wreck, south of the Anadyr",
+          "date": "1648-10",
+          "note": "After a fight with the Chukchi and days of storms, Dezhnev was cast ashore with 24 others.",
+          "ref": "Golder 1914, Appendix A, Müller's account: probably near the Olyutora river; the exact spot is unknown",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "walk",
+      "mode": "land",
+      "certainty": "conjectural",
+      "source": "golder",
+      "waypoints": [
+        {
+          "lon": 168.411,
+          "lat": 60.2,
+          "basis": "gazetteer",
+          "place": "Wreck",
+          "ref": "Golder 1914, Appendix B, Deshnef's report",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 177.504,
+          "lat": 64.733,
+          "basis": "gazetteer",
+          "place": "Lower Anadyr",
+          "note": "Ten weeks of walking in cold and hunger brought them here; a party sent upriver was mostly lost.",
+          "ref": "Golder 1914, Appendix B, Deshnef's report: reached low down near the sea; no spot is named",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "upriver",
+      "mode": "river",
+      "certainty": "approximate",
+      "source": "golder",
+      "waypoints": [
+        {
+          "lon": 177.504,
+          "lat": 64.733,
+          "basis": "gazetteer",
+          "place": "Lower Anadyr",
+          "ref": "Golder 1914, Appendix B, Deshnef's report",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 170.81,
+          "lat": 64.725,
+          "basis": "gazetteer",
+          "place": "Winter post on the Anadyr",
+          "date": "1649",
+          "note": "Twelve survivors went upriver, fought the Anauli and made them pay tribute.",
+          "ref": "Wikipedia: Semyon Dezhnev: a winter post near Anadyrsk",
+          "source": "wp",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "to-walrus-bank",
+      "mode": "river",
+      "certainty": "approximate",
+      "source": "golder",
+      "waypoints": [
+        {
+          "lon": 170.81,
+          "lat": 64.725,
+          "basis": "gazetteer",
+          "place": "Winter post on the Anadyr",
+          "ref": "Golder 1914, Appendix A, Müller's account",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 178.391,
+          "lat": 64.498,
+          "basis": "gazetteer",
+          "place": "Sandbank at the river mouth",
+          "date": "1652",
+          "note": "He found a sandbank where walrus gathered and took their tusks.",
+          "ref": "Golder 1914, Appendix A, Müller's account",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    }
+  ]
+}

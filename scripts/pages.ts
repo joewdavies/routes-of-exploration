@@ -179,6 +179,7 @@ function aboutPage({ t, expeditions: all }: Edition): Page {
     description: t('How the routes on Routes of Exploration were researched, what the line styles mean, and every source and licence.'),
     body: html`<h1>${t('About this map')}</h1>
 <p>${t('Routes of Exploration shows the journeys of {total} expeditions on one map. It includes travellers from many parts of the world, and names the guides, interpreters and companions the sources record.', { total: all.length })}</p>
+<p>${t('Many journeys left no written route, among them the first settling of the Pacific islands and most travel by Indigenous peoples. They are missing here because no source tells us where to draw the lines.')}</p>
 <p><a class="button" href="../">${t('Open the map')}</a></p>
 <h2>${t('How far to trust a line')}</h2>
 <ul>

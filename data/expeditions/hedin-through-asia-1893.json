@@ -1,0 +1,954 @@
+{
+  "id": "hedin-through-asia-1893",
+  "name": "Sven Hedin's first journey through Asia",
+  "leader": "Sven Hedin",
+  "people": [
+    {
+      "name": "Islam Bai",
+      "role": "Caravan leader from Osh; survived the 1895 desert crossing and stayed with Hedin to China"
+    },
+    {
+      "name": "Kasim",
+      "role": "Caravan man in 1895; survived the desert with help from water Hedin carried to him in his boots"
+    },
+    {
+      "name": "Mohammed Shah",
+      "role": "Elderly camel driver in 1895; left delirious at the last camp and never seen again"
+    },
+    {
+      "name": "Yollchi",
+      "role": "Guide hired in 1895; left at the last camp and never seen again"
+    },
+    {
+      "name": "Ahmed Merghen and Kasim Akhun",
+      "role": "Hunters who helped find the baggage in 1895 and crossed the desert with Hedin in 1896"
+    },
+    {
+      "name": "Kerim Jan",
+      "role": "Caravan man from Osh in 1896"
+    },
+    {
+      "name": "Fong Shi",
+      "role": "Chinese interpreter for the Tibet stage"
+    },
+    {
+      "name": "Parpi Bai",
+      "role": "Caravan man on the Tibet stage"
+    }
+  ],
+  "ships": [],
+  "startYear": 1893,
+  "endYear": 1897,
+  "regions": [
+    "asia",
+    "europe"
+  ],
+  "summary": "Sven Hedin set out from Stockholm to map unsurveyed parts of Central Asia and northern Tibet. He crossed the Pamirs in winter, lost men and camels in the Taklamakan desert in 1895, crossed it again in 1896, then went through northern Tibet and China to Beijing. The country was home to Kirghiz, Uyghur and other Turkic-speaking peoples, Mongols, Tibetans and Chinese, on whose guides, shepherds and caravan men he relied.",
+  "outcome": "Hedin reached home in May 1897 with maps, measurements and news of ruined towns in the desert. At least two of his men, Yollchi and Mohammed Shah, were lost in 1895.",
+  "photo": {
+    "caption": "Hedin’s caravan on the march in the Pamirs, 1894, from his own book.",
+    "by": "Sven Hedin, “Through Asia”",
+    "licence": "Public domain",
+    "url": "https://archive.org/details/throughasia01hedi_0",
+    "width": 1000,
+    "height": 617,
+    "focus": 82
+  },
+  "sources": [
+    {
+      "id": "v1",
+      "title": "Through Asia, volume 1",
+      "url": "https://archive.org/details/throughasiavolu00bealgoog",
+      "licence": "Public domain",
+      "author": "Sven Hedin",
+      "year": 1898
+    },
+    {
+      "id": "v2",
+      "title": "Through Asia, volume 2",
+      "url": "https://archive.org/details/throughasia2hedi",
+      "licence": "Public domain",
+      "author": "Sven Hedin",
+      "year": 1898
+    },
+    {
+      "id": "wp",
+      "title": "Wikipedia: Sven Hedin (facts only, no text copied)",
+      "url": "https://en.wikipedia.org/wiki/Sven_Hedin",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "openstreetmap",
+      "title": "OpenStreetMap, places missing from Wikidata",
+      "url": "https://www.openstreetmap.org/copyright",
+      "licence": "ODbL 1.0"
+    },
+    {
+      "id": "wikidata",
+      "title": "Wikidata, coordinate locations (P625)",
+      "url": "https://www.wikidata.org/",
+      "licence": "CC0 1.0"
+    }
+  ],
+  "legs": [
+    {
+      "id": "baltic",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "v1",
+      "waypoints": [
+        {
+          "lon": 18.069,
+          "lat": 59.329,
+          "basis": "gazetteer",
+          "place": "Stockholm",
+          "date": "1893-10-16",
+          "note": "Hedin left home by steamer.",
+          "ref": "Through Asia vol. 1, ch. 2",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 18.412,
+          "lat": 59.438,
+          "basis": "shaping"
+        },
+        {
+          "lon": 19.588,
+          "lat": 59.463,
+          "basis": "shaping"
+        },
+        {
+          "lon": 29.787,
+          "lat": 60.037,
+          "basis": "shaping"
+        },
+        {
+          "lon": 30.137,
+          "lat": 59.963,
+          "basis": "shaping"
+        },
+        {
+          "lon": 30.317,
+          "lat": 59.95,
+          "basis": "gazetteer",
+          "place": "St Petersburg",
+          "ref": "Sven Hedin, First expedition",
+          "source": "wp",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "pamir",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "v1",
+      "waypoints": [
+        {
+          "lon": 30.317,
+          "lat": 59.95,
+          "basis": "gazetteer",
+          "place": "St Petersburg",
+          "ref": "Sven Hedin, First expedition",
+          "source": "wp",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 37.617,
+          "lat": 55.751,
+          "basis": "gazetteer",
+          "place": "Moscow",
+          "ref": "Through Asia vol. 1, ch. 2, by train",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 50.117,
+          "lat": 53.183,
+          "basis": "gazetteer",
+          "place": "Samara",
+          "ref": "Through Asia vol. 1, ch. 2, at the Volga",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 55.1,
+          "lat": 51.767,
+          "basis": "gazetteer",
+          "place": "Orenburg",
+          "date": "1893-11-14",
+          "ref": "Through Asia vol. 1, Across the Kirghiz steppes, 14 November 1893",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 58.468,
+          "lat": 51.229,
+          "basis": "gazetteer",
+          "place": "Orsk",
+          "ref": "Through Asia vol. 1, Across the Kirghiz steppes, November 1893",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 62.1,
+          "lat": 45.767,
+          "basis": "gazetteer",
+          "place": "Kazalinsk",
+          "date": "1893-11-25",
+          "ref": "Through Asia vol. 1, soundings of 25 November 1893",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 65.5,
+          "lat": 44.848,
+          "basis": "gazetteer",
+          "place": "Perovsk",
+          "ref": "Through Asia vol. 1, the posting road, ch. 3-4",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 68.269,
+          "lat": 43.302,
+          "basis": "gazetteer",
+          "place": "Turkestan",
+          "ref": "Through Asia vol. 1, the posting road, ch. 3-4",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 69.6,
+          "lat": 42.3,
+          "basis": "gazetteer",
+          "place": "Chimkent",
+          "ref": "Through Asia vol. 1, the posting road, ch. 3-4",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 69.28,
+          "lat": 41.311,
+          "basis": "gazetteer",
+          "place": "Tashkent",
+          "date": "1893-12-04",
+          "ref": "Through Asia vol. 1, 4 December 1893",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 69.632,
+          "lat": 40.279,
+          "basis": "gazetteer",
+          "place": "Khojent",
+          "date": "1894-01-27",
+          "ref": "Through Asia vol. 1, 27 January 1894",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 70.942,
+          "lat": 40.529,
+          "basis": "gazetteer",
+          "place": "Kokand",
+          "date": "1894-01-29",
+          "ref": "Through Asia vol. 1, 29 January 1894",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 71.717,
+          "lat": 40.467,
+          "basis": "gazetteer",
+          "place": "Margelan",
+          "date": "1894-02-04",
+          "ref": "Through Asia vol. 1, 4 February 1894",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 72.183,
+          "lat": 39.55,
+          "basis": "gazetteer",
+          "place": "Daraut-kurgan",
+          "ref": "Through Asia vol. 1, winter crossing of the Alai",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 73.323,
+          "lat": 39.384,
+          "basis": "gazetteer",
+          "place": "Kizil-art pass",
+          "ref": "Through Asia vol. 1, Over the Trans-Alai",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 73.42,
+          "lat": 39.04,
+          "basis": "gazetteer",
+          "place": "Lake Kara-kul",
+          "ref": "Through Asia vol. 1, Over the Trans-Alai, March 1894",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 73.967,
+          "lat": 38.171,
+          "basis": "gazetteer",
+          "place": "Fort Pamir",
+          "date": "1894-03-19",
+          "ref": "Through Asia vol. 1, 19 March to 7 April 1894",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 75.116,
+          "lat": 38.278,
+          "basis": "gazetteer",
+          "place": "Mus-tagh-ata",
+          "date": "1894-04-14",
+          "note": "He tried to climb the mountain and suffered an eye inflammation.",
+          "ref": "Through Asia vol. 1, ch. 17-18, 14-18 April 1894",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 75.983,
+          "lat": 39.45,
+          "basis": "gazetteer",
+          "place": "Kashgar",
+          "date": "1894-05-01",
+          "note": "He rested here while his eyes recovered.",
+          "ref": "Through Asia vol. 1, 1 May 1894",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 75.983,
+          "lat": 39.45,
+          "basis": "gazetteer",
+          "place": "Kashgar",
+          "date": "1894-06-21",
+          "ref": "Through Asia vol. 1, ch. 21, 21 June 1894",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 76.17,
+          "lat": 38.932,
+          "basis": "gazetteer",
+          "place": "Yanghi-hissar",
+          "ref": "Through Asia vol. 1, ch. 21, June 1894",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 75.054,
+          "lat": 38.446,
+          "basis": "gazetteer",
+          "place": "Little Kara-kul",
+          "date": "1894-07-13",
+          "note": "He spent the summer and autumn mapping the lake and glaciers with Kirghiz helpers.",
+          "ref": "Through Asia vol. 1, 13 July 1894",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 75.983,
+          "lat": 39.45,
+          "basis": "gazetteer",
+          "place": "Kashgar",
+          "date": "1894-10-19",
+          "ref": "Through Asia vol. 1, 19 October 1894",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 76.737,
+          "lat": 39.492,
+          "basis": "gazetteer",
+          "place": "Faizabad",
+          "date": "1895-02-18",
+          "ref": "Through Asia vol. 1, 18 February 1895",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 78.547,
+          "lat": 39.785,
+          "basis": "gazetteer",
+          "place": "Maral-bashi",
+          "ref": "Through Asia vol. 1, ch. 35-36, February 1895",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 77.65,
+          "lat": 38.903,
+          "basis": "gazetteer",
+          "place": "Merket",
+          "date": "1895-03-19",
+          "ref": "Through Asia vol. 1, 19 March 1895",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "desert-1895",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "v1",
+      "waypoints": [
+        {
+          "lon": 77.65,
+          "lat": 38.903,
+          "basis": "gazetteer",
+          "place": "Merket",
+          "date": "1895-04-10",
+          "note": "He set out into the sand with four men and eight camels, short of water as it proved.",
+          "ref": "Through Asia vol. 1, ch. 39, 10 April 1895",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 80.89,
+          "lat": 39.26,
+          "basis": "derived",
+          "place": "Khotan-daria near Buksem",
+          "date": "1895-05-05",
+          "note": "He reached river water alone on foot; Yollchi and Mohammed Shah were lost. Position: Buksem, which he put about 150 English miles from Khotan. Placed that far north of Khotan, on a straight line between Mazar Tagh and the river's mouth; the river bends.",
+          "ref": "Through Asia vol. 1, ch. 47-48, May 1895",
+          "stop": true
+        },
+        {
+          "lon": 80.376,
+          "lat": 40.638,
+          "basis": "gazetteer",
+          "place": "Avvat",
+          "date": "1895-05-31",
+          "ref": "Through Asia vol. 1, ch. 51, 31 May 1895",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 80.25,
+          "lat": 41.166,
+          "basis": "gazetteer",
+          "place": "Ak-su",
+          "ref": "Through Asia vol. 1, ch. 51, early June 1895",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 79.228,
+          "lat": 41.217,
+          "basis": "gazetteer",
+          "place": "Utch-turfan",
+          "date": "1895-06-09",
+          "ref": "Through Asia vol. 1, ch. 52, 9 June 1895",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 75.983,
+          "lat": 39.45,
+          "basis": "gazetteer",
+          "place": "Kashgar",
+          "date": "1895-06-21",
+          "ref": "Through Asia vol. 1, ch. 52, 21 June 1895",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 75.983,
+          "lat": 39.45,
+          "basis": "gazetteer",
+          "place": "Kashgar",
+          "date": "1895-07-10",
+          "ref": "Through Asia vol. 2, ch. 53, 10 July 1895",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 75.543,
+          "lat": 39.302,
+          "basis": "gazetteer",
+          "place": "Upal",
+          "ref": "Through Asia vol. 2, ch. 53, July 1895",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 75.229,
+          "lat": 37.771,
+          "basis": "gazetteer",
+          "place": "Tash-kurgan",
+          "date": "1895-07-27",
+          "ref": "Through Asia vol. 2, ch. 53, 27 July 1895",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 74.484,
+          "lat": 37.087,
+          "basis": "gazetteer",
+          "place": "Wakjir pass",
+          "date": "1895-08-15",
+          "ref": "Through Asia vol. 2, ch. 54, 15 August 1895",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 76.17,
+          "lat": 38.932,
+          "basis": "gazetteer",
+          "place": "Yanghi-hissar",
+          "ref": "Through Asia vol. 2, ch. 57, early October 1895",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 75.983,
+          "lat": 39.45,
+          "basis": "gazetteer",
+          "place": "Kashgar",
+          "date": "1895-10-03",
+          "ref": "Through Asia vol. 2, ch. 57, 3 October 1895",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "desert-1896",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "v2",
+      "waypoints": [
+        {
+          "lon": 75.983,
+          "lat": 39.45,
+          "basis": "gazetteer",
+          "place": "Kashgar",
+          "date": "1895-12-14",
+          "ref": "Through Asia vol. 2, ch. 58, 14 December 1895",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 77.25,
+          "lat": 38.414,
+          "basis": "gazetteer",
+          "place": "Yarkand",
+          "date": "1895-12-20",
+          "ref": "Through Asia vol. 2, ch. 58, 20 December 1895",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 77.413,
+          "lat": 37.885,
+          "basis": "gazetteer",
+          "place": "Kargalik",
+          "date": "1895-12-24",
+          "ref": "Through Asia vol. 2, ch. 58, 24 December 1895",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 78.28,
+          "lat": 37.614,
+          "basis": "gazetteer",
+          "place": "Guma",
+          "date": "1895-12-29",
+          "ref": "Through Asia vol. 2, ch. 59, 29 December 1895",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 79.933,
+          "lat": 37.101,
+          "basis": "gazetteer",
+          "place": "Khotan",
+          "date": "1896-01-14",
+          "note": "He left with four men and three camels to cross the desert again.",
+          "ref": "Through Asia vol. 2, ch. 63, 14 January 1896",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 81.073,
+          "lat": 37.775,
+          "basis": "gazetteer",
+          "place": "Buried town of Takla-makan",
+          "date": "1896-01-24",
+          "note": "He examined the ruins of an ancient town.",
+          "ref": "Through Asia vol. 2, ch. 63, 24 January 1896; identified as Dandan Oilik in Wikipedia: Sven Hedin",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 82.097,
+          "lat": 38.603,
+          "basis": "gazetteer",
+          "place": "Keriya-daria",
+          "ref": "Through Asia vol. 2, ch. 64-65, late January 1896; a point on the river, not a named halt",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 82.78,
+          "lat": 41.223,
+          "basis": "gazetteer",
+          "place": "Shah-yar",
+          "date": "1896-02-23",
+          "note": "The desert crossing ended without loss of life after forty-one days.",
+          "ref": "Through Asia vol. 2, ch. 68, 23 February 1896",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 86.153,
+          "lat": 41.765,
+          "basis": "gazetteer",
+          "place": "Korla",
+          "ref": "Through Asia vol. 2, ch. 69, March 1896",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 86.567,
+          "lat": 42.05,
+          "basis": "gazetteer",
+          "place": "Kara-shahr",
+          "date": "1896-03-12",
+          "ref": "Through Asia vol. 2, ch. 69, 12 March 1896",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 86.153,
+          "lat": 41.765,
+          "basis": "gazetteer",
+          "place": "Korla",
+          "date": "1896-03-15",
+          "ref": "Through Asia vol. 2, ch. 69, 15 March 1896",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 89.328,
+          "lat": 39.61,
+          "basis": "gazetteer",
+          "place": "Lake Kara-koshun",
+          "ref": "Through Asia vol. 2, ch. 72, April 1896",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 88.168,
+          "lat": 39.018,
+          "basis": "gazetteer",
+          "place": "Charkhlik",
+          "ref": "Through Asia vol. 2, ch. 73, late April 1896",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 85.524,
+          "lat": 38.131,
+          "basis": "gazetteer",
+          "place": "Cherchen",
+          "ref": "Through Asia vol. 2, ch. 73, May 1896",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 84.822,
+          "lat": 37.232,
+          "basis": "gazetteer",
+          "place": "Kopa",
+          "ref": "Through Asia vol. 2, ch. 73, return by the southern road, May 1896",
+          "coordSource": "openstreetmap"
+        },
+        {
+          "lon": 81.655,
+          "lat": 36.857,
+          "basis": "gazetteer",
+          "place": "Keriya",
+          "ref": "Through Asia vol. 2, ch. 73, return by the southern road",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 79.933,
+          "lat": 37.101,
+          "basis": "gazetteer",
+          "place": "Khotan",
+          "date": "1896-05-27",
+          "ref": "Through Asia vol. 2, ch. 73, 27 May 1896",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 79.933,
+          "lat": 37.101,
+          "basis": "gazetteer",
+          "place": "Khotan",
+          "date": "1896-06-29",
+          "note": "A new caravan set out for northern Tibet.",
+          "ref": "Through Asia vol. 2, ch. 75, 29 June 1896",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 80.112,
+          "lat": 37.021,
+          "basis": "gazetteer",
+          "place": "Sampulla",
+          "date": "1896-06-29",
+          "ref": "Through Asia vol. 2, ch. 75, 29 June 1896",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 81.655,
+          "lat": 36.857,
+          "basis": "gazetteer",
+          "place": "Keriya",
+          "ref": "Through Asia vol. 2, ch. 75, July 1896",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 82.693,
+          "lat": 37.064,
+          "basis": "gazetteer",
+          "place": "Niya",
+          "date": "1896-07-18",
+          "ref": "Through Asia vol. 2, ch. 75, left 18 July 1896",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 84.822,
+          "lat": 37.232,
+          "basis": "gazetteer",
+          "place": "Kopa",
+          "date": "1896-07-30",
+          "ref": "Through Asia vol. 2, ch. 75, left 30 July 1896",
+          "coordSource": "openstreetmap"
+        }
+      ]
+    },
+    {
+      "id": "plateau",
+      "mode": "land",
+      "certainty": "conjectural",
+      "source": "v2",
+      "waypoints": [
+        {
+          "lon": 84.822,
+          "lat": 37.232,
+          "basis": "gazetteer",
+          "place": "Kopa",
+          "date": "1896-07-30",
+          "ref": "Through Asia vol. 2, ch. 75, left 30 July 1896",
+          "coordSource": "openstreetmap"
+        },
+        {
+          "lon": 96.951,
+          "lat": 37.121,
+          "basis": "gazetteer",
+          "place": "Tossun-nor",
+          "ref": "Through Asia vol. 2, ch. 90, October 1896, western shore; the passes and unnamed camps since Kopa cannot be placed",
+          "coordSource": "openstreetmap"
+        }
+      ]
+    },
+    {
+      "id": "china",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "v2",
+      "waypoints": [
+        {
+          "lon": 96.951,
+          "lat": 37.121,
+          "basis": "gazetteer",
+          "place": "Tossun-nor",
+          "ref": "Through Asia vol. 2, ch. 90, October 1896",
+          "coordSource": "openstreetmap"
+        },
+        {
+          "lon": 96.904,
+          "lat": 37.286,
+          "basis": "gazetteer",
+          "place": "Kurlyk-nor",
+          "ref": "Through Asia vol. 2, ch. 90, October 1896",
+          "coordSource": "openstreetmap"
+        },
+        {
+          "lon": 98.624,
+          "lat": 37.011,
+          "basis": "gazetteer",
+          "place": "Dulan-kitt",
+          "date": "1896-11-05",
+          "note": "He reached the first walled town since Kopa, after crossing northern Tibet.",
+          "ref": "Through Asia vol. 2, ch. 92, 5 November 1896",
+          "coordSource": "openstreetmap",
+          "stop": true
+        },
+        {
+          "lon": 101.264,
+          "lat": 36.685,
+          "basis": "gazetteer",
+          "place": "Ten-kar",
+          "ref": "Through Asia vol. 2, ch. 94, November 1896",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 101.567,
+          "lat": 36.49,
+          "basis": "gazetteer",
+          "place": "Kum-bum",
+          "date": "1896-11-20",
+          "ref": "Through Asia vol. 2, ch. 95, 20-22 November 1896",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 101.779,
+          "lat": 36.624,
+          "basis": "gazetteer",
+          "place": "Si-ning-fu",
+          "date": "1896-11-23",
+          "ref": "Through Asia vol. 2, ch. 96, 23 November 1896",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 103.258,
+          "lat": 36.735,
+          "basis": "gazetteer",
+          "place": "Ping-fan",
+          "date": "1896-12-06",
+          "ref": "Through Asia vol. 2, ch. 97, 6 December 1896",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 102.633,
+          "lat": 37.928,
+          "basis": "gazetteer",
+          "place": "Liang-chow-fu",
+          "ref": "Through Asia vol. 2, ch. 97, December 1896",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 105.7,
+          "lat": 38.856,
+          "basis": "gazetteer",
+          "place": "Wang-yeh-fu",
+          "date": "1897-01-12",
+          "ref": "Through Asia vol. 2, ch. 99, 12 January 1897",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 106.225,
+          "lat": 38.485,
+          "basis": "gazetteer",
+          "place": "Ning-sha",
+          "ref": "Through Asia vol. 2, ch. 99, January 1897",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 109.835,
+          "lat": 40.656,
+          "basis": "gazetteer",
+          "place": "Bao-to",
+          "date": "1897-02-08",
+          "ref": "Through Asia vol. 2, ch. 100, 8 February 1897",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 111.663,
+          "lat": 40.815,
+          "basis": "gazetteer",
+          "place": "Kwei-hwa-chung",
+          "ref": "Through Asia vol. 2, ch. 100, February 1897",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 114.881,
+          "lat": 40.811,
+          "basis": "gazetteer",
+          "place": "Kalgan",
+          "ref": "Through Asia vol. 2, ch. 100, February 1897",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 115.055,
+          "lat": 40.607,
+          "basis": "gazetteer",
+          "place": "Shwen-hwa-fu",
+          "ref": "Through Asia vol. 2, ch. 100, February 1897",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 116.408,
+          "lat": 39.904,
+          "basis": "gazetteer",
+          "place": "Beijing",
+          "date": "1897-03-02",
+          "note": "He arrived after more than a thousand days of travel in Asia.",
+          "ref": "Through Asia vol. 2, ch. 100, 2 March 1897",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "mode": "land",
+      "certainty": "conjectural",
+      "source": "v2",
+      "waypoints": [
+        {
+          "lon": 116.408,
+          "lat": 39.904,
+          "basis": "gazetteer",
+          "place": "Beijing",
+          "ref": "Through Asia vol. 2, ch. 100",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 106.906,
+          "lat": 47.921,
+          "basis": "gazetteer",
+          "place": "Urga",
+          "ref": "Through Asia vol. 2, ch. 100, where the Russian consul took charge of Islam Bai",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 106.45,
+          "lat": 50.35,
+          "basis": "gazetteer",
+          "place": "Kiakhta",
+          "ref": "Through Asia vol. 2, ch. 100",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 104.28,
+          "lat": 52.289,
+          "basis": "gazetteer",
+          "place": "Irkutsk",
+          "ref": "Through Asia vol. 2, ch. 100",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 95.7,
+          "lat": 56.2,
+          "basis": "gazetteer",
+          "place": "Kansk",
+          "ref": "Through Asia vol. 2, ch. 100",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "baltic-home",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "v2",
+      "waypoints": [
+        {
+          "lon": 30.317,
+          "lat": 59.95,
+          "basis": "gazetteer",
+          "place": "St Petersburg",
+          "ref": "Through Asia vol. 2, ch. 100",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 28.438,
+          "lat": 60.037,
+          "basis": "shaping"
+        },
+        {
+          "lon": 18.463,
+          "lat": 59.438,
+          "basis": "shaping"
+        },
+        {
+          "lon": 18.088,
+          "lat": 59.363,
+          "basis": "shaping"
+        },
+        {
+          "lon": 18.069,
+          "lat": 59.329,
+          "basis": "gazetteer",
+          "place": "Stockholm",
+          "date": "1897-05-10",
+          "note": "Hedin was home after three years and seven months.",
+          "ref": "Through Asia vol. 2, ch. 100, 10 May 1897",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    }
+  ]
+}

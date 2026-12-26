@@ -1,0 +1,2116 @@
+{
+  "id": "stanley-africa-1874",
+  "name": "Stanley's crossing of Africa",
+  "leader": "Henry Morton Stanley",
+  "people": [
+    {
+      "name": "Manwa Sera",
+      "role": "chief captain of the Zanzibari company"
+    },
+    {
+      "name": "Uledi",
+      "role": "coxswain of the boat Lady Alice, who saved many from drowning"
+    },
+    {
+      "name": "Kachéché",
+      "role": "chief detective and messenger"
+    },
+    {
+      "name": "Kalulu",
+      "role": "young African in Stanley's service; drowned on the river in 1877"
+    },
+    {
+      "name": "Frank Pocock",
+      "role": "English boatman; drowned in 1877"
+    },
+    {
+      "name": "Tippu Tip",
+      "role": "Zanzibari slave and ivory trader hired to escort the party beyond Nyangwe"
+    }
+  ],
+  "ships": [
+    "Lady Alice"
+  ],
+  "startYear": 1874,
+  "endYear": 1877,
+  "regions": [
+    "africa",
+    "atlantic",
+    "indian-ocean"
+  ],
+  "summary": "Paid by two newspapers, Stanley led a large armed caravan from the east coast to sail round Lake Victoria and Lake Tanganyika and then follow the Lualaba, which he showed to be the Congo, to the Atlantic. Zanzibari and Nyamwezi porters and boatmen did the work; many deserted, and those caught were brought back. His men shot and killed many people, most notoriously at Bumbireh and along the river. For part of the way he depended on Tippu Tip, a trader in ivory and enslaved people.",
+  "outcome": "Only about 115 people came through, against the 356 Stanley says set out (muster lists suggest 228); the rest were lost to fighting, disease, hunger, drowning or desertion, and all three other Europeans died. Stanley's route led to his work for King Leopold II, whose rule in the Congo brought mass death.",
+  "photo": {
+    "kind": "engraving",
+    "caption": "Members of the expedition at Kabinda in August 1877, just after crossing Africa. The book gives none of their names.",
+    "by": "After a photograph by Mr Phillips of Kabinda",
+    "licence": "Public domain",
+    "url": "https://archive.org/details/throughdarkconti1878stan2",
+    "width": 1000,
+    "height": 653,
+    "focus": 40
+  },
+  "sources": [
+    {
+      "id": "v1",
+      "title": "Through the Dark Continent, vol. 1",
+      "url": "https://archive.org/details/throughdarkconti1878stan1",
+      "licence": "Public domain",
+      "author": "Henry M. Stanley",
+      "year": 1878
+    },
+    {
+      "id": "v2",
+      "title": "Through the Dark Continent, vol. 2",
+      "url": "https://archive.org/details/throughdarkconti1878stan2",
+      "licence": "Public domain",
+      "author": "Henry M. Stanley",
+      "year": 1878
+    },
+    {
+      "id": "wikidata",
+      "title": "Wikidata, coordinate locations (P625)",
+      "url": "https://www.wikidata.org/",
+      "licence": "CC0 1.0"
+    }
+  ],
+  "legs": [
+    {
+      "id": "march",
+      "mode": "land",
+      "certainty": "documented",
+      "source": "v2",
+      "waypoints": [
+        {
+          "lon": 38.9,
+          "lat": -6.433,
+          "basis": "gazetteer",
+          "place": "Bagamoyo",
+          "date": "1874-11-17",
+          "note": "A caravan of porters carrying a boat in sections set off inland.",
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 1, ch. IV",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 36.433,
+          "lat": -6.283,
+          "basis": "logged",
+          "place": "Mpwapwa",
+          "date": "1874-12-13",
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 505"
+        },
+        {
+          "lon": 36.35,
+          "lat": -6.233,
+          "basis": "logged",
+          "place": "Chunyu",
+          "date": "1874-12-15",
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 505"
+        },
+        {
+          "lon": 36.067,
+          "lat": -6.133,
+          "basis": "logged",
+          "place": "Chikombo",
+          "date": "1874-12-18",
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 505"
+        },
+        {
+          "lon": 35.233,
+          "lat": -6.267,
+          "basis": "logged",
+          "place": "Mukondoku",
+          "date": "1874-12-31",
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 505"
+        },
+        {
+          "lon": 35.033,
+          "lat": -5.6,
+          "basis": "logged",
+          "place": "Uveriveri",
+          "date": "1875-01-09",
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 505"
+        },
+        {
+          "lon": 35.183,
+          "lat": -5.333,
+          "basis": "logged",
+          "place": "Suna",
+          "date": "1875-01-15",
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 505"
+        },
+        {
+          "lon": 35.033,
+          "lat": -4.833,
+          "basis": "logged",
+          "place": "Vinyata",
+          "date": "1875-01-22",
+          "note": "Three days of fighting with the Wanyaturu; many people and two dozen of the caravan were killed.",
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 505",
+          "stop": true
+        },
+        {
+          "lon": 34.567,
+          "lat": -4.733,
+          "basis": "logged",
+          "place": "Mgongo Tembo",
+          "date": "1875-01-30",
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 505"
+        },
+        {
+          "lon": 34.2,
+          "lat": -4.617,
+          "basis": "logged",
+          "place": "Edge of the Luwamberri plain",
+          "date": "1875-02-03",
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 505"
+        },
+        {
+          "lon": 33.967,
+          "lat": -4,
+          "basis": "logged",
+          "place": "Mombiti, Usukuma",
+          "date": "1875-02-11",
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 505"
+        },
+        {
+          "lon": 33.8,
+          "lat": -3.633,
+          "basis": "logged",
+          "place": "Usiha",
+          "date": "1875-02-18",
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 505"
+        },
+        {
+          "lon": 33.45,
+          "lat": -2.833,
+          "basis": "logged",
+          "place": "South Usmau",
+          "date": "1875-02-24",
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 505"
+        },
+        {
+          "lon": 33.283,
+          "lat": -2.55,
+          "basis": "logged",
+          "place": "Gambachika",
+          "date": "1875-02-25",
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 505"
+        },
+        {
+          "lon": 33.233,
+          "lat": -2.35,
+          "basis": "logged",
+          "place": "Kagehyi, Lake Victoria",
+          "date": "1875-03-07",
+          "note": "The boat was put together here after a march of about a hundred days.",
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 505",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "victoria",
+      "mode": "river",
+      "certainty": "approximate",
+      "source": "v2",
+      "waypoints": [
+        {
+          "lon": 33.233,
+          "lat": -2.35,
+          "basis": "logged",
+          "place": "Kagehyi",
+          "date": "1875-03-08",
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 505"
+        },
+        {
+          "lon": 33.467,
+          "lat": -2.383,
+          "basis": "logged",
+          "place": "Natwari Island",
+          "date": "1875-03-09",
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 505"
+        },
+        {
+          "lon": 33.483,
+          "lat": -2.333,
+          "basis": "logged",
+          "place": "Bay south of Iramba",
+          "date": "1875-03-10",
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 505"
+        },
+        {
+          "lon": 33.9,
+          "lat": -2.25,
+          "basis": "logged",
+          "place": "Speke Gulf",
+          "date": "1875-03-11",
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 505"
+        },
+        {
+          "lon": 33.717,
+          "lat": -1.467,
+          "basis": "logged",
+          "place": "Igengi",
+          "date": "1875-03-18",
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 505"
+        },
+        {
+          "lon": 33.817,
+          "lat": -1.45,
+          "basis": "logged",
+          "place": "Island in Urieri Bay",
+          "date": "1875-03-19",
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 505"
+        },
+        {
+          "lon": 34.283,
+          "lat": -1.15,
+          "basis": "logged",
+          "place": "Shirati",
+          "date": "1875-03-20",
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 505"
+        },
+        {
+          "lon": 34.617,
+          "lat": -0.467,
+          "basis": "logged",
+          "place": "Twin Islands",
+          "date": "1875-03-22",
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 505"
+        },
+        {
+          "lon": 34.167,
+          "lat": 0.167,
+          "basis": "logged",
+          "place": "Ngevi Island",
+          "date": "1875-03-25",
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 505"
+        },
+        {
+          "lon": 33.783,
+          "lat": 0.2,
+          "basis": "logged",
+          "place": "Mombiti",
+          "date": "1875-03-28",
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 505"
+        },
+        {
+          "lon": 32.967,
+          "lat": 0.2,
+          "basis": "logged",
+          "place": "Buka",
+          "date": "1875-04-02",
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 505"
+        },
+        {
+          "lon": 32.683,
+          "lat": 0.35,
+          "basis": "logged",
+          "place": "Mutesa's camp",
+          "date": "1875-04-10",
+          "note": "Stanley stayed with Kabaka Mutesa of Buganda.",
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 505",
+          "stop": true
+        },
+        {
+          "lon": 32.617,
+          "lat": 0.267,
+          "basis": "logged",
+          "place": "Usavara",
+          "date": "1875-04-17",
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 505"
+        },
+        {
+          "lon": 31.817,
+          "lat": -0.55,
+          "basis": "logged",
+          "place": "Dumo",
+          "date": "1875-04-21",
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 505"
+        },
+        {
+          "lon": 31.75,
+          "lat": -0.667,
+          "basis": "logged",
+          "place": "Isangu",
+          "date": "1875-04-22",
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 505"
+        },
+        {
+          "lon": 31.95,
+          "lat": -1.033,
+          "basis": "logged",
+          "place": "Weza",
+          "date": "1875-04-23",
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 505"
+        },
+        {
+          "lon": 31.967,
+          "lat": -1.15,
+          "basis": "logged",
+          "place": "South of Kagya",
+          "date": "1875-04-24",
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 505"
+        },
+        {
+          "lon": 31.95,
+          "lat": -1.283,
+          "basis": "logged",
+          "place": "Musira Island",
+          "date": "1875-04-25",
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 505"
+        },
+        {
+          "lon": 32.683,
+          "lat": -2.133,
+          "basis": "logged",
+          "place": "Komeh Island",
+          "date": "1875-05-02",
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 505"
+        },
+        {
+          "lon": 33.017,
+          "lat": -2.117,
+          "basis": "logged",
+          "place": "Wiru",
+          "date": "1875-05-04",
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 505"
+        },
+        {
+          "lon": 33.233,
+          "lat": -2.35,
+          "basis": "logged",
+          "place": "Kagehyi",
+          "date": "1875-05-08",
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 505"
+        },
+        {
+          "lon": 31.883,
+          "lat": -1.667,
+          "basis": "gazetteer",
+          "place": "Bumbireh Island",
+          "date": "1875-08-04",
+          "note": "Stanley came back with canoes and had volleys fired into islanders on the shore, to punish an earlier attack.",
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 1, ch. XI, 4-5 August 1875",
+          "source": "v1",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 31.95,
+          "lat": -1.283,
+          "basis": "logged",
+          "place": "Musira Island",
+          "date": "1875-08-08",
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 505"
+        },
+        {
+          "lon": 31.817,
+          "lat": -0.55,
+          "basis": "logged",
+          "place": "Dumo",
+          "date": "1875-08-12",
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 505"
+        }
+      ]
+    },
+    {
+      "id": "karagwe",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "v2",
+      "waypoints": [
+        {
+          "lon": 31.817,
+          "lat": -0.55,
+          "basis": "logged",
+          "place": "Dumo",
+          "date": "1875-08-12",
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 505"
+        },
+        {
+          "lon": 31.467,
+          "lat": 0.033,
+          "basis": "logged",
+          "place": "Musovorva",
+          "date": "1875-12-13",
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 505"
+        },
+        {
+          "lon": 31.517,
+          "lat": 0.083,
+          "basis": "logged",
+          "place": "Myembe-Gambui",
+          "date": "1875-12-14",
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 505"
+        },
+        {
+          "lon": 31.483,
+          "lat": 0.15,
+          "basis": "logged",
+          "place": "Ruwewa",
+          "date": "1875-12-16",
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 505"
+        },
+        {
+          "lon": 31.217,
+          "lat": 0.167,
+          "basis": "logged",
+          "place": "West of the Wakassi river",
+          "date": "1875-12-27",
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 505"
+        },
+        {
+          "lon": 30.85,
+          "lat": 0.05,
+          "basis": "logged",
+          "place": "Ruoko, Unyoro",
+          "date": "1876-01-04",
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 505"
+        },
+        {
+          "lon": 30.617,
+          "lat": 0.083,
+          "basis": "logged",
+          "place": "West Benga",
+          "date": "1876-01-07",
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 506"
+        },
+        {
+          "lon": 30.283,
+          "lat": -0.117,
+          "basis": "logged",
+          "place": "Uzimba",
+          "date": "1876-01-10",
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 506"
+        },
+        {
+          "lon": 31.5,
+          "lat": 0.217,
+          "basis": "logged",
+          "place": "Kitera",
+          "date": "1876-01-21",
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 506"
+        },
+        {
+          "lon": 31.617,
+          "lat": 0.117,
+          "basis": "logged",
+          "place": "Kissosi",
+          "date": "1876-01-23",
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 506"
+        },
+        {
+          "lon": 31.367,
+          "lat": -0.95,
+          "basis": "logged",
+          "place": "Karugawa",
+          "date": "1876-02-05",
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 506"
+        },
+        {
+          "lon": 31,
+          "lat": -1.65,
+          "basis": "logged",
+          "place": "Rumanika's lake",
+          "date": "1876-03-02",
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 506"
+        },
+        {
+          "lon": 30.983,
+          "lat": -1.883,
+          "basis": "logged",
+          "place": "North of Unyamubi Island",
+          "date": "1876-03-10",
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 506"
+        },
+        {
+          "lon": 30.817,
+          "lat": -1.833,
+          "basis": "logged",
+          "place": "Lake Ihema",
+          "date": "1876-03-11",
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 506"
+        },
+        {
+          "lon": 31,
+          "lat": -1.633,
+          "basis": "logged",
+          "place": "Kazinga",
+          "date": "1876-03-12",
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 506"
+        },
+        {
+          "lon": 30.917,
+          "lat": -2.1,
+          "basis": "logged",
+          "place": "Uhimba",
+          "date": "1876-03-28",
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 506"
+        },
+        {
+          "lon": 31.033,
+          "lat": -2.45,
+          "basis": "logged",
+          "place": "Kafurra's, Karagwe",
+          "date": "1876-04-03",
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 506"
+        },
+        {
+          "lon": 29.683,
+          "lat": -4.917,
+          "basis": "gazetteer",
+          "place": "Ujiji",
+          "date": "1876-05-27",
+          "note": "He reached the town on Lake Tanganyika where he had met Livingstone in 1871.",
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 1, 27 May 1876",
+          "source": "v1",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "tanganyika",
+      "mode": "river",
+      "certainty": "documented",
+      "source": "v2",
+      "waypoints": [
+        {
+          "lon": 29.683,
+          "lat": -4.917,
+          "basis": "gazetteer",
+          "place": "Ujiji",
+          "date": "1876-06-11",
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, ch. I, 11 June 1876",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 30.066,
+          "lat": -5.55,
+          "basis": "derived",
+          "place": "South of Sigunga Island",
+          "date": "1876-06-15",
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 506",
+          "note": "Stanley’s printed position, moved west: his longitude for Ujiji is 0.47 degrees too far east."
+        },
+        {
+          "lon": 30.15,
+          "lat": -5.8,
+          "basis": "derived",
+          "place": "Urimba",
+          "date": "1876-06-16",
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 506",
+          "note": "Stanley’s printed position, moved west: his longitude for Ujiji is 0.47 degrees too far east."
+        },
+        {
+          "lon": 29.85,
+          "lat": -6,
+          "basis": "derived",
+          "place": "Karinzi Point",
+          "date": "1876-06-18",
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 506",
+          "note": "Stanley’s printed position, moved west: his longitude for Ujiji is 0.47 degrees too far east."
+        },
+        {
+          "lon": 29.966,
+          "lat": -6.417,
+          "basis": "derived",
+          "place": "Kabogo Island",
+          "date": "1876-06-20",
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 506",
+          "note": "Stanley’s printed position, moved west: his longitude for Ujiji is 0.47 degrees too far east."
+        },
+        {
+          "lon": 30.383,
+          "lat": -6.75,
+          "basis": "derived",
+          "place": "Ruhinga",
+          "date": "1876-06-23",
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 506",
+          "note": "Stanley’s printed position, moved west: his longitude for Ujiji is 0.47 degrees too far east."
+        },
+        {
+          "lon": 30.566,
+          "lat": -7,
+          "basis": "derived",
+          "place": "Kipendi Point",
+          "date": "1876-06-25",
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 506",
+          "note": "Stanley’s printed position, moved west: his longitude for Ujiji is 0.47 degrees too far east."
+        },
+        {
+          "lon": 30.533,
+          "lat": -7.533,
+          "basis": "derived",
+          "place": "Mwekavanga",
+          "date": "1876-06-27",
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 506",
+          "note": "Stanley’s printed position, moved west: his longitude for Ujiji is 0.47 degrees too far east."
+        },
+        {
+          "lon": 30.733,
+          "lat": -7.867,
+          "basis": "derived",
+          "place": "Wanpembe",
+          "date": "1876-06-29",
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 506",
+          "note": "Stanley’s printed position, moved west: his longitude for Ujiji is 0.47 degrees too far east."
+        },
+        {
+          "lon": 30.833,
+          "lat": -8.217,
+          "basis": "derived",
+          "place": "Kirungwe cape",
+          "date": "1876-07-01",
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 506",
+          "note": "Stanley’s printed position, moved west: his longitude for Ujiji is 0.47 degrees too far east."
+        },
+        {
+          "lon": 30.9,
+          "lat": -8.783,
+          "basis": "derived",
+          "place": "Kapata river, south end of the lake",
+          "date": "1876-07-04",
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 506",
+          "note": "Stanley’s printed position, moved west: his longitude for Ujiji is 0.47 degrees too far east."
+        },
+        {
+          "lon": 30.583,
+          "lat": -8.533,
+          "basis": "derived",
+          "place": "Umisepa",
+          "date": "1876-07-06",
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 506",
+          "note": "Stanley’s printed position, moved west: his longitude for Ujiji is 0.47 degrees too far east."
+        },
+        {
+          "lon": 30.416,
+          "lat": -8.367,
+          "basis": "derived",
+          "place": "Kasawa Point",
+          "date": "1876-07-08",
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 506",
+          "note": "Stanley’s printed position, moved west: his longitude for Ujiji is 0.47 degrees too far east."
+        },
+        {
+          "lon": 30.133,
+          "lat": -7.917,
+          "basis": "derived",
+          "place": "Mapota",
+          "date": "1876-07-09",
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 506",
+          "note": "Stanley’s printed position, moved west: his longitude for Ujiji is 0.47 degrees too far east."
+        },
+        {
+          "lon": 30.083,
+          "lat": -7.683,
+          "basis": "derived",
+          "place": "Kawere",
+          "date": "1876-07-11",
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 506",
+          "note": "Stanley’s printed position, moved west: his longitude for Ujiji is 0.47 degrees too far east."
+        },
+        {
+          "lon": 29.333,
+          "lat": -6.617,
+          "basis": "derived",
+          "place": "South of Muganza",
+          "date": "1876-07-14",
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 506",
+          "note": "Stanley’s printed position, moved west: his longitude for Ujiji is 0.47 degrees too far east."
+        },
+        {
+          "lon": 29.133,
+          "lat": -5.917,
+          "basis": "derived",
+          "place": "Mouth of the Lukuga river",
+          "date": "1876-07-16",
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 506",
+          "note": "Stanley’s printed position, moved west: his longitude for Ujiji is 0.47 degrees too far east."
+        },
+        {
+          "lon": 29.083,
+          "lat": -5.45,
+          "basis": "derived",
+          "place": "North of Kawasindi Island",
+          "date": "1876-07-22",
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 506",
+          "note": "Stanley’s printed position, moved west: his longitude for Ujiji is 0.47 degrees too far east."
+        },
+        {
+          "lon": 28.883,
+          "lat": -4.933,
+          "basis": "derived",
+          "place": "South of Musama",
+          "date": "1876-07-24",
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 507",
+          "note": "Stanley’s printed position, moved west: his longitude for Ujiji is 0.47 degrees too far east."
+        },
+        {
+          "lon": 29.05,
+          "lat": -4.567,
+          "basis": "derived",
+          "place": "South of Kiukwe",
+          "date": "1876-07-26",
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 507",
+          "note": "Stanley’s printed position, moved west: his longitude for Ujiji is 0.47 degrees too far east."
+        },
+        {
+          "lon": 29.0,
+          "lat": -4.05,
+          "basis": "derived",
+          "place": "Ubwari",
+          "date": "1876-07-26",
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 507",
+          "note": "Stanley’s printed position, moved west: his longitude for Ujiji is 0.47 degrees too far east."
+        },
+        {
+          "lon": 29.366,
+          "lat": -4.167,
+          "basis": "derived",
+          "place": "Kioga",
+          "date": "1876-07-29",
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 507",
+          "note": "Stanley’s printed position, moved west: his longitude for Ujiji is 0.47 degrees too far east."
+        },
+        {
+          "lon": 29.683,
+          "lat": -4.917,
+          "basis": "gazetteer",
+          "place": "Ujiji",
+          "date": "1876-08-02",
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 507",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "nyangwe",
+      "mode": "land",
+      "certainty": "documented",
+      "source": "v2",
+      "waypoints": [
+        {
+          "lon": 29.683,
+          "lat": -4.917,
+          "basis": "gazetteer",
+          "place": "Ujiji",
+          "date": "1876-08-25",
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 507",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 29.983,
+          "lat": -5.25,
+          "basis": "derived",
+          "place": "Mouth of the Malagarazi",
+          "date": "1876-08-28",
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 507",
+          "note": "Stanley’s printed position, moved west: his longitude for Ujiji is 0.47 degrees too far east, an error taken to shrink evenly on the way to Nyangwe."
+        },
+        {
+          "lon": 29.866,
+          "lat": -5.45,
+          "basis": "derived",
+          "place": "Msehazy",
+          "date": "1876-09-03",
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 507",
+          "note": "Stanley’s printed position, moved west: his longitude for Ujiji is 0.47 degrees too far east, an error taken to shrink evenly on the way to Nyangwe."
+        },
+        {
+          "lon": 29.375,
+          "lat": -5.8,
+          "basis": "derived",
+          "place": "Arab crossing place",
+          "date": "1876-09-14",
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 507",
+          "note": "Stanley’s printed position, moved west: his longitude for Ujiji is 0.47 degrees too far east, an error taken to shrink evenly on the way to Nyangwe."
+        },
+        {
+          "lon": 28.744,
+          "lat": -5.55,
+          "basis": "derived",
+          "place": "Mulolwa's",
+          "date": "1876-09-25",
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 507",
+          "note": "Stanley’s printed position, moved west: his longitude for Ujiji is 0.47 degrees too far east, an error taken to shrink evenly on the way to Nyangwe."
+        },
+        {
+          "lon": 28.407,
+          "lat": -5.217,
+          "basis": "derived",
+          "place": "Kumbila",
+          "date": "1876-09-28",
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 507",
+          "note": "Stanley’s printed position, moved west: his longitude for Ujiji is 0.47 degrees too far east, an error taken to shrink evenly on the way to Nyangwe."
+        },
+        {
+          "lon": 28.231,
+          "lat": -5.033,
+          "basis": "derived",
+          "place": "Kajunju",
+          "date": "1876-10-01",
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 507",
+          "note": "Stanley’s printed position, moved west: his longitude for Ujiji is 0.47 degrees too far east, an error taken to shrink evenly on the way to Nyangwe."
+        },
+        {
+          "lon": 27.924,
+          "lat": -4.717,
+          "basis": "derived",
+          "place": "Uhombo",
+          "date": "1876-10-05",
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 507",
+          "note": "Stanley’s printed position, moved west: his longitude for Ujiji is 0.47 degrees too far east, an error taken to shrink evenly on the way to Nyangwe."
+        },
+        {
+          "lon": 27.719,
+          "lat": -4.533,
+          "basis": "derived",
+          "place": "Ka-Bambarre",
+          "date": "1876-10-08",
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 507",
+          "note": "Stanley’s printed position, moved west: his longitude for Ujiji is 0.47 degrees too far east, an error taken to shrink evenly on the way to Nyangwe."
+        },
+        {
+          "lon": 27.191,
+          "lat": -4.6,
+          "basis": "derived",
+          "place": "Kabungwe",
+          "date": "1876-10-15",
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 507",
+          "note": "Stanley’s printed position, moved west: his longitude for Ujiji is 0.47 degrees too far east, an error taken to shrink evenly on the way to Nyangwe."
+        },
+        {
+          "lon": 26.765,
+          "lat": -4.8,
+          "basis": "derived",
+          "place": "Mpungu",
+          "date": "1876-10-17",
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 507",
+          "note": "Stanley’s printed position, moved west: his longitude for Ujiji is 0.47 degrees too far east, an error taken to shrink evenly on the way to Nyangwe."
+        },
+        {
+          "lon": 26.567,
+          "lat": -4.517,
+          "basis": "logged",
+          "place": "Mwana Mamba",
+          "date": "1876-10-20",
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 507"
+        },
+        {
+          "lon": 26.283,
+          "lat": -4.333,
+          "basis": "logged",
+          "place": "Kankumba",
+          "date": "1876-10-26",
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 507"
+        },
+        {
+          "lon": 26.267,
+          "lat": -4.25,
+          "basis": "logged",
+          "place": "Nyangwe",
+          "date": "1876-10-27",
+          "note": "Stanley paid Tippu Tip to march beyond the town with him and his armed followers.",
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 507",
+          "stop": true
+        },
+        {
+          "lon": 26.417,
+          "lat": -4.1,
+          "basis": "logged",
+          "place": "Mpotira",
+          "date": "1876-11-08",
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 507"
+        },
+        {
+          "lon": 26.3,
+          "lat": -4,
+          "basis": "logged",
+          "place": "Kianga",
+          "date": "1876-11-09",
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 507"
+        },
+        {
+          "lon": 26.283,
+          "lat": -3.833,
+          "basis": "logged",
+          "place": "Mirimo",
+          "date": "1876-11-12",
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 507"
+        },
+        {
+          "lon": 26.083,
+          "lat": -3.8,
+          "basis": "logged",
+          "place": "Wane Kamankua",
+          "date": "1876-11-14",
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 507"
+        },
+        {
+          "lon": 26,
+          "lat": -3.7,
+          "basis": "logged",
+          "place": "Wane Kirumbu",
+          "date": "1876-11-16",
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 507"
+        },
+        {
+          "lon": 25.883,
+          "lat": -3.617,
+          "basis": "logged",
+          "place": "Kampunzu",
+          "date": "1876-11-18",
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 507"
+        }
+      ]
+    },
+    {
+      "id": "congo",
+      "mode": "river",
+      "certainty": "documented",
+      "source": "v2",
+      "waypoints": [
+        {
+          "lon": 25.883,
+          "lat": -3.617,
+          "basis": "logged",
+          "place": "Kampunzu",
+          "date": "1876-11-18",
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 507"
+        },
+        {
+          "lon": 25.55,
+          "lat": -3.433,
+          "basis": "logged",
+          "place": "Mouth of the Ruiki river",
+          "date": "1876-11-24",
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 507"
+        },
+        {
+          "lon": 25.533,
+          "lat": -3.333,
+          "basis": "logged",
+          "place": "North-east bend below Hilly Ridge",
+          "date": "1876-11-27",
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 507"
+        },
+        {
+          "lon": 25.76,
+          "lat": -2.3,
+          "basis": "derived",
+          "place": "Vinya Njara",
+          "date": "1876-12-20",
+          "note": "Latitude from the table on p. 508; longitude is where the modern river (Natural Earth) crosses that latitude.",
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of latitudes, p. 508"
+        },
+        {
+          "lon": 25.771,
+          "lat": -2.229,
+          "basis": "river"
+        },
+        {
+          "lon": 25.761,
+          "lat": -2.053,
+          "basis": "river"
+        },
+        {
+          "lon": 25.801,
+          "lat": -1.95,
+          "basis": "river"
+        },
+        {
+          "lon": 25.812,
+          "lat": -1.852,
+          "basis": "river"
+        },
+        {
+          "lon": 25.842,
+          "lat": -1.799,
+          "basis": "river"
+        },
+        {
+          "lon": 25.842,
+          "lat": -1.714,
+          "basis": "river"
+        },
+        {
+          "lon": 25.863,
+          "lat": -1.628,
+          "basis": "river"
+        },
+        {
+          "lon": 25.858,
+          "lat": -1.354,
+          "basis": "river"
+        },
+        {
+          "lon": 25.711,
+          "lat": -1.135,
+          "basis": "river"
+        },
+        {
+          "lon": 25.663,
+          "lat": -0.977,
+          "basis": "river"
+        },
+        {
+          "lon": 25.581,
+          "lat": -0.854,
+          "basis": "river"
+        },
+        {
+          "lon": 25.485,
+          "lat": -0.751,
+          "basis": "river"
+        },
+        {
+          "lon": 25.403,
+          "lat": -0.477,
+          "basis": "river"
+        },
+        {
+          "lon": 25.406,
+          "lat": -0.406,
+          "basis": "river"
+        },
+        {
+          "lon": 25.54,
+          "lat": -0.237,
+          "basis": "river"
+        },
+        {
+          "lon": 25.561,
+          "lat": -0.16,
+          "basis": "river"
+        },
+        {
+          "lon": 25.561,
+          "lat": -0.073,
+          "basis": "river"
+        },
+        {
+          "lon": 25.519,
+          "lat": 0.014,
+          "basis": "river"
+        },
+        {
+          "lon": 25.516,
+          "lat": 0.199,
+          "basis": "river"
+        },
+        {
+          "lon": 25.433,
+          "lat": 0.325,
+          "basis": "river"
+        },
+        {
+          "lon": 25.352,
+          "lat": 0.373,
+          "basis": "river"
+        },
+        {
+          "lon": 25.333,
+          "lat": 0.414,
+          "basis": "river"
+        },
+        {
+          "lon": 25.183,
+          "lat": 0.503,
+          "basis": "river"
+        },
+        {
+          "lon": 25.191,
+          "lat": 0.515,
+          "basis": "gazetteer",
+          "place": "Stanley Falls",
+          "date": "1877-01",
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, January 1877",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 25.183,
+          "lat": 0.503,
+          "basis": "river"
+        },
+        {
+          "lon": 25.137,
+          "lat": 0.509,
+          "basis": "river"
+        },
+        {
+          "lon": 25.033,
+          "lat": 0.559,
+          "basis": "river"
+        },
+        {
+          "lon": 24.934,
+          "lat": 0.539,
+          "basis": "river"
+        },
+        {
+          "lon": 24.841,
+          "lat": 0.572,
+          "basis": "river"
+        },
+        {
+          "lon": 24.773,
+          "lat": 0.578,
+          "basis": "river"
+        },
+        {
+          "lon": 24.631,
+          "lat": 0.654,
+          "basis": "river"
+        },
+        {
+          "lon": 24.521,
+          "lat": 0.747,
+          "basis": "river"
+        },
+        {
+          "lon": 24.321,
+          "lat": 0.744,
+          "basis": "river"
+        },
+        {
+          "lon": 24.226,
+          "lat": 0.868,
+          "basis": "river"
+        },
+        {
+          "lon": 24.211,
+          "lat": 0.913,
+          "basis": "river"
+        },
+        {
+          "lon": 24.14,
+          "lat": 0.971,
+          "basis": "river"
+        },
+        {
+          "lon": 23.91,
+          "lat": 1.075,
+          "basis": "river"
+        },
+        {
+          "lon": 23.785,
+          "lat": 1.083,
+          "basis": "river"
+        },
+        {
+          "lon": 23.741,
+          "lat": 1.11,
+          "basis": "river"
+        },
+        {
+          "lon": 23.677,
+          "lat": 1.122,
+          "basis": "river"
+        },
+        {
+          "lon": 23.592,
+          "lat": 1.18,
+          "basis": "river"
+        },
+        {
+          "lon": 23.6,
+          "lat": 1.233,
+          "basis": "gazetteer",
+          "place": "Mouth of the Aruwimi",
+          "date": "1877-02-01",
+          "note": "A great fleet of war canoes came out; the expedition opened fire and then raided the village.",
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, 1 February 1877",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 23.552,
+          "lat": 1.227,
+          "basis": "river"
+        },
+        {
+          "lon": 23.512,
+          "lat": 1.3,
+          "basis": "river"
+        },
+        {
+          "lon": 23.438,
+          "lat": 1.391,
+          "basis": "river"
+        },
+        {
+          "lon": 23.323,
+          "lat": 1.488,
+          "basis": "river"
+        },
+        {
+          "lon": 23.184,
+          "lat": 1.643,
+          "basis": "river"
+        },
+        {
+          "lon": 23.045,
+          "lat": 1.848,
+          "basis": "river"
+        },
+        {
+          "lon": 22.953,
+          "lat": 1.905,
+          "basis": "river"
+        },
+        {
+          "lon": 22.842,
+          "lat": 1.915,
+          "basis": "river"
+        },
+        {
+          "lon": 22.715,
+          "lat": 1.959,
+          "basis": "river"
+        },
+        {
+          "lon": 22.601,
+          "lat": 2.082,
+          "basis": "river"
+        },
+        {
+          "lon": 22.509,
+          "lat": 2.149,
+          "basis": "river"
+        },
+        {
+          "lon": 22.283,
+          "lat": 2.182,
+          "basis": "river"
+        },
+        {
+          "lon": 22.234,
+          "lat": 2.171,
+          "basis": "river"
+        },
+        {
+          "lon": 22.093,
+          "lat": 2.187,
+          "basis": "river"
+        },
+        {
+          "lon": 21.597,
+          "lat": 2.148,
+          "basis": "river"
+        },
+        {
+          "lon": 21.518,
+          "lat": 2.117,
+          "basis": "river"
+        },
+        {
+          "lon": 21.344,
+          "lat": 2.091,
+          "basis": "river"
+        },
+        {
+          "lon": 21.207,
+          "lat": 2.006,
+          "basis": "river"
+        },
+        {
+          "lon": 21.101,
+          "lat": 1.995,
+          "basis": "river"
+        },
+        {
+          "lon": 20.907,
+          "lat": 2.017,
+          "basis": "river"
+        },
+        {
+          "lon": 20.643,
+          "lat": 1.991,
+          "basis": "river"
+        },
+        {
+          "lon": 20.447,
+          "lat": 1.993,
+          "basis": "river"
+        },
+        {
+          "lon": 20.303,
+          "lat": 1.954,
+          "basis": "river"
+        },
+        {
+          "lon": 20.267,
+          "lat": 1.965,
+          "basis": "river"
+        },
+        {
+          "lon": 20.155,
+          "lat": 1.961,
+          "basis": "river"
+        },
+        {
+          "lon": 19.918,
+          "lat": 1.893,
+          "basis": "river"
+        },
+        {
+          "lon": 19.756,
+          "lat": 1.83,
+          "basis": "river"
+        },
+        {
+          "lon": 19.695,
+          "lat": 1.789,
+          "basis": "river"
+        },
+        {
+          "lon": 19.546,
+          "lat": 1.749,
+          "basis": "river"
+        },
+        {
+          "lon": 19.434,
+          "lat": 1.699,
+          "basis": "river"
+        },
+        {
+          "lon": 19.38,
+          "lat": 1.683,
+          "basis": "derived",
+          "place": "Rubunga",
+          "date": "1877-02-08",
+          "note": "Latitude from the table on p. 508; longitude is where the modern river (Natural Earth) crosses that latitude.",
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of latitudes, p. 508"
+        },
+        {
+          "lon": 19.341,
+          "lat": 1.67,
+          "basis": "river"
+        },
+        {
+          "lon": 19.123,
+          "lat": 1.563,
+          "basis": "river"
+        },
+        {
+          "lon": 18.91,
+          "lat": 1.376,
+          "basis": "river"
+        },
+        {
+          "lon": 18.778,
+          "lat": 1.291,
+          "basis": "river"
+        },
+        {
+          "lon": 18.64,
+          "lat": 1.149,
+          "basis": "river"
+        },
+        {
+          "lon": 18.588,
+          "lat": 1.119,
+          "basis": "river"
+        },
+        {
+          "lon": 18.58,
+          "lat": 1.117,
+          "basis": "derived",
+          "place": "Mangala",
+          "date": "1877-02-14",
+          "note": "Latitude from the table on p. 508; longitude is where the modern river (Natural Earth) crosses that latitude.",
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of latitudes, p. 508"
+        },
+        {
+          "lon": 18.571,
+          "lat": 1.106,
+          "basis": "river"
+        },
+        {
+          "lon": 18.468,
+          "lat": 1.005,
+          "basis": "river"
+        },
+        {
+          "lon": 18.381,
+          "lat": 0.873,
+          "basis": "river"
+        },
+        {
+          "lon": 18.349,
+          "lat": 0.769,
+          "basis": "river"
+        },
+        {
+          "lon": 18.282,
+          "lat": 0.42,
+          "basis": "river"
+        },
+        {
+          "lon": 18.257,
+          "lat": 0.216,
+          "basis": "river"
+        },
+        {
+          "lon": 18.194,
+          "lat": 0.069,
+          "basis": "river"
+        },
+        {
+          "lon": 18.229,
+          "lat": 0.086,
+          "basis": "river"
+        },
+        {
+          "lon": 18.26,
+          "lat": 0.049,
+          "basis": "gazetteer",
+          "place": "Mouth of the Ikelemba",
+          "date": "1877-02-18",
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of latitudes, p. 508",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 18.19,
+          "lat": 0.04,
+          "basis": "river"
+        },
+        {
+          "lon": 18.144,
+          "lat": -0.102,
+          "basis": "river"
+        },
+        {
+          "lon": 18.078,
+          "lat": -0.199,
+          "basis": "river"
+        },
+        {
+          "lon": 17.863,
+          "lat": -0.403,
+          "basis": "river"
+        },
+        {
+          "lon": 17.728,
+          "lat": -0.553,
+          "basis": "river"
+        },
+        {
+          "lon": 17.75,
+          "lat": -0.617,
+          "basis": "gazetteer",
+          "place": "Irebu",
+          "date": "1877-02-22",
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of latitudes, p. 508",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 17.664,
+          "lat": -0.613,
+          "basis": "river"
+        },
+        {
+          "lon": 17.65,
+          "lat": -0.646,
+          "basis": "river"
+        },
+        {
+          "lon": 17.411,
+          "lat": -0.918,
+          "basis": "river"
+        },
+        {
+          "lon": 17.307,
+          "lat": -1.015,
+          "basis": "river"
+        },
+        {
+          "lon": 17.022,
+          "lat": -1.097,
+          "basis": "river"
+        },
+        {
+          "lon": 16.833,
+          "lat": -1.269,
+          "basis": "river"
+        },
+        {
+          "lon": 16.725,
+          "lat": -1.48,
+          "basis": "river"
+        },
+        {
+          "lon": 16.636,
+          "lat": -1.621,
+          "basis": "river"
+        },
+        {
+          "lon": 16.604,
+          "lat": -1.754,
+          "basis": "river"
+        },
+        {
+          "lon": 16.513,
+          "lat": -1.887,
+          "basis": "river"
+        },
+        {
+          "lon": 16.469,
+          "lat": -1.913,
+          "basis": "river"
+        },
+        {
+          "lon": 16.206,
+          "lat": -2.161,
+          "basis": "river"
+        },
+        {
+          "lon": 16.187,
+          "lat": -2.204,
+          "basis": "river"
+        },
+        {
+          "lon": 16.174,
+          "lat": -2.303,
+          "basis": "river"
+        },
+        {
+          "lon": 16.191,
+          "lat": -2.347,
+          "basis": "river"
+        },
+        {
+          "lon": 16.225,
+          "lat": -2.635,
+          "basis": "river"
+        },
+        {
+          "lon": 16.204,
+          "lat": -2.783,
+          "basis": "river"
+        },
+        {
+          "lon": 16.2,
+          "lat": -2.8,
+          "basis": "derived",
+          "place": "Chumbiri",
+          "date": "1877-03-01",
+          "note": "Latitude from the table on p. 508; longitude is where the modern river (Natural Earth) crosses that latitude.",
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of latitudes, p. 508"
+        },
+        {
+          "lon": 16.204,
+          "lat": -2.783,
+          "basis": "river"
+        },
+        {
+          "lon": 16.177,
+          "lat": -2.882,
+          "basis": "river"
+        },
+        {
+          "lon": 16.185,
+          "lat": -3.136,
+          "basis": "river"
+        },
+        {
+          "lon": 16.199,
+          "lat": -3.172,
+          "basis": "river"
+        },
+        {
+          "lon": 16.193,
+          "lat": -3.238,
+          "basis": "river"
+        },
+        {
+          "lon": 16.227,
+          "lat": -3.29,
+          "basis": "river"
+        },
+        {
+          "lon": 16.225,
+          "lat": -3.313,
+          "basis": "river"
+        },
+        {
+          "lon": 16.115,
+          "lat": -3.544,
+          "basis": "river"
+        },
+        {
+          "lon": 16.053,
+          "lat": -3.62,
+          "basis": "river"
+        },
+        {
+          "lon": 15.912,
+          "lat": -3.917,
+          "basis": "river"
+        },
+        {
+          "lon": 15.844,
+          "lat": -3.965,
+          "basis": "river"
+        },
+        {
+          "lon": 15.711,
+          "lat": -3.992,
+          "basis": "river"
+        },
+        {
+          "lon": 15.549,
+          "lat": -4.046,
+          "basis": "river"
+        },
+        {
+          "lon": 15.521,
+          "lat": -4.077,
+          "basis": "river"
+        },
+        {
+          "lon": 15.49,
+          "lat": -4.175,
+          "basis": "river"
+        },
+        {
+          "lon": 15.458,
+          "lat": -4.214,
+          "basis": "river"
+        },
+        {
+          "lon": 15.489,
+          "lat": -4.282,
+          "basis": "gazetteer",
+          "place": "Stanley Pool",
+          "date": "1877-03-12",
+          "note": "Below the lake-like pool began months of falls and rapids, where Kalulu and others drowned.",
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, 12 March 1877",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 15.425,
+          "lat": -4.23,
+          "basis": "river"
+        },
+        {
+          "lon": 15.203,
+          "lat": -4.339,
+          "basis": "river"
+        },
+        {
+          "lon": 15.097,
+          "lat": -4.5,
+          "basis": "river"
+        },
+        {
+          "lon": 15.022,
+          "lat": -4.547,
+          "basis": "river"
+        },
+        {
+          "lon": 14.93,
+          "lat": -4.647,
+          "basis": "river"
+        },
+        {
+          "lon": 14.93,
+          "lat": -4.65,
+          "basis": "derived",
+          "place": "Camp above the Inkisi Falls",
+          "date": "1877-04-26",
+          "note": "Latitude from the table on p. 508; longitude is where the modern river (Natural Earth) crosses that latitude.",
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of latitudes, p. 508"
+        },
+        {
+          "lon": 14.93,
+          "lat": -4.647,
+          "basis": "river"
+        },
+        {
+          "lon": 14.831,
+          "lat": -4.815,
+          "basis": "river"
+        },
+        {
+          "lon": 14.702,
+          "lat": -4.889,
+          "basis": "river"
+        },
+        {
+          "lon": 14.634,
+          "lat": -4.903,
+          "basis": "river"
+        },
+        {
+          "lon": 14.562,
+          "lat": -4.856,
+          "basis": "river"
+        },
+        {
+          "lon": 14.501,
+          "lat": -4.841,
+          "basis": "river"
+        },
+        {
+          "lon": 14.372,
+          "lat": -4.908,
+          "basis": "river"
+        },
+        {
+          "lon": 14.173,
+          "lat": -4.922,
+          "basis": "river"
+        },
+        {
+          "lon": 14.054,
+          "lat": -5.028,
+          "basis": "river"
+        },
+        {
+          "lon": 14.031,
+          "lat": -5.032,
+          "basis": "river"
+        },
+        {
+          "lon": 14.014,
+          "lat": -5.013,
+          "basis": "river"
+        },
+        {
+          "lon": 13.98,
+          "lat": -5.065,
+          "basis": "river"
+        },
+        {
+          "lon": 13.987,
+          "lat": -5.112,
+          "basis": "river"
+        },
+        {
+          "lon": 13.976,
+          "lat": -5.168,
+          "basis": "river"
+        },
+        {
+          "lon": 13.958,
+          "lat": -5.196,
+          "basis": "river"
+        },
+        {
+          "lon": 13.876,
+          "lat": -5.234,
+          "basis": "river"
+        },
+        {
+          "lon": 13.853,
+          "lat": -5.3,
+          "basis": "river"
+        },
+        {
+          "lon": 13.825,
+          "lat": -5.315,
+          "basis": "river"
+        },
+        {
+          "lon": 13.76,
+          "lat": -5.267,
+          "basis": "river"
+        },
+        {
+          "lon": 13.725,
+          "lat": -5.281,
+          "basis": "river"
+        },
+        {
+          "lon": 13.726,
+          "lat": -5.315,
+          "basis": "river"
+        },
+        {
+          "lon": 13.623,
+          "lat": -5.28,
+          "basis": "river"
+        },
+        {
+          "lon": 13.601,
+          "lat": -5.288,
+          "basis": "gazetteer",
+          "place": "Isangila cataract",
+          "date": "1877-07-31",
+          "note": "The boat was abandoned here; Frank Pocock had drowned upriver in June.",
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, 31 July 1877",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "to-boma",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "v2",
+      "waypoints": [
+        {
+          "lon": 13.601,
+          "lat": -5.288,
+          "basis": "gazetteer",
+          "place": "Isangila cataract",
+          "date": "1877-07-31",
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, 31 July 1877",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 13.05,
+          "lat": -5.85,
+          "basis": "gazetteer",
+          "place": "Boma",
+          "date": "1877-08-09",
+          "note": "Near starvation, about 115 people were saved by food sent from traders here.",
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, 9 August 1877",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "v2",
+      "waypoints": [
+        {
+          "lon": 13.05,
+          "lat": -5.85,
+          "basis": "gazetteer",
+          "place": "Boma",
+          "date": "1877-08",
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, conclusion",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 12.588,
+          "lat": -6.013,
+          "basis": "shaping"
+        },
+        {
+          "lon": 12.537,
+          "lat": -6.013,
+          "basis": "shaping"
+        },
+        {
+          "lon": 12.512,
+          "lat": -6.037,
+          "basis": "shaping"
+        },
+        {
+          "lon": 12.438,
+          "lat": -6.037,
+          "basis": "shaping"
+        },
+        {
+          "lon": 12.137,
+          "lat": -5.737,
+          "basis": "shaping"
+        },
+        {
+          "lon": 12.137,
+          "lat": -5.562,
+          "basis": "shaping"
+        },
+        {
+          "lon": 12.162,
+          "lat": -5.537,
+          "basis": "shaping"
+        },
+        {
+          "lon": 12.188,
+          "lat": -5.537,
+          "basis": "shaping"
+        },
+        {
+          "lon": 12.2,
+          "lat": -5.567,
+          "basis": "gazetteer",
+          "place": "Cabinda",
+          "date": "1877-08-12",
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, conclusion, 12-20 August",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 12.188,
+          "lat": -5.537,
+          "basis": "shaping"
+        },
+        {
+          "lon": 12.162,
+          "lat": -5.537,
+          "basis": "shaping"
+        },
+        {
+          "lon": 12.137,
+          "lat": -5.562,
+          "basis": "shaping"
+        },
+        {
+          "lon": 12.313,
+          "lat": -6.713,
+          "basis": "shaping"
+        },
+        {
+          "lon": 13.23,
+          "lat": -8.815,
+          "basis": "gazetteer",
+          "place": "Luanda",
+          "date": "1877-09",
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, conclusion; left 27 September",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 13.213,
+          "lat": -8.812,
+          "basis": "shaping"
+        },
+        {
+          "lon": 13.037,
+          "lat": -8.912,
+          "basis": "shaping"
+        },
+        {
+          "lon": 12.988,
+          "lat": -8.963,
+          "basis": "shaping"
+        },
+        {
+          "lon": 11.713,
+          "lat": -16.037,
+          "basis": "shaping"
+        },
+        {
+          "lon": 11.688,
+          "lat": -18.537,
+          "basis": "shaping"
+        },
+        {
+          "lon": 16.738,
+          "lat": -30.487,
+          "basis": "shaping"
+        },
+        {
+          "lon": 18.238,
+          "lat": -33.712,
+          "basis": "shaping"
+        },
+        {
+          "lon": 18.424,
+          "lat": -33.925,
+          "basis": "gazetteer",
+          "place": "Cape of Good Hope",
+          "date": "1877-10-21",
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, conclusion, Simon's Bay 21 October",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 18.387,
+          "lat": -33.887,
+          "basis": "shaping"
+        },
+        {
+          "lon": 18.363,
+          "lat": -33.887,
+          "basis": "shaping"
+        },
+        {
+          "lon": 18.313,
+          "lat": -33.937,
+          "basis": "shaping"
+        },
+        {
+          "lon": 18.313,
+          "lat": -34.237,
+          "basis": "shaping"
+        },
+        {
+          "lon": 18.938,
+          "lat": -34.812,
+          "basis": "shaping"
+        },
+        {
+          "lon": 26.787,
+          "lat": -34.537,
+          "basis": "shaping"
+        },
+        {
+          "lon": 31.037,
+          "lat": -30.237,
+          "basis": "shaping"
+        },
+        {
+          "lon": 31.037,
+          "lat": -29.888,
+          "basis": "shaping"
+        },
+        {
+          "lon": 31.025,
+          "lat": -29.858,
+          "basis": "gazetteer",
+          "place": "Natal",
+          "date": "1877-11",
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, conclusion",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 31.063,
+          "lat": -29.862,
+          "basis": "shaping"
+        },
+        {
+          "lon": 40.887,
+          "lat": -18.713,
+          "basis": "shaping"
+        },
+        {
+          "lon": 40.887,
+          "lat": -14.763,
+          "basis": "shaping"
+        },
+        {
+          "lon": 40.613,
+          "lat": -10.612,
+          "basis": "shaping"
+        },
+        {
+          "lon": 39.912,
+          "lat": -7.662,
+          "basis": "shaping"
+        },
+        {
+          "lon": 39.512,
+          "lat": -6.888,
+          "basis": "shaping"
+        },
+        {
+          "lon": 39.188,
+          "lat": -6.237,
+          "basis": "shaping"
+        },
+        {
+          "lon": 39.2,
+          "lat": -6.167,
+          "basis": "gazetteer",
+          "place": "Zanzibar",
+          "date": "1877-11-26",
+          "note": "Stanley brought the surviving Zanzibaris home.",
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, conclusion, 26 November",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    }
+  ]
+}

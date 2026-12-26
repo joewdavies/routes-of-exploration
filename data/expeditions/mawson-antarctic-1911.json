@@ -1,0 +1,526 @@
+{
+  "id": "mawson-antarctic-1911",
+  "name": "The Australasian Antarctic Expedition",
+  "leader": "Douglas Mawson",
+  "people": [
+    {
+      "name": "Belgrave Ninnis",
+      "role": "Far Eastern Party; died in a crevasse"
+    },
+    {
+      "name": "Xavier Mertz",
+      "role": "Swiss ski expert, Far Eastern Party; died on the return"
+    },
+    {
+      "name": "John King Davis",
+      "role": "captain of the Aurora"
+    },
+    {
+      "name": "Frank Wild",
+      "role": "leader of the Western Base"
+    },
+    {
+      "name": "Robert Bage",
+      "role": "leader of the Southern Party, with Eric Webb and Frank Hurley"
+    },
+    {
+      "name": "Cecil Madigan",
+      "role": "leader of the Eastern Coastal Party"
+    }
+  ],
+  "ships": [
+    "Aurora"
+  ],
+  "startYear": 1911,
+  "endYear": 1914,
+  "regions": [
+    "antarctic",
+    "oceania"
+  ],
+  "summary": "An Australasian scientific expedition set up bases on Macquarie Island and on the Antarctic coast south of Australia, then sent sledge parties out in the summer of 1912-13. On the Far Eastern journey Belgrave Ninnis fell into a crevasse with most of the food, and Xavier Mertz died on the way back. Mawson struggled on alone and reached the main hut just after the ship Aurora had left, so he and a relief party spent a second winter there.",
+  "outcome": "The parties mapped long stretches of coast and gathered years of scientific records; Macquarie Island relayed the first radio messages from Antarctica. Two men died on the Far Eastern journey.",
+  "photo": {
+    "caption": "Gathering ice by the hut at Cape Denison in a high wind, 1912.",
+    "by": "Frank Hurley",
+    "licence": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:H131_Getting_ice_on_the_glacier_in_drifting_snow,_High_velocity_wind_Frank_Hurley.jpg",
+    "width": 893,
+    "height": 605,
+    "focus": 32
+  },
+  "sources": [
+    {
+      "id": "book",
+      "title": "The Home of the Blizzard",
+      "url": "https://www.gutenberg.org/ebooks/6137",
+      "licence": "Public domain",
+      "author": "Douglas Mawson",
+      "year": 1915
+    },
+    {
+      "id": "wp",
+      "title": "Wikipedia: Australasian Antarctic Expedition (facts only, no text copied)",
+      "url": "https://en.wikipedia.org/wiki/Australasian_Antarctic_Expedition",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "wikidata",
+      "title": "Wikidata, coordinate locations (P625)",
+      "url": "https://www.wikidata.org/",
+      "licence": "CC0 1.0"
+    }
+  ],
+  "legs": [
+    {
+      "id": "south",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "book",
+      "waypoints": [
+        {
+          "lon": 147.317,
+          "lat": -42.883,
+          "basis": "gazetteer",
+          "place": "Hobart",
+          "date": "1911-12-02",
+          "note": "The Aurora sailed with men, dogs and stores.",
+          "ref": "Mawson, The Home of the Blizzard, ch. II, 2 December 1911",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 147.337,
+          "lat": -42.887,
+          "basis": "shaping"
+        },
+        {
+          "lon": 147.363,
+          "lat": -42.887,
+          "basis": "shaping"
+        },
+        {
+          "lon": 147.388,
+          "lat": -42.912,
+          "basis": "shaping"
+        },
+        {
+          "lon": 147.488,
+          "lat": -43.237,
+          "basis": "shaping"
+        },
+        {
+          "lon": 152.467,
+          "lat": -49.933,
+          "basis": "logged",
+          "date": "1911-12-08",
+          "ref": "Mawson, The Home of the Blizzard, ch. II, 8 December"
+        },
+        {
+          "lon": 158.86,
+          "lat": -54.63,
+          "basis": "gazetteer",
+          "place": "Macquarie Island",
+          "date": "1911-12-11",
+          "note": "A wireless station party was landed.",
+          "ref": "Mawson, The Home of the Blizzard, ch. II, 11-23 December 1911",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 142.667,
+          "lat": -67,
+          "basis": "gazetteer",
+          "place": "Cape Denison, Commonwealth Bay",
+          "date": "1912-01-08",
+          "note": "The main base was built here, in constant gales.",
+          "ref": "Mawson, The Home of the Blizzard, ch. III, 8 January 1912",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ],
+      "party": "Aurora"
+    },
+    {
+      "id": "west",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "book",
+      "waypoints": [
+        {
+          "lon": 142.667,
+          "lat": -67,
+          "basis": "gazetteer",
+          "place": "Cape Denison, Commonwealth Bay",
+          "date": "1912-01-19",
+          "ref": "Mawson, The Home of the Blizzard, ch. IV, 19 January 1912",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 141.913,
+          "lat": -66.762,
+          "basis": "shaping"
+        },
+        {
+          "lon": 132.433,
+          "lat": -65.033,
+          "basis": "logged",
+          "date": "1912-01-23",
+          "ref": "Mawson, The Home of the Blizzard, ch. IV"
+        },
+        {
+          "lon": 132.667,
+          "lat": -65.75,
+          "basis": "logged",
+          "date": "1912-01-23",
+          "ref": "Mawson, The Home of the Blizzard, ch. IV"
+        },
+        {
+          "lon": 107.333,
+          "lat": -65.083,
+          "basis": "logged",
+          "date": "1912-02",
+          "ref": "Mawson, The Home of the Blizzard, ch. IV"
+        },
+        {
+          "lon": 100.512,
+          "lat": -65.737,
+          "basis": "shaping"
+        },
+        {
+          "lon": 94.417,
+          "lat": -65.908,
+          "basis": "logged",
+          "date": "1912-02-13",
+          "ref": "Mawson, The Home of the Blizzard, ch. IV, 13 February"
+        },
+        {
+          "lon": 95,
+          "lat": -66.3,
+          "basis": "derived",
+          "place": "Western Base, Shackleton Ice Shelf",
+          "date": "1912-02-15",
+          "note": "Wild's hut stood on the shelf ice about 17 miles off the mainland. No position is printed; this is estimated from the ship's noon position of 13 February.",
+          "ref": "Mawson, The Home of the Blizzard, ch. IV and XIX",
+          "stop": true
+        }
+      ],
+      "party": "Aurora to the Western Base"
+    },
+    {
+      "id": "far-east",
+      "mode": "ice",
+      "certainty": "approximate",
+      "source": "book",
+      "waypoints": [
+        {
+          "lon": 142.667,
+          "lat": -67,
+          "basis": "gazetteer",
+          "place": "Cape Denison",
+          "date": "1912-11-10",
+          "ref": "Mawson, The Home of the Blizzard, ch. XII, 10 November 1912",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 144.75,
+          "lat": -67.5,
+          "basis": "gazetteer",
+          "place": "Mertz Glacier",
+          "date": "1912-11-21",
+          "ref": "Mawson, The Home of the Blizzard, ch. XII, 20-23 November",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 147,
+          "lat": -68.367,
+          "basis": "gazetteer",
+          "place": "Ninnis Glacier",
+          "date": "1912-12-01",
+          "ref": "Mawson, The Home of the Blizzard, ch. XII, 30 November to 5 December",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 151.5,
+          "lat": -68.85,
+          "basis": "derived",
+          "place": "Where Ninnis died",
+          "date": "1912-12-14",
+          "note": "Estimated from the daily distances walked between this place and the camp of 25 December, about 135 miles; no position is printed.",
+          "ref": "Mawson, The Home of the Blizzard, ch. XII and XIII, 14 December",
+          "stop": true
+        },
+        {
+          "lon": 146.85,
+          "lat": -68.7,
+          "basis": "derived",
+          "place": "Christmas camp",
+          "date": "1912-12-25",
+          "note": "Worked out from Mawson's reckoning of 160 miles in a straight line to the hut, with Dixson Island about 40 miles to the north.",
+          "ref": "Mawson, The Home of the Blizzard, ch. XIII, 25 December"
+        },
+        {
+          "lon": 145.15,
+          "lat": -68.033,
+          "basis": "logged",
+          "place": "Where Mertz died",
+          "date": "1913-01-08",
+          "note": "Mawson buried Mertz here and went on alone, sick and starving.",
+          "ref": "Mawson, The Home of the Blizzard, ch. XIII, diary for January 1913 (dead reckoning)",
+          "stop": true
+        },
+        {
+          "lon": 143.4,
+          "lat": -67.25,
+          "basis": "derived",
+          "place": "Food mound",
+          "date": "1913-01-29",
+          "note": "Worked out from the note left with the food: 23 miles from Aladdin's Cave on a bearing 30 degrees south of east.",
+          "ref": "Mawson, The Home of the Blizzard, ch. XIII, 29 January"
+        },
+        {
+          "lon": 142.667,
+          "lat": -67,
+          "basis": "gazetteer",
+          "place": "Cape Denison",
+          "date": "1913-02-08",
+          "note": "Mawson got back as the Aurora was leaving and had to winter again.",
+          "ref": "Mawson, The Home of the Blizzard, ch. XIII, 8 February 1913",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ],
+      "party": "Far Eastern Party"
+    },
+    {
+      "id": "southern",
+      "mode": "ice",
+      "certainty": "approximate",
+      "source": "book",
+      "waypoints": [
+        {
+          "lon": 142.667,
+          "lat": -67,
+          "basis": "gazetteer",
+          "place": "Cape Denison",
+          "date": "1912-11-10",
+          "ref": "Mawson, The Home of the Blizzard, ch. XIV, November 1912",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 144.7,
+          "lat": -68.533,
+          "basis": "derived",
+          "place": "Hundred-mile camp",
+          "date": "1912-11-29",
+          "note": "Latitude printed; longitude taken on a straight line between the hut and the farthest camp.",
+          "ref": "Mawson, The Home of the Blizzard, ch. XIV, 29 November"
+        },
+        {
+          "lon": 148.167,
+          "lat": -70.608,
+          "basis": "logged",
+          "place": "Farthest south, towards the magnetic pole",
+          "date": "1912-12-21",
+          "note": "Bage, Webb and Hurley turned back after magnetic readings here.",
+          "ref": "Mawson, The Home of the Blizzard, ch. XIV, 21 December",
+          "stop": true
+        },
+        {
+          "lon": 142.667,
+          "lat": -67,
+          "basis": "gazetteer",
+          "place": "Cape Denison",
+          "date": "1913-01-11",
+          "ref": "Mawson, The Home of the Blizzard, ch. XIV, 11 January 1913",
+          "coordSource": "wikidata"
+        }
+      ],
+      "party": "Southern Party"
+    },
+    {
+      "id": "eastern",
+      "mode": "ice",
+      "certainty": "approximate",
+      "source": "book",
+      "waypoints": [
+        {
+          "lon": 142.667,
+          "lat": -67,
+          "basis": "gazetteer",
+          "place": "Cape Denison",
+          "date": "1912-11",
+          "ref": "Mawson, The Home of the Blizzard, ch. XV, November 1912",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 144.4,
+          "lat": -67.25,
+          "basis": "derived",
+          "date": "1912-11-19",
+          "note": "Latitude printed; longitude worked out from 46.5 miles east of the hut.",
+          "ref": "Mawson, The Home of the Blizzard, ch. XV, 19 November"
+        },
+        {
+          "lon": 150.2,
+          "lat": -68.3,
+          "basis": "logged",
+          "place": "Farthest east, by Horn Bluff",
+          "date": "1912-12-18",
+          "note": "Madigan, McLean and Correll reached columns of rock along the coast.",
+          "ref": "Mawson, The Home of the Blizzard, ch. XV, 18 December",
+          "stop": true
+        },
+        {
+          "lon": 147,
+          "lat": -68.367,
+          "basis": "gazetteer",
+          "place": "Ninnis Glacier",
+          "date": "1912-12-26",
+          "ref": "Mawson, The Home of the Blizzard, ch. XVI, 26 December",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 142.667,
+          "lat": -67,
+          "basis": "gazetteer",
+          "place": "Cape Denison",
+          "date": "1913-01-15",
+          "ref": "Mawson, The Home of the Blizzard, ch. XVI, 14-16 January 1913",
+          "coordSource": "wikidata"
+        }
+      ],
+      "party": "Eastern Coastal Party"
+    },
+    {
+      "id": "gaussberg",
+      "mode": "ice",
+      "certainty": "approximate",
+      "source": "book",
+      "waypoints": [
+        {
+          "lon": 95,
+          "lat": -66.3,
+          "basis": "derived",
+          "place": "Western Base",
+          "date": "1912-11",
+          "note": "Estimated position of the Western Base; see the voyage of the Aurora to it.",
+          "ref": "Mawson, The Home of the Blizzard, ch. XIX"
+        },
+        {
+          "lon": 89.183,
+          "lat": -66.8,
+          "basis": "gazetteer",
+          "place": "Gaussberg",
+          "date": "1912-12-23",
+          "note": "A sledge party under Jones reached this extinct volcano, first visited by a German expedition.",
+          "ref": "Mawson, The Home of the Blizzard, ch. XXII, December 1912",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ],
+      "party": "Western Base"
+    },
+    {
+      "id": "home",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "book",
+      "waypoints": [
+        {
+          "lon": 142.667,
+          "lat": -67,
+          "basis": "gazetteer",
+          "place": "Cape Denison, Commonwealth Bay",
+          "date": "1913-12",
+          "ref": "Mawson, The Home of the Blizzard, ch. XXVIII, December 1913",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 141.913,
+          "lat": -66.762,
+          "basis": "shaping"
+        },
+        {
+          "lon": 135.063,
+          "lat": -66.087,
+          "basis": "shaping"
+        },
+        {
+          "lon": 133.238,
+          "lat": -66.037,
+          "basis": "shaping"
+        },
+        {
+          "lon": 125.613,
+          "lat": -66.362,
+          "basis": "shaping"
+        },
+        {
+          "lon": 95.15,
+          "lat": -62.35,
+          "basis": "logged",
+          "date": "1914-01-17",
+          "ref": "Mawson, The Home of the Blizzard, ch. XXVIII, 17 January 1914"
+        },
+        {
+          "lon": 90.133,
+          "lat": -64.983,
+          "basis": "logged",
+          "date": "1914-01-19",
+          "ref": "Mawson, The Home of the Blizzard, ch. XXVIII, 19 January"
+        },
+        {
+          "lon": 92.538,
+          "lat": -65.687,
+          "basis": "shaping"
+        },
+        {
+          "lon": 92.538,
+          "lat": -65.712,
+          "basis": "shaping"
+        },
+        {
+          "lon": 92.5,
+          "lat": -65.75,
+          "basis": "gazetteer",
+          "place": "Drygalski Island",
+          "date": "1914-01-21",
+          "ref": "Mawson, The Home of the Blizzard, ch. XXVIII, 21 January",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 92.538,
+          "lat": -65.712,
+          "basis": "shaping"
+        },
+        {
+          "lon": 136.593,
+          "lat": -35.752,
+          "basis": "gazetteer",
+          "place": "Cape Borda, Kangaroo Island",
+          "date": "1914-02-26",
+          "ref": "Mawson, The Home of the Blizzard, ch. XXVIII, 26 February",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 138.488,
+          "lat": -34.837,
+          "basis": "shaping"
+        },
+        {
+          "lon": 138.503,
+          "lat": -34.846,
+          "basis": "gazetteer",
+          "place": "Port Adelaide",
+          "date": "1914-02-26",
+          "note": "Mawson and the last of the wintering party came home.",
+          "ref": "Mawson, The Home of the Blizzard, ch. XXVIII, up St Vincent's Gulf; Wikipedia: Australasian Antarctic Expedition",
+          "source": "wp",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ],
+      "party": "Aurora"
+    }
+  ]
+}

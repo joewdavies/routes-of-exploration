@@ -1,0 +1,2655 @@
+{
+  "id": "lacondamine-equator-1735",
+  "name": "La Condamine and the mission to the equator",
+  "leader": "Charles Marie de La Condamine",
+  "people": [
+    {
+      "name": "Louis Godin",
+      "role": "academician, senior member of the mission"
+    },
+    {
+      "name": "Pierre Bouguer",
+      "role": "academician who measured the meridian with La Condamine"
+    },
+    {
+      "name": "Pedro Vicente Maldonado",
+      "role": "governor of Esmeraldas and mapmaker; joined the Amazon descent"
+    },
+    {
+      "name": "Jorge Juan and Antonio de Ulloa",
+      "role": "Spanish naval officers attached to the mission"
+    },
+    {
+      "name": "Jean Seniergues",
+      "role": "surgeon of the mission, killed by a crowd at Cuenca in 1739"
+    },
+    {
+      "name": "Joseph de Jussieu",
+      "role": "botanist"
+    }
+  ],
+  "ships": [],
+  "startYear": 1735,
+  "endYear": 1745,
+  "regions": [
+    "south-america",
+    "atlantic",
+    "europe"
+  ],
+  "summary": "French academicians went to the province of Quito, then ruled by Spain, to measure the length of a degree of the meridian and so test the shape of the Earth. Indigenous porters and guides and enslaved Africans supported the work. After years of surveying in the Andes, La Condamine returned by descending the Amazon in 1743, much of the way with Pedro Vicente Maldonado, using canoes and rafts paddled and steered by Indigenous crews.",
+  "outcome": "With the parallel expedition to Lapland, the measurements showed that the Earth is flattened at the poles. La Condamine's map of the Amazon and reports on rubber, quinine bark and curare reached European readers.",
+  "photo": {
+    "kind": "engraving",
+    "caption": "The plain of Yaruquí near Quito, where the first baseline was measured, from La Condamine’s own book, 1751.",
+    "by": "La Condamine’s “Journal du voyage”",
+    "licence": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Houghton_LSoc_1621.3.10_-_La_Condamine,_plate_II.jpg",
+    "width": 1000,
+    "height": 257,
+    "focus": 60
+  },
+  "sources": [
+    {
+      "id": "journal",
+      "title": "Journal du voyage fait par ordre du roi à l'équateur",
+      "url": "https://archive.org/details/journalduvoyage00laco",
+      "licence": "Public domain",
+      "author": "Charles Marie de La Condamine",
+      "year": 1751
+    },
+    {
+      "id": "relation",
+      "title": "Relation abrégée d'un voyage fait dans l'intérieur de l'Amérique méridionale",
+      "url": "https://archive.org/details/BUSA297_090",
+      "licence": "Public domain",
+      "author": "Charles Marie de La Condamine",
+      "year": 1745
+    },
+    {
+      "id": "wp",
+      "title": "Wikipedia: Charles Marie de La Condamine (facts only, no text copied)",
+      "url": "https://en.wikipedia.org/wiki/Charles_Marie_de_La_Condamine",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "osm",
+      "title": "OpenStreetMap place coordinates",
+      "url": "https://www.openstreetmap.org/copyright",
+      "licence": "ODbL 1.0"
+    },
+    {
+      "id": "wikidata",
+      "title": "Wikidata, coordinate locations (P625)",
+      "url": "https://www.wikidata.org/",
+      "licence": "CC0 1.0"
+    }
+  ],
+  "legs": [
+    {
+      "id": "out",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "journal",
+      "waypoints": [
+        {
+          "lon": -1.151,
+          "lat": 46.159,
+          "basis": "gazetteer",
+          "place": "La Rochelle",
+          "date": "1735-05-16",
+          "note": "The academicians sailed in a ship of the French king.",
+          "ref": "La Condamine, Journal du voyage (1751), introduction, 16 May 1735",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -27.637,
+          "lat": 38.662,
+          "basis": "shaping"
+        },
+        {
+          "lon": -27.787,
+          "lat": 38.512,
+          "basis": "shaping"
+        },
+        {
+          "lon": -61.237,
+          "lat": 14.813,
+          "basis": "shaping"
+        },
+        {
+          "lon": -61.237,
+          "lat": 14.787,
+          "basis": "shaping"
+        },
+        {
+          "lon": -61.187,
+          "lat": 14.662,
+          "basis": "shaping"
+        },
+        {
+          "lon": -61.137,
+          "lat": 14.612,
+          "basis": "shaping"
+        },
+        {
+          "lon": -61.067,
+          "lat": 14.6,
+          "basis": "gazetteer",
+          "place": "Fort-Royal, Martinique",
+          "date": "1735-06-22",
+          "ref": "La Condamine, Journal du voyage (1751), 22 June 1735",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -71.6,
+          "lat": 17.4,
+          "basis": "shaping"
+        },
+        {
+          "lon": -74.3,
+          "lat": 18.0,
+          "basis": "shaping"
+        },
+        {
+          "lon": -74.62,
+          "lat": 18.35,
+          "basis": "shaping"
+        },
+        {
+          "lon": -74.5,
+          "lat": 18.72,
+          "basis": "shaping"
+        },
+        {
+          "lon": -73.6,
+          "lat": 18.62,
+          "basis": "shaping"
+        },
+        {
+          "lon": -72.93,
+          "lat": 18.5,
+          "basis": "shaping"
+        },
+        {
+          "lon": -72.867,
+          "lat": 18.431,
+          "basis": "gazetteer",
+          "place": "Petit-Goâve, Saint-Domingue",
+          "date": "1735-10-31",
+          "note": "They waited over three months here and were given enslaved Africans at the king's expense.",
+          "ref": "La Condamine, Journal du voyage (1751), left 31 October 1735",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -72.93,
+          "lat": 18.5,
+          "basis": "shaping"
+        },
+        {
+          "lon": -73.6,
+          "lat": 18.62,
+          "basis": "shaping"
+        },
+        {
+          "lon": -74.5,
+          "lat": 18.72,
+          "basis": "shaping"
+        },
+        {
+          "lon": -74.62,
+          "lat": 18.35,
+          "basis": "shaping"
+        },
+        {
+          "lon": -74.3,
+          "lat": 18.0,
+          "basis": "shaping"
+        },
+        {
+          "lon": -75.6,
+          "lat": 10.5,
+          "basis": "shaping"
+        },
+        {
+          "lon": -75.525,
+          "lat": 10.424,
+          "basis": "gazetteer",
+          "place": "Cartagena",
+          "date": "1735-11-16",
+          "ref": "La Condamine, Journal du voyage (1751), 16 November 1735",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -75.687,
+          "lat": 10.438,
+          "basis": "shaping"
+        },
+        {
+          "lon": -79.612,
+          "lat": 9.612,
+          "basis": "shaping"
+        },
+        {
+          "lon": -79.637,
+          "lat": 9.588,
+          "basis": "shaping"
+        },
+        {
+          "lon": -79.655,
+          "lat": 9.554,
+          "basis": "gazetteer",
+          "place": "Portobelo",
+          "date": "1735-11",
+          "ref": "La Condamine, Journal du voyage (1751), left Cartagena 24 November 1735",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "isthmus",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "journal",
+      "waypoints": [
+        {
+          "lon": -79.655,
+          "lat": 9.554,
+          "basis": "gazetteer",
+          "place": "Portobelo",
+          "date": "1735-12",
+          "ref": "La Condamine, Journal du voyage (1751), crossing of the isthmus",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -79.535,
+          "lat": 8.971,
+          "basis": "gazetteer",
+          "place": "Panama",
+          "date": "1735-12-29",
+          "ref": "La Condamine, Journal du voyage (1751), 29 December 1735",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "pacific",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "journal",
+      "waypoints": [
+        {
+          "lon": -79.535,
+          "lat": 8.971,
+          "basis": "gazetteer",
+          "place": "Panama",
+          "date": "1736-02",
+          "ref": "La Condamine, Journal du voyage (1751), stayed until late February 1736",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -80.716,
+          "lat": -0.95,
+          "basis": "gazetteer",
+          "place": "Manta",
+          "date": "1736-03",
+          "note": "La Condamine and Bouguer landed to begin observations near the equator.",
+          "ref": "La Condamine, Journal du voyage (1751), landing on the coast of Quito",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -80.062,
+          "lat": 0.838,
+          "basis": "shaping"
+        },
+        {
+          "lon": -79.937,
+          "lat": 0.912,
+          "basis": "shaping"
+        },
+        {
+          "lon": -79.862,
+          "lat": 0.912,
+          "basis": "shaping"
+        },
+        {
+          "lon": -79.833,
+          "lat": 0.867,
+          "basis": "gazetteer",
+          "place": "Atacames",
+          "date": "1736",
+          "ref": "La Condamine, Journal du voyage (1751), along the coast by canoe to Tacames",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -79.862,
+          "lat": 0.912,
+          "basis": "shaping"
+        },
+        {
+          "lon": -79.862,
+          "lat": 0.938,
+          "basis": "shaping"
+        },
+        {
+          "lon": -79.787,
+          "lat": 1.013,
+          "basis": "shaping"
+        },
+        {
+          "lon": -79.687,
+          "lat": 1.013,
+          "basis": "shaping"
+        },
+        {
+          "lon": -79.662,
+          "lat": 0.987,
+          "basis": "shaping"
+        },
+        {
+          "lon": -79.667,
+          "lat": 0.95,
+          "basis": "gazetteer",
+          "place": "Mouth of the Esmeraldas River",
+          "date": "1736",
+          "ref": "La Condamine, Journal du voyage (1751), ascent of the Esmeraldas",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "andes",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "journal",
+      "waypoints": [
+        {
+          "lon": -79.667,
+          "lat": 0.95,
+          "basis": "gazetteer",
+          "place": "Mouth of the Esmeraldas River",
+          "date": "1736",
+          "ref": "La Condamine, Journal du voyage (1751), ascent of the Esmeraldas",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -78.513,
+          "lat": -0.22,
+          "basis": "gazetteer",
+          "place": "Quito",
+          "date": "1736-06-04",
+          "note": "He arrived after days alone in the forest, deserted by his guides.",
+          "ref": "La Condamine, Journal du voyage (1751), 4 June 1736",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -78.317,
+          "lat": -0.162,
+          "basis": "gazetteer",
+          "place": "Yaruquí plain",
+          "date": "1736-10",
+          "note": "The first baseline of the survey was measured on this plain.",
+          "ref": "La Condamine, Journal du voyage (1751), measurement of the base, September to November 1736",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -78.513,
+          "lat": -0.22,
+          "basis": "gazetteer",
+          "place": "Quito",
+          "date": "1737-01-19",
+          "ref": "La Condamine, Journal du voyage (1751), left for Lima 19 January 1737",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "lima",
+      "mode": "land",
+      "certainty": "conjectural",
+      "source": "journal",
+      "waypoints": [
+        {
+          "lon": -78.513,
+          "lat": -0.22,
+          "basis": "gazetteer",
+          "place": "Quito",
+          "date": "1737-01-19",
+          "ref": "La Condamine, Journal du voyage (1751), left for Lima 19 January 1737",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -79.004,
+          "lat": -2.897,
+          "basis": "gazetteer",
+          "place": "Cuenca",
+          "ref": "La Condamine, Relation abrégée (1745), the road to Lima, 1737",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -79.205,
+          "lat": -3.991,
+          "basis": "gazetteer",
+          "place": "Loja",
+          "ref": "La Condamine, Relation abrégée (1745), the road to Lima, 1737",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -77.037,
+          "lat": -12.06,
+          "basis": "gazetteer",
+          "place": "Lima",
+          "date": "1737-02-28",
+          "note": "He travelled here to raise money for the mission.",
+          "ref": "La Condamine, Journal du voyage (1751), 28 February 1737",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -78.513,
+          "lat": -0.22,
+          "basis": "gazetteer",
+          "place": "Quito",
+          "date": "1737-06-20",
+          "ref": "La Condamine, Journal du voyage (1751), back on 20 June 1737",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "survey",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "journal",
+      "waypoints": [
+        {
+          "lon": -78.513,
+          "lat": -0.22,
+          "basis": "gazetteer",
+          "place": "Quito",
+          "date": "1737-06-20",
+          "ref": "La Condamine, Journal du voyage (1751), back on 20 June 1737",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -78.648,
+          "lat": -1.673,
+          "basis": "gazetteer",
+          "place": "Riobamba",
+          "date": "1739",
+          "ref": "La Condamine, Journal du voyage (1751), triangles of 1739",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -79.004,
+          "lat": -2.897,
+          "basis": "gazetteer",
+          "place": "Cuenca",
+          "date": "1739",
+          "note": "Their surgeon Seniergues was killed here by a crowd.",
+          "ref": "La Condamine, Journal du voyage (1751), southern end of the chain, 1739",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -79.002,
+          "lat": -2.917,
+          "basis": "gazetteer",
+          "place": "Tarqui plain",
+          "date": "1739",
+          "note": "The chain of triangles ended here; observations went on until 1743.",
+          "ref": "La Condamine, Journal du voyage (1751), second base and star observations; left 1743",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "south",
+      "mode": "land",
+      "certainty": "documented",
+      "source": "relation",
+      "waypoints": [
+        {
+          "lon": -79.002,
+          "lat": -2.917,
+          "basis": "gazetteer",
+          "place": "Tarqui",
+          "date": "1743-05-11",
+          "ref": "La Condamine, Relation abrégée (1745), left 11 May 1743",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -79.6,
+          "lat": -3.683,
+          "basis": "gazetteer",
+          "place": "Zaruma",
+          "date": "1743-05",
+          "ref": "La Condamine, Relation abrégée (1745), detour by Zaruma",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -79.205,
+          "lat": -3.991,
+          "basis": "gazetteer",
+          "place": "Loja",
+          "date": "1743",
+          "ref": "La Condamine, Relation abrégée (1745), road to Jaén",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -78.801,
+          "lat": -5.699,
+          "basis": "gazetteer",
+          "place": "Jaén",
+          "date": "1743-07-04",
+          "note": "He took to the water at nearby Chuchunga to descend the river.",
+          "ref": "La Condamine, Relation abrégée (1745), embarked at Chuchunga, near Jaén, 4 July 1743",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "amazon",
+      "mode": "river",
+      "certainty": "documented",
+      "source": "relation",
+      "waypoints": [
+        {
+          "lon": -78.801,
+          "lat": -5.699,
+          "basis": "gazetteer",
+          "place": "Jaén",
+          "date": "1743-07-04",
+          "ref": "La Condamine, Relation abrégée (1745), Chuchunga, 4 July 1743",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -78.671,
+          "lat": -5.663,
+          "basis": "river"
+        },
+        {
+          "lon": -78.667,
+          "lat": -5.641,
+          "basis": "river"
+        },
+        {
+          "lon": -78.597,
+          "lat": -5.6,
+          "basis": "river"
+        },
+        {
+          "lon": -78.557,
+          "lat": -5.55,
+          "basis": "river"
+        },
+        {
+          "lon": -78.547,
+          "lat": -5.528,
+          "basis": "river"
+        },
+        {
+          "lon": -78.561,
+          "lat": -5.477,
+          "basis": "river"
+        },
+        {
+          "lon": -78.553,
+          "lat": -5.46,
+          "basis": "river"
+        },
+        {
+          "lon": -78.483,
+          "lat": -5.436,
+          "basis": "river"
+        },
+        {
+          "lon": -78.454,
+          "lat": -5.403,
+          "basis": "river"
+        },
+        {
+          "lon": -78.444,
+          "lat": -5.277,
+          "basis": "river"
+        },
+        {
+          "lon": -78.46,
+          "lat": -5.211,
+          "basis": "river"
+        },
+        {
+          "lon": -78.378,
+          "lat": -5.183,
+          "basis": "river"
+        },
+        {
+          "lon": -78.356,
+          "lat": -5.158,
+          "basis": "river"
+        },
+        {
+          "lon": -78.362,
+          "lat": -5.062,
+          "basis": "river"
+        },
+        {
+          "lon": -78.397,
+          "lat": -4.984,
+          "basis": "river"
+        },
+        {
+          "lon": -78.334,
+          "lat": -4.904,
+          "basis": "river"
+        },
+        {
+          "lon": -78.337,
+          "lat": -4.77,
+          "basis": "river"
+        },
+        {
+          "lon": -78.315,
+          "lat": -4.758,
+          "basis": "river"
+        },
+        {
+          "lon": -78.287,
+          "lat": -4.775,
+          "basis": "river"
+        },
+        {
+          "lon": -78.21,
+          "lat": -4.735,
+          "basis": "river"
+        },
+        {
+          "lon": -78.198,
+          "lat": -4.704,
+          "basis": "river"
+        },
+        {
+          "lon": -78.219,
+          "lat": -4.654,
+          "basis": "river"
+        },
+        {
+          "lon": -78.214,
+          "lat": -4.635,
+          "basis": "river"
+        },
+        {
+          "lon": -78.16,
+          "lat": -4.622,
+          "basis": "river"
+        },
+        {
+          "lon": -78.104,
+          "lat": -4.649,
+          "basis": "river"
+        },
+        {
+          "lon": -78.055,
+          "lat": -4.653,
+          "basis": "river"
+        },
+        {
+          "lon": -77.99,
+          "lat": -4.603,
+          "basis": "river"
+        },
+        {
+          "lon": -77.935,
+          "lat": -4.596,
+          "basis": "river"
+        },
+        {
+          "lon": -77.893,
+          "lat": -4.555,
+          "basis": "river"
+        },
+        {
+          "lon": -77.832,
+          "lat": -4.544,
+          "basis": "river"
+        },
+        {
+          "lon": -77.792,
+          "lat": -4.494,
+          "basis": "river"
+        },
+        {
+          "lon": -77.714,
+          "lat": -4.475,
+          "basis": "river"
+        },
+        {
+          "lon": -77.666,
+          "lat": -4.433,
+          "basis": "river"
+        },
+        {
+          "lon": -77.639,
+          "lat": -4.424,
+          "basis": "river"
+        },
+        {
+          "lon": -77.564,
+          "lat": -4.449,
+          "basis": "river"
+        },
+        {
+          "lon": -77.544,
+          "lat": -4.47,
+          "basis": "gazetteer",
+          "place": "Borja",
+          "date": "1743-07-12",
+          "note": "He shot the narrows of Manseriche on a raft to reach this mission town.",
+          "ref": "La Condamine, Relation abrégée (1745), 12 July 1743, after the Pongo de Manseriche",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -77.547,
+          "lat": -4.446,
+          "basis": "river"
+        },
+        {
+          "lon": -77.495,
+          "lat": -4.434,
+          "basis": "river"
+        },
+        {
+          "lon": -77.408,
+          "lat": -4.497,
+          "basis": "river"
+        },
+        {
+          "lon": -77.401,
+          "lat": -4.513,
+          "basis": "river"
+        },
+        {
+          "lon": -77.429,
+          "lat": -4.565,
+          "basis": "river"
+        },
+        {
+          "lon": -77.4,
+          "lat": -4.579,
+          "basis": "river"
+        },
+        {
+          "lon": -77.415,
+          "lat": -4.605,
+          "basis": "river"
+        },
+        {
+          "lon": -77.325,
+          "lat": -4.617,
+          "basis": "river"
+        },
+        {
+          "lon": -77.319,
+          "lat": -4.626,
+          "basis": "river"
+        },
+        {
+          "lon": -77.353,
+          "lat": -4.66,
+          "basis": "river"
+        },
+        {
+          "lon": -77.305,
+          "lat": -4.715,
+          "basis": "river"
+        },
+        {
+          "lon": -77.313,
+          "lat": -4.739,
+          "basis": "river"
+        },
+        {
+          "lon": -77.292,
+          "lat": -4.753,
+          "basis": "river"
+        },
+        {
+          "lon": -77.258,
+          "lat": -4.712,
+          "basis": "river"
+        },
+        {
+          "lon": -77.265,
+          "lat": -4.682,
+          "basis": "river"
+        },
+        {
+          "lon": -77.253,
+          "lat": -4.669,
+          "basis": "river"
+        },
+        {
+          "lon": -77.233,
+          "lat": -4.691,
+          "basis": "river"
+        },
+        {
+          "lon": -77.025,
+          "lat": -4.753,
+          "basis": "river"
+        },
+        {
+          "lon": -76.936,
+          "lat": -4.817,
+          "basis": "river"
+        },
+        {
+          "lon": -76.878,
+          "lat": -4.819,
+          "basis": "river"
+        },
+        {
+          "lon": -76.839,
+          "lat": -4.8,
+          "basis": "river"
+        },
+        {
+          "lon": -76.62,
+          "lat": -4.842,
+          "basis": "river"
+        },
+        {
+          "lon": -76.573,
+          "lat": -4.824,
+          "basis": "river"
+        },
+        {
+          "lon": -76.545,
+          "lat": -4.889,
+          "basis": "river"
+        },
+        {
+          "lon": -76.466,
+          "lat": -4.903,
+          "basis": "river"
+        },
+        {
+          "lon": -76.408,
+          "lat": -4.938,
+          "basis": "river"
+        },
+        {
+          "lon": -76.31,
+          "lat": -4.937,
+          "basis": "river"
+        },
+        {
+          "lon": -76.284,
+          "lat": -4.911,
+          "basis": "river"
+        },
+        {
+          "lon": -76.168,
+          "lat": -4.931,
+          "basis": "river"
+        },
+        {
+          "lon": -76.176,
+          "lat": -4.953,
+          "basis": "river"
+        },
+        {
+          "lon": -76.16,
+          "lat": -4.992,
+          "basis": "river"
+        },
+        {
+          "lon": -76.065,
+          "lat": -5.034,
+          "basis": "river"
+        },
+        {
+          "lon": -76.005,
+          "lat": -5.033,
+          "basis": "river"
+        },
+        {
+          "lon": -75.969,
+          "lat": -5.008,
+          "basis": "river"
+        },
+        {
+          "lon": -75.9,
+          "lat": -5.022,
+          "basis": "river"
+        },
+        {
+          "lon": -75.849,
+          "lat": -5.007,
+          "basis": "river"
+        },
+        {
+          "lon": -75.796,
+          "lat": -5.018,
+          "basis": "river"
+        },
+        {
+          "lon": -75.77,
+          "lat": -5.048,
+          "basis": "river"
+        },
+        {
+          "lon": -75.742,
+          "lat": -5.053,
+          "basis": "river"
+        },
+        {
+          "lon": -75.68,
+          "lat": -5.227,
+          "basis": "gazetteer",
+          "place": "La Laguna",
+          "date": "1743-07-19",
+          "note": "Maldonado was waiting here, and they went on together.",
+          "ref": "La Condamine, Relation abrégée (1745), 19 July 1743",
+          "stop": true,
+          "coordSource": "osm"
+        },
+        {
+          "lon": -75.707,
+          "lat": -5.183,
+          "basis": "river"
+        },
+        {
+          "lon": -75.656,
+          "lat": -5.12,
+          "basis": "river"
+        },
+        {
+          "lon": -75.704,
+          "lat": -5.109,
+          "basis": "river"
+        },
+        {
+          "lon": -75.71,
+          "lat": -5.075,
+          "basis": "river"
+        },
+        {
+          "lon": -75.695,
+          "lat": -5.062,
+          "basis": "river"
+        },
+        {
+          "lon": -75.638,
+          "lat": -5.086,
+          "basis": "river"
+        },
+        {
+          "lon": -75.614,
+          "lat": -5.075,
+          "basis": "river"
+        },
+        {
+          "lon": -75.526,
+          "lat": -4.927,
+          "basis": "river"
+        },
+        {
+          "lon": -75.453,
+          "lat": -4.928,
+          "basis": "river"
+        },
+        {
+          "lon": -75.441,
+          "lat": -4.917,
+          "basis": "river"
+        },
+        {
+          "lon": -75.421,
+          "lat": -4.831,
+          "basis": "river"
+        },
+        {
+          "lon": -75.388,
+          "lat": -4.795,
+          "basis": "river"
+        },
+        {
+          "lon": -75.339,
+          "lat": -4.78,
+          "basis": "river"
+        },
+        {
+          "lon": -75.253,
+          "lat": -4.78,
+          "basis": "river"
+        },
+        {
+          "lon": -75.174,
+          "lat": -4.8,
+          "basis": "river"
+        },
+        {
+          "lon": -75.085,
+          "lat": -4.739,
+          "basis": "river"
+        },
+        {
+          "lon": -75.052,
+          "lat": -4.78,
+          "basis": "river"
+        },
+        {
+          "lon": -74.965,
+          "lat": -4.718,
+          "basis": "river"
+        },
+        {
+          "lon": -74.873,
+          "lat": -4.736,
+          "basis": "river"
+        },
+        {
+          "lon": -74.893,
+          "lat": -4.703,
+          "basis": "river"
+        },
+        {
+          "lon": -74.81,
+          "lat": -4.656,
+          "basis": "river"
+        },
+        {
+          "lon": -74.77,
+          "lat": -4.555,
+          "basis": "river"
+        },
+        {
+          "lon": -74.753,
+          "lat": -4.543,
+          "basis": "river"
+        },
+        {
+          "lon": -74.705,
+          "lat": -4.555,
+          "basis": "river"
+        },
+        {
+          "lon": -74.691,
+          "lat": -4.527,
+          "basis": "river"
+        },
+        {
+          "lon": -74.646,
+          "lat": -4.527,
+          "basis": "river"
+        },
+        {
+          "lon": -74.59,
+          "lat": -4.458,
+          "basis": "river"
+        },
+        {
+          "lon": -74.568,
+          "lat": -4.455,
+          "basis": "river"
+        },
+        {
+          "lon": -74.558,
+          "lat": -4.5,
+          "basis": "river"
+        },
+        {
+          "lon": -74.492,
+          "lat": -4.532,
+          "basis": "river"
+        },
+        {
+          "lon": -74.464,
+          "lat": -4.581,
+          "basis": "river"
+        },
+        {
+          "lon": -74.4,
+          "lat": -4.598,
+          "basis": "river"
+        },
+        {
+          "lon": -74.261,
+          "lat": -4.679,
+          "basis": "river"
+        },
+        {
+          "lon": -74.233,
+          "lat": -4.663,
+          "basis": "river"
+        },
+        {
+          "lon": -74.24,
+          "lat": -4.586,
+          "basis": "river"
+        },
+        {
+          "lon": -74.204,
+          "lat": -4.515,
+          "basis": "river"
+        },
+        {
+          "lon": -74.13,
+          "lat": -4.5,
+          "basis": "river"
+        },
+        {
+          "lon": -74.098,
+          "lat": -4.465,
+          "basis": "river"
+        },
+        {
+          "lon": -74.04,
+          "lat": -4.492,
+          "basis": "river"
+        },
+        {
+          "lon": -73.994,
+          "lat": -4.48,
+          "basis": "river"
+        },
+        {
+          "lon": -73.917,
+          "lat": -4.5,
+          "basis": "river"
+        },
+        {
+          "lon": -73.858,
+          "lat": -4.547,
+          "basis": "river"
+        },
+        {
+          "lon": -73.827,
+          "lat": -4.61,
+          "basis": "river"
+        },
+        {
+          "lon": -73.8,
+          "lat": -4.622,
+          "basis": "river"
+        },
+        {
+          "lon": -73.735,
+          "lat": -4.566,
+          "basis": "river"
+        },
+        {
+          "lon": -73.608,
+          "lat": -4.537,
+          "basis": "river"
+        },
+        {
+          "lon": -73.531,
+          "lat": -4.455,
+          "basis": "river"
+        },
+        {
+          "lon": -73.495,
+          "lat": -4.45,
+          "basis": "river"
+        },
+        {
+          "lon": -73.453,
+          "lat": -4.421,
+          "basis": "river"
+        },
+        {
+          "lon": -73.441,
+          "lat": -4.379,
+          "basis": "river"
+        },
+        {
+          "lon": -73.459,
+          "lat": -4.323,
+          "basis": "river"
+        },
+        {
+          "lon": -73.44,
+          "lat": -4.282,
+          "basis": "river"
+        },
+        {
+          "lon": -73.431,
+          "lat": -4.284,
+          "basis": "gazetteer",
+          "place": "San Joaquín de Omaguas",
+          "date": "1743-07-25",
+          "ref": "La Condamine, Relation abrégée (1745), left 25 July 1743",
+          "coordSource": "osm"
+        },
+        {
+          "lon": -73.44,
+          "lat": -4.282,
+          "basis": "river"
+        },
+        {
+          "lon": -73.362,
+          "lat": -4.208,
+          "basis": "river"
+        },
+        {
+          "lon": -73.373,
+          "lat": -4.13,
+          "basis": "river"
+        },
+        {
+          "lon": -73.357,
+          "lat": -4.1,
+          "basis": "river"
+        },
+        {
+          "lon": -73.261,
+          "lat": -4.146,
+          "basis": "river"
+        },
+        {
+          "lon": -73.211,
+          "lat": -4.134,
+          "basis": "river"
+        },
+        {
+          "lon": -73.185,
+          "lat": -4.103,
+          "basis": "river"
+        },
+        {
+          "lon": -73.171,
+          "lat": -3.996,
+          "basis": "river"
+        },
+        {
+          "lon": -73.214,
+          "lat": -3.926,
+          "basis": "river"
+        },
+        {
+          "lon": -73.188,
+          "lat": -3.8,
+          "basis": "river"
+        },
+        {
+          "lon": -73.197,
+          "lat": -3.781,
+          "basis": "river"
+        },
+        {
+          "lon": -73.237,
+          "lat": -3.769,
+          "basis": "river"
+        },
+        {
+          "lon": -73.249,
+          "lat": -3.733,
+          "basis": "river"
+        },
+        {
+          "lon": -73.223,
+          "lat": -3.683,
+          "basis": "river"
+        },
+        {
+          "lon": -73.051,
+          "lat": -3.522,
+          "basis": "river"
+        },
+        {
+          "lon": -72.806,
+          "lat": -3.445,
+          "basis": "river"
+        },
+        {
+          "lon": -72.648,
+          "lat": -3.449,
+          "basis": "river"
+        },
+        {
+          "lon": -72.263,
+          "lat": -3.516,
+          "basis": "river"
+        },
+        {
+          "lon": -72.056,
+          "lat": -3.46,
+          "basis": "river"
+        },
+        {
+          "lon": -71.867,
+          "lat": -3.341,
+          "basis": "river"
+        },
+        {
+          "lon": -71.862,
+          "lat": -3.321,
+          "basis": "gazetteer",
+          "place": "Pevas",
+          "date": "1743-08-01",
+          "ref": "La Condamine, Relation abrégée (1745), 1 August 1743",
+          "coordSource": "osm"
+        },
+        {
+          "lon": -71.836,
+          "lat": -3.337,
+          "basis": "river"
+        },
+        {
+          "lon": -71.782,
+          "lat": -3.351,
+          "basis": "river"
+        },
+        {
+          "lon": -71.742,
+          "lat": -3.389,
+          "basis": "river"
+        },
+        {
+          "lon": -71.728,
+          "lat": -3.632,
+          "basis": "river"
+        },
+        {
+          "lon": -71.682,
+          "lat": -3.721,
+          "basis": "river"
+        },
+        {
+          "lon": -71.599,
+          "lat": -3.748,
+          "basis": "river"
+        },
+        {
+          "lon": -71.524,
+          "lat": -3.826,
+          "basis": "river"
+        },
+        {
+          "lon": -71.471,
+          "lat": -3.859,
+          "basis": "river"
+        },
+        {
+          "lon": -71.253,
+          "lat": -3.861,
+          "basis": "river"
+        },
+        {
+          "lon": -71.198,
+          "lat": -3.893,
+          "basis": "river"
+        },
+        {
+          "lon": -71.185,
+          "lat": -3.95,
+          "basis": "river"
+        },
+        {
+          "lon": -71.166,
+          "lat": -3.971,
+          "basis": "river"
+        },
+        {
+          "lon": -71.079,
+          "lat": -3.997,
+          "basis": "river"
+        },
+        {
+          "lon": -70.799,
+          "lat": -3.936,
+          "basis": "river"
+        },
+        {
+          "lon": -70.626,
+          "lat": -3.868,
+          "basis": "river"
+        },
+        {
+          "lon": -70.588,
+          "lat": -3.862,
+          "basis": "river"
+        },
+        {
+          "lon": -70.465,
+          "lat": -3.879,
+          "basis": "river"
+        },
+        {
+          "lon": -70.378,
+          "lat": -3.819,
+          "basis": "river"
+        },
+        {
+          "lon": -70.35,
+          "lat": -3.816,
+          "basis": "river"
+        },
+        {
+          "lon": -70.312,
+          "lat": -3.829,
+          "basis": "river"
+        },
+        {
+          "lon": -70.242,
+          "lat": -3.891,
+          "basis": "river"
+        },
+        {
+          "lon": -70.218,
+          "lat": -3.925,
+          "basis": "river"
+        },
+        {
+          "lon": -70.189,
+          "lat": -4.029,
+          "basis": "river"
+        },
+        {
+          "lon": -70.061,
+          "lat": -4.107,
+          "basis": "river"
+        },
+        {
+          "lon": -70.011,
+          "lat": -4.155,
+          "basis": "river"
+        },
+        {
+          "lon": -69.927,
+          "lat": -4.329,
+          "basis": "river"
+        },
+        {
+          "lon": -69.754,
+          "lat": -4.37,
+          "basis": "river"
+        },
+        {
+          "lon": -69.582,
+          "lat": -4.328,
+          "basis": "river"
+        },
+        {
+          "lon": -69.437,
+          "lat": -4.221,
+          "basis": "river"
+        },
+        {
+          "lon": -69.41,
+          "lat": -4.185,
+          "basis": "river"
+        },
+        {
+          "lon": -69.422,
+          "lat": -4.148,
+          "basis": "river"
+        },
+        {
+          "lon": -69.494,
+          "lat": -4.113,
+          "basis": "river"
+        },
+        {
+          "lon": -69.505,
+          "lat": -4.087,
+          "basis": "river"
+        },
+        {
+          "lon": -69.439,
+          "lat": -4.011,
+          "basis": "river"
+        },
+        {
+          "lon": -69.398,
+          "lat": -3.936,
+          "basis": "river"
+        },
+        {
+          "lon": -69.422,
+          "lat": -3.707,
+          "basis": "river"
+        },
+        {
+          "lon": -69.342,
+          "lat": -3.515,
+          "basis": "river"
+        },
+        {
+          "lon": -69.22,
+          "lat": -3.458,
+          "basis": "river"
+        },
+        {
+          "lon": -69.065,
+          "lat": -3.409,
+          "basis": "river"
+        },
+        {
+          "lon": -69.008,
+          "lat": -3.404,
+          "basis": "river"
+        },
+        {
+          "lon": -68.95,
+          "lat": -3.45,
+          "basis": "gazetteer",
+          "place": "São Paulo de Olivença",
+          "date": "1743-08",
+          "ref": "La Condamine, Relation abrégée (1745), Saint-Paul, first Portuguese mission",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -68.939,
+          "lat": -3.399,
+          "basis": "river"
+        },
+        {
+          "lon": -68.833,
+          "lat": -3.404,
+          "basis": "river"
+        },
+        {
+          "lon": -68.584,
+          "lat": -3.329,
+          "basis": "river"
+        },
+        {
+          "lon": -68.537,
+          "lat": -3.353,
+          "basis": "river"
+        },
+        {
+          "lon": -68.488,
+          "lat": -3.35,
+          "basis": "river"
+        },
+        {
+          "lon": -68.351,
+          "lat": -3.293,
+          "basis": "river"
+        },
+        {
+          "lon": -68.248,
+          "lat": -3.327,
+          "basis": "river"
+        },
+        {
+          "lon": -68.009,
+          "lat": -3.347,
+          "basis": "river"
+        },
+        {
+          "lon": -67.971,
+          "lat": -3.336,
+          "basis": "river"
+        },
+        {
+          "lon": -67.925,
+          "lat": -3.262,
+          "basis": "river"
+        },
+        {
+          "lon": -67.928,
+          "lat": -3.055,
+          "basis": "river"
+        },
+        {
+          "lon": -67.847,
+          "lat": -2.9,
+          "basis": "river"
+        },
+        {
+          "lon": -67.788,
+          "lat": -2.844,
+          "basis": "river"
+        },
+        {
+          "lon": -67.619,
+          "lat": -2.772,
+          "basis": "river"
+        },
+        {
+          "lon": -67.491,
+          "lat": -2.75,
+          "basis": "river"
+        },
+        {
+          "lon": -67.428,
+          "lat": -2.686,
+          "basis": "river"
+        },
+        {
+          "lon": -67.391,
+          "lat": -2.612,
+          "basis": "river"
+        },
+        {
+          "lon": -67.348,
+          "lat": -2.58,
+          "basis": "river"
+        },
+        {
+          "lon": -67.273,
+          "lat": -2.586,
+          "basis": "river"
+        },
+        {
+          "lon": -67.21,
+          "lat": -2.649,
+          "basis": "river"
+        },
+        {
+          "lon": -67.092,
+          "lat": -2.656,
+          "basis": "river"
+        },
+        {
+          "lon": -66.986,
+          "lat": -2.734,
+          "basis": "river"
+        },
+        {
+          "lon": -66.847,
+          "lat": -2.689,
+          "basis": "river"
+        },
+        {
+          "lon": -66.759,
+          "lat": -2.708,
+          "basis": "river"
+        },
+        {
+          "lon": -66.663,
+          "lat": -2.69,
+          "basis": "river"
+        },
+        {
+          "lon": -66.608,
+          "lat": -2.643,
+          "basis": "river"
+        },
+        {
+          "lon": -66.602,
+          "lat": -2.464,
+          "basis": "river"
+        },
+        {
+          "lon": -66.59,
+          "lat": -2.44,
+          "basis": "river"
+        },
+        {
+          "lon": -66.539,
+          "lat": -2.419,
+          "basis": "river"
+        },
+        {
+          "lon": -66.425,
+          "lat": -2.454,
+          "basis": "river"
+        },
+        {
+          "lon": -66.372,
+          "lat": -2.531,
+          "basis": "river"
+        },
+        {
+          "lon": -66.314,
+          "lat": -2.567,
+          "basis": "river"
+        },
+        {
+          "lon": -66.283,
+          "lat": -2.562,
+          "basis": "river"
+        },
+        {
+          "lon": -66.247,
+          "lat": -2.533,
+          "basis": "river"
+        },
+        {
+          "lon": -66.212,
+          "lat": -2.445,
+          "basis": "river"
+        },
+        {
+          "lon": -66.181,
+          "lat": -2.424,
+          "basis": "river"
+        },
+        {
+          "lon": -66.141,
+          "lat": -2.437,
+          "basis": "river"
+        },
+        {
+          "lon": -66.068,
+          "lat": -2.495,
+          "basis": "river"
+        },
+        {
+          "lon": -66.027,
+          "lat": -2.468,
+          "basis": "river"
+        },
+        {
+          "lon": -65.947,
+          "lat": -2.456,
+          "basis": "river"
+        },
+        {
+          "lon": -65.8,
+          "lat": -2.535,
+          "basis": "river"
+        },
+        {
+          "lon": -65.761,
+          "lat": -2.603,
+          "basis": "river"
+        },
+        {
+          "lon": -65.711,
+          "lat": -2.619,
+          "basis": "river"
+        },
+        {
+          "lon": -65.491,
+          "lat": -2.591,
+          "basis": "river"
+        },
+        {
+          "lon": -65.448,
+          "lat": -2.687,
+          "basis": "river"
+        },
+        {
+          "lon": -65.378,
+          "lat": -2.728,
+          "basis": "river"
+        },
+        {
+          "lon": -65.292,
+          "lat": -2.742,
+          "basis": "river"
+        },
+        {
+          "lon": -65.234,
+          "lat": -2.767,
+          "basis": "river"
+        },
+        {
+          "lon": -65.209,
+          "lat": -2.797,
+          "basis": "river"
+        },
+        {
+          "lon": -65.186,
+          "lat": -2.87,
+          "basis": "river"
+        },
+        {
+          "lon": -65.153,
+          "lat": -2.887,
+          "basis": "river"
+        },
+        {
+          "lon": -65.121,
+          "lat": -2.936,
+          "basis": "river"
+        },
+        {
+          "lon": -65.068,
+          "lat": -2.972,
+          "basis": "river"
+        },
+        {
+          "lon": -65.015,
+          "lat": -3.039,
+          "basis": "river"
+        },
+        {
+          "lon": -64.843,
+          "lat": -3.141,
+          "basis": "river"
+        },
+        {
+          "lon": -64.738,
+          "lat": -3.26,
+          "basis": "river"
+        },
+        {
+          "lon": -64.67,
+          "lat": -3.309,
+          "basis": "river"
+        },
+        {
+          "lon": -64.711,
+          "lat": -3.354,
+          "basis": "gazetteer",
+          "place": "Tefé",
+          "date": "1743-08",
+          "ref": "La Condamine, Relation abrégée (1745), Teffé, a mission passed before Coari",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -64.648,
+          "lat": -3.342,
+          "basis": "river"
+        },
+        {
+          "lon": -64.588,
+          "lat": -3.394,
+          "basis": "river"
+        },
+        {
+          "lon": -64.511,
+          "lat": -3.414,
+          "basis": "river"
+        },
+        {
+          "lon": -64.437,
+          "lat": -3.554,
+          "basis": "river"
+        },
+        {
+          "lon": -64.286,
+          "lat": -3.626,
+          "basis": "river"
+        },
+        {
+          "lon": -64.2,
+          "lat": -3.696,
+          "basis": "river"
+        },
+        {
+          "lon": -64.106,
+          "lat": -3.734,
+          "basis": "river"
+        },
+        {
+          "lon": -64.02,
+          "lat": -3.747,
+          "basis": "river"
+        },
+        {
+          "lon": -63.979,
+          "lat": -3.798,
+          "basis": "river"
+        },
+        {
+          "lon": -63.895,
+          "lat": -3.835,
+          "basis": "river"
+        },
+        {
+          "lon": -63.809,
+          "lat": -3.839,
+          "basis": "river"
+        },
+        {
+          "lon": -63.694,
+          "lat": -3.881,
+          "basis": "river"
+        },
+        {
+          "lon": -63.591,
+          "lat": -3.848,
+          "basis": "river"
+        },
+        {
+          "lon": -63.533,
+          "lat": -3.845,
+          "basis": "river"
+        },
+        {
+          "lon": -63.36,
+          "lat": -3.916,
+          "basis": "river"
+        },
+        {
+          "lon": -63.2,
+          "lat": -3.949,
+          "basis": "river"
+        },
+        {
+          "lon": -63.186,
+          "lat": -3.964,
+          "basis": "river"
+        },
+        {
+          "lon": -63.177,
+          "lat": -4.035,
+          "basis": "river"
+        },
+        {
+          "lon": -63.134,
+          "lat": -4.075,
+          "basis": "river"
+        },
+        {
+          "lon": -63.141,
+          "lat": -4.085,
+          "basis": "gazetteer",
+          "place": "Coari",
+          "date": "1743-08-20",
+          "ref": "La Condamine, Relation abrégée (1745), left 20 August 1743",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -63.134,
+          "lat": -4.075,
+          "basis": "river"
+        },
+        {
+          "lon": -63.096,
+          "lat": -4.079,
+          "basis": "river"
+        },
+        {
+          "lon": -62.972,
+          "lat": -4.018,
+          "basis": "river"
+        },
+        {
+          "lon": -62.785,
+          "lat": -3.892,
+          "basis": "river"
+        },
+        {
+          "lon": -62.623,
+          "lat": -3.889,
+          "basis": "river"
+        },
+        {
+          "lon": -62.462,
+          "lat": -3.838,
+          "basis": "river"
+        },
+        {
+          "lon": -62.438,
+          "lat": -3.795,
+          "basis": "river"
+        },
+        {
+          "lon": -62.431,
+          "lat": -3.715,
+          "basis": "river"
+        },
+        {
+          "lon": -62.411,
+          "lat": -3.695,
+          "basis": "river"
+        },
+        {
+          "lon": -62.388,
+          "lat": -3.695,
+          "basis": "river"
+        },
+        {
+          "lon": -62.325,
+          "lat": -3.74,
+          "basis": "river"
+        },
+        {
+          "lon": -62.078,
+          "lat": -3.851,
+          "basis": "river"
+        },
+        {
+          "lon": -61.969,
+          "lat": -3.946,
+          "basis": "river"
+        },
+        {
+          "lon": -61.878,
+          "lat": -3.963,
+          "basis": "river"
+        },
+        {
+          "lon": -61.663,
+          "lat": -3.856,
+          "basis": "river"
+        },
+        {
+          "lon": -61.567,
+          "lat": -3.73,
+          "basis": "river"
+        },
+        {
+          "lon": -61.402,
+          "lat": -3.616,
+          "basis": "river"
+        },
+        {
+          "lon": -61.251,
+          "lat": -3.611,
+          "basis": "river"
+        },
+        {
+          "lon": -61.189,
+          "lat": -3.59,
+          "basis": "river"
+        },
+        {
+          "lon": -61.04,
+          "lat": -3.595,
+          "basis": "river"
+        },
+        {
+          "lon": -60.951,
+          "lat": -3.618,
+          "basis": "river"
+        },
+        {
+          "lon": -60.914,
+          "lat": -3.609,
+          "basis": "river"
+        },
+        {
+          "lon": -60.851,
+          "lat": -3.557,
+          "basis": "river"
+        },
+        {
+          "lon": -60.812,
+          "lat": -3.485,
+          "basis": "river"
+        },
+        {
+          "lon": -60.747,
+          "lat": -3.429,
+          "basis": "river"
+        },
+        {
+          "lon": -60.714,
+          "lat": -3.345,
+          "basis": "river"
+        },
+        {
+          "lon": -60.691,
+          "lat": -3.328,
+          "basis": "river"
+        },
+        {
+          "lon": -60.582,
+          "lat": -3.343,
+          "basis": "river"
+        },
+        {
+          "lon": -60.317,
+          "lat": -3.29,
+          "basis": "river"
+        },
+        {
+          "lon": -60.268,
+          "lat": -3.297,
+          "basis": "river"
+        },
+        {
+          "lon": -60.212,
+          "lat": -3.334,
+          "basis": "river"
+        },
+        {
+          "lon": -60.165,
+          "lat": -3.337,
+          "basis": "river"
+        },
+        {
+          "lon": -59.983,
+          "lat": -3.261,
+          "basis": "river"
+        },
+        {
+          "lon": -59.896,
+          "lat": -3.185,
+          "basis": "river"
+        },
+        {
+          "lon": -59.905,
+          "lat": -3.127,
+          "basis": "river"
+        },
+        {
+          "lon": -59.969,
+          "lat": -3.168,
+          "basis": "river"
+        },
+        {
+          "lon": -60.03,
+          "lat": -3.16,
+          "basis": "river"
+        },
+        {
+          "lon": -60.022,
+          "lat": -3.119,
+          "basis": "gazetteer",
+          "place": "Mouth of the Rio Negro",
+          "date": "1743-08",
+          "ref": "La Condamine, Relation abrégée (1745), passing the Rio Negro",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -60.03,
+          "lat": -3.16,
+          "basis": "river"
+        },
+        {
+          "lon": -59.969,
+          "lat": -3.168,
+          "basis": "river"
+        },
+        {
+          "lon": -59.906,
+          "lat": -3.131,
+          "basis": "river"
+        },
+        {
+          "lon": -59.888,
+          "lat": -3.099,
+          "basis": "river"
+        },
+        {
+          "lon": -59.806,
+          "lat": -3.076,
+          "basis": "river"
+        },
+        {
+          "lon": -59.685,
+          "lat": -3.071,
+          "basis": "river"
+        },
+        {
+          "lon": -59.614,
+          "lat": -3.108,
+          "basis": "river"
+        },
+        {
+          "lon": -59.55,
+          "lat": -3.111,
+          "basis": "river"
+        },
+        {
+          "lon": -59.471,
+          "lat": -3.151,
+          "basis": "river"
+        },
+        {
+          "lon": -59.375,
+          "lat": -3.166,
+          "basis": "river"
+        },
+        {
+          "lon": -59.28,
+          "lat": -3.222,
+          "basis": "river"
+        },
+        {
+          "lon": -59.147,
+          "lat": -3.247,
+          "basis": "river"
+        },
+        {
+          "lon": -59.028,
+          "lat": -3.245,
+          "basis": "river"
+        },
+        {
+          "lon": -58.985,
+          "lat": -3.26,
+          "basis": "river"
+        },
+        {
+          "lon": -58.909,
+          "lat": -3.327,
+          "basis": "river"
+        },
+        {
+          "lon": -58.844,
+          "lat": -3.349,
+          "basis": "river"
+        },
+        {
+          "lon": -58.749,
+          "lat": -3.334,
+          "basis": "river"
+        },
+        {
+          "lon": -58.66,
+          "lat": -3.341,
+          "basis": "river"
+        },
+        {
+          "lon": -58.635,
+          "lat": -3.324,
+          "basis": "river"
+        },
+        {
+          "lon": -58.592,
+          "lat": -3.231,
+          "basis": "river"
+        },
+        {
+          "lon": -58.503,
+          "lat": -3.16,
+          "basis": "river"
+        },
+        {
+          "lon": -58.475,
+          "lat": -3.157,
+          "basis": "river"
+        },
+        {
+          "lon": -58.275,
+          "lat": -3.219,
+          "basis": "river"
+        },
+        {
+          "lon": -58.208,
+          "lat": -3.196,
+          "basis": "river"
+        },
+        {
+          "lon": -58.155,
+          "lat": -3.012,
+          "basis": "river"
+        },
+        {
+          "lon": -58.147,
+          "lat": -2.939,
+          "basis": "river"
+        },
+        {
+          "lon": -58.111,
+          "lat": -2.88,
+          "basis": "river"
+        },
+        {
+          "lon": -58.054,
+          "lat": -2.84,
+          "basis": "river"
+        },
+        {
+          "lon": -57.807,
+          "lat": -2.752,
+          "basis": "river"
+        },
+        {
+          "lon": -57.681,
+          "lat": -2.63,
+          "basis": "river"
+        },
+        {
+          "lon": -57.598,
+          "lat": -2.457,
+          "basis": "river"
+        },
+        {
+          "lon": -57.538,
+          "lat": -2.391,
+          "basis": "river"
+        },
+        {
+          "lon": -57.488,
+          "lat": -2.383,
+          "basis": "river"
+        },
+        {
+          "lon": -57.407,
+          "lat": -2.409,
+          "basis": "river"
+        },
+        {
+          "lon": -57.301,
+          "lat": -2.501,
+          "basis": "river"
+        },
+        {
+          "lon": -57.19,
+          "lat": -2.565,
+          "basis": "river"
+        },
+        {
+          "lon": -57.13,
+          "lat": -2.532,
+          "basis": "river"
+        },
+        {
+          "lon": -57.003,
+          "lat": -2.509,
+          "basis": "river"
+        },
+        {
+          "lon": -56.89,
+          "lat": -2.56,
+          "basis": "river"
+        },
+        {
+          "lon": -56.796,
+          "lat": -2.586,
+          "basis": "river"
+        },
+        {
+          "lon": -56.723,
+          "lat": -2.589,
+          "basis": "river"
+        },
+        {
+          "lon": -56.637,
+          "lat": -2.571,
+          "basis": "river"
+        },
+        {
+          "lon": -56.519,
+          "lat": -2.512,
+          "basis": "river"
+        },
+        {
+          "lon": -56.473,
+          "lat": -2.424,
+          "basis": "river"
+        },
+        {
+          "lon": -56.361,
+          "lat": -2.278,
+          "basis": "river"
+        },
+        {
+          "lon": -56.192,
+          "lat": -2.162,
+          "basis": "river"
+        },
+        {
+          "lon": -56.052,
+          "lat": -2.014,
+          "basis": "river"
+        },
+        {
+          "lon": -55.769,
+          "lat": -1.982,
+          "basis": "river"
+        },
+        {
+          "lon": -55.636,
+          "lat": -1.908,
+          "basis": "river"
+        },
+        {
+          "lon": -55.572,
+          "lat": -1.917,
+          "basis": "river"
+        },
+        {
+          "lon": -55.515,
+          "lat": -1.95,
+          "basis": "river"
+        },
+        {
+          "lon": -55.518,
+          "lat": -1.918,
+          "basis": "gazetteer",
+          "place": "Pauxis (Óbidos)",
+          "date": "1743-09",
+          "ref": "La Condamine, Relation abrégée (1745), the fort at Pauxis",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -55.515,
+          "lat": -1.95,
+          "basis": "river"
+        },
+        {
+          "lon": -55.406,
+          "lat": -2.018,
+          "basis": "river"
+        },
+        {
+          "lon": -55.329,
+          "lat": -2.127,
+          "basis": "river"
+        },
+        {
+          "lon": -55.09,
+          "lat": -2.198,
+          "basis": "river"
+        },
+        {
+          "lon": -55.043,
+          "lat": -2.187,
+          "basis": "river"
+        },
+        {
+          "lon": -54.976,
+          "lat": -2.098,
+          "basis": "river"
+        },
+        {
+          "lon": -54.912,
+          "lat": -2.073,
+          "basis": "river"
+        },
+        {
+          "lon": -54.721,
+          "lat": -2.152,
+          "basis": "river"
+        },
+        {
+          "lon": -54.671,
+          "lat": -2.214,
+          "basis": "river"
+        },
+        {
+          "lon": -54.704,
+          "lat": -2.299,
+          "basis": "river"
+        },
+        {
+          "lon": -54.699,
+          "lat": -2.361,
+          "basis": "river"
+        },
+        {
+          "lon": -54.677,
+          "lat": -2.412,
+          "basis": "river"
+        },
+        {
+          "lon": -54.708,
+          "lat": -2.443,
+          "basis": "gazetteer",
+          "place": "Topayos (Santarém)",
+          "date": "1743-09",
+          "ref": "La Condamine, Relation abrégée (1745), the fort on the Tapajós",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -51.64,
+          "lat": -1.405,
+          "basis": "gazetteer",
+          "place": "Gurupá",
+          "date": "1743-09",
+          "ref": "La Condamine, Relation abrégée (1745), the fort of Curupa",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -48.504,
+          "lat": -1.456,
+          "basis": "gazetteer",
+          "place": "Pará (Belém)",
+          "date": "1743-09-19",
+          "note": "After about four months from Tarqui he reached the Portuguese city.",
+          "ref": "La Condamine, Relation abrégée (1745), 19 September 1743; Wikipedia: Charles Marie de La Condamine; reached 19 September",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "mode": "sea",
+      "certainty": "conjectural",
+      "source": "relation",
+      "waypoints": [
+        {
+          "lon": -48.504,
+          "lat": -1.456,
+          "basis": "gazetteer",
+          "place": "Pará (Belém)",
+          "date": "1743-12",
+          "ref": "La Condamine, Relation abrégée (1745), left at the end of December 1743",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -48.512,
+          "lat": -1.312,
+          "basis": "shaping"
+        },
+        {
+          "lon": -48.363,
+          "lat": -0.312,
+          "basis": "shaping"
+        },
+        {
+          "lon": -51.287,
+          "lat": 4.213,
+          "basis": "shaping"
+        },
+        {
+          "lon": -52.137,
+          "lat": 4.963,
+          "basis": "shaping"
+        },
+        {
+          "lon": -52.287,
+          "lat": 4.963,
+          "basis": "shaping"
+        },
+        {
+          "lon": -52.312,
+          "lat": 4.963,
+          "basis": "shaping"
+        },
+        {
+          "lon": -52.335,
+          "lat": 4.939,
+          "basis": "gazetteer",
+          "place": "Cayenne",
+          "date": "1744-02-26",
+          "note": "He waited six months here for a safe passage, ill and testing arrow poison.",
+          "ref": "La Condamine, Relation abrégée (1745), 26 February 1744",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -52.312,
+          "lat": 4.963,
+          "basis": "shaping"
+        },
+        {
+          "lon": -52.312,
+          "lat": 4.987,
+          "basis": "shaping"
+        },
+        {
+          "lon": -53.612,
+          "lat": 6.037,
+          "basis": "shaping"
+        },
+        {
+          "lon": -55.112,
+          "lat": 6.037,
+          "basis": "shaping"
+        },
+        {
+          "lon": -55.162,
+          "lat": 5.987,
+          "basis": "shaping"
+        },
+        {
+          "lon": -55.167,
+          "lat": 5.867,
+          "basis": "gazetteer",
+          "place": "Paramaribo",
+          "date": "1744-08-28",
+          "ref": "La Condamine, Relation abrégée (1745), entered the Surinam River 27 August 1744",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -55.162,
+          "lat": 5.963,
+          "basis": "shaping"
+        },
+        {
+          "lon": -55.137,
+          "lat": 6.063,
+          "basis": "shaping"
+        },
+        {
+          "lon": -55.112,
+          "lat": 6.088,
+          "basis": "shaping"
+        },
+        {
+          "lon": 0.988,
+          "lat": 50.912,
+          "basis": "shaping"
+        },
+        {
+          "lon": 4.512,
+          "lat": 52.387,
+          "basis": "shaping"
+        },
+        {
+          "lon": 4.537,
+          "lat": 52.387,
+          "basis": "shaping"
+        },
+        {
+          "lon": 4.883,
+          "lat": 52.367,
+          "basis": "gazetteer",
+          "place": "Amsterdam",
+          "date": "1744-11-30",
+          "ref": "La Condamine, Relation abrégée (1745), 30 November 1744",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "paris",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "relation",
+      "waypoints": [
+        {
+          "lon": 4.883,
+          "lat": 52.367,
+          "basis": "gazetteer",
+          "place": "Amsterdam",
+          "date": "1744-11-30",
+          "ref": "La Condamine, Relation abrégée (1745), stayed over two months",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 2.352,
+          "lat": 48.857,
+          "basis": "gazetteer",
+          "place": "Paris",
+          "date": "1745-02",
+          "note": "He brought home his measurements and a map of the Amazon, nearly ten years after leaving.",
+          "ref": "Wikipedia: Charles Marie de La Condamine; arrived February 1745",
+          "source": "wp",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    }
+  ]
+}

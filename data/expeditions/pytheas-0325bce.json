@@ -1,0 +1,498 @@
+{
+  "id": "pytheas-0325bce",
+  "name": "Pytheas's voyage to Britain and beyond",
+  "leader": "Pytheas of Massalia",
+  "people": [],
+  "ships": [],
+  "startYear": -325,
+  "endYear": -325,
+  "regions": [
+    "europe",
+    "atlantic",
+    "arctic"
+  ],
+  "summary": "About 325 BCE Pytheas, a Greek from Massalia (Marseille), travelled to Britain and reported on lands further north, where people already lived. His own book is lost. We know it from later writers, several of whom called him a liar. Nobody knows how he reached the Atlantic, in what order he went, or where his northern Thule was, so this map is largely guesswork and draws rival ideas side by side.",
+  "outcome": "His account of tides, the midsummer sun and a frozen sea reached later scholars, who argued about it. Some also say he saw amber shores, perhaps on the Baltic; that leg is not drawn.",
+  "sources": [
+    {
+      "id": "strabo",
+      "title": "The Geography of Strabo, volume 1 (Project Gutenberg)",
+      "url": "https://www.gutenberg.org/ebooks/44884",
+      "licence": "Public domain",
+      "author": "Strabo; trans. H. C. Hamilton and W. Falconer",
+      "year": 1854
+    },
+    {
+      "id": "diodorus",
+      "title": "The Historical Library of Diodorus the Sicilian (archive.org full text)",
+      "url": "https://archive.org/details/historicallibra01bootgoog",
+      "licence": "Public domain",
+      "author": "Diodorus Siculus; trans. G. Booth",
+      "year": 1814
+    },
+    {
+      "id": "pliny",
+      "title": "The Natural History of Pliny, volume 1 (Project Gutenberg)",
+      "url": "https://www.gutenberg.org/ebooks/57493",
+      "licence": "Public domain",
+      "author": "Pliny; trans. John Bostock and H. T. Riley",
+      "year": 1855
+    },
+    {
+      "id": "wp",
+      "title": "Wikipedia: Pytheas (facts only, no text copied)",
+      "url": "https://en.wikipedia.org/wiki/Pytheas",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "wikidata",
+      "title": "Wikidata, coordinate locations (P625)",
+      "url": "https://www.wikidata.org/",
+      "licence": "CC0 1.0"
+    }
+  ],
+  "legs": [
+    {
+      "id": "by-gibraltar",
+      "mode": "sea",
+      "certainty": "conjectural",
+      "source": "strabo",
+      "waypoints": [
+        {
+          "lon": 5.376,
+          "lat": 43.297,
+          "basis": "gazetteer",
+          "place": "Massalia",
+          "date": "-0325",
+          "note": "Pytheas came from this Greek city; the year is only approximate.",
+          "ref": "Wikipedia: Pytheas",
+          "source": "wp",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -0.812,
+          "lat": 37.537,
+          "basis": "shaping"
+        },
+        {
+          "lon": -2.187,
+          "lat": 36.713,
+          "basis": "shaping"
+        },
+        {
+          "lon": -5.662,
+          "lat": 36.013,
+          "basis": "shaping"
+        },
+        {
+          "lon": -5.713,
+          "lat": 36.013,
+          "basis": "shaping"
+        },
+        {
+          "lon": -6.037,
+          "lat": 36.162,
+          "basis": "shaping"
+        },
+        {
+          "lon": -6.137,
+          "lat": 36.263,
+          "basis": "shaping"
+        },
+        {
+          "lon": -6.262,
+          "lat": 36.412,
+          "basis": "shaping"
+        },
+        {
+          "lon": -6.287,
+          "lat": 36.463,
+          "basis": "shaping"
+        },
+        {
+          "lon": -6.298,
+          "lat": 36.535,
+          "basis": "gazetteer",
+          "place": "Gades",
+          "ref": "Strabo, Geography 2.4: after the north he followed the coasts from Gades to the Don; Wikipedia: Pytheas, on whether he passed the strait",
+          "source": "wp",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -8.949,
+          "lat": 36.996,
+          "basis": "gazetteer",
+          "place": "Sacred Cape",
+          "ref": "Wikipedia: Pytheas, citing Strabo: five days from here to Gades",
+          "source": "wp",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -8.988,
+          "lat": 36.988,
+          "basis": "shaping"
+        },
+        {
+          "lon": -9.037,
+          "lat": 37.037,
+          "basis": "shaping"
+        },
+        {
+          "lon": -9.512,
+          "lat": 38.838,
+          "basis": "shaping"
+        },
+        {
+          "lon": -9.262,
+          "lat": 43.113,
+          "basis": "shaping"
+        },
+        {
+          "lon": -8.062,
+          "lat": 44.088,
+          "basis": "shaping"
+        },
+        {
+          "lon": -4.773,
+          "lat": 48.33,
+          "basis": "gazetteer",
+          "place": "Cape Kabaion",
+          "ref": "Strabo, Geography 1.4, with the editors' footnote identifying Cabaeum as Cape St Mahé",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -5.098,
+          "lat": 48.455,
+          "basis": "gazetteer",
+          "place": "Uxisama",
+          "date": "-0325",
+          "note": "He reported islands off Brittany, the furthest being this one.",
+          "ref": "Strabo, Geography 1.4 and editors' footnote",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "overland",
+      "mode": "land",
+      "certainty": "conjectural",
+      "source": "wp",
+      "waypoints": [
+        {
+          "lon": 5.376,
+          "lat": 43.297,
+          "basis": "gazetteer",
+          "place": "Massalia",
+          "ref": "Wikipedia: Pytheas, circumstances of the voyage",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 3.004,
+          "lat": 43.185,
+          "basis": "gazetteer",
+          "place": "Narbo",
+          "ref": "A guessed way to the Atlantic; no ancient writer says Pytheas passed here",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -1.049,
+          "lat": 45.59,
+          "basis": "gazetteer",
+          "place": "Mouth of the Garonne",
+          "note": "By another theory he crossed Gaul by land and took ship here.",
+          "ref": "Wikipedia: Pytheas: some historians suggest he went overland to the Loire or Garonne",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "britain",
+      "mode": "sea",
+      "certainty": "conjectural",
+      "source": "diodorus",
+      "waypoints": [
+        {
+          "lon": -5.098,
+          "lat": 48.455,
+          "basis": "gazetteer",
+          "place": "Uxisama",
+          "ref": "Strabo, Geography 1.4",
+          "source": "strabo",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -5.715,
+          "lat": 50.068,
+          "basis": "gazetteer",
+          "place": "Belerion",
+          "note": "The people of this cape mined tin and dealt courteously with visiting traders.",
+          "ref": "Diodorus Siculus, Book V, chapter 2 (Booth 1814); Diodorus does not name Pytheas here",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -5.613,
+          "lat": 50.012,
+          "basis": "shaping"
+        },
+        {
+          "lon": -5.488,
+          "lat": 50.037,
+          "basis": "shaping"
+        },
+        {
+          "lon": -5.463,
+          "lat": 50.063,
+          "basis": "shaping"
+        },
+        {
+          "lon": -5.463,
+          "lat": 50.088,
+          "basis": "shaping"
+        },
+        {
+          "lon": -5.478,
+          "lat": 50.117,
+          "basis": "gazetteer",
+          "place": "Ictis",
+          "ref": "Diodorus Siculus, Book V, chapter 2 (Booth 1814): tin carted to Ictis at low tide; the identification with this island is a common but disputed one (Wikipedia: Pytheas)",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -5.463,
+          "lat": 50.088,
+          "basis": "shaping"
+        },
+        {
+          "lon": -5.463,
+          "lat": 50.063,
+          "basis": "shaping"
+        },
+        {
+          "lon": -5.488,
+          "lat": 50.037,
+          "basis": "shaping"
+        },
+        {
+          "lon": -5.613,
+          "lat": 50.012,
+          "basis": "shaping"
+        },
+        {
+          "lon": -5.687,
+          "lat": 50.088,
+          "basis": "shaping"
+        },
+        {
+          "lon": -5.463,
+          "lat": 54.662,
+          "basis": "shaping"
+        },
+        {
+          "lon": -6.512,
+          "lat": 55.713,
+          "basis": "shaping"
+        },
+        {
+          "lon": -6.338,
+          "lat": 56.563,
+          "basis": "shaping"
+        },
+        {
+          "lon": -5.637,
+          "lat": 57.238,
+          "basis": "shaping"
+        },
+        {
+          "lon": -5.713,
+          "lat": 57.313,
+          "basis": "shaping"
+        },
+        {
+          "lon": -5.738,
+          "lat": 57.313,
+          "basis": "shaping"
+        },
+        {
+          "lon": -5.787,
+          "lat": 57.338,
+          "basis": "shaping"
+        },
+        {
+          "lon": -5.838,
+          "lat": 57.387,
+          "basis": "shaping"
+        },
+        {
+          "lon": -5.787,
+          "lat": 57.838,
+          "basis": "shaping"
+        },
+        {
+          "lon": -4.937,
+          "lat": 58.688,
+          "basis": "shaping"
+        },
+        {
+          "lon": -3.062,
+          "lat": 58.688,
+          "basis": "shaping"
+        },
+        {
+          "lon": -3.024,
+          "lat": 58.644,
+          "basis": "gazetteer",
+          "place": "Cape Orcas",
+          "note": "This was named as the far northern corner of Britain.",
+          "ref": "Diodorus Siculus, Book V, chapter 2 (Booth 1814): the third corner of Britain",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -1.687,
+          "lat": 57.463,
+          "basis": "shaping"
+        },
+        {
+          "lon": 1.787,
+          "lat": 52.613,
+          "basis": "shaping"
+        },
+        {
+          "lon": 1.787,
+          "lat": 52.463,
+          "basis": "shaping"
+        },
+        {
+          "lon": 1.637,
+          "lat": 52.137,
+          "basis": "shaping"
+        },
+        {
+          "lon": 1.445,
+          "lat": 51.375,
+          "basis": "gazetteer",
+          "place": "Cape Cantion (Kent)",
+          "note": "This was the corner of Britain nearest the mainland.",
+          "ref": "Diodorus Siculus, Book V, chapter 2 (Booth 1814)",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "thule-iceland",
+      "mode": "sea",
+      "certainty": "conjectural",
+      "source": "wp",
+      "waypoints": [
+        {
+          "lon": -3.024,
+          "lat": 58.644,
+          "basis": "gazetteer",
+          "place": "Cape Orcas",
+          "ref": "Diodorus Siculus, Book V, chapter 2 (Booth 1814)",
+          "source": "diodorus",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -3.287,
+          "lat": 58.762,
+          "basis": "shaping"
+        },
+        {
+          "lon": -15.217,
+          "lat": 64.25,
+          "basis": "gazetteer",
+          "place": "Thule, if it was Iceland",
+          "note": "One theory puts Thule, six days north of Britain, in Iceland.",
+          "ref": "Pliny, Natural History II.77: Thule six days north of Britain; Wikipedia: Pytheas. No landing place is known; drawn to south-east Iceland only to show the direction",
+          "source": "pliny",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "thule-norway",
+      "mode": "sea",
+      "certainty": "conjectural",
+      "source": "wp",
+      "waypoints": [
+        {
+          "lon": -3.024,
+          "lat": 58.644,
+          "basis": "gazetteer",
+          "place": "Cape Orcas",
+          "ref": "Diodorus Siculus, Book V, chapter 2 (Booth 1814)",
+          "source": "diodorus",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 8.387,
+          "lat": 63.637,
+          "basis": "shaping"
+        },
+        {
+          "lon": 8.637,
+          "lat": 63.637,
+          "basis": "shaping"
+        },
+        {
+          "lon": 8.863,
+          "lat": 63.688,
+          "basis": "shaping"
+        },
+        {
+          "lon": 9.762,
+          "lat": 63.637,
+          "basis": "shaping"
+        },
+        {
+          "lon": 9.887,
+          "lat": 63.512,
+          "basis": "shaping"
+        },
+        {
+          "lon": 10.012,
+          "lat": 63.488,
+          "basis": "shaping"
+        },
+        {
+          "lon": 10.137,
+          "lat": 63.488,
+          "basis": "shaping"
+        },
+        {
+          "lon": 10.287,
+          "lat": 63.488,
+          "basis": "shaping"
+        },
+        {
+          "lon": 10.412,
+          "lat": 63.488,
+          "basis": "shaping"
+        },
+        {
+          "lon": 10.412,
+          "lat": 63.463,
+          "basis": "shaping"
+        },
+        {
+          "lon": 10.4,
+          "lat": 63.44,
+          "basis": "gazetteer",
+          "place": "Thule, if it was Norway",
+          "note": "A rival theory puts Thule in Norway; others prefer Shetland.",
+          "ref": "Pliny, Natural History II.77; Wikipedia: Pytheas. No landing place is known; Trondheim lies near the latitude some scholars work out",
+          "source": "pliny",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    }
+  ]
+}

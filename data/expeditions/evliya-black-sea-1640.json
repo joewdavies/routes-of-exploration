@@ -1,0 +1,916 @@
+{
+  "id": "evliya-black-sea-1640",
+  "name": "Evliya Çelebi's journey round the Black Sea",
+  "leader": "Evliya Çelebi",
+  "people": [
+    {
+      "name": "Ketanji Omar Pasha",
+      "role": "Governor of Trebizond, whose household Evliya joined"
+    },
+    {
+      "name": "Deli Husain Pasha",
+      "role": "Ottoman admiral who took Evliya aboard for the Azov campaign"
+    }
+  ],
+  "ships": [],
+  "startYear": 1640,
+  "endYear": 1644,
+  "regions": [
+    "europe",
+    "asia"
+  ],
+  "summary": "Evliya Çelebi, a young Ottoman from Istanbul, sailed to Trebizond in 1640, went on to Gonio and the Abkhaz coast, joined the Ottoman campaign to retake Azov from the Cossacks, and wintered in Crimea. A shipwreck nearly killed him on the way home. He wrote long afterwards, is known to exaggerate, and his dates and figures often do not agree.",
+  "outcome": "He reached Istanbul again and later travelled for decades. His book describes Laz, Abkhaz, Circassian and Crimean Tatar life, and the slave trade, in which he took part.",
+  "sources": [
+    {
+      "id": "evliya",
+      "title": "Narrative of Travels in Europe, Asia, and Africa, vol. II (Project Gutenberg)",
+      "url": "https://www.gutenberg.org/ebooks/54255",
+      "licence": "Public domain",
+      "author": "Evliya Çelebi; trans. Joseph von Hammer",
+      "year": 1850
+    },
+    {
+      "id": "wp",
+      "title": "Wikipedia: Evliya Çelebi (facts only, no text copied)",
+      "url": "https://en.wikipedia.org/wiki/Evliya_%C3%87elebi",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "wikidata",
+      "title": "Wikidata, coordinate locations (P625)",
+      "url": "https://www.wikidata.org/",
+      "licence": "CC0 1.0"
+    }
+  ],
+  "legs": [
+    {
+      "id": "to-gonio",
+      "mode": "sea",
+      "certainty": "documented",
+      "source": "evliya",
+      "waypoints": [
+        {
+          "lon": 28.96,
+          "lat": 41.01,
+          "basis": "gazetteer",
+          "place": "Constantinople",
+          "date": "1640",
+          "note": "Evliya boarded a ship for Trebizond.",
+          "ref": "Evliya, Narrative of Travels, vol. II (Hammer 1850), Journey to Batum and Trebisonde",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 29.069,
+          "lat": 41.122,
+          "basis": "gazetteer",
+          "place": "Yenikoi",
+          "ref": "Evliya, Narrative of Travels, vol. II (Hammer 1850), Journey to Batum and Trebisonde",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 29.089,
+          "lat": 41.174,
+          "basis": "gazetteer",
+          "place": "Castle of Kavak",
+          "ref": "Evliya, Narrative of Travels, vol. II (Hammer 1850), Journey to Batum and Trebisonde",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 29.088,
+          "lat": 41.188,
+          "basis": "shaping"
+        },
+        {
+          "lon": 29.162,
+          "lat": 41.262,
+          "basis": "shaping"
+        },
+        {
+          "lon": 29.213,
+          "lat": 41.262,
+          "basis": "shaping"
+        },
+        {
+          "lon": 29.238,
+          "lat": 41.213,
+          "basis": "shaping"
+        },
+        {
+          "lon": 29.22,
+          "lat": 41.224,
+          "basis": "gazetteer",
+          "place": "Irva",
+          "ref": "Evliya, Narrative of Travels, vol. II (Hammer 1850), Journey to Batum and Trebisonde",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 29.438,
+          "lat": 41.238,
+          "basis": "shaping"
+        },
+        {
+          "lon": 29.588,
+          "lat": 41.213,
+          "basis": "shaping"
+        },
+        {
+          "lon": 29.613,
+          "lat": 41.176,
+          "basis": "gazetteer",
+          "place": "Shila",
+          "ref": "Evliya, Narrative of Travels, vol. II (Hammer 1850), Journey to Batum and Trebisonde",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 29.662,
+          "lat": 41.213,
+          "basis": "shaping"
+        },
+        {
+          "lon": 30.188,
+          "lat": 41.213,
+          "basis": "shaping"
+        },
+        {
+          "lon": 30.213,
+          "lat": 41.188,
+          "basis": "shaping"
+        },
+        {
+          "lon": 30.228,
+          "lat": 41.17,
+          "basis": "gazetteer",
+          "place": "Island of Kerpe",
+          "ref": "Evliya, Narrative of Travels, vol. II (Hammer 1850), Journey to Batum and Trebisonde",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 30.213,
+          "lat": 41.213,
+          "basis": "shaping"
+        },
+        {
+          "lon": 30.238,
+          "lat": 41.238,
+          "basis": "shaping"
+        },
+        {
+          "lon": 31.113,
+          "lat": 41.137,
+          "basis": "shaping"
+        },
+        {
+          "lon": 31.125,
+          "lat": 41.089,
+          "basis": "gazetteer",
+          "place": "Akcheshar",
+          "ref": "Evliya, Narrative of Travels, vol. II (Hammer 1850), Journey to Batum and Trebisonde",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 31.213,
+          "lat": 41.162,
+          "basis": "shaping"
+        },
+        {
+          "lon": 31.423,
+          "lat": 41.28,
+          "basis": "gazetteer",
+          "place": "Eregli",
+          "ref": "Evliya, Narrative of Travels, vol. II (Hammer 1850), Journey to Batum and Trebisonde",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 31.412,
+          "lat": 41.313,
+          "basis": "shaping"
+        },
+        {
+          "lon": 31.963,
+          "lat": 41.688,
+          "basis": "shaping"
+        },
+        {
+          "lon": 32.236,
+          "lat": 41.679,
+          "basis": "gazetteer",
+          "place": "River Barten",
+          "ref": "Evliya, Narrative of Travels, vol. II (Hammer 1850), Journey to Batum and Trebisonde",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 32.238,
+          "lat": 41.713,
+          "basis": "shaping"
+        },
+        {
+          "lon": 32.287,
+          "lat": 41.762,
+          "basis": "shaping"
+        },
+        {
+          "lon": 32.387,
+          "lat": 41.762,
+          "basis": "shaping"
+        },
+        {
+          "lon": 32.386,
+          "lat": 41.746,
+          "basis": "gazetteer",
+          "place": "Amassra",
+          "ref": "Evliya, Narrative of Travels, vol. II (Hammer 1850), Journey to Batum and Trebisonde",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 32.512,
+          "lat": 41.887,
+          "basis": "shaping"
+        },
+        {
+          "lon": 33.488,
+          "lat": 42.063,
+          "basis": "shaping"
+        },
+        {
+          "lon": 34.563,
+          "lat": 42.012,
+          "basis": "shaping"
+        },
+        {
+          "lon": 34.588,
+          "lat": 41.988,
+          "basis": "shaping"
+        },
+        {
+          "lon": 34.588,
+          "lat": 41.963,
+          "basis": "shaping"
+        },
+        {
+          "lon": 34.588,
+          "lat": 41.947,
+          "basis": "gazetteer",
+          "place": "Istefan",
+          "ref": "Evliya, Narrative of Travels, vol. II (Hammer 1850), Journey to Batum and Trebisonde",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 34.762,
+          "lat": 42.088,
+          "basis": "shaping"
+        },
+        {
+          "lon": 35.113,
+          "lat": 42.088,
+          "basis": "shaping"
+        },
+        {
+          "lon": 35.151,
+          "lat": 42.027,
+          "basis": "gazetteer",
+          "place": "Sinope",
+          "note": "The passengers stayed three days.",
+          "ref": "Evliya, Narrative of Travels, vol. II (Hammer 1850), Journey to Batum and Trebisonde",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 36.063,
+          "lat": 41.688,
+          "basis": "shaping"
+        },
+        {
+          "lon": 36.363,
+          "lat": 41.338,
+          "basis": "shaping"
+        },
+        {
+          "lon": 36.363,
+          "lat": 41.313,
+          "basis": "shaping"
+        },
+        {
+          "lon": 36.33,
+          "lat": 41.287,
+          "basis": "gazetteer",
+          "place": "Samsun",
+          "ref": "Evliya, Narrative of Travels, vol. II (Hammer 1850), Journey to Batum and Trebisonde",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 36.363,
+          "lat": 41.313,
+          "basis": "shaping"
+        },
+        {
+          "lon": 36.713,
+          "lat": 41.387,
+          "basis": "shaping"
+        },
+        {
+          "lon": 37.088,
+          "lat": 41.363,
+          "basis": "shaping"
+        },
+        {
+          "lon": 37.262,
+          "lat": 41.188,
+          "basis": "shaping"
+        },
+        {
+          "lon": 37.287,
+          "lat": 41.162,
+          "basis": "shaping"
+        },
+        {
+          "lon": 37.288,
+          "lat": 41.127,
+          "basis": "gazetteer",
+          "place": "Onia",
+          "ref": "Evliya, Narrative of Travels, vol. II (Hammer 1850), Journey to Batum and Trebisonde",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 37.313,
+          "lat": 41.162,
+          "basis": "shaping"
+        },
+        {
+          "lon": 37.363,
+          "lat": 41.188,
+          "basis": "shaping"
+        },
+        {
+          "lon": 37.537,
+          "lat": 41.162,
+          "basis": "shaping"
+        },
+        {
+          "lon": 37.563,
+          "lat": 41.113,
+          "basis": "shaping"
+        },
+        {
+          "lon": 37.492,
+          "lat": 41.022,
+          "basis": "gazetteer",
+          "place": "Fatsha",
+          "ref": "Evliya, Narrative of Travels, vol. II (Hammer 1850), Journey to Batum and Trebisonde",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 37.588,
+          "lat": 41.137,
+          "basis": "shaping"
+        },
+        {
+          "lon": 37.713,
+          "lat": 41.137,
+          "basis": "shaping"
+        },
+        {
+          "lon": 37.738,
+          "lat": 41.113,
+          "basis": "shaping"
+        },
+        {
+          "lon": 37.762,
+          "lat": 41.088,
+          "basis": "shaping"
+        },
+        {
+          "lon": 37.771,
+          "lat": 41.066,
+          "basis": "gazetteer",
+          "place": "Castle of Wuna (Vona)",
+          "ref": "Evliya, Narrative of Travels, vol. II (Hammer 1850), Journey to Batum and Trebisonde",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 37.787,
+          "lat": 41.088,
+          "basis": "shaping"
+        },
+        {
+          "lon": 38.412,
+          "lat": 40.938,
+          "basis": "shaping"
+        },
+        {
+          "lon": 38.417,
+          "lat": 40.9,
+          "basis": "gazetteer",
+          "place": "Giressin",
+          "ref": "Evliya, Narrative of Travels, vol. II (Hammer 1850), Journey to Batum and Trebisonde",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 38.438,
+          "lat": 40.938,
+          "basis": "shaping"
+        },
+        {
+          "lon": 38.938,
+          "lat": 41.137,
+          "basis": "shaping"
+        },
+        {
+          "lon": 39.637,
+          "lat": 41.137,
+          "basis": "shaping"
+        },
+        {
+          "lon": 39.738,
+          "lat": 41.037,
+          "basis": "shaping"
+        },
+        {
+          "lon": 39.738,
+          "lat": 41.012,
+          "basis": "shaping"
+        },
+        {
+          "lon": 39.722,
+          "lat": 41.005,
+          "basis": "gazetteer",
+          "place": "Trebizond",
+          "note": "He described the city, its trades and its fish.",
+          "ref": "Evliya, Narrative of Travels, vol. II (Hammer 1850), Journey to Batum and Trebisonde",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 39.738,
+          "lat": 41.037,
+          "basis": "shaping"
+        },
+        {
+          "lon": 40.088,
+          "lat": 41.012,
+          "basis": "shaping"
+        },
+        {
+          "lon": 40.113,
+          "lat": 40.988,
+          "basis": "shaping"
+        },
+        {
+          "lon": 40.113,
+          "lat": 40.938,
+          "basis": "shaping"
+        },
+        {
+          "lon": 40.113,
+          "lat": 40.913,
+          "basis": "gazetteer",
+          "place": "Surmena",
+          "ref": "Evliya, Narrative of Travels, vol. II (Hammer 1850), Journey to Georgia and Mingrelia",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 40.162,
+          "lat": 41.012,
+          "basis": "shaping"
+        },
+        {
+          "lon": 41.537,
+          "lat": 41.563,
+          "basis": "shaping"
+        },
+        {
+          "lon": 41.574,
+          "lat": 41.573,
+          "basis": "gazetteer",
+          "place": "Gonio",
+          "note": "He visited Mingrelian villages from here and was then ordered to the siege of Azov.",
+          "ref": "Evliya, Narrative of Travels, vol. II (Hammer 1850), Journey to Georgia and Mingrelia",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "abkhaz-coast",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "evliya",
+      "waypoints": [
+        {
+          "lon": 41.574,
+          "lat": 41.573,
+          "basis": "gazetteer",
+          "place": "Gonio",
+          "ref": "Evliya, Narrative of Travels, vol. II (Hammer 1850), Journey to Azak",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 41.537,
+          "lat": 41.588,
+          "basis": "shaping"
+        },
+        {
+          "lon": 41.667,
+          "lat": 42.15,
+          "basis": "gazetteer",
+          "place": "River Phasus (Rioni)",
+          "ref": "Evliya, Narrative of Travels, vol. II (Hammer 1850), Journey to Azak: the mouth of the river passed by boat",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 37.338,
+          "lat": 44.762,
+          "basis": "shaping"
+        },
+        {
+          "lon": 37.262,
+          "lat": 44.838,
+          "basis": "shaping"
+        },
+        {
+          "lon": 37.287,
+          "lat": 44.863,
+          "basis": "shaping"
+        },
+        {
+          "lon": 37.317,
+          "lat": 44.894,
+          "basis": "gazetteer",
+          "place": "Anapa",
+          "note": "He traded for enslaved children along the coast, then waited here for the fleet.",
+          "ref": "Evliya, Narrative of Travels, vol. II (Hammer 1850), Journey to Azak, after a list of Abkhaz peoples and landing places along the coast that are not placed here",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "to-azov",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "evliya",
+      "waypoints": [
+        {
+          "lon": 37.317,
+          "lat": 44.894,
+          "basis": "gazetteer",
+          "place": "Anapa",
+          "ref": "Evliya, Narrative of Travels, vol. II (Hammer 1850), Journey to Azak",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 37.287,
+          "lat": 44.863,
+          "basis": "shaping"
+        },
+        {
+          "lon": 36.637,
+          "lat": 45.113,
+          "basis": "shaping"
+        },
+        {
+          "lon": 36.588,
+          "lat": 45.162,
+          "basis": "shaping"
+        },
+        {
+          "lon": 36.65,
+          "lat": 45.35,
+          "basis": "gazetteer",
+          "place": "Strait between Taman and Crimea",
+          "ref": "Evliya, Narrative of Travels, vol. II (Hammer 1850), Journey to Azak",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 37.963,
+          "lat": 46.863,
+          "basis": "shaping"
+        },
+        {
+          "lon": 39.338,
+          "lat": 47.113,
+          "basis": "shaping"
+        },
+        {
+          "lon": 39.417,
+          "lat": 47.1,
+          "basis": "gazetteer",
+          "place": "Azov",
+          "date": "1641",
+          "note": "The Ottoman and Tatar army besieged the Cossack-held fortress and failed to take it.",
+          "ref": "Evliya, Narrative of Travels, vol. II (Hammer 1850), Journey to Azak",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "crimea",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "evliya",
+      "waypoints": [
+        {
+          "lon": 39.417,
+          "lat": 47.1,
+          "basis": "gazetteer",
+          "place": "Azov",
+          "ref": "Evliya, Narrative of Travels, vol. II (Hammer 1850), Journey to the Crimea",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 38.9,
+          "lat": 47.233,
+          "basis": "derived",
+          "note": "Position of Taganrog (Wikidata); not named by Evliya, added only to keep the line north of the sea",
+          "ref": "Evliya, Narrative of Travels, vol. II (Hammer 1850), Journey to the Crimea"
+        },
+        {
+          "lon": 37.564,
+          "lat": 47.131,
+          "basis": "derived",
+          "note": "Position of Mariupol (Wikidata); not named by Evliya, added only to keep the line north of the sea",
+          "ref": "Evliya, Narrative of Travels, vol. II (Hammer 1850), Journey to the Crimea"
+        },
+        {
+          "lon": 33.693,
+          "lat": 46.162,
+          "basis": "gazetteer",
+          "place": "Or (Perekop)",
+          "ref": "Evliya, Narrative of Travels, vol. II (Hammer 1850), Journey to the Crimea",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 33.861,
+          "lat": 44.753,
+          "basis": "gazetteer",
+          "place": "Baghcheserai",
+          "note": "He wintered here, then went with the army back to Azov, found it abandoned, and returned.",
+          "ref": "Evliya, Narrative of Travels, vol. II (Hammer 1850), Journey to the Crimea",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 33.598,
+          "lat": 44.505,
+          "basis": "gazetteer",
+          "place": "Balaklava",
+          "note": "He took ship for home with the people he had enslaved.",
+          "ref": "Evliya, Narrative of Travels, vol. II (Hammer 1850), Journey to the Crimea",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "storm",
+      "mode": "sea",
+      "certainty": "conjectural",
+      "source": "evliya",
+      "waypoints": [
+        {
+          "lon": 33.598,
+          "lat": 44.505,
+          "basis": "gazetteer",
+          "place": "Balaklava",
+          "ref": "Evliya, Narrative of Travels, vol. II (Hammer 1850), Journey to the Crimea",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 33.412,
+          "lat": 44.488,
+          "basis": "shaping"
+        },
+        {
+          "lon": 28.465,
+          "lat": 43.361,
+          "basis": "gazetteer",
+          "place": "Kilghra",
+          "note": "He was washed ashore after a shipwreck and stayed eight months at a dervish lodge.",
+          "ref": "Evliya, Narrative of Travels, vol. II (Hammer 1850), Journey to the Crimea: wrecked in mid-sea, then adrift for days; the course is unknown",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "mode": "sea",
+      "certainty": "documented",
+      "source": "evliya",
+      "waypoints": [
+        {
+          "lon": 28.465,
+          "lat": 43.361,
+          "basis": "gazetteer",
+          "place": "Kilghra",
+          "ref": "Evliya, Narrative of Travels, vol. II (Hammer 1850), Journey to the Crimea, Return to Constantinople",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 28.387,
+          "lat": 43.363,
+          "basis": "shaping"
+        },
+        {
+          "lon": 28.363,
+          "lat": 43.387,
+          "basis": "shaping"
+        },
+        {
+          "lon": 28.338,
+          "lat": 43.412,
+          "basis": "shaping"
+        },
+        {
+          "lon": 28.339,
+          "lat": 43.436,
+          "basis": "gazetteer",
+          "place": "Kavarna",
+          "ref": "Evliya, Narrative of Travels, vol. II (Hammer 1850), Journey to the Crimea",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 28.313,
+          "lat": 43.412,
+          "basis": "shaping"
+        },
+        {
+          "lon": 28.287,
+          "lat": 43.387,
+          "basis": "shaping"
+        },
+        {
+          "lon": 28.213,
+          "lat": 43.387,
+          "basis": "shaping"
+        },
+        {
+          "lon": 28.188,
+          "lat": 43.387,
+          "basis": "shaping"
+        },
+        {
+          "lon": 28.162,
+          "lat": 43.387,
+          "basis": "shaping"
+        },
+        {
+          "lon": 28.166,
+          "lat": 43.41,
+          "basis": "gazetteer",
+          "place": "Balchik",
+          "ref": "Evliya, Narrative of Travels, vol. II (Hammer 1850), Journey to the Crimea",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 28.137,
+          "lat": 43.363,
+          "basis": "shaping"
+        },
+        {
+          "lon": 27.963,
+          "lat": 43.188,
+          "basis": "shaping"
+        },
+        {
+          "lon": 27.938,
+          "lat": 43.188,
+          "basis": "shaping"
+        },
+        {
+          "lon": 27.911,
+          "lat": 43.211,
+          "basis": "gazetteer",
+          "place": "Varna",
+          "ref": "Evliya, Narrative of Travels, vol. II (Hammer 1850), Journey to the Crimea",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 27.938,
+          "lat": 43.188,
+          "basis": "shaping"
+        },
+        {
+          "lon": 27.963,
+          "lat": 43.162,
+          "basis": "shaping"
+        },
+        {
+          "lon": 27.938,
+          "lat": 42.762,
+          "basis": "shaping"
+        },
+        {
+          "lon": 27.887,
+          "lat": 42.713,
+          "basis": "shaping"
+        },
+        {
+          "lon": 27.641,
+          "lat": 42.557,
+          "basis": "gazetteer",
+          "place": "Ahieboli (Anchialos)",
+          "ref": "Evliya, Narrative of Travels, vol. II (Hammer 1850), Journey to the Crimea",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 27.694,
+          "lat": 42.419,
+          "basis": "gazetteer",
+          "place": "Sizeboli",
+          "ref": "Evliya, Narrative of Travels, vol. II (Hammer 1850), Journey to the Crimea",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 27.725,
+          "lat": 42.66,
+          "basis": "gazetteer",
+          "place": "Missivra",
+          "ref": "Evliya, Narrative of Travels, vol. II (Hammer 1850), Journey to the Crimea",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 27.713,
+          "lat": 42.637,
+          "basis": "shaping"
+        },
+        {
+          "lon": 27.637,
+          "lat": 42.563,
+          "basis": "shaping"
+        },
+        {
+          "lon": 27.537,
+          "lat": 42.488,
+          "basis": "shaping"
+        },
+        {
+          "lon": 27.512,
+          "lat": 42.488,
+          "basis": "shaping"
+        },
+        {
+          "lon": 27.47,
+          "lat": 42.503,
+          "basis": "gazetteer",
+          "place": "Burghas",
+          "ref": "Evliya, Narrative of Travels, vol. II (Hammer 1850), Journey to the Crimea",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 27.713,
+          "lat": 42.387,
+          "basis": "shaping"
+        },
+        {
+          "lon": 28.012,
+          "lat": 42.088,
+          "basis": "shaping"
+        },
+        {
+          "lon": 28.012,
+          "lat": 41.912,
+          "basis": "shaping"
+        },
+        {
+          "lon": 28.012,
+          "lat": 41.887,
+          "basis": "shaping"
+        },
+        {
+          "lon": 27.986,
+          "lat": 41.876,
+          "basis": "gazetteer",
+          "place": "Inada",
+          "ref": "Evliya, Narrative of Travels, vol. II (Hammer 1850), Journey to the Crimea",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 29.088,
+          "lat": 41.238,
+          "basis": "shaping"
+        },
+        {
+          "lon": 29.089,
+          "lat": 41.174,
+          "basis": "gazetteer",
+          "place": "Castle of Kavak",
+          "ref": "Evliya, Narrative of Travels, vol. II (Hammer 1850), Journey to the Crimea",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 28.96,
+          "lat": 41.01,
+          "basis": "gazetteer",
+          "place": "Constantinople",
+          "date": "1644",
+          "note": "He came home to his parents; he gives this spring, though his other dates disagree.",
+          "ref": "Evliya, Narrative of Travels, vol. II (Hammer 1850), Journey to the Crimea",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    }
+  ]
+}

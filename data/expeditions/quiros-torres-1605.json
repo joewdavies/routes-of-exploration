@@ -1,0 +1,920 @@
+{
+  "id": "quiros-torres-1605",
+  "name": "Quirós and Torres across the Pacific",
+  "leader": "Pedro Fernandes de Queirós (Quirós)",
+  "people": [
+    {
+      "name": "Luis Váez de Torres",
+      "role": "second in command; led the other ship and the launch on to Manila"
+    },
+    {
+      "name": "Gaspar González de Leza",
+      "role": "chief pilot, whose daily journal gives the latitudes"
+    },
+    {
+      "name": "Tomai",
+      "role": "chief of Taumako, who told them of many islands and named them"
+    }
+  ],
+  "ships": [
+    "San Pedro y San Pablo",
+    "San Pedro",
+    "Los Tres Reyes (launch)"
+  ],
+  "startYear": 1605,
+  "endYear": 1607,
+  "regions": [
+    "pacific",
+    "oceania",
+    "south-america",
+    "north-america",
+    "asia"
+  ],
+  "summary": "Quirós, a Portuguese pilot in Spanish service, left Callao in 1605 with two ships and a launch to find a southern continent. They passed inhabited islands of Polynesia and Melanesia and tried to settle on Espiritu Santo, in what is now Vanuatu. The voyage seized islanders as captives and shot people who resisted it. The ships then parted: Quirós returned to Mexico and Luis Váez de Torres sailed on south of New Guinea to Manila.",
+  "outcome": "No southern continent was found and the settlement was abandoned. Torres showed that New Guinea is an island, but Spain filed his reports away and the strait stayed little known for about 150 years.",
+  "sources": [
+    {
+      "id": "markham",
+      "title": "The Voyages of Pedro Fernandez de Quiros, 1595 to 1606, vol. 2",
+      "url": "https://archive.org/details/voyagespedrofer00torqgoog",
+      "licence": "Public domain",
+      "author": "Clements R. Markham (translator and editor)",
+      "year": 1904
+    },
+    {
+      "id": "wpq",
+      "title": "Wikipedia: Pedro Fernandes de Queirós (facts only, no text copied)",
+      "url": "https://en.wikipedia.org/wiki/Pedro_Fernandes_de_Queir%C3%B3s",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "wpt",
+      "title": "Wikipedia: Luís Vaz de Torres (facts only, no text copied)",
+      "url": "https://en.wikipedia.org/wiki/Lu%C3%ADs_Vaz_de_Torres",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "wph",
+      "title": "Wikipedia: Hao (French Polynesia) (facts only, no text copied)",
+      "url": "https://en.wikipedia.org/wiki/Hao_%28French_Polynesia%29",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "wpc",
+      "title": "Wikipedia: Caroline Island (facts only, no text copied)",
+      "url": "https://en.wikipedia.org/wiki/Caroline_Island",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "wpr",
+      "title": "Wikipedia: Rakahanga (facts only, no text copied)",
+      "url": "https://en.wikipedia.org/wiki/Rakahanga",
+      "licence": "CC BY-SA 4.0"
+    },
+    {
+      "id": "wikidata",
+      "title": "Wikidata, coordinate locations (P625)",
+      "url": "https://www.wikidata.org/",
+      "licence": "CC0 1.0"
+    }
+  ],
+  "legs": [
+    {
+      "id": "out",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "markham",
+      "waypoints": [
+        {
+          "lon": -77.139,
+          "lat": -12.052,
+          "basis": "gazetteer",
+          "place": "Callao",
+          "date": "1605-12-21",
+          "note": "Two ships and a launch sailed to look for a southern continent.",
+          "ref": "Leza, pilot's journal (Markham vol. 2), 21 December 1605",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -121.5,
+          "lat": -26,
+          "basis": "derived",
+          "place": "Furthest south",
+          "date": "1606-01-22",
+          "note": "Latitude from the pilot's journal. Longitude worked back from Ducie Island along the west-north-west course that followed; it was not measured.",
+          "ref": "Leza, pilot's journal (Markham vol. 2), 22-23 January"
+        },
+        {
+          "lon": -124.785,
+          "lat": -24.681,
+          "basis": "gazetteer",
+          "place": "Ducie Island (La Encarnación)",
+          "date": "1606-01-26",
+          "ref": "Leza, pilot's journal (Markham vol. 2), 26 January; identified by Markham",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -128.325,
+          "lat": -24.375,
+          "basis": "gazetteer",
+          "place": "Henderson Island (San Juan Bautista)",
+          "date": "1606-01-29",
+          "ref": "Leza, pilot's journal (Markham vol. 2), 29 January; identified by Markham",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -135.583,
+          "lat": -21.5,
+          "basis": "gazetteer",
+          "place": "Marutea (Santelmo)",
+          "date": "1606-02-04",
+          "ref": "Leza, pilot's journal (Markham vol. 2), early February; identified by Markham",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -136.583,
+          "lat": -21.383,
+          "basis": "gazetteer",
+          "place": "Actéon Group (Las Vírgenes)",
+          "date": "1606-02-05",
+          "ref": "Leza, pilot's journal (Markham vol. 2), 5 February; identified by Markham",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -140.737,
+          "lat": -18.312,
+          "basis": "shaping"
+        },
+        {
+          "lon": -140.883,
+          "lat": -18.233,
+          "basis": "gazetteer",
+          "place": "Hao",
+          "date": "1606-02-10",
+          "note": "Islanders welcomed the men who swam ashore; the Spanish later held a chief to get their own people back.",
+          "ref": "Leza, pilot's journal (Markham vol. 2), 10 February; identified in Wikipedia: Hao",
+          "source": "wph",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": -146.5,
+          "lat": -10.75,
+          "basis": "derived",
+          "place": "Turn to the west",
+          "date": "1606-02-18",
+          "note": "Latitude of 18 February, when the ships turned west. Longitude estimated from the daily runs towards Caroline Island; not measured.",
+          "ref": "Leza, pilot's journal (Markham vol. 2), 18-19 February"
+        },
+        {
+          "lon": -150.213,
+          "lat": -9.955,
+          "basis": "gazetteer",
+          "place": "Caroline Island (Island of Fish)",
+          "date": "1606-02-21",
+          "ref": "Leza, pilot's journal (Markham vol. 2), 21-22 February; identified in Wikipedia: Caroline Island",
+          "source": "wpc",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -161.083,
+          "lat": -10.033,
+          "basis": "gazetteer",
+          "place": "Rakahanga (Gente Hermosa)",
+          "date": "1606-03-02",
+          "note": "Torres landed with armed men, who shot islanders in a fight over water.",
+          "ref": "Leza, pilot's journal (Markham vol. 2), 1-3 March; identified in Wikipedia: Rakahanga; Torres to the King, Manila, 12 July 1607 (Markham vol. 2, p. 455-466)",
+          "source": "wpr",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 167.179,
+          "lat": -9.875,
+          "basis": "gazetteer",
+          "place": "Taumako",
+          "date": "1606-04-08",
+          "note": "Chief Tomai gave water and sailing knowledge; the Spanish took four islanders away against their will.",
+          "ref": "Leza, pilot's journal (Markham vol. 2), 8-18 April; Torres to the King, Manila, 12 July 1607 (Markham vol. 2, p. 455-466)",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 168.832,
+          "lat": -12.296,
+          "basis": "gazetteer",
+          "place": "Tikopia",
+          "date": "1606-04-22",
+          "ref": "Leza, pilot's journal (Markham vol. 2), 21-22 April; Torres to the King, Manila, 12 July 1607 (Markham vol. 2, p. 455-466)",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 168.038,
+          "lat": -14.464,
+          "basis": "gazetteer",
+          "place": "Mere Lava (San Marcos)",
+          "date": "1606-04-25",
+          "ref": "Leza, pilot's journal (Markham vol. 2), 25 April; identified by Markham",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 167.513,
+          "lat": -14.312,
+          "basis": "shaping"
+        },
+        {
+          "lon": 167.52,
+          "lat": -14.265,
+          "basis": "gazetteer",
+          "place": "Gaua (Santa María)",
+          "date": "1606-04-28",
+          "note": "The Spanish seized a chief and chained him; he broke the chain and swam ashore.",
+          "ref": "Leza, pilot's journal (Markham vol. 2), 26-28 April; identified by Markham",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 167.513,
+          "lat": -14.287,
+          "basis": "shaping"
+        },
+        {
+          "lon": 167.488,
+          "lat": -14.412,
+          "basis": "shaping"
+        },
+        {
+          "lon": 167.462,
+          "lat": -14.437,
+          "basis": "shaping"
+        },
+        {
+          "lon": 166.938,
+          "lat": -14.963,
+          "basis": "shaping"
+        },
+        {
+          "lon": 166.913,
+          "lat": -15.062,
+          "basis": "shaping"
+        },
+        {
+          "lon": 166.913,
+          "lat": -15.138,
+          "basis": "shaping"
+        },
+        {
+          "lon": 166.952,
+          "lat": -15.165,
+          "basis": "gazetteer",
+          "place": "Big Bay, Espiritu Santo",
+          "date": "1606-05-03",
+          "note": "Quirós proclaimed a city; his men killed a chief and others and carried off three boys.",
+          "ref": "Leza, pilot's journal (Markham vol. 2), 1-3 May; Torres to the King, Manila, 12 July 1607 (Markham vol. 2, p. 455-466). Point is Matantas, at the head of the bay.",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ]
+    },
+    {
+      "id": "quiros-north",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "markham",
+      "waypoints": [
+        {
+          "lon": 166.952,
+          "lat": -15.165,
+          "basis": "gazetteer",
+          "place": "Big Bay, Espiritu Santo",
+          "date": "1606-06-08",
+          "note": "Quirós was blown out of the bay and did not rejoin Torres; some accounts blame mutiny.",
+          "ref": "Leza, pilot's journal (Markham vol. 2), 8-12 June",
+          "source": "wpq",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 166.888,
+          "lat": -15.112,
+          "basis": "shaping"
+        },
+        {
+          "lon": 166.188,
+          "lat": -10.687,
+          "basis": "shaping"
+        },
+        {
+          "lon": 166,
+          "lat": -10.5,
+          "basis": "derived",
+          "date": "1606-06-21",
+          "note": "Latitude of Santa Cruz, reached on 21 June with no land in sight. Longitude assumed close to Espiritu Santo and the Santa Cruz group; not measured.",
+          "ref": "Leza, pilot's journal (Markham vol. 2), 21 June"
+        },
+        {
+          "lon": 172.826,
+          "lat": 3.168,
+          "basis": "gazetteer",
+          "place": "Butaritari (Buen Viaje)",
+          "date": "1606-07-08",
+          "ref": "Leza, pilot's journal (Markham vol. 2), 8 July; identified in Wikipedia: Pedro Fernandes de Queirós",
+          "source": "wpq",
+          "coordSource": "wikidata"
+        }
+      ],
+      "party": "Quirós"
+    },
+    {
+      "id": "quiros-east",
+      "mode": "sea",
+      "certainty": "conjectural",
+      "source": "markham",
+      "waypoints": [
+        {
+          "lon": 172.826,
+          "lat": 3.168,
+          "basis": "gazetteer",
+          "place": "Butaritari (Buen Viaje)",
+          "date": "1606-07-08",
+          "ref": "Leza, pilot's journal (Markham vol. 2), 8 July",
+          "source": "wpq",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 178,
+          "lat": 38,
+          "basis": "derived",
+          "place": "Turn to the east",
+          "date": "1606-08-19",
+          "note": "Latitude from the journal. Longitude estimated from the pilot's remark that the bay in Espiritu Santo then bore south by west; not measured.",
+          "ref": "Leza, pilot's journal (Markham vol. 2), 19 August and the closing note"
+        },
+        {
+          "lon": -167,
+          "lat": 38,
+          "basis": "derived",
+          "date": "1606-09-04",
+          "note": "Latitude from the journal. Longitude from the pilot's own reckoning of 700 leagues to the coast of New Spain; not measured.",
+          "ref": "Leza, pilot's journal (Markham vol. 2), 23 August to 5 September and the closing note"
+        },
+        {
+          "lon": -120.9,
+          "lat": 34,
+          "basis": "derived",
+          "place": "Off California",
+          "note": "Land sighted at 34° N, 5 or 6 leagues off. Longitude taken from the modern Californian coast.",
+          "ref": "Leza, pilot's journal (Markham vol. 2), September, land in 34° N"
+        }
+      ],
+      "party": "Quirós"
+    },
+    {
+      "id": "quiros-mexico",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "markham",
+      "waypoints": [
+        {
+          "lon": -120.9,
+          "lat": 34,
+          "basis": "derived",
+          "place": "Off California",
+          "note": "Latitude from the journal; longitude from the modern coast.",
+          "ref": "Leza, pilot's journal (Markham vol. 2), September"
+        },
+        {
+          "lon": -115.7,
+          "lat": 28.2,
+          "basis": "shaping"
+        },
+        {
+          "lon": -115.3,
+          "lat": 27.5,
+          "basis": "shaping"
+        },
+        {
+          "lon": -112.4,
+          "lat": 24.5,
+          "basis": "shaping"
+        },
+        {
+          "lon": -110.35,
+          "lat": 22.95,
+          "basis": "shaping"
+        },
+        {
+          "lon": -109.9,
+          "lat": 22.75,
+          "basis": "shaping"
+        },
+        {
+          "lon": -106.456,
+          "lat": 21.479,
+          "basis": "gazetteer",
+          "place": "Tres Marías islands",
+          "ref": "Leza, pilot's journal (Markham vol. 2), October, after the storm of the 11th",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -105.462,
+          "lat": 19.912,
+          "basis": "shaping"
+        },
+        {
+          "lon": -105.387,
+          "lat": 19.813,
+          "basis": "shaping"
+        },
+        {
+          "lon": -104.962,
+          "lat": 19.287,
+          "basis": "shaping"
+        },
+        {
+          "lon": -104.837,
+          "lat": 19.213,
+          "basis": "shaping"
+        },
+        {
+          "lon": -104.687,
+          "lat": 19.188,
+          "basis": "shaping"
+        },
+        {
+          "lon": -104.681,
+          "lat": 19.208,
+          "basis": "gazetteer",
+          "place": "Port of Navidad",
+          "date": "1606-10-20",
+          "ref": "Leza, pilot's journal (Markham vol. 2), 20 October",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -104.687,
+          "lat": 19.188,
+          "basis": "shaping"
+        },
+        {
+          "lon": -104.687,
+          "lat": 19.162,
+          "basis": "shaping"
+        },
+        {
+          "lon": -103.362,
+          "lat": 18.263,
+          "basis": "shaping"
+        },
+        {
+          "lon": -100.512,
+          "lat": 17.037,
+          "basis": "shaping"
+        },
+        {
+          "lon": -99.887,
+          "lat": 16.838,
+          "basis": "shaping"
+        },
+        {
+          "lon": -99.887,
+          "lat": 16.863,
+          "basis": "gazetteer",
+          "place": "Acapulco",
+          "date": "1606-11-23",
+          "note": "Quirós ended his voyage here and went on to lobby the king for another.",
+          "ref": "Leza, pilot's journal (Markham vol. 2), 15 November; arrival from Wikipedia: Pedro Fernandes de Queirós",
+          "source": "wpq",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ],
+      "party": "Quirós"
+    },
+    {
+      "id": "torres-guinea",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "markham",
+      "waypoints": [
+        {
+          "lon": 166.952,
+          "lat": -15.165,
+          "basis": "gazetteer",
+          "place": "Big Bay, Espiritu Santo",
+          "date": "1606-06-26",
+          "note": "Torres waited fifteen days, then carried on with the second ship and the launch.",
+          "ref": "Wikipedia: Luís Vaz de Torres; sailed 26 June 1606",
+          "source": "wpt",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 166.888,
+          "lat": -15.112,
+          "basis": "shaping"
+        },
+        {
+          "lon": 166.837,
+          "lat": -15.062,
+          "basis": "shaping"
+        },
+        {
+          "lon": 166.788,
+          "lat": -14.838,
+          "basis": "shaping"
+        },
+        {
+          "lon": 166.688,
+          "lat": -14.687,
+          "basis": "shaping"
+        },
+        {
+          "lon": 166.613,
+          "lat": -14.612,
+          "basis": "shaping"
+        },
+        {
+          "lon": 166.587,
+          "lat": -14.612,
+          "basis": "shaping"
+        },
+        {
+          "lon": 166.513,
+          "lat": -14.687,
+          "basis": "shaping"
+        },
+        {
+          "lon": 166.488,
+          "lat": -14.912,
+          "basis": "shaping"
+        },
+        {
+          "lon": 161,
+          "lat": -21,
+          "basis": "derived",
+          "place": "Furthest south",
+          "note": "Latitude from Torres's letter. Longitude worked out from the south-west course from Espiritu Santo; not measured.",
+          "ref": "Torres to the King, Manila, 12 July 1607 (Markham vol. 2, p. 455-466)"
+        },
+        {
+          "lon": 154.2,
+          "lat": -11.5,
+          "basis": "derived",
+          "place": "Approach to New Guinea",
+          "note": "Latitude from Torres's letter; longitude taken at the eastern end of the Louisiade Archipelago.",
+          "ref": "Torres to the King, Manila, 12 July 1607 (Markham vol. 2, p. 455-466)"
+        },
+        {
+          "lon": 153.462,
+          "lat": -11.437,
+          "basis": "shaping"
+        },
+        {
+          "lon": 153.433,
+          "lat": -11.5,
+          "basis": "gazetteer",
+          "place": "Tagula Island",
+          "date": "1606-07-14",
+          "ref": "Wikipedia: Luís Vaz de Torres; land sighted 14 July, after Prado's account",
+          "source": "wpt",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 153.462,
+          "lat": -11.437,
+          "basis": "shaping"
+        },
+        {
+          "lon": 153.462,
+          "lat": -11.412,
+          "basis": "shaping"
+        },
+        {
+          "lon": 153.288,
+          "lat": -11.312,
+          "basis": "shaping"
+        },
+        {
+          "lon": 153.163,
+          "lat": -11.287,
+          "basis": "shaping"
+        },
+        {
+          "lon": 151,
+          "lat": -10.617,
+          "basis": "gazetteer",
+          "place": "Basilaki, Milne Bay",
+          "date": "1606-07-18",
+          "ref": "Wikipedia: Luís Vaz de Torres; July 1606",
+          "source": "wpt",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 150.763,
+          "lat": -10.687,
+          "basis": "shaping"
+        },
+        {
+          "lon": 149.988,
+          "lat": -10.687,
+          "basis": "shaping"
+        },
+        {
+          "lon": 149.699,
+          "lat": -10.391,
+          "basis": "gazetteer",
+          "place": "Orangerie Bay",
+          "date": "1606-08-10",
+          "note": "They took possession for Spain; on this coast they captured twenty people, including women and children.",
+          "ref": "Wikipedia: Luís Vaz de Torres; 10 August 1606",
+          "source": "wpt",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 147.538,
+          "lat": -10.112,
+          "basis": "shaping"
+        },
+        {
+          "lon": 144.778,
+          "lat": -8.017,
+          "basis": "gazetteer",
+          "place": "Gulf of Papua",
+          "ref": "Wikipedia: Luís Vaz de Torres; the coast charted by Prado",
+          "source": "wpt",
+          "coordSource": "wikidata"
+        }
+      ],
+      "party": "Torres"
+    },
+    {
+      "id": "torres-strait",
+      "mode": "sea",
+      "certainty": "conjectural",
+      "source": "markham",
+      "waypoints": [
+        {
+          "lon": 144.778,
+          "lat": -8.017,
+          "basis": "gazetteer",
+          "place": "Gulf of Papua",
+          "ref": "Wikipedia: Luís Vaz de Torres; coast of the gulf",
+          "source": "wpt",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 142.289,
+          "lat": -10.784,
+          "basis": "gazetteer",
+          "place": "Torres Strait, near Cape York",
+          "date": "1606-10-02",
+          "note": "Shoals forced the ships south through the strait that now bears his name.",
+          "ref": "Torres to the King, Manila, 12 July 1607 (Markham vol. 2, p. 455-466): south-west to 11° S. The Endeavour Strait passage is Brett Hilder's proposal (Wikipedia); the exact channel is disputed.",
+          "source": "wpt",
+          "coordSource": "wikidata",
+          "stop": true
+        },
+        {
+          "lon": 142.288,
+          "lat": -10.662,
+          "basis": "shaping"
+        },
+        {
+          "lon": 142.238,
+          "lat": -10.588,
+          "basis": "shaping"
+        },
+        {
+          "lon": 138.837,
+          "lat": -8.187,
+          "basis": "shaping"
+        },
+        {
+          "lon": 138.837,
+          "lat": -8.088,
+          "basis": "shaping"
+        },
+        {
+          "lon": 139.013,
+          "lat": -7.713,
+          "basis": "shaping"
+        },
+        {
+          "lon": 139.013,
+          "lat": -7.612,
+          "basis": "shaping"
+        },
+        {
+          "lon": 138.888,
+          "lat": -7.463,
+          "basis": "shaping"
+        },
+        {
+          "lon": 138.438,
+          "lat": -6.888,
+          "basis": "shaping"
+        },
+        {
+          "lon": 137.3,
+          "lat": -5.2,
+          "basis": "derived",
+          "place": "South-west New Guinea",
+          "note": "Latitude from Torres's letter, ten leagues off the coast; longitude from the modern coast.",
+          "ref": "Torres to the King, Manila, 12 July 1607 (Markham vol. 2, p. 455-466)"
+        }
+      ],
+      "party": "Torres"
+    },
+    {
+      "id": "torres-manila",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "markham",
+      "waypoints": [
+        {
+          "lon": 137.3,
+          "lat": -5.2,
+          "basis": "derived",
+          "place": "South-west New Guinea",
+          "note": "Latitude from Torres's letter; longitude from the modern coast.",
+          "ref": "Torres to the King, Manila, 12 July 1607 (Markham vol. 2, p. 455-466)"
+        },
+        {
+          "lon": 132.5,
+          "lat": -4.2,
+          "basis": "derived",
+          "place": "West New Guinea",
+          "note": "Latitude from the letter, a coast running east and west; longitude from the modern coast.",
+          "ref": "Torres to the King, Manila, 12 July 1607 (Markham vol. 2, p. 455-466)"
+        },
+        {
+          "lon": 130.363,
+          "lat": -1.662,
+          "basis": "shaping"
+        },
+        {
+          "lon": 130.238,
+          "lat": -1.662,
+          "basis": "shaping"
+        },
+        {
+          "lon": 130.113,
+          "lat": -1.687,
+          "basis": "shaping"
+        },
+        {
+          "lon": 130.087,
+          "lat": -1.713,
+          "basis": "shaping"
+        },
+        {
+          "lon": 130.138,
+          "lat": -1.87,
+          "basis": "gazetteer",
+          "place": "Misool",
+          "ref": "Wikipedia: Luís Vaz de Torres; north of Ceram and Misool, after 27 October",
+          "source": "wpt",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 130.063,
+          "lat": -1.713,
+          "basis": "shaping"
+        },
+        {
+          "lon": 127.413,
+          "lat": -0.787,
+          "basis": "shaping"
+        },
+        {
+          "lon": 127.438,
+          "lat": -0.662,
+          "basis": "shaping"
+        },
+        {
+          "lon": 127.515,
+          "lat": -0.615,
+          "basis": "gazetteer",
+          "place": "Bacan",
+          "ref": "Torres to the King, Manila, 12 July 1607 (Markham vol. 2, p. 455-466)",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 127.413,
+          "lat": -0.638,
+          "basis": "shaping"
+        },
+        {
+          "lon": 127.288,
+          "lat": -0.513,
+          "basis": "shaping"
+        },
+        {
+          "lon": 127.288,
+          "lat": -0.362,
+          "basis": "shaping"
+        },
+        {
+          "lon": 127.337,
+          "lat": -0.287,
+          "basis": "shaping"
+        },
+        {
+          "lon": 127.337,
+          "lat": 0.737,
+          "basis": "shaping"
+        },
+        {
+          "lon": 127.363,
+          "lat": 0.763,
+          "basis": "shaping"
+        },
+        {
+          "lon": 127.367,
+          "lat": 0.783,
+          "basis": "gazetteer",
+          "place": "Ternate",
+          "date": "1607-01",
+          "note": "Left the launch and about twenty men for service against local rebels.",
+          "ref": "Torres to the King, Manila, 12 July 1607 (Markham vol. 2, p. 455-466); Wikipedia: Luís Vaz de Torres; arrived early January 1607",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 127.387,
+          "lat": 0.838,
+          "basis": "shaping"
+        },
+        {
+          "lon": 122.063,
+          "lat": 6.888,
+          "basis": "shaping"
+        },
+        {
+          "lon": 122.038,
+          "lat": 6.888,
+          "basis": "shaping"
+        },
+        {
+          "lon": 121.962,
+          "lat": 6.938,
+          "basis": "shaping"
+        },
+        {
+          "lon": 121.913,
+          "lat": 6.987,
+          "basis": "shaping"
+        },
+        {
+          "lon": 121.887,
+          "lat": 7.063,
+          "basis": "shaping"
+        },
+        {
+          "lon": 121.512,
+          "lat": 13.338,
+          "basis": "shaping"
+        },
+        {
+          "lon": 120.587,
+          "lat": 13.862,
+          "basis": "shaping"
+        },
+        {
+          "lon": 120.587,
+          "lat": 14.313,
+          "basis": "shaping"
+        },
+        {
+          "lon": 120.913,
+          "lat": 14.638,
+          "basis": "shaping"
+        },
+        {
+          "lon": 120.938,
+          "lat": 14.638,
+          "basis": "shaping"
+        },
+        {
+          "lon": 120.962,
+          "lat": 14.612,
+          "basis": "shaping"
+        },
+        {
+          "lon": 120.977,
+          "lat": 14.596,
+          "basis": "gazetteer",
+          "place": "Manila",
+          "date": "1607-05-22",
+          "note": "Torres reported to the king; nothing more is known of him after 1608.",
+          "ref": "Wikipedia: Luís Vaz de Torres; arrived 22 May 1607",
+          "source": "wpt",
+          "coordSource": "wikidata",
+          "stop": true
+        }
+      ],
+      "party": "Torres"
+    }
+  ]
+}
