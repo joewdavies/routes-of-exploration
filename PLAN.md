@@ -100,7 +100,9 @@ Licence), river legs follow Natural Earth (`scripts/river-route.ts`), the rest p
   drawn north of Greenland, Cook 2 without Ascension and Fernando de Noronha, Niebuhr without Iceland, Drake and Beagle round Tierra del Fuego
   (the Narrows are closed on our coast; their shaping points are set by hand, so do not remove them). Islands only sighted from afar are left out.
   Then Bougainville and Bellingshausen were read in full (he went up New Ireland's east coast, not the west; Pentecost was only seen), and
-  Malaspina's tables to Sydney and home were typed in from the page images, which are clear where the text layer is not. A few of his other months still have 700 to 1,400 km gaps.
+  Malaspina's tables to Sydney and home were typed in from the page images, which are clear where the text layer is not.
+  His whole table is now in. Vancouver (inside passages, Cook Inlet; early-1795 log longitudes were dead reckoning, moved to the chronometer),
+  D'Urville and Cook's third voyage (log longitudes off Ireland moved to fit the landfall) were searched by keyword, not read page by page.
 - **Still thin, no usable fuller source:** Hōkūleʻa, Przhevalsky (18 latitudes taken, not printed; both Gobi crossings unnamed), Bougainville, Amundsen's march (no printed longitudes), Hanno, Dias, Leif Erikson,
   Nearchus, Zhang Qian, Hasekura. Scott's sledge positions are printed in Simpson 1923, in UK copyright until 2035: not used.
 

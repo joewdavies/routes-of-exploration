@@ -120,6 +120,19 @@
           "stop": true
         },
         {
+          "lon": -5.213,
+          "lat": 49.988,
+          "basis": "shaping"
+        },
+        {
+          "lon": -6.183,
+          "lat": 49.892,
+          "basis": "logged",
+          "date": "1776-07-16",
+          "ref": "Kerr, Voyages, vol. 15, July 1776",
+          "source": "k15"
+        },
+        {
           "lon": -8.383,
           "lat": 44.1,
           "basis": "logged",
@@ -187,20 +200,55 @@
           "basis": "shaping"
         },
         {
-          "lon": -23.162,
-          "lat": 15.787,
+          "lon": -22.983,
+          "lat": 16.338,
+          "basis": "derived",
+          "date": "1776-08-10",
+          "ref": "Kerr, Voyages, vol. 15, August 1776",
+          "source": "k15",
+          "note": "The book has the north end of Boa Vista bearing south, a little more than a league off"
+        },
+        {
+          "lon": -22.637,
+          "lat": 16.213,
           "basis": "shaping"
         },
         {
-          "lon": -23.437,
-          "lat": 14.963,
+          "lon": -22.55,
+          "lat": 16.1,
           "basis": "shaping"
         },
         {
-          "lon": -23.5,
-          "lat": 14.89,
+          "lon": -22.9,
+          "lat": 15.6,
+          "basis": "shaping"
+        },
+        {
+          "lon": -23.213,
+          "lat": 15.338,
+          "basis": "shaping"
+        },
+        {
+          "lon": -23.412,
+          "lat": 15.138,
+          "basis": "shaping"
+        },
+        {
+          "lon": -23.412,
+          "lat": 14.987,
+          "basis": "shaping"
+        },
+        {
+          "lon": -23.512,
+          "lat": 14.888,
+          "basis": "shaping"
+        },
+        {
+          "lon": -23.8,
+          "lat": 14.892,
           "basis": "logged",
-          "ref": "Kerr, vol. 15, journal for August 1776, off the Cape Verde islands"
+          "ref": "Kerr, vol. 15, journal for August 1776, off the Cape Verde islands",
+          "date": "1776-08-13"
         },
         {
           "lon": -24,
@@ -351,6 +399,14 @@
           "source": "log"
         },
         {
+          "lon": 37.95,
+          "lat": -46.775,
+          "basis": "logged",
+          "date": "1776-12-12",
+          "ref": "Kerr, Voyages, vol. 15, December 1776",
+          "source": "k15"
+        },
+        {
           "lon": 40.6,
           "lat": -47.25,
           "basis": "logged",
@@ -399,6 +455,14 @@
           "source": "log"
         },
         {
+          "lon": 65,
+          "lat": -48.45,
+          "basis": "logged",
+          "date": "1776-12-21",
+          "ref": "Kerr, Voyages, vol. 15, December 1776",
+          "source": "k15"
+        },
+        {
           "lon": 65.74,
           "lat": -48.45,
           "basis": "logged",
@@ -423,64 +487,53 @@
           "source": "log"
         },
         {
-          "lon": 69.113,
-          "lat": -48.687,
+          "lon": 69.012,
+          "lat": -48.662,
           "basis": "shaping"
         },
         {
-          "lon": 69.163,
-          "lat": -48.787,
-          "basis": "shaping"
-        },
-        {
-          "lon": 69.137,
-          "lat": -49.012,
-          "basis": "shaping"
-        },
-        {
-          "lon": 69.163,
-          "lat": -49.087,
-          "basis": "shaping"
-        },
-        {
-          "lon": 69.163,
-          "lat": -49.112,
-          "basis": "shaping"
-        },
-        {
-          "lon": 69.15,
-          "lat": -49.25,
+          "lon": 69.021,
+          "lat": -48.678,
           "basis": "gazetteer",
-          "place": "Kerguelen Islands",
           "date": "1776-12-25",
-          "ref": "Third voyage of James Cook, December 1776",
-          "source": "wpc",
+          "ref": "Kerr, Voyages, vol. 15, December 1776",
+          "source": "k15",
+          "place": "Christmas Harbour, Kerguelen",
           "coordSource": "wikidata"
         },
         {
-          "lon": 69.188,
-          "lat": -49.087,
+          "lon": 69.088,
+          "lat": -48.662,
           "basis": "shaping"
         },
         {
-          "lon": 69.288,
-          "lat": -49.087,
+          "lon": 69.637,
+          "lat": -48.987,
           "basis": "shaping"
         },
         {
-          "lon": 69.338,
-          "lat": -49.062,
-          "basis": "shaping"
+          "lon": 69.617,
+          "lat": -49.05,
+          "basis": "logged",
+          "date": "1776-12-29",
+          "ref": "Kerr, Voyages, vol. 15, December 1776",
+          "source": "k15"
         },
         {
-          "lon": 69.363,
+          "lon": 70.463,
           "lat": -49.037,
           "basis": "shaping"
         },
         {
-          "lon": 69.588,
-          "lat": -48.937,
-          "basis": "shaping"
+          "lon": 70.67,
+          "lat": -49.103,
+          "basis": "derived",
+          "date": "1776-12-30",
+          "ref": "Kerr, Voyages, vol. 15, December 1776",
+          "source": "k15",
+          "place": "Off Cape Digby",
+          "coordSource": "wikidata",
+          "note": "The book has Cape Digby bearing west, two leagues off"
         },
         {
           "lon": 71.07,
@@ -635,6 +688,14 @@
           "source": "log"
         },
         {
+          "lon": 141.833,
+          "lat": -43.45,
+          "basis": "logged",
+          "date": "1777-01-22",
+          "ref": "Kerr, Voyages, vol. 15, January 1777",
+          "source": "k15"
+        },
+        {
           "lon": 144.6,
           "lat": -43.69,
           "basis": "logged",
@@ -764,9 +825,14 @@
           "source": "log"
         },
         {
-          "lon": 173.988,
-          "lat": -40.737,
-          "basis": "shaping"
+          "lon": 173.998,
+          "lat": -40.671,
+          "basis": "gazetteer",
+          "date": "1777-02-11",
+          "ref": "Kerr, Voyages, vol. 15, February 1777",
+          "source": "k15",
+          "place": "Stephens Island",
+          "coordSource": "wikidata"
         },
         {
           "lon": 174.313,
@@ -780,27 +846,12 @@
         },
         {
           "lon": 174.263,
-          "lat": -41.112,
+          "lat": -41.087,
           "basis": "shaping"
         },
         {
-          "lon": 174.138,
-          "lat": -41.237,
-          "basis": "shaping"
-        },
-        {
-          "lon": 174.063,
-          "lat": -41.237,
-          "basis": "shaping"
-        },
-        {
-          "lon": 174.038,
-          "lat": -41.237,
-          "basis": "shaping"
-        },
-        {
-          "lon": 174.016,
-          "lat": -41.25,
+          "lon": 174.239,
+          "lat": -41.093,
           "basis": "gazetteer",
           "place": "Queen Charlotte Sound",
           "date": "1777-02-12",
@@ -809,21 +860,6 @@
           "source": "wpc",
           "coordSource": "wikidata",
           "stop": true
-        },
-        {
-          "lon": 174.188,
-          "lat": -41.212,
-          "basis": "shaping"
-        },
-        {
-          "lon": 174.263,
-          "lat": -41.137,
-          "basis": "shaping"
-        },
-        {
-          "lon": 174.288,
-          "lat": -41.112,
-          "basis": "shaping"
         },
         {
           "lon": 174.33,
@@ -1052,13 +1088,13 @@
           "source": "log"
         },
         {
-          "lon": -157.923,
+          "lon": -158,
           "lat": -21.921,
-          "basis": "gazetteer",
+          "basis": "derived",
           "place": "Mangaia",
-          "date": "1777-03-29",
+          "date": "1777-03-30",
           "ref": "Kerr, vol. 15, journal for March 1777",
-          "coordSource": "wikidata"
+          "note": "The book has the ships off the west side of the island"
         },
         {
           "lon": -158.47,
@@ -1083,6 +1119,16 @@
           "place": "Atiu",
           "date": "1777-04-03",
           "ref": "Kerr, vol. 15, journal for April 1777",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -158.283,
+          "lat": -19.8,
+          "basis": "gazetteer",
+          "date": "1777-04-04",
+          "ref": "Kerr, Voyages, vol. 15, April 1777",
+          "source": "k15",
+          "place": "Takutea",
           "coordSource": "wikidata"
         },
         {
@@ -1126,6 +1172,14 @@
           "source": "log"
         },
         {
+          "lon": -161.6,
+          "lat": -18.633,
+          "basis": "logged",
+          "date": "1777-04-10",
+          "ref": "Kerr, Voyages, vol. 15, April 1777",
+          "source": "k15"
+        },
+        {
           "lon": -162.78,
           "lat": -18.34,
           "basis": "logged",
@@ -1142,12 +1196,14 @@
           "source": "log"
         },
         {
-          "lon": -163.5,
-          "lat": -18.16,
-          "basis": "logged",
+          "lon": -163.167,
+          "lat": -18.067,
+          "basis": "gazetteer",
           "date": "1777-04-14",
-          "ref": "Noon position in the transcribed log",
-          "source": "log"
+          "ref": "Kerr, Voyages, vol. 15, April 1777",
+          "source": "k15",
+          "place": "Palmerston Atoll",
+          "coordSource": "wikidata"
         },
         {
           "lon": -163.5,
@@ -1222,6 +1278,16 @@
           "source": "log"
         },
         {
+          "lon": -174.709,
+          "lat": -20.329,
+          "basis": "gazetteer",
+          "date": "1777-04-28",
+          "ref": "Kerr, Voyages, vol. 15, April 1777",
+          "source": "k15",
+          "place": "Mango",
+          "coordSource": "wikidata"
+        },
+        {
           "lon": -175.03,
           "lat": -20.44,
           "basis": "logged",
@@ -1241,68 +1307,74 @@
           "stop": true
         },
         {
-          "lon": -175.03,
-          "lat": -20.14,
-          "basis": "logged",
-          "date": "1777-05-05",
-          "ref": "Noon position in the transcribed log",
-          "source": "log"
+          "lon": -174.8,
+          "lat": -19.95,
+          "basis": "gazetteer",
+          "date": "1777-05-14",
+          "ref": "Kerr, Voyages, vol. 15, May 1777",
+          "source": "k15",
+          "place": "Kotu",
+          "coordSource": "wikidata"
         },
         {
-          "lon": -175.12,
-          "lat": -19.85,
-          "basis": "logged",
-          "date": "1777-05-16",
-          "ref": "Noon position in the transcribed log",
-          "source": "log"
+          "lon": -174.719,
+          "lat": -19.812,
+          "basis": "gazetteer",
+          "date": "1777-05-15",
+          "ref": "Kerr, Voyages, vol. 15, May 1777",
+          "source": "k15",
+          "place": "Fotuha'a",
+          "coordSource": "wikidata"
         },
         {
-          "lon": -174.95,
-          "lat": -19.67,
-          "basis": "logged",
+          "lon": -174.367,
+          "lat": -19.833,
+          "basis": "gazetteer",
           "date": "1777-05-17",
-          "ref": "Noon position in the transcribed log",
-          "source": "log"
+          "ref": "Kerr, Voyages, vol. 15, May 1777",
+          "source": "k15",
+          "place": "Lifuka",
+          "coordSource": "wikidata"
         },
         {
-          "lon": -174.5,
-          "lat": -19.7,
-          "basis": "logged",
-          "date": "1777-05-18",
-          "ref": "Noon position in the transcribed log",
-          "source": "log"
+          "lon": -174.404,
+          "lat": -19.849,
+          "basis": "gazetteer",
+          "date": "1777-05-26",
+          "ref": "Kerr, Voyages, vol. 15, May 1777",
+          "source": "k15",
+          "place": "Uoleva",
+          "coordSource": "wikidata"
         },
         {
-          "lon": -175.33,
-          "lat": -20,
-          "basis": "logged",
+          "lon": -174.552,
+          "lat": -19.826,
+          "basis": "gazetteer",
+          "date": "1777-05-30",
+          "ref": "Kerr, Voyages, vol. 15, May 1777",
+          "source": "k15",
+          "place": "Lofanga",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -174.8,
+          "lat": -19.95,
+          "basis": "gazetteer",
           "date": "1777-06-01",
-          "ref": "Noon position in the transcribed log",
-          "source": "log"
+          "ref": "Kerr, Voyages, vol. 15, June 1777",
+          "source": "k15",
+          "place": "Kotu",
+          "coordSource": "wikidata"
         },
         {
-          "lon": -174.97,
-          "lat": -19.88,
-          "basis": "logged",
-          "date": "1777-06-02",
-          "ref": "Noon position in the transcribed log",
-          "source": "log"
-        },
-        {
-          "lon": -175.17,
-          "lat": -20.03,
-          "basis": "logged",
+          "lon": -174.8,
+          "lat": -20.25,
+          "basis": "gazetteer",
           "date": "1777-06-05",
-          "ref": "Noon position in the transcribed log",
-          "source": "log"
-        },
-        {
-          "lon": -174.98,
-          "lat": -20.13,
-          "basis": "logged",
-          "date": "1777-06-06",
-          "ref": "Noon position in the transcribed log",
-          "source": "log"
+          "ref": "Kerr, Voyages, vol. 15, June 1777",
+          "source": "k15",
+          "place": "Nomuka",
+          "coordSource": "wikidata"
         },
         {
           "lon": -175.1,
@@ -1313,32 +1385,43 @@
           "source": "log"
         },
         {
-          "lon": -175.062,
-          "lat": -21.187,
-          "basis": "shaping"
-        },
-        {
-          "lon": -175.112,
-          "lat": -21.237,
-          "basis": "shaping"
-        },
-        {
-          "lon": -175.137,
-          "lat": -21.237,
-          "basis": "shaping"
-        },
-        {
-          "lon": -175.153,
-          "lat": -21.211,
+          "lon": -175.158,
+          "lat": -21.125,
           "basis": "gazetteer",
-          "place": "Tongatapu",
           "date": "1777-06-10",
-          "ref": "Kerr, vol. 15, journal for June 1777",
+          "ref": "Kerr, Voyages, vol. 15, June 1777",
+          "source": "k15",
+          "place": "Pangaimotu, Tongatapu",
           "coordSource": "wikidata"
         },
         {
-          "lon": -175.137,
-          "lat": -21.237,
+          "lon": -175.087,
+          "lat": -21.088,
+          "basis": "shaping"
+        },
+        {
+          "lon": -175.037,
+          "lat": -21.138,
+          "basis": "shaping"
+        },
+        {
+          "lon": -174.95,
+          "lat": -21.333,
+          "basis": "gazetteer",
+          "date": "1777-07-12",
+          "ref": "Kerr, Voyages, vol. 15, July 1777",
+          "source": "k15",
+          "place": "'Ohonua, 'Eua",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -174.912,
+          "lat": -21.362,
+          "basis": "shaping"
+        },
+        {
+          "lon": -174.887,
+          "lat": -21.388,
           "basis": "shaping"
         },
         {
@@ -1359,11 +1442,11 @@
         },
         {
           "lon": -173.52,
-          "lat": -22.47,
+          "lat": -22.958,
           "basis": "logged",
           "date": "1777-07-21",
-          "ref": "Noon position in the transcribed log",
-          "source": "log"
+          "ref": "Kerr, Voyages, vol. 16, July 1777",
+          "source": "k16"
         },
         {
           "lon": -172.3,
@@ -1414,6 +1497,14 @@
           "source": "log"
         },
         {
+          "lon": -161.617,
+          "lat": -28.1,
+          "basis": "logged",
+          "date": "1777-07-30",
+          "ref": "Kerr, Voyages, vol. 16, July 1777",
+          "source": "k16"
+        },
+        {
           "lon": -159.32,
           "lat": -27.97,
           "basis": "logged",
@@ -1462,13 +1553,13 @@
           "source": "log"
         },
         {
-          "lon": -149.48,
-          "lat": -23.37,
-          "basis": "gazetteer",
+          "lon": -149.56,
+          "lat": -23.31,
+          "basis": "derived",
           "place": "Tubuai",
-          "date": "1777-08-08",
+          "date": "1777-08-09",
           "ref": "Kerr, vol. 15, journal for August 1777",
-          "coordSource": "wikidata"
+          "note": "The book has the ships off the north-west side of the island"
         },
         {
           "lon": -148.65,
@@ -1487,22 +1578,13 @@
           "source": "log"
         },
         {
-          "lon": -149.237,
-          "lat": -17.888,
-          "basis": "shaping"
-        },
-        {
-          "lon": -149.462,
-          "lat": -17.737,
-          "basis": "shaping"
-        },
-        {
-          "lon": -149.467,
-          "lat": -17.667,
+          "lon": -149.17,
+          "lat": -17.75,
           "basis": "gazetteer",
-          "place": "Tahiti",
-          "date": "1777-08-12",
-          "ref": "Kerr, vol. 15, journal for August 1777",
+          "date": "1777-08-13",
+          "ref": "Kerr, Voyages, vol. 16, August 1777",
+          "source": "k16",
+          "place": "Vaitepiha Bay, Tahiti",
           "coordSource": "wikidata"
         }
       ]
@@ -1514,56 +1596,77 @@
       "source": "wpc",
       "waypoints": [
         {
-          "lon": -149.467,
-          "lat": -17.667,
+          "lon": -149.17,
+          "lat": -17.75,
           "basis": "gazetteer",
-          "place": "Tahiti",
-          "date": "1777-08-26",
-          "ref": "Third voyage of James Cook, August 1777",
+          "date": "1777-08-23",
+          "ref": "Kerr, Voyages, vol. 16, August 1777",
+          "source": "k16",
+          "place": "Vaitepiha Bay, Tahiti",
           "coordSource": "wikidata"
         },
         {
-          "lon": -149.512,
-          "lat": -17.763,
-          "basis": "shaping"
-        },
-        {
-          "lon": -149.687,
+          "lon": -149.162,
           "lat": -17.713,
           "basis": "shaping"
         },
         {
-          "lon": -149.812,
-          "lat": -17.588,
+          "lon": -149.387,
+          "lat": -17.487,
           "basis": "shaping"
         },
         {
-          "lon": -149.837,
-          "lat": -17.562,
+          "lon": -149.437,
+          "lat": -17.463,
           "basis": "shaping"
         },
         {
-          "lon": -149.835,
-          "lat": -17.535,
+          "lon": -149.462,
+          "lat": -17.463,
+          "basis": "shaping"
+        },
+        {
+          "lon": -149.494,
+          "lat": -17.496,
+          "basis": "gazetteer",
+          "date": "1777-08-23",
+          "ref": "Kerr, Voyages, vol. 16, August 1777",
+          "source": "k16",
+          "place": "Matavai Bay, Tahiti",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -149.887,
+          "lat": -17.437,
+          "basis": "shaping"
+        },
+        {
+          "lon": -149.912,
+          "lat": -17.463,
+          "basis": "shaping"
+        },
+        {
+          "lon": -149.912,
+          "lat": -17.513,
+          "basis": "shaping"
+        },
+        {
+          "lon": -149.856,
+          "lat": -17.504,
           "basis": "gazetteer",
           "place": "Moorea",
-          "date": "1777-10",
+          "date": "1777-09-30",
           "note": "Cook had houses and canoes burned across the island to force the return of a goat.",
           "ref": "Third voyage of James Cook, Cook's raid over a stolen goat",
           "coordSource": "wikidata",
           "stop": true
         },
         {
-          "lon": -149.887,
-          "lat": -17.588,
-          "basis": "shaping"
-        },
-        {
           "lon": -151.033,
           "lat": -16.733,
           "basis": "gazetteer",
           "place": "Huahine",
-          "date": "1777-11-02",
+          "date": "1777-10-12",
           "note": "Mai was left here with a house, a garden and animals, and the two Māori stayed with him.",
           "ref": "Kerr, vol. 16, journal for 2 November 1777",
           "source": "k16",
@@ -1852,6 +1955,14 @@
           "source": "log"
         },
         {
+          "lon": -159.317,
+          "lat": 21.2,
+          "basis": "logged",
+          "date": "1778-01-18",
+          "ref": "Kerr, Voyages, vol. 16, January 1778",
+          "source": "k16"
+        },
+        {
           "lon": -159.687,
           "lat": 21.963,
           "basis": "shaping"
@@ -2072,6 +2183,14 @@
           "source": "log"
         },
         {
+          "lon": -132,
+          "lat": 44.817,
+          "basis": "logged",
+          "date": "1778-03-01",
+          "ref": "Kerr, Voyages, vol. 16, March 1778",
+          "source": "k16"
+        },
+        {
           "lon": -131.18,
           "lat": 44.87,
           "basis": "logged",
@@ -2269,27 +2388,19 @@
           "stop": true
         },
         {
-          "lon": -126.612,
-          "lat": 49.713,
-          "basis": "shaping"
+          "lon": -126.53,
+          "lat": 49.606,
+          "basis": "gazetteer",
+          "date": "1778-03-31",
+          "ref": "Kerr, Voyages, vol. 16, March 1778",
+          "source": "k16",
+          "place": "Resolution Cove, Nootka Sound",
+          "coordSource": "wikidata"
         },
         {
-          "lon": -126.612,
-          "lat": 49.637,
-          "basis": "shaping"
-        },
-        {
-          "lon": -126.662,
+          "lon": -126.712,
           "lat": 49.588,
           "basis": "shaping"
-        },
-        {
-          "lon": -127.12,
-          "lat": 49.5,
-          "basis": "logged",
-          "date": "1778-04-06",
-          "ref": "Noon position in the transcribed log",
-          "source": "log"
         },
         {
           "lon": -130.57,
@@ -2372,6 +2483,14 @@
           "source": "log"
         },
         {
+          "lon": -143,
+          "lat": 59.5,
+          "basis": "logged",
+          "date": "1778-05-09",
+          "ref": "Kerr, Voyages, vol. 16, May 1778",
+          "source": "k16"
+        },
+        {
           "lon": -143.68,
           "lat": 59.86,
           "basis": "logged",
@@ -2381,8 +2500,13 @@
         },
         {
           "lon": -144.587,
-          "lat": 59.813,
-          "basis": "shaping"
+          "lat": 59.807,
+          "basis": "gazetteer",
+          "date": "1778-05-11",
+          "ref": "Kerr, Voyages, vol. 16, May 1778",
+          "source": "k16",
+          "place": "Cape St Elias",
+          "coordSource": "wikidata"
         },
         {
           "lon": -144.72,
@@ -2401,86 +2525,33 @@
           "source": "log"
         },
         {
-          "lon": -147.168,
-          "lat": 60.615,
+          "lon": -146.642,
+          "lat": 60.235,
           "basis": "gazetteer",
-          "place": "Prince William Sound",
           "date": "1778-05-12",
-          "ref": "Third voyage of James Cook, May 1778",
+          "ref": "Kerr, Voyages, vol. 16, May 1778",
+          "source": "k16",
+          "place": "Cape Hinchinbrook",
           "coordSource": "wikidata"
         },
         {
-          "lon": -148.44,
-          "lat": 60.81,
-          "basis": "logged",
-          "date": "1778-05-14",
-          "ref": "Noon position in the transcribed log",
-          "source": "log"
-        },
-        {
-          "lon": -148.262,
-          "lat": 60.713,
+          "lon": -146.737,
+          "lat": 60.387,
           "basis": "shaping"
         },
         {
-          "lon": -148.237,
-          "lat": 60.662,
-          "basis": "shaping"
+          "lon": -146.641,
+          "lat": 60.732,
+          "basis": "gazetteer",
+          "date": "1778-05-13",
+          "ref": "Kerr, Voyages, vol. 16, May 1778",
+          "source": "k16",
+          "place": "Snug Corner Cove, Prince William Sound",
+          "coordSource": "wikidata"
         },
         {
-          "lon": -148.237,
-          "lat": 60.563,
-          "basis": "shaping"
-        },
-        {
-          "lon": -148.18,
-          "lat": 60.57,
-          "basis": "logged",
-          "date": "1778-05-16",
-          "ref": "Noon position in the transcribed log",
-          "source": "log"
-        },
-        {
-          "lon": -148.187,
-          "lat": 60.588,
-          "basis": "shaping"
-        },
-        {
-          "lon": -148.087,
-          "lat": 60.838,
-          "basis": "shaping"
-        },
-        {
-          "lon": -148.06,
-          "lat": 60.84,
-          "basis": "logged",
-          "date": "1778-05-17",
-          "ref": "Noon position in the transcribed log",
-          "source": "log"
-        },
-        {
-          "lon": -148.087,
-          "lat": 60.813,
-          "basis": "shaping"
-        },
-        {
-          "lon": -147.912,
-          "lat": 60.412,
-          "basis": "shaping"
-        },
-        {
-          "lon": -147.912,
-          "lat": 60.238,
-          "basis": "shaping"
-        },
-        {
-          "lon": -147.887,
-          "lat": 60.213,
-          "basis": "shaping"
-        },
-        {
-          "lon": -147.837,
-          "lat": 60.213,
+          "lon": -147.787,
+          "lat": 60.188,
           "basis": "shaping"
         },
         {
@@ -2562,15 +2633,6 @@
           "source": "log"
         },
         {
-          "lon": -153.186,
-          "lat": 58.942,
-          "basis": "gazetteer",
-          "place": "Cook Inlet",
-          "date": "1778-05-28",
-          "ref": "Third voyage of James Cook, May 1778",
-          "coordSource": "wikidata"
-        },
-        {
           "lon": -152.75,
           "lat": 59.87,
           "basis": "logged",
@@ -2609,7 +2671,8 @@
           "basis": "logged",
           "date": "1778-05-31",
           "ref": "Noon position in the transcribed log",
-          "source": "log"
+          "source": "log",
+          "place": "Head of Cook Inlet"
         },
         {
           "lon": -151.312,
@@ -2710,26 +2773,19 @@
           "source": "log"
         },
         {
-          "lon": -153.337,
-          "lat": 56.988,
-          "basis": "shaping"
-        },
-        {
-          "lon": -153.58,
-          "lat": 57.07,
-          "basis": "logged",
+          "lon": -152.788,
+          "lat": 57.152,
+          "basis": "derived",
           "date": "1778-06-12",
-          "ref": "Noon position in the transcribed log",
-          "source": "log"
+          "ref": "Kerr, Voyages, vol. 16, June 1778",
+          "source": "k16",
+          "place": "Off Cape Barnabas",
+          "coordSource": "wikidata",
+          "note": "The book has the ships about three miles off the cape"
         },
         {
-          "lon": -153.612,
-          "lat": 56.963,
-          "basis": "shaping"
-        },
-        {
-          "lon": -153.762,
-          "lat": 56.813,
+          "lon": -153.112,
+          "lat": 57.063,
           "basis": "shaping"
         },
         {
@@ -2772,12 +2828,12 @@
           "source": "log"
         },
         {
-          "lon": -158.5,
-          "lat": 55.82,
+          "lon": -158.25,
+          "lat": 56.15,
           "basis": "logged",
           "date": "1778-06-16",
-          "ref": "Noon position in the transcribed log",
-          "source": "log"
+          "ref": "Kerr, Voyages, vol. 16, June 1778",
+          "source": "k16"
         },
         {
           "lon": -157.8,
@@ -2879,11 +2935,6 @@
         {
           "lon": -166.412,
           "lat": 54.012,
-          "basis": "shaping"
-        },
-        {
-          "lon": -166.537,
-          "lat": 53.912,
           "basis": "shaping"
         },
         {
@@ -3088,6 +3139,16 @@
           "source": "log"
         },
         {
+          "lon": -166.203,
+          "lat": 64.485,
+          "basis": "gazetteer",
+          "date": "1778-08-05",
+          "ref": "Kerr, Voyages, vol. 16, August 1778",
+          "source": "k16",
+          "place": "Sledge Island",
+          "coordSource": "wikidata"
+        },
+        {
           "lon": -166.67,
           "lat": 64.5,
           "basis": "logged",
@@ -3110,6 +3171,16 @@
           "date": "1778-08-07",
           "ref": "Noon position in the transcribed log",
           "source": "log"
+        },
+        {
+          "lon": -168.12,
+          "lat": 65.64,
+          "basis": "gazetteer",
+          "date": "1778-08-08",
+          "ref": "Kerr, Voyages, vol. 16, August 1778",
+          "source": "k16",
+          "place": "Cape Prince of Wales",
+          "coordSource": "wikidata"
         },
         {
           "lon": -168.92,
@@ -3211,12 +3282,12 @@
           "source": "log"
         },
         {
-          "lon": -163.85,
-          "lat": 70.12,
+          "lon": -164.3,
+          "lat": 70.1,
           "basis": "logged",
           "date": "1778-08-19",
-          "ref": "Noon position in the transcribed log",
-          "source": "log"
+          "ref": "Kerr, Voyages, vol. 16, August 1778",
+          "source": "k16"
         },
         {
           "lon": -164.18,
@@ -3243,12 +3314,12 @@
           "source": "log"
         },
         {
-          "lon": -173.27,
-          "lat": 69.43,
+          "lon": -176,
+          "lat": 69.6,
           "basis": "logged",
           "date": "1778-08-26",
-          "ref": "Noon position in the transcribed log",
-          "source": "log"
+          "ref": "Kerr, Voyages, vol. 16, August 1778",
+          "source": "k16"
         },
         {
           "lon": -177.08,
@@ -3265,6 +3336,26 @@
           "date": "1778-08-29",
           "ref": "Noon position in the transcribed log",
           "source": "log"
+        },
+        {
+          "lon": -179.15,
+          "lat": 68.983,
+          "basis": "derived",
+          "date": "1778-08-29",
+          "ref": "Kerr, Voyages, vol. 16, August 1778",
+          "source": "k16",
+          "place": "Off Cape North, Chukotka",
+          "note": "Printed position of the cape, which the ships passed about three miles off"
+        },
+        {
+          "lon": -178.687,
+          "lat": 68.688,
+          "basis": "shaping"
+        },
+        {
+          "lon": -178.687,
+          "lat": 68.663,
+          "basis": "shaping"
         },
         {
           "lon": -178.712,
@@ -3296,7 +3387,7 @@
         },
         {
           "lon": -177.437,
-          "lat": 68.213,
+          "lat": 68.113,
           "basis": "shaping"
         },
         {
@@ -3306,6 +3397,11 @@
           "date": "1778-08-31",
           "ref": "Noon position in the transcribed log",
           "source": "log"
+        },
+        {
+          "lon": -177.287,
+          "lat": 68.188,
+          "basis": "shaping"
         },
         {
           "lon": -177.262,
@@ -3339,14 +3435,14 @@
           "source": "log"
         },
         {
-          "lon": -169.712,
-          "lat": 66.113,
-          "basis": "shaping"
-        },
-        {
-          "lon": -169.687,
-          "lat": 66.063,
-          "basis": "shaping"
+          "lon": -169.652,
+          "lat": 66.079,
+          "basis": "gazetteer",
+          "date": "1778-09-02",
+          "ref": "Kerr, Voyages, vol. 16, September 1778",
+          "source": "k16",
+          "place": "Cape Dezhnev",
+          "coordSource": "wikidata"
         },
         {
           "lon": -169.737,
@@ -3391,15 +3487,6 @@
           "date": "1778-09-05",
           "ref": "Noon position in the transcribed log",
           "source": "log"
-        },
-        {
-          "lon": -164.269,
-          "lat": 63.849,
-          "basis": "gazetteer",
-          "place": "Norton Sound",
-          "date": "1778-09-10",
-          "ref": "Third voyage of James Cook, September 1778",
-          "coordSource": "wikidata"
         },
         {
           "lon": -163.28,
@@ -3473,7 +3560,8 @@
           "basis": "logged",
           "date": "1778-09-14",
           "ref": "Noon position in the transcribed log",
-          "source": "log"
+          "source": "log",
+          "place": "Norton Sound"
         },
         {
           "lon": -162.487,
@@ -3511,6 +3599,16 @@
           "date": "1778-09-18",
           "ref": "Noon position in the transcribed log",
           "source": "log"
+        },
+        {
+          "lon": -162.531,
+          "lat": 63.59,
+          "basis": "gazetteer",
+          "date": "1778-09-18",
+          "ref": "Kerr, Voyages, vol. 16, September 1778",
+          "source": "k16",
+          "place": "Stuart Island",
+          "coordSource": "wikidata"
         },
         {
           "lon": -168.1,
@@ -3605,11 +3703,6 @@
         {
           "lon": -166.637,
           "lat": 54.037,
-          "basis": "shaping"
-        },
-        {
-          "lon": -166.562,
-          "lat": 53.963,
           "basis": "shaping"
         },
         {
@@ -4070,19 +4163,14 @@
           "source": "log"
         },
         {
-          "lon": -155.662,
-          "lat": 18.938,
-          "basis": "shaping"
-        },
-        {
-          "lon": -155.712,
-          "lat": 18.938,
-          "basis": "shaping"
-        },
-        {
-          "lon": -155.737,
-          "lat": 18.963,
-          "basis": "shaping"
+          "lon": -155.681,
+          "lat": 18.911,
+          "basis": "gazetteer",
+          "date": "1779-01-05",
+          "ref": "Kerr, Voyages, vol. 16, January 1779",
+          "source": "k16",
+          "place": "Ka Lae",
+          "coordSource": "wikidata"
         },
         {
           "lon": -155.75,
@@ -4173,6 +4261,16 @@
           "date": "1779-01-17",
           "ref": "Noon position in the transcribed log",
           "source": "log"
+        },
+        {
+          "lon": -155.929,
+          "lat": 19.475,
+          "basis": "gazetteer",
+          "date": "1779-01-17",
+          "ref": "Kerr, Voyages, vol. 16, January 1779",
+          "source": "k16",
+          "place": "Kealakekua Bay",
+          "coordSource": "wikidata"
         },
         {
           "lon": -156.17,
@@ -4269,17 +4367,42 @@
           "source": "log"
         },
         {
-          "lon": -158.162,
-          "lat": 21.338,
+          "lon": -156.987,
+          "lat": 20.737,
           "basis": "shaping"
         },
         {
-          "lon": -158.77,
-          "lat": 21.78,
+          "lon": -157.42,
+          "lat": 21.1,
+          "basis": "shaping"
+        },
+        {
+          "lon": -157.6,
+          "lat": 21.5,
+          "basis": "shaping"
+        },
+        {
+          "lon": -157.75,
+          "lat": 21.833,
           "basis": "logged",
           "date": "1779-02-27",
-          "ref": "Noon position in the transcribed log",
-          "source": "log"
+          "ref": "Kerr, Voyages, vol. 16, February 1779",
+          "source": "k16"
+        },
+        {
+          "lon": -158.037,
+          "lat": 21.688,
+          "basis": "shaping"
+        },
+        {
+          "lon": -158.064,
+          "lat": 21.64,
+          "basis": "gazetteer",
+          "date": "1779-02-27",
+          "ref": "Kerr, Voyages, vol. 16, February 1779",
+          "source": "k16",
+          "place": "Waimea Bay, O'ahu",
+          "coordSource": "wikidata"
         },
         {
           "lon": -158.92,
@@ -4323,9 +4446,14 @@
           "basis": "shaping"
         },
         {
-          "lon": -160.312,
-          "lat": 21.787,
-          "basis": "shaping"
+          "lon": -160.542,
+          "lat": 21.655,
+          "basis": "gazetteer",
+          "date": "1779-03-15",
+          "ref": "Kerr, Voyages, vol. 17, March 1779",
+          "source": "k17",
+          "place": "Ka'ula",
+          "coordSource": "wikidata"
         },
         {
           "lon": -161.33,
@@ -4551,6 +4679,14 @@
           "source": "log"
         },
         {
+          "lon": 160.117,
+          "lat": 51.633,
+          "basis": "logged",
+          "date": "1779-04-22",
+          "ref": "Kerr, Voyages, vol. 17, April 1779",
+          "source": "k17"
+        },
+        {
           "lon": 159.93,
           "lat": 51.93,
           "basis": "logged",
@@ -4712,6 +4848,14 @@
           "date": "1779-06-29",
           "ref": "Noon position in the transcribed log",
           "source": "log"
+        },
+        {
+          "lon": 180,
+          "lat": 61.8,
+          "basis": "logged",
+          "date": "1779-06-30",
+          "ref": "Kerr, Voyages, vol. 17, June 1779",
+          "source": "k17"
         },
         {
           "lon": -179.68,
@@ -4882,12 +5026,28 @@
           "source": "log"
         },
         {
+          "lon": -167,
+          "lat": 69.567,
+          "basis": "logged",
+          "date": "1779-07-21",
+          "ref": "Kerr, Voyages, vol. 17, July 1779",
+          "source": "k17"
+        },
+        {
           "lon": -171.95,
           "lat": 69.55,
           "basis": "logged",
           "date": "1779-07-22",
           "ref": "Noon position in the transcribed log",
           "source": "log"
+        },
+        {
+          "lon": -173,
+          "lat": 69.133,
+          "basis": "logged",
+          "date": "1779-07-23",
+          "ref": "Kerr, Voyages, vol. 17, July 1779",
+          "source": "k17"
         },
         {
           "lon": -171.42,
@@ -4944,6 +5104,14 @@
           "date": "1779-07-31",
           "ref": "Noon position in the transcribed log",
           "source": "log"
+        },
+        {
+          "lon": -170.75,
+          "lat": 64.383,
+          "basis": "logged",
+          "date": "1779-08-01",
+          "ref": "Kerr, Voyages, vol. 17, August 1779",
+          "source": "k17"
         },
         {
           "lon": -169.92,
@@ -5229,6 +5397,14 @@
           "source": "log"
         },
         {
+          "lon": 144,
+          "lat": 40.3,
+          "basis": "logged",
+          "date": "1779-10-25",
+          "ref": "Kerr, Voyages, vol. 17, October 1779",
+          "source": "k17"
+        },
+        {
           "lon": 142.23,
           "lat": 40.07,
           "basis": "logged",
@@ -5243,6 +5419,14 @@
           "date": "1779-10-27",
           "ref": "Noon position in the transcribed log",
           "source": "log"
+        },
+        {
+          "lon": 142.15,
+          "lat": 38.267,
+          "basis": "logged",
+          "date": "1779-10-28",
+          "ref": "Kerr, Voyages, vol. 17, October 1779",
+          "source": "k17"
         },
         {
           "lon": 141.42,
@@ -5381,6 +5565,16 @@
           "source": "log"
         },
         {
+          "lon": 141.32,
+          "lat": 24.78,
+          "basis": "gazetteer",
+          "date": "1779-11-15",
+          "ref": "Kerr, Voyages, vol. 17, November 1779",
+          "source": "k17",
+          "place": "Iwo Jima",
+          "coordSource": "wikidata"
+        },
+        {
           "lon": 141.13,
           "lat": 24.83,
           "basis": "logged",
@@ -5451,6 +5645,14 @@
           "date": "1779-11-26",
           "ref": "Noon position in the transcribed log",
           "source": "log"
+        },
+        {
+          "lon": 118.5,
+          "lat": 21.033,
+          "basis": "logged",
+          "date": "1779-11-27",
+          "ref": "Kerr, Voyages, vol. 17, November 1779",
+          "source": "k17"
         },
         {
           "lon": 116.6,
@@ -5591,6 +5793,16 @@
           "source": "log"
         },
         {
+          "lon": 104.525,
+          "lat": 2.449,
+          "basis": "gazetteer",
+          "date": "1780-01-31",
+          "ref": "Kerr, Voyages, vol. 17, January 1780",
+          "source": "k17",
+          "place": "Pulau Aur",
+          "coordSource": "wikidata"
+        },
+        {
           "lon": 105.35,
           "lat": 1.29,
           "basis": "logged",
@@ -5646,6 +5858,14 @@
           "source": "log"
         },
         {
+          "lon": 106.2,
+          "lat": -5.008,
+          "basis": "logged",
+          "date": "1780-02-07",
+          "ref": "Kerr, Voyages, vol. 17, February 1780",
+          "source": "k17"
+        },
+        {
           "lon": 106,
           "lat": -5.63,
           "basis": "logged",
@@ -5662,9 +5882,14 @@
           "source": "log"
         },
         {
-          "lon": 105.188,
-          "lat": -6.537,
-          "basis": "shaping"
+          "lon": 105.444,
+          "lat": -6.152,
+          "basis": "gazetteer",
+          "date": "1780-02-10",
+          "ref": "Kerr, Voyages, vol. 17, February 1780",
+          "source": "k17",
+          "place": "Krakatoa",
+          "coordSource": "wikidata"
         },
         {
           "lon": 105.188,
@@ -5711,6 +5936,14 @@
           "date": "1780-02-21",
           "ref": "Noon position in the transcribed log",
           "source": "log"
+        },
+        {
+          "lon": 104.233,
+          "lat": -10.467,
+          "basis": "logged",
+          "date": "1780-02-22",
+          "ref": "Kerr, Voyages, vol. 17, February 1780",
+          "source": "k17"
         },
         {
           "lon": 103,
@@ -5945,12 +6178,12 @@
           "source": "log"
         },
         {
-          "lon": 35.15,
-          "lat": -30.77,
+          "lon": 35.433,
+          "lat": -31.7,
           "basis": "logged",
           "date": "1780-03-28",
-          "ref": "Noon position in the transcribed log",
-          "source": "log"
+          "ref": "Kerr, Voyages, vol. 17, March 1780",
+          "source": "k17"
         },
         {
           "lon": 34.17,
@@ -6017,6 +6250,14 @@
           "source": "log"
         },
         {
+          "lon": 21.533,
+          "lat": -35.817,
+          "basis": "logged",
+          "date": "1780-04-06",
+          "ref": "Kerr, Voyages, vol. 17, April 1780",
+          "source": "k17"
+        },
+        {
           "lon": 20.18,
           "lat": -35,
           "basis": "logged",
@@ -6051,6 +6292,11 @@
           "basis": "shaping"
         },
         {
+          "lon": 18.463,
+          "lat": -34.187,
+          "basis": "shaping"
+        },
+        {
           "lon": 18.436,
           "lat": -34.193,
           "basis": "gazetteer",
@@ -6058,6 +6304,11 @@
           "date": "1780-04-13",
           "ref": "Kerr, vol. 17, account for 12–13 April 1780",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 18.463,
+          "lat": -34.187,
+          "basis": "shaping"
         },
         {
           "lon": 18.488,
@@ -6571,116 +6822,130 @@
           "source": "log"
         },
         {
-          "lon": -19.13,
+          "lon": -18.33,
           "lat": 46.52,
-          "basis": "logged",
+          "basis": "derived",
           "date": "1780-08-06",
           "ref": "Noon position in the transcribed log",
-          "source": "log"
+          "source": "log",
+          "note": "The book has the ships in sight of Ireland on 12 August, so the longitude in the log is too far west; moved east to fit"
         },
         {
-          "lon": -18.37,
+          "lon": -16.77,
           "lat": 48.82,
-          "basis": "logged",
+          "basis": "derived",
           "date": "1780-08-07",
           "ref": "Noon position in the transcribed log",
-          "source": "log"
+          "source": "log",
+          "note": "The book has the ships in sight of Ireland on 12 August, so the longitude in the log is too far west; moved east to fit"
         },
         {
-          "lon": -16.23,
+          "lon": -13.83,
           "lat": 50.5,
-          "basis": "logged",
+          "basis": "derived",
           "date": "1780-08-08",
           "ref": "Noon position in the transcribed log",
-          "source": "log"
+          "source": "log",
+          "note": "The book has the ships in sight of Ireland on 12 August, so the longitude in the log is too far west; moved east to fit"
         },
         {
-          "lon": -14.25,
+          "lon": -11.05,
           "lat": 51.29,
-          "basis": "logged",
+          "basis": "derived",
           "date": "1780-08-09",
           "ref": "Noon position in the transcribed log",
-          "source": "log"
+          "source": "log",
+          "note": "The book has the ships in sight of Ireland on 12 August, so the longitude in the log is too far west; moved east to fit"
         },
         {
-          "lon": -15,
+          "lon": -11,
           "lat": 51.97,
-          "basis": "logged",
+          "basis": "derived",
           "date": "1780-08-10",
           "ref": "Noon position in the transcribed log",
-          "source": "log"
+          "source": "log",
+          "note": "The book has the ships in sight of Ireland on 12 August, so the longitude in the log is too far west; moved east to fit"
         },
         {
-          "lon": -16.22,
+          "lon": -11.42,
           "lat": 52.48,
-          "basis": "logged",
+          "basis": "derived",
           "date": "1780-08-11",
           "ref": "Noon position in the transcribed log",
-          "source": "log"
+          "source": "log",
+          "note": "The book has the ships in sight of Ireland on 12 August, so the longitude in the log is too far west; moved east to fit"
         },
         {
-          "lon": -16.33,
+          "lon": -10.73,
           "lat": 52.91,
-          "basis": "logged",
+          "basis": "derived",
           "date": "1780-08-12",
           "ref": "Noon position in the transcribed log",
-          "source": "log"
+          "source": "log",
+          "note": "The book has the ships in sight of Ireland on 12 August, so the longitude in the log is too far west; moved east to fit"
         },
         {
-          "lon": -15.83,
+          "lon": -10.93,
           "lat": 52.83,
-          "basis": "logged",
+          "basis": "derived",
           "date": "1780-08-13",
           "ref": "Noon position in the transcribed log",
-          "source": "log"
+          "source": "log",
+          "note": "The book has the ships in sight of Ireland on 12 August, so the longitude in the log is too far west; moved east to fit"
         },
         {
-          "lon": -15.58,
+          "lon": -11.38,
           "lat": 53.47,
-          "basis": "logged",
+          "basis": "derived",
           "date": "1780-08-14",
           "ref": "Noon position in the transcribed log",
-          "source": "log"
+          "source": "log",
+          "note": "The book has the ships in sight of Ireland on 12 August, so the longitude in the log is too far west; moved east to fit"
         },
         {
-          "lon": -15.71,
+          "lon": -12.21,
           "lat": 54.46,
-          "basis": "logged",
+          "basis": "derived",
           "date": "1780-08-15",
           "ref": "Noon position in the transcribed log",
-          "source": "log"
+          "source": "log",
+          "note": "The book has the ships in sight of Ireland on 12 August, so the longitude in the log is too far west; moved east to fit"
         },
         {
-          "lon": -15.15,
+          "lon": -12.35,
           "lat": 55.27,
-          "basis": "logged",
+          "basis": "derived",
           "date": "1780-08-16",
           "ref": "Noon position in the transcribed log",
-          "source": "log"
+          "source": "log",
+          "note": "The book has the ships in sight of Ireland on 12 August, so the longitude in the log is too far west; moved east to fit"
         },
         {
-          "lon": -13.25,
+          "lon": -11.15,
           "lat": 56.07,
-          "basis": "logged",
+          "basis": "derived",
           "date": "1780-08-17",
           "ref": "Noon position in the transcribed log",
-          "source": "log"
+          "source": "log",
+          "note": "The book has the ships in sight of Ireland on 12 August, so the longitude in the log is too far west; moved east to fit"
         },
         {
-          "lon": -12.08,
+          "lon": -10.68,
           "lat": 56.17,
-          "basis": "logged",
+          "basis": "derived",
           "date": "1780-08-18",
           "ref": "Noon position in the transcribed log",
-          "source": "log"
+          "source": "log",
+          "note": "The book has the ships in sight of Ireland on 12 August, so the longitude in the log is too far west; moved east to fit"
         },
         {
-          "lon": -10.3,
+          "lon": -9.6,
           "lat": 56.79,
-          "basis": "logged",
+          "basis": "derived",
           "date": "1780-08-19",
           "ref": "Noon position in the transcribed log",
-          "source": "log"
+          "source": "log",
+          "note": "The book has the ships in sight of Ireland on 12 August, so the longitude in the log is too far west; moved east to fit"
         },
         {
           "lon": -7.85,
