@@ -482,11 +482,6 @@
           "ref": "Table of noon positions, Descubierta, November 1789"
         },
         {
-          "lon": -65.287,
-          "lat": -44.062,
-          "basis": "shaping"
-        },
-        {
           "lon": -65.262,
           "lat": -44.087,
           "basis": "shaping"
@@ -2269,7 +2264,7 @@
     {
       "id": "west-pacific",
       "mode": "sea",
-      "certainty": "approximate",
+      "certainty": "documented",
       "source": "journal",
       "waypoints": [
         {
@@ -2624,18 +2619,85 @@
           "basis": "shaping"
         },
         {
-          "lon": 120.913,
-          "lat": 14.638,
+          "lon": 120.313,
+          "lat": 13.813,
           "basis": "shaping"
         },
         {
           "lon": 120.313,
-          "lat": 13.763,
+          "lat": 13.688,
           "basis": "shaping"
         },
         {
-          "lon": 120.313,
-          "lat": 13.412,
+          "lon": 120.26,
+          "lat": 13.063,
+          "basis": "logged",
+          "date": "1792-11-16",
+          "ref": "Table of noon positions, Descubierta, November 1792"
+        },
+        {
+          "lon": 120.718,
+          "lat": 12.597,
+          "basis": "logged",
+          "date": "1792-11-17",
+          "ref": "Table of noon positions, Descubierta, November 1792"
+        },
+        {
+          "lon": 121.113,
+          "lat": 12.213,
+          "basis": "shaping"
+        },
+        {
+          "lon": 122.063,
+          "lat": 11.362,
+          "basis": "shaping"
+        },
+        {
+          "lon": 122.349,
+          "lat": 11.361,
+          "basis": "logged",
+          "date": "1792-11-18",
+          "ref": "Table of noon positions, Descubierta, November 1792"
+        },
+        {
+          "lon": 122.087,
+          "lat": 11.362,
+          "basis": "shaping"
+        },
+        {
+          "lon": 122.038,
+          "lat": 11.313,
+          "basis": "shaping"
+        },
+        {
+          "lon": 121.849,
+          "lat": 10.972,
+          "basis": "logged",
+          "date": "1792-11-19",
+          "ref": "Table of noon positions, Descubierta, November 1792"
+        },
+        {
+          "lon": 121.913,
+          "lat": 10.463,
+          "basis": "shaping"
+        },
+        {
+          "lon": 122.26,
+          "lat": 9.697,
+          "basis": "logged",
+          "date": "1792-11-20",
+          "ref": "Table of noon positions, Descubierta, November 1792"
+        },
+        {
+          "lon": 122.002,
+          "lat": 7.872,
+          "basis": "logged",
+          "date": "1792-11-21",
+          "ref": "Table of noon positions, Descubierta, November 1792"
+        },
+        {
+          "lon": 121.863,
+          "lat": 7.063,
           "basis": "shaping"
         },
         {
@@ -2644,8 +2706,30 @@
           "basis": "shaping"
         },
         {
-          "lon": 121.962,
-          "lat": 6.938,
+          "lon": 121.938,
+          "lat": 6.987,
+          "basis": "shaping"
+        },
+        {
+          "lon": 122.018,
+          "lat": 7.072,
+          "basis": "logged",
+          "date": "1792-11-22",
+          "ref": "Table of noon positions, Descubierta, November 1792"
+        },
+        {
+          "lon": 121.938,
+          "lat": 6.987,
+          "basis": "shaping"
+        },
+        {
+          "lon": 121.938,
+          "lat": 6.963,
+          "basis": "shaping"
+        },
+        {
+          "lon": 121.988,
+          "lat": 6.912,
           "basis": "shaping"
         },
         {
@@ -2664,6 +2748,34 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 122.449,
+          "lat": 6.794,
+          "basis": "logged",
+          "date": "1792-12-07",
+          "ref": "Table of noon positions, Descubierta, December 1792"
+        },
+        {
+          "lon": 123.068,
+          "lat": 6.669,
+          "basis": "logged",
+          "date": "1792-12-08",
+          "ref": "Table of noon positions, Descubierta, December 1792"
+        },
+        {
+          "lon": 123.718,
+          "lat": 6.431,
+          "basis": "logged",
+          "date": "1792-12-09",
+          "ref": "Table of noon positions, Descubierta, December 1792"
+        },
+        {
+          "lon": 124.321,
+          "lat": 5.767,
+          "basis": "logged",
+          "date": "1792-12-10",
+          "ref": "Table of noon positions, Descubierta, December 1792"
+        },
+        {
           "lon": 124.877,
           "lat": 5.467,
           "basis": "logged",
@@ -2678,6 +2790,55 @@
           "date": "1792-12-12",
           "ref": "Viaje, narrative, December 1792",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 125.291,
+          "lat": 4.258,
+          "basis": "logged",
+          "date": "1792-12-13",
+          "ref": "Table of noon positions, Descubierta, December 1792"
+        },
+        {
+          "lon": 124.707,
+          "lat": 4.714,
+          "basis": "logged",
+          "date": "1792-12-14",
+          "ref": "Table of noon positions, Descubierta, December 1792"
+        },
+        {
+          "lon": 124.602,
+          "lat": 4.331,
+          "basis": "logged",
+          "date": "1792-12-15",
+          "ref": "Table of noon positions, Descubierta, December 1792"
+        },
+        {
+          "lon": 124.046,
+          "lat": 5.058,
+          "basis": "logged",
+          "date": "1792-12-16",
+          "ref": "Table of noon positions, Descubierta, December 1792"
+        },
+        {
+          "lon": 124.293,
+          "lat": 5.647,
+          "basis": "logged",
+          "date": "1792-12-17",
+          "ref": "Table of noon positions, Descubierta, December 1792"
+        },
+        {
+          "lon": 124.485,
+          "lat": 5.681,
+          "basis": "logged",
+          "date": "1792-12-19",
+          "ref": "Table of noon positions, Descubierta, December 1792"
+        },
+        {
+          "lon": 126.057,
+          "lat": 4.817,
+          "basis": "logged",
+          "date": "1792-12-20",
+          "ref": "Table of noon positions, Descubierta, December 1792"
         },
         {
           "lon": 126.663,
@@ -2722,70 +2883,340 @@
           "source": "journal"
         },
         {
-          "lon": 132.317,
-          "lat": 4.317,
-          "basis": "gazetteer",
-          "place": "Merir",
-          "date": "1793-01",
-          "ref": "Viaje, narrative, December 1792",
-          "coordSource": "wikidata"
+          "lon": 129.063,
+          "lat": 3.944,
+          "basis": "logged",
+          "date": "1792-12-22",
+          "ref": "Table of noon positions, Descubierta, December 1792"
         },
         {
-          "lon": 134.312,
-          "lat": 0.879,
-          "basis": "gazetteer",
-          "place": "Near Mapia",
-          "ref": "Viaje, narrative, passed near the Freewill Islands, January 1793",
-          "source": "journal",
-          "coordSource": "wikidata"
+          "lon": 129.91,
+          "lat": 3.936,
+          "basis": "logged",
+          "date": "1792-12-23",
+          "ref": "Table of noon positions, Descubierta, December 1792"
         },
         {
-          "lon": 149.587,
-          "lat": -1.312,
-          "basis": "shaping"
+          "lon": 130.763,
+          "lat": 4.241,
+          "basis": "logged",
+          "date": "1792-12-24",
+          "ref": "Table of noon positions, Descubierta, December 1792"
         },
         {
-          "lon": 149.663,
-          "lat": -1.362,
-          "basis": "shaping"
+          "lon": 132.318,
+          "lat": 3.653,
+          "basis": "logged",
+          "date": "1792-12-25",
+          "ref": "Table of noon positions, Descubierta, December 1792"
         },
         {
-          "lon": 149.663,
-          "lat": -1.388,
-          "basis": "shaping"
+          "lon": 133.238,
+          "lat": 4.006,
+          "basis": "logged",
+          "date": "1792-12-26",
+          "ref": "Table of noon positions, Descubierta, December 1792"
         },
         {
-          "lon": 149.633,
-          "lat": -1.417,
-          "basis": "gazetteer",
-          "place": "Near Mussau",
-          "ref": "Viaje, narrative, passed near the Matthias islands, January 1793",
-          "source": "journal",
-          "coordSource": "wikidata"
+          "lon": 134.129,
+          "lat": 2.936,
+          "basis": "logged",
+          "date": "1792-12-27",
+          "ref": "Table of noon positions, Descubierta, December 1792"
         },
         {
-          "lon": 149.688,
-          "lat": -1.362,
-          "basis": "shaping"
+          "lon": 135.127,
+          "lat": 2.294,
+          "basis": "logged",
+          "date": "1792-12-28",
+          "ref": "Table of noon positions, Descubierta, December 1792"
         },
         {
-          "lon": 159.367,
-          "lat": -5.317,
-          "basis": "gazetteer",
-          "place": "Near Ontong Java",
-          "ref": "Viaje, narrative, passed near “Obonjava”, January 1793",
-          "source": "journal",
-          "coordSource": "wikidata"
+          "lon": 134.871,
+          "lat": 1.719,
+          "basis": "logged",
+          "date": "1792-12-29",
+          "ref": "Table of noon positions, Descubierta, December 1792"
         },
         {
-          "lon": 168.9,
-          "lat": -11.5,
-          "basis": "shaping"
+          "lon": 136.443,
+          "lat": 1.408,
+          "basis": "logged",
+          "date": "1792-12-30",
+          "ref": "Table of noon positions, Descubierta, December 1792"
         },
         {
-          "lon": 170.2,
-          "lat": -15.5,
-          "basis": "shaping"
+          "lon": 137.61,
+          "lat": 2.078,
+          "basis": "logged",
+          "date": "1792-12-31",
+          "ref": "Table of noon positions, Descubierta, December 1792"
+        },
+        {
+          "lon": 137.102,
+          "lat": 2.108,
+          "basis": "logged",
+          "date": "1793-01-01",
+          "ref": "Table of noon positions, Descubierta, January 1793"
+        },
+        {
+          "lon": 137.777,
+          "lat": 1.806,
+          "basis": "logged",
+          "date": "1793-01-02",
+          "ref": "Table of noon positions, Descubierta, January 1793"
+        },
+        {
+          "lon": 137.799,
+          "lat": 1.397,
+          "basis": "logged",
+          "date": "1793-01-03",
+          "ref": "Table of noon positions, Descubierta, January 1793"
+        },
+        {
+          "lon": 138.463,
+          "lat": 0.994,
+          "basis": "logged",
+          "date": "1793-01-04",
+          "ref": "Table of noon positions, Descubierta, January 1793"
+        },
+        {
+          "lon": 138.685,
+          "lat": 0.942,
+          "basis": "logged",
+          "date": "1793-01-05",
+          "ref": "Table of noon positions, Descubierta, January 1793"
+        },
+        {
+          "lon": 139.238,
+          "lat": 0.603,
+          "basis": "logged",
+          "date": "1793-01-06",
+          "ref": "Table of noon positions, Descubierta, January 1793"
+        },
+        {
+          "lon": 140.543,
+          "lat": 0.3,
+          "basis": "logged",
+          "date": "1793-01-07",
+          "ref": "Table of noon positions, Descubierta, January 1793"
+        },
+        {
+          "lon": 142.51,
+          "lat": 0.064,
+          "basis": "logged",
+          "date": "1793-01-08",
+          "ref": "Table of noon positions, Descubierta, January 1793"
+        },
+        {
+          "lon": 144.027,
+          "lat": 0.086,
+          "basis": "logged",
+          "date": "1793-01-09",
+          "ref": "Table of noon positions, Descubierta, January 1793"
+        },
+        {
+          "lon": 145.56,
+          "lat": 0.05,
+          "basis": "logged",
+          "date": "1793-01-10",
+          "ref": "Table of noon positions, Descubierta, January 1793"
+        },
+        {
+          "lon": 147.516,
+          "lat": 0.075,
+          "basis": "logged",
+          "date": "1793-01-11",
+          "ref": "Table of noon positions, Descubierta, January 1793"
+        },
+        {
+          "lon": 151.277,
+          "lat": 0.067,
+          "basis": "logged",
+          "date": "1793-01-13",
+          "ref": "Table of noon positions, Descubierta, January 1793"
+        },
+        {
+          "lon": 153.993,
+          "lat": -0.025,
+          "basis": "logged",
+          "date": "1793-01-15",
+          "ref": "Table of noon positions, Descubierta, January 1793"
+        },
+        {
+          "lon": 155.127,
+          "lat": -0.547,
+          "basis": "logged",
+          "date": "1793-01-16",
+          "ref": "Table of noon positions, Descubierta, January 1793"
+        },
+        {
+          "lon": 156.538,
+          "lat": -2.342,
+          "basis": "logged",
+          "date": "1793-01-17",
+          "ref": "Table of noon positions, Descubierta, January 1793"
+        },
+        {
+          "lon": 158.299,
+          "lat": -2.172,
+          "basis": "logged",
+          "date": "1793-01-18",
+          "ref": "Table of noon positions, Descubierta, January 1793"
+        },
+        {
+          "lon": 159.827,
+          "lat": -2.628,
+          "basis": "logged",
+          "date": "1793-01-19",
+          "ref": "Table of noon positions, Descubierta, January 1793"
+        },
+        {
+          "lon": 160.577,
+          "lat": -2.817,
+          "basis": "logged",
+          "date": "1793-01-20",
+          "ref": "Table of noon positions, Descubierta, January 1793"
+        },
+        {
+          "lon": 161.927,
+          "lat": -3.294,
+          "basis": "logged",
+          "date": "1793-01-21",
+          "ref": "Table of noon positions, Descubierta, January 1793"
+        },
+        {
+          "lon": 163.81,
+          "lat": -3.231,
+          "basis": "logged",
+          "date": "1793-01-22",
+          "ref": "Table of noon positions, Descubierta, January 1793"
+        },
+        {
+          "lon": 166.435,
+          "lat": -3.406,
+          "basis": "logged",
+          "date": "1793-01-23",
+          "ref": "Table of noon positions, Descubierta, January 1793"
+        },
+        {
+          "lon": 168.593,
+          "lat": -4.806,
+          "basis": "logged",
+          "date": "1793-01-24",
+          "ref": "Table of noon positions, Descubierta, January 1793"
+        },
+        {
+          "lon": 169.452,
+          "lat": -6.553,
+          "basis": "logged",
+          "date": "1793-01-25",
+          "ref": "Table of noon positions, Descubierta, January 1793"
+        },
+        {
+          "lon": 169.527,
+          "lat": -7.725,
+          "basis": "logged",
+          "date": "1793-01-26",
+          "ref": "Table of noon positions, Descubierta, January 1793"
+        },
+        {
+          "lon": 170.285,
+          "lat": -8.194,
+          "basis": "logged",
+          "date": "1793-01-27",
+          "ref": "Table of noon positions, Descubierta, January 1793"
+        },
+        {
+          "lon": 170.377,
+          "lat": -8.669,
+          "basis": "logged",
+          "date": "1793-01-28",
+          "ref": "Table of noon positions, Descubierta, January 1793"
+        },
+        {
+          "lon": 170.527,
+          "lat": -8.8,
+          "basis": "logged",
+          "date": "1793-01-29",
+          "ref": "Table of noon positions, Descubierta, January 1793"
+        },
+        {
+          "lon": 170.193,
+          "lat": -9.008,
+          "basis": "logged",
+          "date": "1793-01-30",
+          "ref": "Table of noon positions, Descubierta, January 1793"
+        },
+        {
+          "lon": 170.343,
+          "lat": -9.1,
+          "basis": "logged",
+          "date": "1793-01-31",
+          "ref": "Table of noon positions, Descubierta, January 1793"
+        },
+        {
+          "lon": 171.141,
+          "lat": -9.326,
+          "basis": "logged",
+          "date": "1793-02-01",
+          "ref": "Table of noon positions, Descubierta, February 1793"
+        },
+        {
+          "lon": 171.285,
+          "lat": -9.942,
+          "basis": "logged",
+          "date": "1793-02-02",
+          "ref": "Table of noon positions, Descubierta, February 1793"
+        },
+        {
+          "lon": 171.593,
+          "lat": -10.525,
+          "basis": "logged",
+          "date": "1793-02-03",
+          "ref": "Table of noon positions, Descubierta, February 1793"
+        },
+        {
+          "lon": 172.174,
+          "lat": -11.561,
+          "basis": "logged",
+          "date": "1793-02-04",
+          "ref": "Table of noon positions, Descubierta, February 1793"
+        },
+        {
+          "lon": 172.579,
+          "lat": -12.269,
+          "basis": "logged",
+          "date": "1793-02-05",
+          "ref": "Table of noon positions, Descubierta, February 1793"
+        },
+        {
+          "lon": 172.813,
+          "lat": -13.219,
+          "basis": "logged",
+          "date": "1793-02-06",
+          "ref": "Table of noon positions, Descubierta, February 1793"
+        },
+        {
+          "lon": 171.957,
+          "lat": -14.689,
+          "basis": "logged",
+          "date": "1793-02-08",
+          "ref": "Table of noon positions, Descubierta, February 1793"
+        },
+        {
+          "lon": 171.279,
+          "lat": -16.161,
+          "basis": "logged",
+          "date": "1793-02-09",
+          "ref": "Table of noon positions, Descubierta, February 1793"
+        },
+        {
+          "lon": 171.196,
+          "lat": -17.917,
+          "basis": "logged",
+          "date": "1793-02-10",
+          "ref": "Table of noon positions, Descubierta, February 1793"
         },
         {
           "lon": 170.06,
@@ -2807,12 +3238,89 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 169.918,
+          "lat": -21.783,
+          "basis": "logged",
+          "date": "1793-02-12",
+          "ref": "Table of noon positions, Descubierta, February 1793"
+        },
+        {
+          "lon": 169.263,
+          "lat": -23.514,
+          "basis": "logged",
+          "date": "1793-02-13",
+          "ref": "Table of noon positions, Descubierta, February 1793"
+        },
+        {
+          "lon": 168.552,
+          "lat": -25.519,
+          "basis": "logged",
+          "date": "1793-02-14",
+          "ref": "Table of noon positions, Descubierta, February 1793"
+        },
+        {
+          "lon": 167.896,
+          "lat": -27.228,
+          "basis": "logged",
+          "date": "1793-02-15",
+          "ref": "Table of noon positions, Descubierta, February 1793"
+        },
+        {
+          "lon": 166.893,
+          "lat": -29.072,
+          "basis": "logged",
+          "date": "1793-02-16",
+          "ref": "Table of noon positions, Descubierta, February 1793"
+        },
+        {
+          "lon": 166.693,
+          "lat": -30.797,
+          "basis": "logged",
+          "date": "1793-02-17",
+          "ref": "Table of noon positions, Descubierta, February 1793"
+        },
+        {
+          "lon": 165.91,
+          "lat": -32.881,
+          "basis": "logged",
+          "date": "1793-02-18",
+          "ref": "Table of noon positions, Descubierta, February 1793"
+        },
+        {
+          "lon": 165.749,
+          "lat": -34.822,
+          "basis": "logged",
+          "date": "1793-02-19",
+          "ref": "Table of noon positions, Descubierta, February 1793"
+        },
+        {
+          "lon": 166.327,
+          "lat": -37.158,
+          "basis": "logged",
+          "date": "1793-02-20",
+          "ref": "Table of noon positions, Descubierta, February 1793"
+        },
+        {
           "lon": 166.477,
           "lat": -40,
           "basis": "logged",
           "ref": "Viaje, narrative, 21 February 1793; printed as 45° 30′ east of Manila",
           "source": "journal",
           "date": "1793-02-21"
+        },
+        {
+          "lon": 166.746,
+          "lat": -41.731,
+          "basis": "logged",
+          "date": "1793-02-22",
+          "ref": "Table of noon positions, Descubierta, February 1793"
+        },
+        {
+          "lon": 166.46,
+          "lat": -43.4,
+          "basis": "logged",
+          "date": "1793-02-23",
+          "ref": "Table of noon positions, Descubierta, February 1793"
         },
         {
           "lon": 166.977,
@@ -2844,6 +3352,69 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 165.277,
+          "lat": -44.728,
+          "basis": "logged",
+          "date": "1793-02-27",
+          "ref": "Table of noon positions, Descubierta, February 1793"
+        },
+        {
+          "lon": 164.027,
+          "lat": -42.95,
+          "basis": "logged",
+          "date": "1793-02-28",
+          "ref": "Table of noon positions, Descubierta, February 1793"
+        },
+        {
+          "lon": 162.346,
+          "lat": -41.547,
+          "basis": "logged",
+          "date": "1793-03-01",
+          "ref": "Table of noon positions, Descubierta, March 1793"
+        },
+        {
+          "lon": 161.821,
+          "lat": -40.969,
+          "basis": "logged",
+          "date": "1793-03-02",
+          "ref": "Table of noon positions, Descubierta, March 1793"
+        },
+        {
+          "lon": 160.516,
+          "lat": -40.975,
+          "basis": "logged",
+          "date": "1793-03-03",
+          "ref": "Table of noon positions, Descubierta, March 1793"
+        },
+        {
+          "lon": 158.985,
+          "lat": -40.075,
+          "basis": "logged",
+          "date": "1793-03-04",
+          "ref": "Table of noon positions, Descubierta, March 1793"
+        },
+        {
+          "lon": 157.61,
+          "lat": -40.161,
+          "basis": "logged",
+          "date": "1793-03-05",
+          "ref": "Table of noon positions, Descubierta, March 1793"
+        },
+        {
+          "lon": 157.477,
+          "lat": -39.197,
+          "basis": "logged",
+          "date": "1793-03-06",
+          "ref": "Table of noon positions, Descubierta, March 1793"
+        },
+        {
+          "lon": 155.243,
+          "lat": -38.042,
+          "basis": "logged",
+          "date": "1793-03-07",
+          "ref": "Table of noon positions, Descubierta, March 1793"
+        },
+        {
           "lon": 154.717,
           "lat": -37.5,
           "basis": "logged",
@@ -2851,12 +3422,41 @@
           "ref": "Viaje, narrative, March 1793"
         },
         {
-          "lon": 151.288,
-          "lat": -33.887,
+          "lon": 152.604,
+          "lat": -35.794,
+          "basis": "logged",
+          "date": "1793-03-09",
+          "ref": "Table of noon positions, Descubierta, March 1793"
+        },
+        {
+          "lon": 151.938,
+          "lat": -34.308,
+          "basis": "logged",
+          "date": "1793-03-10",
+          "ref": "Table of noon positions, Descubierta, March 1793"
+        },
+        {
+          "lon": 150.988,
+          "lat": -34.312,
           "basis": "shaping"
         },
         {
-          "lon": 151.238,
+          "lon": 150.988,
+          "lat": -34.337,
+          "basis": "shaping"
+        },
+        {
+          "lon": 151.313,
+          "lat": -33.987,
+          "basis": "shaping"
+        },
+        {
+          "lon": 151.313,
+          "lat": -33.912,
+          "basis": "shaping"
+        },
+        {
+          "lon": 151.288,
           "lat": -33.887,
           "basis": "shaping"
         },
@@ -3614,21 +4214,195 @@
           "basis": "logged",
           "date": "1794-07-06",
           "ref": "Table of noon positions, Descubierta, July 1794"
-        }
-      ]
-    },
-    {
-      "id": "home-atlantic",
-      "mode": "sea",
-      "certainty": "approximate",
-      "source": "journal",
-      "waypoints": [
+        },
         {
-          "lon": -37.29,
-          "lat": -30.121,
+          "lon": -35.445,
+          "lat": -29.742,
           "basis": "logged",
-          "date": "1794-07-06",
+          "date": "1794-07-08",
           "ref": "Table of noon positions, Descubierta, July 1794"
+        },
+        {
+          "lon": -34.096,
+          "lat": -28.607,
+          "basis": "logged",
+          "date": "1794-07-09",
+          "ref": "Table of noon positions, Descubierta, July 1794"
+        },
+        {
+          "lon": -33.261,
+          "lat": -27.389,
+          "basis": "logged",
+          "date": "1794-07-10",
+          "ref": "Table of noon positions, Descubierta, July 1794"
+        },
+        {
+          "lon": -33.449,
+          "lat": -26.264,
+          "basis": "logged",
+          "date": "1794-07-11",
+          "ref": "Table of noon positions, Descubierta, July 1794"
+        },
+        {
+          "lon": -32.695,
+          "lat": -26.858,
+          "basis": "logged",
+          "date": "1794-07-12",
+          "ref": "Table of noon positions, Descubierta, July 1794"
+        },
+        {
+          "lon": -31.601,
+          "lat": -27.031,
+          "basis": "logged",
+          "date": "1794-07-13",
+          "ref": "Table of noon positions, Descubierta, July 1794"
+        },
+        {
+          "lon": -30.454,
+          "lat": -26.713,
+          "basis": "logged",
+          "date": "1794-07-14",
+          "ref": "Table of noon positions, Descubierta, July 1794"
+        },
+        {
+          "lon": -29.551,
+          "lat": -26.246,
+          "basis": "logged",
+          "date": "1794-07-15",
+          "ref": "Table of noon positions, Descubierta, July 1794"
+        },
+        {
+          "lon": -29.157,
+          "lat": -25.309,
+          "basis": "logged",
+          "date": "1794-07-16",
+          "ref": "Table of noon positions, Descubierta, July 1794"
+        },
+        {
+          "lon": -28.932,
+          "lat": -23.734,
+          "basis": "logged",
+          "date": "1794-07-17",
+          "ref": "Table of noon positions, Descubierta, July 1794"
+        },
+        {
+          "lon": -28.315,
+          "lat": -22.517,
+          "basis": "logged",
+          "date": "1794-07-18",
+          "ref": "Table of noon positions, Descubierta, July 1794"
+        },
+        {
+          "lon": -27.871,
+          "lat": -21.694,
+          "basis": "logged",
+          "date": "1794-07-19",
+          "ref": "Table of noon positions, Descubierta, July 1794"
+        },
+        {
+          "lon": -27.671,
+          "lat": -21.272,
+          "basis": "logged",
+          "date": "1794-07-20",
+          "ref": "Table of noon positions, Descubierta, July 1794"
+        },
+        {
+          "lon": -27.401,
+          "lat": -20.154,
+          "basis": "logged",
+          "date": "1794-07-21",
+          "ref": "Table of noon positions, Descubierta, July 1794"
+        },
+        {
+          "lon": -27.368,
+          "lat": -18.636,
+          "basis": "logged",
+          "date": "1794-07-22",
+          "ref": "Table of noon positions, Descubierta, July 1794"
+        },
+        {
+          "lon": -27.118,
+          "lat": -16.642,
+          "basis": "logged",
+          "date": "1794-07-23",
+          "ref": "Table of noon positions, Descubierta, July 1794"
+        },
+        {
+          "lon": -26.801,
+          "lat": -15.184,
+          "basis": "logged",
+          "date": "1794-07-24",
+          "ref": "Table of noon positions, Descubierta, July 1794"
+        },
+        {
+          "lon": -26.698,
+          "lat": -13.528,
+          "basis": "logged",
+          "date": "1794-07-25",
+          "ref": "Table of noon positions, Descubierta, July 1794"
+        },
+        {
+          "lon": -26.815,
+          "lat": -11.604,
+          "basis": "logged",
+          "date": "1794-07-26",
+          "ref": "Table of noon positions, Descubierta, July 1794"
+        },
+        {
+          "lon": -26.926,
+          "lat": -9.861,
+          "basis": "logged",
+          "date": "1794-07-27",
+          "ref": "Table of noon positions, Descubierta, July 1794"
+        },
+        {
+          "lon": -26.784,
+          "lat": -8.278,
+          "basis": "logged",
+          "date": "1794-07-28",
+          "ref": "Table of noon positions, Descubierta, July 1794"
+        },
+        {
+          "lon": -26.712,
+          "lat": -6.76,
+          "basis": "logged",
+          "date": "1794-07-29",
+          "ref": "Table of noon positions, Descubierta, July 1794"
+        },
+        {
+          "lon": -26.64,
+          "lat": -4.817,
+          "basis": "logged",
+          "date": "1794-07-30",
+          "ref": "Table of noon positions, Descubierta, July 1794"
+        },
+        {
+          "lon": -26.587,
+          "lat": -2.651,
+          "basis": "logged",
+          "date": "1794-07-31",
+          "ref": "Table of noon positions, Descubierta, July 1794"
+        },
+        {
+          "lon": -26.791,
+          "lat": -0.672,
+          "basis": "logged",
+          "date": "1794-08-01",
+          "ref": "Table of noon positions, Descubierta, August 1794"
+        },
+        {
+          "lon": -26.732,
+          "lat": 0.694,
+          "basis": "logged",
+          "date": "1794-08-02",
+          "ref": "Table of noon positions, Descubierta, August 1794"
+        },
+        {
+          "lon": -26.476,
+          "lat": 2.594,
+          "basis": "logged",
+          "date": "1794-08-03",
+          "ref": "Table of noon positions, Descubierta, August 1794"
         },
         {
           "lon": -25.79,
@@ -3638,20 +4412,222 @@
           "source": "journal"
         },
         {
-          "lon": -33.023,
-          "lat": 33.783,
+          "lon": -26.609,
+          "lat": 6.017,
           "basis": "logged",
-          "date": "1794-09-05",
+          "date": "1794-08-05",
+          "ref": "Table of noon positions, Descubierta, August 1794"
+        },
+        {
+          "lon": -25.243,
+          "lat": 7.917,
+          "basis": "logged",
+          "date": "1794-08-06",
+          "ref": "Table of noon positions, Descubierta, August 1794"
+        },
+        {
+          "lon": -25.726,
+          "lat": 9.583,
+          "basis": "logged",
+          "date": "1794-08-07",
+          "ref": "Table of noon positions, Descubierta, August 1794"
+        },
+        {
+          "lon": -26.007,
+          "lat": 10.775,
+          "basis": "logged",
+          "date": "1794-08-08",
+          "ref": "Table of noon positions, Descubierta, August 1794"
+        },
+        {
+          "lon": -26.747,
+          "lat": 11.758,
+          "basis": "logged",
+          "date": "1794-08-09",
+          "ref": "Table of noon positions, Descubierta, August 1794"
+        },
+        {
+          "lon": -26.523,
+          "lat": 12.4,
+          "basis": "logged",
+          "date": "1794-08-10",
+          "ref": "Table of noon positions, Descubierta, August 1794"
+        },
+        {
+          "lon": -27.133,
+          "lat": 12.267,
+          "basis": "logged",
+          "date": "1794-08-11",
+          "ref": "Table of noon positions, Descubierta, August 1794"
+        },
+        {
+          "lon": -27.546,
+          "lat": 12.169,
+          "basis": "logged",
+          "date": "1794-08-12",
+          "ref": "Table of noon positions, Descubierta, August 1794"
+        },
+        {
+          "lon": -27.608,
+          "lat": 12.5,
+          "basis": "logged",
+          "date": "1794-08-13",
+          "ref": "Table of noon positions, Descubierta, August 1794"
+        },
+        {
+          "lon": -27.885,
+          "lat": 13.178,
+          "basis": "logged",
+          "date": "1794-08-14",
+          "ref": "Table of noon positions, Descubierta, August 1794"
+        },
+        {
+          "lon": -28.76,
+          "lat": 13.55,
+          "basis": "logged",
+          "date": "1794-08-15",
+          "ref": "Table of noon positions, Descubierta, August 1794"
+        },
+        {
+          "lon": -28.745,
+          "lat": 13.658,
+          "basis": "logged",
+          "date": "1794-08-16",
+          "ref": "Table of noon positions, Descubierta, August 1794"
+        },
+        {
+          "lon": -29.56,
+          "lat": 14.008,
+          "basis": "logged",
+          "date": "1794-08-17",
+          "ref": "Table of noon positions, Descubierta, August 1794"
+        },
+        {
+          "lon": -29.689,
+          "lat": 14.539,
+          "basis": "logged",
+          "date": "1794-08-18",
+          "ref": "Table of noon positions, Descubierta, August 1794"
+        },
+        {
+          "lon": -29.901,
+          "lat": 15.542,
+          "basis": "logged",
+          "date": "1794-08-19",
+          "ref": "Table of noon positions, Descubierta, August 1794"
+        },
+        {
+          "lon": -31.145,
+          "lat": 16.556,
+          "basis": "logged",
+          "date": "1794-08-20",
+          "ref": "Table of noon positions, Descubierta, August 1794"
+        },
+        {
+          "lon": -32.104,
+          "lat": 17.631,
+          "basis": "logged",
+          "date": "1794-08-21",
+          "ref": "Table of noon positions, Descubierta, August 1794"
+        },
+        {
+          "lon": -32.703,
+          "lat": 18.75,
+          "basis": "logged",
+          "date": "1794-08-22",
+          "ref": "Table of noon positions, Descubierta, August 1794"
+        },
+        {
+          "lon": -33.322,
+          "lat": 19.867,
+          "basis": "logged",
+          "date": "1794-08-23",
+          "ref": "Table of noon positions, Descubierta, August 1794"
+        },
+        {
+          "lon": -34.041,
+          "lat": 21.033,
+          "basis": "logged",
+          "date": "1794-08-24",
+          "ref": "Table of noon positions, Descubierta, August 1794"
+        },
+        {
+          "lon": -34.564,
+          "lat": 22.356,
+          "basis": "logged",
+          "date": "1794-08-25",
+          "ref": "Table of noon positions, Descubierta, August 1794"
+        },
+        {
+          "lon": -34.937,
+          "lat": 23.444,
+          "basis": "logged",
+          "date": "1794-08-26",
+          "ref": "Table of noon positions, Descubierta, August 1794"
+        },
+        {
+          "lon": -35.139,
+          "lat": 24.872,
+          "basis": "logged",
+          "date": "1794-08-27",
+          "ref": "Table of noon positions, Descubierta, August 1794"
+        },
+        {
+          "lon": -35.056,
+          "lat": 26.414,
+          "basis": "logged",
+          "date": "1794-08-28",
+          "ref": "Table of noon positions, Descubierta, August 1794"
+        },
+        {
+          "lon": -35.435,
+          "lat": 27.428,
+          "basis": "logged",
+          "date": "1794-08-29",
+          "ref": "Table of noon positions, Descubierta, August 1794"
+        },
+        {
+          "lon": -36.029,
+          "lat": 28.183,
+          "basis": "logged",
+          "date": "1794-08-30",
+          "ref": "Table of noon positions, Descubierta, August 1794"
+        },
+        {
+          "lon": -35.562,
+          "lat": 29.078,
+          "basis": "logged",
+          "date": "1794-08-31",
+          "ref": "Table of noon positions, Descubierta, August 1794"
+        },
+        {
+          "lon": -36.89,
+          "lat": 29.786,
+          "basis": "logged",
+          "date": "1794-09-01",
           "ref": "Table of noon positions, Descubierta, September 1794"
-        }
-      ]
-    },
-    {
-      "id": "home-azores",
-      "mode": "sea",
-      "certainty": "documented",
-      "source": "journal",
-      "waypoints": [
+        },
+        {
+          "lon": -36.898,
+          "lat": 30.619,
+          "basis": "logged",
+          "date": "1794-09-02",
+          "ref": "Table of noon positions, Descubierta, September 1794"
+        },
+        {
+          "lon": -36.076,
+          "lat": 31.767,
+          "basis": "logged",
+          "date": "1794-09-03",
+          "ref": "Table of noon positions, Descubierta, September 1794"
+        },
+        {
+          "lon": -34.808,
+          "lat": 33.334,
+          "basis": "logged",
+          "date": "1794-09-04",
+          "ref": "Table of noon positions, Descubierta, September 1794"
+        },
         {
           "lon": -33.023,
           "lat": 33.783,
