@@ -99,7 +99,8 @@ Licence), river legs follow Natural Earth (`scripts/river-route.ts`), the rest p
 - **Sea check:** 324 long passages on 37 voyages read again for calls and printed positions: 335 points added. Worst errors fixed: Rasmussen's ship
   drawn north of Greenland, Cook 2 without Ascension and Fernando de Noronha, Niebuhr without Iceland, Drake and Beagle round Tierra del Fuego
   (the Narrows are closed on our coast; their shaping points are set by hand, so do not remove them). Islands only sighted from afar are left out.
-  Bougainville and Bellingshausen were partly keyword-searched; Malaspina's July to September 1794 table is unreadable in the scan.
+  Then Bougainville and Bellingshausen were read in full (he went up New Ireland's east coast, not the west; Pentecost was only seen), and
+  Malaspina's tables to Sydney and home were typed in from the page images, which are clear where the text layer is not. A few of his other months still have 700 to 1,400 km gaps.
 - **Still thin, no usable fuller source:** Hōkūleʻa, Przhevalsky (18 latitudes taken, not printed; both Gobi crossings unnamed), Bougainville, Amundsen's march (no printed longitudes), Hanno, Dias, Leif Erikson,
   Nearchus, Zhang Qian, Hasekura. Scott's sledge positions are printed in Simpson 1923, in UK copyright until 2035: not used.
 

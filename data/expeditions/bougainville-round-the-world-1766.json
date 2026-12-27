@@ -198,18 +198,22 @@
           "basis": "shaping"
         },
         {
-          "lon": -4.562,
-          "lat": 48.338,
+          "lon": -4.713,
+          "lat": 48.313,
           "basis": "shaping"
         },
         {
-          "lon": -9.562,
-          "lat": 42.738,
-          "basis": "shaping"
+          "lon": -5.1,
+          "lat": 48.46,
+          "basis": "gazetteer",
+          "place": "Ushant",
+          "date": "1766-12-05",
+          "ref": "Bougainville, A voyage round the world, tr. Forster 1772",
+          "coordSource": "wikidata"
         },
         {
-          "lon": -15.875,
-          "lat": 33.375,
+          "lon": -9.412,
+          "lat": 42.863,
           "basis": "shaping"
         },
         {
@@ -231,7 +235,7 @@
           "lat": 27.75,
           "basis": "gazetteer",
           "place": "Off Ferro, Canary Islands",
-          "date": "1766-12",
+          "date": "1766-12-19",
           "ref": "Forster translation (1772), part I, chapter I",
           "coordSource": "wikidata"
         },
@@ -320,7 +324,8 @@
           "ref": "Forster translation (1772), part I, chapters III and IV",
           "source": "wpb",
           "coordSource": "wikidata",
-          "stop": true
+          "stop": true,
+          "date": "1767-03-23"
         },
         {
           "lon": -58.287,
@@ -347,7 +352,7 @@
           "lat": -22.911,
           "basis": "gazetteer",
           "place": "Rio de Janeiro",
-          "date": "1767-06",
+          "date": "1767-06-21",
           "note": "The store ship Étoile, carrying Commerson and Baret, joined him here.",
           "ref": "Forster translation (1772), part I, chapter V",
           "coordSource": "wikidata",
@@ -363,7 +368,7 @@
           "lat": -34.398,
           "basis": "gazetteer",
           "place": "Cape Castillos (Cabo Polonio)",
-          "date": "1767-07",
+          "date": "1767-07-28",
           "ref": "voyageautourdumo00boug",
           "coordSource": "wikidata"
         },
@@ -413,8 +418,17 @@
           "coordSource": "wikidata"
         },
         {
-          "lon": -57.875,
-          "lat": -41.375,
+          "lon": -55.932,
+          "lat": -34.946,
+          "basis": "gazetteer",
+          "place": "Isla de Flores",
+          "date": "1767-11-14",
+          "ref": "Bougainville, A voyage round the world, tr. Forster 1772",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -57.037,
+          "lat": -37.787,
           "basis": "shaping"
         },
         {
@@ -442,6 +456,28 @@
           "ref": "Forster translation (1772), part I, chapter VIII, 27 November"
         },
         {
+          "lon": -68.662,
+          "lat": -52.012,
+          "basis": "shaping"
+        },
+        {
+          "lon": -68.869,
+          "lat": -52.058,
+          "basis": "logged",
+          "date": "1767-12-02",
+          "ref": "Bougainville, A voyage round the world, tr. Forster 1772"
+        },
+        {
+          "lon": -68.612,
+          "lat": -52.037,
+          "basis": "shaping"
+        },
+        {
+          "lon": -68.362,
+          "lat": -52.287,
+          "basis": "shaping"
+        },
+        {
           "lon": -68.354,
           "lat": -52.333,
           "basis": "gazetteer",
@@ -453,9 +489,23 @@
           "stop": true
         },
         {
-          "lon": -68.687,
-          "lat": -52.462,
+          "lon": -68.437,
+          "lat": -52.387,
           "basis": "shaping"
+        },
+        {
+          "lon": -68.887,
+          "lat": -52.337,
+          "basis": "shaping"
+        },
+        {
+          "lon": -68.95,
+          "lat": -52.3,
+          "basis": "gazetteer",
+          "place": "Possession Bay (anchorage)",
+          "date": "1767-12-07",
+          "ref": "Bougainville, A voyage round the world, tr. Forster 1772",
+          "coordSource": "wikidata"
         },
         {
           "lon": -69.534,
@@ -463,6 +513,25 @@
           "basis": "gazetteer",
           "place": "First Narrows",
           "ref": "Forster translation (1772), part I, chapter VIII",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -70.112,
+          "lat": -52.612,
+          "basis": "shaping"
+        },
+        {
+          "lon": -70.137,
+          "lat": -52.612,
+          "basis": "shaping"
+        },
+        {
+          "lon": -70.164,
+          "lat": -52.59,
+          "basis": "gazetteer",
+          "place": "Boucault Bay (anchorage)",
+          "date": "1767-12-08",
+          "ref": "Bougainville, A voyage round the world, tr. Forster 1772",
           "coordSource": "wikidata"
         },
         {
@@ -482,12 +551,26 @@
           "coordSource": "wikidata"
         },
         {
-          "lon": -70.962,
-          "lat": -53.762,
+          "lon": -70.934,
+          "lat": -53.607,
+          "basis": "gazetteer",
+          "place": "Port Famine (Point St. Anne)",
+          "date": "1767-12-16",
+          "ref": "Bougainville, A voyage round the world, tr. Forster 1772",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -70.937,
+          "lat": -53.637,
           "basis": "shaping"
         },
         {
-          "lon": -71.112,
+          "lon": -70.937,
+          "lat": -53.737,
+          "basis": "shaping"
+        },
+        {
+          "lon": -71.087,
           "lat": -53.887,
           "basis": "shaping"
         },
@@ -510,13 +593,41 @@
           "coordSource": "wikidata"
         },
         {
-          "lon": -72.137,
-          "lat": -53.837,
+          "lon": -71.102,
+          "lat": -53.836,
+          "basis": "gazetteer",
+          "place": "French Bay (Baie Francaise, anchorage)",
+          "date": "1767-12-16",
+          "ref": "Bougainville, A voyage round the world, tr. Forster 1772",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -71.262,
+          "lat": -53.912,
           "basis": "shaping"
         },
         {
-          "lon": -72.362,
-          "lat": -53.637,
+          "lon": -71.912,
+          "lat": -53.812,
+          "basis": "shaping"
+        },
+        {
+          "lon": -72.012,
+          "lat": -53.712,
+          "basis": "shaping"
+        },
+        {
+          "lon": -72,
+          "lat": -53.7,
+          "basis": "gazetteer",
+          "place": "Port Galant (Fortescue Bay)",
+          "date": "1767-12-31",
+          "ref": "Bougainville, A voyage round the world, tr. Forster 1772",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -72.287,
+          "lat": -53.712,
           "basis": "shaping"
         },
         {
@@ -525,23 +636,18 @@
           "basis": "shaping"
         },
         {
-          "lon": -73.062,
-          "lat": -53.362,
+          "lon": -73.412,
+          "lat": -53.137,
           "basis": "shaping"
         },
         {
-          "lon": -73.262,
-          "lat": -53.387,
+          "lon": -73.462,
+          "lat": -53.087,
           "basis": "shaping"
         },
         {
-          "lon": -74.625,
-          "lat": -53.125,
-          "basis": "shaping"
-        },
-        {
-          "lon": -74.737,
-          "lat": -52.762,
+          "lon": -73.837,
+          "lat": -52.987,
           "basis": "shaping"
         },
         {
@@ -549,7 +655,7 @@
           "lat": -52.718,
           "basis": "gazetteer",
           "place": "Cape Pillar",
-          "date": "1768-01",
+          "date": "1768-01-26",
           "note": "They came out into the Pacific after fifty-two days in the strait.",
           "ref": "Forster translation (1772), part I, chapter IX",
           "coordSource": "wikidata"
@@ -567,7 +673,7 @@
           "lat": -52.718,
           "basis": "gazetteer",
           "place": "Cape Pillar",
-          "date": "1768-01",
+          "date": "1768-01-26",
           "ref": "Forster translation (1772), part I, chapter IX",
           "coordSource": "wikidata"
         },
@@ -575,7 +681,7 @@
           "lon": -76.813,
           "lat": -52.833,
           "basis": "logged",
-          "date": "1768-01",
+          "date": "1768-01-26",
           "ref": "Voyage (1771), departure bearing on leaving the Strait: 52°50' S, 79°9' W of Paris",
           "source": "boug1771"
         },
@@ -592,7 +698,7 @@
           "lat": -18.55,
           "basis": "gazetteer",
           "place": "Island of the Lancers",
-          "date": "1768-03",
+          "date": "1768-03-22",
           "ref": "Forster translation (1772), part II, chapter I",
           "coordSource": "wikidata"
         },
@@ -650,76 +756,54 @@
           "coordSource": "wikidata"
         },
         {
-          "lon": -177.787,
-          "lat": -14.362,
-          "basis": "shaping"
-        },
-        {
-          "lon": -178.112,
-          "lat": -14.362,
-          "basis": "shaping"
-        },
-        {
-          "lon": -178.137,
-          "lat": -14.338,
-          "basis": "shaping"
-        },
-        {
-          "lon": -178.137,
-          "lat": -14.312,
-          "basis": "shaping"
-        },
-        {
-          "lon": -178.14,
-          "lat": -14.277,
+          "lon": -170.758,
+          "lat": -14.378,
           "basis": "gazetteer",
-          "place": "Futuna",
+          "place": "Tutuila, south coast (Steps Point)",
+          "date": "1768-05-05",
+          "ref": "Bougainville, A voyage round the world, tr. Forster 1772",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -170.843,
+          "lat": -14.326,
+          "basis": "gazetteer",
+          "place": "Tutuila, west point (Cape Taputapu)",
+          "date": "1768-05-05",
+          "ref": "Bougainville, A voyage round the world, tr. Forster 1772",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -177.9,
+          "lat": -14.05,
+          "basis": "derived",
+          "place": "In sight of Futuna",
           "date": "1768-05-11",
-          "ref": "voyageautourdumo00boug",
-          "coordSource": "wikidata"
+          "ref": "Forster translation (1772), 11 and 12 May 1768: seen to the west-south-west, never nearer than six or seven leagues",
+          "note": "Worked out from the book: the ships never came nearer than about 35 km."
         },
         {
-          "lon": -178.162,
-          "lat": -14.312,
+          "lon": -178.1,
+          "lat": -14.6,
           "basis": "shaping"
         },
         {
-          "lon": 168.238,
-          "lat": -15.737,
-          "basis": "shaping"
-        },
-        {
-          "lon": 168.212,
-          "lat": -15.737,
-          "basis": "shaping"
-        },
-        {
-          "lon": 168.183,
-          "lat": -15.75,
-          "basis": "gazetteer",
-          "place": "Whitsuntide Island (Pentecost, Vanuatu)",
+          "lon": 168.27,
+          "lat": -15.2,
+          "basis": "derived",
+          "place": "Off Maewo (Aurora Island), Vanuatu",
           "date": "1768-05-22",
-          "ref": "Forster translation (1772), part II, chapter V",
-          "coordSource": "wikidata"
+          "ref": "Forster translation (1772), 22 May 1768: ranged the east shore a league and a half off; Pentecost was only seen to the south",
+          "note": "Worked out from the book: a league and a half off the east shore."
         },
         {
-          "lon": 167.712,
-          "lat": -15.513,
+          "lon": 168.15,
+          "lat": -14.8,
           "basis": "shaping"
         },
         {
-          "lon": 167.638,
-          "lat": -15.437,
-          "basis": "shaping"
-        },
-        {
-          "lon": 167.688,
-          "lat": -15.388,
-          "basis": "shaping"
-        },
-        {
-          "lon": 167.763,
-          "lat": -15.338,
+          "lon": 167.8,
+          "lat": -15.1,
           "basis": "shaping"
         },
         {
@@ -732,7 +816,7 @@
           "lat": -15.4,
           "basis": "gazetteer",
           "place": "Isle of Lepers (Ambae, Vanuatu)",
-          "date": "1768-05-24",
+          "date": "1768-05-23",
           "ref": "Forster translation (1772), part II, chapter V, 23-25 May 1768",
           "source": "wpam",
           "coordSource": "wikidata"
@@ -748,13 +832,22 @@
           "basis": "shaping"
         },
         {
-          "lon": 167.087,
-          "lat": -15.612,
+          "lon": 167.663,
+          "lat": -15.412,
           "basis": "shaping"
         },
         {
-          "lon": 164.625,
-          "lat": -16.125,
+          "lon": 167.167,
+          "lat": -15.833,
+          "basis": "gazetteer",
+          "place": "Bougainville Strait (Vanuatu)",
+          "date": "1768-05-26",
+          "ref": "Bougainville, A voyage round the world, tr. Forster 1772",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 166.6,
+          "lat": -15.85,
           "basis": "shaping"
         },
         {
@@ -806,7 +899,7 @@
           "lat": -6.4,
           "basis": "gazetteer",
           "place": "Passage beside Choiseul",
-          "date": "1768-07",
+          "date": "1768-07-01",
           "ref": "Forster translation (1772), part II, chapter V",
           "coordSource": "wikidata"
         },
@@ -840,7 +933,7 @@
           "lat": -5.25,
           "basis": "gazetteer",
           "place": "Bouka",
-          "date": "1768-07",
+          "date": "1768-07-04",
           "ref": "Forster translation (1772), part II, chapter V",
           "coordSource": "wikidata"
         },
@@ -864,7 +957,7 @@
           "lat": -4.8,
           "basis": "gazetteer",
           "place": "Port Praslin, New Ireland",
-          "date": "1768-07",
+          "date": "1768-07-06",
           "note": "Short of food and sick with scurvy, the crews waited out bad weather.",
           "ref": "Forster translation (1772), part II, chapter VI",
           "source": "wpl",
@@ -884,24 +977,58 @@
           "lat": -4.8,
           "basis": "gazetteer",
           "place": "Port Praslin, New Ireland",
-          "date": "1768-07",
+          "date": "1768-07-06",
           "ref": "Forster translation (1772), part II, chapter VI",
           "source": "wpl",
           "coordSource": "wikidata"
         },
         {
-          "lon": 152.837,
-          "lat": -4.812,
+          "lon": 152.863,
+          "lat": -4.838,
           "basis": "shaping"
         },
         {
-          "lon": 152.413,
-          "lat": -4.312,
+          "lon": 152.877,
+          "lat": -4.85,
+          "basis": "gazetteer",
+          "place": "Cape St George",
+          "date": "1768-07-25",
+          "ref": "Bougainville, A voyage round the world, tr. Forster 1772",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 153.25,
+          "lat": -4.6,
           "basis": "shaping"
         },
         {
-          "lon": 151.875,
-          "lat": -3.875,
+          "lon": 153.3,
+          "lat": -4,
+          "basis": "shaping"
+        },
+        {
+          "lon": 152.85,
+          "lat": -3.6,
+          "basis": "shaping"
+        },
+        {
+          "lon": 152.25,
+          "lat": -3.2,
+          "basis": "shaping"
+        },
+        {
+          "lon": 151.6,
+          "lat": -2.8,
+          "basis": "shaping"
+        },
+        {
+          "lon": 150.95,
+          "lat": -2.35,
+          "basis": "shaping"
+        },
+        {
+          "lon": 150.1,
+          "lat": -2.15,
           "basis": "shaping"
         },
         {
@@ -909,7 +1036,7 @@
           "lat": -0.83,
           "basis": "gazetteer",
           "place": "Anchorites (Kaniet Islands)",
-          "date": "1768-08",
+          "date": "1768-08-08",
           "ref": "Forster translation (1772), part II, chapter VII, August 1768",
           "source": "wpk",
           "coordSource": "wikidata"
@@ -932,18 +1059,87 @@
           "source": "boug1771"
         },
         {
-          "lon": 136,
-          "lat": 0,
+          "lon": 134.513,
+          "lat": -1.213,
           "basis": "shaping"
         },
         {
-          "lon": 129.875,
-          "lat": 0.125,
+          "lon": 134.087,
+          "lat": -0.787,
           "basis": "shaping"
         },
         {
-          "lon": 127.113,
-          "lat": -3.237,
+          "lon": 133.988,
+          "lat": -0.713,
+          "basis": "shaping"
+        },
+        {
+          "lon": 132.738,
+          "lat": -0.362,
+          "basis": "shaping"
+        },
+        {
+          "lon": 132.462,
+          "lat": -0.338,
+          "basis": "shaping"
+        },
+        {
+          "lon": 132.388,
+          "lat": -0.312,
+          "basis": "shaping"
+        },
+        {
+          "lon": 130.462,
+          "lat": -0.812,
+          "basis": "shaping"
+        },
+        {
+          "lon": 130.363,
+          "lat": -0.912,
+          "basis": "shaping"
+        },
+        {
+          "lon": 129.389,
+          "lat": -1.183,
+          "basis": "gazetteer",
+          "place": "Boo Islands (Five Isles)",
+          "date": "1768-08-28",
+          "ref": "Bougainville, A voyage round the world, tr. Forster 1772",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 129.3,
+          "lat": -2.6,
+          "basis": "shaping"
+        },
+        {
+          "lon": 128.3,
+          "lat": -2.65,
+          "basis": "shaping"
+        },
+        {
+          "lon": 127.85,
+          "lat": -2.8,
+          "basis": "shaping"
+        },
+        {
+          "lon": 127.6,
+          "lat": -3.05,
+          "basis": "shaping"
+        },
+        {
+          "lon": 127.35,
+          "lat": -3.1,
+          "basis": "shaping"
+        },
+        {
+          "lon": 127.163,
+          "lat": -3.263,
+          "basis": "shaping"
+        },
+        {
+          "lon": 127.137,
+          "lat": -3.263,
           "basis": "shaping"
         },
         {
@@ -951,7 +1147,7 @@
           "lat": -3.26,
           "basis": "gazetteer",
           "place": "Gulf of Cajeli, Buru",
-          "date": "1768-09-01",
+          "date": "1768-09-02",
           "note": "A Dutch post gave the starving crews fresh food.",
           "ref": "Forster translation (1772), 1 September 1768",
           "coordSource": "wikidata",
@@ -985,6 +1181,16 @@
           "date": "1768-09-09",
           "ref": "Forster translation (1772), part II, chapter VII, 9 September",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 125.887,
+          "lat": -2.362,
+          "basis": "shaping"
+        },
+        {
+          "lon": 125.837,
+          "lat": -2.412,
+          "basis": "shaping"
         },
         {
           "lon": 122.887,
@@ -1031,9 +1237,23 @@
           "basis": "shaping"
         },
         {
-          "lon": 122.488,
-          "lat": -5.487,
+          "lon": 122.613,
+          "lat": -5.388,
           "basis": "shaping"
+        },
+        {
+          "lon": 122.613,
+          "lat": -5.437,
+          "basis": "shaping"
+        },
+        {
+          "lon": 122.617,
+          "lat": -5.467,
+          "basis": "gazetteer",
+          "place": "Baubau (Dutch settlement, anchorage)",
+          "date": "1768-09-16",
+          "ref": "Bougainville, A voyage round the world, tr. Forster 1772",
+          "coordSource": "wikidata"
         },
         {
           "lon": 120.466,
@@ -1045,14 +1265,41 @@
           "coordSource": "wikidata"
         },
         {
-          "lon": 107.063,
-          "lat": -5.862,
+          "lon": 119.488,
+          "lat": -5.713,
           "basis": "shaping"
         },
         {
-          "lon": 106.837,
-          "lat": -6.062,
+          "lon": 119.285,
+          "lat": -5.507,
+          "basis": "gazetteer",
+          "place": "Tanakeke Island",
+          "date": "1768-09-19",
+          "ref": "Bougainville, A voyage round the world, tr. Forster 1772",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 110.921,
+          "lat": -6.383,
+          "basis": "gazetteer",
+          "place": "Mandalika Island (Java)",
+          "date": "1768-09-24",
+          "ref": "Bougainville, A voyage round the world, tr. Forster 1772",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 107.038,
+          "lat": -5.888,
           "basis": "shaping"
+        },
+        {
+          "lon": 106.844,
+          "lat": -5.957,
+          "basis": "gazetteer",
+          "place": "Edam Island (Damar Besar)",
+          "date": "1768-09-28",
+          "ref": "Bougainville, A voyage round the world, tr. Forster 1772",
+          "coordSource": "wikidata"
         },
         {
           "lon": 106.827,
@@ -1093,7 +1340,7 @@
           "lat": -6.591,
           "basis": "gazetteer",
           "place": "Prince's Island, Sunda Strait",
-          "date": "1768-10",
+          "date": "1768-10-19",
           "ref": "Forster translation (1772), part II, chapter IX",
           "coordSource": "wikidata"
         },
@@ -1112,8 +1359,31 @@
           "coordSource": "wikidata"
         },
         {
-          "lon": 57.588,
-          "lat": -19.963,
+          "lon": 57.783,
+          "lat": -19.85,
+          "basis": "gazetteer",
+          "place": "Round Island",
+          "date": "1768-11-07",
+          "ref": "Bougainville, A voyage round the world, tr. Forster 1772",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 57.621,
+          "lat": -19.941,
+          "basis": "gazetteer",
+          "place": "Gunner's Quoin (Coin de Mire)",
+          "date": "1768-11-07",
+          "ref": "Bougainville, A voyage round the world, tr. Forster 1772",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 57.563,
+          "lat": -19.987,
+          "basis": "shaping"
+        },
+        {
+          "lon": 57.512,
+          "lat": -20.037,
           "basis": "shaping"
         },
         {
@@ -1154,23 +1424,35 @@
           "basis": "shaping"
         },
         {
-          "lon": 55.438,
-          "lat": -21.638,
+          "lon": 57.004,
+          "lat": -20.367,
+          "basis": "logged",
+          "date": "1768-12-12",
+          "ref": "Bougainville, A voyage round the world, tr. Forster 1772"
+        },
+        {
+          "lon": 55.613,
+          "lat": -21.513,
           "basis": "shaping"
         },
         {
-          "lon": 25.125,
-          "lat": -35.125,
+          "lon": 24.963,
+          "lat": -34.212,
           "basis": "shaping"
         },
         {
-          "lon": 18.875,
-          "lat": -34.875,
+          "lon": 22.488,
+          "lat": -34.812,
+          "basis": "shaping"
+        },
+        {
+          "lon": 18.863,
+          "lat": -34.787,
           "basis": "shaping"
         },
         {
           "lon": 18.313,
-          "lat": -34.212,
+          "lat": -34.237,
           "basis": "shaping"
         },
         {
@@ -1193,9 +1475,16 @@
           "lat": -33.925,
           "basis": "gazetteer",
           "place": "Cape of Good Hope",
-          "date": "1769-01",
+          "date": "1769-01-09",
           "ref": "Forster translation (1772), part II, chapter IX",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 18.137,
+          "lat": -33.667,
+          "basis": "logged",
+          "date": "1769-01-17",
+          "ref": "Bougainville, A voyage round the world, tr. Forster 1772"
         },
         {
           "lon": -5.812,
@@ -1216,7 +1505,7 @@
           "lon": -5.715,
           "lat": -15.965,
           "basis": "gazetteer",
-          "place": "Saint Helena",
+          "place": "Off Saint Helena",
           "date": "1769-01-29",
           "ref": "voyageautourdumo00boug",
           "coordSource": "wikidata"

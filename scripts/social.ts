@@ -1,4 +1,4 @@
-/** Draws the preview pictures for shared links from the running dev server: public/social.png, and a route map per expedition. */
+/** Draws the preview pictures for shared links from the running dev server: public/social.png, and a route map per expedition, or only for the ids given after the address. */
 import { mkdirSync, readdirSync, readFileSync } from 'node:fs';
 import { chromium, type Page } from '@playwright/test';
 import { boundingCap } from '../src/geo/cap.ts';
@@ -38,7 +38,8 @@ function mapFor(id: string): string {
 }
 
 mkdirSync('public/maps', { recursive: true });
-const ids = readdirSync('data/expeditions').map((f) => f.replace('.json', ''));
+const named = process.argv.slice(3);
+const ids = named.length ? named : readdirSync('data/expeditions').map((f) => f.replace('.json', ''));
 await Promise.all(Array.from({ length: 4 }, async () => {
   for (let id = ids.pop(); id; id = ids.pop()) {
     const page = await open(`?expedition=${id}${mapFor(id)}`, '.wordmark { top: auto !important; bottom: 56px }');
