@@ -1,6 +1,6 @@
 # Routes of Exploration
 
-An interactive map of explorers' journeys: https://joewdavies.github.io/routes-of-exploration/
+An interactive map of explorers' journeys: https://routesofexploration.com/
 
 All routes show at once. Search, filter or tap one to follow it, with its story, stops, dates and sources. Colour shows
 the era; a solid, dashed or dotted line shows how well the route is known.
