@@ -88,7 +88,7 @@ Single tracker for the project. Keep under a page; update at each handover.
 
 ## Route detail
 `routes.json` holds only real points and the browser curves them. 14 expeditions follow transcribed daily logs (Open Government
-Licence), river legs follow Natural Earth (`scripts/river-route.ts`), the rest printed journals. Sourced positions, rivers aside: 6455 in the first 60.
+Licence), river legs follow Natural Earth (`scripts/river-route.ts`), the rest printed journals. Sourced positions, rivers aside: 6455 in the first 60 in December 2026, more since.
 - **Checked December 2026:** every route compared with its sources. Worst errors fixed: Bellingshausen (misread digits, 2,200 km),
   Amundsen's *Fram* cruise (555 km), Cook 2 (one log a day ahead), La Pérouse (wrong longitude column, 350 km).
 - **Limits of that check:** where a book prints no position, it shows the traveller was there, not that the modern place is right.
@@ -96,6 +96,10 @@ Licence), river legs follow Natural Earth (`scripts/river-route.ts`), the rest p
   contested, and the main rival locations are named in the notes; 93 could not be checked.
 - **Way check:** 245 long undocumented stretches compared with the travellers' own words: wrong mode or road in 14 routes, now corrected
   (worst: Ibn Battuta's boats, La Salle across Lake Michigan). Not placeable: De Soto west, Hedin's Arka-tagh, Polo's Pamir and Tebet.
+- **Sea check:** 324 long passages on 37 voyages read again for calls and printed positions: 335 points added. Worst errors fixed: Rasmussen's ship
+  drawn north of Greenland, Cook 2 without Ascension and Fernando de Noronha, Niebuhr without Iceland, Drake and Beagle round Tierra del Fuego
+  (the Narrows are closed on our coast; their shaping points are set by hand, so do not remove them). Islands only sighted from afar are left out.
+  Bougainville and Bellingshausen were partly keyword-searched; Malaspina's July to September 1794 table is unreadable in the scan.
 - **Still thin, no usable fuller source:** Hōkūleʻa, Przhevalsky (18 latitudes taken, not printed; both Gobi crossings unnamed), Bougainville, Amundsen's march (no printed longitudes), Hanno, Dias, Leif Erikson,
   Nearchus, Zhang Qian, Hasekura. Scott's sledge positions are printed in Simpson 1923, in UK copyright until 2035: not used.
 
