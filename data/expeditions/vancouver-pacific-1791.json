@@ -729,7 +729,7 @@
           "lon": 19.35,
           "lat": -35.87,
           "basis": "logged",
-          "date": "1791-07-18",
+          "date": "1791-08-18",
           "ref": "Noon position in the transcribed log",
           "source": "log"
         },
@@ -737,7 +737,7 @@
           "lon": 22.25,
           "lat": -37.5,
           "basis": "logged",
-          "date": "1791-07-19",
+          "date": "1791-08-19",
           "ref": "Noon position in the transcribed log",
           "source": "log"
         },
@@ -745,7 +745,7 @@
           "lon": 25.02,
           "lat": -37.67,
           "basis": "logged",
-          "date": "1791-07-20",
+          "date": "1791-08-20",
           "ref": "Noon position in the transcribed log",
           "source": "log"
         },
@@ -753,7 +753,7 @@
           "lon": 27.22,
           "lat": -38,
           "basis": "logged",
-          "date": "1791-07-21",
+          "date": "1791-08-21",
           "ref": "Noon position in the transcribed log",
           "source": "log"
         },
@@ -761,7 +761,7 @@
           "lon": 29.85,
           "lat": -38.65,
           "basis": "logged",
-          "date": "1791-07-22",
+          "date": "1791-08-22",
           "ref": "Noon position in the transcribed log",
           "source": "log"
         },
@@ -769,7 +769,7 @@
           "lon": 34.33,
           "lat": -39.47,
           "basis": "logged",
-          "date": "1791-07-24",
+          "date": "1791-08-24",
           "ref": "Noon position in the transcribed log",
           "source": "log"
         },
@@ -777,7 +777,7 @@
           "lon": 37.62,
           "lat": -39.7,
           "basis": "logged",
-          "date": "1791-07-26",
+          "date": "1791-08-26",
           "ref": "Noon position in the transcribed log",
           "source": "log"
         },
@@ -785,7 +785,7 @@
           "lon": 40.8,
           "lat": -39.37,
           "basis": "logged",
-          "date": "1791-07-27",
+          "date": "1791-08-27",
           "ref": "Noon position in the transcribed log",
           "source": "log"
         },
@@ -793,7 +793,7 @@
           "lon": 42.47,
           "lat": -38.93,
           "basis": "logged",
-          "date": "1791-07-28",
+          "date": "1791-08-28",
           "ref": "Noon position in the transcribed log",
           "source": "log"
         },
@@ -801,7 +801,7 @@
           "lon": 45.75,
           "lat": -38.67,
           "basis": "logged",
-          "date": "1791-07-29",
+          "date": "1791-08-29",
           "ref": "Noon position in the transcribed log",
           "source": "log"
         },
@@ -809,7 +809,7 @@
           "lon": 48.03,
           "lat": -37.97,
           "basis": "logged",
-          "date": "1791-07-30",
+          "date": "1791-08-30",
           "ref": "Noon position in the transcribed log",
           "source": "log"
         },
@@ -817,7 +817,7 @@
           "lon": 49.03,
           "lat": -38.32,
           "basis": "logged",
-          "date": "1791-07-31",
+          "date": "1791-08-31",
           "ref": "Noon position in the transcribed log",
           "source": "log"
         },
@@ -1028,140 +1028,157 @@
           "source": "log"
         },
         {
-          "lon": 119.87,
+          "lon": 119.99,
           "lat": -34.3,
-          "basis": "logged",
+          "basis": "derived",
           "date": "1791-10-13",
           "ref": "Noon position in the transcribed log",
-          "source": "log"
+          "source": "log",
+          "note": "The ship's log had drifted in longitude; moved to agree with the book"
         },
         {
-          "lon": 121.35,
+          "lon": 121.59,
           "lat": -34.57,
-          "basis": "logged",
+          "basis": "derived",
           "date": "1791-10-14",
           "ref": "Noon position in the transcribed log",
-          "source": "log"
+          "source": "log",
+          "note": "The ship's log had drifted in longitude; moved to agree with the book"
         },
         {
-          "lon": 121.25,
+          "lon": 121.6,
           "lat": -34.97,
-          "basis": "logged",
+          "basis": "derived",
           "date": "1791-10-15",
           "ref": "Noon position in the transcribed log",
-          "source": "log"
+          "source": "log",
+          "note": "The ship's log had drifted in longitude; moved to agree with the book"
         },
         {
-          "lon": 122.05,
+          "lon": 122.52,
           "lat": -35.5,
-          "basis": "logged",
+          "basis": "derived",
           "date": "1791-10-16",
           "ref": "Noon position in the transcribed log",
-          "source": "log"
+          "source": "log",
+          "note": "The ship's log had drifted in longitude; moved to agree with the book"
         },
         {
-          "lon": 124.05,
+          "lon": 124.64,
           "lat": -35.95,
-          "basis": "logged",
+          "basis": "derived",
           "date": "1791-10-17",
           "ref": "Noon position in the transcribed log",
-          "source": "log"
+          "source": "log",
+          "note": "The ship's log had drifted in longitude; moved to agree with the book"
         },
         {
-          "lon": 126.58,
+          "lon": 127.4,
           "lat": -37.75,
-          "basis": "logged",
+          "basis": "derived",
           "date": "1791-10-19",
           "ref": "Noon position in the transcribed log",
-          "source": "log"
+          "source": "log",
+          "note": "The ship's log had drifted in longitude; moved to agree with the book"
         },
         {
-          "lon": 128.38,
+          "lon": 129.32,
           "lat": -38.7,
-          "basis": "logged",
+          "basis": "derived",
           "date": "1791-10-20",
           "ref": "Noon position in the transcribed log",
-          "source": "log"
+          "source": "log",
+          "note": "The ship's log had drifted in longitude; moved to agree with the book"
         },
         {
-          "lon": 130.73,
+          "lon": 131.79,
           "lat": -39.7,
-          "basis": "logged",
+          "basis": "derived",
           "date": "1791-10-21",
           "ref": "Noon position in the transcribed log",
-          "source": "log"
+          "source": "log",
+          "note": "The ship's log had drifted in longitude; moved to agree with the book"
         },
         {
-          "lon": 133.22,
+          "lon": 134.4,
           "lat": -41.12,
-          "basis": "logged",
+          "basis": "derived",
           "date": "1791-10-22",
           "ref": "Noon position in the transcribed log",
-          "source": "log"
+          "source": "log",
+          "note": "The ship's log had drifted in longitude; moved to agree with the book"
         },
         {
-          "lon": 136.48,
+          "lon": 137.78,
           "lat": -42.4,
-          "basis": "logged",
+          "basis": "derived",
           "date": "1791-10-23",
           "ref": "Noon position in the transcribed log",
-          "source": "log"
+          "source": "log",
+          "note": "The ship's log had drifted in longitude; moved to agree with the book"
         },
         {
-          "lon": 139.98,
+          "lon": 141.39,
           "lat": -43.3,
-          "basis": "logged",
+          "basis": "derived",
           "date": "1791-10-24",
           "ref": "Noon position in the transcribed log",
-          "source": "log"
+          "source": "log",
+          "note": "The ship's log had drifted in longitude; moved to agree with the book"
         },
         {
-          "lon": 141.42,
+          "lon": 142.95,
           "lat": -43.38,
-          "basis": "logged",
+          "basis": "derived",
           "date": "1791-10-25",
           "ref": "Noon position in the transcribed log",
-          "source": "log"
+          "source": "log",
+          "note": "The ship's log had drifted in longitude; moved to agree with the book"
         },
         {
-          "lon": 143.55,
+          "lon": 145.2,
           "lat": -43.82,
-          "basis": "logged",
+          "basis": "derived",
           "date": "1791-10-26",
           "ref": "Noon position in the transcribed log",
-          "source": "log"
+          "source": "log",
+          "note": "The ship's log had drifted in longitude; moved to agree with the book"
         },
         {
-          "lon": 144.6,
+          "lon": 146.35,
           "lat": -43.93,
-          "basis": "logged",
+          "basis": "derived",
           "date": "1791-10-27",
           "ref": "Noon position in the transcribed log",
-          "source": "log"
+          "source": "log",
+          "note": "The ship's log had drifted in longitude; moved to agree with the book"
         },
         {
-          "lon": 147.22,
+          "lon": 149.07,
           "lat": -44.55,
-          "basis": "logged",
+          "basis": "derived",
           "date": "1791-10-28",
           "ref": "Noon position in the transcribed log",
-          "source": "log"
+          "source": "log",
+          "note": "The ship's log had drifted in longitude; moved to agree with the book"
         },
         {
-          "lon": 157.85,
+          "lon": 159.7,
           "lat": -44.78,
-          "basis": "logged",
+          "basis": "derived",
           "date": "1791-10-31",
           "ref": "Noon position in the transcribed log",
-          "source": "log"
+          "source": "log",
+          "note": "The ship's log had drifted in longitude; moved to agree with the book"
         },
         {
-          "lon": 160.73,
+          "lon": 162.58,
           "lat": -46.2,
-          "basis": "logged",
+          "basis": "derived",
           "date": "1791-11-01",
           "ref": "Noon position in the transcribed log",
-          "source": "log"
+          "source": "log",
+          "note": "The ship's log had drifted in longitude; moved to agree with the book"
         },
         {
           "lon": 166.593,
@@ -1296,6 +1313,14 @@
           "source": "log"
         },
         {
+          "date": "1791-12-13",
+          "lat": -36.217,
+          "lon": -145.45,
+          "basis": "logged",
+          "source": "v1",
+          "ref": "Vancouver, A Voyage of Discovery, vol. 1, December 1791"
+        },
+        {
           "lon": -145.67,
           "lat": -31.72,
           "basis": "logged",
@@ -1304,44 +1329,48 @@
           "source": "log"
         },
         {
-          "lon": -145.93,
+          "lon": -145.75,
           "lat": -31.92,
-          "basis": "logged",
+          "basis": "derived",
           "date": "1791-12-16",
           "ref": "Noon position in the transcribed log",
-          "source": "log"
+          "source": "log",
+          "note": "The ship's log had drifted in longitude; moved to agree with the book"
         },
         {
-          "lon": -145.42,
+          "lon": -145.05,
           "lat": -31,
-          "basis": "logged",
+          "basis": "derived",
           "date": "1791-12-17",
           "ref": "Noon position in the transcribed log",
-          "source": "log"
+          "source": "log",
+          "note": "The ship's log had drifted in longitude; moved to agree with the book"
         },
         {
-          "lon": -145.43,
+          "lon": -144.88,
           "lat": -31.3,
-          "basis": "logged",
+          "basis": "derived",
           "date": "1791-12-18",
           "ref": "Noon position in the transcribed log",
-          "source": "log"
+          "source": "log",
+          "note": "The ship's log had drifted in longitude; moved to agree with the book"
         },
         {
-          "lon": -145.55,
+          "lon": -144.63,
           "lat": -30.28,
-          "basis": "logged",
+          "basis": "derived",
           "date": "1791-12-20",
           "ref": "Noon position in the transcribed log",
-          "source": "log"
+          "source": "log",
+          "note": "The ship's log had drifted in longitude; moved to agree with the book"
         },
         {
-          "lon": -145.83,
+          "lon": -144.633,
           "lat": -29.25,
           "basis": "logged",
           "date": "1791-12-21",
-          "ref": "Noon position in the transcribed log",
-          "source": "log"
+          "ref": "Vancouver, A Voyage of Discovery, vol. 1, December 1791",
+          "source": "v1"
         },
         {
           "lon": -144.333,
@@ -1354,28 +1383,31 @@
           "source": "v1"
         },
         {
-          "lon": -145.72,
+          "lon": -144.82,
           "lat": -26.45,
-          "basis": "logged",
+          "basis": "derived",
           "date": "1791-12-23",
           "ref": "Noon position in the transcribed log",
-          "source": "log"
+          "source": "log",
+          "note": "The ship's log had drifted in longitude; moved to agree with the book"
         },
         {
-          "lon": -146.4,
+          "lon": -145.8,
           "lat": -24.1,
-          "basis": "logged",
+          "basis": "derived",
           "date": "1791-12-24",
           "ref": "Noon position in the transcribed log",
-          "source": "log"
+          "source": "log",
+          "note": "The ship's log had drifted in longitude; moved to agree with the book"
         },
         {
-          "lon": -147.92,
+          "lon": -147.62,
           "lat": -21.07,
-          "basis": "logged",
+          "basis": "derived",
           "date": "1791-12-25",
           "ref": "Noon position in the transcribed log",
-          "source": "log"
+          "source": "log",
+          "note": "The ship's log had drifted in longitude; moved to agree with the book"
         },
         {
           "lon": -148.12,
@@ -2031,6 +2063,11 @@
           "basis": "shaping"
         },
         {
+          "lon": -122.862,
+          "lat": 48.088,
+          "basis": "shaping"
+        },
+        {
           "lon": -122.86,
           "lat": 48.05,
           "basis": "gazetteer",
@@ -2039,6 +2076,11 @@
           "coordSource": "wikidata",
           "ref": "Vancouver, Voyage, vol. 2, May 1792",
           "source": "v2"
+        },
+        {
+          "lon": -122.862,
+          "lat": 48.113,
+          "basis": "shaping"
         },
         {
           "lon": -122.862,
@@ -2519,7 +2561,12 @@
           "basis": "shaping"
         },
         {
-          "lon": -124.212,
+          "lon": -124.262,
+          "lat": 47.238,
+          "basis": "shaping"
+        },
+        {
+          "lon": -124.137,
           "lat": 47.238,
           "basis": "shaping"
         },
@@ -3725,6 +3772,11 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": -119.662,
+          "lat": 34.388,
+          "basis": "shaping"
+        },
+        {
           "lon": -119.187,
           "lat": 34.088,
           "basis": "shaping"
@@ -3751,7 +3803,7 @@
         },
         {
           "lon": -117.162,
-          "lat": 32.688,
+          "lat": 32.662,
           "basis": "shaping"
         },
         {

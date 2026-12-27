@@ -1182,172 +1182,185 @@
           "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
         },
         {
-          "lon": -62.31,
+          "lon": -62.59,
           "lat": -48.92,
           "basis": "derived",
           "date": "1786-01-15",
           "ref": "Noon position in the transcribed log",
           "source": "log",
-          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+          "note": "The longitude in the table had drifted; moved to fit the lands La Pérouse sighted"
         },
         {
-          "lon": -62.38,
+          "lon": -62.94,
           "lat": -49.67,
-          "basis": "logged",
+          "basis": "derived",
           "date": "1786-01-16",
           "ref": "Noon position in the transcribed log",
-          "source": "log"
+          "source": "log",
+          "note": "The longitude in the table had drifted; moved to fit the lands La Pérouse sighted"
         },
         {
-          "lon": -63.5,
+          "lon": -64.34,
           "lat": -50.08,
           "basis": "derived",
           "date": "1786-01-17",
           "ref": "Noon position in the transcribed log",
           "source": "log",
-          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+          "note": "The longitude in the table had drifted; moved to fit the lands La Pérouse sighted"
         },
         {
-          "lon": -64.37,
+          "lon": -65.49,
           "lat": -50.94,
-          "basis": "logged",
+          "basis": "derived",
           "date": "1786-01-18",
           "ref": "Noon position in the transcribed log",
-          "source": "log"
+          "source": "log",
+          "note": "The longitude in the table had drifted; moved to fit the lands La Pérouse sighted"
         },
         {
-          "lon": -65.31,
+          "lon": -66.71,
           "lat": -50.25,
-          "basis": "logged",
+          "basis": "derived",
           "date": "1786-01-19",
           "ref": "Noon position in the transcribed log",
-          "source": "log"
+          "source": "log",
+          "note": "The longitude in the table had drifted; moved to fit the lands La Pérouse sighted"
         },
         {
-          "lon": -66.46,
+          "lon": -68.14,
           "lat": -50.95,
-          "basis": "logged",
+          "basis": "derived",
           "date": "1786-01-20",
           "ref": "Noon position in the transcribed log",
-          "source": "log"
+          "source": "log",
+          "note": "The longitude in the table had drifted; moved to fit the lands La Pérouse sighted"
         },
         {
-          "lon": -66.79,
+          "lon": -68.75,
           "lat": -51.59,
           "basis": "derived",
           "date": "1786-01-21",
           "ref": "Noon position in the transcribed log",
           "source": "log",
-          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+          "note": "The longitude in the table had drifted; moved to fit the lands La Pérouse sighted"
         },
         {
-          "lon": -66.58,
+          "lon": -68.05,
           "lat": -52.36,
-          "basis": "logged",
+          "basis": "derived",
           "date": "1786-01-22",
           "ref": "Noon position in the transcribed log",
-          "source": "log"
+          "source": "log",
+          "note": "The longitude in the table had drifted; moved to fit the lands La Pérouse sighted"
         },
         {
-          "lon": -65.76,
+          "lon": -67.03,
           "lat": -53.66,
-          "basis": "logged",
+          "basis": "derived",
           "date": "1786-01-23",
           "ref": "Noon position in the transcribed log",
-          "source": "log"
+          "source": "log",
+          "note": "The longitude in the table had drifted; moved to fit the lands La Pérouse sighted"
         },
         {
-          "lon": -64.34,
+          "lon": -65.4,
           "lat": -54.58,
-          "basis": "logged",
+          "basis": "derived",
           "date": "1786-01-24",
           "ref": "Noon position in the transcribed log",
-          "source": "log"
+          "source": "log",
+          "note": "The longitude in the table had drifted; moved to fit the lands La Pérouse sighted"
         },
         {
-          "lon": -63.812,
-          "lat": -54.712,
+          "lon": -65.187,
+          "lat": -54.637,
           "basis": "shaping"
         },
         {
-          "lon": -63.57,
+          "lon": -65.137,
+          "lat": -54.687,
+          "basis": "shaping"
+        },
+        {
+          "lon": -64.55,
           "lat": -55.8,
           "basis": "derived",
           "date": "1786-01-25",
           "ref": "Noon position in the transcribed log",
           "source": "log",
-          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+          "note": "The longitude in the table had drifted; moved to fit the lands La Pérouse sighted"
         },
         {
-          "lon": -64.7,
+          "lon": -65.52,
           "lat": -57.98,
           "basis": "derived",
           "date": "1786-01-27",
           "ref": "Noon position in the transcribed log",
           "source": "log",
-          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+          "note": "The longitude in the table had drifted; moved to fit the lands La Pérouse sighted"
         },
         {
-          "lon": -65.96,
+          "lon": -66.69,
           "lat": -57.97,
-          "basis": "logged",
+          "basis": "derived",
           "date": "1786-01-28",
           "ref": "Noon position in the transcribed log",
-          "source": "log"
+          "source": "log",
+          "note": "The longitude in the table had drifted; moved to fit the lands La Pérouse sighted"
         },
         {
-          "lon": -67.28,
+          "lon": -67.93,
           "lat": -58.37,
           "basis": "derived",
           "date": "1786-01-29",
           "ref": "Noon position in the transcribed log",
           "source": "log",
-          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+          "note": "The longitude in the table had drifted; moved to fit the lands La Pérouse sighted"
         },
         {
-          "lon": -67.77,
+          "lon": -68.34,
           "lat": -57.9,
           "basis": "derived",
           "date": "1786-01-30",
           "ref": "Noon position in the transcribed log",
           "source": "log",
-          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+          "note": "The longitude in the table had drifted; moved to fit the lands La Pérouse sighted"
         },
         {
-          "lon": -68.2,
+          "lon": -68.69,
           "lat": -58.38,
           "basis": "derived",
           "date": "1786-01-31",
           "ref": "Noon position in the transcribed log",
           "source": "log",
-          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+          "note": "The longitude in the table had drifted; moved to fit the lands La Pérouse sighted"
         },
         {
-          "lon": -70.43,
+          "lon": -70.76,
           "lat": -58.4,
           "basis": "derived",
           "date": "1786-02-02",
           "ref": "Noon position in the transcribed log",
           "source": "log",
-          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+          "note": "The longitude in the table had drifted; moved to fit the lands La Pérouse sighted"
         },
         {
-          "lon": -72.26,
+          "lon": -72.5,
           "lat": -58.84,
           "basis": "derived",
           "date": "1786-02-03",
           "ref": "Noon position in the transcribed log",
           "source": "log",
-          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+          "note": "The longitude in the table had drifted; moved to fit the lands La Pérouse sighted"
         },
         {
-          "lon": -72.84,
+          "lon": -73,
           "lat": -58.83,
           "basis": "derived",
           "date": "1786-02-04",
           "ref": "Noon position in the transcribed log",
           "source": "log",
-          "note": "No longitude was observed this day; dead reckoning corrected by the observations before and after."
+          "note": "The longitude in the table had drifted; moved to fit the lands La Pérouse sighted"
         },
         {
           "lon": -73.69,
@@ -1474,8 +1487,18 @@
           "source": "log"
         },
         {
-          "lon": -73.625,
-          "lat": -36.625,
+          "lon": -73.687,
+          "lat": -37.287,
+          "basis": "shaping"
+        },
+        {
+          "lon": -73.637,
+          "lat": -37.212,
+          "basis": "shaping"
+        },
+        {
+          "lon": -73.162,
+          "lat": -36.737,
           "basis": "shaping"
         },
         {
@@ -2437,13 +2460,8 @@
           "source": "log"
         },
         {
-          "lon": -124.587,
-          "lat": 42.738,
-          "basis": "shaping"
-        },
-        {
-          "lon": -124.625,
-          "lat": 41.875,
+          "lon": -124.562,
+          "lat": 42.762,
           "basis": "shaping"
         },
         {
@@ -2781,260 +2799,292 @@
           "source": "log"
         },
         {
-          "lon": -172.03,
+          "lon": -172.13,
           "lat": 21.18,
-          "basis": "logged",
+          "basis": "derived",
           "date": "1786-11-10",
           "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
-          "source": "log"
+          "source": "log",
+          "note": "The longitude in the table had drifted; moved to fit the lands La Pérouse sighted"
         },
         {
-          "lon": -173.213,
+          "lon": -173.34,
           "lat": 21.11,
-          "basis": "logged",
+          "basis": "derived",
           "date": "1786-11-11",
           "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
-          "source": "log"
+          "source": "log",
+          "note": "The longitude in the table had drifted; moved to fit the lands La Pérouse sighted"
         },
         {
-          "lon": -173.646,
+          "lon": -173.8,
           "lat": 21.22,
-          "basis": "logged",
+          "basis": "derived",
           "date": "1786-11-12",
           "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
-          "source": "log"
+          "source": "log",
+          "note": "The longitude in the table had drifted; moved to fit the lands La Pérouse sighted"
         },
         {
-          "lon": -175.546,
+          "lon": -175.72,
           "lat": 21.13,
-          "basis": "logged",
+          "basis": "derived",
           "date": "1786-11-13",
           "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
-          "source": "log"
+          "source": "log",
+          "note": "The longitude in the table had drifted; moved to fit the lands La Pérouse sighted"
         },
         {
-          "lon": -175.896,
+          "lon": -176.1,
           "lat": 20.78,
-          "basis": "logged",
+          "basis": "derived",
           "date": "1786-11-14",
           "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
-          "source": "log"
+          "source": "log",
+          "note": "The longitude in the table had drifted; moved to fit the lands La Pérouse sighted"
         },
         {
-          "lon": -176.196,
+          "lon": -176.42,
           "lat": 20.51,
-          "basis": "logged",
+          "basis": "derived",
           "date": "1786-11-15",
           "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
-          "source": "log"
+          "source": "log",
+          "note": "The longitude in the table had drifted; moved to fit the lands La Pérouse sighted"
         },
         {
-          "lon": -178.213,
+          "lon": -178.47,
           "lat": 20.22,
-          "basis": "logged",
+          "basis": "derived",
           "date": "1786-11-16",
           "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
-          "source": "log"
+          "source": "log",
+          "note": "The longitude in the table had drifted; moved to fit the lands La Pérouse sighted"
         },
         {
-          "lon": 179.187,
+          "lon": 178.88,
           "lat": 19.9,
-          "basis": "logged",
+          "basis": "derived",
           "date": "1786-11-18",
           "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
-          "source": "log"
+          "source": "log",
+          "note": "The longitude in the table had drifted; moved to fit the lands La Pérouse sighted"
         },
         {
-          "lon": 178.537,
+          "lon": 178.21,
           "lat": 19.47,
-          "basis": "logged",
+          "basis": "derived",
           "date": "1786-11-19",
           "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
-          "source": "log"
+          "source": "log",
+          "note": "The longitude in the table had drifted; moved to fit the lands La Pérouse sighted"
         },
         {
-          "lon": 177.587,
+          "lon": 177.23,
           "lat": 19.6,
-          "basis": "logged",
+          "basis": "derived",
           "date": "1786-11-20",
           "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
-          "source": "log"
+          "source": "log",
+          "note": "The longitude in the table had drifted; moved to fit the lands La Pérouse sighted"
         },
         {
-          "lon": 176.637,
+          "lon": 176.26,
           "lat": 19.95,
-          "basis": "logged",
+          "basis": "derived",
           "date": "1786-11-21",
           "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
-          "source": "log"
+          "source": "log",
+          "note": "The longitude in the table had drifted; moved to fit the lands La Pérouse sighted"
         },
         {
-          "lon": 175.937,
+          "lon": 175.53,
           "lat": 20.13,
-          "basis": "logged",
+          "basis": "derived",
           "date": "1786-11-22",
           "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
-          "source": "log"
+          "source": "log",
+          "note": "The longitude in the table had drifted; moved to fit the lands La Pérouse sighted"
         },
         {
-          "lon": 175.037,
+          "lon": 174.61,
           "lat": 19.5,
-          "basis": "logged",
+          "basis": "derived",
           "date": "1786-11-23",
           "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
-          "source": "log"
+          "source": "log",
+          "note": "The longitude in the table had drifted; moved to fit the lands La Pérouse sighted"
         },
         {
-          "lon": 174.387,
+          "lon": 173.93,
           "lat": 19.68,
-          "basis": "logged",
+          "basis": "derived",
           "date": "1786-11-24",
           "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
-          "source": "log"
+          "source": "log",
+          "note": "The longitude in the table had drifted; moved to fit the lands La Pérouse sighted"
         },
         {
-          "lon": 173.37,
+          "lon": 172.89,
           "lat": 20.65,
-          "basis": "logged",
+          "basis": "derived",
           "date": "1786-11-25",
           "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
-          "source": "log"
+          "source": "log",
+          "note": "The longitude in the table had drifted; moved to fit the lands La Pérouse sighted"
         },
         {
-          "lon": 172.304,
+          "lon": 171.8,
           "lat": 20.49,
-          "basis": "logged",
+          "basis": "derived",
           "date": "1786-11-26",
           "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
-          "source": "log"
+          "source": "log",
+          "note": "The longitude in the table had drifted; moved to fit the lands La Pérouse sighted"
         },
         {
-          "lon": 170.637,
+          "lon": 170.1,
           "lat": 20.73,
-          "basis": "logged",
+          "basis": "derived",
           "date": "1786-11-27",
           "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
-          "source": "log"
+          "source": "log",
+          "note": "The longitude in the table had drifted; moved to fit the lands La Pérouse sighted"
         },
         {
-          "lon": 168.97,
+          "lon": 168.41,
           "lat": 20.3,
-          "basis": "logged",
+          "basis": "derived",
           "date": "1786-11-28",
           "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
-          "source": "log"
+          "source": "log",
+          "note": "The longitude in the table had drifted; moved to fit the lands La Pérouse sighted"
         },
         {
-          "lon": 167.404,
+          "lon": 166.82,
           "lat": 20.64,
-          "basis": "logged",
+          "basis": "derived",
           "date": "1786-11-29",
           "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
-          "source": "log"
+          "source": "log",
+          "note": "The longitude in the table had drifted; moved to fit the lands La Pérouse sighted"
         },
         {
-          "lon": 166.02,
+          "lon": 165.41,
           "lat": 20.44,
-          "basis": "logged",
+          "basis": "derived",
           "date": "1786-11-30",
           "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
-          "source": "log"
+          "source": "log",
+          "note": "The longitude in the table had drifted; moved to fit the lands La Pérouse sighted"
         },
         {
-          "lon": 165.354,
+          "lon": 164.72,
           "lat": 20.84,
-          "basis": "logged",
+          "basis": "derived",
           "date": "1786-12-01",
           "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
-          "source": "log"
+          "source": "log",
+          "note": "The longitude in the table had drifted; moved to fit the lands La Pérouse sighted"
         },
         {
-          "lon": 164.804,
+          "lon": 164.14,
           "lat": 21.57,
-          "basis": "logged",
+          "basis": "derived",
           "date": "1786-12-02",
           "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
-          "source": "log"
+          "source": "log",
+          "note": "The longitude in the table had drifted; moved to fit the lands La Pérouse sighted"
         },
         {
-          "lon": 164.354,
+          "lon": 163.67,
           "lat": 20.79,
-          "basis": "logged",
+          "basis": "derived",
           "date": "1786-12-03",
           "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
-          "source": "log"
+          "source": "log",
+          "note": "The longitude in the table had drifted; moved to fit the lands La Pérouse sighted"
         },
         {
-          "lon": 162.737,
+          "lon": 162.03,
           "lat": 20.77,
-          "basis": "logged",
+          "basis": "derived",
           "date": "1786-12-04",
           "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
-          "source": "log"
+          "source": "log",
+          "note": "The longitude in the table had drifted; moved to fit the lands La Pérouse sighted"
         },
         {
-          "lon": 160.654,
+          "lon": 159.92,
           "lat": 20.99,
-          "basis": "logged",
+          "basis": "derived",
           "date": "1786-12-05",
           "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
-          "source": "log"
+          "source": "log",
+          "note": "The longitude in the table had drifted; moved to fit the lands La Pérouse sighted"
         },
         {
-          "lon": 158.737,
+          "lon": 157.98,
           "lat": 20.97,
-          "basis": "logged",
+          "basis": "derived",
           "date": "1786-12-06",
           "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
-          "source": "log"
+          "source": "log",
+          "note": "The longitude in the table had drifted; moved to fit the lands La Pérouse sighted"
         },
         {
-          "lon": 158.237,
+          "lon": 157.45,
           "lat": 21.38,
-          "basis": "logged",
+          "basis": "derived",
           "date": "1786-12-07",
           "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
-          "source": "log"
+          "source": "log",
+          "note": "The longitude in the table had drifted; moved to fit the lands La Pérouse sighted"
         },
         {
-          "lon": 157.037,
+          "lon": 156.22,
           "lat": 21.32,
-          "basis": "logged",
+          "basis": "derived",
           "date": "1786-12-08",
           "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
-          "source": "log"
+          "source": "log",
+          "note": "The longitude in the table had drifted; moved to fit the lands La Pérouse sighted"
         },
         {
-          "lon": 155.004,
+          "lon": 154.17,
           "lat": 20.82,
-          "basis": "logged",
+          "basis": "derived",
           "date": "1786-12-09",
           "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
-          "source": "log"
+          "source": "log",
+          "note": "The longitude in the table had drifted; moved to fit the lands La Pérouse sighted"
         },
         {
-          "lon": 153.154,
+          "lon": 152.29,
           "lat": 20.94,
-          "basis": "logged",
+          "basis": "derived",
           "date": "1786-12-10",
           "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
-          "source": "log"
+          "source": "log",
+          "note": "The longitude in the table had drifted; moved to fit the lands La Pérouse sighted"
         },
         {
-          "lon": 149.42,
+          "lon": 148.51,
           "lat": 20.47,
-          "basis": "logged",
+          "basis": "derived",
           "date": "1786-12-12",
           "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
-          "source": "log"
+          "source": "log",
+          "note": "The longitude in the table had drifted; moved to fit the lands La Pérouse sighted"
         },
         {
-          "lon": 146.887,
+          "lon": 145.92,
           "lat": 20.25,
-          "basis": "logged",
+          "basis": "derived",
           "date": "1786-12-14",
           "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
-          "source": "log"
+          "source": "log",
+          "note": "The longitude in the table had drifted; moved to fit the lands La Pérouse sighted"
         },
         {
           "lon": 145.4,
@@ -3046,109 +3096,116 @@
           "coordSource": "wikidata"
         },
         {
-          "lon": 141.904,
+          "lon": 140.9,
           "lat": 20.03,
-          "basis": "logged",
+          "basis": "derived",
           "date": "1786-12-18",
           "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
-          "source": "log"
+          "source": "log",
+          "note": "The longitude in the table had drifted; moved to fit the lands La Pérouse sighted"
         },
         {
-          "lon": 141.37,
+          "lon": 140.36,
           "lat": 19.81,
-          "basis": "logged",
+          "basis": "derived",
           "date": "1786-12-19",
           "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
-          "source": "log"
+          "source": "log",
+          "note": "The longitude in the table had drifted; moved to fit the lands La Pérouse sighted"
         },
         {
-          "lon": 138.604,
+          "lon": 137.58,
           "lat": 19.61,
-          "basis": "logged",
+          "basis": "derived",
           "date": "1786-12-21",
           "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
-          "source": "log"
+          "source": "log",
+          "note": "The longitude in the table had drifted; moved to fit the lands La Pérouse sighted"
         },
         {
-          "lon": 137.054,
+          "lon": 136.03,
           "lat": 19.97,
-          "basis": "logged",
+          "basis": "derived",
           "date": "1786-12-22",
           "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
-          "source": "log"
+          "source": "log",
+          "note": "The longitude in the table had drifted; moved to fit the lands La Pérouse sighted"
         },
         {
-          "lon": 135.454,
+          "lon": 134.42,
           "lat": 20.14,
-          "basis": "logged",
+          "basis": "derived",
           "date": "1786-12-23",
           "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
-          "source": "log"
+          "source": "log",
+          "note": "The longitude in the table had drifted; moved to fit the lands La Pérouse sighted"
         },
         {
-          "lon": 132.77,
+          "lon": 131.74,
           "lat": 20.69,
-          "basis": "logged",
+          "basis": "derived",
           "date": "1786-12-24",
           "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
-          "source": "log"
+          "source": "log",
+          "note": "The longitude in the table had drifted; moved to fit the lands La Pérouse sighted"
         },
         {
-          "lon": 127.87,
+          "lon": 126.82,
           "lat": 20.39,
-          "basis": "logged",
+          "basis": "derived",
           "date": "1786-12-26",
           "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
-          "source": "log"
+          "source": "log",
+          "note": "The longitude in the table had drifted; moved to fit the lands La Pérouse sighted"
         },
         {
-          "lon": 125.754,
+          "lon": 124.7,
           "lat": 21.22,
-          "basis": "logged",
+          "basis": "derived",
           "date": "1786-12-27",
           "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
-          "source": "log"
+          "source": "log",
+          "note": "The longitude in the table had drifted; moved to fit the lands La Pérouse sighted"
         },
         {
-          "lon": 123.87,
+          "lon": 122.81,
           "lat": 21.13,
-          "basis": "logged",
+          "basis": "derived",
           "date": "1786-12-28",
           "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
-          "source": "log"
+          "source": "log",
+          "note": "The longitude in the table had drifted; moved to fit the lands La Pérouse sighted"
         },
         {
-          "lon": 121.004,
+          "lon": 119.94,
           "lat": 21.31,
-          "basis": "logged",
+          "basis": "derived",
           "date": "1786-12-30",
           "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
-          "source": "log"
+          "source": "log",
+          "note": "The longitude in the table had drifted; moved to fit the lands La Pérouse sighted"
         },
         {
-          "lon": 118.654,
+          "lon": 117.59,
           "lat": 22.33,
-          "basis": "logged",
+          "basis": "derived",
           "date": "1786-12-31",
           "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
-          "source": "log"
+          "source": "log",
+          "note": "The longitude in the table had drifted; moved to fit the lands La Pérouse sighted"
         },
         {
-          "lon": 116.237,
+          "lon": 115.18,
           "lat": 22.32,
-          "basis": "logged",
+          "basis": "derived",
           "date": "1787-01-01",
           "ref": "Table of the Boussole's route, longitude by time-keeper No. 19",
-          "source": "log"
+          "source": "log",
+          "note": "The longitude in the table had drifted; moved to fit the lands La Pérouse sighted"
         },
         {
-          "lon": 114.038,
-          "lat": 22.188,
-          "basis": "shaping"
-        },
-        {
-          "lon": 113.962,
-          "lat": 22.188,
+          "lon": 113.988,
+          "lat": 22.162,
           "basis": "shaping"
         },
         {
@@ -3703,6 +3760,11 @@
           "basis": "shaping"
         },
         {
+          "lon": 142.688,
+          "lat": 47.963,
+          "basis": "shaping"
+        },
+        {
           "lon": 142.712,
           "lat": 47.938,
           "basis": "shaping"
@@ -3731,11 +3793,6 @@
         },
         {
           "lon": 142.587,
-          "lat": 48.088,
-          "basis": "shaping"
-        },
-        {
-          "lon": 142.563,
           "lat": 48.088,
           "basis": "shaping"
         },

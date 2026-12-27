@@ -161,14 +161,6 @@
           "source": "log"
         },
         {
-          "lon": 156.9,
-          "lat": -53.92,
-          "basis": "logged",
-          "date": "1911-12-11",
-          "ref": "Noon position in the transcribed log",
-          "source": "log"
-        },
-        {
           "lon": 158.86,
           "lat": -54.63,
           "basis": "gazetteer",

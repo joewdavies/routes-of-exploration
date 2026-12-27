@@ -103,6 +103,8 @@ Licence), river legs follow Natural Earth (`scripts/river-route.ts`), the rest p
   Malaspina's tables to Sydney and home were typed in from the page images, which are clear where the text layer is not.
   His whole table is now in. Vancouver (inside passages, Cook Inlet; early-1795 log longitudes were dead reckoning, moved to the chronometer),
   D'Urville and Cook's third voyage (log longitudes off Ireland moved to fit the landfall) were searched by keyword, not read page by page.
+  Every logged voyage (18) was then tested for longitude drift where it meets dated land. Stretches of Flinders, Vancouver, La Pérouse
+  and the Beagle were moved to fit printed positions or sightings; drift under about 100 km would not show up in that test.
 - **Still thin, no usable fuller source:** Hōkūleʻa, Przhevalsky (18 latitudes taken, not printed; both Gobi crossings unnamed), Bougainville, Amundsen's march (no printed longitudes), Hanno, Dias, Leif Erikson,
   Nearchus, Zhang Qian, Hasekura. Scott's sledge positions are printed in Simpson 1923, in UK copyright until 2035: not used.
 
