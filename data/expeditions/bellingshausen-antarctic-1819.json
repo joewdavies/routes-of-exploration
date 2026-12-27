@@ -1464,7 +1464,7 @@
     {
       "id": "pacific",
       "mode": "sea",
-      "certainty": "approximate",
+      "certainty": "documented",
       "source": "wp",
       "waypoints": [
         {
