@@ -50,6 +50,14 @@
   },
   "sources": [
     {
+      "id": "v1",
+      "title": "George Vancouver, A Voyage of Discovery to the North Pacific Ocean and Round the World, vol. 1 (1801)",
+      "url": "https://archive.org/details/b29350360_0001",
+      "licence": "Public domain",
+      "author": "George Vancouver",
+      "year": 1801
+    },
+    {
       "id": "v2",
       "title": "George Vancouver, A Voyage of Discovery to the North Pacific Ocean and Round the World, vol. 2 (1801)",
       "url": "https://archive.org/details/b29350360_0002",
@@ -61,6 +69,14 @@
       "id": "v3",
       "title": "Vancouver, A Voyage of Discovery, vol. 3 (1801)",
       "url": "https://archive.org/details/b29350360_0003",
+      "licence": "Public domain",
+      "author": "George Vancouver",
+      "year": 1801
+    },
+    {
+      "id": "v4",
+      "title": "George Vancouver, A Voyage of Discovery to the North Pacific Ocean and Round the World, vol. 4 (1801)",
+      "url": "https://archive.org/details/b29350360_0004",
       "licence": "Public domain",
       "author": "George Vancouver",
       "year": 1801
@@ -660,27 +676,52 @@
           "source": "log"
         },
         {
-          "lon": 18.45,
-          "lat": -33.85,
+          "lon": 18.488,
+          "lat": -34.337,
+          "basis": "shaping"
+        },
+        {
+          "lon": 18.512,
+          "lat": -34.312,
+          "basis": "shaping"
+        },
+        {
+          "lon": 18.512,
+          "lat": -34.212,
+          "basis": "shaping"
+        },
+        {
+          "lon": 18.488,
+          "lat": -34.187,
+          "basis": "shaping"
+        },
+        {
+          "lon": 18.463,
+          "lat": -34.187,
+          "basis": "shaping"
+        },
+        {
+          "lon": 18.436,
+          "lat": -34.193,
           "basis": "gazetteer",
-          "place": "Table Bay",
-          "date": "1791-07",
-          "ref": "Vancouver Expedition, 1791",
-          "source": "wpv",
-          "coordSource": "wikidata"
+          "place": "Simon's Bay",
+          "date": "1791-07-10",
+          "coordSource": "wikidata",
+          "ref": "Vancouver, Voyage, vol. 1, July 1791",
+          "source": "v1"
         },
         {
-          "lon": 18.363,
-          "lat": -33.887,
+          "lon": 18.463,
+          "lat": -34.187,
           "basis": "shaping"
         },
         {
-          "lon": 18.313,
-          "lat": -33.937,
+          "lon": 18.488,
+          "lat": -34.212,
           "basis": "shaping"
         },
         {
-          "lon": 18.313,
+          "lon": 18.512,
           "lat": -34.237,
           "basis": "shaping"
         },
@@ -1303,12 +1344,14 @@
           "source": "log"
         },
         {
-          "lon": -145.52,
-          "lat": -27.9,
-          "basis": "logged",
+          "lon": -144.333,
+          "lat": -27.6,
+          "basis": "gazetteer",
+          "place": "Oparo (Rapa)",
           "date": "1791-12-22",
-          "ref": "Noon position in the transcribed log",
-          "source": "log"
+          "coordSource": "wikidata",
+          "ref": "Vancouver, Voyage, vol. 1, December 1791",
+          "source": "v1"
         },
         {
           "lon": -145.72,
@@ -1573,18 +1616,42 @@
           "source": "log"
         },
         {
+          "lon": -156.5,
+          "lat": 17.367,
+          "basis": "logged",
+          "date": "1792-02-29",
+          "ref": "Vancouver, Voyage, vol. 1, February 1792",
+          "source": "v1"
+        },
+        {
+          "lon": -155.833,
+          "lat": 18.15,
+          "basis": "logged",
+          "date": "1792-03-01",
+          "ref": "Vancouver, Voyage, vol. 1, March 1792",
+          "source": "v1"
+        },
+        {
           "lon": -155.929,
           "lat": 19.475,
           "basis": "gazetteer",
           "place": "Off Hawai'i",
-          "date": "1792-03-01",
+          "date": "1792-03-03",
           "ref": "Vancouver Expedition, 1792",
           "source": "wpv",
           "coordSource": "wikidata"
         },
         {
-          "lon": -159.662,
-          "lat": 21.912,
+          "lon": -156.967,
+          "lat": 20.683,
+          "basis": "logged",
+          "date": "1792-03-06",
+          "ref": "Vancouver, Voyage, vol. 1, March 1792",
+          "source": "v1"
+        },
+        {
+          "lon": -159.637,
+          "lat": 21.888,
           "basis": "shaping"
         },
         {
@@ -1602,7 +1669,7 @@
           "lat": 21.957,
           "basis": "gazetteer",
           "place": "Waimea, Kaua'i",
-          "date": "1792-03-12",
+          "date": "1792-03-09",
           "ref": "Vancouver Expedition, 1792",
           "source": "wpv",
           "coordSource": "wikidata"
@@ -1727,6 +1794,14 @@
           "basis": "logged",
           "date": "1792-04-07",
           "ref": "Vancouver, Voyage, vol. 2, April 1792"
+        },
+        {
+          "lon": -127.875,
+          "lat": 37.925,
+          "basis": "logged",
+          "date": "1792-04-16",
+          "ref": "Vancouver, Voyage, vol. 2, April 1792",
+          "source": "v2"
         },
         {
           "lon": -124.5,
@@ -1928,68 +2003,440 @@
           "stop": true
         },
         {
-          "lon": -123.262,
-          "lat": 48.262,
+          "lon": -123.683,
+          "lat": 48.317,
+          "basis": "logged",
+          "date": "1792-04-30",
+          "ref": "Vancouver, Voyage, vol. 2, April 1792",
+          "source": "v2"
+        },
+        {
+          "lon": -123.133,
+          "lat": 48.163,
+          "basis": "gazetteer",
+          "place": "New Dungeness",
+          "date": "1792-04-30",
+          "coordSource": "wikidata",
+          "ref": "Vancouver, Voyage, vol. 2, April 1792",
+          "source": "v2"
+        },
+        {
+          "lon": -122.887,
+          "lat": 48.137,
           "basis": "shaping"
         },
         {
-          "lon": -122.737,
+          "lon": -122.862,
+          "lat": 48.113,
+          "basis": "shaping"
+        },
+        {
+          "lon": -122.86,
+          "lat": 48.05,
+          "basis": "gazetteer",
+          "place": "Port Discovery",
+          "date": "1792-05-02",
+          "coordSource": "wikidata",
+          "ref": "Vancouver, Voyage, vol. 2, May 1792",
+          "source": "v2"
+        },
+        {
+          "lon": -122.862,
           "lat": 48.137,
           "basis": "shaping"
+        },
+        {
+          "lon": -122.837,
+          "lat": 48.162,
+          "basis": "shaping"
+        },
+        {
+          "lon": -122.712,
+          "lat": 48.137,
+          "basis": "shaping"
+        },
+        {
+          "lon": -122.688,
+          "lat": 48.101,
+          "basis": "gazetteer",
+          "place": "Marrowstone Point",
+          "date": "1792-05-18",
+          "coordSource": "wikidata",
+          "ref": "Vancouver, Voyage, vol. 2, May 1792",
+          "source": "v2"
         },
         {
           "lon": -122.661,
           "lat": 48.071,
           "basis": "gazetteer",
           "place": "Admiralty Inlet",
-          "date": "1792-06-04",
+          "date": "1792-05-19",
           "ref": "Vancouver Expedition, 1792",
           "source": "wpv",
           "coordSource": "wikidata"
         },
         {
-          "lon": -123.012,
-          "lat": 48.287,
+          "lon": -122.562,
+          "lat": 47.963,
           "basis": "shaping"
         },
         {
-          "lon": -123.637,
-          "lat": 48.287,
+          "lon": -122.462,
+          "lat": 47.887,
           "basis": "shaping"
         },
         {
-          "lon": -124.437,
+          "lon": -122.462,
+          "lat": 47.613,
+          "basis": "shaping"
+        },
+        {
+          "lon": -122.479,
+          "lat": 47.584,
+          "basis": "gazetteer",
+          "place": "Restoration Point",
+          "date": "1792-05-19",
+          "coordSource": "wikidata",
+          "ref": "Vancouver, Voyage, vol. 2, May 1792",
+          "source": "v2"
+        },
+        {
+          "lon": -122.412,
+          "lat": 47.863,
+          "basis": "shaping"
+        },
+        {
+          "lon": -122.337,
+          "lat": 47.938,
+          "basis": "shaping"
+        },
+        {
+          "lon": -122.222,
+          "lat": 48.008,
+          "basis": "gazetteer",
+          "place": "Possession Sound",
+          "date": "1792-05-30",
+          "coordSource": "wikidata",
+          "ref": "Vancouver, Voyage, vol. 2, May 1792",
+          "source": "v2"
+        },
+        {
+          "lon": -122.437,
+          "lat": 48.063,
+          "basis": "shaping"
+        },
+        {
+          "lon": -122.587,
+          "lat": 48.213,
+          "basis": "shaping"
+        },
+        {
+          "lon": -122.612,
+          "lat": 48.213,
+          "basis": "shaping"
+        },
+        {
+          "lon": -122.737,
+          "lat": 48.188,
+          "basis": "shaping"
+        },
+        {
+          "lon": -122.77,
+          "lat": 48.225,
+          "basis": "gazetteer",
+          "place": "Point Partridge",
+          "date": "1792-06-06",
+          "coordSource": "wikidata",
+          "ref": "Vancouver, Voyage, vol. 2, June 1792",
+          "source": "v2"
+        },
+        {
+          "lon": -122.687,
           "lat": 48.488,
           "basis": "shaping"
         },
         {
-          "lon": -125.112,
-          "lat": 48.713,
+          "lon": -122.637,
+          "lat": 48.537,
           "basis": "shaping"
         },
         {
-          "lon": -125.812,
-          "lat": 49.037,
+          "lon": -122.537,
+          "lat": 48.537,
           "basis": "shaping"
         },
         {
-          "lon": -126.237,
-          "lat": 49.287,
+          "lon": -122.512,
+          "lat": 48.512,
           "basis": "shaping"
         },
         {
-          "lon": -126.562,
-          "lat": 49.412,
+          "lon": -122.517,
+          "lat": 48.483,
+          "basis": "logged",
+          "date": "1792-06-08",
+          "ref": "Vancouver, Voyage, vol. 2, June 1792",
+          "source": "v2"
+        },
+        {
+          "lon": -122.537,
+          "lat": 48.512,
           "basis": "shaping"
         },
         {
-          "lon": -126.587,
-          "lat": 49.438,
+          "lon": -122.706,
+          "lat": 48.574,
+          "basis": "gazetteer",
+          "place": "Strawberry Bay, Cypress Island",
+          "date": "1792-06-09",
+          "coordSource": "wikidata",
+          "ref": "Vancouver, Voyage, vol. 2, June 1792",
+          "source": "v2"
+        },
+        {
+          "lon": -122.77,
+          "lat": 48.922,
+          "basis": "gazetteer",
+          "place": "Birch Bay",
+          "date": "1792-06-11",
+          "coordSource": "wikidata",
+          "ref": "Vancouver, Voyage, vol. 2, June 1792",
+          "source": "v2"
+        },
+        {
+          "lon": -123.087,
+          "lat": 48.963,
           "basis": "shaping"
         },
         {
-          "lon": -126.612,
-          "lat": 49.762,
+          "lon": -123.987,
+          "lat": 49.537,
+          "basis": "shaping"
+        },
+        {
+          "lon": -124.662,
+          "lat": 49.887,
+          "basis": "shaping"
+        },
+        {
+          "lon": -124.762,
+          "lat": 49.988,
+          "basis": "shaping"
+        },
+        {
+          "lon": -124.848,
+          "lat": 50.083,
+          "basis": "gazetteer",
+          "place": "Desolation Sound",
+          "date": "1792-06-25",
+          "coordSource": "wikidata",
+          "ref": "Vancouver, Voyage, vol. 2, June 1792",
+          "source": "v2"
+        },
+        {
+          "lon": -124.887,
+          "lat": 50.137,
+          "basis": "shaping"
+        },
+        {
+          "lon": -124.887,
+          "lat": 50.188,
+          "basis": "shaping"
+        },
+        {
+          "lon": -124.874,
+          "lat": 50.182,
+          "basis": "gazetteer",
+          "place": "Teakerne Arm",
+          "date": "1792-06-26",
+          "coordSource": "wikidata",
+          "ref": "Vancouver, Voyage, vol. 2, June 1792",
+          "source": "v2"
+        },
+        {
+          "lon": -124.887,
+          "lat": 50.063,
+          "basis": "shaping"
+        },
+        {
+          "lon": -124.937,
+          "lat": 50.012,
+          "basis": "shaping"
+        },
+        {
+          "lon": -125.162,
+          "lat": 49.988,
+          "basis": "shaping"
+        },
+        {
+          "lon": -125.187,
+          "lat": 49.995,
+          "basis": "gazetteer",
+          "place": "Cape Mudge",
+          "date": "1792-07-13",
+          "coordSource": "wikidata",
+          "ref": "Vancouver, Voyage, vol. 2, July 1792",
+          "source": "v2"
+        },
+        {
+          "lon": -125.162,
+          "lat": 50.012,
+          "basis": "shaping"
+        },
+        {
+          "lon": -125.212,
+          "lat": 50.037,
+          "basis": "shaping"
+        },
+        {
+          "lon": -125.287,
+          "lat": 50.137,
+          "basis": "shaping"
+        },
+        {
+          "lon": -125.312,
+          "lat": 50.162,
+          "basis": "shaping"
+        },
+        {
+          "lon": -125.362,
+          "lat": 50.137,
+          "basis": "shaping"
+        },
+        {
+          "lon": -125.383,
+          "lat": 50.117,
+          "basis": "gazetteer",
+          "place": "Menzies Bay",
+          "date": "1792-07-14",
+          "coordSource": "wikidata",
+          "ref": "Vancouver, Voyage, vol. 2, July 1792",
+          "source": "v2"
+        },
+        {
+          "lon": -125.353,
+          "lat": 50.137,
+          "basis": "gazetteer",
+          "place": "Seymour Narrows",
+          "date": "1792-07-15",
+          "coordSource": "wikidata",
+          "ref": "Vancouver, Voyage, vol. 2, July 1792",
+          "source": "v2"
+        },
+        {
+          "lon": -125.337,
+          "lat": 50.137,
+          "basis": "shaping"
+        },
+        {
+          "lon": -125.312,
+          "lat": 50.162,
+          "basis": "shaping"
+        },
+        {
+          "lon": -125.337,
+          "lat": 50.213,
+          "basis": "shaping"
+        },
+        {
+          "lon": -125.467,
+          "lat": 50.383,
+          "basis": "logged",
+          "date": "1792-07-16",
+          "ref": "Vancouver, Voyage, vol. 2, July 1792",
+          "source": "v2"
+        },
+        {
+          "lon": -126.162,
+          "lat": 50.463,
+          "basis": "shaping"
+        },
+        {
+          "lon": -126.312,
+          "lat": 50.488,
+          "basis": "shaping"
+        },
+        {
+          "lon": -126.937,
+          "lat": 50.613,
+          "basis": "shaping"
+        },
+        {
+          "lon": -126.982,
+          "lat": 50.566,
+          "basis": "gazetteer",
+          "place": "Cheslakees, Nimpkish River",
+          "date": "1792-07-19",
+          "coordSource": "wikidata",
+          "ref": "Vancouver, Voyage, vol. 2, July 1792",
+          "source": "v2"
+        },
+        {
+          "lon": -126.962,
+          "lat": 50.588,
+          "basis": "shaping"
+        },
+        {
+          "lon": -126.921,
+          "lat": 50.856,
+          "basis": "gazetteer",
+          "place": "Wells Passage",
+          "date": "1792-08-03",
+          "coordSource": "wikidata",
+          "ref": "Vancouver, Voyage, vol. 2, August 1792",
+          "source": "v2"
+        },
+        {
+          "lon": -126.962,
+          "lat": 50.838,
+          "basis": "shaping"
+        },
+        {
+          "lon": -127.112,
+          "lat": 50.838,
+          "basis": "shaping"
+        },
+        {
+          "lon": -127.362,
+          "lat": 50.912,
+          "basis": "shaping"
+        },
+        {
+          "lon": -127.712,
+          "lat": 51.113,
+          "basis": "shaping"
+        },
+        {
+          "lon": -127.933,
+          "lat": 51.35,
+          "basis": "logged",
+          "date": "1792-08-10",
+          "ref": "Vancouver, Voyage, vol. 2, August 1792",
+          "source": "v2"
+        },
+        {
+          "lon": -128.55,
+          "lat": 50.83,
+          "basis": "shaping"
+        },
+        {
+          "lon": -128.15,
+          "lat": 50.05,
+          "basis": "shaping"
+        },
+        {
+          "lon": -126.987,
+          "lat": 49.838,
+          "basis": "shaping"
+        },
+        {
+          "lon": -126.912,
+          "lat": 49.887,
+          "basis": "shaping"
+        },
+        {
+          "lon": -126.712,
+          "lat": 49.863,
           "basis": "shaping"
         },
         {
@@ -2015,18 +2462,110 @@
           "basis": "shaping"
         },
         {
-          "lon": -124.15,
-          "lat": 44.05,
+          "lon": -126.533,
+          "lat": 49.383,
           "basis": "logged",
-          "date": "1792-10-20",
-          "note": "Position read from a scanned page.",
-          "ref": "Vancouver, Voyage, vol. 2 (1801), October 1792",
+          "date": "1792-10-13",
+          "ref": "Vancouver, Voyage, vol. 2, October 1792",
           "source": "v2"
         },
         {
-          "lon": -124.587,
-          "lat": 42.813,
+          "lon": -125.5,
+          "lat": 48.683,
+          "basis": "logged",
+          "date": "1792-10-14",
+          "ref": "Vancouver, Voyage, vol. 2, October 1792",
+          "source": "v2"
+        },
+        {
+          "lon": -124.662,
+          "lat": 48.137,
           "basis": "shaping"
+        },
+        {
+          "lon": -124.567,
+          "lat": 48.133,
+          "basis": "logged",
+          "date": "1792-10-15",
+          "ref": "Vancouver, Voyage, vol. 2, October 1792",
+          "source": "v2"
+        },
+        {
+          "lon": -124.712,
+          "lat": 48.088,
+          "basis": "shaping"
+        },
+        {
+          "lon": -124.712,
+          "lat": 48.012,
+          "basis": "shaping"
+        },
+        {
+          "lon": -124.662,
+          "lat": 47.938,
+          "basis": "shaping"
+        },
+        {
+          "lon": -124.367,
+          "lat": 47.45,
+          "basis": "logged",
+          "date": "1792-10-16",
+          "ref": "Vancouver, Voyage, vol. 2, October 1792",
+          "source": "v2"
+        },
+        {
+          "lon": -124.287,
+          "lat": 47.262,
+          "basis": "shaping"
+        },
+        {
+          "lon": -124.212,
+          "lat": 47.238,
+          "basis": "shaping"
+        },
+        {
+          "lon": -124.017,
+          "lat": 47.233,
+          "basis": "logged",
+          "date": "1792-10-17",
+          "ref": "Vancouver, Voyage, vol. 2, October 1792",
+          "source": "v2"
+        },
+        {
+          "lon": -124.237,
+          "lat": 47.137,
+          "basis": "shaping"
+        },
+        {
+          "lon": -124.112,
+          "lat": 46.287,
+          "basis": "shaping"
+        },
+        {
+          "lon": -124.06,
+          "lat": 46.29,
+          "basis": "gazetteer",
+          "place": "Off the Columbia River",
+          "date": "1792-10-20",
+          "coordSource": "wikidata",
+          "ref": "Vancouver, Voyage, vol. 2, October 1792",
+          "source": "v2"
+        },
+        {
+          "lon": -125.183,
+          "lat": 46.067,
+          "basis": "logged",
+          "date": "1792-10-22",
+          "ref": "Vancouver, Voyage, vol. 2, October 1792",
+          "source": "v2"
+        },
+        {
+          "lon": -125.8,
+          "lat": 44.517,
+          "basis": "logged",
+          "date": "1792-10-23",
+          "ref": "Vancouver, Voyage, vol. 2, October 1792",
+          "source": "v2"
         },
         {
           "lon": -124.45,
@@ -2213,23 +2752,58 @@
           "ref": "Vancouver, Voyage, vol. 3, February 1793"
         },
         {
-          "lon": -155.762,
-          "lat": 18.963,
-          "basis": "shaping"
-        },
-        {
-          "lon": -155.887,
-          "lat": 19.037,
+          "lon": -155.862,
+          "lat": 20.287,
           "basis": "shaping"
         },
         {
           "lon": -155.912,
-          "lat": 19.063,
+          "lat": 20.213,
+          "basis": "shaping"
+        },
+        {
+          "lon": -155.912,
+          "lat": 20.112,
+          "basis": "shaping"
+        },
+        {
+          "lon": -155.862,
+          "lat": 20.037,
+          "basis": "shaping"
+        },
+        {
+          "lon": -155.828,
+          "lat": 20.035,
+          "basis": "gazetteer",
+          "place": "Kawaihae",
+          "date": "1793-02-13",
+          "coordSource": "wikidata",
+          "ref": "Vancouver, Voyage, vol. 3, February 1793",
+          "source": "v3"
+        },
+        {
+          "lon": -155.862,
+          "lat": 20.013,
+          "basis": "shaping"
+        },
+        {
+          "lon": -156.087,
+          "lat": 19.763,
+          "basis": "shaping"
+        },
+        {
+          "lon": -156.087,
+          "lat": 19.737,
+          "basis": "shaping"
+        },
+        {
+          "lon": -156.012,
+          "lat": 19.563,
           "basis": "shaping"
         },
         {
           "lon": -155.962,
-          "lat": 19.463,
+          "lat": 19.487,
           "basis": "shaping"
         },
         {
@@ -2241,6 +2815,99 @@
           "ref": "Vancouver Expedition, 1793",
           "source": "wpv",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": -155.962,
+          "lat": 19.487,
+          "basis": "shaping"
+        },
+        {
+          "lon": -155.987,
+          "lat": 19.513,
+          "basis": "shaping"
+        },
+        {
+          "lon": -156.062,
+          "lat": 19.688,
+          "basis": "shaping"
+        },
+        {
+          "lon": -156.487,
+          "lat": 20.763,
+          "basis": "shaping"
+        },
+        {
+          "lon": -156.487,
+          "lat": 20.787,
+          "basis": "shaping"
+        },
+        {
+          "lon": -156.491,
+          "lat": 20.809,
+          "basis": "gazetteer",
+          "place": "Ma'alaea Bay, Maui",
+          "date": "1793-03-10",
+          "coordSource": "wikidata",
+          "ref": "Vancouver, Voyage, vol. 3, March 1793",
+          "source": "v3"
+        },
+        {
+          "lon": -156.537,
+          "lat": 20.763,
+          "basis": "shaping"
+        },
+        {
+          "lon": -156.562,
+          "lat": 20.763,
+          "basis": "shaping"
+        },
+        {
+          "lon": -156.637,
+          "lat": 20.813,
+          "basis": "shaping"
+        },
+        {
+          "lon": -156.687,
+          "lat": 20.862,
+          "basis": "shaping"
+        },
+        {
+          "lon": -156.675,
+          "lat": 20.886,
+          "basis": "gazetteer",
+          "place": "Lahaina, Maui",
+          "date": "1793-03-11",
+          "coordSource": "wikidata",
+          "ref": "Vancouver, Voyage, vol. 3, March 1793",
+          "source": "v3"
+        },
+        {
+          "lon": -157.283,
+          "lat": 21,
+          "basis": "logged",
+          "date": "1793-03-19",
+          "ref": "Vancouver, Voyage, vol. 3, March 1793",
+          "source": "v3"
+        },
+        {
+          "lon": -157.829,
+          "lat": 21.277,
+          "basis": "gazetteer",
+          "place": "Waikiki, O'ahu",
+          "date": "1793-03-20",
+          "coordSource": "wikidata",
+          "ref": "Vancouver, Voyage, vol. 3, March 1793",
+          "source": "v3"
+        },
+        {
+          "lon": -157.887,
+          "lat": 21.287,
+          "basis": "shaping"
+        },
+        {
+          "lon": -158.112,
+          "lat": 21.287,
+          "basis": "shaping"
         },
         {
           "lon": -159.662,
@@ -2261,8 +2928,8 @@
           "lon": -159.669,
           "lat": 21.957,
           "basis": "gazetteer",
-          "place": "Kaua'i",
-          "date": "1793-03-20",
+          "place": "Waimea, Kaua'i",
+          "date": "1793-03-28",
           "ref": "Vancouver, Voyage, vol. 3, March 1793",
           "source": "v3",
           "coordSource": "wikidata"
@@ -2436,28 +3103,170 @@
           "basis": "shaping"
         },
         {
-          "lon": -129.137,
-          "lat": 52.563,
+          "lon": -128.162,
+          "lat": 51.838,
           "basis": "shaping"
         },
         {
-          "lon": -129.212,
+          "lon": -128.212,
+          "lat": 51.938,
+          "basis": "shaping"
+        },
+        {
+          "lon": -128.387,
+          "lat": 52.162,
+          "basis": "shaping"
+        },
+        {
+          "lon": -128.3,
+          "lat": 52.247,
+          "basis": "gazetteer",
+          "place": "Seaforth Channel",
+          "date": "1793-06-12",
+          "coordSource": "wikidata",
+          "ref": "Vancouver, Voyage, vol. 4, June 1793",
+          "source": "v4"
+        },
+        {
+          "lon": -128.363,
+          "lat": 52.412,
+          "basis": "shaping"
+        },
+        {
+          "lon": -128.383,
+          "lat": 52.4,
+          "basis": "logged",
+          "date": "1793-06-20",
+          "ref": "Vancouver, Voyage, vol. 4, June 1793",
+          "source": "v4"
+        },
+        {
+          "lon": -128.462,
+          "lat": 52.387,
+          "basis": "shaping"
+        },
+        {
+          "lon": -128.488,
+          "lat": 52.412,
+          "basis": "shaping"
+        },
+        {
+          "lon": -128.462,
           "lat": 52.637,
           "basis": "shaping"
         },
         {
-          "lon": -129.762,
-          "lat": 53.287,
+          "lon": -128.488,
+          "lat": 52.713,
           "basis": "shaping"
         },
         {
-          "lon": -130.012,
+          "lon": -128.537,
+          "lat": 53.063,
+          "basis": "shaping"
+        },
+        {
+          "lon": -128.687,
+          "lat": 53.213,
+          "basis": "shaping"
+        },
+        {
+          "lon": -129.062,
+          "lat": 53.313,
+          "basis": "shaping"
+        },
+        {
+          "lon": -129.117,
+          "lat": 53.304,
+          "basis": "logged",
+          "date": "1793-07-05",
+          "ref": "Vancouver, Voyage, vol. 4, July 1793",
+          "source": "v4"
+        },
+        {
+          "lon": -129.287,
+          "lat": 53.338,
+          "basis": "shaping"
+        },
+        {
+          "lon": -129.562,
+          "lat": 53.238,
+          "basis": "shaping"
+        },
+        {
+          "lon": -129.613,
+          "lat": 53.238,
+          "basis": "shaping"
+        },
+        {
+          "lon": -129.738,
+          "lat": 53.313,
+          "basis": "shaping"
+        },
+        {
+          "lon": -129.762,
+          "lat": 53.338,
+          "basis": "shaping"
+        },
+        {
+          "lon": -129.762,
+          "lat": 53.363,
+          "basis": "shaping"
+        },
+        {
+          "lon": -129.683,
+          "lat": 53.442,
+          "basis": "logged",
+          "date": "1793-07-10",
+          "ref": "Vancouver, Voyage, vol. 4, July 1793",
+          "source": "v4"
+        },
+        {
+          "lon": -129.762,
+          "lat": 53.363,
+          "basis": "shaping"
+        },
+        {
+          "lon": -129.812,
+          "lat": 53.363,
+          "basis": "shaping"
+        },
+        {
+          "lon": -130.037,
           "lat": 53.537,
           "basis": "shaping"
         },
         {
           "lon": -130.062,
           "lat": 53.537,
+          "basis": "shaping"
+        },
+        {
+          "lon": -130.162,
+          "lat": 53.588,
+          "basis": "shaping"
+        },
+        {
+          "lon": -130.212,
+          "lat": 53.613,
+          "basis": "shaping"
+        },
+        {
+          "lon": -130.238,
+          "lat": 53.637,
+          "basis": "shaping"
+        },
+        {
+          "lon": -130.217,
+          "lat": 53.658,
+          "basis": "logged",
+          "date": "1793-07-10",
+          "ref": "Vancouver, Voyage, vol. 4, July 1793",
+          "source": "v4"
+        },
+        {
+          "lon": -130.238,
+          "lat": 53.637,
           "basis": "shaping"
         },
         {
@@ -2523,28 +3332,64 @@
           "basis": "shaping"
         },
         {
-          "lon": -130.462,
-          "lat": 54.738,
-          "basis": "shaping"
-        },
-        {
-          "lon": -130.537,
+          "lon": -130.562,
           "lat": 54.713,
           "basis": "shaping"
         },
         {
-          "lon": -130.587,
-          "lat": 54.713,
+          "lon": -131.017,
+          "lat": 54.733,
+          "basis": "logged",
+          "date": "1793-08-20",
+          "ref": "Vancouver, Voyage, vol. 4, August 1793",
+          "source": "v4"
+        },
+        {
+          "lon": -131.387,
+          "lat": 55.238,
           "basis": "shaping"
         },
         {
-          "lon": -131.437,
-          "lat": 54.887,
+          "lon": -131.412,
+          "lat": 55.238,
           "basis": "shaping"
         },
         {
-          "lon": -131.587,
-          "lat": 54.988,
+          "lon": -131.612,
+          "lat": 55.313,
+          "basis": "shaping"
+        },
+        {
+          "lon": -131.65,
+          "lat": 55.367,
+          "basis": "logged",
+          "date": "1793-08-21",
+          "ref": "Vancouver, Voyage, vol. 4, August 1793",
+          "source": "v4"
+        },
+        {
+          "lon": -131.612,
+          "lat": 55.313,
+          "basis": "shaping"
+        },
+        {
+          "lon": -131.612,
+          "lat": 55.287,
+          "basis": "shaping"
+        },
+        {
+          "lon": -131.737,
+          "lat": 55.162,
+          "basis": "shaping"
+        },
+        {
+          "lon": -131.762,
+          "lat": 55.162,
+          "basis": "shaping"
+        },
+        {
+          "lon": -131.787,
+          "lat": 55.162,
           "basis": "shaping"
         },
         {
@@ -2553,7 +3398,90 @@
           "basis": "shaping"
         },
         {
-          "lon": -133.062,
+          "lon": -131.887,
+          "lat": 55.463,
+          "basis": "shaping"
+        },
+        {
+          "lon": -131.812,
+          "lat": 55.738,
+          "basis": "shaping"
+        },
+        {
+          "lon": -131.837,
+          "lat": 55.738,
+          "basis": "shaping"
+        },
+        {
+          "lon": -131.869,
+          "lat": 55.73,
+          "basis": "gazetteer",
+          "place": "Port Stewart",
+          "date": "1793-08-22",
+          "coordSource": "wikidata",
+          "ref": "Vancouver, Voyage, vol. 4, August 1793",
+          "source": "v4"
+        },
+        {
+          "lon": -131.837,
+          "lat": 55.713,
+          "basis": "shaping"
+        },
+        {
+          "lon": -131.812,
+          "lat": 55.688,
+          "basis": "shaping"
+        },
+        {
+          "lon": -131.887,
+          "lat": 55.588,
+          "basis": "shaping"
+        },
+        {
+          "lon": -131.962,
+          "lat": 55.512,
+          "basis": "shaping"
+        },
+        {
+          "lon": -132.037,
+          "lat": 55.512,
+          "basis": "shaping"
+        },
+        {
+          "lon": -132.112,
+          "lat": 55.537,
+          "basis": "shaping"
+        },
+        {
+          "lon": -132.187,
+          "lat": 55.613,
+          "basis": "shaping"
+        },
+        {
+          "lon": -132.237,
+          "lat": 55.713,
+          "basis": "shaping"
+        },
+        {
+          "lon": -132.237,
+          "lat": 55.738,
+          "basis": "shaping"
+        },
+        {
+          "lon": -132.187,
+          "lat": 55.738,
+          "basis": "shaping"
+        },
+        {
+          "lon": -132.1,
+          "lat": 55.733,
+          "basis": "logged",
+          "date": "1793-09-06",
+          "ref": "Vancouver, Voyage, vol. 4, September 1793",
+          "source": "v4"
+        },
+        {
+          "lon": -133.262,
           "lat": 56.363,
           "basis": "shaping"
         },
@@ -2797,9 +3725,19 @@
           "coordSource": "wikidata"
         },
         {
-          "lon": -119.662,
-          "lat": 34.388,
+          "lon": -119.187,
+          "lat": 34.088,
           "basis": "shaping"
+        },
+        {
+          "lon": -118.411,
+          "lat": 33.742,
+          "basis": "gazetteer",
+          "place": "Point Vicente",
+          "date": "1793-11-24",
+          "coordSource": "wikidata",
+          "ref": "Vancouver, Voyage, vol. 4, November 1793",
+          "source": "v4"
         },
         {
           "lon": -117.237,
@@ -2813,7 +3751,7 @@
         },
         {
           "lon": -117.162,
-          "lat": 32.662,
+          "lat": 32.688,
           "basis": "shaping"
         },
         {
@@ -2878,9 +3816,59 @@
           "source": "v5"
         },
         {
-          "lon": -155.762,
-          "lat": 18.963,
+          "lon": -155.062,
+          "lat": 19.763,
           "basis": "shaping"
+        },
+        {
+          "lon": -155.077,
+          "lat": 19.736,
+          "basis": "gazetteer",
+          "place": "Off Hilo (Whyeatea Bay)",
+          "date": "1794-01-09",
+          "coordSource": "wikidata",
+          "ref": "Vancouver, Voyage, vol. 5, January 1794",
+          "source": "v5"
+        },
+        {
+          "lon": -155.062,
+          "lat": 19.763,
+          "basis": "shaping"
+        },
+        {
+          "lon": -155.012,
+          "lat": 19.787,
+          "basis": "shaping"
+        },
+        {
+          "lon": -154.762,
+          "lat": 19.537,
+          "basis": "shaping"
+        },
+        {
+          "lon": -154.762,
+          "lat": 19.513,
+          "basis": "shaping"
+        },
+        {
+          "lon": -154.812,
+          "lat": 19.463,
+          "basis": "shaping"
+        },
+        {
+          "lon": -154.937,
+          "lat": 19.362,
+          "basis": "shaping"
+        },
+        {
+          "lon": -155.681,
+          "lat": 18.911,
+          "basis": "gazetteer",
+          "place": "South Point, Hawaii",
+          "date": "1794-01-11",
+          "coordSource": "wikidata",
+          "ref": "Vancouver, Voyage, vol. 5, January 1794",
+          "source": "v5"
         },
         {
           "lon": -155.887,
@@ -2928,13 +3916,127 @@
           "coordSource": "wikidata"
         },
         {
-          "lon": -159.762,
-          "lat": 21.987,
+          "lon": -155.962,
+          "lat": 19.487,
+          "basis": "shaping"
+        },
+        {
+          "lon": -155.987,
+          "lat": 19.513,
+          "basis": "shaping"
+        },
+        {
+          "lon": -156.062,
+          "lat": 19.688,
+          "basis": "shaping"
+        },
+        {
+          "lon": -156.087,
+          "lat": 19.737,
+          "basis": "shaping"
+        },
+        {
+          "lon": -156.012,
+          "lat": 20.737,
+          "basis": "shaping"
+        },
+        {
+          "lon": -156.033,
+          "lat": 20.742,
+          "basis": "logged",
+          "date": "1794-03-04",
+          "ref": "Vancouver, Voyage, vol. 5, March 1794",
+          "source": "v5"
+        },
+        {
+          "lon": -156.012,
+          "lat": 20.737,
+          "basis": "shaping"
+        },
+        {
+          "lon": -155.987,
+          "lat": 20.737,
+          "basis": "shaping"
+        },
+        {
+          "lon": -155.962,
+          "lat": 20.763,
+          "basis": "shaping"
+        },
+        {
+          "lon": -156.712,
+          "lat": 21.412,
+          "basis": "shaping"
+        },
+        {
+          "lon": -157.983,
+          "lat": 21.708,
+          "basis": "logged",
+          "date": "1794-03-06",
+          "ref": "Vancouver, Voyage, vol. 5, March 1794",
+          "source": "v5"
+        },
+        {
+          "lon": -159.487,
+          "lat": 21.838,
+          "basis": "shaping"
+        },
+        {
+          "lon": -159.612,
+          "lat": 21.862,
+          "basis": "shaping"
+        },
+        {
+          "lon": -159.737,
+          "lat": 21.963,
           "basis": "shaping"
         },
         {
           "lon": -159.812,
           "lat": 22.037,
+          "basis": "shaping"
+        },
+        {
+          "lon": -159.833,
+          "lat": 22.067,
+          "basis": "logged",
+          "date": "1794-03-07",
+          "ref": "Vancouver, Voyage, vol. 5, March 1794",
+          "source": "v5"
+        },
+        {
+          "lon": -159.787,
+          "lat": 22.013,
+          "basis": "shaping"
+        },
+        {
+          "lon": -159.737,
+          "lat": 21.963,
+          "basis": "shaping"
+        },
+        {
+          "lon": -159.687,
+          "lat": 21.963,
+          "basis": "shaping"
+        },
+        {
+          "lon": -159.669,
+          "lat": 21.957,
+          "basis": "gazetteer",
+          "place": "Waimea, Kaua'i",
+          "date": "1794-03-08",
+          "coordSource": "wikidata",
+          "ref": "Vancouver, Voyage, vol. 5, March 1794",
+          "source": "v5"
+        },
+        {
+          "lon": -159.687,
+          "lat": 21.938,
+          "basis": "shaping"
+        },
+        {
+          "lon": -159.712,
+          "lat": 21.938,
           "basis": "shaping"
         },
         {
@@ -3042,6 +4144,14 @@
           "source": "log"
         },
         {
+          "lon": -155,
+          "lat": 50.167,
+          "basis": "logged",
+          "date": "1794-03-30",
+          "ref": "Vancouver, Voyage, vol. 5, March 1794",
+          "source": "v5"
+        },
+        {
           "lon": -156.13,
           "lat": 53.75,
           "basis": "logged",
@@ -3114,49 +4224,235 @@
           "source": "log"
         },
         {
-          "lon": -153.186,
-          "lat": 58.942,
-          "basis": "gazetteer",
-          "place": "Cook Inlet",
-          "date": "1794-04-25",
-          "ref": "Vancouver Expedition, 1794",
-          "source": "wpv",
-          "coordSource": "wikidata"
+          "lon": -151.912,
+          "lat": 59.213,
+          "basis": "shaping"
         },
         {
-          "lon": -150.887,
+          "lon": -151.987,
+          "lat": 59.287,
+          "basis": "shaping"
+        },
+        {
+          "lon": -151.837,
+          "lat": 59.963,
+          "basis": "shaping"
+        },
+        {
+          "lon": -151.617,
+          "lat": 60.183,
+          "basis": "logged",
+          "date": "1794-04-16",
+          "ref": "Vancouver, Voyage, vol. 5, April 1794",
+          "source": "v5"
+        },
+        {
+          "lon": -151.45,
+          "lat": 60.383,
+          "basis": "logged",
+          "date": "1794-04-17",
+          "ref": "Vancouver, Voyage, vol. 5, April 1794",
+          "source": "v5"
+        },
+        {
+          "lon": -151.387,
+          "lat": 60.713,
+          "basis": "shaping"
+        },
+        {
+          "lon": -150.462,
+          "lat": 61.162,
+          "basis": "shaping"
+        },
+        {
+          "lon": -150.062,
+          "lat": 61.162,
+          "basis": "shaping"
+        },
+        {
+          "lon": -150.012,
+          "lat": 61.162,
+          "basis": "shaping"
+        },
+        {
+          "lon": -150,
+          "lat": 61.167,
+          "basis": "logged",
+          "date": "1794-04-20",
+          "ref": "Vancouver, Voyage, vol. 5, April 1794",
+          "source": "v5"
+        },
+        {
+          "lon": -150.087,
+          "lat": 61.213,
+          "basis": "shaping"
+        },
+        {
+          "lon": -150.217,
+          "lat": 61.2,
+          "basis": "gazetteer",
+          "place": "Knik Arm, head of Cook Inlet",
+          "date": "1794-04-24",
+          "coordSource": "wikidata",
+          "ref": "Vancouver, Voyage, vol. 5, April 1794",
+          "source": "v5"
+        },
+        {
+          "lon": -151.362,
+          "lat": 60.738,
+          "basis": "shaping"
+        },
+        {
+          "lon": -151.987,
+          "lat": 59.588,
+          "basis": "shaping"
+        },
+        {
+          "lon": -151.987,
+          "lat": 59.287,
+          "basis": "shaping"
+        },
+        {
+          "lon": -151.912,
+          "lat": 59.213,
+          "basis": "shaping"
+        },
+        {
+          "lon": -151.762,
+          "lat": 59.162,
+          "basis": "shaping"
+        },
+        {
+          "lon": -151.487,
+          "lat": 59.162,
+          "basis": "shaping"
+        },
+        {
+          "lon": -151.212,
+          "lat": 59.188,
+          "basis": "shaping"
+        },
+        {
+          "lon": -151.137,
+          "lat": 59.262,
+          "basis": "shaping"
+        },
+        {
+          "lon": -151.162,
+          "lat": 59.287,
+          "basis": "shaping"
+        },
+        {
+          "lon": -151.317,
+          "lat": 59.325,
+          "basis": "logged",
+          "date": "1794-05-15",
+          "ref": "Vancouver, Voyage, vol. 5, May 1794",
+          "source": "v5"
+        },
+        {
+          "lon": -150.912,
           "lat": 59.238,
           "basis": "shaping"
         },
         {
-          "lon": -147.887,
-          "lat": 60.088,
+          "lon": -147.133,
+          "lat": 59.633,
+          "basis": "logged",
+          "date": "1794-05-21",
+          "ref": "Vancouver, Voyage, vol. 5, May 1794",
+          "source": "v5"
+        },
+        {
+          "lon": -146.937,
+          "lat": 60.287,
           "basis": "shaping"
         },
         {
-          "lon": -147.168,
-          "lat": 60.615,
-          "basis": "gazetteer",
-          "place": "Prince William Sound",
-          "date": "1794-05-28",
-          "ref": "Vancouver Expedition, 1794",
-          "source": "wpv",
-          "coordSource": "wikidata"
+          "lon": -147.037,
+          "lat": 60.387,
+          "basis": "shaping"
         },
         {
-          "lon": -144.187,
+          "lon": -147.187,
+          "lat": 60.387,
+          "basis": "shaping"
+        },
+        {
+          "lon": -147.312,
+          "lat": 60.262,
+          "basis": "shaping"
+        },
+        {
+          "lon": -147.243,
+          "lat": 60.241,
+          "basis": "gazetteer",
+          "place": "Port Chalmers, Prince William Sound",
+          "date": "1794-05-25",
+          "coordSource": "wikidata",
+          "ref": "Vancouver, Voyage, vol. 5, May 1794",
+          "source": "v5"
+        },
+        {
+          "lon": -147.262,
+          "lat": 60.238,
+          "basis": "shaping"
+        },
+        {
+          "lon": -147.287,
+          "lat": 60.262,
+          "basis": "shaping"
+        },
+        {
+          "lon": -147.287,
+          "lat": 60.287,
+          "basis": "shaping"
+        },
+        {
+          "lon": -147.187,
+          "lat": 60.387,
+          "basis": "shaping"
+        },
+        {
+          "lon": -146.262,
           "lat": 60.063,
           "basis": "shaping"
         },
         {
-          "lon": -144.112,
-          "lat": 59.988,
+          "lon": -144.667,
+          "lat": 59.55,
+          "basis": "logged",
+          "date": "1794-06-26",
+          "ref": "Vancouver, Voyage, vol. 5, June 1794",
+          "source": "v5"
+        },
+        {
+          "lon": -137.944,
+          "lat": 58.806,
+          "basis": "gazetteer",
+          "place": "Cape Fairweather",
+          "date": "1794-07-03",
+          "coordSource": "wikidata",
+          "ref": "Vancouver, Voyage, vol. 5, July 1794",
+          "source": "v5"
+        },
+        {
+          "lon": -137.487,
+          "lat": 58.512,
           "basis": "shaping"
         },
         {
-          "lon": -136.537,
+          "lon": -136.612,
           "lat": 58.213,
           "basis": "shaping"
+        },
+        {
+          "lon": -136.55,
+          "lat": 58.183,
+          "basis": "logged",
+          "date": "1794-07-06",
+          "ref": "Vancouver, Voyage, vol. 5, July 1794",
+          "source": "v5"
         },
         {
           "lon": -136.336,
@@ -3194,9 +4490,14 @@
           "basis": "shaping"
         },
         {
-          "lon": -134.712,
-          "lat": 56.188,
-          "basis": "shaping"
+          "lon": -134.673,
+          "lat": 56.164,
+          "basis": "gazetteer",
+          "place": "Cape Ommaney",
+          "date": "1794-07-31",
+          "coordSource": "wikidata",
+          "ref": "Vancouver, Voyage, vol. 6, July 1794",
+          "source": "v6"
         },
         {
           "lon": -134.136,
@@ -3265,14 +4566,12 @@
           "coordSource": "wikidata"
         },
         {
-          "lon": -126.587,
-          "lat": 49.563,
-          "basis": "shaping"
-        },
-        {
-          "lon": -124.362,
-          "lat": 40.262,
-          "basis": "shaping"
+          "lon": -126.55,
+          "lat": 44.233,
+          "basis": "logged",
+          "date": "1794-10-28",
+          "ref": "Vancouver, Voyage, vol. 6, October 1794",
+          "source": "v6"
         },
         {
           "lon": -123.687,
@@ -3636,108 +4935,121 @@
           "source": "log"
         },
         {
-          "lon": -94.63,
+          "lon": -97.39,
           "lat": 9.45,
-          "basis": "logged",
+          "basis": "derived",
           "date": "1795-01-05",
           "ref": "Noon position in the transcribed log",
-          "source": "log"
+          "source": "log",
+          "note": "Longitude moved from dead reckoning to the ship's chronometer, using the readings printed in Vancouver's sixth volume"
         },
         {
-          "lon": -92.5,
+          "lon": -95.42,
           "lat": 7.25,
-          "basis": "logged",
+          "basis": "derived",
           "date": "1795-01-08",
           "ref": "Noon position in the transcribed log",
-          "source": "log"
+          "source": "log",
+          "note": "Longitude moved from dead reckoning to the ship's chronometer, using the readings printed in Vancouver's sixth volume"
         },
         {
-          "lon": -91.47,
+          "lon": -94.55,
           "lat": 6.78,
-          "basis": "logged",
+          "basis": "derived",
           "date": "1795-01-11",
           "ref": "Noon position in the transcribed log",
-          "source": "log"
+          "source": "log",
+          "note": "Longitude moved from dead reckoning to the ship's chronometer, using the readings printed in Vancouver's sixth volume"
         },
         {
-          "lon": -91.23,
+          "lon": -93.73,
           "lat": 7,
-          "basis": "logged",
+          "basis": "derived",
           "date": "1795-01-12",
           "ref": "Noon position in the transcribed log",
-          "source": "log"
+          "source": "log",
+          "note": "Longitude moved from dead reckoning to the ship's chronometer, using the readings printed in Vancouver's sixth volume"
         },
         {
-          "lon": -90.18,
+          "lon": -92.11,
           "lat": 6.38,
-          "basis": "logged",
+          "basis": "derived",
           "date": "1795-01-13",
           "ref": "Noon position in the transcribed log",
-          "source": "log"
+          "source": "log",
+          "note": "Longitude moved from dead reckoning to the ship's chronometer, using the readings printed in Vancouver's sixth volume"
         },
         {
-          "lon": -89.73,
+          "lon": -91.08,
           "lat": 5.62,
-          "basis": "logged",
+          "basis": "derived",
           "date": "1795-01-14",
           "ref": "Noon position in the transcribed log",
-          "source": "log"
+          "source": "log",
+          "note": "Longitude moved from dead reckoning to the ship's chronometer, using the readings printed in Vancouver's sixth volume"
         },
         {
-          "lon": -89.58,
+          "lon": -90.81,
           "lat": 5.77,
-          "basis": "logged",
+          "basis": "derived",
           "date": "1795-01-15",
           "ref": "Noon position in the transcribed log",
-          "source": "log"
+          "source": "log",
+          "note": "Longitude moved from dead reckoning to the ship's chronometer, using the readings printed in Vancouver's sixth volume"
         },
         {
-          "lon": -89.03,
+          "lon": -90.15,
           "lat": 5.97,
-          "basis": "logged",
+          "basis": "derived",
           "date": "1795-01-16",
           "ref": "Noon position in the transcribed log",
-          "source": "log"
+          "source": "log",
+          "note": "Longitude moved from dead reckoning to the ship's chronometer, using the readings printed in Vancouver's sixth volume"
         },
         {
-          "lon": -88.05,
+          "lon": -89.05,
           "lat": 5.77,
-          "basis": "logged",
+          "basis": "derived",
           "date": "1795-01-17",
           "ref": "Noon position in the transcribed log",
-          "source": "log"
+          "source": "log",
+          "note": "Longitude moved from dead reckoning to the ship's chronometer, using the readings printed in Vancouver's sixth volume"
         },
         {
-          "lon": -87.75,
+          "lon": -88.88,
           "lat": 5.55,
-          "basis": "logged",
+          "basis": "derived",
           "date": "1795-01-18",
           "ref": "Noon position in the transcribed log",
-          "source": "log"
+          "source": "log",
+          "note": "Longitude moved from dead reckoning to the ship's chronometer, using the readings printed in Vancouver's sixth volume"
         },
         {
-          "lon": -87.82,
+          "lon": -88.85,
           "lat": 5.23,
-          "basis": "logged",
+          "basis": "derived",
           "date": "1795-01-19",
           "ref": "Noon position in the transcribed log",
-          "source": "log"
+          "source": "log",
+          "note": "Longitude moved from dead reckoning to the ship's chronometer, using the readings printed in Vancouver's sixth volume"
         },
         {
-          "lon": -87.15,
+          "lon": -88.13,
           "lat": 5.27,
-          "basis": "logged",
+          "basis": "derived",
           "date": "1795-01-20",
           "ref": "Noon position in the transcribed log",
-          "source": "log"
+          "source": "log",
+          "note": "Longitude moved from dead reckoning to the ship's chronometer, using the readings printed in Vancouver's sixth volume"
         },
         {
-          "lon": -86.95,
+          "lon": -87.93,
           "lat": 5.18,
-          "basis": "logged",
+          "basis": "derived",
           "date": "1795-01-21",
           "ref": "Noon position in the transcribed log",
-          "source": "log"
+          "source": "log",
+          "note": "Longitude moved from dead reckoning to the ship's chronometer, using the readings printed in Vancouver's sixth volume"
         },
         {
           "lon": -87.061,
@@ -3758,347 +5070,421 @@
           "source": "log"
         },
         {
-          "lon": -86.65,
+          "lon": -86.86,
           "lat": 3.48,
-          "basis": "logged",
+          "basis": "derived",
           "date": "1795-01-29",
           "ref": "Noon position in the transcribed log",
-          "source": "log"
+          "source": "log",
+          "note": "Longitude moved from dead reckoning to the ship's chronometer, using the readings printed in Vancouver's sixth volume"
         },
         {
-          "lon": -87.37,
+          "lon": -87.79,
           "lat": 2.58,
-          "basis": "logged",
+          "basis": "derived",
           "date": "1795-01-30",
           "ref": "Noon position in the transcribed log",
-          "source": "log"
+          "source": "log",
+          "note": "Longitude moved from dead reckoning to the ship's chronometer, using the readings printed in Vancouver's sixth volume"
         },
         {
-          "lon": -87.25,
+          "lon": -87.88,
           "lat": 2.18,
-          "basis": "logged",
+          "basis": "derived",
           "date": "1795-01-31",
           "ref": "Noon position in the transcribed log",
-          "source": "log"
+          "source": "log",
+          "note": "Longitude moved from dead reckoning to the ship's chronometer, using the readings printed in Vancouver's sixth volume"
         },
         {
-          "lon": -88.73,
+          "lon": -89.57,
           "lat": 1.52,
-          "basis": "logged",
+          "basis": "derived",
           "date": "1795-02-01",
           "ref": "Noon position in the transcribed log",
-          "source": "log"
+          "source": "log",
+          "note": "Longitude moved from dead reckoning to the ship's chronometer, using the readings printed in Vancouver's sixth volume"
         },
         {
-          "lon": -90.862,
-          "lat": -0.662,
-          "basis": "shaping"
-        },
-        {
-          "lon": -90.887,
-          "lat": -0.662,
-          "basis": "shaping"
-        },
-        {
-          "lon": -91.023,
-          "lat": -0.761,
-          "basis": "gazetteer",
-          "place": "Off Isabela, Galápagos",
-          "date": "1795-02-06",
-          "ref": "Vancouver Expedition, 1795",
-          "source": "wpv",
-          "coordSource": "wikidata"
-        },
-        {
-          "lon": -90.887,
-          "lat": -0.662,
-          "basis": "shaping"
-        },
-        {
-          "lon": -90.387,
-          "lat": -0.463,
-          "basis": "shaping"
-        },
-        {
-          "lon": -87.67,
-          "lat": 0.12,
+          "lon": -91.283,
+          "lat": 1.333,
           "basis": "logged",
+          "date": "1795-02-02",
+          "ref": "Vancouver, Voyage, vol. 6, February 1795",
+          "source": "v6"
+        },
+        {
+          "lon": -92.183,
+          "lat": 1.467,
+          "basis": "logged",
+          "date": "1795-02-03",
+          "ref": "Vancouver, Voyage, vol. 6, February 1795",
+          "source": "v6"
+        },
+        {
+          "lon": -91.467,
+          "lat": 0.467,
+          "basis": "logged",
+          "date": "1795-02-06",
+          "ref": "Vancouver, Voyage, vol. 6, February 1795",
+          "source": "v6"
+        },
+        {
+          "lon": -91,
+          "lat": 0.12,
+          "basis": "derived",
           "date": "1795-02-07",
           "ref": "Noon position in the transcribed log",
-          "source": "log"
+          "source": "log",
+          "note": "Longitude moved from dead reckoning to the ship's chronometer, using the readings printed in Vancouver's sixth volume"
         },
         {
-          "lon": -87.93,
-          "lat": -0.73,
+          "lon": -91.487,
+          "lat": 0.162,
+          "basis": "shaping"
+        },
+        {
+          "lon": -91.612,
+          "lat": 0.037,
+          "basis": "shaping"
+        },
+        {
+          "lon": -91.617,
+          "lat": -0.3,
           "basis": "logged",
+          "date": "1795-02-08",
+          "ref": "Vancouver, Voyage, vol. 6, February 1795",
+          "source": "v6",
+          "place": "Off Isabela, Galápagos"
+        },
+        {
+          "lon": -91.637,
+          "lat": -0.263,
+          "basis": "shaping"
+        },
+        {
+          "lon": -91.662,
+          "lat": -0.263,
+          "basis": "shaping"
+        },
+        {
+          "lon": -92.09,
+          "lat": -0.73,
+          "basis": "derived",
           "date": "1795-02-09",
           "ref": "Noon position in the transcribed log",
-          "source": "log"
+          "source": "log",
+          "note": "Longitude moved from dead reckoning to the ship's chronometer, using the readings printed in Vancouver's sixth volume"
         },
         {
-          "lon": -88.58,
+          "lon": -92.81,
           "lat": -1.4,
-          "basis": "logged",
+          "basis": "derived",
           "date": "1795-02-10",
           "ref": "Noon position in the transcribed log",
-          "source": "log"
+          "source": "log",
+          "note": "Longitude moved from dead reckoning to the ship's chronometer, using the readings printed in Vancouver's sixth volume"
         },
         {
-          "lon": -89.27,
+          "lon": -93.63,
           "lat": -2.53,
-          "basis": "logged",
+          "basis": "derived",
           "date": "1795-02-12",
           "ref": "Noon position in the transcribed log",
-          "source": "log"
+          "source": "log",
+          "note": "Longitude moved from dead reckoning to the ship's chronometer, using the readings printed in Vancouver's sixth volume"
         },
         {
-          "lon": -89.6,
+          "lon": -94.03,
           "lat": -2.88,
-          "basis": "logged",
+          "basis": "derived",
           "date": "1795-02-13",
           "ref": "Noon position in the transcribed log",
-          "source": "log"
+          "source": "log",
+          "note": "Longitude moved from dead reckoning to the ship's chronometer, using the readings printed in Vancouver's sixth volume"
         },
         {
-          "lon": -90.8,
+          "lon": -95.29,
           "lat": -3.4,
-          "basis": "logged",
+          "basis": "derived",
           "date": "1795-02-14",
           "ref": "Noon position in the transcribed log",
-          "source": "log"
+          "source": "log",
+          "note": "Longitude moved from dead reckoning to the ship's chronometer, using the readings printed in Vancouver's sixth volume"
         },
         {
-          "lon": -92,
+          "lon": -96.56,
           "lat": -4.2,
-          "basis": "logged",
+          "basis": "derived",
           "date": "1795-02-15",
           "ref": "Noon position in the transcribed log",
-          "source": "log"
+          "source": "log",
+          "note": "Longitude moved from dead reckoning to the ship's chronometer, using the readings printed in Vancouver's sixth volume"
         },
         {
-          "lon": -96.08,
+          "lon": -100.84,
           "lat": -8.18,
-          "basis": "logged",
+          "basis": "derived",
           "date": "1795-02-18",
           "ref": "Noon position in the transcribed log",
-          "source": "log"
+          "source": "log",
+          "note": "Longitude moved from dead reckoning to the ship's chronometer, using the readings printed in Vancouver's sixth volume"
         },
         {
-          "lon": -97.58,
+          "lon": -102.41,
           "lat": -9.8,
-          "basis": "logged",
+          "basis": "derived",
           "date": "1795-02-19",
           "ref": "Noon position in the transcribed log",
-          "source": "log"
+          "source": "log",
+          "note": "Longitude moved from dead reckoning to the ship's chronometer, using the readings printed in Vancouver's sixth volume"
         },
         {
-          "lon": -98.53,
+          "lon": -103.42,
           "lat": -11.13,
-          "basis": "logged",
+          "basis": "derived",
           "date": "1795-02-20",
           "ref": "Noon position in the transcribed log",
-          "source": "log"
+          "source": "log",
+          "note": "Longitude moved from dead reckoning to the ship's chronometer, using the readings printed in Vancouver's sixth volume"
         },
         {
-          "lon": -99.47,
+          "lon": -104.43,
           "lat": -12.72,
-          "basis": "logged",
+          "basis": "derived",
           "date": "1795-02-21",
           "ref": "Noon position in the transcribed log",
-          "source": "log"
+          "source": "log",
+          "note": "Longitude moved from dead reckoning to the ship's chronometer, using the readings printed in Vancouver's sixth volume"
         },
         {
-          "lon": -100.18,
+          "lon": -105.26,
           "lat": -14.47,
-          "basis": "logged",
+          "basis": "derived",
           "date": "1795-02-22",
           "ref": "Noon position in the transcribed log",
-          "source": "log"
+          "source": "log",
+          "note": "Longitude moved from dead reckoning to the ship's chronometer, using the readings printed in Vancouver's sixth volume"
         },
         {
-          "lon": -100.98,
+          "lon": -106.18,
           "lat": -16.05,
-          "basis": "logged",
+          "basis": "derived",
           "date": "1795-02-23",
           "ref": "Noon position in the transcribed log",
-          "source": "log"
+          "source": "log",
+          "note": "Longitude moved from dead reckoning to the ship's chronometer, using the readings printed in Vancouver's sixth volume"
         },
         {
-          "lon": -101.22,
+          "lon": -106.55,
           "lat": -17.58,
-          "basis": "logged",
+          "basis": "derived",
           "date": "1795-02-24",
           "ref": "Noon position in the transcribed log",
-          "source": "log"
+          "source": "log",
+          "note": "Longitude moved from dead reckoning to the ship's chronometer, using the readings printed in Vancouver's sixth volume"
         },
         {
-          "lon": -100.68,
+          "lon": -106.25,
           "lat": -19.93,
-          "basis": "logged",
+          "basis": "derived",
           "date": "1795-02-26",
           "ref": "Noon position in the transcribed log",
-          "source": "log"
+          "source": "log",
+          "note": "Longitude moved from dead reckoning to the ship's chronometer, using the readings printed in Vancouver's sixth volume"
+        },
+        {
+          "lon": -105.75,
+          "lat": -20.87,
+          "basis": "derived",
+          "date": "1795-02-27",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "Longitude moved from dead reckoning to the ship's chronometer, using the readings printed in Vancouver's sixth volume"
+        },
+        {
+          "lon": -104.95,
+          "lat": -23.4,
+          "basis": "derived",
+          "date": "1795-03-01",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "Longitude moved from dead reckoning to the ship's chronometer, using the readings printed in Vancouver's sixth volume"
+        },
+        {
+          "lon": -103.14,
+          "lat": -24.5,
+          "basis": "derived",
+          "date": "1795-03-02",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "Longitude moved from dead reckoning to the ship's chronometer, using the readings printed in Vancouver's sixth volume"
+        },
+        {
+          "lon": -101.77,
+          "lat": -25.73,
+          "basis": "derived",
+          "date": "1795-03-03",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "Longitude moved from dead reckoning to the ship's chronometer, using the readings printed in Vancouver's sixth volume"
+        },
+        {
+          "lon": -101.35,
+          "lat": -26.75,
+          "basis": "derived",
+          "date": "1795-03-04",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "Longitude moved from dead reckoning to the ship's chronometer, using the readings printed in Vancouver's sixth volume"
+        },
+        {
+          "lon": -101.78,
+          "lat": -27.8,
+          "basis": "derived",
+          "date": "1795-03-05",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "Longitude moved from dead reckoning to the ship's chronometer, using the readings printed in Vancouver's sixth volume"
+        },
+        {
+          "lon": -102.74,
+          "lat": -28.83,
+          "basis": "derived",
+          "date": "1795-03-06",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "Longitude moved from dead reckoning to the ship's chronometer, using the readings printed in Vancouver's sixth volume"
+        },
+        {
+          "lon": -100.57,
+          "lat": -28.88,
+          "basis": "derived",
+          "date": "1795-03-08",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "Longitude moved from dead reckoning to the ship's chronometer, using the readings printed in Vancouver's sixth volume"
+        },
+        {
+          "lon": -102.19,
+          "lat": -30.02,
+          "basis": "derived",
+          "date": "1795-03-10",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "Longitude moved from dead reckoning to the ship's chronometer, using the readings printed in Vancouver's sixth volume"
+        },
+        {
+          "lon": -101.08,
+          "lat": -30.4,
+          "basis": "derived",
+          "date": "1795-03-11",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "Longitude moved from dead reckoning to the ship's chronometer, using the readings printed in Vancouver's sixth volume"
+        },
+        {
+          "lon": -100.9,
+          "lat": -30.68,
+          "basis": "derived",
+          "date": "1795-03-12",
+          "ref": "Noon position in the transcribed log",
+          "source": "log",
+          "note": "Longitude moved from dead reckoning to the ship's chronometer, using the readings printed in Vancouver's sixth volume"
         },
         {
           "lon": -100.25,
-          "lat": -20.87,
-          "basis": "logged",
-          "date": "1795-02-27",
-          "ref": "Noon position in the transcribed log",
-          "source": "log"
-        },
-        {
-          "lon": -99.58,
-          "lat": -23.4,
-          "basis": "logged",
-          "date": "1795-03-01",
-          "ref": "Noon position in the transcribed log",
-          "source": "log"
-        },
-        {
-          "lon": -97.72,
-          "lat": -24.5,
-          "basis": "logged",
-          "date": "1795-03-02",
-          "ref": "Noon position in the transcribed log",
-          "source": "log"
-        },
-        {
-          "lon": -96.3,
-          "lat": -25.73,
-          "basis": "logged",
-          "date": "1795-03-03",
-          "ref": "Noon position in the transcribed log",
-          "source": "log"
-        },
-        {
-          "lon": -95.83,
-          "lat": -26.75,
-          "basis": "logged",
-          "date": "1795-03-04",
-          "ref": "Noon position in the transcribed log",
-          "source": "log"
-        },
-        {
-          "lon": -96.13,
-          "lat": -27.8,
-          "basis": "logged",
-          "date": "1795-03-05",
-          "ref": "Noon position in the transcribed log",
-          "source": "log"
-        },
-        {
-          "lon": -96.95,
-          "lat": -28.83,
-          "basis": "logged",
-          "date": "1795-03-06",
-          "ref": "Noon position in the transcribed log",
-          "source": "log"
-        },
-        {
-          "lon": -94.52,
-          "lat": -28.88,
-          "basis": "logged",
-          "date": "1795-03-08",
-          "ref": "Noon position in the transcribed log",
-          "source": "log"
-        },
-        {
-          "lon": -95.87,
-          "lat": -30.02,
-          "basis": "logged",
-          "date": "1795-03-10",
-          "ref": "Noon position in the transcribed log",
-          "source": "log"
-        },
-        {
-          "lon": -94.63,
-          "lat": -30.4,
-          "basis": "logged",
-          "date": "1795-03-11",
-          "ref": "Noon position in the transcribed log",
-          "source": "log"
-        },
-        {
-          "lon": -94.32,
-          "lat": -30.68,
-          "basis": "logged",
-          "date": "1795-03-12",
-          "ref": "Noon position in the transcribed log",
-          "source": "log"
-        },
-        {
-          "lon": -93.53,
           "lat": -31.88,
-          "basis": "logged",
+          "basis": "derived",
           "date": "1795-03-13",
           "ref": "Noon position in the transcribed log",
-          "source": "log"
+          "source": "log",
+          "note": "Longitude moved from dead reckoning to the ship's chronometer, using the readings printed in Vancouver's sixth volume"
         },
         {
-          "lon": -90.43,
+          "lon": -97.28,
           "lat": -33.22,
-          "basis": "logged",
+          "basis": "derived",
           "date": "1795-03-14",
           "ref": "Noon position in the transcribed log",
-          "source": "log"
+          "source": "log",
+          "note": "Longitude moved from dead reckoning to the ship's chronometer, using the readings printed in Vancouver's sixth volume"
         },
         {
-          "lon": -87.63,
+          "lon": -94.47,
           "lat": -33.25,
-          "basis": "logged",
+          "basis": "derived",
           "date": "1795-03-15",
           "ref": "Noon position in the transcribed log",
-          "source": "log"
+          "source": "log",
+          "note": "Longitude moved from dead reckoning to the ship's chronometer, using the readings printed in Vancouver's sixth volume"
         },
         {
-          "lon": -84.9,
+          "lon": -91.74,
           "lat": -33.67,
-          "basis": "logged",
+          "basis": "derived",
           "date": "1795-03-16",
           "ref": "Noon position in the transcribed log",
-          "source": "log"
+          "source": "log",
+          "note": "Longitude moved from dead reckoning to the ship's chronometer, using the readings printed in Vancouver's sixth volume"
         },
         {
-          "lon": -82.25,
+          "lon": -89.08,
           "lat": -33.43,
-          "basis": "logged",
+          "basis": "derived",
           "date": "1795-03-17",
           "ref": "Noon position in the transcribed log",
-          "source": "log"
+          "source": "log",
+          "note": "Longitude moved from dead reckoning to the ship's chronometer, using the readings printed in Vancouver's sixth volume"
         },
         {
-          "lon": -79.98,
+          "lon": -86.81,
           "lat": -33.83,
-          "basis": "logged",
+          "basis": "derived",
           "date": "1795-03-18",
           "ref": "Noon position in the transcribed log",
-          "source": "log"
+          "source": "log",
+          "note": "Longitude moved from dead reckoning to the ship's chronometer, using the readings printed in Vancouver's sixth volume"
         },
         {
-          "lon": -77.72,
+          "lon": -84.54,
           "lat": -33.7,
-          "basis": "logged",
+          "basis": "derived",
           "date": "1795-03-19",
           "ref": "Noon position in the transcribed log",
-          "source": "log"
+          "source": "log",
+          "note": "Longitude moved from dead reckoning to the ship's chronometer, using the readings printed in Vancouver's sixth volume"
         },
         {
-          "lon": -71.612,
-          "lat": -32.987,
-          "basis": "shaping"
+          "lon": -82.5,
+          "lat": -33.917,
+          "basis": "logged",
+          "date": "1795-03-20",
+          "ref": "Vancouver, Voyage, vol. 6, March 1795",
+          "source": "v6"
         },
         {
-          "lon": -71.612,
-          "lat": -33.012,
-          "basis": "shaping"
+          "lon": -79.725,
+          "lat": -33.933,
+          "basis": "logged",
+          "date": "1795-03-21",
+          "ref": "Vancouver, Voyage, vol. 6, March 1795",
+          "source": "v6"
+        },
+        {
+          "lon": -74.5,
+          "lat": -32.917,
+          "basis": "logged",
+          "date": "1795-03-23",
+          "ref": "Vancouver, Voyage, vol. 6, March 1795",
+          "source": "v6"
         },
         {
           "lon": -71.62,
           "lat": -33.046,
           "basis": "gazetteer",
           "place": "Valparaíso",
-          "date": "1795-04-01",
+          "date": "1795-03-25",
           "note": "The battered ships stopped for repairs.",
           "ref": "Vancouver Expedition, 1795",
           "source": "wpv",
@@ -4522,7 +5908,7 @@
           "lon": -21.583,
           "lat": 0,
           "basis": "logged",
-          "date": "1795-08-25",
+          "date": "1795-07-25",
           "ref": "Vancouver, Voyage, vol. 6, 25 August 1795, crossing the equator",
           "source": "v6"
         },
