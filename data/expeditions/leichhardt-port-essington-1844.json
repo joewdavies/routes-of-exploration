@@ -1492,28 +1492,43 @@
           "ref": "Leichhardt, Journal (1847), end of the journal"
         },
         {
-          "lon": 153.313,
-          "lat": -24.812,
+          "lon": 143.7,
+          "lat": -11.5,
           "basis": "shaping"
         },
         {
-          "lon": 153.337,
-          "lat": -24.888,
+          "lon": 145.313,
+          "lat": -14.963,
           "basis": "shaping"
         },
         {
-          "lon": 153.388,
-          "lat": -24.963,
+          "lon": 146,
+          "lat": -16.5,
+          "basis": "shaping"
+        },
+        {
+          "lon": 149.9,
+          "lat": -20.8,
+          "basis": "shaping"
+        },
+        {
+          "lon": 153.4,
+          "lat": -24.7,
           "basis": "shaping"
         },
         {
           "lon": 153.563,
-          "lat": -27.662,
+          "lat": -27.687,
+          "basis": "shaping"
+        },
+        {
+          "lon": 153.613,
+          "lat": -28.437,
           "basis": "shaping"
         },
         {
           "lon": 153.663,
-          "lat": -28.812,
+          "lat": -28.737,
           "basis": "shaping"
         },
         {

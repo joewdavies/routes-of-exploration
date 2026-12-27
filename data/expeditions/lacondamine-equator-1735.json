@@ -161,18 +161,28 @@
           "coordSource": "wikidata"
         },
         {
-          "lon": -73.512,
-          "lat": 18.513,
+          "lon": -73.537,
+          "lat": 18.237,
           "basis": "shaping"
         },
         {
-          "lon": -73.462,
-          "lat": 18.537,
+          "lon": -73.537,
+          "lat": 18.213,
           "basis": "shaping"
         },
         {
-          "lon": -72.862,
-          "lat": 18.487,
+          "lon": -73.887,
+          "lat": 18.013,
+          "basis": "shaping"
+        },
+        {
+          "lon": -74.65,
+          "lat": 18.25,
+          "basis": "shaping"
+        },
+        {
+          "lon": -74.6,
+          "lat": 18.75,
           "basis": "shaping"
         },
         {
@@ -2829,6 +2839,11 @@
           "basis": "shaping"
         },
         {
+          "lon": -55.137,
+          "lat": 6.063,
+          "basis": "shaping"
+        },
+        {
           "lon": -55.112,
           "lat": 6.088,
           "basis": "shaping"
@@ -2863,11 +2878,6 @@
           "basis": "shaping"
         },
         {
-          "lon": 4.787,
-          "lat": 53.088,
-          "basis": "shaping"
-        },
-        {
           "lon": 4.8,
           "lat": 53.067,
           "basis": "gazetteer",
@@ -2875,11 +2885,6 @@
           "date": "1744-11-16",
           "ref": "journalduvoyage00laco",
           "coordSource": "wikidata"
-        },
-        {
-          "lon": 4.787,
-          "lat": 53.063,
-          "basis": "shaping"
         },
         {
           "lon": 4.762,

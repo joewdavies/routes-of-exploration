@@ -340,6 +340,11 @@
           "basis": "shaping"
         },
         {
+          "lon": 8.338,
+          "lat": 4.787,
+          "basis": "shaping"
+        },
+        {
           "lon": 8.488,
           "lat": 4.487,
           "basis": "shaping"
@@ -347,6 +352,11 @@
         {
           "lon": 8.412,
           "lat": 3.287,
+          "basis": "shaping"
+        },
+        {
+          "lon": 9.287,
+          "lat": 0.537,
           "basis": "shaping"
         },
         {

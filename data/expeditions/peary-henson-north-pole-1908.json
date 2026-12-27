@@ -95,32 +95,74 @@
           "stop": true
         },
         {
-          "lon": -74.037,
-          "lat": 40.637,
+          "lon": -73.737,
+          "lat": 40.887,
           "basis": "shaping"
         },
         {
-          "lon": -74.037,
-          "lat": 40.563,
+          "lon": -73.562,
+          "lat": 40.813,
           "basis": "shaping"
         },
         {
-          "lon": -74.012,
-          "lat": 40.537,
+          "lon": -73.503,
+          "lat": 40.759,
+          "basis": "gazetteer",
+          "place": "Oyster Bay",
+          "date": "1908-07-07",
+          "ref": "Peary, The North Pole; Henson, A Negro Explorer",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -73.637,
+          "lat": 40.863,
           "basis": "shaping"
         },
         {
-          "lon": -73.762,
-          "lat": 40.537,
+          "lon": -73.637,
+          "lat": 40.887,
           "basis": "shaping"
         },
         {
-          "lon": -72.125,
-          "lat": 40.625,
+          "lon": -73.512,
+          "lat": 41.012,
           "basis": "shaping"
         },
         {
-          "lon": -70.637,
+          "lon": -71.487,
+          "lat": 41.363,
+          "basis": "shaping"
+        },
+        {
+          "lon": -70.912,
+          "lat": 41.537,
+          "basis": "shaping"
+        },
+        {
+          "lon": -70.887,
+          "lat": 41.563,
+          "basis": "shaping"
+        },
+        {
+          "lon": -70.887,
+          "lat": 41.588,
+          "basis": "shaping"
+        },
+        {
+          "lon": -70.935,
+          "lat": 41.636,
+          "basis": "gazetteer",
+          "place": "New Bedford",
+          "ref": "Peary, The North Pole; Henson, A Negro Explorer",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -70.887,
+          "lat": 41.588,
+          "basis": "shaping"
+        },
+        {
+          "lon": -70.587,
           "lat": 41.512,
           "basis": "shaping"
         },
@@ -135,13 +177,23 @@
           "basis": "shaping"
         },
         {
-          "lon": -59.625,
-          "lat": 45.625,
+          "lon": -61.012,
+          "lat": 45.262,
           "basis": "shaping"
         },
         {
-          "lon": -59.838,
-          "lat": 46.162,
+          "lon": -59.862,
+          "lat": 45.912,
+          "basis": "shaping"
+        },
+        {
+          "lon": -59.812,
+          "lat": 45.963,
+          "basis": "shaping"
+        },
+        {
+          "lon": -59.812,
+          "lat": 46.137,
           "basis": "shaping"
         },
         {
@@ -179,13 +231,68 @@
           "basis": "shaping"
         },
         {
-          "lon": -57.625,
-          "lat": 50.875,
+          "lon": -56.865,
+          "lat": 51.459,
+          "basis": "gazetteer",
+          "place": "Point Amour",
+          "date": "1908-07-19",
+          "ref": "Peary, The North Pole; Henson, A Negro Explorer",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -56.012,
+          "lat": 51.887,
           "basis": "shaping"
         },
         {
-          "lon": -55.375,
-          "lat": 52.125,
+          "lon": -55.787,
+          "lat": 52.063,
+          "basis": "shaping"
+        },
+        {
+          "lon": -55.662,
+          "lat": 52.162,
+          "basis": "shaping"
+        },
+        {
+          "lon": -55.637,
+          "lat": 52.188,
+          "basis": "shaping"
+        },
+        {
+          "lon": -55.797,
+          "lat": 53.031,
+          "basis": "gazetteer",
+          "place": "Hawke Harbour",
+          "ref": "Peary, The North Pole; Henson, A Negro Explorer",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -55.762,
+          "lat": 53.262,
+          "basis": "shaping"
+        },
+        {
+          "lon": -55.963,
+          "lat": 53.488,
+          "basis": "shaping"
+        },
+        {
+          "lon": -58.012,
+          "lat": 55.287,
+          "basis": "shaping"
+        },
+        {
+          "lon": -59.347,
+          "lat": 55.296,
+          "basis": "gazetteer",
+          "place": "Turnavik Island",
+          "ref": "Peary, The North Pole; Henson, A Negro Explorer",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -61.287,
+          "lat": 66.738,
           "basis": "shaping"
         },
         {
@@ -533,28 +640,46 @@
           "basis": "shaping"
         },
         {
-          "lon": -66.037,
-          "lat": 81.137,
+          "lon": -66.137,
+          "lat": 81.113,
           "basis": "shaping"
         },
         {
-          "lon": -67.625,
-          "lat": 80.375,
+          "lon": -71.537,
+          "lat": 79.713,
           "basis": "shaping"
         },
         {
-          "lon": -73.012,
-          "lat": 78.238,
+          "lon": -74.1,
+          "lat": 78.732,
+          "basis": "gazetteer",
+          "place": "Off Cape Sabine",
+          "date": "1909-08-08",
+          "ref": "Peary, The North Pole; Henson, A Negro Explorer",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -72.637,
+          "lat": 78.313,
           "basis": "shaping"
         },
         {
-          "lon": -73.125,
-          "lat": 78.125,
+          "lon": -72.61,
+          "lat": 78.314,
+          "basis": "gazetteer",
+          "place": "Etah",
+          "date": "1909-08-17",
+          "ref": "Peary, The North Pole; Henson, A Negro Explorer",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -72.862,
+          "lat": 78.188,
           "basis": "shaping"
         },
         {
-          "lon": -71.412,
-          "lat": 77.387,
+          "lon": -71.387,
+          "lat": 77.363,
           "basis": "shaping"
         },
         {
@@ -568,8 +693,36 @@
           "basis": "shaping"
         },
         {
-          "lon": -68.625,
-          "lat": 75.625,
+          "lon": -68.828,
+          "lat": 76.55,
+          "basis": "gazetteer",
+          "place": "North Star Bay",
+          "ref": "Peary, The North Pole; Henson, A Negro Explorer",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -69.312,
+          "lat": 76.563,
+          "basis": "shaping"
+        },
+        {
+          "lon": -69.487,
+          "lat": 76.387,
+          "basis": "shaping"
+        },
+        {
+          "lon": -69.362,
+          "lat": 76.288,
+          "basis": "shaping"
+        },
+        {
+          "lon": -67.962,
+          "lat": 76.012,
+          "basis": "shaping"
+        },
+        {
+          "lon": -66.587,
+          "lat": 75.938,
           "basis": "shaping"
         },
         {
@@ -581,6 +734,25 @@
           "note": "The Inughuit who had sailed north were left at home.",
           "ref": "The North Pole, 26 August",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": -61.262,
+          "lat": 66.613,
+          "basis": "shaping"
+        },
+        {
+          "lon": -59.347,
+          "lat": 55.296,
+          "basis": "gazetteer",
+          "place": "Turnavik Island",
+          "date": "1909-09-04",
+          "ref": "Peary, The North Pole; Henson, A Negro Explorer",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -57.512,
+          "lat": 54.738,
+          "basis": "shaping"
         },
         {
           "lon": -57.204,
@@ -634,6 +806,11 @@
         {
           "lon": -60.187,
           "lat": 46.213,
+          "basis": "shaping"
+        },
+        {
+          "lon": -60.187,
+          "lat": 46.188,
           "basis": "shaping"
         },
         {

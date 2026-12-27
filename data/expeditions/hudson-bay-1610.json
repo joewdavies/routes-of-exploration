@@ -590,29 +590,37 @@
           "basis": "shaping"
         },
         {
-          "lon": -65.012,
-          "lat": 61.387,
-          "basis": "shaping"
-        },
-        {
-          "lon": -64.812,
+          "lon": -64.862,
           "lat": 61.338,
           "basis": "shaping"
         },
         {
-          "lon": -43.887,
+          "lon": -47.537,
+          "lat": 60.688,
+          "basis": "shaping"
+        },
+        {
+          "lon": -43.963,
           "lat": 59.787,
           "basis": "shaping"
         },
         {
-          "lon": -41.125,
-          "lat": 59.375,
+          "lon": -43.812,
+          "lat": 59.787,
           "basis": "shaping"
         },
         {
-          "lon": -9.963,
-          "lat": 51.588,
+          "lon": -43.287,
+          "lat": 59.912,
           "basis": "shaping"
+        },
+        {
+          "lon": -10.2,
+          "lat": 51.6,
+          "basis": "gazetteer",
+          "place": "West of the Durseys",
+          "ref": "Asher, Henry Hudson the Navigator",
+          "coordSource": "wikidata"
         },
         {
           "lon": -9.912,
@@ -656,18 +664,51 @@
           "basis": "shaping"
         },
         {
-          "lon": -4.875,
-          "lat": 49.625,
+          "lon": -5.537,
+          "lat": 50.012,
           "basis": "shaping"
         },
         {
-          "lon": 0.375,
-          "lat": 50.625,
+          "lon": -5.137,
+          "lat": 49.988,
           "basis": "shaping"
         },
         {
-          "lon": 1.012,
-          "lat": 50.938,
+          "lon": -4.142,
+          "lat": 50.371,
+          "basis": "gazetteer",
+          "place": "Plymouth",
+          "ref": "Asher, Henry Hudson the Navigator",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -4.137,
+          "lat": 50.338,
+          "basis": "shaping"
+        },
+        {
+          "lon": -4.113,
+          "lat": 50.313,
+          "basis": "shaping"
+        },
+        {
+          "lon": -3.738,
+          "lat": 50.188,
+          "basis": "shaping"
+        },
+        {
+          "lon": -1.187,
+          "lat": 50.588,
+          "basis": "shaping"
+        },
+        {
+          "lon": 0.287,
+          "lat": 50.738,
+          "basis": "shaping"
+        },
+        {
+          "lon": 0.988,
+          "lat": 50.912,
           "basis": "shaping"
         },
         {
@@ -676,9 +717,12 @@
           "basis": "shaping"
         },
         {
-          "lon": 1.438,
-          "lat": 51.188,
-          "basis": "shaping"
+          "lon": 1.49,
+          "lat": 51.186,
+          "basis": "gazetteer",
+          "place": "The Downs",
+          "ref": "Asher, Henry Hudson the Navigator",
+          "coordSource": "wikidata"
         },
         {
           "lon": 1.438,
@@ -692,11 +736,6 @@
         },
         {
           "lon": 0.563,
-          "lat": 51.488,
-          "basis": "shaping"
-        },
-        {
-          "lon": 0.512,
           "lat": 51.488,
           "basis": "shaping"
         },

@@ -514,13 +514,13 @@
           "basis": "shaping"
         },
         {
-          "lon": 33.188,
-          "lat": 69.088,
+          "lon": 33.262,
+          "lat": 69.113,
           "basis": "shaping"
         },
         {
-          "lon": 33.012,
-          "lat": 68.913,
+          "lon": 33.188,
+          "lat": 69.088,
           "basis": "shaping"
         },
         {
@@ -592,44 +592,136 @@
           "basis": "shaping"
         },
         {
-          "lon": 32.063,
-          "lat": 70.313,
+          "lon": 32.088,
+          "lat": 70.288,
           "basis": "shaping"
         },
         {
-          "lon": 30.125,
-          "lat": 71.375,
+          "lon": 31.11,
+          "lat": 70.371,
+          "basis": "gazetteer",
+          "place": "Vardø (Ware-house)",
+          "date": "1597-09-19",
+          "ref": "De Veer (Hakluyt Society)",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 28.613,
+          "lat": 71.163,
           "basis": "shaping"
         },
         {
-          "lon": 20.813,
-          "lat": 70.813,
+          "lon": 13.662,
+          "lat": 70.713,
           "basis": "shaping"
         },
         {
-          "lon": 11.625,
-          "lat": 69.125,
+          "lon": 4.863,
+          "lat": 61.813,
           "basis": "shaping"
         },
         {
-          "lon": 4.563,
-          "lat": 61.387,
+          "lon": 4.963,
+          "lat": 61.287,
           "basis": "shaping"
         },
         {
-          "lon": 4.125,
-          "lat": 60.625,
+          "lon": 5.012,
+          "lat": 61.113,
           "basis": "shaping"
         },
         {
-          "lon": 4.512,
-          "lat": 52.387,
+          "lon": 4.912,
+          "lat": 60.938,
           "basis": "shaping"
         },
         {
-          "lon": 4.537,
-          "lat": 52.387,
+          "lon": 4.912,
+          "lat": 60.262,
           "basis": "shaping"
+        },
+        {
+          "lon": 5.088,
+          "lat": 59.238,
+          "basis": "shaping"
+        },
+        {
+          "lon": 5.113,
+          "lat": 59.188,
+          "basis": "shaping"
+        },
+        {
+          "lon": 5.588,
+          "lat": 58.588,
+          "basis": "shaping"
+        },
+        {
+          "lon": 5.613,
+          "lat": 58.563,
+          "basis": "shaping"
+        },
+        {
+          "lon": 6.188,
+          "lat": 58.287,
+          "basis": "shaping"
+        },
+        {
+          "lon": 4.188,
+          "lat": 51.988,
+          "basis": "shaping"
+        },
+        {
+          "lon": 4.257,
+          "lat": 51.919,
+          "basis": "gazetteer",
+          "place": "Maassluis",
+          "date": "1597-10-30",
+          "ref": "De Veer (Hakluyt Society)",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "home-land",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "veer",
+      "waypoints": [
+        {
+          "lon": 4.257,
+          "lat": 51.919,
+          "basis": "gazetteer",
+          "place": "Maassluis",
+          "date": "1597-10-30",
+          "ref": "De Veer (Hakluyt Society)",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 4.358,
+          "lat": 52.012,
+          "basis": "gazetteer",
+          "place": "Delft",
+          "date": "1597-10-30",
+          "ref": "Gerrit de Veer, third voyage, 30 October to 1 November 1597",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 4.311,
+          "lat": 52.08,
+          "basis": "gazetteer",
+          "place": "The Hague",
+          "date": "1597-10-31",
+          "ref": "Gerrit de Veer, third voyage, 30 October to 1 November 1597",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 4.637,
+          "lat": 52.381,
+          "basis": "gazetteer",
+          "place": "Haarlem",
+          "date": "1597-10-31",
+          "ref": "Gerrit de Veer, third voyage, 30 October to 1 November 1597",
+          "coordSource": "wikidata"
         },
         {
           "lon": 4.883,

@@ -122,43 +122,52 @@
           "basis": "shaping"
         },
         {
-          "lon": 10.6,
-          "lat": 59.3,
-          "basis": "shaping"
-        },
-        {
-          "lon": 10.3,
-          "lat": 58.8,
-          "basis": "shaping"
-        },
-        {
-          "lon": 6.5,
-          "lat": 57.5,
-          "basis": "shaping"
+          "lon": 10.525,
+          "lat": 59.027,
+          "basis": "gazetteer",
+          "place": "Færder lighthouse",
+          "ref": "Amundsen, The South Pole (tr. Chater)",
+          "coordSource": "wikidata"
         },
         {
           "lon": 3.5,
-          "lat": 54,
-          "basis": "shaping"
+          "lat": 55.25,
+          "basis": "gazetteer",
+          "place": "Dogger Bank",
+          "ref": "Amundsen, The South Pole (tr. Chater)",
+          "coordSource": "wikidata"
         },
         {
-          "lon": 1.6,
-          "lat": 51.1,
-          "basis": "shaping"
+          "lon": 1.45,
+          "lat": 51,
+          "basis": "gazetteer",
+          "place": "Strait of Dover",
+          "ref": "Amundsen, The South Pole (tr. Chater)",
+          "coordSource": "wikidata"
         },
         {
-          "lon": 0.863,
-          "lat": 50.887,
-          "basis": "shaping"
-        },
-        {
-          "lon": 0.088,
+          "lon": 0.037,
           "lat": 50.713,
           "basis": "shaping"
         },
         {
-          "lon": -4.5,
-          "lat": 49.6,
+          "lon": -1.412,
+          "lat": 50.563,
+          "basis": "shaping"
+        },
+        {
+          "lon": -3.963,
+          "lat": 50.188,
+          "basis": "shaping"
+        },
+        {
+          "lon": -5.262,
+          "lat": 49.988,
+          "basis": "shaping"
+        },
+        {
+          "lon": -5.613,
+          "lat": 50.012,
           "basis": "shaping"
         },
         {
@@ -282,57 +291,55 @@
           "basis": "shaping"
         },
         {
-          "lon": 7.963,
-          "lat": 58.063,
-          "basis": "shaping"
+          "lon": 1.49,
+          "lat": 51.186,
+          "basis": "gazetteer",
+          "place": "The Downs, off Deal",
+          "ref": "Amundsen, The South Pole (tr. Chater)",
+          "coordSource": "wikidata"
         },
         {
-          "lon": 7.438,
-          "lat": 57.988,
-          "basis": "shaping"
+          "lon": 0.967,
+          "lat": 50.917,
+          "basis": "gazetteer",
+          "place": "Off Dungeness",
+          "ref": "Amundsen, The South Pole (tr. Chater)",
+          "coordSource": "wikidata"
         },
         {
-          "lon": 6.5,
-          "lat": 57.6,
-          "basis": "shaping"
-        },
-        {
-          "lon": 1.6,
-          "lat": 51.1,
-          "basis": "shaping"
-        },
-        {
-          "lon": 0.863,
-          "lat": 50.887,
-          "basis": "shaping"
-        },
-        {
-          "lon": 0.088,
+          "lon": 0.113,
           "lat": 50.713,
           "basis": "shaping"
         },
         {
-          "lon": -4.5,
-          "lat": 49.6,
+          "lon": -3.988,
+          "lat": 50.188,
           "basis": "shaping"
         },
         {
-          "lon": -7.5,
-          "lat": 48.5,
+          "lon": -5.338,
+          "lat": 49.988,
           "basis": "shaping"
         },
         {
-          "lon": -16.687,
-          "lat": 32.737,
-          "basis": "shaping"
+          "lon": -6.3,
+          "lat": 49.92,
+          "basis": "gazetteer",
+          "place": "Off the Scilly Isles",
+          "ref": "Amundsen, The South Pole (tr. Chater)",
+          "coordSource": "wikidata"
         },
         {
-          "lon": -16.762,
-          "lat": 32.662,
-          "basis": "shaping"
+          "lon": -16.657,
+          "lat": 32.729,
+          "basis": "gazetteer",
+          "place": "Ilhéu do Farol (Fora), Madeira",
+          "date": "1910-09-05",
+          "ref": "Amundsen, The South Pole (tr. Chater)",
+          "coordSource": "wikidata"
         },
         {
-          "lon": -16.838,
+          "lon": -16.863,
           "lat": 32.612,
           "basis": "shaping"
         },

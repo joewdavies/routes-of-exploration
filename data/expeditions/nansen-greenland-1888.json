@@ -98,7 +98,7 @@
         },
         {
           "lon": -23.137,
-          "lat": 66.088,
+          "lat": 66.113,
           "basis": "shaping"
         },
         {
@@ -447,58 +447,82 @@
           "coordSource": "wikidata"
         },
         {
-          "lon": -53,
-          "lat": 62,
+          "lon": -51.937,
+          "lat": 64.188,
           "basis": "shaping"
         },
         {
-          "lon": -48,
-          "lat": 59.5,
+          "lon": -51.988,
+          "lat": 64.213,
           "basis": "shaping"
         },
         {
-          "lon": -43,
-          "lat": 59,
+          "lon": -52.062,
+          "lat": 64.287,
           "basis": "shaping"
         },
         {
-          "lon": -35,
+          "lon": -52.9,
+          "lat": 65.417,
+          "basis": "gazetteer",
+          "place": "Sukkertoppen (Maniitsoq)",
+          "date": "1889-04-26",
+          "ref": "Nansen, Across Greenland, vol. 2",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -52.037,
+          "lat": 64.262,
+          "basis": "shaping"
+        },
+        {
+          "lon": -51.512,
+          "lat": 63.637,
+          "basis": "shaping"
+        },
+        {
+          "lon": -50.312,
+          "lat": 62.438,
+          "basis": "shaping"
+        },
+        {
+          "lon": -49.238,
+          "lat": 61.537,
+          "basis": "shaping"
+        },
+        {
+          "lon": -48.912,
+          "lat": 61.238,
+          "basis": "shaping"
+        },
+        {
+          "lon": -48.162,
+          "lat": 60.738,
+          "basis": "shaping"
+        },
+        {
+          "lon": -48.113,
+          "lat": 60.713,
+          "basis": "shaping"
+        },
+        {
+          "lon": -44,
           "lat": 59.3,
           "basis": "shaping"
         },
         {
-          "lon": -26,
-          "lat": 59.4,
+          "lon": 8.088,
+          "lat": 57.738,
           "basis": "shaping"
         },
         {
-          "lon": -17,
-          "lat": 59.5,
+          "lon": 10.537,
+          "lat": 57.738,
           "basis": "shaping"
         },
         {
-          "lon": -8,
-          "lat": 59.6,
-          "basis": "shaping"
-        },
-        {
-          "lon": -2.412,
-          "lat": 59.137,
-          "basis": "shaping"
-        },
-        {
-          "lon": 0,
-          "lat": 59,
-          "basis": "shaping"
-        },
-        {
-          "lon": 7,
-          "lat": 57.8,
-          "basis": "shaping"
-        },
-        {
-          "lon": 10.8,
-          "lat": 57.9,
+          "lon": 11.287,
+          "lat": 57.387,
           "basis": "shaping"
         },
         {

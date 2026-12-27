@@ -807,7 +807,7 @@
           "note": "Stanley’s printed position, moved west: his longitude for Ujiji is 0.47 degrees too far east."
         },
         {
-          "lon": 29.0,
+          "lon": 29,
           "lat": -4.05,
           "basis": "derived",
           "place": "Ubwari",
@@ -1942,6 +1942,11 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 12.688,
+          "lat": -5.987,
+          "basis": "shaping"
+        },
+        {
           "lon": 12.588,
           "lat": -6.013,
           "basis": "shaping"
@@ -2045,13 +2050,102 @@
           "basis": "shaping"
         },
         {
-          "lon": 16.738,
-          "lat": -30.487,
+          "lon": 16.713,
+          "lat": -30.437,
           "basis": "shaping"
         },
         {
-          "lon": 18.238,
-          "lat": -33.712,
+          "lon": 18.387,
+          "lat": -34.312,
+          "basis": "shaping"
+        },
+        {
+          "lon": 18.438,
+          "lat": -34.362,
+          "basis": "shaping"
+        },
+        {
+          "lon": 18.488,
+          "lat": -34.337,
+          "basis": "shaping"
+        },
+        {
+          "lon": 18.512,
+          "lat": -34.312,
+          "basis": "shaping"
+        },
+        {
+          "lon": 18.512,
+          "lat": -34.212,
+          "basis": "shaping"
+        },
+        {
+          "lon": 18.488,
+          "lat": -34.187,
+          "basis": "shaping"
+        },
+        {
+          "lon": 18.463,
+          "lat": -34.187,
+          "basis": "shaping"
+        },
+        {
+          "lon": 18.436,
+          "lat": -34.193,
+          "basis": "gazetteer",
+          "place": "Simon's Town",
+          "date": "1877-10-21",
+          "ref": "Stanley, Through the Dark Continent, vol. 2",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 18.463,
+          "lat": -34.187,
+          "basis": "shaping"
+        },
+        {
+          "lon": 18.488,
+          "lat": -34.212,
+          "basis": "shaping"
+        },
+        {
+          "lon": 18.512,
+          "lat": -34.237,
+          "basis": "shaping"
+        },
+        {
+          "lon": 18.512,
+          "lat": -34.312,
+          "basis": "shaping"
+        },
+        {
+          "lon": 18.463,
+          "lat": -34.362,
+          "basis": "shaping"
+        },
+        {
+          "lon": 18.438,
+          "lat": -34.362,
+          "basis": "shaping"
+        },
+        {
+          "lon": 18.313,
+          "lat": -34.237,
+          "basis": "shaping"
+        },
+        {
+          "lon": 18.313,
+          "lat": -33.937,
+          "basis": "shaping"
+        },
+        {
+          "lon": 18.363,
+          "lat": -33.887,
+          "basis": "shaping"
+        },
+        {
+          "lon": 18.387,
+          "lat": -33.887,
           "basis": "shaping"
         },
         {

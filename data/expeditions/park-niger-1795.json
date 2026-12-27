@@ -94,43 +94,47 @@
           "stop": true
         },
         {
-          "lon": -1.312,
-          "lat": 50.813,
+          "lon": -1.437,
+          "lat": 50.762,
           "basis": "shaping"
         },
         {
-          "lon": -1.338,
-          "lat": 50.787,
+          "lon": -4.787,
+          "lat": 48.512,
           "basis": "shaping"
         },
         {
-          "lon": -1.537,
-          "lat": 50.713,
+          "lon": -9.512,
+          "lat": 42.713,
           "basis": "shaping"
         },
         {
-          "lon": -6.375,
-          "lat": 47.375,
+          "lon": -9.512,
+          "lat": 38.738,
           "basis": "shaping"
         },
         {
-          "lon": -16.988,
-          "lat": 28.162,
+          "lon": -9.012,
+          "lat": 37.013,
           "basis": "shaping"
         },
         {
-          "lon": -17.625,
-          "lat": 26.125,
+          "lon": -9.769,
+          "lat": 31.513,
+          "basis": "gazetteer",
+          "place": "Off Mogador (Essaouira)",
+          "date": "1795-06-04",
+          "ref": "Park, Travels",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -17.562,
+          "lat": 22.338,
           "basis": "shaping"
         },
         {
-          "lon": -17.537,
-          "lat": 14.713,
-          "basis": "shaping"
-        },
-        {
-          "lon": -17.375,
-          "lat": 14.125,
+          "lon": -17.562,
+          "lat": 14.737,
           "basis": "shaping"
         },
         {

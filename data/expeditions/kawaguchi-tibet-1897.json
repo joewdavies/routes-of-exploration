@@ -101,22 +101,20 @@
           "basis": "shaping"
         },
         {
-          "lon": 132.113,
-          "lat": 33.813,
-          "basis": "shaping"
+          "lon": 130.96,
+          "lat": 33.941,
+          "basis": "gazetteer",
+          "place": "Moji",
+          "ref": "Kawaguchi, Three Years in Tibet",
+          "coordSource": "wikidata"
         },
         {
-          "lon": 130.587,
+          "lon": 130.512,
           "lat": 33.963,
           "basis": "shaping"
         },
         {
-          "lon": 129.587,
-          "lat": 33.363,
-          "basis": "shaping"
-        },
-        {
-          "lon": 129.462,
+          "lon": 128.788,
           "lat": 32.938,
           "basis": "shaping"
         },
@@ -136,7 +134,12 @@
           "basis": "shaping"
         },
         {
-          "lon": 117.337,
+          "lon": 117.813,
+          "lat": 23.963,
+          "basis": "shaping"
+        },
+        {
+          "lon": 117.363,
           "lat": 23.563,
           "basis": "shaping"
         },
@@ -148,11 +151,6 @@
         {
           "lon": 115.813,
           "lat": 22.763,
-          "basis": "shaping"
-        },
-        {
-          "lon": 115.438,
-          "lat": 22.688,
           "basis": "shaping"
         },
         {

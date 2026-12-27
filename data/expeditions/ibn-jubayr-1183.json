@@ -195,8 +195,116 @@
           "stop": true
         },
         {
-          "lon": 9.988,
-          "lat": 37.363,
+          "lon": -2.088,
+          "lat": 36.763,
+          "basis": "shaping"
+        },
+        {
+          "lon": -0.687,
+          "lat": 37.638,
+          "basis": "shaping"
+        },
+        {
+          "lon": 0.238,
+          "lat": 38.762,
+          "basis": "shaping"
+        },
+        {
+          "lon": 0.162,
+          "lat": 38.838,
+          "basis": "shaping"
+        },
+        {
+          "lon": 0.109,
+          "lat": 38.84,
+          "basis": "gazetteer",
+          "place": "Off Denia",
+          "date": "1183-03-03",
+          "ref": "Rihla, Wright / de Goeje edition",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 1.613,
+          "lat": 39.162,
+          "basis": "shaping"
+        },
+        {
+          "lon": 2.287,
+          "lat": 39.162,
+          "basis": "shaping"
+        },
+        {
+          "lon": 8.439,
+          "lat": 39.86,
+          "basis": "gazetteer",
+          "place": "Capo San Marco (Qusmarka), Sardinia",
+          "date": "1183-03-09",
+          "ref": "Rihla, Wright / de Goeje edition",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 8.363,
+          "lat": 39.488,
+          "basis": "shaping"
+        },
+        {
+          "lon": 8.363,
+          "lat": 39.313,
+          "basis": "shaping"
+        },
+        {
+          "lon": 8.387,
+          "lat": 39.213,
+          "basis": "shaping"
+        },
+        {
+          "lon": 8.438,
+          "lat": 39.137,
+          "basis": "shaping"
+        },
+        {
+          "lon": 8.488,
+          "lat": 39.088,
+          "basis": "shaping"
+        },
+        {
+          "lon": 8.537,
+          "lat": 39.012,
+          "basis": "shaping"
+        },
+        {
+          "lon": 8.588,
+          "lat": 38.963,
+          "basis": "shaping"
+        },
+        {
+          "lon": 8.637,
+          "lat": 38.912,
+          "basis": "shaping"
+        },
+        {
+          "lon": 8.662,
+          "lat": 38.887,
+          "basis": "shaping"
+        },
+        {
+          "lon": 9.012,
+          "lat": 38.863,
+          "basis": "shaping"
+        },
+        {
+          "lon": 12.2,
+          "lat": 37.3,
+          "basis": "shaping"
+        },
+        {
+          "lon": 15.1,
+          "lat": 36.45,
+          "basis": "shaping"
+        },
+        {
+          "lon": 29.887,
+          "lat": 31.213,
           "basis": "shaping"
         },
         {
@@ -924,6 +1032,30 @@
           "date": "1185-04-01",
           "ref": "Rihla, Dhu al-Hijja 580",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 1.463,
+          "lat": 38.912,
+          "basis": "shaping"
+        },
+        {
+          "lon": 1.433,
+          "lat": 38.909,
+          "basis": "gazetteer",
+          "place": "Ibiza",
+          "date": "1185-04-14",
+          "ref": "Rihla, Wright / de Goeje edition",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 1.412,
+          "lat": 38.838,
+          "basis": "shaping"
+        },
+        {
+          "lon": -0.838,
+          "lat": 37.537,
+          "basis": "shaping"
         },
         {
           "lon": -0.963,

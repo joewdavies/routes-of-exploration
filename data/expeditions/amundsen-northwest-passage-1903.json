@@ -131,43 +131,117 @@
           "basis": "shaping"
         },
         {
-          "lon": 10.463,
-          "lat": 59.262,
+          "lon": 10.483,
+          "lat": 59.417,
+          "basis": "gazetteer",
+          "place": "Horten",
+          "date": "1903-06-17",
+          "ref": "Amundsen, The North West Passage, vol. 1",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 10.525,
+          "lat": 59.027,
+          "basis": "gazetteer",
+          "place": "Færder lighthouse",
+          "date": "1903-06-17",
+          "ref": "Amundsen, The North West Passage, vol. 1",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 8.037,
+          "lat": 58.088,
           "basis": "shaping"
         },
         {
-          "lon": 10.125,
-          "lat": 58.625,
+          "lon": 7.488,
+          "lat": 57.988,
           "basis": "shaping"
         },
         {
-          "lon": 6.375,
-          "lat": 57.625,
+          "lon": 6.988,
+          "lat": 57.988,
           "basis": "shaping"
         },
         {
-          "lon": -43.988,
+          "lon": 6.588,
+          "lat": 58.063,
+          "basis": "shaping"
+        },
+        {
+          "lon": 6.563,
+          "lat": 58.088,
+          "basis": "shaping"
+        },
+        {
+          "lon": 6.567,
+          "lat": 58.109,
+          "basis": "gazetteer",
+          "place": "Lister light",
+          "ref": "Amundsen, The North West Passage, vol. 1",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -1.63,
+          "lat": 59.53,
+          "basis": "gazetteer",
+          "place": "Off Fair Isle",
+          "date": "1903-06-25",
+          "ref": "Amundsen, The North West Passage, vol. 1",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -43.922,
+          "lat": 59.773,
+          "basis": "gazetteer",
+          "place": "Off Cape Farewell",
+          "date": "1903-07-11",
+          "ref": "Amundsen, The North West Passage, vol. 1",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -44.113,
           "lat": 59.787,
           "basis": "shaping"
         },
         {
-          "lon": -45.125,
-          "lat": 59.625,
+          "lon": -48.238,
+          "lat": 60.762,
           "basis": "shaping"
         },
         {
-          "lon": -48.287,
-          "lat": 60.813,
+          "lon": -48.988,
+          "lat": 61.313,
           "basis": "shaping"
         },
         {
-          "lon": -49.875,
-          "lat": 61.625,
+          "lon": -49.262,
+          "lat": 61.537,
           "basis": "shaping"
         },
         {
-          "lon": -54.125,
-          "lat": 66.375,
+          "lon": -50.463,
+          "lat": 62.588,
+          "basis": "shaping"
+        },
+        {
+          "lon": -51.512,
+          "lat": 63.637,
+          "basis": "shaping"
+        },
+        {
+          "lon": -53.237,
+          "lat": 65.613,
+          "basis": "shaping"
+        },
+        {
+          "lon": -53.662,
+          "lat": 66.213,
+          "basis": "shaping"
+        },
+        {
+          "lon": -53.912,
+          "lat": 67.238,
           "basis": "shaping"
         },
         {
@@ -181,29 +255,62 @@
           "stop": true
         },
         {
-          "lon": -53.787,
+          "lon": -53.713,
           "lat": 69.238,
           "basis": "shaping"
         },
         {
-          "lon": -54.862,
-          "lat": 69.637,
+          "lon": -54.137,
+          "lat": 69.338,
           "basis": "shaping"
         },
         {
-          "lon": -91.875,
-          "lat": 74.625,
+          "lon": -54.937,
+          "lat": 69.688,
           "basis": "shaping"
         },
         {
-          "lon": -88.062,
-          "lat": 74.463,
+          "lon": -54.963,
+          "lat": 69.713,
           "basis": "shaping"
         },
         {
-          "lon": -81.375,
-          "lat": 74.125,
+          "lon": -55.713,
+          "lat": 71.762,
           "basis": "shaping"
+        },
+        {
+          "lon": -56.237,
+          "lat": 72.713,
+          "basis": "shaping"
+        },
+        {
+          "lon": -56.187,
+          "lat": 72.762,
+          "basis": "shaping"
+        },
+        {
+          "lon": -56.151,
+          "lat": 72.784,
+          "basis": "gazetteer",
+          "place": "Off Upernivik",
+          "date": "1903-08-06",
+          "ref": "Amundsen, The North West Passage, vol. 1",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -57.088,
+          "lat": 74.188,
+          "basis": "shaping"
+        },
+        {
+          "lon": -57.141,
+          "lat": 74.594,
+          "basis": "gazetteer",
+          "place": "Devil's Thumb",
+          "date": "1903-08-08",
+          "ref": "Amundsen, The North West Passage, vol. 1",
+          "coordSource": "wikidata"
         },
         {
           "lon": -66.45,
@@ -362,6 +469,11 @@
           "basis": "shaping"
         },
         {
+          "lon": -95.937,
+          "lat": 69.338,
+          "basis": "shaping"
+        },
+        {
           "lon": -95.912,
           "lat": 69.338,
           "basis": "shaping"
@@ -509,6 +621,11 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": -103.387,
+          "lat": 68.762,
+          "basis": "shaping"
+        },
+        {
           "lon": -105.012,
           "lat": 68.863,
           "basis": "shaping"
@@ -602,6 +719,11 @@
           "date": "1905-08-30",
           "ref": "Vol. II, ch. X, August 1905",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": -128.037,
+          "lat": 70.588,
+          "basis": "shaping"
         },
         {
           "lon": -128.113,
@@ -798,28 +920,41 @@
           "basis": "shaping"
         },
         {
-          "lon": -163.237,
-          "lat": 70.038,
+          "lon": -165.762,
+          "lat": 69.413,
           "basis": "shaping"
         },
         {
-          "lon": -166.625,
-          "lat": 69.125,
+          "lon": -166.812,
+          "lat": 68.363,
           "basis": "shaping"
         },
         {
-          "lon": -168.112,
-          "lat": 65.637,
+          "lon": -168.12,
+          "lat": 65.64,
+          "basis": "gazetteer",
+          "place": "Off Cape Prince of Wales",
+          "date": "1906-08-30",
+          "ref": "Amundsen, The North West Passage, vol. 2",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -168.743,
+          "lat": 65.625,
+          "basis": "gazetteer",
+          "place": "Fairway Rock",
+          "date": "1906-08-30",
+          "ref": "Amundsen, The North West Passage, vol. 2",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -166.212,
+          "lat": 64.563,
           "basis": "shaping"
         },
         {
-          "lon": -168.125,
-          "lat": 65.125,
-          "basis": "shaping"
-        },
-        {
-          "lon": -166.062,
-          "lat": 64.537,
+          "lon": -165.912,
+          "lat": 64.512,
           "basis": "shaping"
         },
         {

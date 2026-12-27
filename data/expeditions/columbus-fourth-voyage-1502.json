@@ -122,7 +122,7 @@
           "basis": "shaping"
         },
         {
-          "lon": -15.437,
+          "lon": -15.412,
           "lat": 27.963,
           "basis": "shaping"
         },
@@ -249,7 +249,7 @@
           "basis": "shaping"
         },
         {
-          "lon": -61.312,
+          "lon": -61.287,
           "lat": 15.412,
           "basis": "shaping"
         },
@@ -306,57 +306,22 @@
           "basis": "shaping"
         },
         {
-          "lon": -65.737,
-          "lat": 18.513,
-          "basis": "shaping"
-        },
-        {
-          "lon": -66.462,
-          "lat": 18.487,
-          "basis": "shaping"
-        },
-        {
-          "lon": -66.487,
-          "lat": 18.463,
-          "basis": "shaping"
-        },
-        {
-          "lon": -66.487,
-          "lat": 18.313,
-          "basis": "shaping"
-        },
-        {
           "lon": -66.5,
-          "lat": 18.25,
-          "basis": "gazetteer",
+          "lat": 17.88,
+          "basis": "derived",
           "place": "Puerto Rico, south side",
           "date": "1502-06-24",
           "ref": "Ferdinand Columbus, account of the fourth voyage (Kerr vol. 3, Sect. XIII): 24 June ran along St John",
-          "coordSource": "wikidata"
+          "note": "The account says only that they ran along the south side; placed off the middle of that coast."
         },
         {
-          "lon": -66.487,
-          "lat": 18.438,
+          "lon": -66.987,
+          "lat": 17.912,
           "basis": "shaping"
         },
         {
-          "lon": -66.487,
-          "lat": 18.463,
-          "basis": "shaping"
-        },
-        {
-          "lon": -66.537,
-          "lat": 18.513,
-          "basis": "shaping"
-        },
-        {
-          "lon": -67.387,
-          "lat": 18.537,
-          "basis": "shaping"
-        },
-        {
-          "lon": -68.712,
-          "lat": 18.188,
+          "lon": -68.737,
+          "lat": 18.213,
           "basis": "shaping"
         },
         {
@@ -417,6 +382,40 @@
         {
           "lon": -71.437,
           "lat": 17.612,
+          "basis": "shaping"
+        },
+        {
+          "lon": -72.537,
+          "lat": 18.213,
+          "basis": "shaping"
+        },
+        {
+          "lon": -72.535,
+          "lat": 18.234,
+          "basis": "gazetteer",
+          "place": "Yaquimo (Jacmel)",
+          "date": "1502-07",
+          "ref": "Ferdinand Columbus, in Kerr, vol. 3",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -72.562,
+          "lat": 18.162,
+          "basis": "shaping"
+        },
+        {
+          "lon": -72.887,
+          "lat": 18.112,
+          "basis": "shaping"
+        },
+        {
+          "lon": -73.987,
+          "lat": 18.037,
+          "basis": "shaping"
+        },
+        {
+          "lon": -85.862,
+          "lat": 16.463,
           "basis": "shaping"
         },
         {
@@ -859,7 +858,12 @@
         },
         {
           "lon": -72.787,
-          "lat": 18.313,
+          "lat": 18.438,
+          "basis": "shaping"
+        },
+        {
+          "lon": -72.787,
+          "lat": 18.412,
           "basis": "shaping"
         },
         {

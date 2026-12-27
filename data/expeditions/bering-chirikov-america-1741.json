@@ -274,23 +274,17 @@
           "basis": "shaping"
         },
         {
-          "lon": -153.362,
-          "lat": 56.963,
-          "basis": "shaping"
+          "lon": -155.617,
+          "lat": 55.8,
+          "basis": "gazetteer",
+          "place": "Chirikov Island (Tumannoi)",
+          "date": "1741-08-02",
+          "ref": "Golder, Bering's Voyages vol. 1",
+          "coordSource": "wikidata"
         },
         {
-          "lon": -153.987,
-          "lat": 56.738,
-          "basis": "shaping"
-        },
-        {
-          "lon": -154.662,
-          "lat": 56.588,
-          "basis": "shaping"
-        },
-        {
-          "lon": -154.875,
-          "lat": 56.375,
+          "lon": -155.737,
+          "lat": 55.787,
           "basis": "shaping"
         },
         {
@@ -421,13 +415,27 @@
           "coordSource": "wikidata"
         },
         {
-          "lon": 166.587,
-          "lat": 54.688,
+          "lon": 173.991,
+          "lat": 52.735,
+          "basis": "gazetteer",
+          "place": "Semichi Islands",
+          "date": "1741-10-29",
+          "ref": "Golder, Bering's Voyages vol. 1",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 166.913,
+          "lat": 54.662,
           "basis": "shaping"
         },
         {
-          "lon": 166.238,
-          "lat": 54.887,
+          "lon": 166.613,
+          "lat": 54.662,
+          "basis": "shaping"
+        },
+        {
+          "lon": 166.212,
+          "lat": 54.912,
           "basis": "shaping"
         },
         {
@@ -556,6 +564,70 @@
           "date": "1741-06-27",
           "note": "Latitude as printed in the St Paul journal. Its longitude is dead reckoning east of the Vaua lighthouse at Avacha, which fell behind by up to 12 degrees; corrected here by interpolating the error between landfalls.",
           "ref": "Golder, vol. 1, St Paul journal, 27 June"
+        },
+        {
+          "lon": -165.043,
+          "lat": 48.983,
+          "basis": "derived",
+          "date": "1741-06-28",
+          "ref": "Golder, vol. 1, St Paul log, 28 June",
+          "note": "Printed: longitude 33.00 deg east of the Vaua light (158.65 E). Error correction interpolated by date between the existing 27 June (+3.17) and 7 July (+4.55) points, as the dataset does."
+        },
+        {
+          "lon": -162.938,
+          "lat": 49.367,
+          "basis": "derived",
+          "date": "1741-06-29",
+          "ref": "Golder, vol. 1, St Paul log, 29 June",
+          "note": "Printed: longitude 34.97 deg east of the Vaua light (158.65 E). Error correction interpolated by date between the existing 27 June (+3.17) and 7 July (+4.55) points, as the dataset does."
+        },
+        {
+          "lon": -160.667,
+          "lat": 49.783,
+          "basis": "derived",
+          "date": "1741-06-30",
+          "ref": "Golder, vol. 1, St Paul log, 30 June",
+          "note": "Printed: longitude 37.10 deg east of the Vaua light (158.65 E). Error correction interpolated by date between the existing 27 June (+3.17) and 7 July (+4.55) points, as the dataset does."
+        },
+        {
+          "lon": -157.113,
+          "lat": 50.45,
+          "basis": "derived",
+          "date": "1741-07-01",
+          "ref": "Golder, vol. 1, St Paul log, 1 July",
+          "note": "Printed: longitude 40.52 deg east of the Vaua light (158.65 E). Error correction interpolated by date between the existing 27 June (+3.17) and 7 July (+4.55) points, as the dataset does."
+        },
+        {
+          "lon": -155.491,
+          "lat": 50.8,
+          "basis": "derived",
+          "date": "1741-07-02",
+          "ref": "Golder, vol. 1, St Paul log, 2 July",
+          "note": "Printed: longitude 42.00 deg east of the Vaua light (158.65 E). Error correction interpolated by date between the existing 27 June (+3.17) and 7 July (+4.55) points, as the dataset does."
+        },
+        {
+          "lon": -155.253,
+          "lat": 50.833,
+          "basis": "derived",
+          "date": "1741-07-03",
+          "ref": "Golder, vol. 1, St Paul log, 3 July",
+          "note": "Printed: longitude 42.10 deg east of the Vaua light (158.65 E). Error correction interpolated by date between the existing 27 June (+3.17) and 7 July (+4.55) points, as the dataset does."
+        },
+        {
+          "lon": -154.549,
+          "lat": 51.05,
+          "basis": "derived",
+          "date": "1741-07-04",
+          "ref": "Golder, vol. 1, St Paul log, 4 July",
+          "note": "Printed: longitude 42.67 deg east of the Vaua light (158.65 E). Error correction interpolated by date between the existing 27 June (+3.17) and 7 July (+4.55) points, as the dataset does."
+        },
+        {
+          "lon": -151.878,
+          "lat": 51.533,
+          "basis": "derived",
+          "date": "1741-07-05",
+          "ref": "Golder, vol. 1, St Paul log, 5 July",
+          "note": "Printed: longitude 45.20 deg east of the Vaua light (158.65 E). Error correction interpolated by date between the existing 27 June (+3.17) and 7 July (+4.55) points, as the dataset does."
         },
         {
           "lon": -148.202,
@@ -986,6 +1058,11 @@
           "basis": "shaping"
         },
         {
+          "lon": -176.587,
+          "lat": 51.838,
+          "basis": "shaping"
+        },
+        {
           "lon": -176.64,
           "lat": 51.784,
           "basis": "gazetteer",
@@ -1082,11 +1159,6 @@
         {
           "lon": 172.913,
           "lat": 53.012,
-          "basis": "shaping"
-        },
-        {
-          "lon": 172.913,
-          "lat": 52.938,
           "basis": "shaping"
         },
         {

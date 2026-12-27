@@ -192,11 +192,6 @@
           "basis": "shaping"
         },
         {
-          "lon": -23.137,
-          "lat": 15.237,
-          "basis": "shaping"
-        },
-        {
           "lon": -23.156,
           "lat": 15.231,
           "basis": "gazetteer",
@@ -211,13 +206,41 @@
           "basis": "shaping"
         },
         {
-          "lon": -41.238,
-          "lat": -22.463,
+          "lon": -23.088,
+          "lat": 15.162,
           "basis": "shaping"
         },
         {
-          "lon": -41.625,
-          "lat": -23.125,
+          "lon": -23.137,
+          "lat": 15.112,
+          "basis": "shaping"
+        },
+        {
+          "lon": -23.537,
+          "lat": 14.888,
+          "basis": "shaping"
+        },
+        {
+          "lon": -24.437,
+          "lat": 14.787,
+          "basis": "shaping"
+        },
+        {
+          "lon": -24.7,
+          "lat": 14.867,
+          "basis": "gazetteer",
+          "place": "Brava",
+          "ref": "The World Encompassed (Hakluyt Society)",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -40.963,
+          "lat": -21.987,
+          "basis": "shaping"
+        },
+        {
+          "lon": -43.463,
+          "lat": -24.237,
           "basis": "shaping"
         },
         {
@@ -364,68 +387,18 @@
           "coordSource": "wikidata"
         },
         {
-          "lon": -65.137,
-          "lat": -54.687,
+          "lon": -69.534,
+          "lat": -52.474,
           "basis": "shaping"
         },
         {
-          "lon": -65.125,
-          "lat": -54.875,
+          "lon": -70.0,
+          "lat": -52.6,
           "basis": "shaping"
         },
         {
-          "lon": -67.912,
-          "lat": -55.662,
-          "basis": "shaping"
-        },
-        {
-          "lon": -71.125,
-          "lat": -55.875,
-          "basis": "shaping"
-        },
-        {
-          "lon": -71.962,
-          "lat": -54.537,
-          "basis": "shaping"
-        },
-        {
-          "lon": -71.837,
-          "lat": -54.412,
-          "basis": "shaping"
-        },
-        {
-          "lon": -71.287,
-          "lat": -54.362,
-          "basis": "shaping"
-        },
-        {
-          "lon": -71.162,
-          "lat": -54.387,
-          "basis": "shaping"
-        },
-        {
-          "lon": -71.137,
-          "lat": -54.387,
-          "basis": "shaping"
-        },
-        {
-          "lon": -71.112,
-          "lat": -54.387,
-          "basis": "shaping"
-        },
-        {
-          "lon": -70.912,
-          "lat": -54.187,
-          "basis": "shaping"
-        },
-        {
-          "lon": -70.912,
-          "lat": -53.887,
-          "basis": "shaping"
-        },
-        {
-          "lon": -70.625,
-          "lat": -53.375,
+          "lon": -70.33,
+          "lat": -52.708,
           "basis": "shaping"
         },
         {
@@ -785,23 +758,42 @@
           "basis": "shaping"
         },
         {
-          "lon": -81.537,
-          "lat": -4.412,
+          "lon": -81.187,
+          "lat": -5.013,
           "basis": "shaping"
         },
         {
-          "lon": -81.625,
-          "lat": -3.875,
+          "lon": -81.387,
+          "lat": -4.662,
           "basis": "shaping"
         },
         {
-          "lon": -80.912,
-          "lat": -1.013,
+          "lon": -81.362,
+          "lat": -4.562,
           "basis": "shaping"
         },
         {
-          "lon": -80.375,
-          "lat": 0.875,
+          "lon": -81.337,
+          "lat": -4.463,
+          "basis": "shaping"
+        },
+        {
+          "lon": -81.312,
+          "lat": -4.362,
+          "basis": "shaping"
+        },
+        {
+          "lon": -80.984,
+          "lat": -2.196,
+          "basis": "gazetteer",
+          "place": "Off Santa Elena point",
+          "date": "1579-02-24",
+          "ref": "The World Encompassed (Hakluyt Society)",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -80.937,
+          "lat": -1.062,
           "basis": "shaping"
         },
         {
@@ -821,6 +813,39 @@
           "place": "Caño Island",
           "date": "1579-03-16",
           "ref": "World Encompassed (1854), 16 March",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -85.687,
+          "lat": 9.938,
+          "basis": "shaping"
+        },
+        {
+          "lon": -85.737,
+          "lat": 9.987,
+          "basis": "shaping"
+        },
+        {
+          "lon": -85.812,
+          "lat": 10.088,
+          "basis": "shaping"
+        },
+        {
+          "lon": -85.837,
+          "lat": 10.138,
+          "basis": "shaping"
+        },
+        {
+          "lon": -85.887,
+          "lat": 10.263,
+          "basis": "shaping"
+        },
+        {
+          "lon": -85.8,
+          "lat": 10.7,
+          "basis": "gazetteer",
+          "place": "Off the Gulf of Papagayo",
+          "ref": "The World Encompassed (Hakluyt Society)",
           "coordSource": "wikidata"
         },
         {

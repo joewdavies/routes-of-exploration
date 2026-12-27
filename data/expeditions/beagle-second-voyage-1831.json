@@ -2334,73 +2334,18 @@
           "source": "log"
         },
         {
-          "lon": -65.137,
-          "lat": -54.687,
+          "lon": -68.3,
+          "lat": -52.45,
           "basis": "shaping"
         },
         {
-          "lon": -65.125,
-          "lat": -54.875,
+          "lon": -69.534,
+          "lat": -52.474,
           "basis": "shaping"
         },
         {
-          "lon": -67.912,
-          "lat": -55.662,
-          "basis": "shaping"
-        },
-        {
-          "lon": -71.125,
-          "lat": -55.875,
-          "basis": "shaping"
-        },
-        {
-          "lon": -71.962,
-          "lat": -54.537,
-          "basis": "shaping"
-        },
-        {
-          "lon": -71.837,
-          "lat": -54.412,
-          "basis": "shaping"
-        },
-        {
-          "lon": -71.287,
-          "lat": -54.362,
-          "basis": "shaping"
-        },
-        {
-          "lon": -71.162,
-          "lat": -54.387,
-          "basis": "shaping"
-        },
-        {
-          "lon": -71.137,
-          "lat": -54.387,
-          "basis": "shaping"
-        },
-        {
-          "lon": -71.112,
-          "lat": -54.387,
-          "basis": "shaping"
-        },
-        {
-          "lon": -70.912,
-          "lat": -54.187,
-          "basis": "shaping"
-        },
-        {
-          "lon": -70.912,
-          "lat": -53.887,
-          "basis": "shaping"
-        },
-        {
-          "lon": -70.387,
-          "lat": -52.737,
-          "basis": "shaping"
-        },
-        {
-          "lon": -70.362,
-          "lat": -52.712,
+          "lon": -70.0,
+          "lat": -52.6,
           "basis": "shaping"
         },
         {

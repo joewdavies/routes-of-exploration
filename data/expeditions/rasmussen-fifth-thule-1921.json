@@ -106,68 +106,134 @@
           "basis": "shaping"
         },
         {
-          "lon": 10.838,
-          "lat": 57.262,
-          "basis": "shaping"
-        },
-        {
-          "lon": 10.588,
+          "lon": 10.688,
           "lat": 57.738,
           "basis": "shaping"
         },
         {
-          "lon": 9.875,
-          "lat": 58.125,
+          "lon": 7.838,
+          "lat": 57.512,
           "basis": "shaping"
         },
         {
-          "lon": 5.875,
-          "lat": 57.875,
+          "lon": -44,
+          "lat": 59.3,
           "basis": "shaping"
         },
         {
-          "lon": 5.088,
-          "lat": 59.238,
+          "lon": -48.262,
+          "lat": 60.787,
           "basis": "shaping"
         },
         {
-          "lon": 4.375,
-          "lat": 60.875,
+          "lon": -48.988,
+          "lat": 61.313,
           "basis": "shaping"
         },
         {
-          "lon": -13.137,
-          "lat": 82.113,
+          "lon": -49.262,
+          "lat": 61.537,
           "basis": "shaping"
         },
         {
-          "lon": -21.125,
-          "lat": 83.875,
+          "lon": -50.463,
+          "lat": 62.588,
           "basis": "shaping"
         },
         {
-          "lon": -63.287,
-          "lat": 81.613,
+          "lon": -51.512,
+          "lat": 63.637,
           "basis": "shaping"
         },
         {
-          "lon": -66.125,
-          "lat": 81.125,
+          "lon": -51.588,
+          "lat": 63.762,
           "basis": "shaping"
         },
         {
-          "lon": -73.062,
-          "lat": 78.188,
+          "lon": -51.733,
+          "lat": 64.175,
+          "basis": "gazetteer",
+          "place": "Godthaab (Nuuk)",
+          "ref": "Rasmussen, Across Arctic America",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -51.937,
+          "lat": 64.188,
           "basis": "shaping"
         },
         {
-          "lon": -73.125,
-          "lat": 78.125,
+          "lon": -51.988,
+          "lat": 64.213,
           "basis": "shaping"
         },
         {
-          "lon": -69.125,
-          "lat": 77.375,
+          "lon": -52.062,
+          "lat": 64.287,
+          "basis": "shaping"
+        },
+        {
+          "lon": -53.237,
+          "lat": 65.613,
+          "basis": "shaping"
+        },
+        {
+          "lon": -53.662,
+          "lat": 66.213,
+          "basis": "shaping"
+        },
+        {
+          "lon": -53.912,
+          "lat": 67.238,
+          "basis": "shaping"
+        },
+        {
+          "lon": -61,
+          "lat": 75.75,
+          "basis": "gazetteer",
+          "place": "Melville Bay",
+          "ref": "Rasmussen, Across Arctic America",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -67.662,
+          "lat": 75.988,
+          "basis": "shaping"
+        },
+        {
+          "lon": -68.737,
+          "lat": 76.137,
+          "basis": "shaping"
+        },
+        {
+          "lon": -69.437,
+          "lat": 76.338,
+          "basis": "shaping"
+        },
+        {
+          "lon": -70.812,
+          "lat": 76.863,
+          "basis": "shaping"
+        },
+        {
+          "lon": -71.187,
+          "lat": 77.038,
+          "basis": "shaping"
+        },
+        {
+          "lon": -71.187,
+          "lat": 77.063,
+          "basis": "shaping"
+        },
+        {
+          "lon": -70.512,
+          "lat": 77.438,
+          "basis": "shaping"
+        },
+        {
+          "lon": -69.262,
+          "lat": 77.438,
           "basis": "shaping"
         },
         {
@@ -187,73 +253,77 @@
           "basis": "shaping"
         },
         {
-          "lon": -72.737,
-          "lat": 76.838,
+          "lon": -71.412,
+          "lat": 77.088,
           "basis": "shaping"
         },
         {
-          "lon": -79.637,
-          "lat": 74.838,
+          "lon": -72.5,
+          "lat": 76.3,
           "basis": "shaping"
         },
         {
-          "lon": -80.362,
-          "lat": 74.538,
+          "lon": -62,
+          "lat": 68,
           "basis": "shaping"
         },
         {
-          "lon": -81.875,
-          "lat": 74.125,
+          "lon": -61.262,
+          "lat": 66.613,
           "basis": "shaping"
         },
         {
-          "lon": -88.937,
-          "lat": 73.688,
+          "lon": -61.312,
+          "lat": 66.563,
           "basis": "shaping"
         },
         {
-          "lon": -89.375,
-          "lat": 73.625,
+          "lon": -63.6,
+          "lat": 61,
           "basis": "shaping"
         },
         {
-          "lon": -90.375,
-          "lat": 71.375,
+          "lon": -72,
+          "lat": 62.7,
           "basis": "shaping"
         },
         {
-          "lon": -87.875,
-          "lat": 69.875,
+          "lon": -79.733,
+          "lat": 64.65,
+          "basis": "gazetteer",
+          "place": "Foxe Channel",
+          "date": "1921-09",
+          "ref": "Rasmussen, Across Arctic America",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -84.887,
+          "lat": 65.588,
           "basis": "shaping"
         },
         {
-          "lon": -82.625,
-          "lat": 69.875,
+          "lon": -84.962,
+          "lat": 65.637,
           "basis": "shaping"
         },
         {
-          "lon": -81.312,
-          "lat": 69.163,
+          "lon": -85.012,
+          "lat": 65.663,
           "basis": "shaping"
         },
         {
-          "lon": -80.875,
-          "lat": 68.625,
+          "lon": -85.087,
+          "lat": 65.713,
           "basis": "shaping"
         },
         {
-          "lon": -81.375,
-          "lat": 66.625,
+          "lon": -85.387,
+          "lat": 65.938,
           "basis": "shaping"
         },
         {
-          "lon": -83.837,
-          "lat": 66.188,
-          "basis": "shaping"
-        },
-        {
-          "lon": -85.762,
-          "lat": 65.988,
+          "lon": -85.737,
+          "lat": 65.938,
           "basis": "shaping"
         },
         {

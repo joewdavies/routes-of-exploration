@@ -81,31 +81,124 @@
           "basis": "shaping"
         },
         {
-          "lon": -15.431,
-          "lat": 28.127,
+          "lon": -13.687,
+          "lat": 29.138,
+          "basis": "shaping"
+        },
+        {
+          "lon": -13.637,
+          "lat": 29.112,
+          "basis": "shaping"
+        },
+        {
+          "lon": -13.637,
+          "lat": 29.063,
+          "basis": "shaping"
+        },
+        {
+          "lon": -13.635,
+          "lat": 29.035,
           "basis": "gazetteer",
-          "place": "Canary Islands",
+          "place": "Lanzarote",
           "ref": "Journal (Ravenstein), 15 July",
+          "coordSource": "wikidata",
+          "date": "1497-07-15"
+        },
+        {
+          "lon": -13.662,
+          "lat": 29.112,
+          "basis": "shaping"
+        },
+        {
+          "lon": -13.762,
+          "lat": 29.112,
+          "basis": "shaping"
+        },
+        {
+          "lon": -13.887,
+          "lat": 28.987,
+          "basis": "shaping"
+        },
+        {
+          "lon": -13.887,
+          "lat": 28.888,
+          "basis": "shaping"
+        },
+        {
+          "lon": -13.787,
+          "lat": 28.638,
+          "basis": "shaping"
+        },
+        {
+          "lon": -13.812,
+          "lat": 28.487,
+          "basis": "shaping"
+        },
+        {
+          "lon": -13.863,
+          "lat": 28.313,
+          "basis": "shaping"
+        },
+        {
+          "lon": -15.963,
+          "lat": 23.763,
+          "basis": "shaping"
+        },
+        {
+          "lon": -15.95,
+          "lat": 23.717,
+          "basis": "gazetteer",
+          "place": "Off the Rio do Ouro (Dakhla)",
+          "ref": "Ravenstein, A Journal of the First Voyage of Vasco da Gama",
           "coordSource": "wikidata"
         },
         {
-          "lon": -15.412,
-          "lat": 28.162,
+          "lon": -15.963,
+          "lat": 23.713,
           "basis": "shaping"
         },
         {
-          "lon": -15.363,
-          "lat": 28.138,
+          "lon": -15.988,
+          "lat": 23.713,
           "basis": "shaping"
         },
         {
-          "lon": -15.363,
-          "lat": 27.862,
+          "lon": -22.887,
+          "lat": 16.787,
           "basis": "shaping"
         },
         {
-          "lon": -23.562,
-          "lat": 15.188,
+          "lon": -22.912,
+          "lat": 16.763,
+          "basis": "shaping"
+        },
+        {
+          "lon": -22.936,
+          "lat": 16.737,
+          "basis": "gazetteer",
+          "place": "Sal",
+          "date": "1497-07-22",
+          "ref": "Ravenstein, A Journal of the First Voyage of Vasco da Gama",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -22.912,
+          "lat": 16.763,
+          "basis": "shaping"
+        },
+        {
+          "lon": -22.887,
+          "lat": 16.763,
+          "basis": "shaping"
+        },
+        {
+          "lon": -22.863,
+          "lat": 16.737,
+          "basis": "shaping"
+        },
+        {
+          "lon": -22.863,
+          "lat": 16.638,
           "basis": "shaping"
         },
         {
@@ -479,6 +572,20 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 75.213,
+          "lat": 12.049,
+          "basis": "gazetteer",
+          "place": "Off Mount Eli (Ezhimala)",
+          "date": "1498-05-18",
+          "ref": "Ravenstein, A Journal of the First Voyage of Vasco da Gama",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 75.238,
+          "lat": 11.963,
+          "basis": "shaping"
+        },
+        {
           "lon": 75.762,
           "lat": 11.213,
           "basis": "shaping"
@@ -633,6 +740,11 @@
           "date": "1499-01-28",
           "ref": "Journal (Ravenstein), 28 January",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 39.363,
+          "lat": -5.888,
+          "basis": "shaping"
         },
         {
           "lon": 39.387,

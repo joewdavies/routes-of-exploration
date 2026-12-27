@@ -113,28 +113,115 @@
           "basis": "shaping"
         },
         {
-          "lon": 10.6,
-          "lat": 59,
+          "lon": 10.588,
+          "lat": 59.563,
           "basis": "shaping"
         },
         {
-          "lon": 8,
-          "lat": 57.7,
+          "lon": 10.463,
+          "lat": 59.262,
           "basis": "shaping"
         },
         {
-          "lon": 6,
-          "lat": 58,
+          "lon": 10.188,
+          "lat": 58.988,
           "basis": "shaping"
         },
         {
-          "lon": 4.8,
-          "lat": 58.9,
+          "lon": 10.063,
+          "lat": 58.988,
           "basis": "shaping"
         },
         {
-          "lon": 4.6,
-          "lat": 59.8,
+          "lon": 10.035,
+          "lat": 59.053,
+          "basis": "gazetteer",
+          "place": "Rækvik, Larvik",
+          "date": "1893-06-25",
+          "ref": "Nansen, Farthest North",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 10.037,
+          "lat": 58.988,
+          "basis": "shaping"
+        },
+        {
+          "lon": 8.162,
+          "lat": 58.113,
+          "basis": "shaping"
+        },
+        {
+          "lon": 7.488,
+          "lat": 57.988,
+          "basis": "shaping"
+        },
+        {
+          "lon": 7.047,
+          "lat": 57.983,
+          "basis": "gazetteer",
+          "place": "Off the Naze (Lindesnes)",
+          "date": "1893-06-27",
+          "ref": "Nansen, Farthest North",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 6.588,
+          "lat": 58.063,
+          "basis": "shaping"
+        },
+        {
+          "lon": 5.988,
+          "lat": 58.387,
+          "basis": "shaping"
+        },
+        {
+          "lon": 6.007,
+          "lat": 58.45,
+          "basis": "gazetteer",
+          "place": "Egersund",
+          "date": "1893-06-28",
+          "ref": "Nansen, Farthest North",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 6.012,
+          "lat": 58.438,
+          "basis": "shaping"
+        },
+        {
+          "lon": 5.988,
+          "lat": 58.412,
+          "basis": "shaping"
+        },
+        {
+          "lon": 5.912,
+          "lat": 58.412,
+          "basis": "shaping"
+        },
+        {
+          "lon": 5.588,
+          "lat": 58.588,
+          "basis": "shaping"
+        },
+        {
+          "lon": 5.537,
+          "lat": 58.637,
+          "basis": "shaping"
+        },
+        {
+          "lon": 5.113,
+          "lat": 59.188,
+          "basis": "shaping"
+        },
+        {
+          "lon": 5.088,
+          "lat": 59.238,
+          "basis": "shaping"
+        },
+        {
+          "lon": 5.063,
+          "lat": 60.137,
           "basis": "shaping"
         },
         {
@@ -162,58 +249,154 @@
           "basis": "shaping"
         },
         {
-          "lon": 4.7,
-          "lat": 60.6,
+          "lon": 5.113,
+          "lat": 60.387,
           "basis": "shaping"
         },
         {
-          "lon": 4.2,
-          "lat": 61.5,
+          "lon": 5.012,
+          "lat": 60.738,
           "basis": "shaping"
         },
         {
-          "lon": 4.5,
-          "lat": 62.5,
+          "lon": 4.988,
+          "lat": 60.887,
           "basis": "shaping"
         },
         {
-          "lon": 8,
-          "lat": 64.3,
+          "lon": 4.963,
+          "lat": 61.063,
           "basis": "shaping"
         },
         {
-          "lon": 10.5,
-          "lat": 66,
+          "lon": 5.012,
+          "lat": 61.113,
           "basis": "shaping"
         },
         {
-          "lon": 11.5,
-          "lat": 67.7,
+          "lon": 4.963,
+          "lat": 61.338,
           "basis": "shaping"
         },
         {
-          "lon": 14.5,
-          "lat": 69.2,
+          "lon": 4.863,
+          "lat": 61.863,
           "basis": "shaping"
         },
         {
-          "lon": 17.5,
-          "lat": 70.1,
+          "lon": 5.162,
+          "lat": 62.213,
           "basis": "shaping"
         },
         {
-          "lon": 18.137,
-          "lat": 69.538,
+          "lon": 8.287,
+          "lat": 63.637,
           "basis": "shaping"
         },
         {
-          "lon": 18.387,
+          "lon": 8.637,
+          "lat": 63.637,
+          "basis": "shaping"
+        },
+        {
+          "lon": 8.863,
+          "lat": 63.688,
+          "basis": "shaping"
+        },
+        {
+          "lon": 9.569,
+          "lat": 63.656,
+          "basis": "gazetteer",
+          "place": "Beian",
+          "ref": "Nansen, Farthest North",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 9.537,
+          "lat": 63.713,
+          "basis": "shaping"
+        },
+        {
+          "lon": 9.563,
+          "lat": 63.787,
+          "basis": "shaping"
+        },
+        {
+          "lon": 11.262,
+          "lat": 65.363,
+          "basis": "shaping"
+        },
+        {
+          "lon": 12.09,
+          "lat": 65.398,
+          "basis": "gazetteer",
+          "place": "Off Torghatten",
+          "ref": "Nansen, Farthest North",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 12.387,
+          "lat": 65.938,
+          "basis": "shaping"
+        },
+        {
+          "lon": 12.463,
+          "lat": 66.012,
+          "basis": "shaping"
+        },
+        {
+          "lon": 12.563,
+          "lat": 66.038,
+          "basis": "shaping"
+        },
+        {
+          "lon": 14.412,
+          "lat": 67.887,
+          "basis": "shaping"
+        },
+        {
+          "lon": 16.063,
+          "lat": 68.413,
+          "basis": "shaping"
+        },
+        {
+          "lon": 16.563,
+          "lat": 68.637,
+          "basis": "shaping"
+        },
+        {
+          "lon": 17.762,
+          "lat": 69.137,
+          "basis": "shaping"
+        },
+        {
+          "lon": 17.963,
+          "lat": 69.188,
+          "basis": "shaping"
+        },
+        {
+          "lon": 17.988,
+          "lat": 69.213,
+          "basis": "shaping"
+        },
+        {
+          "lon": 18.063,
+          "lat": 69.338,
+          "basis": "shaping"
+        },
+        {
+          "lon": 18.238,
           "lat": 69.512,
           "basis": "shaping"
         },
         {
-          "lon": 18.762,
-          "lat": 69.538,
+          "lon": 18.537,
+          "lat": 69.512,
+          "basis": "shaping"
+        },
+        {
+          "lon": 18.787,
+          "lat": 69.563,
           "basis": "shaping"
         },
         {
@@ -327,44 +510,85 @@
           "coordSource": "wikidata"
         },
         {
-          "lon": 60.412,
-          "lat": 69.688,
+          "lon": 69.538,
+          "lat": 73.012,
           "basis": "shaping"
         },
         {
-          "lon": 61.563,
-          "lat": 70.088,
+          "lon": 70.262,
+          "lat": 73.012,
           "basis": "shaping"
         },
         {
-          "lon": 65,
-          "lat": 70.5,
+          "lon": 71.613,
+          "lat": 73.137,
           "basis": "shaping"
         },
         {
-          "lon": 66.5,
-          "lat": 72,
+          "lon": 79.45,
+          "lat": 74.583,
+          "basis": "gazetteer",
+          "place": "Sverdrup's Island",
+          "date": "1893-08-18",
+          "ref": "Nansen, Farthest North",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 80.546,
+          "lat": 73.507,
+          "basis": "gazetteer",
+          "place": "Off Dikson Island",
+          "date": "1893-08-18",
+          "ref": "Nansen, Farthest North",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 80.538,
+          "lat": 73.563,
           "basis": "shaping"
         },
         {
-          "lon": 68,
-          "lat": 73.4,
+          "lon": 82.738,
+          "lat": 74.088,
           "basis": "shaping"
         },
         {
-          "lon": 73,
-          "lat": 74,
+          "lon": 82.938,
+          "lat": 74.137,
           "basis": "shaping"
         },
         {
-          "lon": 84,
-          "lat": 74.8,
+          "lon": 83.063,
+          "lat": 74.137,
           "basis": "shaping"
         },
         {
-          "lon": 92,
-          "lat": 76.3,
+          "lon": 83.073,
+          "lat": 74.106,
+          "basis": "gazetteer",
+          "place": "Kamennye Islands",
+          "date": "1893-08-19",
+          "ref": "Nansen, Farthest North",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 83.063,
+          "lat": 74.137,
           "basis": "shaping"
+        },
+        {
+          "lon": 83.063,
+          "lat": 74.163,
+          "basis": "shaping"
+        },
+        {
+          "lon": 85.528,
+          "lat": 74.874,
+          "basis": "gazetteer",
+          "place": "Kjellman Islands",
+          "date": "1893-08-20",
+          "ref": "Nansen, Farthest North",
+          "coordSource": "wikidata"
         },
         {
           "lon": 104.262,
@@ -1076,78 +1300,147 @@
           "coordSource": "wikidata"
         },
         {
-          "lon": 20.838,
-          "lat": 70.213,
+          "lon": 19.463,
+          "lat": 69.863,
           "basis": "shaping"
         },
         {
-          "lon": 20.5,
-          "lat": 70.45,
+          "lon": 19.287,
+          "lat": 69.788,
           "basis": "shaping"
         },
         {
-          "lon": 17.5,
-          "lat": 70.2,
+          "lon": 18.988,
+          "lat": 69.688,
           "basis": "shaping"
         },
         {
-          "lon": 14.5,
-          "lat": 69.2,
+          "lon": 18.956,
+          "lat": 69.652,
+          "basis": "gazetteer",
+          "place": "Tromsø",
+          "date": "1896-08-20",
+          "ref": "Nansen, Farthest North",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 18.688,
+          "lat": 69.538,
           "basis": "shaping"
         },
         {
-          "lon": 11.5,
-          "lat": 67.7,
+          "lon": 18.363,
+          "lat": 69.512,
           "basis": "shaping"
         },
         {
-          "lon": 9,
-          "lat": 65.2,
+          "lon": 17.313,
+          "lat": 69.613,
           "basis": "shaping"
         },
         {
-          "lon": 4.5,
-          "lat": 62.5,
+          "lon": 10.963,
+          "lat": 68.012,
           "basis": "shaping"
         },
         {
-          "lon": 4.2,
-          "lat": 61,
+          "lon": 4.863,
+          "lat": 61.863,
           "basis": "shaping"
         },
         {
-          "lon": 4.6,
-          "lat": 59.5,
+          "lon": 4.863,
+          "lat": 61.813,
           "basis": "shaping"
         },
         {
-          "lon": 5.5,
-          "lat": 58.3,
+          "lon": 4.963,
+          "lat": 61.287,
           "basis": "shaping"
         },
         {
-          "lon": 8,
-          "lat": 57.7,
+          "lon": 5.012,
+          "lat": 61.113,
           "basis": "shaping"
         },
         {
-          "lon": 10.6,
-          "lat": 59,
+          "lon": 4.912,
+          "lat": 60.938,
+          "basis": "shaping"
+        },
+        {
+          "lon": 4.912,
+          "lat": 60.262,
+          "basis": "shaping"
+        },
+        {
+          "lon": 5.088,
+          "lat": 59.238,
+          "basis": "shaping"
+        },
+        {
+          "lon": 5.113,
+          "lat": 59.188,
+          "basis": "shaping"
+        },
+        {
+          "lon": 5.537,
+          "lat": 58.637,
+          "basis": "shaping"
+        },
+        {
+          "lon": 5.613,
+          "lat": 58.563,
+          "basis": "shaping"
+        },
+        {
+          "lon": 6.113,
+          "lat": 58.313,
+          "basis": "shaping"
+        },
+        {
+          "lon": 6.688,
+          "lat": 58.037,
+          "basis": "shaping"
+        },
+        {
+          "lon": 7.113,
+          "lat": 57.988,
+          "basis": "shaping"
+        },
+        {
+          "lon": 7.563,
+          "lat": 57.988,
+          "basis": "shaping"
+        },
+        {
+          "lon": 8.188,
+          "lat": 58.113,
+          "basis": "shaping"
+        },
+        {
+          "lon": 8.563,
+          "lat": 58.287,
+          "basis": "shaping"
+        },
+        {
+          "lon": 10.238,
+          "lat": 59.037,
+          "basis": "shaping"
+        },
+        {
+          "lon": 10.463,
+          "lat": 59.262,
           "basis": "shaping"
         },
         {
           "lon": 10.588,
-          "lat": 59.662,
+          "lat": 59.588,
           "basis": "shaping"
         },
         {
-          "lon": 10.563,
-          "lat": 59.688,
-          "basis": "shaping"
-        },
-        {
-          "lon": 10.688,
-          "lat": 59.863,
+          "lon": 10.588,
+          "lat": 59.762,
           "basis": "shaping"
         },
         {
