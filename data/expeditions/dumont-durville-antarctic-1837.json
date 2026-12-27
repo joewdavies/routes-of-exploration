@@ -43,6 +43,62 @@
   },
   "sources": [
     {
+      "id": "d1",
+      "title": "Jules Dumont d'Urville, Voyage au pôle sud et dans l'Océanie, Histoire du voyage, vol. 1",
+      "url": "https://archive.org/details/voyageaupolesude11841dumo",
+      "licence": "Public domain",
+      "author": "Jules Dumont d'Urville"
+    },
+    {
+      "id": "d3",
+      "title": "Jules Dumont d'Urville, Voyage au pôle sud et dans l'Océanie, Histoire du voyage, vol. 3",
+      "url": "https://archive.org/details/voyageaupolesude03dumo",
+      "licence": "Public domain",
+      "author": "Jules Dumont d'Urville"
+    },
+    {
+      "id": "d4",
+      "title": "Jules Dumont d'Urville, Voyage au pôle sud et dans l'Océanie, Histoire du voyage, vol. 4",
+      "url": "https://archive.org/details/voyageaupolesude04dumo",
+      "licence": "Public domain",
+      "author": "Jules Dumont d'Urville"
+    },
+    {
+      "id": "d5",
+      "title": "Jules Dumont d'Urville, Voyage au pôle sud et dans l'Océanie, Histoire du voyage, vol. 5",
+      "url": "https://archive.org/details/voyageaupolesude05dumo",
+      "licence": "Public domain",
+      "author": "Jules Dumont d'Urville"
+    },
+    {
+      "id": "d6",
+      "title": "Jules Dumont d'Urville, Voyage au pôle sud et dans l'Océanie, Histoire du voyage, vol. 6",
+      "url": "https://archive.org/details/voyageaupolesude06dumo",
+      "licence": "Public domain",
+      "author": "Jules Dumont d'Urville"
+    },
+    {
+      "id": "d7",
+      "title": "Jules Dumont d'Urville, Voyage au pôle sud et dans l'Océanie, Histoire du voyage, vol. 7",
+      "url": "https://archive.org/details/voyageaupolesude07dumo",
+      "licence": "Public domain",
+      "author": "Jules Dumont d'Urville"
+    },
+    {
+      "id": "d8",
+      "title": "Jules Dumont d'Urville, Voyage au pôle sud et dans l'Océanie, Histoire du voyage, vol. 8",
+      "url": "https://archive.org/details/voyageaupolesude08dumo_0",
+      "licence": "Public domain",
+      "author": "Jules Dumont d'Urville"
+    },
+    {
+      "id": "d9",
+      "title": "Jules Dumont d'Urville, Voyage au pôle sud et dans l'Océanie, Histoire du voyage, vol. 9",
+      "url": "https://archive.org/details/voyageaupolesude09dumo",
+      "licence": "Public domain",
+      "author": "Jules Dumont d'Urville"
+    },
+    {
       "id": "wpf",
       "title": "French Wikipedia: Expédition Dumont d'Urville (facts only, no text copied)",
       "url": "https://fr.wikipedia.org/wiki/Exp%C3%A9dition_Dumont_d%27Urville",
@@ -722,13 +778,8 @@
           "basis": "shaping"
         },
         {
-          "lon": -70.487,
-          "lat": -53.212,
-          "basis": "shaping"
-        },
-        {
-          "lon": -71,
-          "lat": -54,
+          "lon": -70.934,
+          "lat": -53.607,
           "basis": "gazetteer",
           "place": "Strait of Magellan",
           "date": "1837-12-12",
@@ -746,8 +797,8 @@
       "source": "wpf",
       "waypoints": [
         {
-          "lon": -71,
-          "lat": -54,
+          "lon": -70.934,
+          "lat": -53.607,
           "basis": "gazetteer",
           "place": "Strait of Magellan",
           "date": "1837-12-13",
@@ -761,6 +812,46 @@
           "date": "1837-12-18",
           "ref": "Noon position in the transcribed log",
           "source": "log"
+        },
+        {
+          "lon": -71.112,
+          "lat": -53.887,
+          "basis": "shaping"
+        },
+        {
+          "lon": -71.237,
+          "lat": -53.887,
+          "basis": "shaping"
+        },
+        {
+          "lon": -71.262,
+          "lat": -53.887,
+          "basis": "shaping"
+        },
+        {
+          "lon": -71.306,
+          "lat": -53.893,
+          "basis": "gazetteer",
+          "place": "Cape Froward",
+          "date": "1837-12-31",
+          "ref": "Dumont d'Urville, Voyage au pôle sud, vol. 1, December 1837",
+          "source": "d1",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -71.102,
+          "lat": -53.836,
+          "basis": "gazetteer",
+          "place": "Saint Nicholas Bay",
+          "date": "1837-12-31",
+          "ref": "Dumont d'Urville, Voyage au pôle sud, vol. 1, December 1837",
+          "source": "d1",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -70.637,
+          "lat": -53.612,
+          "basis": "shaping"
         },
         {
           "lon": -70.387,
@@ -785,6 +876,11 @@
         {
           "lon": -68.637,
           "lat": -52.612,
+          "basis": "shaping"
+        },
+        {
+          "lon": -68.562,
+          "lat": -52.662,
           "basis": "shaping"
         },
         {
@@ -1224,16 +1320,6 @@
           "stop": true
         },
         {
-          "lon": -58.463,
-          "lat": -63.512,
-          "basis": "shaping"
-        },
-        {
-          "lon": -58.487,
-          "lat": -63.487,
-          "basis": "shaping"
-        },
-        {
           "lon": -58.562,
           "lat": -63.462,
           "basis": "shaping"
@@ -1579,12 +1665,15 @@
           "source": "log"
         },
         {
-          "lon": -78.95,
-          "lat": -33.72,
-          "basis": "logged",
+          "lon": -78.841,
+          "lat": -33.581,
+          "basis": "derived",
+          "place": "Off Juan Fernández",
           "date": "1838-06-03",
-          "ref": "Noon position in the transcribed log",
-          "source": "log"
+          "ref": "Dumont d'Urville, Voyage au pôle sud, vol. 3, June 1838",
+          "source": "d3",
+          "coordSource": "wikidata",
+          "note": "The book says the ships passed 1 to 2 miles off the north side; the point is set there from the island's position"
         },
         {
           "lon": -79.5,
@@ -1635,12 +1724,26 @@
           "source": "log"
         },
         {
-          "lon": -80.19,
-          "lat": -26.08,
-          "basis": "logged",
+          "lon": -79.89,
+          "lat": -26.234,
+          "basis": "derived",
+          "place": "San Ambrosio",
           "date": "1838-06-13",
-          "ref": "Noon position in the transcribed log",
-          "source": "log"
+          "ref": "Dumont d'Urville, Voyage au pôle sud, vol. 3, June 1838",
+          "source": "d3",
+          "coordSource": "wikidata",
+          "note": "The book says the ships passed 6 to 7 miles north of the island; the point is set there from the island's position"
+        },
+        {
+          "lon": -80.083,
+          "lat": -26.189,
+          "basis": "derived",
+          "place": "San Félix",
+          "date": "1838-06-13",
+          "ref": "Dumont d'Urville, Voyage au pôle sud, vol. 3, June 1838",
+          "source": "d3",
+          "coordSource": "wikidata",
+          "note": "The book says the ships passed north of the island; the point is set there from the island's position"
         },
         {
           "lon": -83.22,
@@ -1972,6 +2075,26 @@
           "source": "log"
         },
         {
+          "lon": -136.367,
+          "lat": -18.517,
+          "basis": "gazetteer",
+          "place": "Reao",
+          "date": "1838-08-20",
+          "ref": "Dumont d'Urville, Voyage au pôle sud, vol. 3, August 1838",
+          "source": "d3",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -137.017,
+          "lat": -18.317,
+          "basis": "gazetteer",
+          "place": "Pukarua",
+          "date": "1838-08-20",
+          "ref": "Dumont d'Urville, Voyage au pôle sud, vol. 3, August 1838",
+          "source": "d3",
+          "coordSource": "wikidata"
+        },
+        {
           "lon": -136.87,
           "lat": -17.04,
           "basis": "logged",
@@ -1996,9 +2119,15 @@
           "source": "log"
         },
         {
-          "lon": -138.812,
-          "lat": -10.362,
-          "basis": "shaping"
+          "lon": -138.54,
+          "lat": -10.486,
+          "basis": "derived",
+          "place": "Fatu Hiva",
+          "date": "1838-08-24",
+          "ref": "Dumont d'Urville, Voyage au pôle sud, vol. 3, August 1838",
+          "source": "d3",
+          "coordSource": "wikidata",
+          "note": "The book says the ships passed 4 to 5 miles off the east side; the point is set there from the island's position"
         },
         {
           "lon": -138.81,
@@ -2009,13 +2138,23 @@
           "source": "log"
         },
         {
-          "lon": -139.062,
-          "lat": -9.912,
+          "lon": -139.067,
+          "lat": -9.883,
+          "basis": "gazetteer",
+          "place": "Bordelais Channel, Marquesas",
+          "date": "1838-08-25",
+          "ref": "Dumont d'Urville, Voyage au pôle sud, vol. 3, August 1838",
+          "source": "d3",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -139.137,
+          "lat": -9.862,
           "basis": "shaping"
         },
         {
-          "lon": -139.162,
-          "lat": -9.838,
+          "lon": -139.512,
+          "lat": -9.487,
           "basis": "shaping"
         },
         {
@@ -2027,6 +2166,22 @@
           "source": "log"
         },
         {
+          "lon": -139.55,
+          "lat": -8.98,
+          "basis": "derived",
+          "place": "Ua Huka",
+          "date": "1838-08-26",
+          "ref": "Dumont d'Urville, Voyage au pôle sud, vol. 3, August 1838",
+          "source": "d3",
+          "coordSource": "wikidata",
+          "note": "The book says the ships passed 2 miles off the south side; the point is set there from the island's position"
+        },
+        {
+          "lon": -139.937,
+          "lat": -8.963,
+          "basis": "shaping"
+        },
+        {
           "lon": -140.062,
           "lat": -8.862,
           "basis": "shaping"
@@ -2036,7 +2191,7 @@
           "lat": -8.867,
           "basis": "gazetteer",
           "place": "Nuku Hiva",
-          "date": "1838-08-27",
+          "date": "1838-08-26",
           "ref": "French expedition of 1837–40 (French Wikipedia), 1838-08-27",
           "coordSource": "wikidata"
         },
@@ -2046,9 +2201,15 @@
           "basis": "shaping"
         },
         {
-          "lon": -140.062,
-          "lat": -8.912,
-          "basis": "shaping"
+          "lon": -140.192,
+          "lat": -9.4,
+          "basis": "derived",
+          "place": "Ua Pou",
+          "date": "1838-09-03",
+          "ref": "Dumont d'Urville, Voyage au pôle sud, vol. 4, September 1838",
+          "source": "d4",
+          "coordSource": "wikidata",
+          "note": "The book says the ships passed 3 to 4 miles off the west side; the point is set there from the island's position"
         },
         {
           "lon": -141.46,
@@ -2075,12 +2236,64 @@
           "source": "log"
         },
         {
+          "lon": -145.083,
+          "lat": -14.45,
+          "basis": "derived",
+          "place": "Takaroa",
+          "date": "1838-09-07",
+          "ref": "Dumont d'Urville, Voyage au pôle sud, vol. 4, September 1838",
+          "source": "d4",
+          "coordSource": "wikidata",
+          "note": "The book says the ships passed 2 miles off the west side; the point is set there from the island's position"
+        },
+        {
           "lon": -145.29,
           "lat": -15.4,
           "basis": "logged",
           "date": "1838-09-07",
           "ref": "Noon position in the transcribed log",
           "source": "log"
+        },
+        {
+          "lon": -144.883,
+          "lat": -16.167,
+          "basis": "gazetteer",
+          "place": "Raraka",
+          "date": "1838-09-08",
+          "ref": "Dumont d'Urville, Voyage au pôle sud, vol. 4, September 1838",
+          "source": "d4",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -145.537,
+          "lat": -16.213,
+          "basis": "shaping"
+        },
+        {
+          "lon": -145.612,
+          "lat": -16.263,
+          "basis": "shaping"
+        },
+        {
+          "lon": -145.815,
+          "lat": -16.26,
+          "basis": "derived",
+          "place": "Fakarava",
+          "date": "1838-09-08",
+          "ref": "Dumont d'Urville, Voyage au pôle sud, vol. 4, September 1838",
+          "source": "d4",
+          "coordSource": "wikidata",
+          "note": "The book says the ships passed 2 to 3 miles off the north-west side; the point is set there from the island's position"
+        },
+        {
+          "lon": -146.367,
+          "lat": -16.183,
+          "basis": "gazetteer",
+          "place": "Niau",
+          "date": "1838-09-08",
+          "ref": "Dumont d'Urville, Voyage au pôle sud, vol. 4, September 1838",
+          "source": "d4",
+          "coordSource": "wikidata"
         },
         {
           "lon": -147.06,
@@ -2105,7 +2318,7 @@
           "lat": -17.54,
           "basis": "gazetteer",
           "place": "Tahiti",
-          "date": "1838-09-10",
+          "date": "1838-09-09",
           "ref": "French expedition of 1837–40 (French Wikipedia), 1838-09-10",
           "coordSource": "wikidata"
         },
@@ -2115,9 +2328,15 @@
           "basis": "shaping"
         },
         {
-          "lon": -149.862,
-          "lat": -17.437,
-          "basis": "shaping"
+          "lon": -149.835,
+          "lat": -17.43,
+          "basis": "derived",
+          "place": "Mo'orea",
+          "date": "1838-09-16",
+          "ref": "Dumont d'Urville, Voyage au pôle sud, vol. 4, September 1838",
+          "source": "d4",
+          "coordSource": "wikidata",
+          "note": "The book says the ships passed 2 to 3 miles off the north coast; the point is set there from the island's position"
         },
         {
           "lon": -151.59,
@@ -2128,12 +2347,52 @@
           "source": "log"
         },
         {
+          "lon": -151.736,
+          "lat": -16.498,
+          "basis": "gazetteer",
+          "place": "Bora Bora",
+          "date": "1838-09-17",
+          "ref": "Dumont d'Urville, Voyage au pôle sud, vol. 4, September 1838",
+          "source": "d4",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -152.25,
+          "lat": -16.417,
+          "basis": "gazetteer",
+          "place": "Maupiti",
+          "date": "1838-09-17",
+          "ref": "Dumont d'Urville, Voyage au pôle sud, vol. 4, September 1838",
+          "source": "d4",
+          "coordSource": "wikidata"
+        },
+        {
           "lon": -153.76,
           "lat": -16.58,
           "basis": "logged",
           "date": "1838-09-18",
           "ref": "Noon position in the transcribed log",
           "source": "log"
+        },
+        {
+          "lon": -153.95,
+          "lat": -16.8,
+          "basis": "gazetteer",
+          "place": "Maupihaa",
+          "date": "1838-09-18",
+          "ref": "Dumont d'Urville, Voyage au pôle sud, vol. 4, September 1838",
+          "source": "d4",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -154.683,
+          "lat": -16.533,
+          "basis": "gazetteer",
+          "place": "Manuae",
+          "date": "1838-09-18",
+          "ref": "Dumont d'Urville, Voyage au pôle sud, vol. 4, September 1838",
+          "source": "d4",
+          "coordSource": "wikidata"
         },
         {
           "lon": -156.06,
@@ -2168,12 +2427,67 @@
           "source": "log"
         },
         {
+          "lon": -168.152,
+          "lat": -14.547,
+          "basis": "gazetteer",
+          "place": "Rose Atoll",
+          "date": "1838-09-23",
+          "ref": "Dumont d'Urville, Voyage au pôle sud, vol. 4, September 1838",
+          "source": "d4",
+          "coordSource": "wikidata"
+        },
+        {
           "lon": -168.75,
           "lat": -14.44,
           "basis": "logged",
           "date": "1838-09-24",
           "ref": "Noon position in the transcribed log",
           "source": "log"
+        },
+        {
+          "lon": -169.617,
+          "lat": -14.167,
+          "basis": "gazetteer",
+          "place": "Ofu-Olosega",
+          "date": "1838-09-24",
+          "ref": "Dumont d'Urville, Voyage au pôle sud, vol. 4, September 1838",
+          "source": "d4",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -170.787,
+          "lat": -14.388,
+          "basis": "shaping"
+        },
+        {
+          "lon": -170.843,
+          "lat": -14.326,
+          "basis": "gazetteer",
+          "place": "Tutuila",
+          "date": "1838-09-24",
+          "ref": "Dumont d'Urville, Voyage au pôle sud, vol. 4, September 1838",
+          "source": "d4",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -171.512,
+          "lat": -13.912,
+          "basis": "shaping"
+        },
+        {
+          "lon": -171.612,
+          "lat": -13.838,
+          "basis": "shaping"
+        },
+        {
+          "lon": -171.712,
+          "lat": -13.812,
+          "basis": "shaping"
+        },
+        {
+          "lon": -171.787,
+          "lat": -13.787,
+          "basis": "shaping"
         },
         {
           "lon": -171.812,
@@ -2190,41 +2504,13 @@
           "lat": -13.833,
           "basis": "gazetteer",
           "place": "Apia",
-          "date": "1838-09-27",
+          "date": "1838-09-25",
           "ref": "French expedition of 1837–40 (French Wikipedia), 1838-09-27",
           "coordSource": "wikidata"
         },
         {
           "lon": -171.862,
           "lat": -13.763,
-          "basis": "shaping"
-        },
-        {
-          "lon": -172.262,
-          "lat": -13.487,
-          "basis": "shaping"
-        },
-        {
-          "lon": -172.287,
-          "lat": -13.487,
-          "basis": "shaping"
-        },
-        {
-          "lon": -172.33,
-          "lat": -13.55,
-          "basis": "logged",
-          "date": "1838-09-27",
-          "ref": "Noon position in the transcribed log",
-          "source": "log"
-        },
-        {
-          "lon": -172.287,
-          "lat": -13.487,
-          "basis": "shaping"
-        },
-        {
-          "lon": -172.262,
-          "lat": -13.487,
           "basis": "shaping"
         },
         {
@@ -2236,9 +2522,15 @@
           "source": "log"
         },
         {
-          "lon": -172.087,
-          "lat": -13.862,
-          "basis": "shaping"
+          "lon": -172.19,
+          "lat": -13.817,
+          "basis": "derived",
+          "place": "Apolima Strait",
+          "date": "1838-10-02",
+          "ref": "Dumont d'Urville, Voyage au pôle sud, vol. 4, October 1838",
+          "source": "d4",
+          "coordSource": "wikidata",
+          "note": "The book says the ships passed in the strait just west of Apolima; the point is set there from the island's position"
         },
         {
           "lon": -172.24,
@@ -2266,7 +2558,7 @@
           "lat": -18.651,
           "basis": "gazetteer",
           "place": "Vava'u",
-          "date": "1838-10-06",
+          "date": "1838-10-05",
           "ref": "French expedition of 1837–40 (French Wikipedia), 1838-10-06",
           "coordSource": "wikidata"
         },
@@ -2289,12 +2581,33 @@
           "source": "log"
         },
         {
+          "lon": -174.367,
+          "lat": -19.833,
+          "basis": "gazetteer",
+          "place": "Lifuka",
+          "date": "1838-10-11",
+          "ref": "Dumont d'Urville, Voyage au pôle sud, vol. 4, October 1838",
+          "source": "d4",
+          "coordSource": "wikidata"
+        },
+        {
           "lon": -174.42,
           "lat": -19.77,
           "basis": "logged",
           "date": "1838-10-12",
           "ref": "Noon position in the transcribed log",
           "source": "log"
+        },
+        {
+          "lon": -175.067,
+          "lat": -19.82,
+          "basis": "derived",
+          "place": "Tofua",
+          "date": "1838-10-12",
+          "ref": "Dumont d'Urville, Voyage au pôle sud, vol. 4, October 1838",
+          "source": "d4",
+          "coordSource": "wikidata",
+          "note": "The book says the ships passed close along the south side; the point is set there from the island's position"
         },
         {
           "lon": -175.91,
@@ -2305,9 +2618,24 @@
           "source": "log"
         },
         {
-          "lon": 179.188,
-          "lat": -18.062,
-          "basis": "shaping"
+          "lon": -178.417,
+          "lat": -19.15,
+          "basis": "gazetteer",
+          "place": "Ogea Levu",
+          "date": "1838-10-14",
+          "ref": "Dumont d'Urville, Voyage au pôle sud, vol. 4, October 1838",
+          "source": "d4",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -178.783,
+          "lat": -18.217,
+          "basis": "gazetteer",
+          "place": "Lakeba",
+          "date": "1838-10-14",
+          "ref": "Dumont d'Urville, Voyage au pôle sud, vol. 4, October 1838",
+          "source": "d4",
+          "coordSource": "wikidata"
         },
         {
           "lon": 179.02,
@@ -2318,8 +2646,13 @@
           "source": "log"
         },
         {
-          "lon": 178.84,
-          "lat": -17.684,
+          "lon": 178.638,
+          "lat": -17.963,
+          "basis": "shaping"
+        },
+        {
+          "lon": 178.615,
+          "lat": -17.972,
           "basis": "gazetteer",
           "place": "Fiji",
           "date": "1838-10-17",
@@ -2329,12 +2662,62 @@
           "stop": true
         },
         {
+          "lon": 178.638,
+          "lat": -17.937,
+          "basis": "shaping"
+        },
+        {
+          "lon": 178.688,
+          "lat": -17.888,
+          "basis": "shaping"
+        },
+        {
+          "lon": 178.837,
+          "lat": -17.737,
+          "basis": "shaping"
+        },
+        {
+          "lon": 178.837,
+          "lat": -17.713,
+          "basis": "shaping"
+        },
+        {
+          "lon": 178.84,
+          "lat": -17.684,
+          "basis": "gazetteer",
+          "place": "Levuka",
+          "date": "1838-10-20",
+          "ref": "Dumont d'Urville, Voyage au pôle sud, vol. 4, October 1838",
+          "source": "d4",
+          "coordSource": "wikidata"
+        },
+        {
           "lon": 178.88,
           "lat": -17.46,
           "basis": "logged",
           "date": "1838-10-25",
           "ref": "Noon position in the transcribed log",
           "source": "log"
+        },
+        {
+          "lon": 178.587,
+          "lat": -16.812,
+          "basis": "shaping"
+        },
+        {
+          "lon": 178.601,
+          "lat": -16.776,
+          "basis": "gazetteer",
+          "place": "Bua, Vanua Levu",
+          "date": "1838-10-26",
+          "ref": "Dumont d'Urville, Voyage au pôle sud, vol. 4, October 1838",
+          "source": "d4",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 178.587,
+          "lat": -16.812,
+          "basis": "shaping"
         },
         {
           "lon": 178.46,
@@ -2377,12 +2760,32 @@
           "source": "log"
         },
         {
+          "lon": 168.038,
+          "lat": -14.464,
+          "basis": "gazetteer",
+          "place": "Mere Lava",
+          "date": "1838-11-04",
+          "ref": "Dumont d'Urville, Voyage au pôle sud, vol. 5, November 1838",
+          "source": "d5",
+          "coordSource": "wikidata"
+        },
+        {
           "lon": 167.72,
           "lat": -13.72,
           "basis": "logged",
           "date": "1838-11-04",
           "ref": "Noon position in the transcribed log",
           "source": "log"
+        },
+        {
+          "lon": 166.967,
+          "lat": -11.617,
+          "basis": "gazetteer",
+          "place": "Vanikoro",
+          "date": "1838-11-07",
+          "ref": "Dumont d'Urville, Voyage au pôle sud, vol. 5, November 1838",
+          "source": "d5",
+          "coordSource": "wikidata"
         },
         {
           "lon": 166.15,
@@ -2399,6 +2802,16 @@
           "date": "1838-11-08",
           "ref": "Noon position in the transcribed log",
           "source": "log"
+        },
+        {
+          "lon": 165.8,
+          "lat": -10.383,
+          "basis": "gazetteer",
+          "place": "Tinakula",
+          "date": "1838-11-09",
+          "ref": "Dumont d'Urville, Voyage au pôle sud, vol. 5, November 1838",
+          "source": "d5",
+          "coordSource": "wikidata"
         },
         {
           "lon": 165.68,
@@ -2433,14 +2846,14 @@
           "source": "log"
         },
         {
-          "lon": 162.188,
-          "lat": -10.513,
-          "basis": "shaping"
-        },
-        {
-          "lon": 162.138,
-          "lat": -10.437,
-          "basis": "shaping"
+          "lon": 162.464,
+          "lat": -10.828,
+          "basis": "gazetteer",
+          "place": "Santa Ana, Solomon Islands",
+          "date": "1838-11-13",
+          "ref": "Dumont d'Urville, Voyage au pôle sud, vol. 5, November 1838",
+          "source": "d5",
+          "coordSource": "wikidata"
         },
         {
           "lon": 161.67,
@@ -2467,37 +2880,33 @@
           "source": "log"
         },
         {
-          "lon": 159.188,
-          "lat": -8.287,
+          "lon": 159.587,
+          "lat": -8.513,
           "basis": "shaping"
         },
         {
-          "lon": 158.988,
-          "lat": -8.088,
+          "lon": 159.563,
+          "lat": -8.487,
           "basis": "shaping"
         },
         {
-          "lon": 158.988,
-          "lat": -8.062,
+          "lon": 159.563,
+          "lat": -8.463,
           "basis": "shaping"
         },
         {
-          "lon": 159.017,
-          "lat": -8,
+          "lon": 159.583,
+          "lat": -8.45,
           "basis": "gazetteer",
-          "place": "Santa Isabel",
-          "date": "1838-11-20",
-          "ref": "French expedition of 1837–40 (French Wikipedia), 1838-11-20",
+          "place": "Astrolabe Harbour, San Jorge",
+          "date": "1838-11-18",
+          "ref": "Dumont d'Urville, Voyage au pôle sud, vol. 5, November 1838",
+          "source": "d5",
           "coordSource": "wikidata"
         },
         {
-          "lon": 158.988,
-          "lat": -8.062,
-          "basis": "shaping"
-        },
-        {
-          "lon": 159.038,
-          "lat": -8.187,
+          "lon": 159.563,
+          "lat": -8.463,
           "basis": "shaping"
         },
         {
@@ -2531,6 +2940,26 @@
           "date": "1838-12-06",
           "ref": "Noon position in the transcribed log",
           "source": "log"
+        },
+        {
+          "lon": 154.663,
+          "lat": -5.013,
+          "basis": "shaping"
+        },
+        {
+          "lon": 154.638,
+          "lat": -5.013,
+          "basis": "shaping"
+        },
+        {
+          "lon": 154.604,
+          "lat": -5.01,
+          "basis": "gazetteer",
+          "place": "Buka",
+          "date": "1838-12-06",
+          "ref": "Dumont d'Urville, Voyage au pôle sud, vol. 5, December 1838",
+          "source": "d5",
+          "coordSource": "wikidata"
         },
         {
           "lon": 154.11,
@@ -2726,6 +3155,21 @@
           "source": "log"
         },
         {
+          "lon": 138.117,
+          "lat": 9.533,
+          "basis": "gazetteer",
+          "place": "Yap",
+          "date": "1839-01-13",
+          "ref": "Dumont d'Urville, Voyage au pôle sud, vol. 5, January 1839",
+          "source": "d5",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 138.087,
+          "lat": 9.537,
+          "basis": "shaping"
+        },
+        {
           "lon": 136.56,
           "lat": 8.33,
           "basis": "logged",
@@ -2740,6 +3184,16 @@
           "date": "1839-01-15",
           "ref": "Noon position in the transcribed log",
           "source": "log"
+        },
+        {
+          "lon": 134.25,
+          "lat": 7.013,
+          "basis": "gazetteer",
+          "place": "Peleliu",
+          "date": "1839-01-15",
+          "ref": "Dumont d'Urville, Voyage au pôle sud, vol. 5, January 1839",
+          "source": "d5",
+          "coordSource": "wikidata"
         },
         {
           "lon": 132.46,
@@ -2824,6 +3278,16 @@
           "source": "log"
         },
         {
+          "lon": 125.422,
+          "lat": 5.412,
+          "basis": "gazetteer",
+          "place": "Sarangani Channel",
+          "date": "1839-01-25",
+          "ref": "Dumont d'Urville, Voyage au pôle sud, vol. 5, January 1839",
+          "source": "d5",
+          "coordSource": "wikidata"
+        },
+        {
           "lon": 125.1,
           "lat": 5.02,
           "basis": "logged",
@@ -2840,9 +3304,14 @@
           "source": "log"
         },
         {
-          "lon": 125.663,
-          "lat": 3.412,
-          "basis": "shaping"
+          "lon": 125.523,
+          "lat": 3.168,
+          "basis": "gazetteer",
+          "place": "Kahakitang",
+          "date": "1839-01-27",
+          "ref": "Dumont d'Urville, Voyage au pôle sud, vol. 5, January 1839",
+          "source": "d5",
+          "coordSource": "wikidata"
         },
         {
           "lon": 125.43,
@@ -2970,6 +3439,16 @@
           "date": "1839-02-20",
           "ref": "Noon position in the transcribed log",
           "source": "log"
+        },
+        {
+          "lon": 129.903,
+          "lat": -4.518,
+          "basis": "gazetteer",
+          "place": "Banda Neira",
+          "date": "1839-02-21",
+          "ref": "Dumont d'Urville, Voyage au pôle sud, vol. 6, February 1839",
+          "source": "d6",
+          "coordSource": "wikidata"
         },
         {
           "lon": 129.88,
@@ -3243,6 +3722,16 @@
           "source": "log"
         },
         {
+          "lon": 132.153,
+          "lat": -11.361,
+          "basis": "gazetteer",
+          "place": "Port Essington",
+          "date": "1839-04-06",
+          "ref": "Dumont d'Urville, Voyage au pôle sud, vol. 6, April 1839",
+          "source": "d6",
+          "coordSource": "wikidata"
+        },
+        {
           "lon": 132.16,
           "lat": -10.22,
           "basis": "logged",
@@ -3291,6 +3780,16 @@
           "source": "log"
         },
         {
+          "lon": 134.236,
+          "lat": -5.759,
+          "basis": "gazetteer",
+          "place": "Dobo, Aru Islands",
+          "date": "1839-04-17",
+          "ref": "Dumont d'Urville, Voyage au pôle sud, vol. 6, April 1839",
+          "source": "d6",
+          "coordSource": "wikidata"
+        },
+        {
           "lon": 134.19,
           "lat": -5.73,
           "basis": "logged",
@@ -3321,44 +3820,6 @@
           "date": "1839-04-24",
           "ref": "Noon position in the transcribed log",
           "source": "log"
-        },
-        {
-          "lon": 133.138,
-          "lat": -4.138,
-          "basis": "shaping"
-        },
-        {
-          "lon": 132.988,
-          "lat": -4.138,
-          "basis": "shaping"
-        },
-        {
-          "lon": 132.738,
-          "lat": -3.888,
-          "basis": "shaping"
-        },
-        {
-          "lon": 132.74,
-          "lat": -3.78,
-          "basis": "logged",
-          "date": "1839-04-30",
-          "ref": "Noon position in the transcribed log",
-          "source": "log"
-        },
-        {
-          "lon": 132.813,
-          "lat": -3.963,
-          "basis": "shaping"
-        },
-        {
-          "lon": 132.988,
-          "lat": -4.138,
-          "basis": "shaping"
-        },
-        {
-          "lon": 133.413,
-          "lat": -4.062,
-          "basis": "shaping"
         },
         {
           "lon": 133.66,
@@ -3412,11 +3873,6 @@
         },
         {
           "lon": 130.663,
-          "lat": -3.362,
-          "basis": "shaping"
-        },
-        {
-          "lon": 130.637,
           "lat": -3.362,
           "basis": "shaping"
         },
@@ -3924,13 +4380,38 @@
           "source": "log"
         },
         {
-          "lon": 121.087,
+          "lon": 121.063,
           "lat": 6.112,
           "basis": "shaping"
         },
         {
-          "lon": 121.087,
-          "lat": 6.138,
+          "lon": 121.038,
+          "lat": 6.112,
+          "basis": "shaping"
+        },
+        {
+          "lon": 121.012,
+          "lat": 6.088,
+          "basis": "shaping"
+        },
+        {
+          "lon": 121,
+          "lat": 6.05,
+          "basis": "gazetteer",
+          "place": "Jolo",
+          "date": "1839-07-22",
+          "ref": "Dumont d'Urville, Voyage au pôle sud, vol. 7, July 1839",
+          "source": "d7",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 120.988,
+          "lat": 6.088,
+          "basis": "shaping"
+        },
+        {
+          "lon": 121.063,
+          "lat": 6.162,
           "basis": "shaping"
         },
         {
@@ -3958,14 +4439,19 @@
           "source": "log"
         },
         {
-          "lon": 121.988,
-          "lat": 6.912,
-          "basis": "shaping"
-        },
-        {
           "lon": 122.038,
           "lat": 6.888,
           "basis": "shaping"
+        },
+        {
+          "lon": 122.076,
+          "lat": 6.904,
+          "basis": "gazetteer",
+          "place": "Zamboanga",
+          "date": "1839-07-28",
+          "ref": "Dumont d'Urville, Voyage au pôle sud, vol. 7, July 1839",
+          "source": "d7",
+          "coordSource": "wikidata"
         },
         {
           "lon": 122.4,
@@ -4271,18 +4757,18 @@
           "source": "log"
         },
         {
-          "lon": 110.438,
-          "lat": -6.937,
-          "basis": "shaping"
+          "lon": 110.422,
+          "lat": -6.99,
+          "basis": "gazetteer",
+          "place": "Semarang",
+          "date": "1839-09-24",
+          "ref": "Dumont d'Urville, Voyage au pôle sud, vol. 8, September 1839",
+          "source": "d8",
+          "coordSource": "wikidata"
         },
         {
-          "lon": 110.413,
-          "lat": -6.912,
-          "basis": "shaping"
-        },
-        {
-          "lon": 110.212,
-          "lat": -6.862,
+          "lon": 110.363,
+          "lat": -6.888,
           "basis": "shaping"
         },
         {
@@ -4347,16 +4833,6 @@
           "coordSource": "wikidata"
         },
         {
-          "lon": 106.813,
-          "lat": -6.088,
-          "basis": "shaping"
-        },
-        {
-          "lon": 106.788,
-          "lat": -6.062,
-          "basis": "shaping"
-        },
-        {
           "lon": 106.762,
           "lat": -6.037,
           "basis": "shaping"
@@ -4380,12 +4856,27 @@
           "basis": "shaping"
         },
         {
+          "lon": 105.637,
+          "lat": -5.787,
+          "basis": "shaping"
+        },
+        {
           "lon": 105.64,
           "lat": -5.77,
           "basis": "logged",
           "date": "1839-10-10",
           "ref": "Noon position in the transcribed log",
           "source": "log"
+        },
+        {
+          "lon": 105.597,
+          "lat": -5.82,
+          "basis": "gazetteer",
+          "place": "Rajabasa, Lampung Bay",
+          "date": "1839-10-10",
+          "ref": "Dumont d'Urville, Voyage au pôle sud, vol. 8, October 1839",
+          "source": "d8",
+          "coordSource": "wikidata"
         },
         {
           "lon": 104.55,
@@ -5343,11 +5834,6 @@
           "coordSource": "wikidata"
         },
         {
-          "lon": 166.063,
-          "lat": -50.662,
-          "basis": "shaping"
-        },
-        {
           "lon": 166.038,
           "lat": -50.637,
           "basis": "shaping"
@@ -5505,6 +5991,11 @@
           "basis": "shaping"
         },
         {
+          "lon": 172.962,
+          "lat": -43.837,
+          "basis": "shaping"
+        },
+        {
           "lon": 172.968,
           "lat": -43.804,
           "basis": "gazetteer",
@@ -5514,11 +6005,6 @@
           "ref": "French expedition of 1837–40 (French Wikipedia), 1840-04-10",
           "coordSource": "wikidata",
           "stop": true
-        },
-        {
-          "lon": 173.087,
-          "lat": -43.887,
-          "basis": "shaping"
         },
         {
           "lon": 173.188,
@@ -5537,11 +6023,6 @@
           "date": "1840-04-20",
           "ref": "Noon position in the transcribed log",
           "source": "log"
-        },
-        {
-          "lon": 173.712,
-          "lat": -42.462,
-          "basis": "shaping"
         },
         {
           "lon": 173.813,
@@ -5575,8 +6056,38 @@
           "source": "log"
         },
         {
-          "lon": 178.587,
-          "lat": -38.337,
+          "lon": 178.013,
+          "lat": -39.137,
+          "basis": "shaping"
+        },
+        {
+          "lon": 178.013,
+          "lat": -38.737,
+          "basis": "shaping"
+        },
+        {
+          "lon": 178.013,
+          "lat": -38.712,
+          "basis": "shaping"
+        },
+        {
+          "lon": 177.991,
+          "lat": -38.716,
+          "basis": "gazetteer",
+          "place": "Poverty Bay",
+          "date": "1840-04-23",
+          "ref": "Dumont d'Urville, Voyage au pôle sud, vol. 9, April 1840",
+          "source": "d9",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 178.163,
+          "lat": -38.687,
+          "basis": "shaping"
+        },
+        {
+          "lon": 178.663,
+          "lat": -38.187,
           "basis": "shaping"
         },
         {
