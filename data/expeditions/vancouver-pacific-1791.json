@@ -1424,6 +1424,27 @@
           "source": "log"
         },
         {
+          "lon": -152.117,
+          "lat": -13.85,
+          "basis": "logged",
+          "date": "1792-02-01",
+          "ref": "Vancouver, Voyage, vol. 1, February 1792"
+        },
+        {
+          "lon": -150.75,
+          "lat": -4.583,
+          "basis": "logged",
+          "date": "1792-02-08",
+          "ref": "Vancouver, Voyage, vol. 1, February 1792"
+        },
+        {
+          "lon": -152.367,
+          "lat": 0,
+          "basis": "logged",
+          "date": "1792-02-12",
+          "ref": "Vancouver, Voyage, vol. 1, February 1792"
+        },
+        {
           "lon": -153.4,
           "lat": 1.37,
           "basis": "logged",
@@ -1701,6 +1722,13 @@
           "source": "log"
         },
         {
+          "lon": -142.6,
+          "lat": 35.417,
+          "basis": "logged",
+          "date": "1792-04-07",
+          "ref": "Vancouver, Voyage, vol. 2, April 1792"
+        },
+        {
           "lon": -124.5,
           "lat": 39.083,
           "basis": "logged",
@@ -1709,13 +1737,177 @@
           "source": "v2"
         },
         {
+          "lon": -124.15,
+          "lat": 40.05,
+          "basis": "logged",
+          "date": "1792-04-19",
+          "ref": "Vancouver, Voyage, vol. 2, April 1792"
+        },
+        {
+          "lon": -124.362,
+          "lat": 40.262,
+          "basis": "shaping"
+        },
+        {
+          "lon": -124.387,
+          "lat": 40.313,
+          "basis": "shaping"
+        },
+        {
+          "lon": -124.409,
+          "lat": 40.44,
+          "basis": "gazetteer",
+          "place": "Cape Mendocino",
+          "date": "1792-04-20",
+          "ref": "Vancouver, Voyage, vol. 2, April 1792",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -124.137,
+          "lat": 41.613,
+          "basis": "shaping"
+        },
+        {
+          "lon": -124.033,
+          "lat": 41.6,
+          "basis": "logged",
+          "date": "1792-04-23",
+          "ref": "Vancouver, Voyage, vol. 2, April 1792"
+        },
+        {
+          "lon": -124.187,
+          "lat": 41.662,
+          "basis": "shaping"
+        },
+        {
+          "lon": -124.262,
+          "lat": 41.787,
+          "basis": "shaping"
+        },
+        {
+          "lon": -124.412,
+          "lat": 42.162,
+          "basis": "shaping"
+        },
+        {
+          "lon": -124.437,
+          "lat": 42.313,
+          "basis": "shaping"
+        },
+        {
+          "lon": -124.462,
+          "lat": 42.363,
+          "basis": "shaping"
+        },
+        {
+          "lon": -124.462,
+          "lat": 42.613,
+          "basis": "shaping"
+        },
+        {
+          "lon": -124.267,
+          "lat": 42.633,
+          "basis": "logged",
+          "date": "1792-04-24",
+          "ref": "Vancouver, Voyage, vol. 2, April 1792"
+        },
+        {
+          "lon": -124.462,
+          "lat": 42.613,
+          "basis": "shaping"
+        },
+        {
+          "lon": -124.562,
+          "lat": 42.762,
+          "basis": "shaping"
+        },
+        {
           "lon": -124.587,
-          "lat": 43.637,
+          "lat": 42.813,
+          "basis": "shaping"
+        },
+        {
+          "lon": -124.564,
+          "lat": 42.837,
+          "basis": "gazetteer",
+          "place": "Cape Blanco (Cape Orford)",
+          "date": "1792-04-25",
+          "ref": "Vancouver, Voyage, vol. 2, April 1792",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -124.114,
+          "lat": 44.287,
+          "basis": "gazetteer",
+          "place": "Cape Perpetua",
+          "date": "1792-04-26",
+          "ref": "Vancouver, Voyage, vol. 2, April 1792",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -124.076,
+          "lat": 44.772,
+          "basis": "gazetteer",
+          "place": "Cape Foulweather",
+          "date": "1792-04-26",
+          "ref": "Vancouver, Voyage, vol. 2, April 1792",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -124.087,
+          "lat": 46.287,
+          "basis": "shaping"
+        },
+        {
+          "lon": -124.06,
+          "lat": 46.29,
+          "basis": "gazetteer",
+          "place": "Cape Disappointment",
+          "date": "1792-04-27",
+          "ref": "Vancouver, Voyage, vol. 2, April 1792",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -124.087,
+          "lat": 46.287,
+          "basis": "shaping"
+        },
+        {
+          "lon": -124.112,
+          "lat": 46.313,
+          "basis": "shaping"
+        },
+        {
+          "lon": -124.279,
+          "lat": 47.304,
+          "basis": "gazetteer",
+          "place": "Point Grenville",
+          "date": "1792-04-28",
+          "ref": "Vancouver, Voyage, vol. 2, April 1792",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -124.484,
+          "lat": 47.675,
+          "basis": "gazetteer",
+          "place": "Destruction Island",
+          "date": "1792-04-28",
+          "ref": "Vancouver, Voyage, vol. 2, April 1792",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -124.687,
+          "lat": 47.963,
           "basis": "shaping"
         },
         {
           "lon": -124.712,
-          "lat": 48.387,
+          "lat": 48.012,
+          "basis": "shaping"
+        },
+        {
+          "lon": -124.737,
+          "lat": 48.363,
           "basis": "shaping"
         },
         {
@@ -1969,9 +2161,35 @@
           "basis": "shaping"
         },
         {
-          "lon": -122.062,
-          "lat": 36.463,
+          "lon": -121.962,
+          "lat": 36.563,
           "basis": "shaping"
+        },
+        {
+          "lon": -121.937,
+          "lat": 36.388,
+          "basis": "shaping"
+        },
+        {
+          "lon": -120.767,
+          "lat": 32.5,
+          "basis": "logged",
+          "date": "1793-01-18",
+          "ref": "Vancouver, Voyage, vol. 3, January 1793"
+        },
+        {
+          "lon": -124.767,
+          "lat": 24.833,
+          "basis": "logged",
+          "date": "1793-01-24",
+          "ref": "Vancouver, Voyage, vol. 3, January 1793"
+        },
+        {
+          "lon": -124.617,
+          "lat": 22.167,
+          "basis": "logged",
+          "date": "1793-01-25",
+          "ref": "Vancouver, Voyage, vol. 3, January 1793"
         },
         {
           "lon": -125.5,
@@ -1981,8 +2199,22 @@
           "source": "v3"
         },
         {
-          "lon": -155.712,
-          "lat": 18.938,
+          "lon": -132.3,
+          "lat": 19.9,
+          "basis": "logged",
+          "date": "1793-01-31",
+          "ref": "Vancouver, Voyage, vol. 3, January 1793"
+        },
+        {
+          "lon": -135.967,
+          "lat": 19.883,
+          "basis": "logged",
+          "date": "1793-02-03",
+          "ref": "Vancouver, Voyage, vol. 3, February 1793"
+        },
+        {
+          "lon": -155.762,
+          "lat": 18.963,
           "basis": "shaping"
         },
         {
@@ -2110,8 +2342,22 @@
           "coordSource": "wikidata"
         },
         {
-          "lon": -126.587,
-          "lat": 49.463,
+          "lon": -140,
+          "lat": 45,
+          "basis": "logged",
+          "date": "1793-05-10",
+          "ref": "Vancouver, Voyage, vol. 3, May 1793"
+        },
+        {
+          "lon": -129,
+          "lat": 45.083,
+          "basis": "logged",
+          "date": "1793-05-14",
+          "ref": "Vancouver, Voyage, vol. 3, May 1793"
+        },
+        {
+          "lon": -126.612,
+          "lat": 49.637,
           "basis": "shaping"
         },
         {
@@ -2342,37 +2588,33 @@
           "coordSource": "wikidata"
         },
         {
-          "lon": -133.612,
-          "lat": 56.338,
+          "lon": -133.912,
+          "lat": 55.762,
           "basis": "shaping"
         },
         {
-          "lon": -133.587,
-          "lat": 56.363,
-          "basis": "shaping"
+          "lon": -134.3,
+          "lat": 54.233,
+          "basis": "logged",
+          "date": "1793-09-24",
+          "ref": "Vancouver, Voyage, vol. 4, September 1793"
         },
         {
-          "lon": -133.062,
-          "lat": 56.363,
-          "basis": "shaping"
+          "lon": -132.633,
+          "lat": 53,
+          "basis": "logged",
+          "date": "1793-09-25",
+          "ref": "Vancouver, Voyage, vol. 4, September 1793"
         },
         {
-          "lon": -132.037,
-          "lat": 55.387,
-          "basis": "shaping"
+          "lon": -129.517,
+          "lat": 50.75,
+          "basis": "logged",
+          "date": "1793-09-29",
+          "ref": "Vancouver, Voyage, vol. 4, September 1793"
         },
         {
-          "lon": -130.488,
-          "lat": 53.488,
-          "basis": "shaping"
-        },
-        {
-          "lon": -128.262,
-          "lat": 50.588,
-          "basis": "shaping"
-        },
-        {
-          "lon": -127.837,
+          "lon": -127.762,
           "lat": 50.088,
           "basis": "shaping"
         },
@@ -2382,12 +2624,7 @@
           "basis": "shaping"
         },
         {
-          "lon": -126.987,
-          "lat": 49.838,
-          "basis": "shaping"
-        },
-        {
-          "lon": -126.912,
+          "lon": -126.862,
           "lat": 49.887,
           "basis": "shaping"
         },
@@ -2417,8 +2654,22 @@
           "basis": "shaping"
         },
         {
-          "lon": -124.362,
-          "lat": 40.262,
+          "lon": -124.409,
+          "lat": 40.44,
+          "basis": "gazetteer",
+          "place": "Cape Mendocino",
+          "date": "1793-10-17",
+          "ref": "Vancouver, Voyage, vol. 4, October 1793",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -124.412,
+          "lat": 40.412,
+          "basis": "shaping"
+        },
+        {
+          "lon": -124.387,
+          "lat": 40.313,
           "basis": "shaping"
         },
         {
@@ -2427,9 +2678,13 @@
           "basis": "shaping"
         },
         {
-          "lon": -122.987,
-          "lat": 37.963,
-          "basis": "shaping"
+          "lon": -123.02,
+          "lat": 37.997,
+          "basis": "gazetteer",
+          "place": "Point Reyes",
+          "date": "1793-10-19",
+          "ref": "Vancouver, Voyage, vol. 4, October 1793",
+          "coordSource": "wikidata"
         },
         {
           "lon": -122.512,
@@ -2542,6 +2797,11 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": -119.662,
+          "lat": 34.388,
+          "basis": "shaping"
+        },
+        {
           "lon": -117.237,
           "lat": 32.638,
           "basis": "shaping"
@@ -2553,7 +2813,7 @@
         },
         {
           "lon": -117.162,
-          "lat": 32.688,
+          "lat": 32.662,
           "basis": "shaping"
         },
         {
@@ -2951,48 +3211,47 @@
           "stop": true
         },
         {
-          "lon": -133.537,
-          "lat": 55.662,
+          "lon": -134.033,
+          "lat": 55.483,
+          "basis": "logged",
+          "date": "1794-08-24",
+          "ref": "Vancouver, Voyage, vol. 6, August 1794"
+        },
+        {
+          "lon": -132.637,
+          "lat": 54.588,
           "basis": "shaping"
         },
         {
-          "lon": -133.287,
-          "lat": 55.563,
+          "lon": -131.637,
+          "lat": 54.113,
           "basis": "shaping"
         },
         {
-          "lon": -133.137,
-          "lat": 55.313,
-          "basis": "shaping"
+          "lon": -129.417,
+          "lat": 50.35,
+          "basis": "logged",
+          "date": "1794-09-01",
+          "ref": "Vancouver, Voyage, vol. 6, September 1794"
         },
         {
-          "lon": -128.337,
-          "lat": 51.063,
-          "basis": "shaping"
-        },
-        {
-          "lon": -128.387,
-          "lat": 50.713,
-          "basis": "shaping"
-        },
-        {
-          "lon": -127.837,
-          "lat": 50.088,
-          "basis": "shaping"
-        },
-        {
-          "lon": -127.012,
+          "lon": -126.987,
           "lat": 49.838,
           "basis": "shaping"
         },
         {
-          "lon": -126.862,
+          "lon": -126.912,
           "lat": 49.887,
           "basis": "shaping"
         },
         {
-          "lon": -126.712,
-          "lat": 49.863,
+          "lon": -126.812,
+          "lat": 49.887,
+          "basis": "shaping"
+        },
+        {
+          "lon": -126.687,
+          "lat": 49.838,
           "basis": "shaping"
         },
         {
@@ -3045,7 +3304,7 @@
     {
       "id": "home",
       "mode": "sea",
-      "certainty": "approximate",
+      "certainty": "documented",
       "source": "wpv",
       "waypoints": [
         {
@@ -3830,6 +4089,11 @@
           "basis": "shaping"
         },
         {
+          "lon": -71.612,
+          "lat": -33.012,
+          "basis": "shaping"
+        },
+        {
           "lon": -71.62,
           "lat": -33.046,
           "basis": "gazetteer",
@@ -4230,6 +4494,24 @@
           "ref": "Vancouver Expedition, 1795",
           "source": "wpv",
           "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "home-atlantic",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "wpv",
+      "waypoints": [
+        {
+          "lon": -5.715,
+          "lat": -15.965,
+          "basis": "gazetteer",
+          "place": "Saint Helena",
+          "date": "1795-07-03",
+          "ref": "Vancouver Expedition, 1795",
+          "source": "wpv",
+          "coordSource": "wikidata"
         },
         {
           "lon": -5.738,
@@ -4258,12 +4540,29 @@
           "source": "v6"
         },
         {
-          "lon": -9.488,
+          "lon": -20.217,
+          "lat": 51.033,
+          "basis": "logged",
+          "date": "1795-09-08",
+          "ref": "Vancouver, Voyage, vol. 6, September 1795"
+        },
+        {
+          "lon": -9.838,
+          "lat": 52.563,
+          "basis": "shaping"
+        },
+        {
+          "lon": -9.738,
+          "lat": 52.563,
+          "basis": "shaping"
+        },
+        {
+          "lon": -9.463,
           "lat": 52.613,
           "basis": "shaping"
         },
         {
-          "lon": -9.287,
+          "lon": -9.312,
           "lat": 52.613,
           "basis": "shaping"
         },
