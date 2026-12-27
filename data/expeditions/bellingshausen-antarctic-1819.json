@@ -144,28 +144,56 @@
           "coordSource": "wikidata"
         },
         {
-          "lon": 21.512,
-          "lat": 58.838,
+          "lon": 22.188,
+          "lat": 58.887,
           "basis": "shaping"
         },
         {
-          "lon": 17.887,
-          "lat": 57.613,
+          "lon": 18.238,
+          "lat": 56.912,
           "basis": "shaping"
         },
         {
-          "lon": 16.512,
-          "lat": 56.238,
+          "lon": 15.188,
+          "lat": 55.32,
+          "basis": "gazetteer",
+          "place": "Christiansø",
+          "date": "1819-07-10",
+          "ref": "Bellingshausen, Двукратные изыскания (Wikisource text), 1819-07-10 (Julian)",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 14.813,
+          "lat": 55.313,
           "basis": "shaping"
         },
         {
-          "lon": 14.063,
-          "lat": 55.363,
+          "lon": 14.787,
+          "lat": 55.313,
+          "basis": "shaping"
+        },
+        {
+          "lon": 14.773,
+          "lat": 55.298,
+          "basis": "gazetteer",
+          "place": "Hammer Odde, north end of Bornholm",
+          "date": "1819-07-10",
+          "ref": "Bellingshausen, Двукратные изыскания (Wikisource text), 1819-07-10 (Julian)",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 14.537,
+          "lat": 55.313,
           "basis": "shaping"
         },
         {
           "lon": 13.238,
           "lat": 55.313,
+          "basis": "shaping"
+        },
+        {
+          "lon": 12.912,
+          "lat": 55.363,
           "basis": "shaping"
         },
         {
@@ -618,12 +646,26 @@
           "source": "bookws"
         },
         {
+          "lon": -44.733,
+          "lat": -35.067,
+          "basis": "logged",
+          "date": "1819-11-28",
+          "ref": "Bellingshausen, Двукратные изыскания (Wikisource text), 1819-11-28 (Julian)"
+        },
+        {
           "lon": -43.809,
           "lat": -35.769,
           "basis": "logged",
           "date": "1819-11-29",
           "ref": "Bellingshausen, Двукратные изыскания (Wikisource text), position for 1819-11-29 (Julian)",
           "source": "bookws"
+        },
+        {
+          "lon": -42.25,
+          "lat": -36.167,
+          "basis": "logged",
+          "date": "1819-12-01",
+          "ref": "Bellingshausen, Двукратные изыскания (Wikisource text), 1819-12-01 (Julian)"
         },
         {
           "lon": -42.01,
@@ -648,6 +690,20 @@
           "date": "1819-12-03",
           "ref": "Bellingshausen, Двукратные изыскания (Wikisource text), position for 1819-12-03 (Julian)",
           "source": "bookws"
+        },
+        {
+          "lon": -41.917,
+          "lat": -41.515,
+          "basis": "logged",
+          "date": "1819-12-04",
+          "ref": "Bellingshausen, Двукратные изыскания (Wikisource text), 1819-12-04 (Julian)"
+        },
+        {
+          "lon": -41.191,
+          "lat": -42.681,
+          "basis": "logged",
+          "date": "1819-12-05",
+          "ref": "Bellingshausen, Двукратные изыскания (Wikisource text), 1819-12-05 (Julian)"
         },
         {
           "lon": -41.28,
@@ -706,6 +762,14 @@
           "source": "bookws"
         },
         {
+          "lon": -38.367,
+          "lat": -54.067,
+          "basis": "logged",
+          "date": "1819-12-15",
+          "ref": "Bellingshausen, Двукратные изыскания (Wikisource text), position for 1819-12-15 (Julian)",
+          "source": "bookws"
+        },
+        {
           "lon": -37.083,
           "lat": -54.483,
           "basis": "gazetteer",
@@ -716,12 +780,29 @@
           "coordSource": "wikidata"
         },
         {
-          "lon": -38.367,
-          "lat": -54.067,
+          "lon": -36.751,
+          "lat": -54.633,
+          "basis": "gazetteer",
+          "place": "Pickersgill Islands",
+          "date": "1819-12-16",
+          "ref": "Bellingshausen, Двукратные изыскания (Wikisource text), 1819-12-16 (Julian)",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -36.117,
+          "lat": -54.883,
+          "basis": "gazetteer",
+          "place": "Cape Disappointment, South Georgia",
+          "date": "1819-12-17",
+          "ref": "Bellingshausen, Двукратные изыскания (Wikisource text), 1819-12-17 (Julian)",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -35.267,
+          "lat": -54.967,
           "basis": "logged",
-          "date": "1819-12-15",
-          "ref": "Bellingshausen, Двукратные изыскания (Wikisource text), position for 1819-12-15 (Julian)",
-          "source": "bookws"
+          "date": "1819-12-17",
+          "ref": "Bellingshausen, Двукратные изыскания (Wikisource text), 1819-12-17 (Julian)"
         },
         {
           "lon": -32.95,
@@ -740,11 +821,26 @@
           "source": "bookws"
         },
         {
+          "lon": -32.25,
+          "lat": -56.067,
+          "basis": "logged",
+          "date": "1819-12-20",
+          "ref": "Bellingshausen, Двукратные изыскания (Wikisource text), 1819-12-20 (Julian)"
+        },
+        {
           "lon": -28.017,
           "lat": -56.717,
           "basis": "logged",
           "date": "1819-12-22",
           "ref": "Bellingshausen, Двукратные изыскания (Wikisource text), position for 1819-12-22 (Julian)",
+          "source": "bookws"
+        },
+        {
+          "lon": -27.698,
+          "lat": -56.738,
+          "basis": "logged",
+          "date": "1819-12-23",
+          "ref": "Bellingshausen, Двукратные изыскания (Wikisource text), position for 1819-12-23 (Julian)",
           "source": "bookws"
         },
         {
@@ -758,12 +854,11 @@
           "coordSource": "wikidata"
         },
         {
-          "lon": -27.698,
-          "lat": -56.738,
+          "lon": -27.581,
+          "lat": -56.26,
           "basis": "logged",
-          "date": "1819-12-23",
-          "ref": "Bellingshausen, Двукратные изыскания (Wikisource text), position for 1819-12-23 (Julian)",
-          "source": "bookws"
+          "date": "1819-12-24",
+          "ref": "Bellingshausen, Двукратные изыскания (Wikisource text), 1819-12-24 (Julian)"
         },
         {
           "lon": -26.433,
@@ -774,12 +869,20 @@
           "source": "bookws"
         },
         {
-          "lon": -26.733,
-          "lat": -57.163,
-          "basis": "logged",
+          "lon": -26.49,
+          "lat": -57.8,
+          "basis": "gazetteer",
+          "place": "Saunders Island, South Sandwich Islands",
           "date": "1819-12-29",
-          "ref": "Bellingshausen, Двукратные изыскания (Wikisource text), position for 1819-12-29 (Julian)",
-          "source": "bookws"
+          "ref": "Bellingshausen, Двукратные изыскания (Wikisource text), 1819-12-29 (Julian)",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -26.367,
+          "lat": -59.217,
+          "basis": "logged",
+          "date": "1820-01-02",
+          "ref": "Bellingshausen, Двукратные изыскания (Wikisource text), 1820-01-02 (Julian)"
         },
         {
           "lon": -27.533,
@@ -788,6 +891,27 @@
           "date": "1820-01-03",
           "ref": "Bellingshausen, Двукратные изыскания (Wikisource text), position for 1820-01-03 (Julian)",
           "source": "bookws"
+        },
+        {
+          "lon": -27.65,
+          "lat": -60.059,
+          "basis": "logged",
+          "date": "1820-01-03",
+          "ref": "Bellingshausen, Двукратные изыскания (Wikisource text), 1820-01-03 (Julian)"
+        },
+        {
+          "lon": -27.267,
+          "lat": -60.25,
+          "basis": "logged",
+          "date": "1820-01-04",
+          "ref": "Bellingshausen, Двукратные изыскания (Wikisource text), 1820-01-04 (Julian)"
+        },
+        {
+          "lon": -27.4,
+          "lat": -60.28,
+          "basis": "logged",
+          "date": "1820-01-04",
+          "ref": "Bellingshausen, Двукратные изыскания (Wikisource text), 1820-01-04 (Julian)"
         },
         {
           "lon": -27.642,
@@ -806,6 +930,13 @@
           "source": "bookws"
         },
         {
+          "lon": -20.783,
+          "lat": -59.831,
+          "basis": "logged",
+          "date": "1820-01-07",
+          "ref": "Bellingshausen, Двукратные изыскания (Wikisource text), 1820-01-07 (Julian)"
+        },
+        {
           "lon": -18.664,
           "lat": -60.102,
           "basis": "logged",
@@ -814,12 +945,33 @@
           "source": "bookws"
         },
         {
+          "lon": -17.314,
+          "lat": -60.367,
+          "basis": "logged",
+          "date": "1820-01-08",
+          "ref": "Bellingshausen, Двукратные изыскания (Wikisource text), 1820-01-08 (Julian)"
+        },
+        {
+          "lon": -15.5,
+          "lat": -59.791,
+          "basis": "logged",
+          "date": "1820-01-09",
+          "ref": "Bellingshausen, Двукратные изыскания (Wikisource text), 1820-01-09 (Julian)"
+        },
+        {
           "lon": -15.026,
           "lat": -59.564,
           "basis": "logged",
           "date": "1820-01-09",
           "ref": "Bellingshausen, Двукратные изыскания (Wikisource text), position for 1820-01-09 (Julian)",
           "source": "bookws"
+        },
+        {
+          "lon": -11.317,
+          "lat": -59.25,
+          "basis": "logged",
+          "date": "1820-01-10",
+          "ref": "Bellingshausen, Двукратные изыскания (Wikisource text), 1820-01-10 (Julian)"
         },
         {
           "lon": -10.696,
@@ -846,6 +998,27 @@
           "source": "bookws"
         },
         {
+          "lon": -7.3,
+          "lat": -60.119,
+          "basis": "logged",
+          "date": "1820-01-11",
+          "ref": "Bellingshausen, Двукратные изыскания (Wikisource text), 1820-01-11 (Julian)"
+        },
+        {
+          "lon": -5.867,
+          "lat": -60.833,
+          "basis": "logged",
+          "date": "1820-01-12",
+          "ref": "Bellingshausen, Двукратные изыскания (Wikisource text), 1820-01-12 (Julian)"
+        },
+        {
+          "lon": -3.883,
+          "lat": -63.3,
+          "basis": "logged",
+          "date": "1820-01-13",
+          "ref": "Bellingshausen, Двукратные изыскания (Wikisource text), 1820-01-13 (Julian)"
+        },
+        {
           "lon": -2.612,
           "lat": -63.823,
           "basis": "logged",
@@ -860,6 +1033,13 @@
           "date": "1820-01-15",
           "ref": "Bellingshausen, Двукратные изыскания (Wikisource text), position for 1820-01-15 (Julian)",
           "source": "bookws"
+        },
+        {
+          "lon": -2.763,
+          "lat": -69.291,
+          "basis": "logged",
+          "date": "1820-01-16",
+          "ref": "Bellingshausen, Двукратные изыскания (Wikisource text), 1820-01-16 (Julian)"
         },
         {
           "lon": -2.247,
@@ -896,6 +1076,13 @@
           "source": "bookws"
         },
         {
+          "lon": -1.183,
+          "lat": -69.417,
+          "basis": "logged",
+          "date": "1820-01-21",
+          "ref": "Bellingshausen, Двукратные изыскания (Wikisource text), 1820-01-21 (Julian)"
+        },
+        {
           "lon": -0.166,
           "lat": -68.9,
           "basis": "logged",
@@ -912,12 +1099,40 @@
           "source": "bookws"
         },
         {
+          "lon": 2.713,
+          "lat": -65.972,
+          "basis": "logged",
+          "date": "1820-01-25",
+          "ref": "Bellingshausen, Двукратные изыскания (Wikisource text), 1820-01-25 (Julian)"
+        },
+        {
+          "lon": 4.455,
+          "lat": -65.862,
+          "basis": "logged",
+          "date": "1820-01-26",
+          "ref": "Bellingshausen, Двукратные изыскания (Wikisource text), 1820-01-26 (Julian)"
+        },
+        {
+          "lon": 9.707,
+          "lat": -65.828,
+          "basis": "logged",
+          "date": "1820-01-27",
+          "ref": "Bellingshausen, Двукратные изыскания (Wikisource text), 1820-01-27 (Julian)"
+        },
+        {
           "lon": 12.071,
           "lat": -64.442,
           "basis": "logged",
           "date": "1820-01-30",
           "ref": "Bellingshausen, Двукратные изыскания (Wikisource text), position for 1820-01-30 (Julian)",
           "source": "bookws"
+        },
+        {
+          "lon": 15.829,
+          "lat": -64.502,
+          "basis": "logged",
+          "date": "1820-02-01",
+          "ref": "Bellingshausen, Двукратные изыскания (Wikisource text), 1820-02-01 (Julian)"
         },
         {
           "lon": 17.583,
@@ -936,14 +1151,28 @@
           "source": "bookws"
         },
         {
+          "lon": 15.862,
+          "lat": -69.107,
+          "basis": "logged",
+          "date": "1820-02-06",
+          "ref": "Bellingshausen, Двукратные изыскания (Wikisource text), 1820-02-06 (Julian)"
+        },
+        {
           "lon": 15.864,
           "lat": -69.107,
           "basis": "derived",
           "place": "Ice off Queen Maud Land",
-          "date": "1820-02",
+          "date": "1820-02-06",
           "note": "Printed as 69°6′24″S, 15°51′45″ west; read as east, since the positions that follow are printed east.",
           "ref": "Bellingshausen 1831, part 1, early February 1820",
           "stop": true
+        },
+        {
+          "lon": 16.617,
+          "lat": -68.083,
+          "basis": "logged",
+          "date": "1820-02-07",
+          "ref": "Bellingshausen, Двукратные изыскания (Wikisource text), 1820-02-07 (Julian)"
         },
         {
           "lon": 19.045,
@@ -954,12 +1183,26 @@
           "source": "bookws"
         },
         {
+          "lon": 23.3,
+          "lat": -65.733,
+          "basis": "logged",
+          "date": "1820-02-10",
+          "ref": "Bellingshausen, Двукратные изыскания (Wikisource text), 1820-02-10 (Julian)"
+        },
+        {
           "lon": 28.25,
           "lat": -65.213,
           "basis": "logged",
           "date": "1820-02-11",
           "ref": "Bellingshausen, Двукратные изыскания (Wikisource text), position for 1820-02-11 (Julian)",
           "source": "bookws"
+        },
+        {
+          "lon": 37.633,
+          "lat": -66.983,
+          "basis": "logged",
+          "date": "1820-02-13",
+          "ref": "Bellingshausen, Двукратные изыскания (Wikisource text), 1820-02-13 (Julian)"
         },
         {
           "lon": 38.206,
@@ -970,6 +1213,13 @@
           "source": "bookws"
         },
         {
+          "lon": 41.433,
+          "lat": -66.818,
+          "basis": "logged",
+          "date": "1820-02-14",
+          "ref": "Bellingshausen, Двукратные изыскания (Wikisource text), 1820-02-14 (Julian)"
+        },
+        {
           "lon": 40.927,
           "lat": -66.881,
           "basis": "logged",
@@ -978,12 +1228,40 @@
           "source": "bookws"
         },
         {
+          "lon": 41.739,
+          "lat": -65.809,
+          "basis": "logged",
+          "date": "1820-02-16",
+          "ref": "Bellingshausen, Двукратные изыскания (Wikisource text), 1820-02-16 (Julian)"
+        },
+        {
           "lon": 41.359,
           "lat": -65.089,
           "basis": "logged",
           "date": "1820-02-17",
           "ref": "Bellingshausen, Двукратные изыскания (Wikisource text), position for 1820-02-17 (Julian)",
           "source": "bookws"
+        },
+        {
+          "lon": 40.314,
+          "lat": -63.346,
+          "basis": "logged",
+          "date": "1820-02-20",
+          "ref": "Bellingshausen, Двукратные изыскания (Wikisource text), 1820-02-20 (Julian)"
+        },
+        {
+          "lon": 41.518,
+          "lat": -62.746,
+          "basis": "logged",
+          "date": "1820-02-21",
+          "ref": "Bellingshausen, Двукратные изыскания (Wikisource text), 1820-02-21 (Julian)"
+        },
+        {
+          "lon": 42.083,
+          "lat": -62.833,
+          "basis": "logged",
+          "date": "1820-02-21",
+          "ref": "Bellingshausen, Двукратные изыскания (Wikisource text), 1820-02-21 (Julian)"
         },
         {
           "lon": 52.445,
@@ -1050,10 +1328,24 @@
           "source": "bookws"
         },
         {
+          "lon": 88.852,
+          "lat": -59.009,
+          "basis": "logged",
+          "date": "1820-03-05",
+          "ref": "Bellingshausen, Двукратные изыскания (Wikisource text), 1820-03-05 (Julian)"
+        },
+        {
+          "lon": 89.85,
+          "lat": -58.833,
+          "basis": "logged",
+          "date": "1820-03-05",
+          "ref": "Bellingshausen, Двукратные изыскания (Wikisource text), 1820-03-05 (Julian)"
+        },
+        {
           "lon": 97.477,
           "lat": -58.363,
           "basis": "logged",
-          "date": "1820-03-06",
+          "date": "1820-03-07",
           "ref": "Bellingshausen, Двукратные изыскания (Wikisource text), position for 1820-03-06 (Julian)",
           "source": "bookws"
         },
@@ -1238,6 +1530,34 @@
           "source": "bookws"
         },
         {
+          "lon": 174.337,
+          "lat": -39.937,
+          "basis": "shaping"
+        },
+        {
+          "lon": 174.863,
+          "lat": -39.937,
+          "basis": "shaping"
+        },
+        {
+          "lon": 174.888,
+          "lat": -39.912,
+          "basis": "shaping"
+        },
+        {
+          "lon": 174.982,
+          "lat": -39.794,
+          "basis": "logged",
+          "date": "1820-05-25",
+          "ref": "Bellingshausen, Двукратные изыскания (Wikisource text), 1820-05-25 (Julian)",
+          "source": "bookws"
+        },
+        {
+          "lon": 174.888,
+          "lat": -39.912,
+          "basis": "shaping"
+        },
+        {
           "lon": 174.313,
           "lat": -41.062,
           "basis": "shaping"
@@ -1257,7 +1577,7 @@
           "lat": -41.25,
           "basis": "gazetteer",
           "place": "Queen Charlotte Sound",
-          "date": "1820-05-24",
+          "date": "1820-05-28",
           "note": "The crews met and traded with Māori living around the sound.",
           "ref": "Wikipedia, 24 May",
           "coordSource": "wikidata",
@@ -1332,7 +1652,7 @@
           "lon": -155.588,
           "lat": -31.828,
           "basis": "logged",
-          "date": "1820-06-23",
+          "date": "1820-06-24",
           "ref": "Bellingshausen, Двукратные изыскания (Wikisource text), position for 1820-06-23 (Julian)",
           "source": "bookws"
         },
@@ -1340,9 +1660,25 @@
           "lon": -146.541,
           "lat": -28.082,
           "basis": "logged",
-          "date": "1820-06-26",
+          "date": "1820-06-28",
           "ref": "Bellingshausen, Двукратные изыскания (Wikisource text), position for 1820-06-26 (Julian)",
           "source": "bookws"
+        },
+        {
+          "lon": -144.333,
+          "lat": -27.6,
+          "basis": "gazetteer",
+          "place": "Rapa Iti",
+          "date": "1820-06-30",
+          "ref": "Bellingshausen, Двукратные изыскания (Wikisource text), 1820-06-30 (Julian)",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -143.717,
+          "lat": -27.608,
+          "basis": "logged",
+          "date": "1820-06-30",
+          "ref": "Bellingshausen, Двукратные изыскания (Wikisource text), 1820-06-30 (Julian)"
         },
         {
           "lon": -142.522,
@@ -1361,12 +1697,40 @@
           "source": "bookws"
         },
         {
+          "lon": -141.317,
+          "lat": -19.2,
+          "basis": "gazetteer",
+          "place": "Manuhangi",
+          "date": "1820-07-05",
+          "ref": "Bellingshausen, Двукратные изыскания (Wikisource text), 1820-07-05 (Julian)",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -141.299,
+          "lat": -19.193,
+          "basis": "logged",
+          "date": "1820-07-05",
+          "ref": "Bellingshausen, Двукратные изыскания (Wikisource text), 1820-07-05 (Julian)"
+        },
+        {
           "lon": -141.062,
           "lat": -18.111,
           "basis": "logged",
           "date": "1820-07-06",
           "ref": "Bellingshausen, Двукратные изыскания (Wikisource text), position for 1820-07-06 (Julian)",
           "source": "bookws"
+        },
+        {
+          "lon": -140.667,
+          "lat": -17.825,
+          "basis": "logged",
+          "date": "1820-07-08",
+          "ref": "Bellingshausen, Двукратные изыскания (Wikisource text), 1820-07-08 (Julian)"
+        },
+        {
+          "lon": -140.662,
+          "lat": -17.713,
+          "basis": "shaping"
         },
         {
           "lon": -141.032,
@@ -1377,12 +1741,13 @@
           "source": "bookws"
         },
         {
-          "lon": -141.032,
-          "lat": -16.772,
-          "basis": "logged",
-          "date": "1820-07-09",
-          "ref": "Bellingshausen, Двукратные изыскания (Wikisource text), position for 1820-07-09 (Julian)",
-          "source": "bookws"
+          "lon": -140.867,
+          "lat": -15.817,
+          "basis": "gazetteer",
+          "place": "Fangatau",
+          "date": "1820-07-10",
+          "ref": "Bellingshausen, Двукратные изыскания (Wikisource text), 1820-07-10 (Julian)",
+          "coordSource": "wikidata"
         },
         {
           "lon": -141.839,
@@ -1391,6 +1756,24 @@
           "date": "1820-07-11",
           "ref": "Bellingshausen, Двукратные изыскания (Wikisource text), position for 1820-07-11 (Julian)",
           "source": "bookws"
+        },
+        {
+          "lon": -142.2,
+          "lat": -15.8,
+          "basis": "gazetteer",
+          "place": "Takume",
+          "date": "1820-07-12",
+          "ref": "Bellingshausen, Двукратные изыскания (Wikisource text), 1820-07-12 (Julian)",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -142.433,
+          "lat": -16.017,
+          "basis": "gazetteer",
+          "place": "Raroia",
+          "date": "1820-07-12",
+          "ref": "Bellingshausen, Двукратные изыскания (Wikisource text), 1820-07-12 (Julian)",
+          "coordSource": "wikidata"
         },
         {
           "lon": -142.203,
@@ -1409,12 +1792,30 @@
           "source": "bookws"
         },
         {
+          "lon": -143.133,
+          "lat": -16.367,
+          "basis": "gazetteer",
+          "place": "Taenga",
+          "date": "1820-07-14",
+          "ref": "Bellingshausen, Двукратные изыскания (Wikisource text), 1820-07-14 (Julian)",
+          "coordSource": "wikidata"
+        },
+        {
           "lon": -143.124,
           "lat": -16.477,
           "basis": "logged",
           "date": "1820-07-14",
           "ref": "Bellingshausen, Двукратные изыскания (Wikisource text), position for 1820-07-14 (Julian)",
           "source": "bookws"
+        },
+        {
+          "lon": -143.7,
+          "lat": -16.6,
+          "basis": "gazetteer",
+          "place": "Makemo",
+          "date": "1820-07-15",
+          "ref": "Bellingshausen, Двукратные изыскания (Wikisource text), 1820-07-15 (Julian)",
+          "coordSource": "wikidata"
         },
         {
           "lon": -143.933,
@@ -1425,6 +1826,24 @@
           "source": "bookws"
         },
         {
+          "lon": -144.367,
+          "lat": -16.433,
+          "basis": "gazetteer",
+          "place": "Katiu",
+          "date": "1820-07-15",
+          "ref": "Bellingshausen, Двукратные изыскания (Wikisource text), 1820-07-15 (Julian)",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -144.75,
+          "lat": -16.833,
+          "basis": "gazetteer",
+          "place": "Tahanea",
+          "date": "1820-07-16",
+          "ref": "Bellingshausen, Двукратные изыскания (Wikisource text), 1820-07-16 (Julian)",
+          "coordSource": "wikidata"
+        },
+        {
           "lon": -145.165,
           "lat": -16.699,
           "basis": "logged",
@@ -1433,12 +1852,30 @@
           "source": "bookws"
         },
         {
-          "lon": -145.625,
-          "lat": -16.31,
+          "lon": -145.317,
+          "lat": -16.717,
           "basis": "gazetteer",
+          "place": "Faaite",
+          "date": "1820-07-16",
+          "ref": "Bellingshausen, Двукратные изыскания (Wikisource text), 1820-07-16 (Julian)",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -145.565,
+          "lat": -16.081,
+          "basis": "logged",
           "place": "Fakarava, Tuamotu Islands",
           "date": "1820-07-17",
-          "ref": "Wikipedia, 17 July",
+          "ref": "Двукратные изыскания, 17 July 1820: the north cape of the atoll",
+          "source": "bookws"
+        },
+        {
+          "lon": -146,
+          "lat": -15.817,
+          "basis": "gazetteer",
+          "place": "Toau",
+          "date": "1820-07-17",
+          "ref": "Bellingshausen, Двукратные изыскания (Wikisource text), 1820-07-17 (Julian)",
           "coordSource": "wikidata"
         },
         {
@@ -1450,6 +1887,15 @@
           "source": "bookws"
         },
         {
+          "lon": -146.367,
+          "lat": -16.183,
+          "basis": "gazetteer",
+          "place": "Niau",
+          "date": "1820-07-18",
+          "ref": "Bellingshausen, Двукратные изыскания (Wikisource text), 1820-07-18 (Julian)",
+          "coordSource": "wikidata"
+        },
+        {
           "lon": -146.329,
           "lat": -16.168,
           "basis": "logged",
@@ -1458,12 +1904,30 @@
           "source": "bookws"
         },
         {
+          "lon": -146.683,
+          "lat": -15.75,
+          "basis": "gazetteer",
+          "place": "Kaukura",
+          "date": "1820-07-19",
+          "ref": "Bellingshausen, Двукратные изыскания (Wikisource text), 1820-07-19 (Julian)",
+          "coordSource": "wikidata"
+        },
+        {
           "lon": -148.04,
           "lat": -15.891,
           "basis": "logged",
-          "date": "1820-07-19",
+          "date": "1820-07-20",
           "ref": "Bellingshausen, Двукратные изыскания (Wikisource text), position for 1820-07-19 (Julian)",
           "source": "bookws"
+        },
+        {
+          "lon": -148.267,
+          "lat": -15.838,
+          "basis": "gazetteer",
+          "place": "Makatea",
+          "date": "1820-07-20",
+          "ref": "Bellingshausen, Двукратные изыскания (Wikisource text), 1820-07-20 (Julian)",
+          "coordSource": "wikidata"
         },
         {
           "lon": -149.5,
@@ -1485,12 +1949,37 @@
           "source": "bookws"
         },
         {
+          "lon": -148.15,
+          "lat": -14.983,
+          "basis": "gazetteer",
+          "place": "Tikehau",
+          "date": "1820-07-30",
+          "ref": "Bellingshausen, Двукратные изыскания (Wikisource text), 1820-07-30 (Julian)",
+          "coordSource": "wikidata"
+        },
+        {
           "lon": -148.053,
           "lat": -14.924,
           "basis": "logged",
           "date": "1820-07-30",
           "ref": "Bellingshausen, Двукратные изыскания (Wikisource text), position for 1820-07-30 (Julian)",
           "source": "bookws"
+        },
+        {
+          "lon": -148.717,
+          "lat": -14.883,
+          "basis": "gazetteer",
+          "place": "Matahiva",
+          "date": "1820-07-30",
+          "ref": "Bellingshausen, Двукратные изыскания (Wikisource text), 1820-07-30 (Julian)",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -148.983,
+          "lat": -12.985,
+          "basis": "logged",
+          "date": "1820-08-01",
+          "ref": "Bellingshausen, Двукратные изыскания (Wikisource text), 1820-08-01 (Julian)"
         },
         {
           "lon": -149.85,
@@ -1542,6 +2031,12 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": -165.975,
+          "lat": -10.186,
+          "basis": "logged",
+          "ref": "Bellingshausen, Двукратные изыскания (Wikisource text), 1820-08-09 (Julian)"
+        },
+        {
           "lon": -165.802,
           "lat": -10.9,
           "basis": "logged",
@@ -1584,6 +2079,22 @@
           "basis": "shaping"
         },
         {
+          "lon": -174.65,
+          "lat": -18.8,
+          "basis": "gazetteer",
+          "place": "Late, Tonga",
+          "date": "1820-08-16",
+          "ref": "Bellingshausen, Двукратные изыскания (Wikisource text), 1820-08-16 (Julian)",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -175.887,
+          "lat": -19.611,
+          "basis": "logged",
+          "date": "1820-08-17",
+          "ref": "Bellingshausen, Двукратные изыскания (Wikisource text), 1820-08-17 (Julian)"
+        },
+        {
           "lon": -178.426,
           "lat": -21.122,
           "basis": "logged",
@@ -1592,11 +2103,13 @@
           "source": "bookws"
         },
         {
-          "lon": -178.67,
-          "lat": -21.026,
-          "basis": "logged",
-          "date": "1820-08-19",
-          "ref": "ws"
+          "lon": -178.733,
+          "lat": -20.65,
+          "basis": "gazetteer",
+          "place": "Ono-i-Lau",
+          "date": "1820-08-21",
+          "ref": "Bellingshausen, Двукратные изыскания (Wikisource text), 1820-08-21 (Julian)",
+          "coordSource": "wikidata"
         },
         {
           "lon": 171.329,
@@ -1623,10 +2136,19 @@
           "source": "bookws"
         },
         {
+          "lon": 159.083,
+          "lat": -31.55,
+          "basis": "gazetteer",
+          "place": "Lord Howe Island",
+          "date": "1820-09-05",
+          "ref": "Bellingshausen, Двукратные изыскания (Wikisource text), 1820-09-05 (Julian)",
+          "coordSource": "wikidata"
+        },
+        {
           "lon": 156.012,
           "lat": -32.279,
           "basis": "logged",
-          "date": "1820-09-05",
+          "date": "1820-09-06",
           "ref": "Bellingshausen, Двукратные изыскания (Wikisource text), position for 1820-09-05 (Julian)",
           "source": "bookws"
         },
@@ -1634,7 +2156,7 @@
           "lon": 152.592,
           "lat": -32.824,
           "basis": "logged",
-          "date": "1820-09-06",
+          "date": "1820-09-07",
           "ref": "Bellingshausen, Двукратные изыскания (Wikisource text), position for 1820-09-06 (Julian)",
           "source": "bookws"
         },
@@ -1738,6 +2260,13 @@
           "source": "bookws"
         },
         {
+          "lon": 150.362,
+          "lat": -47.316,
+          "basis": "logged",
+          "date": "1820-11-13",
+          "ref": "Bellingshausen, Двукратные изыскания (Wikisource text), 1820-11-13 (Julian)"
+        },
+        {
           "lon": 152.224,
           "lat": -50.252,
           "basis": "logged",
@@ -1796,6 +2325,13 @@
           "date": "1820-11-27",
           "ref": "Bellingshausen, Двукратные изыскания (Wikisource text), position for 1820-11-27 (Julian)",
           "source": "bookws"
+        },
+        {
+          "lon": 164.217,
+          "lat": -62.3,
+          "basis": "logged",
+          "date": "1820-11-28",
+          "ref": "Bellingshausen, Двукратные изыскания (Wikisource text), 1820-11-28 (Julian)"
         },
         {
           "lon": 166.96,
@@ -1885,6 +2421,13 @@
           "source": "bookws"
         },
         {
+          "lon": -155.35,
+          "lat": -64.35,
+          "basis": "logged",
+          "date": "1820-12-19",
+          "ref": "Bellingshausen, Двукратные изыскания (Wikisource text), 1820-12-19 (Julian)"
+        },
+        {
           "lon": -153.586,
           "lat": -63.766,
           "basis": "logged",
@@ -1941,6 +2484,20 @@
           "source": "bookws"
         },
         {
+          "lon": -126.5,
+          "lat": -65.717,
+          "basis": "logged",
+          "date": "1820-12-29",
+          "ref": "Bellingshausen, Двукратные изыскания (Wikisource text), 1820-12-29 (Julian)"
+        },
+        {
+          "lon": -119.8,
+          "lat": -67.5,
+          "basis": "logged",
+          "date": "1820-12-31",
+          "ref": "Bellingshausen, Двукратные изыскания (Wikisource text), 1820-12-31 (Julian)"
+        },
+        {
           "lon": -120.109,
           "lat": -67.033,
           "basis": "logged",
@@ -1957,6 +2514,13 @@
           "source": "bookws"
         },
         {
+          "lon": -114.911,
+          "lat": -63.433,
+          "basis": "logged",
+          "date": "1821-01-04",
+          "ref": "Bellingshausen, Двукратные изыскания (Wikisource text), 1821-01-04 (Julian)"
+        },
+        {
           "lon": -100.316,
           "lat": -67.589,
           "basis": "logged",
@@ -1971,6 +2535,13 @@
           "date": "1821-01-08",
           "ref": "Bellingshausen, Двукратные изыскания (Wikisource text), position for 1821-01-08 (Julian)",
           "source": "bookws"
+        },
+        {
+          "lon": -92.317,
+          "lat": -69.883,
+          "basis": "logged",
+          "date": "1821-01-10",
+          "ref": "Bellingshausen, Двукратные изыскания (Wikisource text), 1821-01-10 (Julian)"
         },
         {
           "lon": -92.969,
@@ -2133,9 +2704,11 @@
           "source": "bookws"
         },
         {
-          "lon": -55.262,
-          "lat": -61.037,
-          "basis": "shaping"
+          "lon": -56.251,
+          "lat": -60.137,
+          "basis": "logged",
+          "date": "1821-01-28",
+          "ref": "Bellingshausen, Двукратные изыскания (Wikisource text), 1821-01-28 (Julian)"
         },
         {
           "lon": -54.65,
@@ -2345,6 +2918,13 @@
           "date": "1821-05-26",
           "ref": "Bellingshausen, Двукратные изыскания (Wikisource text), position for 1821-05-26 (Julian)",
           "source": "bookws"
+        },
+        {
+          "lon": -36.833,
+          "lat": 24.633,
+          "basis": "logged",
+          "date": "1821-05-27",
+          "ref": "Bellingshausen, Двукратные изыскания (Wikisource text), 1821-05-27 (Julian)"
         },
         {
           "lon": -37.514,
