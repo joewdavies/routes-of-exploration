@@ -423,8 +423,22 @@
           "basis": "shaping"
         },
         {
-          "lon": 3.338,
-          "lat": 53.088,
+          "lon": 4.912,
+          "lat": 53.363,
+          "basis": "shaping"
+        },
+        {
+          "lon": 1.445,
+          "lat": 51.375,
+          "basis": "gazetteer",
+          "place": "North Foreland",
+          "date": "1846-07-11",
+          "ref": "g11039",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 1.438,
+          "lat": 51.188,
           "basis": "shaping"
         },
         {
@@ -433,19 +447,42 @@
           "basis": "shaping"
         },
         {
+          "lon": 1.374,
+          "lat": 51.144,
+          "basis": "gazetteer",
+          "place": "South Foreland",
+          "date": "1846-07-11",
+          "ref": "g11039",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 1.338,
+          "lat": 51.113,
+          "basis": "shaping"
+        },
+        {
           "lon": 0.912,
           "lat": 50.887,
           "basis": "shaping"
         },
         {
-          "lon": -4.762,
-          "lat": 48.537,
+          "lon": 0.088,
+          "lat": 50.713,
           "basis": "shaping"
         },
         {
-          "lon": -9.287,
-          "lat": 43.012,
+          "lon": -1.437,
+          "lat": 50.563,
           "basis": "shaping"
+        },
+        {
+          "lon": -3.639,
+          "lat": 50.221,
+          "basis": "gazetteer",
+          "place": "Start Point",
+          "date": "1846-07",
+          "ref": "g11039",
+          "coordSource": "wikidata"
         },
         {
           "lon": -16.356,
@@ -571,11 +608,6 @@
           "basis": "shaping"
         },
         {
-          "lon": -46.338,
-          "lat": -23.963,
-          "basis": "shaping"
-        },
-        {
           "lon": -46.329,
           "lat": -23.934,
           "basis": "gazetteer",
@@ -590,9 +622,13 @@
           "basis": "shaping"
         },
         {
-          "lon": -65.887,
-          "lat": -55.387,
-          "basis": "shaping"
+          "lon": -64.917,
+          "lat": -54.833,
+          "basis": "gazetteer",
+          "place": "Le Maire Strait",
+          "date": "1847-01-30",
+          "ref": "g11039",
+          "coordSource": "wikidata"
         },
         {
           "lon": -67.289,
@@ -611,6 +647,11 @@
         {
           "lon": -65.137,
           "lat": -54.687,
+          "basis": "shaping"
+        },
+        {
+          "lon": -68.737,
+          "lat": -52.562,
           "basis": "shaping"
         },
         {
@@ -734,6 +775,11 @@
           "basis": "shaping"
         },
         {
+          "lon": -71.612,
+          "lat": -33.012,
+          "basis": "shaping"
+        },
+        {
           "lon": -71.62,
           "lat": -33.046,
           "basis": "gazetteer",
@@ -818,9 +864,13 @@
           "basis": "shaping"
         },
         {
-          "lon": -149.637,
-          "lat": -17.463,
-          "basis": "shaping"
+          "lon": -151.033,
+          "lat": -16.733,
+          "basis": "gazetteer",
+          "place": "Huahine",
+          "date": "1847-05-17",
+          "ref": "g11039",
+          "coordSource": "wikidata"
         },
         {
           "lon": -157.969,
@@ -864,6 +914,33 @@
           "lon": 145.688,
           "lat": 15.088,
           "basis": "shaping"
+        },
+        {
+          "lon": 121.954,
+          "lat": 19.522,
+          "basis": "gazetteer",
+          "place": "Babuyan Island",
+          "date": "1847-07-01",
+          "ref": "g11039",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 120.564,
+          "lat": 18.492,
+          "basis": "gazetteer",
+          "place": "Cape Bojeador",
+          "date": "1847-07-02",
+          "ref": "g11039",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 113.765,
+          "lat": 21.995,
+          "basis": "gazetteer",
+          "place": "Lema (Wanshan) islands",
+          "date": "1847-07-08",
+          "ref": "g11039",
+          "coordSource": "wikidata"
         },
         {
           "lon": 113.538,
@@ -1019,6 +1096,15 @@
           "lon": 100.262,
           "lat": 5.513,
           "basis": "shaping"
+        },
+        {
+          "lon": 95.118,
+          "lat": 6.074,
+          "basis": "gazetteer",
+          "place": "Pulo Rondo",
+          "date": "1847-10-11",
+          "ref": "g11039",
+          "coordSource": "wikidata"
         },
         {
           "lon": 80.462,
@@ -2245,6 +2331,16 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 58.588,
+          "lat": 23.638,
+          "basis": "shaping"
+        },
+        {
+          "lon": 58.463,
+          "lat": 23.938,
+          "basis": "shaping"
+        },
+        {
           "lon": 58.438,
           "lat": 23.963,
           "basis": "shaping"
@@ -2339,6 +2435,11 @@
         },
         {
           "lon": 48.162,
+          "lat": 29.987,
+          "basis": "shaping"
+        },
+        {
+          "lon": 48.037,
           "lat": 29.987,
           "basis": "shaping"
         },
@@ -3082,11 +3183,6 @@
         },
         {
           "lon": 36.537,
-          "lat": 45.338,
-          "basis": "shaping"
-        },
-        {
-          "lon": 36.512,
           "lat": 45.338,
           "basis": "shaping"
         },

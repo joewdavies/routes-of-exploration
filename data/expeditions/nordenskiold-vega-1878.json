@@ -377,6 +377,11 @@
           "basis": "shaping"
         },
         {
+          "lon": 81.637,
+          "lat": 73.813,
+          "basis": "shaping"
+        },
+        {
           "lon": 81.688,
           "lat": 73.813,
           "basis": "shaping"
@@ -1154,6 +1159,11 @@
           "basis": "shaping"
         },
         {
+          "lon": 139.688,
+          "lat": 35.388,
+          "basis": "shaping"
+        },
+        {
           "lon": 139.634,
           "lat": 35.45,
           "basis": "gazetteer",
@@ -1231,38 +1241,87 @@
           "coordSource": "wikidata"
         },
         {
-          "lon": 134.688,
-          "lat": 33.738,
+          "lon": 135.138,
+          "lat": 34.588,
           "basis": "shaping"
         },
         {
-          "lon": 134.125,
-          "lat": 32.875,
+          "lon": 134.388,
+          "lat": 34.588,
           "basis": "shaping"
         },
         {
-          "lon": 130.625,
-          "lat": 30.875,
+          "lon": 133.087,
+          "lat": 34.263,
+          "basis": "shaping"
+        },
+        {
+          "lon": 132.313,
+          "lat": 33.813,
+          "basis": "shaping"
+        },
+        {
+          "lon": 131.212,
+          "lat": 33.912,
+          "basis": "shaping"
+        },
+        {
+          "lon": 130.941,
+          "lat": 33.958,
+          "basis": "gazetteer",
+          "place": "Shimonoseki",
+          "date": "1879-10-19",
+          "ref": "g24365",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 130.887,
+          "lat": 33.963,
           "basis": "shaping"
         },
         {
           "lon": 130.163,
-          "lat": 31.287,
+          "lat": 33.938,
           "basis": "shaping"
         },
         {
-          "lon": 129.625,
-          "lat": 32.125,
+          "lon": 129.587,
+          "lat": 33.363,
+          "basis": "shaping"
+        },
+        {
+          "lon": 129.538,
+          "lat": 33.238,
+          "basis": "shaping"
+        },
+        {
+          "lon": 129.637,
+          "lat": 32.938,
+          "basis": "shaping"
+        },
+        {
+          "lon": 129.663,
+          "lat": 32.863,
+          "basis": "shaping"
+        },
+        {
+          "lon": 129.712,
+          "lat": 32.813,
           "basis": "shaping"
         },
         {
           "lon": 129.762,
-          "lat": 32.688,
+          "lat": 32.763,
           "basis": "shaping"
         },
         {
           "lon": 129.788,
-          "lat": 32.713,
+          "lat": 32.737,
+          "basis": "shaping"
+        },
+        {
+          "lon": 129.813,
+          "lat": 32.737,
           "basis": "shaping"
         },
         {
@@ -1405,48 +1464,67 @@
           "coordSource": "wikidata"
         },
         {
-          "lon": 43.875,
-          "lat": 12.375,
+          "lon": 44.988,
+          "lat": 12.763,
           "basis": "shaping"
         },
         {
-          "lon": 43.463,
+          "lon": 44.688,
           "lat": 12.713,
           "basis": "shaping"
         },
         {
-          "lon": 42.662,
-          "lat": 13.713,
+          "lon": 44.238,
+          "lat": 12.612,
           "basis": "shaping"
         },
         {
-          "lon": 42.625,
-          "lat": 13.875,
+          "lon": 43.912,
+          "lat": 12.588,
           "basis": "shaping"
         },
         {
-          "lon": 32.938,
-          "lat": 28.938,
+          "lon": 43.333,
+          "lat": 12.583,
+          "basis": "gazetteer",
+          "place": "Bab-el-Mandeb",
+          "date": "1880-01-10",
+          "ref": "g24365",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 42.713,
+          "lat": 13.912,
           "basis": "shaping"
         },
         {
-          "lon": 32.412,
-          "lat": 29.612,
+          "lon": 33.213,
+          "lat": 28.563,
           "basis": "shaping"
         },
         {
-          "lon": 32.375,
-          "lat": 29.625,
+          "lon": 32.662,
+          "lat": 29.588,
           "basis": "shaping"
         },
         {
-          "lon": 32.438,
-          "lat": 29.688,
+          "lon": 32.613,
+          "lat": 29.713,
           "basis": "shaping"
         },
         {
-          "lon": 32.488,
-          "lat": 29.763,
+          "lon": 32.588,
+          "lat": 29.813,
+          "basis": "shaping"
+        },
+        {
+          "lon": 32.563,
+          "lat": 29.862,
+          "basis": "shaping"
+        },
+        {
+          "lon": 32.563,
+          "lat": 29.963,
           "basis": "shaping"
         },
         {
@@ -1565,18 +1643,13 @@
           "basis": "shaping"
         },
         {
-          "lon": 15.875,
-          "lat": 37.875,
+          "lon": 23.563,
+          "lat": 35.263,
           "basis": "shaping"
         },
         {
-          "lon": 15.688,
-          "lat": 37.938,
-          "basis": "shaping"
-        },
-        {
-          "lon": 15.637,
-          "lat": 37.988,
+          "lon": 15.662,
+          "lat": 37.963,
           "basis": "shaping"
         },
         {
@@ -1586,18 +1659,17 @@
         },
         {
           "lon": 15.613,
-          "lat": 38.113,
-          "basis": "shaping"
-        },
-        {
-          "lon": 15.625,
-          "lat": 38.125,
-          "basis": "shaping"
-        },
-        {
-          "lon": 15.613,
           "lat": 38.213,
           "basis": "shaping"
+        },
+        {
+          "lon": 15.633,
+          "lat": 38.246,
+          "basis": "gazetteer",
+          "place": "Strait of Messina",
+          "date": "1880-02-13",
+          "ref": "g24365",
+          "coordSource": "wikidata"
         },
         {
           "lon": 15.662,
@@ -1626,13 +1698,18 @@
           "basis": "shaping"
         },
         {
-          "lon": 8.813,
-          "lat": 38.863,
+          "lon": 14.188,
+          "lat": 40.762,
           "basis": "shaping"
         },
         {
-          "lon": 8.125,
-          "lat": 38.625,
+          "lon": 9.463,
+          "lat": 39.113,
+          "basis": "shaping"
+        },
+        {
+          "lon": 8.863,
+          "lat": 38.887,
           "basis": "shaping"
         },
         {
@@ -1641,18 +1718,22 @@
           "basis": "shaping"
         },
         {
-          "lon": -5.875,
-          "lat": 35.875,
+          "lon": -5.516,
+          "lat": 35.974,
+          "basis": "gazetteer",
+          "place": "Strait of Gibraltar",
+          "date": "1880-03-09",
+          "ref": "g24365",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -5.637,
+          "lat": 35.988,
           "basis": "shaping"
         },
         {
           "lon": -9.037,
           "lat": 37.037,
-          "basis": "shaping"
-        },
-        {
-          "lon": -9.375,
-          "lat": 37.375,
           "basis": "shaping"
         },
         {
@@ -1783,38 +1864,76 @@
           "basis": "shaping"
         },
         {
+          "lon": 4.762,
+          "lat": 52.963,
+          "basis": "shaping"
+        },
+        {
           "lon": 4.787,
-          "lat": 53.137,
+          "lat": 52.963,
           "basis": "shaping"
         },
         {
-          "lon": 8.813,
-          "lat": 57.387,
+          "lon": 4.838,
+          "lat": 52.988,
           "basis": "shaping"
         },
         {
-          "lon": 9.625,
-          "lat": 58.125,
+          "lon": 8.938,
+          "lat": 57.512,
           "basis": "shaping"
         },
         {
           "lon": 10.613,
-          "lat": 57.713,
+          "lat": 57.738,
           "basis": "shaping"
         },
         {
-          "lon": 10.863,
-          "lat": 57.238,
+          "lon": 11.988,
+          "lat": 56.662,
+          "basis": "shaping"
+        },
+        {
+          "lon": 12.467,
+          "lat": 56.3,
+          "basis": "gazetteer",
+          "place": "Kullaberg",
+          "date": "1880-04-15",
+          "ref": "g24365",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 12.463,
+          "lat": 56.262,
+          "basis": "shaping"
+        },
+        {
+          "lon": 12.613,
+          "lat": 56.088,
           "basis": "shaping"
         },
         {
           "lon": 12.662,
-          "lat": 56.012,
+          "lat": 56.037,
           "basis": "shaping"
         },
         {
-          "lon": 12.875,
-          "lat": 55.625,
+          "lon": 12.688,
+          "lat": 56.037,
+          "basis": "shaping"
+        },
+        {
+          "lon": 12.721,
+          "lat": 56.042,
+          "basis": "gazetteer",
+          "place": "Helsingborg",
+          "date": "1880-04-15",
+          "ref": "g24365",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 12.688,
+          "lat": 56.012,
           "basis": "shaping"
         },
         {
@@ -1847,34 +1966,33 @@
           "basis": "shaping"
         },
         {
-          "lon": 14.125,
-          "lat": 55.125,
+          "lon": 14.162,
+          "lat": 55.363,
           "basis": "shaping"
         },
         {
-          "lon": 16.563,
-          "lat": 56.287,
+          "lon": 15.988,
+          "lat": 56.188,
           "basis": "shaping"
         },
         {
-          "lon": 17.375,
-          "lat": 56.875,
+          "lon": 16.063,
+          "lat": 56.262,
           "basis": "shaping"
         },
         {
-          "lon": 18.313,
-          "lat": 59.037,
+          "lon": 16.438,
+          "lat": 56.787,
           "basis": "shaping"
         },
         {
-          "lon": 18.563,
-          "lat": 59.287,
-          "basis": "shaping"
-        },
-        {
-          "lon": 18.588,
-          "lat": 59.287,
-          "basis": "shaping"
+          "lon": 18.445,
+          "lat": 59.156,
+          "basis": "gazetteer",
+          "place": "Dalarö",
+          "date": "1880-04-23",
+          "ref": "g24365",
+          "coordSource": "wikidata"
         },
         {
           "lon": 18.637,
@@ -1884,16 +2002,6 @@
         {
           "lon": 18.537,
           "lat": 59.438,
-          "basis": "shaping"
-        },
-        {
-          "lon": 18.287,
-          "lat": 59.412,
-          "basis": "shaping"
-        },
-        {
-          "lon": 18.262,
-          "lat": 59.387,
           "basis": "shaping"
         },
         {

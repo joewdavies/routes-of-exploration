@@ -142,33 +142,47 @@
           "coordSource": "wikidata"
         },
         {
-          "lon": -71.6,
-          "lat": 17.4,
+          "lon": -71.487,
+          "lat": 17.638,
           "basis": "shaping"
         },
         {
-          "lon": -74.3,
-          "lat": 18.0,
+          "lon": -73.537,
+          "lat": 18.237,
           "basis": "shaping"
         },
         {
-          "lon": -74.62,
-          "lat": 18.35,
+          "lon": -73.55,
+          "lat": 18.267,
+          "basis": "gazetteer",
+          "place": "Fort Saint-Louis (south coast of Saint-Domingue)",
+          "date": "1735-07-11",
+          "ref": "journalduvoyage00laco",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -73.512,
+          "lat": 18.513,
           "basis": "shaping"
         },
         {
-          "lon": -74.5,
-          "lat": 18.72,
+          "lon": -73.462,
+          "lat": 18.537,
           "basis": "shaping"
         },
         {
-          "lon": -73.6,
-          "lat": 18.62,
+          "lon": -72.862,
+          "lat": 18.487,
           "basis": "shaping"
         },
         {
-          "lon": -72.93,
-          "lat": 18.5,
+          "lon": -72.837,
+          "lat": 18.463,
+          "basis": "shaping"
+        },
+        {
+          "lon": -72.837,
+          "lat": 18.438,
           "basis": "shaping"
         },
         {
@@ -183,6 +197,11 @@
           "stop": true
         },
         {
+          "lon": -72.887,
+          "lat": 18.463,
+          "basis": "shaping"
+        },
+        {
           "lon": -72.93,
           "lat": 18.5,
           "basis": "shaping"
@@ -204,12 +223,17 @@
         },
         {
           "lon": -74.3,
-          "lat": 18.0,
+          "lat": 18,
           "basis": "shaping"
         },
         {
           "lon": -75.6,
           "lat": 10.5,
+          "basis": "shaping"
+        },
+        {
+          "lon": -75.537,
+          "lat": 10.412,
           "basis": "shaping"
         },
         {
@@ -517,8 +541,13 @@
           "ref": "La Condamine, Journal du voyage (1751), preface, list of sea journals: from Callao to Paita and Guayaquil"
         },
         {
+          "lon": -77.187,
+          "lat": -12.037,
+          "basis": "shaping"
+        },
+        {
           "lon": -77.25,
-          "lat": -12.0,
+          "lat": -12,
           "basis": "shaping"
         },
         {
@@ -557,6 +586,16 @@
           "basis": "shaping"
         },
         {
+          "lon": -81.162,
+          "lat": -5.062,
+          "basis": "shaping"
+        },
+        {
+          "lon": -81.137,
+          "lat": -5.088,
+          "basis": "shaping"
+        },
+        {
           "place": "Paita",
           "lon": -81.114,
           "lat": -5.085,
@@ -566,8 +605,13 @@
           "ref": "La Condamine, Journal du voyage (1751), p. 31: returning by sea, called at Paita and observed its latitude"
         },
         {
+          "lon": -81.162,
+          "lat": -5.062,
+          "basis": "shaping"
+        },
+        {
           "lon": -81.25,
-          "lat": -5.0,
+          "lat": -5,
           "basis": "shaping"
         },
         {
@@ -577,7 +621,7 @@
         },
         {
           "lon": -81.2,
-          "lat": -4.0,
+          "lat": -4,
           "basis": "shaping"
         },
         {
@@ -608,6 +652,11 @@
         {
           "lon": -79.87,
           "lat": -2.35,
+          "basis": "shaping"
+        },
+        {
+          "lon": -79.862,
+          "lat": -2.213,
           "basis": "shaping"
         },
         {
@@ -2712,12 +2761,16 @@
           "basis": "shaping"
         },
         {
-          "lon": -52.137,
-          "lat": 4.963,
-          "basis": "shaping"
+          "lon": -51.52,
+          "lat": 4.441,
+          "basis": "gazetteer",
+          "place": "Cape Orange",
+          "date": "1744-02",
+          "ref": "journalduvoyage00laco",
+          "coordSource": "wikidata"
         },
         {
-          "lon": -52.287,
+          "lon": -52.237,
           "lat": 4.963,
           "basis": "shaping"
         },
@@ -2776,18 +2829,95 @@
           "basis": "shaping"
         },
         {
-          "lon": -55.137,
-          "lat": 6.063,
-          "basis": "shaping"
-        },
-        {
           "lon": -55.112,
           "lat": 6.088,
           "basis": "shaping"
         },
         {
-          "lon": 0.988,
-          "lat": 50.912,
+          "lon": -25.412,
+          "lat": 38.238,
+          "basis": "shaping"
+        },
+        {
+          "lon": 1.838,
+          "lat": 50.988,
+          "basis": "shaping"
+        },
+        {
+          "lon": 1.863,
+          "lat": 50.963,
+          "basis": "shaping"
+        },
+        {
+          "lon": 1.856,
+          "lat": 50.947,
+          "basis": "gazetteer",
+          "place": "Calais",
+          "date": "1744-11-07",
+          "ref": "journalduvoyage00laco",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 4.762,
+          "lat": 53.088,
+          "basis": "shaping"
+        },
+        {
+          "lon": 4.787,
+          "lat": 53.088,
+          "basis": "shaping"
+        },
+        {
+          "lon": 4.8,
+          "lat": 53.067,
+          "basis": "gazetteer",
+          "place": "Texel entrance",
+          "date": "1744-11-16",
+          "ref": "journalduvoyage00laco",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 4.787,
+          "lat": 53.063,
+          "basis": "shaping"
+        },
+        {
+          "lon": 4.762,
+          "lat": 53.088,
+          "basis": "shaping"
+        },
+        {
+          "lon": 4.787,
+          "lat": 53.137,
+          "basis": "shaping"
+        },
+        {
+          "lon": 4.912,
+          "lat": 53.262,
+          "basis": "shaping"
+        },
+        {
+          "lon": 4.956,
+          "lat": 53.258,
+          "basis": "gazetteer",
+          "place": "Vlieland",
+          "date": "1744-11-29",
+          "ref": "journalduvoyage00laco",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 4.813,
+          "lat": 53.162,
+          "basis": "shaping"
+        },
+        {
+          "lon": 4.488,
+          "lat": 52.838,
+          "basis": "shaping"
+        },
+        {
+          "lon": 4.488,
+          "lat": 52.387,
           "basis": "shaping"
         },
         {

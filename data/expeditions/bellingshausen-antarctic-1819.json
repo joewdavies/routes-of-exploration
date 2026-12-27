@@ -97,18 +97,65 @@
           "stop": true
         },
         {
-          "lon": 28.963,
-          "lat": 60.037,
+          "lon": 27,
+          "lat": 60.067,
+          "basis": "gazetteer",
+          "place": "Hogland (Gogland)",
+          "date": "1819-07-05",
+          "ref": "ws",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 25.021,
+          "lat": 59.699,
+          "basis": "gazetteer",
+          "place": "Keri (Kokskär) lighthouse",
+          "date": "1819-07-05",
+          "ref": "ws",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 22.063,
+          "lat": 58.963,
           "basis": "shaping"
         },
         {
-          "lon": 21.125,
-          "lat": 59.125,
+          "lon": 22.037,
+          "lat": 58.938,
           "basis": "shaping"
         },
         {
-          "lon": 18.125,
-          "lat": 56.625,
+          "lon": 22.088,
+          "lat": 58.887,
+          "basis": "shaping"
+        },
+        {
+          "lon": 22.213,
+          "lat": 58.887,
+          "basis": "shaping"
+        },
+        {
+          "lon": 22.2,
+          "lat": 58.916,
+          "basis": "gazetteer",
+          "place": "Kõpu (Dagerort) lighthouse",
+          "date": "1819-07-06",
+          "ref": "ws",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 21.512,
+          "lat": 58.838,
+          "basis": "shaping"
+        },
+        {
+          "lon": 17.887,
+          "lat": 57.613,
+          "basis": "shaping"
+        },
+        {
+          "lon": 16.512,
+          "lat": 56.238,
           "basis": "shaping"
         },
         {
@@ -117,13 +164,22 @@
           "basis": "shaping"
         },
         {
-          "lon": 13.125,
-          "lat": 55.125,
+          "lon": 13.238,
+          "lat": 55.313,
           "basis": "shaping"
         },
         {
-          "lon": 12.863,
-          "lat": 55.412,
+          "lon": 12.835,
+          "lat": 55.394,
+          "basis": "gazetteer",
+          "place": "Falsterbo",
+          "date": "1819-07-10",
+          "ref": "ws",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 12.662,
+          "lat": 55.662,
           "basis": "shaping"
         },
         {
@@ -156,27 +212,107 @@
         },
         {
           "lon": 12.637,
-          "lat": 56.037,
+          "lat": 56.063,
           "basis": "shaping"
         },
         {
-          "lon": 10.838,
-          "lat": 57.262,
+          "lon": 12.563,
+          "lat": 56.137,
+          "basis": "shaping"
+        },
+        {
+          "lon": 12.463,
+          "lat": 56.262,
+          "basis": "shaping"
+        },
+        {
+          "lon": 12.467,
+          "lat": 56.3,
+          "basis": "gazetteer",
+          "place": "Kullen (Kullaberg)",
+          "date": "1819-07-21",
+          "ref": "ws",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 11.56,
+          "lat": 56.712,
+          "basis": "gazetteer",
+          "place": "Anholt",
+          "date": "1819-07-21",
+          "ref": "ws",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 11.137,
+          "lat": 57.363,
           "basis": "shaping"
         },
         {
           "lon": 10.588,
+          "lat": 57.722,
+          "basis": "gazetteer",
+          "place": "Skagen",
+          "date": "1819-07-22",
+          "ref": "ws",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 10.488,
           "lat": 57.738,
           "basis": "shaping"
         },
         {
-          "lon": 9.875,
-          "lat": 58.125,
+          "lon": 8.563,
+          "lat": 57.162,
           "basis": "shaping"
         },
         {
-          "lon": 0.625,
-          "lat": 50.375,
+          "lon": 7.512,
+          "lat": 56.113,
+          "basis": "shaping"
+        },
+        {
+          "lon": 1.401,
+          "lat": 51.223,
+          "basis": "gazetteer",
+          "place": "Deal roads",
+          "date": "1819-07-26",
+          "ref": "ws",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 1.438,
+          "lat": 51.188,
+          "basis": "shaping"
+        },
+        {
+          "lon": 1.387,
+          "lat": 51.137,
+          "basis": "shaping"
+        },
+        {
+          "lon": 0.967,
+          "lat": 50.917,
+          "basis": "gazetteer",
+          "place": "Dungeness",
+          "date": "1819-07-27",
+          "ref": "ws",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 0.238,
+          "lat": 50.738,
+          "basis": "shaping"
+        },
+        {
+          "lon": -0.863,
+          "lat": 50.738,
+          "basis": "shaping"
+        },
+        {
+          "lon": -1.062,
+          "lat": 50.787,
           "basis": "shaping"
         },
         {
@@ -198,14 +334,28 @@
           "basis": "shaping"
         },
         {
-          "lon": -1.537,
-          "lat": 50.713,
+          "lon": -1.588,
+          "lat": 50.688,
           "basis": "shaping"
         },
         {
-          "lon": -6.375,
-          "lat": 47.375,
+          "lon": -2.113,
+          "lat": 50.563,
           "basis": "shaping"
+        },
+        {
+          "lon": -3.863,
+          "lat": 50.188,
+          "basis": "shaping"
+        },
+        {
+          "lon": -5.202,
+          "lat": 49.966,
+          "basis": "gazetteer",
+          "place": "Lizard",
+          "date": "1819-08-30",
+          "ref": "ws",
+          "coordSource": "wikidata"
         },
         {
           "lon": -10.15,
@@ -290,6 +440,13 @@
           "source": "bookws"
         },
         {
+          "lon": -21,
+          "lat": 23.45,
+          "basis": "logged",
+          "date": "1819-09-22",
+          "ref": "ws"
+        },
+        {
           "lon": -23.25,
           "lat": 21.483,
           "basis": "logged",
@@ -298,9 +455,23 @@
           "source": "bookws"
         },
         {
-          "lon": -22.662,
-          "lat": 16.063,
+          "lon": -23.812,
+          "lat": 15.063,
           "basis": "shaping"
+        },
+        {
+          "lon": -23.867,
+          "lat": 10.717,
+          "basis": "logged",
+          "date": "1819-10-02",
+          "ref": "ws"
+        },
+        {
+          "lon": -22.2,
+          "lat": 7.667,
+          "basis": "logged",
+          "date": "1819-10-05",
+          "ref": "ws"
         },
         {
           "lon": -22.183,
@@ -335,12 +506,26 @@
           "source": "bookws"
         },
         {
+          "lon": -22.332,
+          "lat": 0,
+          "basis": "logged",
+          "date": "1819-10-18",
+          "ref": "ws"
+        },
+        {
           "lon": -33.533,
           "lat": -15.633,
           "basis": "logged",
           "date": "1819-10-27",
           "ref": "Bellingshausen, Двукратные изыскания (Wikisource text), position for 1819-10-27 (Julian)",
           "source": "bookws"
+        },
+        {
+          "lon": -37.428,
+          "lat": -20.9,
+          "basis": "logged",
+          "date": "1819-10-30",
+          "ref": "ws"
         },
         {
           "lon": -38.758,
@@ -1357,6 +1542,13 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": -165.802,
+          "lat": -10.9,
+          "basis": "logged",
+          "date": "1820-08-11",
+          "ref": "ws"
+        },
+        {
           "lon": -166.152,
           "lat": -14.702,
           "basis": "logged",
@@ -1398,6 +1590,13 @@
           "date": "1820-08-19",
           "ref": "Bellingshausen, Двукратные изыскания (Wikisource text), position for 1820-08-19 (Julian)",
           "source": "bookws"
+        },
+        {
+          "lon": -178.67,
+          "lat": -21.026,
+          "basis": "logged",
+          "date": "1820-08-19",
+          "ref": "ws"
         },
         {
           "lon": 171.329,
@@ -1493,11 +1692,6 @@
         },
         {
           "lon": 150.837,
-          "lat": -34.687,
-          "basis": "shaping"
-        },
-        {
-          "lon": 150.788,
           "lat": -34.687,
           "basis": "shaping"
         },
@@ -1610,6 +1804,13 @@
           "date": "1820-11-29",
           "ref": "Bellingshausen, Двукратные изыскания (Wikisource text), position for 1820-11-29 (Julian)",
           "source": "bookws"
+        },
+        {
+          "lon": 173.773,
+          "lat": -64.317,
+          "basis": "logged",
+          "date": "1820-12-01",
+          "ref": "ws"
         },
         {
           "lon": -178.787,
@@ -2115,6 +2316,13 @@
           "source": "bookws"
         },
         {
+          "lon": -26.585,
+          "lat": 0,
+          "basis": "logged",
+          "date": "1821-05-07",
+          "ref": "ws"
+        },
+        {
           "lon": -31.227,
           "lat": 12.139,
           "basis": "logged",
@@ -2190,6 +2398,40 @@
           "basis": "shaping"
         },
         {
+          "lon": -9.501,
+          "lat": 38.781,
+          "basis": "gazetteer",
+          "place": "Cabo da Roca",
+          "date": "1821-06-17",
+          "ref": "ws",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -9.512,
+          "lat": 38.738,
+          "basis": "shaping"
+        },
+        {
+          "lon": -9.463,
+          "lat": 38.688,
+          "basis": "shaping"
+        },
+        {
+          "lon": -9.363,
+          "lat": 38.662,
+          "basis": "shaping"
+        },
+        {
+          "lon": -9.312,
+          "lat": 38.662,
+          "basis": "shaping"
+        },
+        {
+          "lon": -9.162,
+          "lat": 38.713,
+          "basis": "shaping"
+        },
+        {
           "lon": -9.139,
           "lat": 38.708,
           "basis": "gazetteer",
@@ -2209,59 +2451,87 @@
           "basis": "shaping"
         },
         {
-          "lon": -9.512,
-          "lat": 38.738,
+          "lon": -15.6,
+          "lat": 42.067,
+          "basis": "logged",
+          "date": "1821-07-06",
+          "ref": "ws"
+        },
+        {
+          "lon": -5.202,
+          "lat": 49.966,
+          "basis": "gazetteer",
+          "place": "Lizard",
+          "date": "1821-07-10",
+          "ref": "ws",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 0.363,
+          "lat": 50.762,
           "basis": "shaping"
         },
         {
-          "lon": -9.875,
-          "lat": 43.375,
+          "lon": 0.988,
+          "lat": 50.912,
           "basis": "shaping"
         },
         {
-          "lon": -4.287,
-          "lat": 48.963,
+          "lon": 1.312,
+          "lat": 51.127,
+          "basis": "gazetteer",
+          "place": "Dover",
+          "date": "1821-07-12",
+          "ref": "ws",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 1.338,
+          "lat": 51.137,
           "basis": "shaping"
         },
         {
-          "lon": -2.875,
-          "lat": 50.125,
+          "lon": 1.387,
+          "lat": 51.137,
           "basis": "shaping"
         },
         {
-          "lon": 1.125,
-          "lat": 50.875,
+          "lon": 9.512,
+          "lat": 57.738,
           "basis": "shaping"
         },
         {
-          "lon": 8.463,
-          "lat": 57.162,
+          "lon": 10.563,
+          "lat": 57.738,
           "basis": "shaping"
         },
         {
-          "lon": 10.125,
-          "lat": 58.125,
-          "basis": "shaping"
+          "lon": 10.588,
+          "lat": 57.722,
+          "basis": "gazetteer",
+          "place": "Skagen",
+          "date": "1821-07-15",
+          "ref": "ws",
+          "coordSource": "wikidata"
         },
         {
-          "lon": 11.287,
-          "lat": 57.213,
-          "basis": "shaping"
-        },
-        {
-          "lon": 12.637,
-          "lat": 56.037,
+          "lon": 11.213,
+          "lat": 57.287,
           "basis": "shaping"
         },
         {
           "lon": 12.613,
-          "lat": 55.762,
+          "lat": 56.063,
           "basis": "shaping"
         },
         {
-          "lon": 12.588,
-          "lat": 55.688,
-          "basis": "shaping"
+          "lon": 12.611,
+          "lat": 56.036,
+          "basis": "gazetteer",
+          "place": "Helsingør",
+          "date": "1821-07-17",
+          "ref": "ws",
+          "coordSource": "wikidata"
         },
         {
           "lon": 12.569,
@@ -2305,6 +2575,11 @@
         {
           "lon": 19.625,
           "lat": 57.625,
+          "basis": "shaping"
+        },
+        {
+          "lon": 22.787,
+          "lat": 59.338,
           "basis": "shaping"
         },
         {

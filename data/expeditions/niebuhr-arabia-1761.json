@@ -136,73 +136,75 @@
           "basis": "shaping"
         },
         {
-          "lon": 10.238,
-          "lat": 58.063,
+          "lon": 10.838,
+          "lat": 57.262,
           "basis": "shaping"
         },
         {
-          "lon": 9.625,
-          "lat": 58.125,
+          "lon": 10.512,
+          "lat": 57.713,
           "basis": "shaping"
         },
         {
-          "lon": 1.387,
-          "lat": 51.137,
+          "lon": 6.688,
+          "lat": 58.037,
           "basis": "shaping"
         },
         {
-          "lon": 0.625,
-          "lat": 50.375,
+          "lon": -1.137,
+          "lat": 60.537,
           "basis": "shaping"
         },
         {
-          "lon": -2.437,
-          "lat": 49.512,
+          "lon": -1.338,
+          "lat": 60.637,
           "basis": "shaping"
         },
         {
-          "lon": -2.562,
-          "lat": 49.387,
+          "lon": -7.262,
+          "lat": 61.688,
           "basis": "shaping"
         },
         {
-          "lon": -5.375,
-          "lat": 48.375,
+          "lon": -19,
+          "lat": 63,
+          "basis": "derived",
+          "date": "1761-03",
+          "ref": "bim_eighteenth-century_travels-through-arabia-_niebuhr-carsten_1792_1",
+          "note": "The book gives 63 degrees north, near the coast of Iceland, and no longitude; that of central Iceland is used."
+        },
+        {
+          "lon": -9.512,
+          "lat": 38.738,
           "basis": "shaping"
         },
         {
-          "lon": -9.875,
-          "lat": 42.125,
+          "lon": -9.012,
+          "lat": 37.037,
           "basis": "shaping"
         },
         {
-          "lon": -9.375,
-          "lat": 36.875,
+          "lon": -8.994,
+          "lat": 37.025,
+          "basis": "gazetteer",
+          "place": "Cape St. Vincent",
+          "date": "1761-04-21",
+          "ref": "bim_eighteenth-century_travels-through-arabia-_niebuhr-carsten_1792_1",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -5.613,
+          "lat": 35.988,
           "basis": "shaping"
         },
         {
-          "lon": -5.625,
-          "lat": 35.875,
+          "lon": -2.088,
+          "lat": 36.763,
           "basis": "shaping"
         },
         {
-          "lon": -2.338,
-          "lat": 36.713,
-          "basis": "shaping"
-        },
-        {
-          "lon": -2.162,
-          "lat": 36.713,
-          "basis": "shaping"
-        },
-        {
-          "lon": -0.625,
-          "lat": 37.125,
-          "basis": "shaping"
-        },
-        {
-          "lon": 5.338,
-          "lat": 43.287,
+          "lon": -0.687,
+          "lat": 37.638,
           "basis": "shaping"
         },
         {
@@ -423,6 +425,11 @@
         {
           "lon": 28.938,
           "lat": 40.963,
+          "basis": "shaping"
+        },
+        {
+          "lon": 26.713,
+          "lat": 40.412,
           "basis": "shaping"
         },
         {
@@ -1065,18 +1072,37 @@
           "basis": "shaping"
         },
         {
-          "lon": 33.563,
-          "lat": 28.213,
+          "lon": 33.588,
+          "lat": 28.188,
           "basis": "shaping"
         },
         {
-          "lon": 33.375,
-          "lat": 28.375,
+          "lon": 33.813,
+          "lat": 27.963,
           "basis": "shaping"
         },
         {
-          "lon": 37.875,
-          "lat": 23.875,
+          "lon": 34.012,
+          "lat": 27.813,
+          "basis": "shaping"
+        },
+        {
+          "lon": 34.188,
+          "lat": 27.737,
+          "basis": "shaping"
+        },
+        {
+          "lon": 34.21,
+          "lat": 27.769,
+          "basis": "gazetteer",
+          "place": "Ras Muhammad",
+          "date": "1762-10",
+          "ref": "bim_eighteenth-century_travels-through-arabia-_niebuhr-carsten_1792_1",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 37.563,
+          "lat": 24.237,
           "basis": "shaping"
         },
         {
@@ -1432,18 +1458,42 @@
           "basis": "shaping"
         },
         {
-          "lon": 43.438,
+          "lon": 43.188,
+          "lat": 13.263,
+          "basis": "shaping"
+        },
+        {
+          "lon": 43.421,
+          "lat": 12.66,
+          "basis": "gazetteer",
+          "place": "Perim",
+          "date": "1763-08-24",
+          "ref": "bim_eighteenth-century_travels-through-arabia-_niebuhr-carsten_1792_2",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 43.988,
+          "lat": 12.588,
+          "basis": "shaping"
+        },
+        {
+          "lon": 44.287,
+          "lat": 12.612,
+          "basis": "shaping"
+        },
+        {
+          "lon": 44.887,
           "lat": 12.737,
           "basis": "shaping"
         },
         {
-          "lon": 43.488,
-          "lat": 12.688,
+          "lon": 47.438,
+          "lat": 13.638,
           "basis": "shaping"
         },
         {
-          "lon": 43.875,
-          "lat": 12.375,
+          "lon": 48.738,
+          "lat": 14.063,
           "basis": "shaping"
         },
         {
@@ -1568,6 +1618,40 @@
           "basis": "shaping"
         },
         {
+          "lon": 59.387,
+          "lat": 22.713,
+          "basis": "shaping"
+        },
+        {
+          "lon": 59.37,
+          "lat": 22.7,
+          "basis": "gazetteer",
+          "place": "Ras Qalhat",
+          "date": "1764-12-22",
+          "ref": "qdtf_voyage-en-arabie-et-en-dautres-pays-circonvoisins-book-2-gernam-to-french-1780-carsten-niebuhr",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 59.387,
+          "lat": 22.737,
+          "basis": "shaping"
+        },
+        {
+          "lon": 59.162,
+          "lat": 23.162,
+          "basis": "shaping"
+        },
+        {
+          "lon": 58.688,
+          "lat": 23.638,
+          "basis": "shaping"
+        },
+        {
+          "lon": 58.613,
+          "lat": 23.638,
+          "basis": "shaping"
+        },
+        {
           "lon": 58.588,
           "lat": 23.638,
           "basis": "shaping"
@@ -1587,23 +1671,100 @@
           "basis": "shaping"
         },
         {
+          "lon": 57.776,
+          "lat": 25.645,
+          "basis": "gazetteer",
+          "place": "Cape Jask",
+          "date": "1765-01-20",
+          "ref": "qdtf_voyage-en-arabie-et-en-dautres-pays-circonvoisins-book-2-gernam-to-french-1780-carsten-niebuhr",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 56.912,
+          "lat": 25.888,
+          "basis": "shaping"
+        },
+        {
           "lon": 56.387,
           "lat": 26.362,
           "basis": "shaping"
         },
         {
-          "lon": 56.125,
-          "lat": 26.375,
+          "lon": 55.299,
+          "lat": 26.266,
+          "basis": "gazetteer",
+          "place": "Tunb island",
+          "date": "1765-01-24",
+          "ref": "qdtf_voyage-en-arabie-et-en-dautres-pays-circonvoisins-book-2-gernam-to-french-1780-carsten-niebuhr",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 54.488,
+          "lat": 26.537,
           "basis": "shaping"
         },
         {
-          "lon": 52.875,
-          "lat": 26.625,
+          "lon": 53.662,
+          "lat": 26.713,
           "basis": "shaping"
         },
         {
-          "lon": 50.625,
-          "lat": 28.625,
+          "lon": 52.787,
+          "lat": 27.213,
+          "basis": "shaping"
+        },
+        {
+          "lon": 52.688,
+          "lat": 27.287,
+          "basis": "shaping"
+        },
+        {
+          "lon": 51.963,
+          "lat": 27.813,
+          "basis": "shaping"
+        },
+        {
+          "lon": 51.961,
+          "lat": 27.873,
+          "basis": "gazetteer",
+          "place": "Cape Berdistan",
+          "date": "1765-02-01",
+          "ref": "qdtf_voyage-en-arabie-et-en-dautres-pays-circonvoisins-book-2-gernam-to-french-1780-carsten-niebuhr",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 51.938,
+          "lat": 27.813,
+          "basis": "shaping"
+        },
+        {
+          "lon": 51.912,
+          "lat": 27.787,
+          "basis": "shaping"
+        },
+        {
+          "lon": 51.588,
+          "lat": 27.813,
+          "basis": "shaping"
+        },
+        {
+          "lon": 51.363,
+          "lat": 28.013,
+          "basis": "shaping"
+        },
+        {
+          "lon": 51.238,
+          "lat": 28.138,
+          "basis": "shaping"
+        },
+        {
+          "lon": 51.037,
+          "lat": 28.537,
+          "basis": "shaping"
+        },
+        {
+          "lon": 50.838,
+          "lat": 28.862,
           "basis": "shaping"
         },
         {
@@ -2045,6 +2206,11 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 36.137,
+          "lat": 36.613,
+          "basis": "shaping"
+        },
+        {
           "lon": 35.75,
           "lat": 36.45,
           "basis": "shaping"
@@ -2068,6 +2234,11 @@
           "ref": "Niebuhr, Reisebeschreibung vol. 3 (1837), p. 20",
           "source": "reise3",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 34.738,
+          "lat": 32.063,
+          "basis": "shaping"
         },
         {
           "lon": 34.753,
@@ -2156,6 +2327,11 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 34.713,
+          "lat": 32.112,
+          "basis": "shaping"
+        },
+        {
           "lon": 34.65,
           "lat": 32.3,
           "basis": "shaping"
@@ -2163,6 +2339,11 @@
         {
           "lon": 34.9,
           "lat": 32.92,
+          "basis": "shaping"
+        },
+        {
+          "lon": 35.063,
+          "lat": 32.963,
           "basis": "shaping"
         },
         {
@@ -2176,13 +2357,23 @@
           "coordSource": "wikidata"
         },
         {
-          "lon": 35.0,
+          "lon": 35.037,
+          "lat": 33.037,
+          "basis": "shaping"
+        },
+        {
+          "lon": 35,
           "lat": 33.05,
           "basis": "shaping"
         },
         {
           "lon": 35.1,
           "lat": 33.27,
+          "basis": "shaping"
+        },
+        {
+          "lon": 35.188,
+          "lat": 33.263,
           "basis": "shaping"
         },
         {
@@ -2198,6 +2389,11 @@
         {
           "lon": 35.18,
           "lat": 33.42,
+          "basis": "shaping"
+        },
+        {
+          "lon": 35.338,
+          "lat": 33.563,
           "basis": "shaping"
         },
         {
@@ -2297,6 +2493,11 @@
           "basis": "shaping"
         },
         {
+          "lon": 35.813,
+          "lat": 34.463,
+          "basis": "shaping"
+        },
+        {
           "lon": 35.834,
           "lat": 34.437,
           "basis": "gazetteer",
@@ -2305,6 +2506,11 @@
           "ref": "Niebuhr, Reisebeschreibung vol. 3 (1837), p. 91",
           "source": "reise3",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 35.813,
+          "lat": 34.463,
+          "basis": "shaping"
         },
         {
           "lon": 35.75,
@@ -2696,6 +2902,11 @@
           "ref": "Niebuhr, Reisebeschreibung vol. 3 (1837), p. 153",
           "source": "reise3",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 28.863,
+          "lat": 40.412,
+          "basis": "shaping"
         },
         {
           "lon": 28.75,

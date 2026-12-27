@@ -133,6 +133,11 @@
           "basis": "shaping"
         },
         {
+          "lon": -1.863,
+          "lat": 47.262,
+          "basis": "shaping"
+        },
+        {
           "lon": -1.887,
           "lat": 47.262,
           "basis": "shaping"
@@ -246,6 +251,13 @@
           "basis": "shaping"
         },
         {
+          "lon": -25.663,
+          "lat": 1.667,
+          "basis": "logged",
+          "date": "1767-01-06",
+          "ref": "voyageautourdumo00boug"
+        },
+        {
           "lon": -25.2,
           "lat": 0,
           "basis": "logged",
@@ -254,13 +266,25 @@
           "ref": "Forster translation (1772), part I, chapter I, observations of 8 January"
         },
         {
-          "lon": -41.137,
-          "lat": -22.187,
+          "lon": -30.996,
+          "lat": -10.583,
+          "basis": "logged",
+          "date": "1767-01-14",
+          "ref": "voyageautourdumo00boug"
+        },
+        {
+          "lon": -41.287,
+          "lat": -22.312,
           "basis": "shaping"
         },
         {
-          "lon": -53.875,
-          "lat": -35.375,
+          "lon": -54.487,
+          "lat": -34.962,
+          "basis": "shaping"
+        },
+        {
+          "lon": -56.162,
+          "lat": -34.937,
           "basis": "shaping"
         },
         {
@@ -275,6 +299,11 @@
         {
           "lon": -58.312,
           "lat": -51.512,
+          "basis": "shaping"
+        },
+        {
+          "lon": -58.287,
+          "lat": -51.537,
           "basis": "shaping"
         },
         {
@@ -330,14 +359,32 @@
           "basis": "shaping"
         },
         {
-          "lon": -54.213,
-          "lat": -34.812,
+          "lon": -53.789,
+          "lat": -34.398,
+          "basis": "gazetteer",
+          "place": "Cape Castillos (Cabo Polonio)",
+          "date": "1767-07",
+          "ref": "voyageautourdumo00boug",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -53.787,
+          "lat": -34.412,
           "basis": "shaping"
         },
         {
-          "lon": -54.875,
-          "lat": -35.375,
+          "lon": -54.537,
+          "lat": -35.012,
           "basis": "shaping"
+        },
+        {
+          "lon": -54.883,
+          "lat": -35.024,
+          "basis": "gazetteer",
+          "place": "Isla de Lobos",
+          "date": "1767-07",
+          "ref": "voyageautourdumo00boug",
+          "coordSource": "wikidata"
         },
         {
           "lon": -56.191,
@@ -550,6 +597,24 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": -140.883,
+          "lat": -18.233,
+          "basis": "gazetteer",
+          "place": "Hao (Harp Island)",
+          "date": "1768-03-23",
+          "ref": "voyageautourdumo00boug",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -148.067,
+          "lat": -17.867,
+          "basis": "gazetteer",
+          "place": "Mehetia (Pic de la Boudeuse)",
+          "date": "1768-04-02",
+          "ref": "voyageautourdumo00boug",
+          "coordSource": "wikidata"
+        },
+        {
           "lon": -149.3,
           "lat": -17.6,
           "basis": "gazetteer",
@@ -585,8 +650,37 @@
           "coordSource": "wikidata"
         },
         {
-          "lon": -170.987,
-          "lat": -14.412,
+          "lon": -177.787,
+          "lat": -14.362,
+          "basis": "shaping"
+        },
+        {
+          "lon": -178.112,
+          "lat": -14.362,
+          "basis": "shaping"
+        },
+        {
+          "lon": -178.137,
+          "lat": -14.338,
+          "basis": "shaping"
+        },
+        {
+          "lon": -178.137,
+          "lat": -14.312,
+          "basis": "shaping"
+        },
+        {
+          "lon": -178.14,
+          "lat": -14.277,
+          "basis": "gazetteer",
+          "place": "Futuna",
+          "date": "1768-05-11",
+          "ref": "voyageautourdumo00boug",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -178.162,
+          "lat": -14.312,
           "basis": "shaping"
         },
         {
@@ -821,6 +915,15 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 144.272,
+          "lat": -1.335,
+          "basis": "gazetteer",
+          "place": "Ninigo Islands (Echiquier)",
+          "date": "1768-08-10",
+          "ref": "voyageautourdumo00boug",
+          "coordSource": "wikidata"
+        },
+        {
           "lon": 138.612,
           "lat": -1.283,
           "basis": "logged",
@@ -884,33 +987,71 @@
           "coordSource": "wikidata"
         },
         {
-          "lon": 122.913,
-          "lat": -4.437,
+          "lon": 122.887,
+          "lat": -4.463,
           "basis": "shaping"
         },
         {
-          "lon": 122.387,
-          "lat": -4.662,
+          "lon": 122.863,
+          "lat": -4.513,
           "basis": "shaping"
         },
         {
-          "lon": 120.438,
-          "lat": -5.812,
+          "lon": 122.837,
+          "lat": -4.562,
           "basis": "shaping"
         },
         {
-          "lon": 120.125,
-          "lat": -6.125,
+          "lon": 122.813,
+          "lat": -4.612,
           "basis": "shaping"
         },
         {
-          "lon": 106.625,
-          "lat": -5.875,
+          "lon": 122.788,
+          "lat": -4.763,
+          "basis": "shaping"
+        },
+        {
+          "lon": 122.762,
+          "lat": -5.062,
+          "basis": "shaping"
+        },
+        {
+          "lon": 122.677,
+          "lat": -5.14,
+          "basis": "gazetteer",
+          "place": "Buton Strait",
+          "date": "1768-09-12",
+          "ref": "voyageautourdumo00boug",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 122.688,
+          "lat": -5.287,
+          "basis": "shaping"
+        },
+        {
+          "lon": 122.488,
+          "lat": -5.487,
+          "basis": "shaping"
+        },
+        {
+          "lon": 120.466,
+          "lat": -5.694,
+          "basis": "gazetteer",
+          "place": "Selayar Strait",
+          "date": "1768-09-18",
+          "ref": "voyageautourdumo00boug",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 107.063,
+          "lat": -5.862,
           "basis": "shaping"
         },
         {
           "lon": 106.837,
-          "lat": -6.088,
+          "lat": -6.062,
           "basis": "shaping"
         },
         {
@@ -991,6 +1132,11 @@
           "basis": "shaping"
         },
         {
+          "lon": 57.463,
+          "lat": -20.162,
+          "basis": "shaping"
+        },
+        {
           "lon": 57.499,
           "lat": -20.162,
           "basis": "gazetteer",
@@ -1052,8 +1198,32 @@
           "coordSource": "wikidata"
         },
         {
-          "lon": -14.312,
-          "lat": -7.987,
+          "lon": -5.812,
+          "lat": -15.987,
+          "basis": "shaping"
+        },
+        {
+          "lon": -5.762,
+          "lat": -15.937,
+          "basis": "shaping"
+        },
+        {
+          "lon": -5.738,
+          "lat": -15.937,
+          "basis": "shaping"
+        },
+        {
+          "lon": -5.715,
+          "lat": -15.965,
+          "basis": "gazetteer",
+          "place": "Saint Helena",
+          "date": "1769-01-29",
+          "ref": "voyageautourdumo00boug",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -5.738,
+          "lat": -15.937,
           "basis": "shaping"
         },
         {
@@ -1118,13 +1288,27 @@
           "basis": "shaping"
         },
         {
-          "lon": -3.713,
+          "lon": -5.098,
+          "lat": 48.455,
+          "basis": "gazetteer",
+          "place": "Ushant",
+          "date": "1769-03-14",
+          "ref": "voyageautourdumo00boug",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -3.812,
           "lat": 48.863,
           "basis": "shaping"
         },
         {
-          "lon": -2.625,
-          "lat": 49.125,
+          "lon": -2.238,
+          "lat": 48.838,
+          "basis": "shaping"
+        },
+        {
+          "lon": -2.062,
+          "lat": 48.662,
           "basis": "shaping"
         },
         {

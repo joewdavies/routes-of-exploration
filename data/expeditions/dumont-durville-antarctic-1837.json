@@ -1224,6 +1224,16 @@
           "stop": true
         },
         {
+          "lon": -58.463,
+          "lat": -63.512,
+          "basis": "shaping"
+        },
+        {
+          "lon": -58.487,
+          "lat": -63.487,
+          "basis": "shaping"
+        },
+        {
           "lon": -58.562,
           "lat": -63.462,
           "basis": "shaping"
@@ -3406,6 +3416,11 @@
           "basis": "shaping"
         },
         {
+          "lon": 130.637,
+          "lat": -3.362,
+          "basis": "shaping"
+        },
+        {
           "lon": 130.5,
           "lat": -3.37,
           "basis": "logged",
@@ -3910,6 +3925,11 @@
         },
         {
           "lon": 121.087,
+          "lat": 6.112,
+          "basis": "shaping"
+        },
+        {
+          "lon": 121.087,
           "lat": 6.138,
           "basis": "shaping"
         },
@@ -4327,6 +4347,16 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 106.813,
+          "lat": -6.088,
+          "basis": "shaping"
+        },
+        {
+          "lon": 106.788,
+          "lat": -6.062,
+          "basis": "shaping"
+        },
+        {
           "lon": 106.762,
           "lat": -6.037,
           "basis": "shaping"
@@ -4347,11 +4377,6 @@
         {
           "lon": 105.637,
           "lat": -5.812,
-          "basis": "shaping"
-        },
-        {
-          "lon": 105.637,
-          "lat": -5.787,
           "basis": "shaping"
         },
         {
@@ -5318,6 +5343,11 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 166.063,
+          "lat": -50.662,
+          "basis": "shaping"
+        },
+        {
           "lon": 166.038,
           "lat": -50.637,
           "basis": "shaping"
@@ -5475,11 +5505,6 @@
           "basis": "shaping"
         },
         {
-          "lon": 172.962,
-          "lat": -43.837,
-          "basis": "shaping"
-        },
-        {
           "lon": 172.968,
           "lat": -43.804,
           "basis": "gazetteer",
@@ -5489,6 +5514,11 @@
           "ref": "French expedition of 1837–40 (French Wikipedia), 1840-04-10",
           "coordSource": "wikidata",
           "stop": true
+        },
+        {
+          "lon": 173.087,
+          "lat": -43.887,
+          "basis": "shaping"
         },
         {
           "lon": 173.188,
@@ -5507,6 +5537,11 @@
           "date": "1840-04-20",
           "ref": "Noon position in the transcribed log",
           "source": "log"
+        },
+        {
+          "lon": 173.712,
+          "lat": -42.462,
+          "basis": "shaping"
         },
         {
           "lon": 173.813,
@@ -6622,9 +6657,13 @@
           "source": "log"
         },
         {
-          "lon": -5.588,
-          "lat": 36.013,
-          "basis": "shaping"
+          "lon": -5.516,
+          "lat": 35.974,
+          "basis": "gazetteer",
+          "place": "Strait of Gibraltar",
+          "date": "1840-11-01",
+          "ref": "voyageaupolesude10dumo",
+          "coordSource": "wikidata"
         },
         {
           "lon": -2.088,
@@ -6637,14 +6676,18 @@
           "basis": "shaping"
         },
         {
-          "lon": 3.287,
-          "lat": 41.963,
+          "lon": 0.238,
+          "lat": 38.762,
           "basis": "shaping"
         },
         {
-          "lon": 5.938,
-          "lat": 43.113,
-          "basis": "shaping"
+          "lon": 5.858,
+          "lat": 43.047,
+          "basis": "gazetteer",
+          "place": "Cap Sicié",
+          "date": "1840-11-06",
+          "ref": "voyageaupolesude10dumo",
+          "coordSource": "wikidata"
         },
         {
           "lon": 5.931,

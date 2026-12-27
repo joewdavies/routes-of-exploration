@@ -120,13 +120,41 @@
           "stop": true
         },
         {
-          "lon": -9.537,
-          "lat": 42.613,
+          "lon": -8.383,
+          "lat": 44.1,
+          "basis": "logged",
+          "date": "1776-07-22",
+          "ref": "g14611"
+        },
+        {
+          "lon": -9.287,
+          "lat": 43.088,
           "basis": "shaping"
         },
         {
-          "lon": -16.113,
-          "lat": 28.513,
+          "lon": -9.287,
+          "lat": 42.988,
+          "basis": "shaping"
+        },
+        {
+          "lon": -9.272,
+          "lat": 42.883,
+          "basis": "gazetteer",
+          "place": "Cape Finisterre",
+          "date": "1776-07-24",
+          "ref": "g14611",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -15.446,
+          "lat": 31.167,
+          "basis": "logged",
+          "date": "1776-07-30",
+          "ref": "g14611"
+        },
+        {
+          "lon": -16.088,
+          "lat": 28.537,
           "basis": "shaping"
         },
         {
@@ -175,6 +203,20 @@
           "ref": "Kerr, vol. 15, journal for August 1776, off the Cape Verde islands"
         },
         {
+          "lon": -24,
+          "lat": 12,
+          "basis": "logged",
+          "date": "1776-08-15",
+          "ref": "g14611"
+        },
+        {
+          "lon": -20,
+          "lat": 5,
+          "basis": "logged",
+          "date": "1776-08",
+          "ref": "g14611"
+        },
+        {
           "lon": -25,
           "lat": 2,
           "basis": "logged",
@@ -187,6 +229,13 @@
           "basis": "logged",
           "date": "1776-09-01",
           "ref": "Kerr, vol. 15, journal for 1 September 1776"
+        },
+        {
+          "lon": -30,
+          "lat": -3,
+          "basis": "logged",
+          "date": "1776-09-03",
+          "ref": "g14611"
         },
         {
           "lon": -34.27,
@@ -394,6 +443,11 @@
           "basis": "shaping"
         },
         {
+          "lon": 69.163,
+          "lat": -49.112,
+          "basis": "shaping"
+        },
+        {
           "lon": 69.15,
           "lat": -49.25,
           "basis": "gazetteer",
@@ -404,12 +458,12 @@
           "coordSource": "wikidata"
         },
         {
-          "lon": 69.163,
-          "lat": -49.112,
+          "lon": 69.188,
+          "lat": -49.087,
           "basis": "shaping"
         },
         {
-          "lon": 69.188,
+          "lon": 69.288,
           "lat": -49.087,
           "basis": "shaping"
         },
@@ -755,11 +809,6 @@
           "source": "wpc",
           "coordSource": "wikidata",
           "stop": true
-        },
-        {
-          "lon": 174.038,
-          "lat": -41.237,
-          "basis": "shaping"
         },
         {
           "lon": 174.188,
@@ -1445,11 +1494,6 @@
         {
           "lon": -149.462,
           "lat": -17.737,
-          "basis": "shaping"
-        },
-        {
-          "lon": -149.462,
-          "lat": -17.687,
           "basis": "shaping"
         },
         {
@@ -2839,6 +2883,11 @@
         },
         {
           "lon": -166.537,
+          "lat": 53.912,
+          "basis": "shaping"
+        },
+        {
+          "lon": -166.537,
           "lat": 53.874,
           "basis": "gazetteer",
           "place": "Unalaska",
@@ -3247,7 +3296,7 @@
         },
         {
           "lon": -177.437,
-          "lat": 68.113,
+          "lat": 68.213,
           "basis": "shaping"
         },
         {
@@ -3257,11 +3306,6 @@
           "date": "1778-08-31",
           "ref": "Noon position in the transcribed log",
           "source": "log"
-        },
-        {
-          "lon": -177.287,
-          "lat": 68.188,
-          "basis": "shaping"
         },
         {
           "lon": -177.262,
@@ -3561,6 +3605,11 @@
         {
           "lon": -166.637,
           "lat": 54.037,
+          "basis": "shaping"
+        },
+        {
+          "lon": -166.562,
+          "lat": 53.963,
           "basis": "shaping"
         },
         {
@@ -4373,6 +4422,13 @@
           "date": "1779-04-02",
           "ref": "Noon position in the transcribed log",
           "source": "log"
+        },
+        {
+          "lon": 173.5,
+          "lat": 26.283,
+          "basis": "logged",
+          "date": "1779-04-04",
+          "ref": "g15425"
         },
         {
           "lon": 171.28,
@@ -5995,11 +6051,6 @@
           "basis": "shaping"
         },
         {
-          "lon": 18.463,
-          "lat": -34.187,
-          "basis": "shaping"
-        },
-        {
           "lon": 18.436,
           "lat": -34.193,
           "basis": "gazetteer",
@@ -6007,11 +6058,6 @@
           "date": "1780-04-13",
           "ref": "Kerr, vol. 17, account for 12–13 April 1780",
           "coordSource": "wikidata"
-        },
-        {
-          "lon": 18.463,
-          "lat": -34.187,
-          "basis": "shaping"
         },
         {
           "lon": 18.488,

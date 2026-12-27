@@ -137,6 +137,22 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": -13.83,
+          "lat": 39.833,
+          "basis": "logged",
+          "date": "1799-06-09",
+          "ref": "g6322"
+        },
+        {
+          "lon": -13.535,
+          "lat": 29.297,
+          "basis": "gazetteer",
+          "place": "Channel between Alegranza and Montaña Clara",
+          "date": "1799-06-17",
+          "ref": "g6322",
+          "coordSource": "wikidata"
+        },
+        {
           "lon": -13.5,
           "lat": 29.25,
           "basis": "gazetteer",
@@ -181,7 +197,19 @@
         },
         {
           "lon": -17.463,
-          "lat": 28.213,
+          "lat": 28.162,
+          "basis": "shaping"
+        },
+        {
+          "lon": -58.563,
+          "lat": 10.767,
+          "basis": "logged",
+          "date": "1799-07-12",
+          "ref": "g6322"
+        },
+        {
+          "lon": -60.612,
+          "lat": 11.362,
           "basis": "shaping"
         },
         {
@@ -2460,43 +2488,67 @@
           "basis": "shaping"
         },
         {
-          "lon": -74.875,
-          "lat": 18.625,
+          "lon": -73.794,
+          "lat": 17,
+          "basis": "logged",
+          "date": "1800-12-04",
+          "ref": "g7254"
+        },
+        {
+          "lon": -77.45,
+          "lat": 17.1,
+          "basis": "gazetteer",
+          "place": "Pedro Bank",
+          "date": "1800-12-06",
+          "ref": "g7254",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -81.137,
+          "lat": 19.388,
           "basis": "shaping"
         },
         {
-          "lon": -73.875,
-          "lat": 20.375,
+          "lon": -81.212,
+          "lat": 19.388,
           "basis": "shaping"
         },
         {
-          "lon": -77.537,
-          "lat": 21.912,
+          "lon": -81.237,
+          "lat": 19.362,
           "basis": "shaping"
         },
         {
-          "lon": -77.712,
-          "lat": 21.888,
+          "lon": -81.24,
+          "lat": 19.33,
+          "basis": "gazetteer",
+          "place": "Grand Cayman",
+          "date": "1800-12-09",
+          "ref": "g7254",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -81.262,
+          "lat": 19.362,
           "basis": "shaping"
         },
         {
-          "lon": -77.787,
-          "lat": 21.938,
+          "lon": -81.312,
+          "lat": 19.412,
           "basis": "shaping"
         },
         {
-          "lon": -77.937,
-          "lat": 22.063,
-          "basis": "shaping"
+          "lon": -84.92,
+          "lat": 21.864,
+          "basis": "gazetteer",
+          "place": "Cape San Antonio, Cuba",
+          "date": "1800-12",
+          "ref": "g7254",
+          "coordSource": "wikidata"
         },
         {
-          "lon": -78.287,
-          "lat": 22.287,
-          "basis": "shaping"
-        },
-        {
-          "lon": -81.625,
-          "lat": 23.625,
+          "lon": -83.637,
+          "lat": 23.138,
           "basis": "shaping"
         },
         {
@@ -2615,6 +2667,36 @@
           "lon": -79.987,
           "lat": 21.787,
           "basis": "shaping"
+        },
+        {
+          "lon": -79.788,
+          "lat": 19.681,
+          "basis": "logged",
+          "date": "1801-03-17",
+          "ref": "g7254"
+        },
+        {
+          "lon": -79.496,
+          "lat": 18.294,
+          "basis": "logged",
+          "date": "1801-03-18",
+          "ref": "g7254"
+        },
+        {
+          "lon": -78.713,
+          "lat": 17.117,
+          "basis": "logged",
+          "date": "1801-03-19",
+          "ref": "g7254"
+        },
+        {
+          "lon": -78.633,
+          "lat": 15.883,
+          "basis": "gazetteer",
+          "place": "Bajo Nuevo",
+          "date": "1801-03-21",
+          "ref": "g7254",
+          "coordSource": "wikidata"
         },
         {
           "lon": -75.812,
@@ -3440,33 +3522,67 @@
           "basis": "shaping"
         },
         {
-          "lon": -81.625,
-          "lat": -5.625,
+          "lon": -81.337,
+          "lat": -5.763,
           "basis": "shaping"
         },
         {
-          "lon": -81.125,
-          "lat": -3.375,
+          "lon": -81.337,
+          "lat": -4.737,
           "basis": "shaping"
         },
         {
-          "lon": -80.137,
-          "lat": -2.662,
+          "lon": -81.326,
+          "lat": -4.679,
+          "basis": "gazetteer",
+          "place": "Punta Pariñas",
+          "date": "1802-12",
+          "ref": "lifeofalexanderv01bruhrich",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -81.362,
+          "lat": -4.687,
           "basis": "shaping"
         },
         {
-          "lon": -79.912,
-          "lat": -2.562,
+          "lon": -81.387,
+          "lat": -4.662,
+          "basis": "shaping"
+        },
+        {
+          "lon": -81.312,
+          "lat": -4.362,
+          "basis": "shaping"
+        },
+        {
+          "lon": -81.287,
+          "lat": -4.263,
+          "basis": "shaping"
+        },
+        {
+          "lon": -81.237,
+          "lat": -4.187,
+          "basis": "shaping"
+        },
+        {
+          "lon": -81.087,
+          "lat": -4.013,
+          "basis": "shaping"
+        },
+        {
+          "lon": -80.937,
+          "lat": -3.838,
           "basis": "shaping"
         },
         {
           "lon": -79.837,
-          "lat": -2.437,
+          "lat": -2.713,
           "basis": "shaping"
         },
         {
           "lon": -79.837,
-          "lat": -2.287,
+          "lat": -2.388,
           "basis": "shaping"
         },
         {
@@ -3786,8 +3902,27 @@
           "coordSource": "wikidata"
         },
         {
-          "lon": -79.625,
-          "lat": 26.125,
+          "lon": -80.926,
+          "lat": 23.934,
+          "basis": "gazetteer",
+          "place": "Straits of Florida (Bahama Channel)",
+          "date": "1804-05",
+          "ref": "lifeofalexanderv01bruhrich",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -80.462,
+          "lat": 25.213,
+          "basis": "shaping"
+        },
+        {
+          "lon": -80.312,
+          "lat": 25.362,
+          "basis": "shaping"
+        },
+        {
+          "lon": -80.087,
+          "lat": 25.912,
           "basis": "shaping"
         },
         {
@@ -3796,13 +3931,13 @@
           "basis": "shaping"
         },
         {
-          "lon": -74.875,
-          "lat": 37.625,
+          "lon": -75.012,
+          "lat": 38.512,
           "basis": "shaping"
         },
         {
-          "lon": -75.087,
-          "lat": 39.012,
+          "lon": -75.137,
+          "lat": 39.063,
           "basis": "shaping"
         },
         {
