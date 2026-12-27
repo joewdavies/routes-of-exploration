@@ -2330,11 +2330,6 @@
           "coordSource": "wikidata"
         },
         {
-          "lon": 174.038,
-          "lat": -41.237,
-          "basis": "shaping"
-        },
-        {
           "lon": 174.188,
           "lat": -41.212,
           "basis": "shaping"
@@ -4052,11 +4047,6 @@
           "coordSource": "wikidata"
         },
         {
-          "lon": 174.038,
-          "lat": -41.237,
-          "basis": "shaping"
-        },
-        {
           "lon": 174.188,
           "lat": -41.212,
           "basis": "shaping"
@@ -4739,49 +4729,136 @@
           "lat": -15.965,
           "basis": "gazetteer",
           "place": "St Helena",
-          "date": "1775-05",
+          "date": "1775-05-21",
+          "ref": "Cook, A Voyage towards the South Pole, vol. 2, book IV, ch. IX",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "home-islands",
+      "mode": "sea",
+      "certainty": "documented",
+      "source": "v2",
+      "waypoints": [
+        {
+          "lon": -5.715,
+          "lat": -15.965,
+          "basis": "gazetteer",
+          "place": "St Helena",
+          "date": "1775-05-21",
           "ref": "Cook, A Voyage towards the South Pole, vol. 2, book IV, ch. IX",
           "coordSource": "wikidata"
         },
         {
-          "lon": -5.762,
-          "lat": -15.912,
+          "lon": -5.738,
+          "lat": -15.937,
           "basis": "shaping"
         },
         {
-          "lon": -16.088,
-          "lat": 11.313,
+          "lon": -14.338,
+          "lat": -7.963,
           "basis": "shaping"
         },
         {
-          "lon": -16.812,
-          "lat": 12.463,
+          "lon": -14.35,
+          "lat": -7.95,
+          "basis": "gazetteer",
+          "place": "Ascension Island",
+          "date": "1775-05-28",
+          "ref": "Cook, A Voyage towards the South Pole, vol. 2, book IV, ch. X",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -14.312,
+          "lat": -7.912,
           "basis": "shaping"
         },
         {
-          "lon": -17.625,
-          "lat": 14.625,
+          "lon": -14.312,
+          "lat": -7.888,
           "basis": "shaping"
         },
         {
-          "lon": -28.588,
-          "lat": 38.537,
+          "lon": -14.338,
+          "lat": -7.862,
           "basis": "shaping"
         },
         {
-          "lon": -28.588,
-          "lat": 38.563,
-          "basis": "shaping"
+          "lon": -32.425,
+          "lat": -3.855,
+          "basis": "gazetteer",
+          "place": "Fernando de Noronha",
+          "date": "1775-06-09",
+          "ref": "Cook, A Voyage towards the South Pole, vol. 2, book IV, ch. X",
+          "coordSource": "wikidata"
         },
         {
-          "lon": -28.662,
-          "lat": 38.637,
-          "basis": "shaping"
+          "lon": -32.233,
+          "lat": 0,
+          "basis": "logged",
+          "date": "1775-06-11",
+          "ref": "Cook, A Voyage towards the South Pole, vol. 2, book IV, ch. X, 1775-06-11"
         },
         {
-          "lon": -28.687,
-          "lat": 38.637,
-          "basis": "shaping"
+          "lon": -31.783,
+          "lat": 3.817,
+          "basis": "logged",
+          "date": "1775-06-13",
+          "ref": "Cook, A Voyage towards the South Pole, vol. 2, book IV, ch. X, 1775-06-13"
+        },
+        {
+          "lon": -31,
+          "lat": 5.783,
+          "basis": "logged",
+          "date": "1775-06-15",
+          "ref": "Cook, A Voyage towards the South Pole, vol. 2, book IV, ch. X, 1775-06-15"
+        },
+        {
+          "lon": -37.333,
+          "lat": 16.2,
+          "basis": "logged",
+          "date": "1775-06-25",
+          "ref": "Cook, A Voyage towards the South Pole, vol. 2, book IV, ch. X, 1775-06-25"
+        },
+        {
+          "lon": -40.1,
+          "lat": 21.35,
+          "basis": "logged",
+          "date": "1775-06-28",
+          "ref": "Cook, A Voyage towards the South Pole, vol. 2, book IV, ch. X, 1775-06-28"
+        },
+        {
+          "lon": -40.783,
+          "lat": 24.333,
+          "basis": "logged",
+          "date": "1775-06-30",
+          "ref": "Cook, A Voyage towards the South Pole, vol. 2, book IV, ch. X, 1775-06-30"
+        },
+        {
+          "lon": -41.5,
+          "lat": 29.5,
+          "basis": "logged",
+          "ref": "Cook, A Voyage towards the South Pole, vol. 2, book IV, ch. X, undated"
+        },
+        {
+          "lon": -39,
+          "lat": 36,
+          "basis": "logged",
+          "ref": "Cook, A Voyage towards the South Pole, vol. 2, book IV, ch. X, undated"
+        },
+        {
+          "lon": -36.75,
+          "lat": 36.75,
+          "basis": "logged",
+          "date": "1775-07-11",
+          "ref": "Cook, A Voyage towards the South Pole, vol. 2, book IV, ch. X, 1775-07-11"
+        },
+        {
+          "lon": -32.5,
+          "lat": 38.2,
+          "basis": "logged",
+          "ref": "Cook, A Voyage towards the South Pole, vol. 2, book IV, ch. X, undated"
         },
         {
           "lon": -28.713,
@@ -4796,6 +4873,67 @@
           "date": "1775-07-14",
           "ref": "Cook, A Voyage towards the South Pole, vol. 2, book IV, ch. XI",
           "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "home-england",
+      "mode": "sea",
+      "certainty": "approximate",
+      "source": "v2",
+      "waypoints": [
+        {
+          "lon": -28.703,
+          "lat": 38.577,
+          "basis": "gazetteer",
+          "place": "Fayal, Azores",
+          "date": "1775-07-14",
+          "ref": "Cook, A Voyage towards the South Pole, vol. 2, book IV, ch. XI",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -28.287,
+          "lat": 38.813,
+          "basis": "shaping"
+        },
+        {
+          "lon": -27.338,
+          "lat": 38.813,
+          "basis": "shaping"
+        },
+        {
+          "lon": -27.312,
+          "lat": 38.787,
+          "basis": "shaping"
+        },
+        {
+          "lon": -27.312,
+          "lat": 38.762,
+          "basis": "shaping"
+        },
+        {
+          "lon": -27.317,
+          "lat": 38.733,
+          "basis": "gazetteer",
+          "place": "Off Terceira",
+          "date": "1775-07-19",
+          "ref": "Cook, A Voyage towards the South Pole, vol. 2, book IV, ch. XI",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -27.387,
+          "lat": 38.713,
+          "basis": "shaping"
+        },
+        {
+          "lon": -27.412,
+          "lat": 38.738,
+          "basis": "shaping"
+        },
+        {
+          "lon": -27.412,
+          "lat": 38.762,
+          "basis": "shaping"
         },
         {
           "lon": -1.988,
