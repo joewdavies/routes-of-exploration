@@ -741,11 +741,27 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 80.732,
+          "lat": 36.498,
+          "basis": "gazetteer",
+          "place": "Chakkar (Qiaha)",
+          "ref": "Hedin, Through Asia, vol. 2, ch. 75",
+          "coordSource": "wikidata"
+        },
+        {
           "lon": 81.655,
           "lat": 36.857,
           "basis": "gazetteer",
           "place": "Keriya",
           "ref": "Through Asia vol. 2, ch. 75, July 1896",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 81.922,
+          "lat": 36.838,
+          "basis": "gazetteer",
+          "place": "Oy-tograk",
+          "ref": "Hedin, Through Asia, vol. 2, ch. 75",
           "coordSource": "wikidata"
         },
         {
@@ -827,11 +843,28 @@
           "stop": true
         },
         {
+          "lon": 100.417,
+          "lat": 37.223,
+          "basis": "gazetteer",
+          "place": "Hargai (Harguin-gol crossing)",
+          "date": "1896-11-12",
+          "ref": "Hedin, Through Asia, vol. 2, ch. 94",
+          "coordSource": "wikidata"
+        },
+        {
           "lon": 101.264,
           "lat": 36.685,
           "basis": "gazetteer",
           "place": "Ten-kar",
           "ref": "Through Asia vol. 2, ch. 94, November 1896",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 101.525,
+          "lat": 36.664,
+          "basis": "gazetteer",
+          "place": "To-ba (Duoba)",
+          "ref": "Hedin, Through Asia, vol. 2, ch. 95",
           "coordSource": "wikidata"
         },
         {
@@ -853,12 +886,64 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 102.107,
+          "lat": 36.501,
+          "basis": "gazetteer",
+          "place": "Ping-rung-i (Ping'an)",
+          "date": "1896-12-01",
+          "ref": "Hedin, Through Asia, vol. 2, ch. 97",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 102.418,
+          "lat": 36.47,
+          "basis": "gazetteer",
+          "place": "Nien-beh (Nianbo, Ledu)",
+          "date": "1896-12-02",
+          "ref": "Hedin, Through Asia, vol. 2, ch. 97",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 102.539,
+          "lat": 36.444,
+          "basis": "gazetteer",
+          "place": "Kao-miotsa (Gaomiao)",
+          "date": "1896-12-03",
+          "ref": "Hedin, Through Asia, vol. 2, ch. 97",
+          "coordSource": "openstreetmap"
+        },
+        {
           "lon": 103.258,
           "lat": 36.735,
           "basis": "gazetteer",
           "place": "Ping-fan",
           "date": "1896-12-06",
           "ref": "Through Asia vol. 2, ch. 97, 6 December 1896",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 103.165,
+          "lat": 36.884,
+          "basis": "gazetteer",
+          "place": "Wo-shing-yi (Wushengyi)",
+          "date": "1896-12-09",
+          "ref": "Hedin, Through Asia, vol. 2, ch. 97",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 103.081,
+          "lat": 37.024,
+          "basis": "gazetteer",
+          "place": "Tha-ku-yi (Chakouyi)",
+          "ref": "Hedin, Through Asia, vol. 2, ch. 97",
+          "coordSource": "openstreetmap"
+        },
+        {
+          "lon": 102.897,
+          "lat": 37.473,
+          "basis": "gazetteer",
+          "place": "Go-lan-chow (Gulang)",
+          "ref": "Hedin, Through Asia, vol. 2, ch. 97",
           "coordSource": "wikidata"
         },
         {
@@ -896,6 +981,14 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 106.54,
+          "lat": 38.907,
+          "basis": "gazetteer",
+          "place": "Ping-lo (Pingluo)",
+          "ref": "Hedin, Through Asia, vol. 2, ch. 100",
+          "coordSource": "wikidata"
+        },
+        {
           "lon": 106.369,
           "lat": 39.01,
           "basis": "gazetteer",
@@ -911,6 +1004,22 @@
           "place": "Bao-to",
           "date": "1897-02-08",
           "ref": "Through Asia vol. 2, ch. 100, 8 February 1897",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 110.499,
+          "lat": 40.546,
+          "basis": "gazetteer",
+          "place": "Sa-la-chi (Salaqi)",
+          "ref": "Hedin, Through Asia, vol. 2, ch. 100",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 110.704,
+          "lat": 40.604,
+          "basis": "gazetteer",
+          "place": "Mei-dar (Meidaizhao)",
+          "ref": "Hedin, Through Asia, vol. 2, ch. 100",
           "coordSource": "wikidata"
         },
         {
@@ -935,6 +1044,22 @@
           "basis": "gazetteer",
           "place": "Shwen-hwa-fu",
           "ref": "Through Asia vol. 2, ch. 100, February 1897",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 115.607,
+          "lat": 40.38,
+          "basis": "gazetteer",
+          "place": "Do-mo (Tumu)",
+          "ref": "Hedin, Through Asia, vol. 2, ch. 100",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 116.129,
+          "lat": 40.245,
+          "basis": "gazetteer",
+          "place": "Nan-kho (Nankou)",
+          "ref": "Hedin, Through Asia, vol. 2, ch. 100",
           "coordSource": "wikidata"
         },
         {

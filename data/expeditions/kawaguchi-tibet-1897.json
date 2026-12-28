@@ -395,6 +395,14 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 84.81,
+          "lat": 28.07,
+          "basis": "gazetteer",
+          "place": "Algata (Arughat)",
+          "ref": "Kawaguchi, Three Years in Tibet, ch. 7",
+          "coordSource": "wikidata"
+        },
+        {
           "lon": 83.985,
           "lat": 28.21,
           "basis": "gazetteer",
@@ -548,12 +556,21 @@
           "stop": true
         },
         {
-          "lon": 90.746,
-          "lat": 28.978,
+          "lon": 89.815,
+          "lat": 29.269,
           "basis": "gazetteer",
-          "place": "Yamdrok lake",
-          "date": "1901-03-16",
-          "ref": "Three Years in Tibet (1909), ch. XLIV",
+          "place": "Cham Chen monastery (Rinbung)",
+          "date": "1900-12-21",
+          "ref": "Kawaguchi, Three Years in Tibet, ch. 42",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 90.353,
+          "lat": 29.116,
+          "basis": "gazetteer",
+          "place": "Palti (Baidi)",
+          "date": "1901-03-15",
+          "ref": "Kawaguchi, Three Years in Tibet, ch. 43",
           "coordSource": "wikidata"
         },
         {
@@ -611,11 +628,28 @@
           "coordSource": "wikidata"
         },
         {
-          "lon": 90.746,
-          "lat": 28.978,
+          "lon": 90.353,
+          "lat": 29.116,
           "basis": "gazetteer",
-          "place": "Yamdrok lake",
-          "ref": "Three Years in Tibet (1909), ch. LXXXII",
+          "place": "Palti (Baidi)",
+          "date": "1902-06-01",
+          "ref": "Kawaguchi, Three Years in Tibet, ch. 83",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 90.4,
+          "lat": 28.973,
+          "basis": "gazetteer",
+          "place": "Nankartse",
+          "ref": "Kawaguchi, Three Years in Tibet, ch. 83",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 90.1,
+          "lat": 28.835,
+          "basis": "gazetteer",
+          "place": "Ralung",
+          "ref": "Kawaguchi, Three Years in Tibet, ch. 83",
           "coordSource": "wikidata"
         },
         {
@@ -623,8 +657,15 @@
           "lat": 28.92,
           "basis": "gazetteer",
           "place": "Gyantse",
-          "date": "1902-06-01",
           "ref": "Three Years in Tibet (1909), ch. LXXXIII",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 89.648,
+          "lat": 28.824,
+          "basis": "gazetteer",
+          "place": "Nening nunnery (Nenying)",
+          "ref": "Kawaguchi, Three Years in Tibet, ch. 83",
           "coordSource": "wikidata"
         },
         {
