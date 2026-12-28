@@ -65,6 +65,20 @@
       "title": "Wikidata, coordinate locations (P625)",
       "url": "https://www.wikidata.org/",
       "licence": "CC0 1.0"
+    },
+    {
+      "id": "geonames",
+      "title": "GeoNames, place coordinates",
+      "url": "https://www.geonames.org/",
+      "licence": "CC BY 4.0"
+    },
+    {
+      "id": "speke",
+      "title": "What Led to the Discovery of the Source of the Nile",
+      "url": "https://www.gutenberg.org/ebooks/8417",
+      "licence": "Public domain",
+      "author": "John Hanning Speke",
+      "year": 1864
     }
   ],
   "legs": [
@@ -96,12 +110,13 @@
           "basis": "shaping"
         },
         {
-          "lon": 38.867,
-          "lat": -6.417,
-          "basis": "logged",
+          "lon": 38.944,
+          "lat": -6.461,
+          "basis": "gazetteer",
           "place": "Kaole",
           "ref": "Itineraries, Journal of the RGS vol. 29, Kaole, p. 450",
-          "source": "rgs"
+          "source": "rgs",
+          "coordSource": "geonames"
         }
       ]
     },
@@ -112,131 +127,164 @@
       "source": "rgs",
       "waypoints": [
         {
-          "lon": 38.867,
-          "lat": -6.417,
-          "basis": "logged",
+          "lon": 38.944,
+          "lat": -6.461,
+          "basis": "gazetteer",
           "place": "Kaole",
           "date": "1857-06-27",
           "note": "The caravan set out inland.",
           "ref": "Itineraries, Journal of the RGS vol. 29, Kaole, p. 450",
           "source": "rgs",
-          "stop": true
+          "stop": true,
+          "coordSource": "geonames"
         },
         {
-          "lon": 38.764,
+          "lon": 38.854,
           "lat": -6.503,
-          "basis": "logged",
+          "basis": "derived",
           "place": "Bomani",
           "date": "1857-06-29",
           "ref": "Itineraries, Journal of the RGS vol. 29, Bomani, 29 June 1857",
-          "source": "rgs"
+          "source": "rgs",
+          "note": "Longitude corrected by 0.09 degrees: places that keep their names today show that the printed longitudes here run too far west."
         },
         {
-          "lon": 38.742,
+          "lon": 38.834,
           "lat": -6.514,
-          "basis": "logged",
+          "basis": "derived",
           "place": "Mkwaju la Mvuani",
           "date": "1857-07-01",
           "ref": "Itineraries, Journal of the RGS vol. 29, Mkwaju la Mvuani, 1 July 1857",
-          "source": "rgs"
+          "source": "rgs",
+          "note": "Longitude corrected by 0.09 degrees: places that keep their names today show that the printed longitudes here run too far west."
         },
         {
-          "lon": 38.692,
+          "lon": 38.79,
           "lat": -6.596,
-          "basis": "logged",
+          "basis": "derived",
           "place": "Nzasa",
           "ref": "Itineraries, Journal of the RGS vol. 29, Nzasa, p. 450",
-          "source": "rgs"
+          "source": "rgs",
+          "note": "Longitude corrected by 0.1 degrees: places that keep their names today show that the printed longitudes here run too far west."
         },
         {
-          "lon": 38.625,
+          "lon": 38.731,
           "lat": -6.824,
-          "basis": "logged",
+          "basis": "derived",
           "place": "Thumba Ihere",
           "ref": "Itineraries, Journal of the RGS vol. 29, Thumba Ihere, p. 450",
-          "source": "rgs"
+          "source": "rgs",
+          "note": "Longitude corrected by 0.11 degrees: places that keep their names today show that the printed longitudes here run too far west."
         },
         {
-          "lon": 38.558,
+          "lon": 38.673,
           "lat": -6.92,
-          "basis": "logged",
+          "basis": "derived",
           "place": "Muhonjera",
           "ref": "Itineraries, Journal of the RGS vol. 29, Muhonjera, p. 450",
-          "source": "rgs"
+          "source": "rgs",
+          "note": "Longitude corrected by 0.11 degrees: places that keep their names today show that the printed longitudes here run too far west."
         },
         {
-          "lon": 38.267,
+          "lon": 38.417,
           "lat": -7.215,
-          "basis": "logged",
+          "basis": "derived",
           "place": "Dege la Mhora",
           "ref": "Itineraries, Journal of the RGS vol. 29, Dege la Mhora, p. 450",
-          "source": "rgs"
+          "source": "rgs",
+          "note": "Longitude corrected by 0.15 degrees: places that keep their names today show that the printed longitudes here run too far west."
         },
         {
-          "lon": 38.158,
+          "lon": 38.321,
           "lat": -7.275,
-          "basis": "logged",
+          "basis": "derived",
           "place": "Madege Madogo",
           "ref": "Itineraries, Journal of the RGS vol. 29, Madege Madogo, p. 450",
-          "source": "rgs"
+          "source": "rgs",
+          "note": "Longitude corrected by 0.16 degrees: places that keep their names today show that the printed longitudes here run too far west."
         },
         {
-          "lon": 38.038,
-          "lat": -7.281,
-          "basis": "logged",
+          "lon": 38.216,
+          "lat": -7.252,
+          "basis": "gazetteer",
           "place": "Kidunda",
           "ref": "Itineraries, Journal of the RGS vol. 29, Kidunda, p. 450",
-          "source": "rgs"
+          "source": "rgs",
+          "coordSource": "geonames"
         },
         {
-          "lon": 37.367,
-          "lat": -7.452,
-          "basis": "logged",
+          "lon": 37.817,
+          "lat": -7.389,
+          "basis": "gazetteer",
+          "place": "Dut'humi (Dutumi)",
+          "date": "1857-07-18",
+          "ref": "Burton, JRGS vol. 29, Itineraries, p. 450",
+          "coordSource": "geonames"
+        },
+        {
+          "lon": 37.55,
+          "lat": -7.45,
+          "basis": "gazetteer",
           "place": "Zungomero",
           "ref": "Itineraries, Journal of the RGS vol. 29, Zungomero, p. 450",
-          "source": "rgs"
+          "source": "rgs",
+          "coordSource": "geonames"
         },
         {
-          "lon": 37.333,
+          "lon": 37.5,
           "lat": -7.392,
-          "basis": "logged",
+          "basis": "derived",
           "place": "Mzizi Mdogo",
           "ref": "Itineraries, Journal of the RGS vol. 29, Mzizi Mdogo, p. 450",
-          "source": "rgs"
+          "source": "rgs",
+          "note": "Longitude corrected by 0.17 degrees: places that keep their names today show that the printed longitudes here run too far west."
         },
         {
-          "lon": 37.275,
+          "lon": 37.468,
+          "lat": -7.353,
+          "basis": "derived",
+          "place": "Chya K'henge",
+          "date": "1857-08-09",
+          "ref": "Burton, JRGS vol. 29, Itineraries, p. 450",
+          "note": "Longitude corrected by 0.16 degrees: places that keep their names today show that the printed longitudes here run too far west."
+        },
+        {
+          "lon": 37.416,
           "lat": -7.292,
-          "basis": "logged",
+          "basis": "derived",
           "place": "Rufuta",
           "ref": "Itineraries, Journal of the RGS vol. 29, Rufuta, p. 450",
-          "source": "rgs"
+          "source": "rgs",
+          "note": "Longitude corrected by 0.14 degrees: places that keep their names today show that the printed longitudes here run too far west."
+        },
+        {
+          "lon": 37.259,
+          "lat": -7.103,
+          "basis": "derived",
+          "place": "Muhama",
+          "ref": "Itineraries, Journal of the RGS vol. 29, Muhama, p. 450",
+          "source": "rgs",
+          "note": "Longitude corrected by 0.09 degrees: places that keep their names today show that the printed longitudes here run too far west."
         },
         {
           "lon": 37.167,
-          "lat": -7.103,
-          "basis": "logged",
-          "place": "Muhama",
-          "ref": "Itineraries, Journal of the RGS vol. 29, Muhama, p. 450",
-          "source": "rgs"
-        },
-        {
-          "lon": 37.104,
-          "lat": -7.067,
-          "basis": "logged",
+          "lat": -7.001,
+          "basis": "derived",
           "place": "Makata",
           "date": "1857-08-21",
           "ref": "Itineraries, Journal of the RGS vol. 29, Makata, 21 August 1857",
-          "source": "rgs"
+          "source": "rgs",
+          "note": "Longitude corrected by 0.06 degrees: places that keep their names today show that the printed longitudes here run too far west."
         },
         {
-          "lon": 37.042,
+          "lon": 37.076,
           "lat": -6.929,
-          "basis": "logged",
+          "basis": "derived",
           "place": "M'yombo",
           "date": "1857-08-22",
           "ref": "Itineraries, Journal of the RGS vol. 29, M'yombo, 22 August 1857",
-          "source": "rgs"
+          "source": "rgs",
+          "note": "Longitude corrected by 0.03 degrees: places that keep their names today show that the printed longitudes here run too far west."
         },
         {
           "lon": 36.967,
@@ -251,7 +299,7 @@
           "lon": 36.954,
           "lat": -6.762,
           "basis": "logged",
-          "place": "Radetamare",
+          "place": "Kadetamare",
           "date": "1857-08-24",
           "ref": "Itineraries, Journal of the RGS vol. 29, Radetamare, 24 August 1857",
           "source": "rgs"
@@ -311,10 +359,18 @@
           "source": "rgs"
         },
         {
+          "lon": 35.683,
+          "lat": -6.546,
+          "basis": "logged",
+          "place": "The Ziwa (pond on the Ugogo frontier)",
+          "date": "1857-09-26",
+          "ref": "Burton, JRGS vol. 29, Itineraries, p. 451"
+        },
+        {
           "lon": 35.392,
           "lat": -6.403,
           "basis": "logged",
-          "place": "Ranyenye",
+          "place": "Kanyenye",
           "date": "1857-10-05",
           "ref": "Itineraries, Journal of the RGS vol. 29, Ranyenye, 5 October 1857",
           "source": "rgs"
@@ -323,7 +379,7 @@
           "lon": 35.054,
           "lat": -6.357,
           "basis": "logged",
-          "place": "Rhoko",
+          "place": "Khoko",
           "date": "1857-10-11",
           "ref": "Itineraries, Journal of the RGS vol. 29, Rhoko, 11 October 1857",
           "source": "rgs"
@@ -338,104 +394,124 @@
           "source": "rgs"
         },
         {
-          "lon": 34.775,
+          "lon": 34.754,
           "lat": -6.173,
-          "basis": "logged",
+          "basis": "derived",
           "date": "1857-10-20",
           "ref": "Itineraries, Journal of the RGS vol. 29, camp, 20 October 1857",
-          "source": "rgs"
+          "source": "rgs",
+          "note": "Longitude corrected by 0.02 degrees: places that keep their names today show that the printed longitudes here run too far east."
         },
         {
-          "lon": 34.583,
+          "lon": 34.533,
           "lat": -6.102,
-          "basis": "logged",
+          "basis": "derived",
           "place": "Mabanguru",
           "date": "1857-10-21",
           "ref": "Itineraries, Journal of the RGS vol. 29, Mabanguru, 21 October 1857",
-          "source": "rgs"
+          "source": "rgs",
+          "note": "Longitude corrected by 0.05 degrees: places that keep their names today show that the printed longitudes here run too far east."
         },
         {
-          "lon": 34.275,
+          "lon": 34.18,
           "lat": -5.929,
-          "basis": "logged",
-          "place": "Rirurumo",
+          "basis": "derived",
+          "place": "Kirurumo",
           "date": "1857-10-23",
           "ref": "Itineraries, Journal of the RGS vol. 29, Rirurumo, 23 October 1857",
-          "source": "rgs"
+          "source": "rgs",
+          "note": "Longitude corrected by 0.1 degrees: places that keep their names today show that the printed longitudes here run too far east."
         },
         {
-          "lon": 34.133,
+          "lon": 34.017,
           "lat": -5.759,
-          "basis": "logged",
+          "basis": "derived",
           "place": "Mgongo T'hembo",
           "date": "1857-10-25",
           "ref": "Itineraries, Journal of the RGS vol. 29, Mgongo T'hembo, 25 October 1857",
-          "source": "rgs"
+          "source": "rgs",
+          "note": "Longitude corrected by 0.12 degrees: places that keep their names today show that the printed longitudes here run too far east."
         },
         {
-          "lon": 33.983,
+          "lon": 33.888,
+          "lat": -5.594,
+          "basis": "derived",
+          "place": "Camp, 27 October",
+          "date": "1857-10-27",
+          "ref": "Burton, JRGS vol. 29, Itineraries, p. 451",
+          "note": "Longitude corrected by 0.13 degrees: places that keep their names today show that the printed longitudes here run too far east."
+        },
+        {
+          "lon": 33.845,
           "lat": -5.446,
-          "basis": "logged",
+          "basis": "derived",
           "place": "Tura",
           "date": "1857-10-28",
           "ref": "Itineraries, Journal of the RGS vol. 29, Tura, 28 October 1857",
-          "source": "rgs"
+          "source": "rgs",
+          "note": "Longitude corrected by 0.14 degrees: places that keep their names today show that the printed longitudes here run too far east."
         },
         {
-          "lon": 33.733,
+          "lon": 33.558,
           "lat": -5.336,
-          "basis": "logged",
+          "basis": "derived",
           "place": "Kwale",
           "date": "1857-11-01",
           "ref": "Itineraries, Journal of the RGS vol. 29, Kwale, 1 November 1857",
-          "source": "rgs"
-        },
-        {
-          "lon": 33.567,
-          "lat": -5.275,
-          "basis": "logged",
-          "place": "Rubuga",
-          "date": "1857-11-02",
-          "ref": "Itineraries, Journal of the RGS vol. 29, Rubuga, 2 November 1857",
-          "source": "rgs"
-        },
-        {
-          "lon": 33.483,
-          "lat": -5.177,
-          "basis": "logged",
-          "place": "Ukona",
-          "date": "1857-11-04",
-          "ref": "Itineraries, Journal of the RGS vol. 29, Ukona, 4 November 1857",
-          "source": "rgs"
+          "source": "rgs",
+          "note": "Longitude corrected by 0.18 degrees: places that keep their names today show that the printed longitudes here run too far east."
         },
         {
           "lon": 33.367,
-          "lat": -5.099,
-          "basis": "logged",
-          "place": "Rigwa",
-          "date": "1857-11-05",
-          "ref": "Itineraries, Journal of the RGS vol. 29, Rigwa, 5 November 1857",
-          "source": "rgs"
+          "lat": -5.275,
+          "basis": "derived",
+          "place": "Rubuga",
+          "date": "1857-11-02",
+          "ref": "Itineraries, Journal of the RGS vol. 29, Rubuga, 2 November 1857",
+          "source": "rgs",
+          "note": "Longitude corrected by 0.2 degrees: places that keep their names today show that the printed longitudes here run too far east."
         },
         {
-          "lon": 33.175,
+          "lon": 33.279,
+          "lat": -5.177,
+          "basis": "derived",
+          "place": "Ukona",
+          "date": "1857-11-04",
+          "ref": "Itineraries, Journal of the RGS vol. 29, Ukona, 4 November 1857",
+          "source": "rgs",
+          "note": "Longitude corrected by 0.2 degrees: places that keep their names today show that the printed longitudes here run too far east."
+        },
+        {
+          "lon": 33.158,
+          "lat": -5.099,
+          "basis": "derived",
+          "place": "Kigwa",
+          "date": "1857-11-05",
+          "ref": "Itineraries, Journal of the RGS vol. 29, Rigwa, 5 November 1857",
+          "source": "rgs",
+          "note": "Longitude corrected by 0.21 degrees: places that keep their names today show that the printed longitudes here run too far east."
+        },
+        {
+          "lon": 32.958,
           "lat": -5.07,
-          "basis": "logged",
+          "basis": "derived",
           "place": "Hanga",
           "date": "1857-11-06",
           "ref": "Itineraries, Journal of the RGS vol. 29, Hanga, 6 November 1857",
-          "source": "rgs"
+          "source": "rgs",
+          "note": "Longitude corrected by 0.22 degrees: places that keep their names today show that the printed longitudes here run too far east."
         },
         {
-          "lon": 33.05,
-          "lat": -5.018,
-          "basis": "logged",
+          "lon": 32.827,
+          "lat": -5.016,
+          "basis": "gazetteer",
           "place": "Kazeh",
           "date": "1857-11-07",
           "note": "Arab traders at this caravan centre took them in and told them about the lakes.",
           "ref": "Itineraries, Journal of the RGS vol. 29, Kazeh, 7 November 1857",
           "source": "rgs",
-          "stop": true
+          "stop": true,
+          "coordSource": "geonames"
         }
       ]
     },
@@ -446,77 +522,302 @@
       "source": "rgs",
       "waypoints": [
         {
-          "lon": 33.05,
-          "lat": -5.018,
-          "basis": "logged",
+          "lon": 32.827,
+          "lat": -5.016,
+          "basis": "gazetteer",
           "place": "Kazeh",
           "ref": "Itineraries, Journal of the RGS vol. 29, Kazeh, 7 November 1857",
-          "source": "rgs"
+          "source": "rgs",
+          "coordSource": "geonames"
         },
         {
-          "lon": 32.675,
-          "lat": -4.914,
-          "basis": "logged",
-          "place": "Irora",
-          "date": "1857-12-22",
-          "ref": "Itineraries, Journal of the RGS vol. 29, Irora, 22 December 1857",
-          "source": "rgs"
+          "lon": 32.676,
+          "lat": -5.007,
+          "basis": "derived",
+          "place": "Yombo",
+          "date": "1857-12-18",
+          "ref": "Burton, Lake Regions, vol. 1, ch. XI",
+          "source": "lake",
+          "note": "Longitude corrected by 0.22 degrees: places that keep their names today show that the printed longitudes here run too far east."
         },
         {
           "lon": 32.45,
+          "lat": -4.914,
+          "basis": "derived",
+          "place": "Irora",
+          "date": "1857-12-22",
+          "ref": "Itineraries, Journal of the RGS vol. 29, Irora, 22 December 1857",
+          "source": "rgs",
+          "note": "Longitude corrected by 0.23 degrees: places that keep their names today show that the printed longitudes here run too far east."
+        },
+        {
+          "lon": 32.211,
           "lat": -4.686,
-          "basis": "logged",
+          "basis": "derived",
           "place": "Wilyankuru",
           "date": "1857-12-24",
           "ref": "Itineraries, Journal of the RGS vol. 29, Wilyankuru, 24 December 1857",
-          "source": "rgs"
+          "source": "rgs",
+          "note": "Longitude corrected by 0.24 degrees: places that keep their names today show that the printed longitudes here run too far east."
         },
         {
-          "lon": 32.3,
+          "lon": 32.052,
           "lat": -4.556,
-          "basis": "logged",
+          "basis": "derived",
           "place": "Uyowwa",
           "date": "1857-12-26",
           "ref": "Itineraries, Journal of the RGS vol. 29, Uyowwa, 26 December 1857",
-          "source": "rgs"
+          "source": "rgs",
+          "note": "Longitude corrected by 0.25 degrees: places that keep their names today show that the printed longitudes here run too far east."
         },
         {
-          "lon": 32.133,
+          "lon": 31.875,
           "lat": -4.422,
-          "basis": "logged",
+          "basis": "derived",
           "place": "Msene",
           "date": "1857-12-29",
           "ref": "Itineraries, Journal of the RGS vol. 29, Msene, 29 December 1857",
-          "source": "rgs"
+          "source": "rgs",
+          "note": "Longitude corrected by 0.26 degrees: places that keep their names today show that the printed longitudes here run too far east."
         },
         {
-          "lon": 32.092,
+          "lon": 31.832,
           "lat": -4.716,
-          "basis": "logged",
+          "basis": "derived",
           "place": "Kajjanjeri",
           "date": "1858-01-18",
           "ref": "Itineraries, Journal of the RGS vol. 29, Kajjanjeri, 18 January 1858",
-          "source": "rgs"
+          "source": "rgs",
+          "note": "Longitude corrected by 0.26 degrees: places that keep their names today show that the printed longitudes here run too far east."
         },
         {
-          "lon": 31.908,
+          "lon": 31.752,
+          "lat": -4.879,
+          "basis": "derived",
+          "place": "Usagozi",
+          "date": "1858-01-21",
+          "ref": "Burton, Lake Regions, vol. 1, ch. XI",
+          "source": "lake",
+          "note": "Longitude corrected by 0.26 degrees: places that keep their names today show that the printed longitudes here run too far east."
+        },
+        {
+          "lon": 31.637,
           "lat": -4.838,
-          "basis": "logged",
+          "basis": "derived",
           "place": "Masenga",
           "date": "1858-01-26",
           "ref": "Itineraries, Journal of the RGS vol. 29, Masenga, 26 January 1858",
-          "source": "rgs"
+          "source": "rgs",
+          "note": "Longitude corrected by 0.27 degrees: places that keep their names today show that the printed longitudes here run too far east."
+        },
+        {
+          "lon": 31.317,
+          "lat": -4.996,
+          "basis": "derived",
+          "place": "Usenye",
+          "date": "1858-01-29",
+          "ref": "Burton, Lake Regions, vol. 1, ch. XI",
+          "source": "lake",
+          "note": "Longitude corrected by 0.29 degrees: places that keep their names today show that the printed longitudes here run too far east."
+        },
+        {
+          "lon": 31.258,
+          "lat": -5.047,
+          "basis": "derived",
+          "place": "Rukunda (Ukunda)",
+          "date": "1858-01-30",
+          "ref": "Burton, Lake Regions, vol. 1, ch. XI",
+          "source": "lake",
+          "note": "Longitude corrected by 0.29 degrees: places that keep their names today show that the printed longitudes here run too far east."
+        },
+        {
+          "lon": 31.144,
+          "lat": -5.045,
+          "basis": "derived",
+          "place": "Wanyika",
+          "date": "1858-01-31",
+          "ref": "Burton, Lake Regions, vol. 1, ch. XI",
+          "source": "lake",
+          "note": "Longitude corrected by 0.31 degrees: places that keep their names today show that the printed longitudes here run too far east."
+        },
+        {
+          "lon": 30.986,
+          "lat": -5.079,
+          "basis": "derived",
+          "place": "Unyanguruwwe",
+          "date": "1858-02-02",
+          "ref": "Burton, Lake Regions, vol. 1, ch. XI",
+          "source": "lake",
+          "note": "Longitude corrected by 0.31 degrees: places that keep their names today show that the printed longitudes here run too far east."
+        },
+        {
+          "lon": 30.904,
+          "lat": -5.123,
+          "basis": "derived",
+          "place": "Malagarazi ferry (Ugaga to Mpete)",
+          "date": "1858-02-04",
+          "ref": "Burton, Lake Regions, vol. 1, ch. XI",
+          "source": "lake",
+          "note": "Longitude corrected by 0.31 degrees: places that keep their names today show that the printed longitudes here run too far east."
+        },
+        {
+          "lon": 30.719,
+          "lat": -5.135,
+          "basis": "derived",
+          "place": "Kinawani",
+          "date": "1858-02-05",
+          "ref": "Burton, Lake Regions, vol. 2",
+          "source": "lake",
+          "note": "Longitude corrected by 0.32 degrees: places that keep their names today show that the printed longitudes here run too far east."
+        },
+        {
+          "lon": 30.535,
+          "lat": -5.145,
+          "basis": "derived",
+          "place": "Camp on the Malagarazi, 6 February",
+          "date": "1858-02-06",
+          "ref": "Burton, Lake Regions, vol. 2",
+          "source": "lake",
+          "note": "Longitude corrected by 0.33 degrees: places that keep their names today show that the printed longitudes here run too far east."
+        },
+        {
+          "lon": 30.391,
+          "lat": -5.104,
+          "basis": "gazetteer",
+          "place": "Salt pans on the Rusugi (Uvinza)",
+          "date": "1858-02-08",
+          "ref": "Burton, Lake Regions, vol. 2",
+          "source": "lake",
+          "coordSource": "geonames"
+        },
+        {
+          "lon": 29.723,
+          "lat": -4.967,
+          "basis": "derived",
+          "place": "Ukaranga",
+          "date": "1858-02-13",
+          "ref": "Burton, Lake Regions, vol. 2",
+          "source": "lake",
+          "note": "Longitude taken from the lake shore at the printed latitude."
         },
         {
           "lon": 29.683,
           "lat": -4.917,
           "basis": "gazetteer",
           "place": "Ujiji",
-          "date": "1858-02",
+          "date": "1858-02-14",
           "note": "They reached Lake Tanganyika, both of them ill.",
           "ref": "Ujiji, 14 February 1858",
           "coordSource": "wikidata",
           "stop": true
+        }
+      ]
+    },
+    {
+      "id": "speke-across",
+      "mode": "river",
+      "certainty": "approximate",
+      "source": "speke",
+      "party": "Speke",
+      "waypoints": [
+        {
+          "lon": 29.683,
+          "lat": -4.917,
+          "basis": "gazetteer",
+          "place": "Ujiji",
+          "date": "1858-03-03",
+          "ref": "Speke, What Led to the Discovery of the Source of the Nile, Tanganyika cruise",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 29.723,
+          "lat": -4.967,
+          "basis": "derived",
+          "place": "Ukaranga",
+          "date": "1858-03-05",
+          "ref": "Speke, What Led to the Discovery of the Source of the Nile, Tanganyika cruise",
+          "note": "Longitude taken from the lake shore at the printed latitude."
+        },
+        {
+          "lon": 29.795,
+          "lat": -5.217,
+          "basis": "gazetteer",
+          "place": "Malagarazi river mouth",
+          "date": "1858-03-05",
+          "ref": "Speke, What Led to the Discovery of the Source of the Nile, Tanganyika cruise",
+          "coordSource": "geonames"
+        },
+        {
+          "lon": 29.767,
+          "lat": -5.367,
+          "basis": "gazetteer",
+          "place": "Mouth of the Luguvu river (Rugufu)",
+          "date": "1858-03-06",
+          "ref": "Speke, What Led to the Discovery of the Source of the Nile, Tanganyika cruise",
+          "coordSource": "geonames"
+        },
+        {
+          "lon": 29.761,
+          "lat": -5.467,
+          "basis": "derived",
+          "place": "Insigazi, by Cape Kabogo (crossing point)",
+          "date": "1858-03-07",
+          "ref": "Speke, What Led to the Discovery of the Source of the Nile, Tanganyika cruise",
+          "note": "Placed on the shore by Cape Kabogo, the usual crossing point he names."
+        },
+        {
+          "lon": 29.417,
+          "lat": -5.65,
+          "basis": "gazetteer",
+          "place": "Kivira island (Kavala)",
+          "date": "1858-03-08",
+          "ref": "Speke, What Led to the Discovery of the Source of the Nile, Tanganyika cruise",
+          "coordSource": "geonames"
+        },
+        {
+          "lon": 29.4,
+          "lat": -5.705,
+          "basis": "derived",
+          "place": "Kabizia island",
+          "date": "1858-03-10",
+          "ref": "Speke, What Led to the Discovery of the Source of the Nile, Tanganyika cruise",
+          "note": "Placed between Kivira and Kasenge by the bearings Speke gives."
+        },
+        {
+          "lon": 29.353,
+          "lat": -5.72,
+          "basis": "derived",
+          "place": "Kasenge island",
+          "date": "1858-03-11",
+          "ref": "Speke, What Led to the Discovery of the Source of the Nile, Tanganyika cruise",
+          "note": "Printed latitude, with the longitude of the island off the west shore."
+        },
+        {
+          "lon": 29.417,
+          "lat": -5.65,
+          "basis": "gazetteer",
+          "place": "Kivira island (Kavala)",
+          "date": "1858-03-23",
+          "ref": "Speke, What Led to the Discovery of the Source of the Nile, Tanganyika cruise",
+          "coordSource": "geonames"
+        },
+        {
+          "lon": 29.767,
+          "lat": -5.367,
+          "basis": "gazetteer",
+          "place": "Opposite the Luguvu river",
+          "date": "1858-03-28",
+          "ref": "Speke, What Led to the Discovery of the Source of the Nile, Tanganyika cruise",
+          "coordSource": "geonames"
+        },
+        {
+          "lon": 29.683,
+          "lat": -4.917,
+          "basis": "gazetteer",
+          "place": "Ujiji",
+          "date": "1858-03-31",
+          "ref": "Speke, What Led to the Discovery of the Source of the Nile, Tanganyika cruise",
+          "coordSource": "wikidata"
         }
       ]
     },
@@ -531,9 +832,45 @@
           "lat": -4.917,
           "basis": "gazetteer",
           "place": "Ujiji",
-          "date": "1858-04",
+          "date": "1858-04-09",
           "ref": "vol. 2, April 1858",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 29.6,
+          "lat": -4.9,
+          "basis": "gazetteer",
+          "place": "Bangwe Bay",
+          "date": "1858-04-10",
+          "ref": "Burton, Lake Regions, vol. 2",
+          "coordSource": "geonames"
+        },
+        {
+          "lon": 29.645,
+          "lat": -4.483,
+          "basis": "gazetteer",
+          "place": "Kagunga (called Wafanya on this line in the book)",
+          "date": "1858-04-14",
+          "ref": "Burton, Lake Regions, vol. 2",
+          "coordSource": "geonames"
+        },
+        {
+          "lon": 29.6,
+          "lat": -4.336,
+          "basis": "derived",
+          "place": "Wafanya",
+          "date": "1858-04-15",
+          "ref": "Burton, Lake Regions, vol. 2",
+          "note": "Longitude taken from the lake shore at the printed latitude."
+        },
+        {
+          "lon": 29.263,
+          "lat": -4.1,
+          "basis": "gazetteer",
+          "place": "Mzimu, Ubwari",
+          "date": "1858-04-19",
+          "ref": "Burton, Lake Regions, vol. 2",
+          "coordSource": "geonames"
         },
         {
           "lon": 29.138,
@@ -547,11 +884,29 @@
           "stop": true
         },
         {
+          "lon": 29.263,
+          "lat": -4.1,
+          "basis": "gazetteer",
+          "place": "Mzimu, Ubwari",
+          "date": "1858-05-10",
+          "ref": "Burton, Lake Regions, vol. 2",
+          "coordSource": "geonames"
+        },
+        {
+          "lon": 29.6,
+          "lat": -4.336,
+          "basis": "derived",
+          "place": "Wafanya",
+          "date": "1858-05-11",
+          "ref": "Burton, Lake Regions, vol. 2",
+          "note": "Longitude taken from the lake shore at the printed latitude."
+        },
+        {
           "lon": 29.683,
           "lat": -4.917,
           "basis": "gazetteer",
           "place": "Ujiji",
-          "date": "1858-05",
+          "date": "1858-05-13",
           "ref": "vol. 2, May 1858",
           "coordSource": "wikidata"
         }
@@ -573,82 +928,129 @@
           "coordSource": "wikidata"
         },
         {
-          "lon": 30.467,
+          "lon": 30.132,
           "lat": -4.914,
-          "basis": "logged",
+          "basis": "derived",
           "date": "1858-05-30",
           "ref": "Itineraries, Journal of the RGS vol. 29, camp, 30 May 1858",
-          "source": "rgs"
+          "source": "rgs",
+          "note": "Longitude corrected by 0.34 degrees: places that keep their names today show that the printed longitudes here run too far east."
         },
         {
-          "lon": 30.683,
+          "lon": 30.342,
           "lat": -4.971,
-          "basis": "logged",
+          "basis": "derived",
           "date": "1858-05-31",
           "ref": "Itineraries, Journal of the RGS vol. 29, camp, 31 May 1858",
-          "source": "rgs"
+          "source": "rgs",
+          "note": "Longitude corrected by 0.34 degrees: places that keep their names today show that the printed longitudes here run too far east."
         },
         {
-          "lon": 30.8,
+          "lon": 30.462,
           "lat": -5.093,
-          "basis": "logged",
+          "basis": "derived",
           "date": "1858-06-01",
           "ref": "Itineraries, Journal of the RGS vol. 29, camp, 1 June 1858",
-          "source": "rgs"
+          "source": "rgs",
+          "note": "Longitude corrected by 0.34 degrees: places that keep their names today show that the printed longitudes here run too far east."
         },
         {
-          "lon": 31.606,
+          "lon": 30.904,
+          "lat": -5.123,
+          "basis": "derived",
+          "place": "Malagarazi ferry",
+          "date": "1858-06-04",
+          "ref": "Burton, Lake Regions, vol. 2",
+          "source": "lake",
+          "note": "Longitude corrected by 0.31 degrees: places that keep their names today show that the printed longitudes here run too far east."
+        },
+        {
+          "lon": 31.144,
+          "lat": -5.045,
+          "basis": "derived",
+          "place": "Wanyika",
+          "date": "1858-06-06",
+          "ref": "Burton, JRGS vol. 29, Itineraries",
+          "note": "Longitude corrected by 0.31 degrees: places that keep their names today show that the printed longitudes here run too far east."
+        },
+        {
+          "lon": 31.317,
           "lat": -4.996,
-          "basis": "logged",
+          "basis": "derived",
           "place": "Usenye",
           "date": "1858-06-08",
           "ref": "Itineraries, Journal of the RGS vol. 29, Usenye, 8 June 1858",
-          "source": "rgs"
+          "source": "rgs",
+          "note": "Longitude corrected by 0.29 degrees: places that keep their names today show that the printed longitudes here run too far east."
         },
         {
-          "lon": 31.825,
+          "lon": 31.549,
           "lat": -4.938,
-          "basis": "logged",
+          "basis": "derived",
           "place": "Uvungu",
           "date": "1858-06-09",
           "ref": "Itineraries, Journal of the RGS vol. 29, Uvungu, 9 June 1858",
-          "source": "rgs"
+          "source": "rgs",
+          "note": "Longitude corrected by 0.28 degrees: places that keep their names today show that the printed longitudes here run too far east."
         },
         {
-          "lon": 32.017,
+          "lon": 31.752,
           "lat": -4.879,
-          "basis": "logged",
+          "basis": "derived",
           "place": "Usagozi",
           "date": "1858-06-11",
           "ref": "Itineraries, Journal of the RGS vol. 29, Usagozi, 11 June 1858",
-          "source": "rgs"
+          "source": "rgs",
+          "note": "Longitude corrected by 0.26 degrees: places that keep their names today show that the printed longitudes here run too far east."
         },
         {
-          "lon": 32.392,
+          "lon": 31.964,
+          "lat": -4.825,
+          "basis": "derived",
+          "place": "Usange",
+          "date": "1858-06-12",
+          "ref": "Burton, JRGS vol. 29, Itineraries, p. 453",
+          "note": "Longitude corrected by 0.25 degrees: places that keep their names today show that the printed longitudes here run too far east."
+        },
+        {
+          "lon": 32.15,
           "lat": -4.778,
-          "basis": "logged",
+          "basis": "derived",
           "place": "Unzari",
           "date": "1858-06-14",
           "ref": "Itineraries, Journal of the RGS vol. 29, Unzari, 14 June 1858",
-          "source": "rgs"
+          "source": "rgs",
+          "note": "Longitude corrected by 0.24 degrees: places that keep their names today show that the printed longitudes here run too far east."
         },
         {
-          "lon": 32.45,
+          "lon": 32.211,
           "lat": -4.791,
-          "basis": "logged",
+          "basis": "derived",
           "place": "Mimbi",
           "date": "1858-06-15",
           "ref": "Itineraries, Journal of the RGS vol. 29, Mimbi, 15 June 1858",
-          "source": "rgs"
+          "source": "rgs",
+          "note": "Longitude corrected by 0.24 degrees: places that keep their names today show that the printed longitudes here run too far east."
         },
         {
-          "lon": 33.05,
-          "lat": -5.018,
-          "basis": "logged",
+          "lon": 32.676,
+          "lat": -5.007,
+          "basis": "derived",
+          "place": "Yombo",
+          "date": "1858-06-18",
+          "ref": "Burton, Lake Regions, vol. 2",
+          "source": "lake",
+          "note": "Longitude corrected by 0.22 degrees: places that keep their names today show that the printed longitudes here run too far east."
+        },
+        {
+          "lon": 32.827,
+          "lat": -5.016,
+          "basis": "gazetteer",
           "place": "Kazeh",
           "date": "1858-06-19",
           "ref": "Itineraries, Journal of the RGS vol. 29, Kazeh, 19 June 1858",
-          "source": "rgs"
+          "source": "rgs",
+          "coordSource": "geonames"
         }
       ]
     },
@@ -659,171 +1061,207 @@
       "source": "rgs",
       "waypoints": [
         {
-          "lon": 33.05,
-          "lat": -5.018,
-          "basis": "logged",
+          "lon": 32.827,
+          "lat": -5.016,
+          "basis": "gazetteer",
           "place": "Kazeh",
           "date": "1858-07-09",
           "ref": "vol. 1, dates of journeying; vol. 2",
-          "source": "lake"
+          "source": "lake",
+          "coordSource": "geonames"
         },
         {
-          "lon": 33.017,
+          "lon": 32.797,
           "lat": -4.774,
-          "basis": "logged",
+          "basis": "derived",
           "place": "Ulikampuri",
           "date": "1858-07-11",
           "ref": "Itineraries, Journal of the RGS vol. 29, Ulikampuri, 11 July 1858",
-          "source": "rgs"
+          "source": "rgs",
+          "note": "Longitude corrected by 0.22 degrees: places that keep their names today show that the printed longitudes here run too far east."
         },
         {
-          "lon": 32.967,
+          "lon": 32.747,
           "lat": -4.613,
-          "basis": "logged",
+          "basis": "derived",
           "place": "Unyambewa",
           "date": "1858-07-12",
           "ref": "Itineraries, Journal of the RGS vol. 29, Unyambewa, 12 July 1858",
-          "source": "rgs"
+          "source": "rgs",
+          "note": "Longitude corrected by 0.22 degrees: places that keep their names today show that the printed longitudes here run too far east."
         },
         {
-          "lon": 32.925,
+          "lon": 32.713,
+          "lat": -4.513,
+          "basis": "derived",
+          "place": "Unyambewa, 13 July camp",
+          "date": "1858-07-13",
+          "ref": "Burton, JRGS vol. 29, Itineraries, p. 453",
+          "note": "Longitude corrected by 0.22 degrees: places that keep their names today show that the printed longitudes here run too far east."
+        },
+        {
+          "lon": 32.705,
           "lat": -4.393,
-          "basis": "logged",
+          "basis": "derived",
           "place": "Ibanda",
           "date": "1858-07-15",
           "ref": "Itineraries, Journal of the RGS vol. 29, Ibanda, 15 July 1858",
-          "source": "rgs"
+          "source": "rgs",
+          "note": "Longitude corrected by 0.22 degrees: places that keep their names today show that the printed longitudes here run too far east."
         },
         {
-          "lon": 32.9,
+          "lon": 32.68,
           "lat": -4.246,
-          "basis": "logged",
+          "basis": "derived",
           "place": "Ukamba",
           "date": "1858-07-16",
           "ref": "Itineraries, Journal of the RGS vol. 29, Ukamba, 16 July 1858",
-          "source": "rgs"
+          "source": "rgs",
+          "note": "Longitude corrected by 0.22 degrees: places that keep their names today show that the printed longitudes here run too far east."
         },
         {
-          "lon": 32.85,
+          "lon": 32.63,
           "lat": -4.093,
-          "basis": "logged",
+          "basis": "derived",
           "place": "Uyombo",
           "date": "1858-07-17",
           "ref": "Itineraries, Journal of the RGS vol. 29, Uyombo, 17 July 1858",
-          "source": "rgs"
+          "source": "rgs",
+          "note": "Longitude corrected by 0.22 degrees: places that keep their names today show that the printed longitudes here run too far east."
         },
         {
-          "lon": 32.792,
+          "lon": 32.572,
           "lat": -3.976,
-          "basis": "logged",
+          "basis": "derived",
           "place": "Ukuni",
           "date": "1858-07-18",
           "ref": "Itineraries, Journal of the RGS vol. 29, Ukuni, 18 July 1858",
-          "source": "rgs"
+          "source": "rgs",
+          "note": "Longitude corrected by 0.22 degrees: places that keep their names today show that the printed longitudes here run too far east."
         },
         {
-          "lon": 32.783,
+          "lon": 32.563,
           "lat": -3.839,
-          "basis": "logged",
+          "basis": "derived",
           "place": "Msalala",
           "date": "1858-07-19",
           "ref": "Itineraries, Journal of the RGS vol. 29, Msalala, 19 July 1858",
-          "source": "rgs"
+          "source": "rgs",
+          "note": "Longitude corrected by 0.22 degrees: places that keep their names today show that the printed longitudes here run too far east."
         },
         {
-          "lon": 32.8,
+          "lon": 32.58,
           "lat": -3.773,
-          "basis": "logged",
+          "basis": "derived",
           "place": "Mgogwa",
           "date": "1858-07-20",
           "ref": "Itineraries, Journal of the RGS vol. 29, Mgogwa, 20 July 1858",
-          "source": "rgs"
+          "source": "rgs",
+          "note": "Longitude corrected by 0.22 degrees: places that keep their names today show that the printed longitudes here run too far east."
         },
         {
-          "lon": 32.811,
+          "lon": 32.591,
           "lat": -3.715,
-          "basis": "logged",
+          "basis": "derived",
           "place": "Senagongo",
           "date": "1858-07-22",
           "ref": "Itineraries, Journal of the RGS vol. 29, Senagongo, 22 July 1858",
-          "source": "rgs"
+          "source": "rgs",
+          "note": "Longitude corrected by 0.22 degrees: places that keep their names today show that the printed longitudes here run too far east."
         },
         {
-          "lon": 32.95,
+          "lon": 32.73,
           "lat": -3.7,
-          "basis": "logged",
+          "basis": "derived",
           "place": "Khahama",
           "date": "1858-07-24",
           "ref": "Itineraries, Journal of the RGS vol. 29, Khahama, 24 July 1858",
-          "source": "rgs"
+          "source": "rgs",
+          "note": "Longitude corrected by 0.22 degrees: places that keep their names today show that the printed longitudes here run too far east."
         },
         {
-          "lon": 33.138,
+          "lon": 32.918,
           "lat": -3.571,
-          "basis": "logged",
+          "basis": "derived",
           "place": "Nindo",
           "date": "1858-07-25",
           "ref": "Itineraries, Journal of the RGS vol. 29, Nindo, 25 July 1858",
-          "source": "rgs"
+          "source": "rgs",
+          "note": "Longitude corrected by 0.22 degrees: places that keep their names today show that the printed longitudes here run too far east."
         },
         {
-          "lon": 33.128,
+          "lon": 32.908,
           "lat": -3.309,
-          "basis": "logged",
+          "basis": "derived",
           "place": "Salawe",
           "date": "1858-07-26",
           "ref": "Itineraries, Journal of the RGS vol. 29, Salawe, 26 July 1858",
-          "source": "rgs"
+          "source": "rgs",
+          "note": "Longitude corrected by 0.22 degrees: places that keep their names today show that the printed longitudes here run too far east."
         },
         {
-          "lon": 33.175,
+          "lon": 32.955,
           "lat": -3.123,
-          "basis": "logged",
+          "basis": "derived",
           "place": "Nera",
           "date": "1858-07-27",
           "ref": "Itineraries, Journal of the RGS vol. 29, Nera, 27 July 1858",
-          "source": "rgs"
+          "source": "rgs",
+          "note": "Longitude corrected by 0.22 degrees: places that keep their names today show that the printed longitudes here run too far east."
         },
         {
-          "lon": 33.292,
+          "lon": 32.997,
+          "lat": -2.933,
+          "basis": "derived",
+          "place": "Nera, 29 July camp",
+          "date": "1858-07-29",
+          "ref": "Burton, JRGS vol. 29, Itineraries, p. 453",
+          "note": "Longitude corrected by 0.22 degrees: places that keep their names today show that the printed longitudes here run too far east."
+        },
+        {
+          "lon": 33.072,
           "lat": -2.877,
-          "basis": "logged",
+          "basis": "derived",
           "place": "Urima",
           "date": "1858-07-30",
           "ref": "Itineraries, Journal of the RGS vol. 29, Urima, 30 July 1858",
-          "source": "rgs"
+          "source": "rgs",
+          "note": "Longitude corrected by 0.22 degrees: places that keep their names today show that the printed longitudes here run too far east."
         },
         {
-          "lon": 33.192,
+          "lon": 32.972,
           "lat": -2.807,
-          "basis": "logged",
+          "basis": "derived",
           "place": "Urirua",
           "date": "1858-07-31",
           "ref": "Itineraries, Journal of the RGS vol. 29, Urirua, 31 July 1858",
-          "source": "rgs"
+          "source": "rgs",
+          "note": "Longitude corrected by 0.22 degrees: places that keep their names today show that the printed longitudes here run too far east."
         },
         {
-          "lon": 33.128,
+          "lon": 32.908,
           "lat": -2.678,
-          "basis": "logged",
+          "basis": "derived",
           "place": "Ukumbi",
           "date": "1858-08-01",
           "ref": "Itineraries, Journal of the RGS vol. 29, Ukumbi, 1 August 1858",
-          "source": "rgs"
+          "source": "rgs",
+          "note": "Longitude corrected by 0.22 degrees: places that keep their names today show that the printed longitudes here run too far east."
         },
         {
-          "lon": 33.119,
+          "lon": 32.899,
           "lat": -2.514,
-          "basis": "logged",
+          "basis": "derived",
           "place": "Isamiru",
           "date": "1858-08-02",
           "ref": "Itineraries, Journal of the RGS vol. 29, Isamiru, 2 August 1858",
-          "source": "rgs"
+          "source": "rgs",
+          "note": "Longitude corrected by 0.22 degrees: places that keep their names today show that the printed longitudes here run too far east."
         },
         {
-          "lon": 33.167,
+          "lon": 32.947,
           "lat": -2.411,
-          "basis": "logged",
+          "basis": "derived",
           "place": "Muanza, on Lake Nyanza",
           "date": "1858-08-03",
           "note": "Speke saw the lake and judged it to be the source of the Nile, without following it round.",
@@ -841,157 +1279,194 @@
       "source": "lake",
       "waypoints": [
         {
-          "lon": 33.167,
+          "lon": 32.947,
           "lat": -2.411,
-          "basis": "logged",
+          "basis": "derived",
           "place": "Muanza, on Lake Nyanza",
           "ref": "Itineraries, Journal of the RGS vol. 29, Muanza, 3 August 1858",
-          "source": "rgs"
+          "source": "rgs",
+          "note": "Longitude corrected by 0.22 degrees: places that keep their names today show that the printed longitudes here run too far east."
         },
         {
-          "lon": 33.119,
+          "lon": 32.899,
           "lat": -2.514,
-          "basis": "logged",
+          "basis": "derived",
           "place": "Isamiru",
           "ref": "return over the same road; Itineraries, Journal of the RGS vol. 29, Isamiru, 2 August 1858",
-          "source": "rgs"
+          "source": "rgs",
+          "note": "Longitude corrected by 0.22 degrees: places that keep their names today show that the printed longitudes here run too far east."
         },
         {
-          "lon": 33.128,
+          "lon": 32.908,
           "lat": -2.678,
-          "basis": "logged",
+          "basis": "derived",
           "place": "Ukumbi",
           "ref": "return over the same road; Itineraries, Journal of the RGS vol. 29, Ukumbi, 1 August 1858",
-          "source": "rgs"
+          "source": "rgs",
+          "note": "Longitude corrected by 0.22 degrees: places that keep their names today show that the printed longitudes here run too far east."
         },
         {
-          "lon": 33.192,
+          "lon": 32.972,
           "lat": -2.807,
-          "basis": "logged",
+          "basis": "derived",
           "place": "Urirua",
           "ref": "return over the same road; Itineraries, Journal of the RGS vol. 29, Urirua, 31 July 1858",
-          "source": "rgs"
+          "source": "rgs",
+          "note": "Longitude corrected by 0.22 degrees: places that keep their names today show that the printed longitudes here run too far east."
         },
         {
-          "lon": 33.292,
+          "lon": 33.072,
           "lat": -2.877,
-          "basis": "logged",
+          "basis": "derived",
           "place": "Urima",
           "ref": "return over the same road; Itineraries, Journal of the RGS vol. 29, Urima, 30 July 1858",
-          "source": "rgs"
+          "source": "rgs",
+          "note": "Longitude corrected by 0.22 degrees: places that keep their names today show that the printed longitudes here run too far east."
         },
         {
-          "lon": 33.175,
+          "lon": 32.997,
+          "lat": -2.933,
+          "basis": "derived",
+          "place": "Nera, 29 July camp",
+          "ref": "Burton, JRGS vol. 29, Itineraries, p. 453",
+          "source": "rgs",
+          "note": "Longitude corrected by 0.22 degrees: places that keep their names today show that the printed longitudes here run too far east."
+        },
+        {
+          "lon": 32.955,
           "lat": -3.123,
-          "basis": "logged",
+          "basis": "derived",
           "place": "Nera",
           "ref": "return over the same road; Itineraries, Journal of the RGS vol. 29, Nera, 27 July 1858",
-          "source": "rgs"
+          "source": "rgs",
+          "note": "Longitude corrected by 0.22 degrees: places that keep their names today show that the printed longitudes here run too far east."
         },
         {
-          "lon": 33.128,
+          "lon": 32.908,
           "lat": -3.309,
-          "basis": "logged",
+          "basis": "derived",
           "place": "Salawe",
           "ref": "return over the same road; Itineraries, Journal of the RGS vol. 29, Salawe, 26 July 1858",
-          "source": "rgs"
+          "source": "rgs",
+          "note": "Longitude corrected by 0.22 degrees: places that keep their names today show that the printed longitudes here run too far east."
         },
         {
-          "lon": 33.138,
+          "lon": 32.918,
           "lat": -3.571,
-          "basis": "logged",
+          "basis": "derived",
           "place": "Nindo",
           "ref": "return over the same road; Itineraries, Journal of the RGS vol. 29, Nindo, 25 July 1858",
-          "source": "rgs"
+          "source": "rgs",
+          "note": "Longitude corrected by 0.22 degrees: places that keep their names today show that the printed longitudes here run too far east."
         },
         {
-          "lon": 32.95,
+          "lon": 32.73,
           "lat": -3.7,
-          "basis": "logged",
+          "basis": "derived",
           "place": "Khahama",
           "ref": "return over the same road; Itineraries, Journal of the RGS vol. 29, Khahama, 24 July 1858",
-          "source": "rgs"
+          "source": "rgs",
+          "note": "Longitude corrected by 0.22 degrees: places that keep their names today show that the printed longitudes here run too far east."
         },
         {
-          "lon": 32.811,
+          "lon": 32.591,
           "lat": -3.715,
-          "basis": "logged",
+          "basis": "derived",
           "place": "Senagongo",
           "ref": "return over the same road; Itineraries, Journal of the RGS vol. 29, Senagongo, 22 July 1858",
-          "source": "rgs"
+          "source": "rgs",
+          "note": "Longitude corrected by 0.22 degrees: places that keep their names today show that the printed longitudes here run too far east."
         },
         {
-          "lon": 32.8,
+          "lon": 32.58,
           "lat": -3.773,
-          "basis": "logged",
+          "basis": "derived",
           "place": "Mgogwa",
           "ref": "return over the same road; Itineraries, Journal of the RGS vol. 29, Mgogwa, 20 July 1858",
-          "source": "rgs"
+          "source": "rgs",
+          "note": "Longitude corrected by 0.22 degrees: places that keep their names today show that the printed longitudes here run too far east."
         },
         {
-          "lon": 32.783,
+          "lon": 32.563,
           "lat": -3.839,
-          "basis": "logged",
+          "basis": "derived",
           "place": "Msalala",
           "ref": "return over the same road; Itineraries, Journal of the RGS vol. 29, Msalala, 19 July 1858",
-          "source": "rgs"
+          "source": "rgs",
+          "note": "Longitude corrected by 0.22 degrees: places that keep their names today show that the printed longitudes here run too far east."
         },
         {
-          "lon": 32.792,
+          "lon": 32.572,
           "lat": -3.976,
-          "basis": "logged",
+          "basis": "derived",
           "place": "Ukuni",
           "ref": "return over the same road; Itineraries, Journal of the RGS vol. 29, Ukuni, 18 July 1858",
-          "source": "rgs"
+          "source": "rgs",
+          "note": "Longitude corrected by 0.22 degrees: places that keep their names today show that the printed longitudes here run too far east."
         },
         {
-          "lon": 32.85,
+          "lon": 32.63,
           "lat": -4.093,
-          "basis": "logged",
+          "basis": "derived",
           "place": "Uyombo",
           "ref": "return over the same road; Itineraries, Journal of the RGS vol. 29, Uyombo, 17 July 1858",
-          "source": "rgs"
+          "source": "rgs",
+          "note": "Longitude corrected by 0.22 degrees: places that keep their names today show that the printed longitudes here run too far east."
         },
         {
-          "lon": 32.9,
+          "lon": 32.68,
           "lat": -4.246,
-          "basis": "logged",
+          "basis": "derived",
           "place": "Ukamba",
           "ref": "return over the same road; Itineraries, Journal of the RGS vol. 29, Ukamba, 16 July 1858",
-          "source": "rgs"
+          "source": "rgs",
+          "note": "Longitude corrected by 0.22 degrees: places that keep their names today show that the printed longitudes here run too far east."
         },
         {
-          "lon": 32.925,
+          "lon": 32.705,
           "lat": -4.393,
-          "basis": "logged",
+          "basis": "derived",
           "place": "Ibanda",
           "ref": "return over the same road; Itineraries, Journal of the RGS vol. 29, Ibanda, 15 July 1858",
-          "source": "rgs"
+          "source": "rgs",
+          "note": "Longitude corrected by 0.22 degrees: places that keep their names today show that the printed longitudes here run too far east."
         },
         {
-          "lon": 32.967,
+          "lon": 32.713,
+          "lat": -4.513,
+          "basis": "derived",
+          "place": "Unyambewa, 13 July camp",
+          "ref": "Burton, JRGS vol. 29, Itineraries, p. 453",
+          "source": "rgs",
+          "note": "Longitude corrected by 0.22 degrees: places that keep their names today show that the printed longitudes here run too far east."
+        },
+        {
+          "lon": 32.747,
           "lat": -4.613,
-          "basis": "logged",
+          "basis": "derived",
           "place": "Unyambewa",
           "ref": "return over the same road; Itineraries, Journal of the RGS vol. 29, Unyambewa, 12 July 1858",
-          "source": "rgs"
+          "source": "rgs",
+          "note": "Longitude corrected by 0.22 degrees: places that keep their names today show that the printed longitudes here run too far east."
         },
         {
-          "lon": 33.017,
+          "lon": 32.797,
           "lat": -4.774,
-          "basis": "logged",
+          "basis": "derived",
           "place": "Ulikampuri",
           "ref": "return over the same road; Itineraries, Journal of the RGS vol. 29, Ulikampuri, 11 July 1858",
-          "source": "rgs"
+          "source": "rgs",
+          "note": "Longitude corrected by 0.22 degrees: places that keep their names today show that the printed longitudes here run too far east."
         },
         {
-          "lon": 33.05,
-          "lat": -5.018,
-          "basis": "logged",
+          "lon": 32.827,
+          "lat": -5.016,
+          "basis": "gazetteer",
           "place": "Kazeh",
           "date": "1858-08-25",
           "ref": "vol. 2, 25 August 1858",
-          "source": "lake"
+          "source": "lake",
+          "coordSource": "geonames"
         }
       ],
       "party": "Speke"
@@ -1003,94 +1478,107 @@
       "source": "rgs",
       "waypoints": [
         {
-          "lon": 33.05,
-          "lat": -5.018,
-          "basis": "logged",
+          "lon": 32.827,
+          "lat": -5.016,
+          "basis": "gazetteer",
           "place": "Kazeh",
           "date": "1858-09-26",
           "note": "Both men started back towards the coast.",
           "ref": "vol. 1, dates of journeying",
           "source": "lake",
-          "stop": true
+          "stop": true,
+          "coordSource": "geonames"
         },
         {
-          "lon": 33.175,
+          "lon": 32.958,
           "lat": -5.07,
-          "basis": "logged",
+          "basis": "derived",
           "place": "Hanga",
           "ref": "return over the outward road; Itineraries, Journal of the RGS vol. 29, Hanga, 6 November 1857",
-          "source": "rgs"
+          "source": "rgs",
+          "date": "1858-10-04",
+          "note": "Longitude corrected by 0.22 degrees: places that keep their names today show that the printed longitudes here run too far east."
+        },
+        {
+          "lon": 33.158,
+          "lat": -5.099,
+          "basis": "derived",
+          "place": "Kigwa",
+          "ref": "return over the outward road; Itineraries, Journal of the RGS vol. 29, Rigwa, 5 November 1857",
+          "source": "rgs",
+          "note": "Longitude corrected by 0.21 degrees: places that keep their names today show that the printed longitudes here run too far east."
+        },
+        {
+          "lon": 33.279,
+          "lat": -5.177,
+          "basis": "derived",
+          "place": "Ukona",
+          "ref": "return over the outward road; Itineraries, Journal of the RGS vol. 29, Ukona, 4 November 1857",
+          "source": "rgs",
+          "note": "Longitude corrected by 0.2 degrees: places that keep their names today show that the printed longitudes here run too far east."
         },
         {
           "lon": 33.367,
-          "lat": -5.099,
-          "basis": "logged",
-          "place": "Rigwa",
-          "ref": "return over the outward road; Itineraries, Journal of the RGS vol. 29, Rigwa, 5 November 1857",
-          "source": "rgs"
-        },
-        {
-          "lon": 33.483,
-          "lat": -5.177,
-          "basis": "logged",
-          "place": "Ukona",
-          "ref": "return over the outward road; Itineraries, Journal of the RGS vol. 29, Ukona, 4 November 1857",
-          "source": "rgs"
-        },
-        {
-          "lon": 33.567,
           "lat": -5.275,
-          "basis": "logged",
+          "basis": "derived",
           "place": "Rubuga",
           "ref": "return over the outward road; Itineraries, Journal of the RGS vol. 29, Rubuga, 2 November 1857",
-          "source": "rgs"
+          "source": "rgs",
+          "note": "Longitude corrected by 0.2 degrees: places that keep their names today show that the printed longitudes here run too far east."
         },
         {
-          "lon": 33.733,
+          "lon": 33.558,
           "lat": -5.336,
-          "basis": "logged",
+          "basis": "derived",
           "place": "Kwale",
           "ref": "return over the outward road; Itineraries, Journal of the RGS vol. 29, Kwale, 1 November 1857",
-          "source": "rgs"
+          "source": "rgs",
+          "note": "Longitude corrected by 0.18 degrees: places that keep their names today show that the printed longitudes here run too far east."
         },
         {
-          "lon": 33.983,
+          "lon": 33.845,
           "lat": -5.446,
-          "basis": "logged",
+          "basis": "derived",
           "place": "Tura",
           "ref": "return over the outward road; Itineraries, Journal of the RGS vol. 29, Tura, 28 October 1857",
-          "source": "rgs"
+          "source": "rgs",
+          "date": "1858-10-28",
+          "note": "Longitude corrected by 0.14 degrees: places that keep their names today show that the printed longitudes here run too far east."
         },
         {
-          "lon": 34.133,
+          "lon": 34.017,
           "lat": -5.759,
-          "basis": "logged",
+          "basis": "derived",
           "place": "Mgongo T'hembo",
           "ref": "return over the outward road; Itineraries, Journal of the RGS vol. 29, Mgongo T'hembo, 25 October 1857",
-          "source": "rgs"
+          "source": "rgs",
+          "note": "Longitude corrected by 0.12 degrees: places that keep their names today show that the printed longitudes here run too far east."
         },
         {
-          "lon": 34.275,
+          "lon": 34.18,
           "lat": -5.929,
-          "basis": "logged",
-          "place": "Rirurumo",
+          "basis": "derived",
+          "place": "Kirurumo",
           "ref": "return over the outward road; Itineraries, Journal of the RGS vol. 29, Rirurumo, 23 October 1857",
-          "source": "rgs"
+          "source": "rgs",
+          "note": "Longitude corrected by 0.1 degrees: places that keep their names today show that the printed longitudes here run too far east."
         },
         {
-          "lon": 34.583,
+          "lon": 34.533,
           "lat": -6.102,
-          "basis": "logged",
+          "basis": "derived",
           "place": "Mabanguru",
           "ref": "return over the outward road; Itineraries, Journal of the RGS vol. 29, Mabanguru, 21 October 1857",
-          "source": "rgs"
+          "source": "rgs",
+          "note": "Longitude corrected by 0.05 degrees: places that keep their names today show that the printed longitudes here run too far east."
         },
         {
-          "lon": 34.775,
+          "lon": 34.754,
           "lat": -6.173,
-          "basis": "logged",
+          "basis": "derived",
           "ref": "return over the outward road; Itineraries, Journal of the RGS vol. 29, camp, 20 October 1857",
-          "source": "rgs"
+          "source": "rgs",
+          "note": "Longitude corrected by 0.02 degrees: places that keep their names today show that the printed longitudes here run too far east."
         },
         {
           "lon": 34.919,
@@ -1104,7 +1592,7 @@
           "lon": 35.054,
           "lat": -6.357,
           "basis": "logged",
-          "place": "Rhoko",
+          "place": "Khoko",
           "ref": "return over the outward road; Itineraries, Journal of the RGS vol. 29, Rhoko, 11 October 1857",
           "source": "rgs"
         },
@@ -1112,7 +1600,7 @@
           "lon": 35.392,
           "lat": -6.403,
           "basis": "logged",
-          "place": "Ranyenye",
+          "place": "Kanyenye",
           "ref": "return over the outward road; Itineraries, Journal of the RGS vol. 29, Ranyenye, 5 October 1857",
           "source": "rgs"
         },
@@ -1130,107 +1618,167 @@
           "basis": "logged",
           "place": "Ugogi",
           "ref": "return over the outward road; Itineraries, Journal of the RGS vol. 29, Ugogi, 18 September 1857",
-          "source": "rgs"
+          "source": "rgs",
+          "date": "1858-12-06"
         },
         {
-          "lon": 36.117,
+          "lon": 36.197,
           "lat": -6.799,
-          "basis": "logged",
-          "date": "1858-12-07",
+          "basis": "derived",
+          "date": "1858-12-08",
           "ref": "Itineraries, Journal of the RGS vol. 29, camp, 7 December 1858",
-          "source": "rgs"
+          "source": "rgs",
+          "place": "Kinyanguko",
+          "note": "Longitude corrected by 0.08 degrees: places that keep their names today show that the printed longitudes here run too far west."
         },
         {
-          "lon": 36.183,
+          "lon": 36.267,
           "lat": -6.946,
-          "basis": "logged",
+          "basis": "derived",
           "place": "Rudi",
           "date": "1858-12-09",
           "ref": "Itineraries, Journal of the RGS vol. 29, Rudi, 9 December 1858",
-          "source": "rgs"
+          "source": "rgs",
+          "note": "Longitude corrected by 0.08 degrees: places that keep their names today show that the printed longitudes here run too far west."
         },
         {
-          "lon": 36.244,
+          "lon": 36.333,
           "lat": -6.937,
-          "basis": "logged",
+          "basis": "derived",
           "place": "Mporota",
           "date": "1858-12-10",
           "ref": "Itineraries, Journal of the RGS vol. 29, Mporota, 10 December 1858",
-          "source": "rgs"
+          "source": "rgs",
+          "note": "Longitude corrected by 0.09 degrees: places that keep their names today show that the printed longitudes here run too far west."
         },
         {
-          "lon": 36.317,
+          "lon": 36.413,
           "lat": -6.966,
-          "basis": "logged",
+          "basis": "derived",
           "place": "Ikuko",
           "date": "1858-12-12",
           "ref": "Itineraries, Journal of the RGS vol. 29, Ikuko, 12 December 1858",
-          "source": "rgs"
+          "source": "rgs",
+          "note": "Longitude corrected by 0.1 degrees: places that keep their names today show that the printed longitudes here run too far west."
         },
         {
-          "lon": 36.475,
+          "lon": 36.584,
           "lat": -7.271,
-          "basis": "logged",
+          "basis": "derived",
           "place": "Maroro",
           "ref": "Itineraries, Journal of the RGS vol. 29, Maroro, p. 450",
-          "source": "rgs"
+          "source": "rgs",
+          "date": "1858-12-15",
+          "note": "Longitude corrected by 0.11 degrees: places that keep their names today show that the printed longitudes here run too far west."
         },
         {
-          "lon": 36.625,
+          "lon": 36.623,
+          "lat": -7.315,
+          "basis": "derived",
+          "place": "Mwega River basin (second Maroro camp)",
+          "date": "1858-12-17",
+          "ref": "Burton, Lake Regions, vol. 2",
+          "source": "lake",
+          "note": "Longitude corrected by 0.11 degrees: places that keep their names today show that the printed longitudes here run too far west."
+        },
+        {
+          "lon": 36.747,
           "lat": -7.356,
-          "basis": "logged",
+          "basis": "derived",
           "place": "Kisanga",
           "date": "1858-12-19",
           "ref": "Itineraries, Journal of the RGS vol. 29, Kisanga, 19 December 1858",
-          "source": "rgs"
+          "source": "rgs",
+          "note": "Longitude corrected by 0.12 degrees: places that keep their names today show that the printed longitudes here run too far west."
         },
         {
-          "lon": 36.817,
+          "lon": 36.955,
           "lat": -7.313,
-          "basis": "logged",
+          "basis": "derived",
           "place": "Camp at Makata",
           "date": "1858-12-23",
           "ref": "Itineraries, Journal of the RGS vol. 29, Camp at Makata, 23 December 1858",
-          "source": "rgs"
+          "source": "rgs",
+          "note": "Longitude corrected by 0.14 degrees: places that keep their names today show that the printed longitudes here run too far west."
         },
         {
-          "lon": 36.967,
+          "lon": 37.117,
           "lat": -7.363,
-          "basis": "logged",
+          "basis": "derived",
           "place": "Kikobogo",
           "date": "1858-12-24",
           "ref": "Itineraries, Journal of the RGS vol. 29, Kikobogo, 24 December 1858",
-          "source": "rgs"
+          "source": "rgs",
+          "note": "Longitude corrected by 0.15 degrees: places that keep their names today show that the printed longitudes here run too far west."
         },
         {
-          "lon": 37.058,
+          "lon": 37.216,
           "lat": -7.424,
-          "basis": "logged",
+          "basis": "derived",
           "place": "Mabruki Pass",
           "date": "1858-12-25",
           "ref": "Itineraries, Journal of the RGS vol. 29, Mabruki Pass, 25 December 1858",
-          "source": "rgs"
+          "source": "rgs",
+          "note": "Longitude corrected by 0.16 degrees: places that keep their names today show that the printed longitudes here run too far west."
         },
         {
-          "lon": 37.178,
+          "lon": 37.345,
           "lat": -7.491,
-          "basis": "logged",
+          "basis": "derived",
           "date": "1858-12-27",
           "ref": "Itineraries, Journal of the RGS vol. 29, camp, 27 December 1858",
-          "source": "rgs"
+          "source": "rgs",
+          "note": "Longitude corrected by 0.17 degrees: places that keep their names today show that the printed longitudes here run too far west."
         },
         {
-          "lon": 37.367,
-          "lat": -7.452,
-          "basis": "logged",
+          "lon": 37.55,
+          "lat": -7.45,
+          "basis": "gazetteer",
           "place": "Zungomero",
           "date": "1858-12-29",
           "ref": "Itineraries, Journal of the RGS vol. 29, Zungomero, 29 December 1858",
-          "source": "rgs"
+          "source": "rgs",
+          "coordSource": "geonames"
+        },
+        {
+          "lon": 37.817,
+          "lat": -7.389,
+          "basis": "gazetteer",
+          "place": "Dut'humi (Dutumi)",
+          "ref": "Burton, Lake Regions, vol. 2",
+          "source": "lake",
+          "coordSource": "geonames"
+        },
+        {
+          "lon": 38.216,
+          "lat": -7.252,
+          "basis": "gazetteer",
+          "place": "Kidunda",
+          "ref": "Burton, Lake Regions, vol. 2",
+          "source": "lake",
+          "coordSource": "geonames"
+        },
+        {
+          "lon": 38.298,
+          "lat": -7.275,
+          "basis": "derived",
+          "place": "Madege Madogo",
+          "ref": "Burton, Lake Regions, vol. 2",
+          "source": "lake",
+          "note": "Longitude corrected by 0.14 degrees: places that keep their names today show that the printed longitudes here run too far west."
+        },
+        {
+          "lon": 38.372,
+          "lat": -7.215,
+          "basis": "derived",
+          "place": "Dege la Mhora",
+          "ref": "Burton, Lake Regions, vol. 2",
+          "source": "lake",
+          "note": "Longitude corrected by 0.11 degrees: places that keep their names today show that the printed longitudes here run too far west."
         },
         {
           "lon": 38.633,
-          "lat": -7.317,
+          "lat": -7.005,
           "basis": "logged",
           "place": "Mzegero",
           "date": "1859-01-29",

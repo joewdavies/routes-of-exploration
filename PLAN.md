@@ -108,7 +108,9 @@ Licence), river legs follow Natural Earth (`scripts/river-route.ts`), the rest p
 - **Land journeys:** Barth, Hedin, Kawaguchi, Park, Hearne and Rasmussen compared with their books again: about 215 places added. Worst gaps fixed:
   Park's march to Dali was missing, and Hedin's second trip to Fort Pamir. Barth, Hedin and Rasmussen were partly searched by keyword, not read whole.
   Hedin's last lake before the 1895 desert crossing is an estimate (see its note).
-- **Still thin, no usable fuller source:** Hōkūleʻa, Przhevalsky (18 latitudes taken, not printed; both Gobi crossings unnamed), Bougainville, Amundsen's march (no printed longitudes), Hanno, Dias, Leif Erikson,
+- **Second land check:** Leichhardt (late 1844 was 60-80 km too far west), Przhevalsky (Dulan, Dengkou, Nomokhun and both Koko Nor points moved; Gobi now follows his latitude table)
+  and Burton and Speke (Speke's lake crossing was missing; printed longitudes shifted by up to 0.34 degrees to fit places that keep their names). Burton's volume 1 was not read whole.
+- **Still thin, no usable fuller source:** Hōkūleʻa, Przhevalsky (Urga to Kalgan names no place), Bougainville, Amundsen's march (no printed longitudes), Hanno, Dias, Leif Erikson,
   Nearchus, Zhang Qian, Hasekura. Scott's sledge positions are printed in Simpson 1923, in UK copyright until 2035: not used.
 
 ## Pictures

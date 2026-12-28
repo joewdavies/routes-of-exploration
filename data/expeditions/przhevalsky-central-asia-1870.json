@@ -332,6 +332,15 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 106.5,
+          "lat": 41.208,
+          "basis": "logged",
+          "place": "Shuten temple (west of the Kara-narin-ula)",
+          "date": "1871-11-24",
+          "ref": "Przhevalsky, Mongolia, the Tangut Country, vol. II, ch. I",
+          "source": "vol2"
+        },
+        {
           "lon": 109.833,
           "lat": 40.64,
           "date": "1871",
@@ -393,13 +402,12 @@
           "source": "vol2"
         },
         {
-          "lon": 109.835,
-          "lat": 40.656,
+          "lon": 109.445,
+          "lat": 40.643,
           "basis": "gazetteer",
-          "place": "near the Muni-ula mountains",
+          "place": "Muni-ula mountains",
           "date": "1872-05-04",
           "ref": "Mongolia, the Tangut Country (1876), vol. II, ch. II",
-          "source": "vol2",
           "coordSource": "wikidata"
         },
         {
@@ -424,6 +432,15 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 103.493,
+          "lat": 37.122,
+          "basis": "gazetteer",
+          "place": "Songshan (Sung-shan)",
+          "date": "1872-06",
+          "ref": "Przhevalsky, Mongolia, the Tangut Country, vol. II, ch. III",
+          "coordSource": "geonames"
+        },
+        {
           "lon": 102.509,
           "lat": 36.946,
           "basis": "gazetteer",
@@ -445,11 +462,21 @@
           "stop": true
         },
         {
-          "lon": 100,
-          "lat": 37,
-          "basis": "gazetteer",
+          "lon": 101.201,
+          "lat": 37.609,
+          "basis": "derived",
+          "place": "Mur-zasak, near Yunan-chen",
+          "date": "1872-10",
+          "note": "Estimated: on the Tatung River eight miles from Yunan-chen, which is taken to be near modern Huangcheng.",
+          "ref": "Przhevalsky, Mongolia, the Tangut Country (1876), vol. II, ch. IV",
+          "coordSource": "geonames"
+        },
+        {
+          "lon": 100.27,
+          "lat": 37.15,
+          "basis": "derived",
           "place": "Koko Nor lake",
-          "date": "1872-10-24",
+          "date": "1872-10-25",
           "note": "Camped on the shore of the great lake.",
           "ref": "Mongolia, the Tangut Country (1876), vol. II, ch. III",
           "source": "vol2",
@@ -457,24 +484,41 @@
           "stop": true
         },
         {
-          "lon": 98.09,
-          "lat": 36.3,
+          "lon": 99.8,
+          "lat": 36.933,
           "basis": "gazetteer",
-          "place": "Dulan (Dulan-kit)",
+          "place": "Pouhain-gol (Buha River) crossing",
           "date": "1872-11",
-          "ref": "Mongolia, the Tangut Country (1876), vol. II, ch. V",
-          "source": "vol2",
-          "coordSource": "wikidata"
+          "ref": "Przhevalsky, Mongolia, the Tangut Country, vol. II, ch. V",
+          "coordSource": "geonames"
         },
         {
-          "lon": 96.474,
-          "lat": 36.611,
+          "lon": 99.096,
+          "lat": 36.698,
           "basis": "gazetteer",
-          "place": "Nomo-khun stream (Nuomuhong)",
-          "date": "1872-12",
-          "ref": "Mongolia, the Tangut Country (1876), vol. II, ch. VI",
-          "source": "vol2",
-          "coordSource": "wikidata"
+          "place": "Chaka salt lake (Djaratai-dabas of Koko Nor)",
+          "date": "1872-11",
+          "ref": "Przhevalsky, Mongolia, the Tangut Country, vol. II, ch. V",
+          "coordSource": "geonames"
+        },
+        {
+          "lon": 98.609,
+          "lat": 37.005,
+          "basis": "gazetteer",
+          "place": "Dulan-kit (Dulan monastery)",
+          "date": "1872-11",
+          "ref": "Przhevalsky, Mongolia, the Tangut Country, vol. II, ch. V",
+          "coordSource": "geonames"
+        },
+        {
+          "lon": 96.949,
+          "lat": 36.268,
+          "basis": "derived",
+          "place": "Tsung-zasak station (Zongjia)",
+          "date": "1872-11-30",
+          "note": "Latitude as observed; longitude from the modern town that keeps the banner name.",
+          "ref": "Przhevalsky, Mongolia, the Tangut Country, vol. II, ch. V",
+          "coordSource": "geonames"
         }
       ]
     },
@@ -485,25 +529,24 @@
       "source": "vol2",
       "waypoints": [
         {
-          "lon": 96.474,
-          "lat": 36.611,
-          "basis": "gazetteer",
-          "place": "Nomo-khun stream (Nuomuhong)",
-          "date": "1872-12",
-          "ref": "Mongolia, the Tangut Country (1876), vol. II, ch. VI",
-          "source": "vol2",
-          "coordSource": "wikidata"
+          "lon": 96.949,
+          "lat": 36.268,
+          "basis": "derived",
+          "place": "Tsung-zasak station (Zongjia)",
+          "date": "1872-11-30",
+          "note": "Latitude as observed; longitude from the modern town that keeps the banner name.",
+          "ref": "Przhevalsky, Mongolia, the Tangut Country, vol. II, ch. V",
+          "coordSource": "geonames"
         },
         {
-          "lon": 94.931,
-          "lat": 34.67,
-          "basis": "derived",
+          "lon": 94.8,
+          "lat": 34.718,
+          "basis": "logged",
           "place": "upper Yangtze (Murui-ussu)",
-          "date": "1873-01-22",
-          "note": "Turned back here; placed with Wikidata's point for the Chumar River, taken to be his Napchitai-ulan-muren.",
-          "ref": "Mongolia, the Tangut Country (1876), vol. II, ch. VI: confluence of the Murui-ussu and Napchitai-ulan-muren",
-          "source": "vol2",
-          "stop": true
+          "date": "1873-01-23",
+          "ref": "Przhevalsky, Mongolia, the Tangut Country, vol. II, ch. VI",
+          "stop": true,
+          "note": "Turned back here; placed at the position he observed on the river bank."
         }
       ]
     },
@@ -514,33 +557,42 @@
       "source": "vol2",
       "waypoints": [
         {
-          "lon": 94.931,
-          "lat": 34.67,
+          "lon": 94.8,
+          "lat": 34.718,
+          "basis": "logged",
+          "place": "Upper Yangtze at the Napchitai-ulan-muren (observed position)",
+          "date": "1873-01-23",
+          "ref": "Przhevalsky, Mongolia, the Tangut Country, vol. II, ch. VI"
+        },
+        {
+          "lon": 96.949,
+          "lat": 36.268,
           "basis": "derived",
-          "place": "upper Yangtze (Murui-ussu)",
-          "date": "1873-01",
-          "note": "Same point as where he turned back, identified as there.",
-          "ref": "Mongolia, the Tangut Country (1876), vol. II, ch. VI"
-        },
-        {
-          "lon": 96.474,
-          "lat": 36.611,
-          "basis": "gazetteer",
-          "place": "Nomo-khun stream (Nuomuhong)",
+          "place": "Tsung-zasak station (Zongjia), Tsaidam",
           "date": "1873-02",
-          "ref": "Mongolia, the Tangut Country (1876), vol. II, ch. VII",
-          "source": "vol2",
-          "coordSource": "wikidata"
+          "note": "Latitude as observed; longitude from GeoNames.",
+          "ref": "Przhevalsky, Mongolia, the Tangut Country, vol. II, ch. VII",
+          "coordSource": "geonames"
         },
         {
-          "lon": 100,
-          "lat": 37,
-          "basis": "gazetteer",
-          "place": "Koko Nor lake",
-          "date": "1873-03",
-          "ref": "Mongolia, the Tangut Country (1876), vol. II, ch. VII",
-          "source": "vol2",
-          "coordSource": "wikidata"
+          "lon": 99.8,
+          "lat": 37.02,
+          "basis": "derived",
+          "place": "Camp at the mouth of the Pouhain-gol, Koko Nor",
+          "date": "1873-04-09",
+          "note": "Latitude as observed, longitude from the river.",
+          "ref": "Przhevalsky, Mongolia, the Tangut Country, vol. II, ch. VII",
+          "coordSource": "geonames"
+        },
+        {
+          "lon": 101.201,
+          "lat": 37.609,
+          "basis": "derived",
+          "place": "Mur-zasak, near Yunan-chen",
+          "date": "1873-04",
+          "note": "Estimated: on the Tatung River eight miles from Yunan-chen, which is taken to be near modern Huangcheng.",
+          "ref": "Przhevalsky, Mongolia, the Tangut Country (1876), vol. II, ch. IV",
+          "coordSource": "geonames"
         },
         {
           "lon": 101.97,
@@ -562,6 +614,24 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 103.408,
+          "lat": 37.476,
+          "basis": "gazetteer",
+          "place": "Dajing (Ta-jing)",
+          "date": "1873-06",
+          "ref": "Przhevalsky, Mongolia, the Tangut Country, vol. II, ch. VIII",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 105.4,
+          "lat": 38.233,
+          "basis": "gazetteer",
+          "place": "Shangin-dalai well (Sanggin Dalai)",
+          "date": "1873-06-22",
+          "ref": "Przhevalsky, Mongolia, the Tangut Country, vol. II, ch. VIII",
+          "coordSource": "geonames"
+        },
+        {
           "lon": 105.7,
           "lat": 38.856,
           "basis": "gazetteer",
@@ -575,7 +645,7 @@
     {
       "id": "gobi",
       "mode": "land",
-      "certainty": "conjectural",
+      "certainty": "approximate",
       "source": "vol2",
       "waypoints": [
         {
@@ -589,6 +659,58 @@
           "source": "vol2",
           "coordSource": "wikidata",
           "stop": true
+        },
+        {
+          "lon": 105.754,
+          "lat": 39.758,
+          "basis": "gazetteer",
+          "place": "Jartai salt lake (Djaratai-dabas)",
+          "date": "1873-07-31",
+          "ref": "Przhevalsky, Mongolia, the Tangut Country, vol. II, ch. VIII",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 106.0,
+          "lat": 40.732,
+          "basis": "logged",
+          "place": "Bain-Tuhum temple, Urat country",
+          "date": "1873-08-07",
+          "ref": "Przhevalsky, Mongolia, the Tangut Country, vol. II, ch. VIII"
+        },
+        {
+          "lon": 106.0,
+          "lat": 42.598,
+          "basis": "logged",
+          "place": "Bain-bulik spring, south of the Hurku mountains",
+          "date": "1873-08-21",
+          "ref": "Przhevalsky, Mongolia, the Tangut Country, vol. II, ch. VIII"
+        },
+        {
+          "lon": 106.0,
+          "lat": 44.398,
+          "basis": "derived",
+          "place": "Guli spring",
+          "date": "1873-09-01",
+          "note": "Latitude observed; longitude assumed as on the rows either side.",
+          "ref": "Przhevalsky, Mongolia, the Tangut Country, vol. II, ch. VIII"
+        },
+        {
+          "lon": 106.0,
+          "lat": 44.833,
+          "basis": "logged",
+          "place": "Tushetu-koung yurt (Tushetu Khan country)",
+          "date": "1873-09-03",
+          "ref": "Przhevalsky, Mongolia, the Tangut Country, vol. II, ch. VIII"
+        },
+        {
+          "lon": 105.9,
+          "lat": 46.858,
+          "basis": "derived",
+          "place": "Khari-nor lake",
+          "date": "1873-09-13",
+          "note": "Latitude observed; longitude from the lake.",
+          "ref": "Przhevalsky, Mongolia, the Tangut Country, vol. II, ch. VIII",
+          "coordSource": "geonames"
         },
         {
           "lon": 106.906,
