@@ -73,6 +73,12 @@
       "title": "Wikidata, coordinate locations (P625)",
       "url": "https://www.wikidata.org/",
       "licence": "CC0 1.0"
+    },
+    {
+      "id": "geonames",
+      "title": "GeoNames, place coordinates",
+      "url": "https://www.geonames.org/",
+      "licence": "CC BY 4.0"
     }
   ],
   "legs": [
@@ -178,107 +184,193 @@
           "stop": true
         },
         {
-          "lon": 150.401,
+          "lon": 150.82,
           "lat": -26.936,
           "basis": "derived",
           "date": "1844-10-05",
-          "note": "Longitude worked out from the stated courses and distances between fixed points.",
+          "note": "Longitude worked out from his courses and distances between the creeks and hills he named.",
           "ref": "Leichhardt, Journal (1847), entry for 1844-10-05"
         },
         {
-          "lon": 150.401,
+          "lon": 150.694,
           "lat": -26.817,
           "basis": "derived",
           "date": "1844-10-07",
-          "note": "Longitude worked out from the stated courses and distances between fixed points.",
+          "note": "Longitude taken from the modern Condamine River (OpenStreetMap) at the printed latitude.",
           "ref": "Leichhardt, Journal (1847), entry for 1844-10-07"
         },
         {
-          "lon": 150.401,
+          "lon": 150.58,
+          "lat": -26.708,
+          "basis": "derived",
+          "place": "Kent's Lagoon",
+          "date": "1844-10-18",
+          "note": "Longitude estimated: a few miles beyond Charley's Creek.",
+          "ref": "Leichhardt, Journal (1847), entry for 1844-10-18"
+        },
+        {
+          "lon": 150.342,
+          "lat": -26.442,
+          "basis": "derived",
+          "place": "Dogwood Creek",
+          "date": "1844-10-23",
+          "note": "Longitude taken from the modern Dogwood Creek (OpenStreetMap) at the printed latitude.",
+          "ref": "Leichhardt, Journal (1847), entry for 1844-10-23"
+        },
+        {
+          "lon": 150.277,
           "lat": -26.442,
           "basis": "derived",
           "date": "1844-10-24",
-          "note": "Longitude worked out from the stated courses and distances between fixed points.",
+          "note": "Longitude worked out from his courses and distances between the creeks and hills he named.",
           "ref": "Leichhardt, Journal (1847), entry for 1844-10-24"
         },
         {
-          "lon": 149.846,
+          "lon": 150.24,
           "lat": -26.263,
           "basis": "derived",
           "date": "1844-10-25",
-          "note": "Longitude worked out from the stated courses and distances between fixed points.",
+          "note": "Longitude worked out from his courses and distances between the creeks and hills he named.",
           "ref": "Leichhardt, Journal (1847), entry for 1844-10-25"
         },
         {
-          "lon": 149.591,
+          "lon": 150.066,
           "lat": -26.069,
           "basis": "derived",
           "date": "1844-11-05",
-          "note": "Longitude worked out from the stated courses and distances between fixed points.",
+          "note": "Longitude worked out from his courses and distances between the creeks and hills he named.",
           "ref": "Leichhardt, Journal (1847), entry for 1844-11-05"
         },
         {
-          "lon": 149.591,
+          "lon": 149.908,
           "lat": -26.062,
           "basis": "derived",
           "date": "1844-11-06",
-          "note": "Longitude worked out from the stated courses and distances between fixed points.",
+          "note": "Longitude taken from the modern Juandah Creek (OpenStreetMap) at the printed latitude.",
           "ref": "Leichhardt, Journal (1847), entry for 1844-11-06"
         },
         {
-          "lon": 149.075,
-          "lat": -25.683,
+          "lon": 149.793,
+          "lat": -25.899,
+          "basis": "derived",
+          "date": "1844-11-09",
+          "note": "Longitude taken from the modern Juandah Creek (OpenStreetMap) at the printed latitude.",
+          "ref": "Leichhardt, Journal (1847), entry for 1844-11-09"
+        },
+        {
+          "lon": 149.816,
+          "lat": -25.799,
           "basis": "derived",
           "date": "1844-11-10",
-          "note": "Longitude taken from the modern Dawson River (Natural Earth) at the printed latitude.",
+          "note": "Longitude taken from the modern Juandah Creek (OpenStreetMap) at the printed latitude.",
           "ref": "Leichhardt, Journal (1847), entry for 1844-11-10"
         },
         {
-          "lon": 149.185,
-          "lat": -25.467,
+          "lon": 149.797,
+          "lat": -25.62,
           "basis": "derived",
-          "date": "1844-11-20",
-          "note": "Longitude worked out from the stated courses and distances between fixed points.",
-          "ref": "Leichhardt, Journal (1847), entry for 1844-11-20"
+          "date": "1844-11-13",
+          "note": "Longitude taken from the modern Dawson River (OpenStreetMap) at the printed latitude.",
+          "ref": "Leichhardt, Journal (1847), entry for 1844-11-13"
+        },
+        {
+          "lon": 149.829,
+          "lat": -25.584,
+          "basis": "gazetteer",
+          "place": "Mouth of Palm Tree Creek",
+          "date": "1844-11-14",
+          "ref": "Leichhardt, Journal (1847), entry for 1844-11-14",
+          "coordSource": "geonames"
+        },
+        {
+          "lon": 149.78,
+          "lat": -25.503,
+          "basis": "derived",
+          "date": "1844-11-18",
+          "note": "Longitude taken from the modern Palm Tree Creek (OpenStreetMap) at the printed latitude.",
+          "ref": "Leichhardt, Journal (1847), entry for 1844-11-18"
+        },
+        {
+          "lon": 149.65,
+          "lat": -25.483,
+          "basis": "gazetteer",
+          "place": "Murphy's Lake (Lake Murphy)",
+          "date": "1844-11-19",
+          "ref": "Leichhardt, Journal (1847), entry for 1844-11-19",
+          "coordSource": "geonames"
+        },
+        {
+          "lon": 149.493,
+          "lat": -25.47,
+          "basis": "derived",
+          "date": "1844-11-21",
+          "note": "Longitude taken from the modern Robinson Creek (OpenStreetMap) at the printed latitude.",
+          "ref": "Leichhardt, Journal (1847), entry for 1844-11-21"
+        },
+        {
+          "lon": 149.38,
+          "lat": -25.417,
+          "basis": "derived",
+          "date": "1844-11-22",
+          "note": "Longitude taken from the modern Robinson Creek (OpenStreetMap) at the printed latitude.",
+          "ref": "Leichhardt, Journal (1847), entry for 1844-11-22"
+        },
+        {
+          "lon": 149.138,
+          "lat": -25.453,
+          "basis": "derived",
+          "date": "1844-11-23",
+          "note": "Longitude worked out from his distance, about 32 miles west of Murphy's Lake.",
+          "ref": "Leichhardt, Journal (1847), entry for 1844-11-23"
         },
         {
           "lon": 149.08,
           "lat": -25.322,
           "basis": "derived",
           "date": "1844-11-27",
-          "note": "Placed by the feature named in the journal.",
+          "note": "Longitude worked out from his courses and distances between the creeks and hills he named.",
           "ref": "Leichhardt, Journal (1847), entry for 1844-11-27"
         },
         {
-          "lon": 148.778,
+          "lon": 149.418,
+          "lat": -25.189,
+          "basis": "derived",
+          "place": "Ruined Castle Creek",
+          "date": "1844-12-03",
+          "note": "Placed on the modern Ruined Castle Creek (OpenStreetMap), near the latitude he gives for a hill beside it.",
+          "ref": "Leichhardt, Journal (1847), entry for 1844-12-03"
+        },
+        {
+          "lon": 149.15,
           "lat": -25.084,
           "basis": "derived",
           "date": "1844-12-04",
-          "note": "Longitude worked out from the stated courses and distances between fixed points.",
+          "note": "Longitude worked out from his courses and distances between the creeks and hills he named.",
           "ref": "Leichhardt, Journal (1847), entry for 1844-12-04"
         },
         {
-          "lon": 148.778,
+          "lon": 149.137,
           "lat": -24.905,
           "basis": "derived",
           "date": "1844-12-07",
-          "note": "Longitude worked out from the stated courses and distances between fixed points.",
+          "note": "Longitude worked out from his distance, about six miles east of Mount Nicholson.",
           "ref": "Leichhardt, Journal (1847), entry for 1844-12-07"
         },
         {
-          "lon": 148.613,
+          "lon": 148.94,
           "lat": -24.717,
           "basis": "derived",
           "date": "1844-12-12",
-          "note": "Longitude worked out from the stated courses and distances between fixed points.",
+          "note": "Longitude worked out from his courses and distances between the creeks and hills he named.",
           "ref": "Leichhardt, Journal (1847), entry for 1844-12-12"
         },
         {
-          "lon": 148.609,
+          "lon": 148.708,
           "lat": -24.749,
           "basis": "derived",
+          "place": "Brown's Lagoons",
           "date": "1844-12-20",
-          "note": "Longitude worked out from the stated courses and distances between fixed points.",
+          "note": "Longitude taken from the modern Brown River (OpenStreetMap) at the printed latitude.",
           "ref": "Leichhardt, Journal (1847), entry for 1844-12-20"
         },
         {
@@ -491,23 +583,32 @@
           "ref": "Leichhardt, Journal (1847), entry for 1845-03-28"
         },
         {
-          "lon": 147.29,
+          "lon": 147.02,
+          "lat": -20.62,
+          "basis": "derived",
+          "place": "Junction of the Suttor and Burdekin rivers",
+          "date": "1845-04-02",
+          "note": "Longitude estimated: just west of Mount Graham, which he saw to the east-north-east.",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-04-02"
+        },
+        {
+          "lon": 147.0,
           "lat": -20.522,
           "basis": "derived",
           "date": "1845-04-03",
-          "note": "Longitude taken from the modern Burdekin River (OpenStreetMap) at the printed latitude.",
+          "note": "Longitude worked out from his course up the Burdekin River; a reservoir now covers this stretch.",
           "ref": "Leichhardt, Journal (1847), entry for 1845-04-03"
         },
         {
-          "lon": 147.363,
+          "lon": 146.95,
           "lat": -20.403,
           "basis": "derived",
           "date": "1845-04-04",
-          "note": "Longitude taken from the modern Burdekin River (Natural Earth) at the printed latitude.",
+          "note": "Longitude worked out from his course up the Burdekin River; a reservoir now covers this stretch.",
           "ref": "Leichhardt, Journal (1847), entry for 1845-04-04"
         },
         {
-          "lon": 147.347,
+          "lon": 146.859,
           "lat": -20.383,
           "basis": "derived",
           "date": "1845-04-05",
@@ -515,7 +616,7 @@
           "ref": "Leichhardt, Journal (1847), entry for 1845-04-05"
         },
         {
-          "lon": 146.789,
+          "lon": 146.727,
           "lat": -20.233,
           "basis": "derived",
           "date": "1845-04-06",
@@ -1176,19 +1277,20 @@
           "ref": "Leichhardt, Journal (1847), entry for 1845-10-02"
         },
         {
-          "lon": 135.5,
+          "lon": 135.68,
           "lat": -15.233,
           "basis": "derived",
           "date": "1845-10-06",
-          "note": "Longitude worked out from the stated courses and distances between fixed points.",
+          "note": "Longitude estimated: a few miles east of the Limmen Bight River, which he had not yet crossed.",
           "ref": "Leichhardt, Journal (1847), entry for 1845-10-06"
         },
         {
-          "lon": 135.5,
+          "lon": 135.6,
           "lat": -15.217,
-          "basis": "logged",
+          "basis": "derived",
           "date": "1845-10-12",
-          "ref": "Leichhardt, Journal (1847), entry for 1845-10-12: latitude and reckoned longitude"
+          "note": "Longitude estimated from the Limmen Bight River; his own reckoning, 135 degrees 30 minutes, lies beyond the river he had yet to cross.",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-10-12"
         },
         {
           "lon": 135.504,
@@ -1197,6 +1299,15 @@
           "date": "1845-10-13",
           "note": "Longitude worked out from the stated courses and distances between fixed points.",
           "ref": "Leichhardt, Journal (1847), entry for 1845-10-13"
+        },
+        {
+          "lon": 135.4,
+          "lat": -15.509,
+          "basis": "derived",
+          "place": "Limmen Bight River crossing",
+          "date": "1845-10-14",
+          "note": "Longitude taken from the modern Limmen Bight River (OpenStreetMap) at the printed latitude.",
+          "ref": "Leichhardt, Journal (1847), entry for 1845-10-14"
         },
         {
           "lon": 135.348,
