@@ -88,6 +88,12 @@
       "title": "Wikidata, coordinate locations (P625)",
       "url": "https://www.wikidata.org/",
       "licence": "CC0 1.0"
+    },
+    {
+      "id": "geonames",
+      "title": "GeoNames, place coordinates",
+      "url": "https://www.geonames.org/",
+      "licence": "CC BY 4.0"
     }
   ],
   "legs": [
@@ -198,11 +204,43 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 55.565,
+          "lat": 51.775,
+          "basis": "gazetteer",
+          "place": "Kamennaya Osernaya (Kamennoozyornoye)",
+          "ref": "Hedin, Through Asia, vol. 1, ch. 4",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 56.705,
+          "lat": 51.401,
+          "basis": "gazetteer",
+          "place": "Verkhne Osernaya (Verkhneozyornoye)",
+          "ref": "Hedin, Through Asia, vol. 1, ch. 4",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 58.178,
+          "lat": 51.288,
+          "basis": "gazetteer",
+          "place": "Guberlya (Guberla mountains)",
+          "ref": "Hedin, Through Asia, vol. 1, ch. 4",
+          "coordSource": "wikidata"
+        },
+        {
           "lon": 58.468,
           "lat": 51.229,
           "basis": "gazetteer",
           "place": "Orsk",
           "ref": "Through Asia vol. 1, Across the Kirghiz steppes, November 1893",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 60.122,
+          "lat": 49.956,
+          "basis": "gazetteer",
+          "place": "Kara-butak (Qarabutaq)",
+          "ref": "Hedin, Through Asia, vol. 1, ch. 4",
           "coordSource": "wikidata"
         },
         {
@@ -232,11 +270,27 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 67.251,
+          "lat": 43.904,
+          "basis": "gazetteer",
+          "place": "Yani-kurgan (Zhanakorgan)",
+          "ref": "Hedin, Through Asia, vol. 1, ch. 5",
+          "coordSource": "wikidata"
+        },
+        {
           "lon": 68.269,
           "lat": 43.302,
           "basis": "gazetteer",
           "place": "Turkestan",
           "ref": "Through Asia vol. 1, the posting road, ch. 3-4",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 68.805,
+          "lat": 42.43,
+          "basis": "gazetteer",
+          "place": "Aris river ferry (Arys)",
+          "ref": "Hedin, Through Asia, vol. 1, ch. 5",
           "coordSource": "wikidata"
         },
         {
@@ -254,6 +308,15 @@
           "place": "Tashkent",
           "date": "1893-12-04",
           "ref": "Through Asia vol. 1, 4 December 1893",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 69.343,
+          "lat": 40.899,
+          "basis": "gazetteer",
+          "place": "Biskent (Piskent)",
+          "date": "1894-01-25",
+          "ref": "Hedin, Through Asia, vol. 1, ch. 6",
           "coordSource": "wikidata"
         },
         {
@@ -275,6 +338,41 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 71.24,
+          "lat": 40.998,
+          "basis": "gazetteer",
+          "place": "Chust",
+          "date": "1894-01-30",
+          "ref": "Hedin, Through Asia, vol. 1, ch. 6",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 71.672,
+          "lat": 40.995,
+          "basis": "gazetteer",
+          "place": "Namangan",
+          "date": "1894-02-01",
+          "ref": "Hedin, Through Asia, vol. 1, ch. 6",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 71.847,
+          "lat": 40.9,
+          "basis": "gazetteer",
+          "place": "Balikchi",
+          "date": "1894-02-02",
+          "ref": "Hedin, Through Asia, vol. 1, ch. 7",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 71.737,
+          "lat": 40.662,
+          "basis": "gazetteer",
+          "place": "Yaz-auan (Yozyovon)",
+          "ref": "Hedin, Through Asia, vol. 1, ch. 6",
+          "coordSource": "wikidata"
+        },
+        {
           "lon": 71.717,
           "lat": 40.467,
           "basis": "gazetteer",
@@ -282,6 +380,42 @@
           "date": "1894-02-04",
           "ref": "Through Asia vol. 1, 4 February 1894",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 72.059,
+          "lat": 40.229,
+          "basis": "gazetteer",
+          "place": "Utch-kurgan (Uch-Korgon)",
+          "date": "1894-02-23",
+          "ref": "Hedin, Through Asia, vol. 1, ch. 8",
+          "coordSource": "geonames"
+        },
+        {
+          "lon": 72.091,
+          "lat": 40.015,
+          "basis": "gazetteer",
+          "place": "Austan",
+          "date": "1894-02-23",
+          "ref": "Hedin, Through Asia, vol. 1, ch. 8",
+          "coordSource": "geonames"
+        },
+        {
+          "lon": 72.102,
+          "lat": 39.797,
+          "basis": "gazetteer",
+          "place": "Langar",
+          "date": "1894-02-25",
+          "ref": "Hedin, Through Asia, vol. 1, ch. 8",
+          "coordSource": "geonames"
+        },
+        {
+          "lon": 72.13,
+          "lat": 39.673,
+          "basis": "gazetteer",
+          "place": "Tenghiz-bai pass",
+          "date": "1894-02-27",
+          "ref": "Hedin, Through Asia, vol. 1, ch. 9",
+          "coordSource": "geonames"
         },
         {
           "lon": 72.183,
@@ -292,6 +426,33 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 72.421,
+          "lat": 39.567,
+          "basis": "gazetteer",
+          "place": "Kizil-unkur",
+          "date": "1894-03-03",
+          "ref": "Hedin, Through Asia, vol. 1, ch. 10",
+          "coordSource": "geonames"
+        },
+        {
+          "lon": 72.672,
+          "lat": 39.633,
+          "basis": "gazetteer",
+          "place": "Kashka-su",
+          "date": "1894-03-03",
+          "ref": "Hedin, Through Asia, vol. 1, ch. 10",
+          "coordSource": "geonames"
+        },
+        {
+          "lon": 73.268,
+          "lat": 39.508,
+          "basis": "gazetteer",
+          "place": "Bor-doba",
+          "date": "1894-03-07",
+          "ref": "Hedin, Through Asia, vol. 1, ch. 10",
+          "coordSource": "geonames"
+        },
+        {
           "lon": 73.323,
           "lat": 39.384,
           "basis": "gazetteer",
@@ -300,12 +461,39 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 73.339,
+          "lat": 39.284,
+          "basis": "gazetteer",
+          "place": "Kok-sai",
+          "date": "1894-03-09",
+          "ref": "Hedin, Through Asia, vol. 1, ch. 11",
+          "coordSource": "geonames"
+        },
+        {
+          "lon": 73.438,
+          "lat": 39.207,
+          "basis": "gazetteer",
+          "place": "Uy-bulak pass",
+          "date": "1894-03-10",
+          "ref": "Hedin, Through Asia, vol. 1, ch. 11",
+          "coordSource": "geonames"
+        },
+        {
           "lon": 73.42,
           "lat": 39.04,
           "basis": "gazetteer",
           "place": "Lake Kara-kul",
           "ref": "Through Asia vol. 1, Over the Trans-Alai, March 1894",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 73.513,
+          "lat": 38.719,
+          "basis": "gazetteer",
+          "place": "Mus-kol (Solik-chubir camp)",
+          "date": "1894-03-14",
+          "ref": "Hedin, Through Asia, vol. 1, ch. 11",
+          "coordSource": "geonames"
         },
         {
           "lon": 73.967,
@@ -317,14 +505,49 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 74.381,
+          "lat": 38.486,
+          "basis": "gazetteer",
+          "place": "Rang-kul",
+          "ref": "Hedin, Through Asia, vol. 1, ch. 13",
+          "coordSource": "geonames"
+        },
+        {
+          "lon": 74.954,
+          "lat": 38.659,
+          "basis": "gazetteer",
+          "place": "Bulun-kul",
+          "date": "1894-04-13",
+          "ref": "Hedin, Through Asia, vol. 1, ch. 13",
+          "coordSource": "geonames"
+        },
+        {
+          "lon": 75.026,
+          "lat": 38.386,
+          "basis": "gazetteer",
+          "place": "Su-bashi",
+          "date": "1894-04-15",
+          "ref": "Hedin, Through Asia, vol. 1, ch. 13",
+          "coordSource": "geonames"
+        },
+        {
           "lon": 75.116,
           "lat": 38.278,
           "basis": "gazetteer",
           "place": "Mus-tagh-ata",
-          "date": "1894-04-14",
+          "date": "1894-04-17",
           "note": "He tried to climb the mountain and suffered an eye inflammation.",
           "ref": "Through Asia vol. 1, ch. 17-18, 14-18 April 1894",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 75.639,
+          "lat": 39.102,
+          "basis": "gazetteer",
+          "place": "Tash-melik (Taxmilik)",
+          "date": "1894-04-30",
+          "ref": "Hedin, Through Asia, vol. 1, ch. 18",
+          "coordSource": "geonames"
         },
         {
           "lon": 75.983,
@@ -355,6 +578,33 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 76.184,
+          "lat": 38.656,
+          "basis": "gazetteer",
+          "place": "Ighiz-yar",
+          "date": "1894-06-25",
+          "ref": "Hedin, Through Asia, vol. 1, ch. 21",
+          "coordSource": "geonames"
+        },
+        {
+          "lon": 75.129,
+          "lat": 37.996,
+          "basis": "gazetteer",
+          "place": "Tagharma (Taheman)",
+          "date": "1894-07-05",
+          "ref": "Hedin, Through Asia, vol. 1, ch. 21",
+          "coordSource": "geonames"
+        },
+        {
+          "lon": 75.026,
+          "lat": 38.386,
+          "basis": "gazetteer",
+          "place": "Su-bashi",
+          "date": "1894-07-08",
+          "ref": "Hedin, Through Asia, vol. 1, ch. 21",
+          "coordSource": "geonames"
+        },
+        {
           "lon": 75.054,
           "lat": 38.446,
           "basis": "gazetteer",
@@ -366,6 +616,66 @@
           "stop": true
         },
         {
+          "lon": 73.967,
+          "lat": 38.171,
+          "basis": "gazetteer",
+          "place": "Fort Pamir (second visit)",
+          "ref": "Hedin, Through Asia, vol. 1, ch. 28",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 73.726,
+          "lat": 37.962,
+          "basis": "gazetteer",
+          "place": "Ak-alkhar (Oq-Arkhar)",
+          "date": "1894-08-27",
+          "ref": "Hedin, Through Asia, vol. 1, ch. 29",
+          "coordSource": "geonames"
+        },
+        {
+          "lon": 73.266,
+          "lat": 37.751,
+          "basis": "gazetteer",
+          "place": "Alichur",
+          "ref": "Hedin, Through Asia, vol. 1, ch. 29",
+          "coordSource": "geonames"
+        },
+        {
+          "lon": 72.884,
+          "lat": 37.752,
+          "basis": "gazetteer",
+          "place": "Yeshil-kul (Sumeh, east end)",
+          "date": "1894-09-02",
+          "ref": "Hedin, Through Asia, vol. 1, ch. 29",
+          "coordSource": "geonames"
+        },
+        {
+          "lon": 73.967,
+          "lat": 38.171,
+          "basis": "gazetteer",
+          "place": "Fort Pamir (return)",
+          "ref": "Hedin, Through Asia, vol. 1, ch. 29",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 75.026,
+          "lat": 38.386,
+          "basis": "gazetteer",
+          "place": "Su-bashi (return)",
+          "date": "1894-09-16",
+          "ref": "Hedin, Through Asia, vol. 1, ch. 29",
+          "coordSource": "geonames"
+        },
+        {
+          "lon": 76.184,
+          "lat": 38.656,
+          "basis": "gazetteer",
+          "place": "Ighiz-yar (return)",
+          "date": "1894-10-16",
+          "ref": "Hedin, Through Asia, vol. 1, ch. 33",
+          "coordSource": "geonames"
+        },
+        {
           "lon": 75.983,
           "lat": 39.45,
           "basis": "gazetteer",
@@ -373,6 +683,15 @@
           "date": "1894-10-19",
           "ref": "Through Asia vol. 1, 19 October 1894",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 76.45,
+          "lat": 39.439,
+          "basis": "gazetteer",
+          "place": "Yaman-yar",
+          "date": "1895-02-17",
+          "ref": "Hedin, Through Asia, vol. 1, ch. 35",
+          "coordSource": "geonames"
         },
         {
           "lon": 76.737,
@@ -390,6 +709,15 @@
           "place": "Maral-bashi",
           "ref": "Through Asia vol. 1, ch. 35-36, February 1895",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 78.2,
+          "lat": 39.5,
+          "basis": "gazetteer",
+          "place": "Aksak-maral",
+          "date": "1895-03-03",
+          "ref": "Hedin, Through Asia, vol. 1, ch. 37",
+          "coordSource": "geonames"
         },
         {
           "lon": 77.65,
@@ -418,6 +746,17 @@
           "ref": "Through Asia vol. 1, ch. 39, 10 April 1895",
           "coordSource": "wikidata",
           "stop": true
+        },
+        {
+          "lon": 79.017,
+          "lat": 39.5,
+          "basis": "derived",
+          "place": "Last lake below the Masar-tagh of Maral-bashi",
+          "date": "1895-04-21",
+          "note": "He does not name the lake. Jor Hu is the mapped lake that best fits his marches; the match is an estimate.",
+          "ref": "Through Asia, vol. 1, 21-22 April 1895",
+          "source": "v1",
+          "coordSource": "geonames"
         },
         {
           "lon": 80.89,
@@ -456,6 +795,30 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 78.245,
+          "lat": 40.895,
+          "basis": "gazetteer",
+          "place": "Stim-tash (Sumutashi)",
+          "ref": "Hedin, Through Asia, vol. 1, ch. 44",
+          "coordSource": "geonames"
+        },
+        {
+          "lon": 76.725,
+          "lat": 39.862,
+          "basis": "gazetteer",
+          "place": "Sogun-karaol (Sughun)",
+          "ref": "Hedin, Through Asia, vol. 1, ch. 44",
+          "coordSource": "geonames"
+        },
+        {
+          "lon": 76.118,
+          "lat": 39.561,
+          "basis": "gazetteer",
+          "place": "Besh-kerem",
+          "ref": "Hedin, Through Asia, vol. 1, ch. 44",
+          "coordSource": "geonames"
+        },
+        {
           "lon": 75.983,
           "lat": 39.45,
           "basis": "gazetteer",
@@ -474,12 +837,60 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 75.862,
+          "lat": 39.374,
+          "basis": "gazetteer",
+          "place": "Tokkuz-ak (Toqquzaq)",
+          "date": "1895-07-10",
+          "ref": "Hedin, Through Asia, vol. 2, ch. 57",
+          "source": "v2",
+          "coordSource": "geonames"
+        },
+        {
           "lon": 75.543,
           "lat": 39.302,
           "basis": "gazetteer",
           "place": "Upal",
           "ref": "Through Asia vol. 2, ch. 53, July 1895",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 74.428,
+          "lat": 39.019,
+          "basis": "gazetteer",
+          "place": "Muji",
+          "date": "1895-07-18",
+          "ref": "Hedin, Through Asia, vol. 2, ch. 57",
+          "source": "v2",
+          "coordSource": "geonames"
+        },
+        {
+          "lon": 74.954,
+          "lat": 38.659,
+          "basis": "gazetteer",
+          "place": "Bulun-kul",
+          "ref": "Hedin, Through Asia, vol. 2, ch. 57",
+          "source": "v2",
+          "coordSource": "geonames"
+        },
+        {
+          "lon": 75.026,
+          "lat": 38.386,
+          "basis": "gazetteer",
+          "place": "Su-bashi",
+          "ref": "Hedin, Through Asia, vol. 2, ch. 57",
+          "source": "v2",
+          "coordSource": "geonames"
+        },
+        {
+          "lon": 75.129,
+          "lat": 37.996,
+          "basis": "gazetteer",
+          "place": "Tagharma (Taheman)",
+          "date": "1895-07-26",
+          "ref": "Hedin, Through Asia, vol. 2, ch. 57",
+          "source": "v2",
+          "coordSource": "geonames"
         },
         {
           "lon": 75.229,
@@ -491,6 +902,15 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 75.428,
+          "lat": 36.85,
+          "basis": "gazetteer",
+          "place": "Khunjerab pass",
+          "ref": "Hedin, Through Asia, vol. 2, ch. 57",
+          "source": "v2",
+          "coordSource": "geonames"
+        },
+        {
           "lon": 74.484,
           "lat": 37.087,
           "basis": "gazetteer",
@@ -498,6 +918,35 @@
           "date": "1895-08-15",
           "ref": "Through Asia vol. 2, ch. 54, 15 August 1895",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 74.177,
+          "lat": 37.231,
+          "basis": "gazetteer",
+          "place": "Chakmakden-kul",
+          "date": "1895-08-17",
+          "ref": "Hedin, Through Asia, vol. 2, ch. 57",
+          "source": "v2",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 74.805,
+          "lat": 37.472,
+          "basis": "gazetteer",
+          "place": "Kizil-rabat (boundary commission camp)",
+          "ref": "Hedin, Through Asia, vol. 2, ch. 60",
+          "source": "v2",
+          "coordSource": "geonames"
+        },
+        {
+          "lon": 74.8,
+          "lat": 37.633,
+          "basis": "gazetteer",
+          "place": "Ak-tash",
+          "date": "1895-09-14",
+          "ref": "Hedin, Through Asia, vol. 2, ch. 60",
+          "source": "v2",
+          "coordSource": "geonames"
         },
         {
           "lon": 75.229,
@@ -509,6 +958,33 @@
           "source": "v2"
         },
         {
+          "lon": 75.542,
+          "lat": 37.749,
+          "basis": "gazetteer",
+          "place": "Beldir",
+          "ref": "Hedin, Through Asia, vol. 2, ch. 58",
+          "source": "v2",
+          "coordSource": "geonames"
+        },
+        {
+          "lon": 76.234,
+          "lat": 37.679,
+          "basis": "gazetteer",
+          "place": "Lengher",
+          "ref": "Hedin, Through Asia, vol. 2, ch. 58",
+          "source": "v2",
+          "coordSource": "geonames"
+        },
+        {
+          "lon": 76.408,
+          "lat": 37.779,
+          "basis": "gazetteer",
+          "place": "Kandalaksh (Tong)",
+          "ref": "Hedin, Through Asia, vol. 2, ch. 58",
+          "source": "v2",
+          "coordSource": "geonames"
+        },
+        {
           "lon": 76.517,
           "lat": 37.989,
           "basis": "gazetteer",
@@ -516,6 +992,15 @@
           "ref": "Through Asia vol. 2: over the Sarghak and Kandahar passes; the river crossed at Kusherab, end of September 1895",
           "source": "v2",
           "coordSource": "openstreetmap"
+        },
+        {
+          "lon": 76.867,
+          "lat": 37.978,
+          "basis": "gazetteer",
+          "place": "Kachung (Kaqun)",
+          "ref": "Hedin, Through Asia, vol. 2, ch. 58",
+          "source": "v2",
+          "coordSource": "geonames"
         },
         {
           "lon": 76.459,
@@ -579,6 +1064,14 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 77.539,
+          "lat": 37.863,
+          "basis": "gazetteer",
+          "place": "Besh-arik",
+          "ref": "Hedin, Through Asia, vol. 2, ch. 59",
+          "coordSource": "geonames"
+        },
+        {
           "lon": 78.28,
           "lat": 37.614,
           "basis": "gazetteer",
@@ -586,6 +1079,23 @@
           "date": "1895-12-29",
           "ref": "Through Asia vol. 2, ch. 59, 29 December 1895",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 78.573,
+          "lat": 37.431,
+          "basis": "gazetteer",
+          "place": "Muji",
+          "date": "1895-12-31",
+          "ref": "Hedin, Through Asia, vol. 2, ch. 59",
+          "coordSource": "geonames"
+        },
+        {
+          "lon": 79.163,
+          "lat": 37.289,
+          "basis": "gazetteer",
+          "place": "Pialma",
+          "ref": "Hedin, Through Asia, vol. 2, ch. 59",
+          "coordSource": "geonames"
         },
         {
           "lon": 79.933,
@@ -597,6 +1107,14 @@
           "ref": "Through Asia vol. 2, ch. 63, 14 January 1896",
           "coordSource": "wikidata",
           "stop": true
+        },
+        {
+          "lon": 80.217,
+          "lat": 37.759,
+          "basis": "gazetteer",
+          "place": "Tavek-kel (Tawakkul)",
+          "ref": "Hedin, Through Asia, vol. 2, ch. 62",
+          "coordSource": "geonames"
         },
         {
           "lon": 81.073,
@@ -616,6 +1134,14 @@
           "place": "Keriya-daria",
           "ref": "Through Asia vol. 2, ch. 64-65, late January 1896; a point on the river, not a named halt",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 82.768,
+          "lat": 41.099,
+          "basis": "gazetteer",
+          "place": "Chimen",
+          "ref": "Hedin, Through Asia, vol. 2, ch. 66",
+          "coordSource": "geonames"
         },
         {
           "lon": 82.78,
@@ -741,6 +1267,14 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 81.06,
+          "lat": 36.325,
+          "basis": "gazetteer",
+          "place": "Nura (Nur)",
+          "ref": "Hedin, Through Asia, vol. 2, ch. 75",
+          "coordSource": "geonames"
+        },
+        {
           "lon": 80.732,
           "lat": 36.498,
           "basis": "gazetteer",
@@ -772,6 +1306,14 @@
           "date": "1896-07-18",
           "ref": "Through Asia vol. 2, ch. 75, left 18 July 1896",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 83.814,
+          "lat": 36.776,
+          "basis": "gazetteer",
+          "place": "Kara-sai",
+          "ref": "Hedin, Through Asia, vol. 2, ch. 75",
+          "coordSource": "geonames"
         },
         {
           "lon": 84.822,

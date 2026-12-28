@@ -105,6 +105,9 @@ Licence), river legs follow Natural Earth (`scripts/river-route.ts`), the rest p
   D'Urville and Cook's third voyage (log longitudes off Ireland moved to fit the landfall) were searched by keyword, not read page by page.
   Every logged voyage (18) was then tested for longitude drift where it meets dated land. Stretches of Flinders, Vancouver, La Pérouse
   and the Beagle were moved to fit printed positions or sightings; drift under about 100 km would not show up in that test.
+- **Land journeys:** Barth, Hedin, Kawaguchi, Park, Hearne and Rasmussen compared with their books again: about 215 places added. Worst gaps fixed:
+  Park's march to Dali was missing, and Hedin's second trip to Fort Pamir. Barth, Hedin and Rasmussen were partly searched by keyword, not read whole.
+  Hedin's last lake before the 1895 desert crossing is an estimate (see its note).
 - **Still thin, no usable fuller source:** Hōkūleʻa, Przhevalsky (18 latitudes taken, not printed; both Gobi crossings unnamed), Bougainville, Amundsen's march (no printed longitudes), Hanno, Dias, Leif Erikson,
   Nearchus, Zhang Qian, Hasekura. Scott's sledge positions are printed in Simpson 1923, in UK copyright until 2035: not used.
 

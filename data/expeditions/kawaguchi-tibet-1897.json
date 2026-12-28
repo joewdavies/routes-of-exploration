@@ -55,6 +55,12 @@
       "title": "Wikidata, coordinate locations (P625)",
       "url": "https://www.wikidata.org/",
       "licence": "CC0 1.0"
+    },
+    {
+      "id": "geonames",
+      "title": "GeoNames, place coordinates",
+      "url": "https://www.geonames.org/",
+      "licence": "CC BY 4.0"
     }
   ],
   "legs": [
@@ -428,6 +434,30 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 83.802,
+          "lat": 28.962,
+          "basis": "gazetteer",
+          "place": "Samar",
+          "ref": "Kawaguchi, Three Years in Tibet, ch. 9",
+          "coordSource": "geonames"
+        },
+        {
+          "lon": 83.858,
+          "lat": 29.008,
+          "basis": "gazetteer",
+          "place": "Geling (Kirung)",
+          "ref": "Kawaguchi, Three Years in Tibet, ch. 9",
+          "coordSource": "geonames"
+        },
+        {
+          "lon": 83.869,
+          "lat": 29.065,
+          "basis": "gazetteer",
+          "place": "Ghami (Kimiyi)",
+          "ref": "Kawaguchi, Three Years in Tibet, ch. 9",
+          "coordSource": "geonames"
+        },
+        {
           "lon": 83.933,
           "lat": 29.093,
           "basis": "gazetteer",
@@ -446,6 +476,14 @@
           "date": "1900-06-12",
           "ref": "Three Years in Tibet (1909), ch. X",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 83.677,
+          "lat": 28.904,
+          "basis": "gazetteer",
+          "place": "Sanda (Sangda)",
+          "ref": "Kawaguchi, Three Years in Tibet, ch. 11",
+          "coordSource": "geonames"
         },
         {
           "lon": 83.45,
