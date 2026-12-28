@@ -73,6 +73,12 @@
       "title": "Wikidata, coordinate locations (P625)",
       "url": "https://www.wikidata.org/",
       "licence": "CC0 1.0"
+    },
+    {
+      "id": "geonames",
+      "title": "GeoNames, place coordinates",
+      "url": "https://www.geonames.org/",
+      "licence": "CC BY 4.0"
     }
   ],
   "legs": [
@@ -194,6 +200,15 @@
           "stop": true
         },
         {
+          "lon": -14.109,
+          "lat": 13.676,
+          "basis": "gazetteer",
+          "place": "Medina (capital of Woolli)",
+          "date": "1795-12-05",
+          "ref": "Park, Travels, vol. 1, ch. III",
+          "coordSource": "wikidata"
+        },
+        {
           "lon": -13.766,
           "lat": 13.509,
           "basis": "gazetteer",
@@ -211,6 +226,60 @@
           "date": "1795-12-09",
           "ref": "Park, Travels, vol. 1, 9 December 1795",
           "source": "v1",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -13.283,
+          "lat": 13.817,
+          "basis": "gazetteer",
+          "place": "Koar (Koojar)",
+          "date": "1795-12-11",
+          "ref": "Park, Travels, vol. 1, ch. III",
+          "coordSource": "geonames"
+        },
+        {
+          "lon": -12.898,
+          "lat": 13.912,
+          "basis": "gazetteer",
+          "place": "Taliko-Foulbé (Tallika)",
+          "date": "1795-12-13",
+          "ref": "Park, Travels, vol. 1, ch. IV",
+          "coordSource": "geonames"
+        },
+        {
+          "lon": -12.672,
+          "lat": 13.99,
+          "basis": "gazetteer",
+          "place": "Dougué (Dooggi)",
+          "date": "1795-12-17",
+          "ref": "Park, Travels, vol. 1, ch. IV",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -12.572,
+          "lat": 14.188,
+          "basis": "gazetteer",
+          "place": "Bogal (Buggil)",
+          "date": "1795-12-18",
+          "ref": "Park, Travels, vol. 1, ch. IV",
+          "coordSource": "osm"
+        },
+        {
+          "lon": -12.2,
+          "lat": 14.417,
+          "basis": "gazetteer",
+          "place": "Nayé (Nayemow)",
+          "date": "1795-12-20",
+          "ref": "Park, Travels, vol. 1, ch. IV",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -11.599,
+          "lat": 14.399,
+          "basis": "gazetteer",
+          "place": "Samé (Samee)",
+          "date": "1795-12-27",
+          "ref": "Park, Travels, vol. 1, ch. V",
           "coordSource": "wikidata"
         },
         {
@@ -233,15 +302,123 @@
           "date": "1796-01"
         },
         {
+          "lon": -9.312,
+          "lat": 14.548,
+          "basis": "gazetteer",
+          "place": "Guémou (Kemmoo, capital of Kaarta)",
+          "date": "1796-02-12",
+          "ref": "Park, Travels, vol. 1, ch. VII",
+          "coordSource": "osm"
+        },
+        {
           "lon": -9.32,
           "lat": 15.319,
           "basis": "gazetteer",
           "place": "Jarra",
           "ref": "Park, Travels, ch. VIII and IX",
           "coordSource": "osm",
-          "date": "1796-02",
+          "date": "1796-02-18",
           "note": "Moors under Ali took him prisoner near here and held him for months.",
           "stop": true
+        },
+        {
+          "lon": -9.23,
+          "lat": 15.265,
+          "basis": "gazetteer",
+          "place": "Troungoumbé (Troomgoomba)",
+          "date": "1796-02-27",
+          "ref": "Park, Travels, vol. 1, ch. IX",
+          "coordSource": "osm"
+        },
+        {
+          "lon": -9.077,
+          "lat": 15.268,
+          "basis": "gazetteer",
+          "place": "Koïra (Quira)",
+          "date": "1796-02-28",
+          "ref": "Park, Travels, vol. 1, ch. IX",
+          "coordSource": "osm"
+        },
+        {
+          "lon": -8.596,
+          "lat": 15.24,
+          "basis": "gazetteer",
+          "place": "Dina (Deena)",
+          "date": "1796-03-01",
+          "ref": "Park, Travels, vol. 1, ch. IX",
+          "coordSource": "osm"
+        },
+        {
+          "lon": -8.274,
+          "lat": 15.193,
+          "basis": "gazetteer",
+          "place": "Sampaka",
+          "date": "1796-03-04",
+          "ref": "Park, Travels, vol. 1, ch. IX",
+          "coordSource": "osm"
+        },
+        {
+          "lon": -8.063,
+          "lat": 15.15,
+          "basis": "gazetteer",
+          "place": "Danguéli (Dangali)",
+          "date": "1796-03-05",
+          "ref": "Park, Travels, vol. 1, ch. IX",
+          "coordSource": "osm"
+        },
+        {
+          "lon": -8.004,
+          "lat": 15.115,
+          "basis": "gazetteer",
+          "place": "Dali (Dalli), where the Moors seized him",
+          "date": "1796-03-05",
+          "ref": "Park, Travels, vol. 1, ch. IX",
+          "coordSource": "osm"
+        },
+        {
+          "lon": -8.063,
+          "lat": 15.15,
+          "basis": "gazetteer",
+          "place": "Danguéli (Dangali), as a prisoner",
+          "ref": "Park, Travels, ch. IX",
+          "coordSource": "osm",
+          "date": "1796-03-08"
+        },
+        {
+          "lon": -8.596,
+          "lat": 15.24,
+          "basis": "gazetteer",
+          "place": "Dina (Deena), as a prisoner",
+          "ref": "Park, Travels, ch. IX",
+          "coordSource": "osm",
+          "date": "1796-03-11"
+        },
+        {
+          "lon": -9.32,
+          "lat": 15.319,
+          "basis": "gazetteer",
+          "place": "Jarra (again, with the Moors)",
+          "date": "1796-06-01",
+          "ref": "Park, Travels, vol. 1, ch. XIII",
+          "coordSource": "osm"
+        },
+        {
+          "lon": -9.077,
+          "lat": 15.268,
+          "basis": "gazetteer",
+          "place": "Koïra (Queira), from where he escaped",
+          "date": "1796-06-28",
+          "ref": "Park, Travels, vol. 1, ch. XIII",
+          "coordSource": "osm"
+        },
+        {
+          "lon": -7.602,
+          "lat": 14.313,
+          "basis": "gazetteer",
+          "place": "Gallo (Galloo)",
+          "date": "1796-07-13",
+          "ref": "Park, Travels, vol. 1, ch. XIV",
+          "coordSource": "osm"
         },
         {
           "lon": -7.469,
@@ -252,6 +429,33 @@
           "ref": "Park, Travels, vol. 1, 14 July 1796",
           "source": "v1",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": -7.268,
+          "lat": 14.317,
+          "basis": "gazetteer",
+          "place": "Dalibougou (Datliboo)",
+          "date": "1796-07-16",
+          "ref": "Park, Travels, vol. 1, ch. XV",
+          "coordSource": "osm"
+        },
+        {
+          "lon": -7.026,
+          "lat": 14.055,
+          "basis": "gazetteer",
+          "place": "Fanimbougou (Fanimboo)",
+          "date": "1796-07-17",
+          "ref": "Park, Travels, vol. 1, ch. XV",
+          "coordSource": "osm"
+        },
+        {
+          "lon": -6.45,
+          "lat": 13.832,
+          "basis": "gazetteer",
+          "place": "Dlonkébougou (Doolinkeaboo)",
+          "date": "1796-07-19",
+          "ref": "Park, Travels, vol. 1, ch. XV",
+          "coordSource": "osm"
         },
         {
           "lon": -6.267,
@@ -274,6 +478,26 @@
           "ref": "Park, Travels, vol. 2, July 1796",
           "coordSource": "wikidata",
           "stop": true
+        },
+        {
+          "lon": -5.877,
+          "lat": 13.778,
+          "basis": "gazetteer",
+          "place": "Sibila (Sibili)",
+          "date": "1796-07-25",
+          "ref": "Park, Travels, vol. 2, ch. XVI",
+          "source": "v2",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -5.725,
+          "lat": 13.899,
+          "basis": "gazetteer",
+          "place": "Niaro (Nyara)",
+          "date": "1796-07-26",
+          "ref": "Park, Travels, vol. 2, ch. XVI",
+          "source": "v2",
+          "coordSource": "osm"
         }
       ]
     },
@@ -284,6 +508,24 @@
       "source": "v2",
       "waypoints": [
         {
+          "lon": -5.725,
+          "lat": 13.899,
+          "basis": "gazetteer",
+          "place": "Niaro (Nyara), on the way back",
+          "ref": "Park, Travels, ch. XVI",
+          "source": "v2",
+          "coordSource": "osm"
+        },
+        {
+          "lon": -5.877,
+          "lat": 13.778,
+          "basis": "gazetteer",
+          "place": "Sibila (Sibili), on the way back",
+          "ref": "Park, Travels, ch. XVI",
+          "source": "v2",
+          "coordSource": "wikidata"
+        },
+        {
           "lon": -6.004,
           "lat": 13.725,
           "basis": "gazetteer",
@@ -293,20 +535,57 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": -6.639,
+          "lat": 13.419,
+          "basis": "gazetteer",
+          "place": "Saï (Sai)",
+          "date": "1796-08-15",
+          "ref": "Park, Travels, vol. 2, ch. XVII",
+          "coordSource": "osm"
+        },
+        {
           "lon": -6.983,
           "lat": 13.313,
           "basis": "gazetteer",
           "place": "Yamina",
           "ref": "Park, Travels, vol. 2, return journey",
           "source": "v2",
-          "coordSource": "wikidata"
+          "coordSource": "wikidata",
+          "date": "1796-08-16"
+        },
+        {
+          "lon": -7.168,
+          "lat": 13.205,
+          "basis": "gazetteer",
+          "place": "Balaban (Balaba)",
+          "date": "1796-08-17",
+          "ref": "Park, Travels, vol. 2, ch. XVIII",
+          "coordSource": "osm"
+        },
+        {
+          "lon": -7.262,
+          "lat": 13.143,
+          "basis": "gazetteer",
+          "place": "Kanika",
+          "date": "1796-08-17",
+          "ref": "Park, Travels, vol. 2, ch. XVIII",
+          "coordSource": "osm"
+        },
+        {
+          "lon": -7.352,
+          "lat": 13.098,
+          "basis": "gazetteer",
+          "place": "Tafala (Taffara)",
+          "date": "1796-08-18",
+          "ref": "Park, Travels, vol. 2, ch. XVIII",
+          "coordSource": "geonames"
         },
         {
           "lon": -7.567,
           "lat": 12.867,
           "basis": "gazetteer",
           "place": "Koolikorro (Koulikoro)",
-          "date": "1796-08-21",
+          "date": "1796-08-20",
           "ref": "Park, Travels, 21 August 1796",
           "coordSource": "wikidata"
         },
@@ -349,6 +628,24 @@
           "coordSource": "osm"
         },
         {
+          "lon": -11.529,
+          "lat": 12.497,
+          "basis": "gazetteer",
+          "place": "Médina Baffé (Medina)",
+          "date": "1797-05-12",
+          "ref": "Park, Travels, vol. 2, ch. XXVI",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -12.486,
+          "lat": 12.974,
+          "basis": "gazetteer",
+          "place": "Sibikiling (Sibikillin)",
+          "date": "1797-05-26",
+          "ref": "Park, Travels, vol. 2, ch. XXVI",
+          "coordSource": "geonames"
+        },
+        {
           "lon": -13.237,
           "lat": 13.018,
           "basis": "gazetteer",
@@ -356,6 +653,24 @@
           "date": "1797-05-29",
           "ref": "Park, Travels, vol. 2, 28-29 May 1797",
           "source": "v2",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -13.286,
+          "lat": 13.316,
+          "basis": "gazetteer",
+          "place": "Dialacoto (Jallacotta)",
+          "date": "1797-05-30",
+          "ref": "Park, Travels, vol. 2, ch. XXVI",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -14.109,
+          "lat": 13.676,
+          "basis": "gazetteer",
+          "place": "Medina (capital of Woolli, again)",
+          "date": "1797-06-04",
+          "ref": "Park, Travels, vol. 2, ch. XXVI",
           "coordSource": "wikidata"
         },
         {

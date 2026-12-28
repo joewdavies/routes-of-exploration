@@ -391,6 +391,15 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": -89.893,
+          "lat": 63.79,
+          "basis": "gazetteer",
+          "place": "Depot Island",
+          "date": "1922-04-17",
+          "ref": "Rasmussen, Across Arctic America, ch. III",
+          "coordSource": "openstreetmap"
+        },
+        {
           "lon": -90.706,
           "lat": 63.341,
           "basis": "gazetteer",
@@ -627,6 +636,41 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": -93.459,
+          "lat": 68.589,
+          "basis": "gazetteer",
+          "place": "Camp north of the Murchison River (Shepherd Bay plain)",
+          "ref": "Rasmussen, Across Arctic America, ch. XIII",
+          "coordSource": "openstreetmap"
+        },
+        {
+          "lon": -95.652,
+          "lat": 69.481,
+          "basis": "gazetteer",
+          "place": "Matty Island (north coast)",
+          "date": "1923-05",
+          "ref": "Rasmussen, Across Arctic America, ch. XIV",
+          "coordSource": "openstreetmap"
+        },
+        {
+          "lon": -96.467,
+          "lat": 70.084,
+          "basis": "gazetteer",
+          "place": "Cape Adelaide (Regina), Boothia",
+          "date": "1923-05",
+          "ref": "Rasmussen, Across Arctic America, ch. XIV",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -96.094,
+          "lat": 66.904,
+          "basis": "gazetteer",
+          "place": "Utkuhikhalik camp near Franklin Lake",
+          "date": "1923-05-31",
+          "ref": "Rasmussen, Across Arctic America, ch. XIV",
+          "coordSource": "openstreetmap"
+        },
+        {
           "lon": -97.3,
           "lat": 68.567,
           "basis": "gazetteer",
@@ -636,6 +680,41 @@
           "ref": "Across Arctic America, ch. XV, 13 June 1923",
           "coordSource": "wikidata",
           "stop": true
+        },
+        {
+          "lon": -96.711,
+          "lat": 68.928,
+          "basis": "gazetteer",
+          "place": "Amitsoq fishing place, King William Island",
+          "date": "1923-08-05",
+          "ref": "Rasmussen, Across Arctic America, ch. XV",
+          "coordSource": "openstreetmap"
+        },
+        {
+          "lon": -97.3,
+          "lat": 68.567,
+          "basis": "gazetteer",
+          "place": "Malerualik (again)",
+          "date": "1923-08-17",
+          "ref": "Rasmussen, Across Arctic America, ch. XV",
+          "coordSource": "openstreetmap"
+        },
+        {
+          "lon": -103.98,
+          "lat": 67.99,
+          "basis": "gazetteer",
+          "place": "Kunajuk, on the Ellice River",
+          "ref": "Rasmussen, Across Arctic America, ch. XVI",
+          "coordSource": "openstreetmap"
+        },
+        {
+          "lon": -108.855,
+          "lat": 67.544,
+          "basis": "gazetteer",
+          "place": "Arctic Sound trading station",
+          "date": "1923-11-14",
+          "ref": "Rasmussen, Across Arctic America, ch. XVIII",
+          "coordSource": "openstreetmap"
         },
         {
           "lon": -110.133,
@@ -657,12 +736,39 @@
           "coordSource": "openstreetmap"
         },
         {
+          "lon": -113.893,
+          "lat": 68.397,
+          "basis": "gazetteer",
+          "place": "Cape Krusenstern",
+          "date": "1924-01-30",
+          "ref": "Rasmussen, Across Arctic America, ch. XXI",
+          "coordSource": "openstreetmap"
+        },
+        {
           "lon": -114.7,
           "lat": 68.767,
           "basis": "gazetteer",
           "place": "Bernard Harbour",
           "date": "1924-02-01",
           "ref": "Across Arctic America, 1 February 1924",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -114.307,
+          "lat": 68.909,
+          "basis": "gazetteer",
+          "place": "Sutton Island camp (Ukatdlit)",
+          "date": "1924-02",
+          "ref": "Rasmussen, Across Arctic America, ch. XXI",
+          "coordSource": "openstreetmap"
+        },
+        {
+          "lon": -122.752,
+          "lat": 69.822,
+          "basis": "gazetteer",
+          "place": "Pearce (Pierce) Point",
+          "date": "1924-02",
+          "ref": "Rasmussen, Across Arctic America, ch. XXII",
           "coordSource": "wikidata"
         },
         {
@@ -685,6 +791,15 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": -126.955,
+          "lat": 70.014,
+          "basis": "gazetteer",
+          "place": "Horton River (Idgliqdualuit)",
+          "date": "1924-03-15",
+          "ref": "Rasmussen, Across Arctic America, ch. XXII",
+          "coordSource": "openstreetmap"
+        },
+        {
           "lon": -128.167,
           "lat": 70.583,
           "basis": "gazetteer",
@@ -702,6 +817,15 @@
           "ref": "Across Arctic America, ch. XXII, spring 1924",
           "source": "book",
           "coordSource": "openstreetmap"
+        },
+        {
+          "lon": -133.697,
+          "lat": 69.34,
+          "basis": "gazetteer",
+          "place": "Kittigazuit (Kitigaaryuit)",
+          "date": "1924-04",
+          "ref": "Rasmussen, Across Arctic America, ch. XXII",
+          "coordSource": "wikidata"
         },
         {
           "lon": -139.099,

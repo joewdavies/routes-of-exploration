@@ -129,12 +129,39 @@
           "stop": true
         },
         {
+          "lon": -108.5,
+          "lat": 64.133,
+          "basis": "gazetteer",
+          "place": "Thoy-noy-kyed (Aylmer Lake)",
+          "date": "1771-06",
+          "ref": "Hearne, A Journey, ed. Tyrrell, ch. V, note 60",
+          "coordSource": "wikidata"
+        },
+        {
           "lon": -110.617,
           "lat": 65.6,
           "basis": "gazetteer",
           "place": "Cogead Lake (Contwoyto Lake)",
           "date": "1771-06-20",
           "ref": "Hearne, Journey (Tyrrell ed. 1911), ch. V, 20 June 1771",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": -112.0,
+          "lat": 66.233,
+          "basis": "derived",
+          "place": "Congecathawhachaga (ford on the Burnside River)",
+          "date": "1771-06-22",
+          "note": "John Franklin was told that this was Hearne's ford; the editor quotes the position.",
+          "ref": "Hearne, A Journey, ed. Tyrrell, ch. V, note 64"
+        },
+        {
+          "lon": -115.641,
+          "lat": 67.451,
+          "basis": "gazetteer",
+          "place": "Coppermine River at Sandstone Rapids",
+          "date": "1771-07-14",
+          "ref": "Hearne, A Journey, ed. Tyrrell, ch. V, note 70",
           "coordSource": "wikidata"
         },
         {
@@ -198,6 +225,15 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": -111.033,
+          "lat": 63.917,
+          "basis": "gazetteer",
+          "place": "No Name Lake (Mackay Lake)",
+          "date": "1771-11",
+          "ref": "Hearne, A Journey, ed. Tyrrell, ch. VIII, note 90",
+          "coordSource": "wikidata"
+        },
+        {
           "lon": -110.251,
           "lat": 63.784,
           "basis": "gazetteer",
@@ -247,14 +283,24 @@
           "coordSource": "wikidata"
         },
         {
-          "lon": -102.006,
-          "lat": 60.283,
+          "lon": -103.0,
+          "lat": 60.667,
           "basis": "gazetteer",
-          "place": "Cathawhachaga (Kazan) River",
-          "date": "1772-05-30",
-          "ref": "Hearne, Journey (Tyrrell ed. 1911), ch. VIII, 30 May 1772",
-          "source": "hearne",
+          "place": "They-hole-kye'd Whoie (Snowbird Lake), north bay",
+          "date": "1772-05-25",
+          "ref": "Hearne, A Journey, ed. Tyrrell, ch. X",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": -101.333,
+          "lat": 60.967,
+          "basis": "gazetteer",
+          "place": "Kazan River, near Ennadai Lake",
+          "date": "1772-05-30",
+          "ref": "Hearne, ed. Tyrrell, note 118",
+          "source": "hearne",
+          "coordSource": "wikidata",
+          "note": "The editor puts this crossing somewhere about the north end of the lake; the point is the lake itself."
         },
         {
           "place": "Island Lake (Nueltin Lake)",
