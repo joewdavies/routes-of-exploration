@@ -59,6 +59,12 @@
       "title": "Wikidata, coordinate locations (P625)",
       "url": "https://www.wikidata.org/",
       "licence": "CC0 1.0"
+    },
+    {
+      "id": "geonames",
+      "title": "GeoNames, place coordinates",
+      "url": "https://www.geonames.org/",
+      "licence": "CC BY 4.0"
     }
   ],
   "legs": [
@@ -95,6 +101,62 @@
           "place": "Kalgan",
           "ref": "Mongolia, the Tangut Country (1876), vol. I, ch. I",
           "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "kalgan-peking",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "vol1",
+      "waypoints": [
+        {
+          "lon": 114.881,
+          "lat": 40.811,
+          "basis": "gazetteer",
+          "place": "Kalgan",
+          "ref": "Mongolia, the Tangut Country (1876), vol. I, ch. I",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 115.065,
+          "lat": 40.612,
+          "basis": "gazetteer",
+          "place": "Xuanhua (Siuen-hwa-fu)",
+          "ref": "Przhevalsky, Mongolia, the Tangut Country (1876), vol. I, ch. I",
+          "coordSource": "geonames"
+        },
+        {
+          "lon": 115.333,
+          "lat": 40.45,
+          "basis": "gazetteer",
+          "place": "Jimingyi (Tsi-ming)",
+          "ref": "Przhevalsky, Mongolia, the Tangut Country (1876), vol. I, ch. I",
+          "coordSource": "geonames"
+        },
+        {
+          "lon": 115.513,
+          "lat": 40.406,
+          "basis": "gazetteer",
+          "place": "Shacheng (Sha-chang)",
+          "ref": "Przhevalsky, Mongolia, the Tangut Country (1876), vol. I, ch. I",
+          "coordSource": "geonames"
+        },
+        {
+          "lon": 115.988,
+          "lat": 40.364,
+          "basis": "gazetteer",
+          "place": "Chadao (Chadau)",
+          "ref": "Przhevalsky, Mongolia, the Tangut Country (1876), vol. I, ch. I",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 116.125,
+          "lat": 40.236,
+          "basis": "gazetteer",
+          "place": "Nankou (Nan-kau)",
+          "ref": "Przhevalsky, Mongolia, the Tangut Country (1876), vol. I, ch. I",
+          "coordSource": "geonames"
         },
         {
           "lon": 116.408,
@@ -150,6 +212,14 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 116.471,
+          "lat": 42.197,
+          "basis": "gazetteer",
+          "place": "Dolon Nor (return)",
+          "ref": "Przhevalsky, Mongolia, the Tangut Country (1876), vol. I, ch. III",
+          "coordSource": "wikidata"
+        },
+        {
           "lon": 114.881,
           "lat": 40.811,
           "basis": "gazetteer",
@@ -178,6 +248,14 @@
           "stop": true
         },
         {
+          "lon": 113.723,
+          "lat": 41.082,
+          "basis": "gazetteer",
+          "place": "Xiyingzi mission village (Siyinza)",
+          "ref": "Przhevalsky, Mongolia, the Tangut Country (1876), vol. I, ch. IV",
+          "coordSource": "geonames"
+        },
+        {
           "lon": 110.308,
           "lat": 40.791,
           "date": "1871-06",
@@ -188,6 +266,14 @@
           "source": "vol1"
         },
         {
+          "lon": 109.445,
+          "lat": 40.643,
+          "basis": "gazetteer",
+          "place": "Meiligeng (Mirgin) valley, Muni-ula",
+          "ref": "Przhevalsky, Mongolia, the Tangut Country (1876), vol. I, ch. IV",
+          "coordSource": "wikidata"
+        },
+        {
           "lon": 109.835,
           "lat": 40.656,
           "basis": "gazetteer",
@@ -196,12 +282,24 @@
           "coordSource": "wikidata"
         },
         {
-          "lon": 107.002,
-          "lat": 40.328,
+          "lon": 109.517,
+          "lat": 40.38,
+          "basis": "derived",
+          "place": "Lake Tsaideming-nor",
+          "date": "1871-08-10",
+          "note": "Placed 7 miles south-west of the Zhaojun tomb hill, as the book gives the distance and direction.",
+          "ref": "Przhevalsky, Mongolia, the Tangut Country (1876), vol. I, ch. V",
+          "coordSource": "geonames"
+        },
+        {
+          "lon": 106.718,
+          "lat": 39.931,
           "basis": "gazetteer",
           "place": "Dengkou (Ding-hu)",
           "ref": "Mongolia, the Tangut Country (1876), vol. I, ch. V",
-          "coordSource": "wikidata"
+          "coordSource": "geonames",
+          "date": "1871-09-14",
+          "note": "Placed at the old town (Jiudengkou), opposite the Arbas range as he describes; the modern county seat is further north."
         },
         {
           "lon": 105.7,
