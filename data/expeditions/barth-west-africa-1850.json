@@ -91,6 +91,12 @@
       "title": "Wikidata, coordinate locations (P625)",
       "url": "https://www.wikidata.org/",
       "licence": "CC0 1.0"
+    },
+    {
+      "id": "geonames",
+      "title": "GeoNames, place coordinates",
+      "url": "https://www.geonames.org/",
+      "licence": "CC BY 4.0"
     }
   ],
   "legs": [
@@ -128,6 +134,14 @@
           "coordSource": "osm"
         },
         {
+          "lon": 12.583,
+          "lat": 28.1,
+          "basis": "gazetteer",
+          "place": "El Hasi (well)",
+          "ref": "Barth, Travels and Discoveries, vol. 1",
+          "coordSource": "geonames"
+        },
+        {
           "lon": 13.049,
           "lat": 27.446,
           "basis": "gazetteer",
@@ -155,6 +169,15 @@
           "coordSource": "osm"
         },
         {
+          "lon": 12.187,
+          "lat": 25.706,
+          "basis": "gazetteer",
+          "place": "Wadi Elawen",
+          "date": "1850-07-02",
+          "ref": "Barth, Travels and Discoveries, vol. 1",
+          "coordSource": "geonames"
+        },
+        {
           "lon": 10.175,
           "lat": 24.961,
           "basis": "gazetteer",
@@ -163,12 +186,47 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 8.2,
+          "lat": 22.617,
+          "basis": "gazetteer",
+          "place": "Arokam (valley and well)",
+          "date": "1850-08-09",
+          "ref": "Barth, Travels and Discoveries, vol. 1",
+          "coordSource": "geonames"
+        },
+        {
           "lon": 7.461,
           "lat": 20.819,
           "basis": "gazetteer",
           "place": "wells of Asiu (taken as In Azaoua)",
           "ref": "Vol. 1, journal through Air, July to October 1850",
           "coordSource": "osm"
+        },
+        {
+          "lon": 8.217,
+          "lat": 20.001,
+          "basis": "gazetteer",
+          "place": "Taghajit",
+          "ref": "Barth, Travels and Discoveries, vol. 1",
+          "coordSource": "geonames"
+        },
+        {
+          "lon": 8.33,
+          "lat": 19.727,
+          "basis": "gazetteer",
+          "place": "Imenan valley",
+          "date": "1850-08-24",
+          "ref": "Barth, Travels and Discoveries, vol. 1",
+          "coordSource": "geonames"
+        },
+        {
+          "lon": 8.474,
+          "lat": 19.031,
+          "basis": "gazetteer",
+          "place": "Selufiet",
+          "date": "1850-08-29",
+          "ref": "Barth, Travels and Discoveries, vol. 1",
+          "coordSource": "geonames"
         },
         {
           "lon": 8.802,
@@ -222,6 +280,33 @@
           "place": "Tintellust",
           "ref": "Vol. 1, journal November to December 1850",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 8.883,
+          "lat": 17.8,
+          "basis": "gazetteer",
+          "place": "Telliya valley",
+          "date": "1850-12-19",
+          "ref": "Barth, Travels and Discoveries, vol. 1",
+          "coordSource": "geonames"
+        },
+        {
+          "lon": 9.089,
+          "lat": 17.406,
+          "basis": "gazetteer",
+          "place": "Bargot valley",
+          "date": "1850-12-27",
+          "ref": "Barth, Travels and Discoveries, vol. 1",
+          "coordSource": "geonames"
+        },
+        {
+          "lon": 8.936,
+          "lat": 15.325,
+          "basis": "gazetteer",
+          "place": "Farak (well)",
+          "date": "1851-01-04",
+          "ref": "Barth, Travels and Discoveries, vol. 1",
+          "coordSource": "geonames"
         },
         {
           "lon": 8.67,
@@ -297,6 +382,22 @@
           "coordSource": "osm"
         },
         {
+          "lon": 11.569,
+          "lat": 13.021,
+          "basis": "gazetteer",
+          "place": "Wadi",
+          "ref": "Barth, Travels and Discoveries, vol. 1",
+          "coordSource": "geonames"
+        },
+        {
+          "lon": 12.721,
+          "lat": 13.142,
+          "basis": "gazetteer",
+          "place": "Dimberwa",
+          "ref": "Barth, Travels and Discoveries, vol. 1",
+          "coordSource": "geonames"
+        },
+        {
           "lon": 13.566,
           "lat": 12.925,
           "basis": "gazetteer",
@@ -325,6 +426,15 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 13.15,
+          "lat": 11.833,
+          "basis": "gazetteer",
+          "place": "Maiduguri",
+          "date": "1851-06-02",
+          "ref": "Barth, Travels and Discoveries, vol. 2",
+          "coordSource": "wikidata"
+        },
+        {
           "lon": 13.221,
           "lat": 10.453,
           "basis": "gazetteer",
@@ -339,6 +449,30 @@
           "place": "Mubi",
           "date": "1851-06",
           "ref": "Vol. 2, Marghi and Adamawa journal, June 1851",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 13.149,
+          "lat": 10.105,
+          "basis": "gazetteer",
+          "place": "Mbutudi",
+          "ref": "Barth, Travels and Discoveries, vol. 2",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 13.141,
+          "lat": 9.96,
+          "basis": "gazetteer",
+          "place": "Sarawu (Sorau)",
+          "ref": "Barth, Travels and Discoveries, vol. 2",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 13.231,
+          "lat": 9.623,
+          "basis": "gazetteer",
+          "place": "Belem (Belel)",
+          "ref": "Barth, Travels and Discoveries, vol. 2",
           "coordSource": "wikidata"
         },
         {
@@ -360,6 +494,32 @@
           "date": "1851-07",
           "ref": "Vol. 2, return journal, July 1851",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 13.328,
+          "lat": 11.0,
+          "basis": "gazetteer",
+          "place": "Issege (Isge)",
+          "date": "1851-07-11",
+          "ref": "Barth, Travels and Discoveries, vol. 2",
+          "coordSource": "geonames"
+        },
+        {
+          "lon": 13.322,
+          "lat": 11.265,
+          "basis": "gazetteer",
+          "place": "Ghalfo (Gulfu)",
+          "date": "1851-07-18",
+          "ref": "Barth, Travels and Discoveries, vol. 2",
+          "coordSource": "geonames"
+        },
+        {
+          "lon": 13.6,
+          "lat": 12.849,
+          "basis": "gazetteer",
+          "place": "Kaine (well)",
+          "ref": "Barth, Travels and Discoveries, vol. 2",
+          "coordSource": "geonames"
         },
         {
           "lon": 13.566,
@@ -412,14 +572,33 @@
           "coordSource": "osm"
         },
         {
-          "lon": 15.313,
-          "lat": 14.119,
+          "lon": 15.417,
+          "lat": 14.551,
           "basis": "gazetteer",
-          "place": "Kanem",
-          "date": "1851-10",
-          "note": "He travelled with the Welad Sliman, an Arab band that raided the country.",
-          "ref": "Vol. 2, Kanem journal, September to November 1851",
-          "coordSource": "wikidata"
+          "place": "Gesgi valley",
+          "date": "1851-10-18",
+          "note": "Position is the well of Géségi.",
+          "ref": "Barth, Travels and Discoveries, vol. 2",
+          "coordSource": "geonames"
+        },
+        {
+          "lon": 15.312,
+          "lat": 14.455,
+          "basis": "gazetteer",
+          "place": "Alali (well)",
+          "date": "1851-10-20",
+          "ref": "Barth, Travels and Discoveries, vol. 2",
+          "coordSource": "geonames",
+          "note": "He travelled with the Welad Sliman, an Arab band that raided the country."
+        },
+        {
+          "lon": 14.821,
+          "lat": 14.588,
+          "basis": "gazetteer",
+          "place": "Burka-drusso",
+          "date": "1851-10-23",
+          "ref": "Barth, Travels and Discoveries, vol. 2",
+          "coordSource": "geonames"
         },
         {
           "lon": 13.566,
@@ -506,12 +685,44 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 14.187,
+          "lat": 12.341,
+          "basis": "gazetteer",
+          "place": "Ngala",
+          "ref": "Barth, Travels and Discoveries, vol. 2",
+          "coordSource": "geonames"
+        },
+        {
+          "lon": 14.466,
+          "lat": 12.269,
+          "basis": "gazetteer",
+          "place": "Ren (Rann)",
+          "ref": "Barth, Travels and Discoveries, vol. 2",
+          "coordSource": "geonames"
+        },
+        {
+          "lon": 14.634,
+          "lat": 12.233,
+          "basis": "gazetteer",
+          "place": "Afade",
+          "ref": "Barth, Travels and Discoveries, vol. 2",
+          "coordSource": "geonames"
+        },
+        {
           "lon": 15.1,
           "lat": 11.783,
           "basis": "gazetteer",
           "place": "Logon",
           "ref": "Vol. 2, Bagirmi journal, March 1852",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 15.335,
+          "lat": 11.469,
+          "basis": "gazetteer",
+          "place": "Bugoman",
+          "ref": "Barth, Travels and Discoveries, vol. 2",
+          "coordSource": "geonames"
         },
         {
           "lon": 16.17,
@@ -569,6 +780,51 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 12.228,
+          "lat": 13.047,
+          "basis": "gazetteer",
+          "place": "Ghasr Eggomo (old Bornu capital)",
+          "date": "1852-12-02",
+          "ref": "Barth, Travels and Discoveries, vol. 3",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 11.413,
+          "lat": 12.716,
+          "basis": "gazetteer",
+          "place": "Borzari",
+          "date": "1852-12-06",
+          "ref": "Barth, Travels and Discoveries, vol. 3",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 11.046,
+          "lat": 12.868,
+          "basis": "gazetteer",
+          "place": "Gashiya (Gashua)",
+          "date": "1852-12-08",
+          "ref": "Barth, Travels and Discoveries, vol. 3",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 11.161,
+          "lat": 13.021,
+          "basis": "gazetteer",
+          "place": "Donari",
+          "date": "1852-12-09",
+          "ref": "Barth, Travels and Discoveries, vol. 3",
+          "coordSource": "geonames"
+        },
+        {
+          "lon": 10.303,
+          "lat": 13.425,
+          "basis": "gazetteer",
+          "place": "Yamiya",
+          "date": "1852-12-13",
+          "ref": "Barth, Travels and Discoveries, vol. 3",
+          "coordSource": "wikidata"
+        },
+        {
           "lon": 10.141,
           "lat": 13.517,
           "basis": "gazetteer",
@@ -584,6 +840,24 @@
           "place": "Gure",
           "date": "1852-12",
           "ref": "Vol. 3, journal 17 to 19 December 1852",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 9.512,
+          "lat": 13.693,
+          "basis": "gazetteer",
+          "place": "Badamuni (Guidimouni lakes)",
+          "date": "1852-12-22",
+          "ref": "Barth, Travels and Discoveries, vol. 3",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 9.471,
+          "lat": 13.673,
+          "basis": "gazetteer",
+          "place": "Handara (Hamdara)",
+          "date": "1852-12-24",
+          "ref": "Barth, Travels and Discoveries, vol. 3",
           "coordSource": "wikidata"
         },
         {
@@ -606,6 +880,42 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 8.796,
+          "lat": 13.771,
+          "basis": "gazetteer",
+          "place": "Tirmini",
+          "date": "1853-01-30",
+          "ref": "Barth, Travels and Discoveries, vol. 3",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 8.497,
+          "lat": 13.681,
+          "basis": "gazetteer",
+          "place": "Gumda (Goumda)",
+          "date": "1853-01-31",
+          "ref": "Barth, Travels and Discoveries, vol. 3",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 8.135,
+          "lat": 13.739,
+          "basis": "gazetteer",
+          "place": "Mayirgi (Maijirgui)",
+          "date": "1853-02-01",
+          "ref": "Barth, Travels and Discoveries, vol. 3",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 7.914,
+          "lat": 13.526,
+          "basis": "gazetteer",
+          "place": "Gazawa",
+          "date": "1853-02-03",
+          "ref": "Barth, Travels and Discoveries, vol. 3",
+          "coordSource": "wikidata"
+        },
+        {
           "lon": 7.601,
           "lat": 12.989,
           "basis": "gazetteer",
@@ -613,6 +923,42 @@
           "date": "1853-02",
           "ref": "Vol. 3, journal February 1853",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 7.628,
+          "lat": 12.711,
+          "basis": "gazetteer",
+          "place": "Kuraye",
+          "date": "1853-03-23",
+          "ref": "Barth, Travels and Discoveries, vol. 3",
+          "coordSource": "geonames"
+        },
+        {
+          "lon": 7.485,
+          "lat": 12.666,
+          "basis": "gazetteer",
+          "place": "Kurfi (Kurrefi)",
+          "date": "1853-03-24",
+          "ref": "Barth, Travels and Discoveries, vol. 3",
+          "coordSource": "geonames"
+        },
+        {
+          "lon": 7.351,
+          "lat": 12.65,
+          "basis": "gazetteer",
+          "place": "Zakka (Zekka)",
+          "date": "1853-03-25",
+          "ref": "Barth, Travels and Discoveries, vol. 3",
+          "coordSource": "geonames"
+        },
+        {
+          "lon": 6.784,
+          "lat": 12.777,
+          "basis": "gazetteer",
+          "place": "Zurmi (Zyrmi)",
+          "date": "1853-03-28",
+          "ref": "Barth, Travels and Discoveries, vol. 3",
+          "coordSource": "geonames"
         },
         {
           "lon": 6.507,
@@ -650,6 +996,15 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 4.286,
+          "lat": 12.419,
+          "basis": "gazetteer",
+          "place": "Kardi",
+          "date": "1853-06-06",
+          "ref": "Barth, Travels and Discoveries, vol. 3",
+          "coordSource": "geonames"
+        },
+        {
           "lon": 4.2,
           "lat": 12.45,
           "basis": "gazetteer",
@@ -657,6 +1012,49 @@
           "date": "1853-06",
           "ref": "Vol. 3, chapter 58",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 4.113,
+          "lat": 12.443,
+          "basis": "gazetteer",
+          "place": "Kola",
+          "date": "1853-06-07",
+          "ref": "Barth, Travels and Discoveries, vol. 3",
+          "coordSource": "geonames"
+        },
+        {
+          "lon": 3.958,
+          "lat": 12.262,
+          "basis": "gazetteer",
+          "place": "Zogirma",
+          "ref": "Barth, Travels and Discoveries, vol. 3",
+          "coordSource": "geonames"
+        },
+        {
+          "lon": 3.702,
+          "lat": 12.43,
+          "basis": "gazetteer",
+          "place": "Birni-n-Debe",
+          "ref": "Barth, Travels and Discoveries, vol. 3",
+          "coordSource": "geonames"
+        },
+        {
+          "lon": 2.969,
+          "lat": 12.602,
+          "basis": "gazetteer",
+          "place": "Garbo",
+          "date": "1853-06-15",
+          "ref": "Barth, Travels and Discoveries, vol. 3",
+          "coordSource": "geonames"
+        },
+        {
+          "lon": 2.475,
+          "lat": 13.073,
+          "basis": "gazetteer",
+          "place": "Tondifu",
+          "date": "1853-06-19",
+          "ref": "Barth, Travels and Discoveries, vol. 3",
+          "coordSource": "geonames"
         },
         {
           "lon": 2.369,
@@ -670,6 +1068,33 @@
           "stop": true
         },
         {
+          "lon": 1.292,
+          "lat": 13.346,
+          "basis": "gazetteer",
+          "place": "Bosebango",
+          "date": "1853-07-01",
+          "ref": "Barth, Travels and Discoveries, vol. 3",
+          "coordSource": "geonames"
+        },
+        {
+          "lon": 0.907,
+          "lat": 13.441,
+          "basis": "gazetteer",
+          "place": "Bundore",
+          "date": "1853-07-04",
+          "ref": "Barth, Travels and Discoveries, vol. 3",
+          "coordSource": "geonames"
+        },
+        {
+          "lon": 0.693,
+          "lat": 13.433,
+          "basis": "gazetteer",
+          "place": "Denga",
+          "date": "1853-07-05",
+          "ref": "Barth, Travels and Discoveries, vol. 3",
+          "coordSource": "geonames"
+        },
+        {
           "lon": 0.529,
           "lat": 13.439,
           "basis": "gazetteer",
@@ -677,6 +1102,15 @@
           "date": "1853-07-09",
           "ref": "Vol. 3, journal 9 July 1853",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 0.06,
+          "lat": 13.978,
+          "basis": "gazetteer",
+          "place": "Koria",
+          "date": "1853-07-11",
+          "ref": "Barth, Travels and Discoveries, vol. 3",
+          "coordSource": "geonames"
         },
         {
           "lon": -0.035,
@@ -704,6 +1138,67 @@
           "date": "1853-08",
           "ref": "Vol. 3, journal 7 August 1853",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": -1.735,
+          "lat": 15.11,
+          "basis": "gazetteer",
+          "place": "Duna (Douna)",
+          "date": "1853-08-06",
+          "ref": "Barth, Travels and Discoveries, vol. 3",
+          "coordSource": "geonames"
+        },
+        {
+          "lon": -2.22,
+          "lat": 15.077,
+          "basis": "gazetteer",
+          "place": "Boni",
+          "date": "1853-08-09",
+          "ref": "Barth, Travels and Discoveries, vol. 3",
+          "coordSource": "geonames"
+        },
+        {
+          "lon": -2.786,
+          "lat": 15.852,
+          "basis": "gazetteer",
+          "place": "Bambara (Bambara-Maounde)",
+          "date": "1853-08-18",
+          "ref": "Barth, Travels and Discoveries, vol. 3",
+          "coordSource": "geonames"
+        },
+        {
+          "lon": -3.24,
+          "lat": 16.084,
+          "basis": "gazetteer",
+          "place": "Sarayamo",
+          "date": "1853-08-27",
+          "ref": "Barth, Travels and Discoveries, vol. 3",
+          "coordSource": "geonames"
+        },
+        {
+          "lon": -3.221,
+          "lat": 16.157,
+          "basis": "gazetteer",
+          "place": "Fatta",
+          "date": "1853-09-01",
+          "ref": "Barth, Travels and Discoveries, vol. 3",
+          "coordSource": "geonames"
+        },
+        {
+          "lon": -3.138,
+          "lat": 16.464,
+          "basis": "gazetteer",
+          "place": "Danga",
+          "ref": "Barth, Travels and Discoveries, vol. 3",
+          "coordSource": "geonames"
+        },
+        {
+          "lon": -3.128,
+          "lat": 16.568,
+          "basis": "gazetteer",
+          "place": "Koiretago",
+          "ref": "Barth, Travels and Discoveries, vol. 3",
+          "coordSource": "geonames"
         },
         {
           "lon": -2.985,
@@ -753,6 +1248,24 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": -0.58,
+          "lat": 16.921,
+          "basis": "gazetteer",
+          "place": "Tosaye (Taoussa gorge)",
+          "date": "1854-06-09",
+          "ref": "Barth, Travels and Discoveries, vol. 3",
+          "coordSource": "geonames"
+        },
+        {
+          "lon": -0.349,
+          "lat": 16.955,
+          "basis": "gazetteer",
+          "place": "Burrum (Bourem)",
+          "date": "1854-06-10",
+          "ref": "Barth, Travels and Discoveries, vol. 3",
+          "coordSource": "geonames"
+        },
+        {
           "lon": -0.05,
           "lat": 16.267,
           "basis": "gazetteer",
@@ -769,6 +1282,14 @@
           "place": "Ansongo",
           "ref": "Vol. 3, return journal along the Niger, June and July 1854",
           "coordSource": "osm"
+        },
+        {
+          "lon": 0.917,
+          "lat": 14.731,
+          "basis": "gazetteer",
+          "place": "Ayorou",
+          "ref": "Barth, Travels and Discoveries, vol. 3",
+          "coordSource": "geonames"
         },
         {
           "lon": 1.323,
@@ -788,12 +1309,129 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 3.948,
+          "lat": 12.354,
+          "basis": "gazetteer",
+          "place": "Tilli",
+          "date": "1854-08-13",
+          "ref": "Barth, Travels and Discoveries, vol. 3",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 4.196,
+          "lat": 12.432,
+          "basis": "gazetteer",
+          "place": "Birni-n-Kebbi",
+          "date": "1854-08-14",
+          "ref": "Barth, Travels and Discoveries, vol. 3",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 4.355,
+          "lat": 12.405,
+          "basis": "gazetteer",
+          "place": "Gulumbe",
+          "date": "1854-08-15",
+          "ref": "Barth, Travels and Discoveries, vol. 3",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 4.665,
+          "lat": 12.517,
+          "basis": "gazetteer",
+          "place": "Gando (Gwandu)",
+          "date": "1854-08-17",
+          "ref": "Barth, Travels and Discoveries, vol. 3",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 4.863,
+          "lat": 12.446,
+          "basis": "gazetteer",
+          "place": "Dogo-n-daji",
+          "date": "1854-08-23",
+          "ref": "Barth, Travels and Discoveries, vol. 3",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 5.13,
+          "lat": 12.56,
+          "basis": "gazetteer",
+          "place": "Shagari",
+          "date": "1854-08-24",
+          "ref": "Barth, Travels and Discoveries, vol. 3",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 5.167,
+          "lat": 12.883,
+          "basis": "gazetteer",
+          "place": "Bodinga",
+          "date": "1854-08-25",
+          "ref": "Barth, Travels and Discoveries, vol. 3",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 5.25,
+          "lat": 13.083,
+          "basis": "gazetteer",
+          "place": "Sokoto",
+          "date": "1854-08-26",
+          "ref": "Barth, Travels and Discoveries, vol. 3",
+          "coordSource": "wikidata"
+        },
+        {
           "lon": 5.428,
           "lat": 13.284,
           "basis": "gazetteer",
           "place": "Wurno",
           "date": "1854-08-30",
           "ref": "Vol. 3, journal 30 August 1854",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 5.743,
+          "lat": 12.964,
+          "basis": "gazetteer",
+          "place": "Gandi",
+          "date": "1854-10-06",
+          "ref": "Barth, Travels and Discoveries, vol. 3",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 6.487,
+          "lat": 12.874,
+          "basis": "gazetteer",
+          "place": "Moriki",
+          "date": "1854-10-08",
+          "ref": "Barth, Travels and Discoveries, vol. 3",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 7.506,
+          "lat": 12.595,
+          "basis": "gazetteer",
+          "place": "Birchi",
+          "date": "1854-10-13",
+          "ref": "Barth, Travels and Discoveries, vol. 3",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 7.983,
+          "lat": 12.467,
+          "basis": "gazetteer",
+          "place": "Kusada",
+          "date": "1854-10-15",
+          "ref": "Barth, Travels and Discoveries, vol. 3",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 8.187,
+          "lat": 12.227,
+          "basis": "gazetteer",
+          "place": "Bichi",
+          "date": "1854-10-16",
+          "ref": "Barth, Travels and Discoveries, vol. 3",
           "coordSource": "wikidata"
         },
         {
@@ -822,6 +1460,24 @@
           "date": "1854-11",
           "ref": "Vol. 3, journal November 1854",
           "coordSource": "osm"
+        },
+        {
+          "lon": 10.163,
+          "lat": 13.137,
+          "basis": "gazetteer",
+          "place": "Lamiso",
+          "date": "1854-11-30",
+          "ref": "Barth, Travels and Discoveries, vol. 3",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 11.413,
+          "lat": 12.716,
+          "basis": "gazetteer",
+          "place": "Borzari",
+          "date": "1854-12-04",
+          "ref": "Barth, Travels and Discoveries, vol. 3",
+          "coordSource": "wikidata"
         },
         {
           "lon": 13.566,
@@ -866,6 +1522,14 @@
           "coordSource": "osm"
         },
         {
+          "lon": 13.266,
+          "lat": 16.87,
+          "basis": "gazetteer",
+          "place": "A'gadem (Agadem)",
+          "ref": "Barth, Travels and Discoveries, vol. 3",
+          "coordSource": "wikidata"
+        },
+        {
           "lon": 13.104,
           "lat": 17.53,
           "basis": "gazetteer",
@@ -880,6 +1544,15 @@
           "place": "Bilma",
           "date": "1855-06",
           "ref": "Vol. 3, return across the desert, June 1855",
+          "coordSource": "wikidata"
+        },
+        {
+          "lon": 12.893,
+          "lat": 19.001,
+          "basis": "gazetteer",
+          "place": "Dirki (Dirkou)",
+          "date": "1855-06-14",
+          "ref": "Barth, Travels and Discoveries, vol. 3",
           "coordSource": "wikidata"
         },
         {
@@ -905,6 +1578,15 @@
           "place": "Siggedim",
           "ref": "Vol. 3, return across the desert, May and June 1855",
           "coordSource": "osm"
+        },
+        {
+          "lon": 13.652,
+          "lat": 21.949,
+          "basis": "gazetteer",
+          "place": "El A'hmar or Maddema (Madama)",
+          "date": "1855-06-27",
+          "ref": "Barth, Travels and Discoveries, vol. 3",
+          "coordSource": "wikidata"
         },
         {
           "lon": 14.091,
