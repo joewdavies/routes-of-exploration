@@ -193,6 +193,11 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": -8.963,
+          "lat": 37.013,
+          "basis": "shaping"
+        },
+        {
           "lon": -5.613,
           "lat": 35.988,
           "basis": "shaping"
@@ -569,8 +574,8 @@
       ]
     },
     {
-      "id": "egypt",
-      "mode": "river",
+      "id": "to-rosetta",
+      "mode": "sea",
       "certainty": "approximate",
       "source": "heron",
       "waypoints": [
@@ -584,141 +589,49 @@
           "coordSource": "wikidata"
         },
         {
-          "lon": 29.958,
-          "lat": 31.249,
-          "basis": "river"
+          "lon": 29.887,
+          "lat": 31.213,
+          "basis": "shaping"
         },
         {
-          "lon": 30.046,
-          "lat": 31.188,
-          "basis": "river"
+          "lon": 29.887,
+          "lat": 31.237,
+          "basis": "shaping"
         },
         {
-          "lon": 30.168,
-          "lat": 31.138,
-          "basis": "river"
+          "lon": 30.36,
+          "lat": 31.475,
+          "basis": "shaping"
         },
         {
-          "lon": 30.409,
-          "lat": 31.099,
-          "basis": "river"
-        },
-        {
-          "lon": 30.685,
-          "lat": 30.874,
-          "basis": "river"
-        },
-        {
-          "lon": 30.755,
-          "lat": 30.764,
-          "basis": "river"
-        },
-        {
-          "lon": 30.77,
-          "lat": 30.8,
-          "basis": "river"
-        },
-        {
-          "lon": 30.816,
-          "lat": 30.827,
-          "basis": "river"
-        },
-        {
-          "lon": 30.762,
-          "lat": 30.827,
-          "basis": "river"
-        },
-        {
-          "lon": 30.794,
-          "lat": 30.868,
-          "basis": "river"
-        },
-        {
-          "lon": 30.757,
-          "lat": 30.886,
-          "basis": "river"
-        },
-        {
-          "lon": 30.782,
-          "lat": 30.923,
-          "basis": "river"
-        },
-        {
-          "lon": 30.751,
-          "lat": 30.977,
-          "basis": "river"
-        },
-        {
-          "lon": 30.763,
-          "lat": 30.983,
-          "basis": "river"
-        },
-        {
-          "lon": 30.728,
-          "lat": 31.019,
-          "basis": "river"
-        },
-        {
-          "lon": 30.723,
-          "lat": 31.062,
-          "basis": "river"
-        },
-        {
-          "lon": 30.57,
-          "lat": 31.199,
-          "basis": "river"
-        },
-        {
-          "lon": 30.525,
-          "lat": 31.196,
-          "basis": "river"
-        },
-        {
-          "lon": 30.515,
-          "lat": 31.238,
-          "basis": "river"
-        },
-        {
-          "lon": 30.494,
-          "lat": 31.238,
-          "basis": "river"
-        },
-        {
-          "lon": 30.52,
-          "lat": 31.289,
-          "basis": "river"
-        },
-        {
-          "lon": 30.518,
-          "lat": 31.328,
-          "basis": "river"
-        },
-        {
-          "lon": 30.483,
-          "lat": 31.354,
-          "basis": "river"
-        },
-        {
-          "lon": 30.465,
-          "lat": 31.343,
-          "basis": "river"
-        },
-        {
-          "lon": 30.448,
-          "lat": 31.375,
-          "basis": "river"
-        },
-        {
-          "lon": 30.426,
-          "lat": 31.385,
-          "basis": "river"
+          "lon": 30.363,
+          "lat": 31.438,
+          "basis": "shaping"
         },
         {
           "lon": 30.419,
           "lat": 31.401,
           "basis": "gazetteer",
           "place": "Rosetta",
-          "date": "1761-11",
+          "date": "1761-11-02",
+          "ref": "Niebuhr, Travels (Heron 1792), vol. 1, voyage from Alexandria to Rosetta, November",
+          "source": "heron",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "egypt",
+      "mode": "river",
+      "certainty": "approximate",
+      "source": "heron",
+      "waypoints": [
+        {
+          "lon": 30.419,
+          "lat": 31.401,
+          "basis": "gazetteer",
+          "place": "Rosetta",
+          "date": "1761-11-02",
           "ref": "Niebuhr, Travels (Heron 1792), vol. 1, voyage from Alexandria to Rosetta, November",
           "source": "heron",
           "coordSource": "wikidata"
@@ -1731,6 +1644,11 @@
           "date": "1765-02-01",
           "ref": "qdtf_voyage-en-arabie-et-en-dautres-pays-circonvoisins-book-2-gernam-to-french-1780-carsten-niebuhr",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 51.963,
+          "lat": 27.838,
+          "basis": "shaping"
         },
         {
           "lon": 51.938,

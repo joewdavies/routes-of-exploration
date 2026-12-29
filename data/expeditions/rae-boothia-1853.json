@@ -59,6 +59,12 @@
       "title": "Wikidata, coordinate locations (P625)",
       "url": "https://www.wikidata.org/",
       "licence": "CC0 1.0"
+    },
+    {
+      "id": "osm",
+      "title": "OpenStreetMap, capes and rivers (Overpass API)",
+      "url": "https://www.openstreetmap.org/copyright",
+      "licence": "ODbL 1.0"
     }
   ],
   "legs": [
@@ -268,53 +274,59 @@
           "stop": true
         },
         {
-          "lon": -92.887,
+          "lon": -93.037,
           "lat": 68.424,
-          "basis": "logged",
+          "basis": "derived",
           "date": "1854-04-26",
-          "ref": "Rae's report to the Hudson's Bay Company, 1 September 1854, 26 April"
+          "ref": "Rae's report to the Hudson's Bay Company, 1 September 1854, 26 April",
+          "note": "Longitude corrected by 0.15 degrees: capes that keep their names today show that the printed longitudes here run too far east."
         },
         {
-          "lon": -93.333,
+          "lon": -93.483,
           "lat": 68.533,
-          "basis": "logged",
+          "basis": "derived",
           "place": "Mouth of the Murchison River",
           "date": "1854-04-27",
-          "ref": "Rae's report to the Hudson's Bay Company, 1 September 1854, 27 April, mouth of the river"
+          "ref": "Rae's report to the Hudson's Bay Company, 1 September 1854, 27 April, mouth of the river",
+          "note": "Longitude corrected by 0.15 degrees: capes that keep their names today show that the printed longitudes here run too far east."
         },
         {
-          "lon": -93.7,
-          "lat": 68.477,
-          "basis": "logged",
+          "lon": -93.861,
+          "lat": 68.466,
+          "basis": "gazetteer",
           "place": "Castor and Pollux River",
           "date": "1854-04-28",
           "note": "He found a stone pillar that Inuit had not built.",
           "ref": "Rae's report to the Hudson's Bay Company, 1 September 1854, 27-28 April, his own latitude and longitude",
-          "stop": true
+          "stop": true,
+          "coordSource": "osm"
         },
         {
-          "lon": -94,
-          "lat": 68.733,
-          "basis": "logged",
-          "place": "Point Sir H. Dryden",
-          "ref": "Rae's report to the Hudson's Bay Company, 1 September 1854, between 29 April and 6 May"
-        },
-        {
-          "lon": -94.464,
+          "lon": -94.165,
           "lat": 68.75,
-          "basis": "logged",
-          "place": "Cape Colvile",
-          "ref": "Rae's report to the Hudson's Bay Company, 1 September 1854, between 29 April and 6 May"
+          "basis": "gazetteer",
+          "place": "Point Sir H. Dryden",
+          "ref": "Rae's report to the Hudson's Bay Company, 1 September 1854, between 29 April and 6 May",
+          "coordSource": "osm"
         },
         {
-          "lon": -94.366,
-          "lat": 68.964,
-          "basis": "logged",
+          "lon": -94.617,
+          "lat": 68.75,
+          "basis": "gazetteer",
+          "place": "Cape Colvile",
+          "ref": "Rae's report to the Hudson's Bay Company, 1 September 1854, between 29 April and 6 May",
+          "coordSource": "osm"
+        },
+        {
+          "lon": -94.583,
+          "lat": 68.975,
+          "basis": "gazetteer",
           "place": "Point de la Guiche",
           "date": "1854-05-06",
           "note": "He turned back here, with too little time to finish the survey.",
           "ref": "Rae's report to the Hudson's Bay Company, 1 September 1854, 6 May",
-          "stop": true
+          "stop": true,
+          "coordSource": "osm"
         }
       ]
     },
@@ -325,20 +337,22 @@
       "source": "report",
       "waypoints": [
         {
-          "lon": -94.366,
-          "lat": 68.964,
-          "basis": "logged",
+          "lon": -94.583,
+          "lat": 68.975,
+          "basis": "gazetteer",
           "place": "Point de la Guiche",
           "date": "1854-05-06",
-          "ref": "Rae's report to the Hudson's Bay Company, 1 September 1854, 6 May"
+          "ref": "Rae's report to the Hudson's Bay Company, 1 September 1854, 6 May",
+          "coordSource": "osm"
         },
         {
-          "lon": -93.222,
+          "lon": -93.372,
           "lat": 68.534,
-          "basis": "logged",
+          "basis": "derived",
           "place": "Cache Island",
           "date": "1854-05-11",
-          "ref": "Rae's report to the Hudson's Bay Company, 1 September 1854, 11 May"
+          "ref": "Rae's report to the Hudson's Bay Company, 1 September 1854, 11 May",
+          "note": "Longitude corrected by 0.15 degrees: capes that keep their names today show that the printed longitudes here run too far east."
         },
         {
           "lon": -89.978,

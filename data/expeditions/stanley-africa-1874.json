@@ -72,6 +72,18 @@
       "title": "Wikidata, coordinate locations (P625)",
       "url": "https://www.wikidata.org/",
       "licence": "CC0 1.0"
+    },
+    {
+      "id": "geonames",
+      "title": "GeoNames, place coordinates",
+      "url": "https://www.geonames.org/",
+      "licence": "CC BY 4.0"
+    },
+    {
+      "id": "naturalearth",
+      "title": "Natural Earth, lakes 1:10m",
+      "url": "https://www.naturalearthdata.com/",
+      "licence": "Public domain"
     }
   ],
   "legs": [
@@ -199,9 +211,9 @@
           "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 505"
         },
         {
-          "lon": 33.233,
+          "lon": 33.083,
           "lat": -2.35,
-          "basis": "logged",
+          "basis": "derived",
           "place": "Kagehyi, Lake Victoria",
           "date": "1875-03-07",
           "note": "The boat was put together here after a march of about a hundred days.",
@@ -217,36 +229,40 @@
       "source": "v2",
       "waypoints": [
         {
-          "lon": 33.233,
+          "lon": 33.083,
           "lat": -2.35,
-          "basis": "logged",
+          "basis": "derived",
           "place": "Kagehyi",
           "date": "1875-03-08",
-          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 505"
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 505",
+          "note": "Longitude corrected by 0.15 degrees: places that keep their names today show that the printed longitudes here run too far east."
         },
         {
-          "lon": 33.467,
+          "lon": 33.317,
           "lat": -2.383,
-          "basis": "logged",
+          "basis": "derived",
           "place": "Natwari Island",
           "date": "1875-03-09",
-          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 505"
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 505",
+          "note": "Longitude corrected by 0.15 degrees: places that keep their names today show that the printed longitudes here run too far east."
         },
         {
-          "lon": 33.483,
+          "lon": 33.333,
           "lat": -2.333,
-          "basis": "logged",
+          "basis": "derived",
           "place": "Bay south of Iramba",
           "date": "1875-03-10",
-          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 505"
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 505",
+          "note": "Longitude corrected by 0.15 degrees: places that keep their names today show that the printed longitudes here run too far east."
         },
         {
-          "lon": 33.9,
+          "lon": 33.77,
           "lat": -2.25,
-          "basis": "logged",
+          "basis": "derived",
           "place": "Speke Gulf",
           "date": "1875-03-11",
-          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 505"
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 505",
+          "note": "Longitude corrected by 0.13 degrees: places that keep their names today show that the printed longitudes here run too far east."
         },
         {
           "lon": 33.717,
@@ -257,52 +273,58 @@
           "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 505"
         },
         {
-          "lon": 33.817,
+          "lon": 33.767,
           "lat": -1.45,
-          "basis": "logged",
+          "basis": "derived",
           "place": "Island in Urieri Bay",
           "date": "1875-03-19",
-          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 505"
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 505",
+          "note": "Longitude corrected by 0.05 degrees: places that keep their names today show that the printed longitudes here run too far east."
         },
         {
-          "lon": 34.283,
+          "lon": 33.983,
           "lat": -1.15,
-          "basis": "logged",
+          "basis": "derived",
           "place": "Shirati",
           "date": "1875-03-20",
-          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 505"
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 505",
+          "note": "Longitude corrected by 0.3 degrees: places that keep their names today show that the printed longitudes here run too far east."
         },
         {
-          "lon": 34.617,
+          "lon": 34.317,
           "lat": -0.467,
-          "basis": "logged",
+          "basis": "derived",
           "place": "Twin Islands",
           "date": "1875-03-22",
-          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 505"
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 505",
+          "note": "Longitude corrected by 0.3 degrees: places that keep their names today show that the printed longitudes here run too far east."
         },
         {
-          "lon": 34.167,
+          "lon": 33.817,
           "lat": 0.167,
-          "basis": "logged",
+          "basis": "derived",
           "place": "Ngevi Island",
           "date": "1875-03-25",
-          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 505"
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 505",
+          "note": "Longitude corrected by 0.35 degrees: places that keep their names today show that the printed longitudes here run too far east."
         },
         {
-          "lon": 33.783,
+          "lon": 33.483,
           "lat": 0.2,
-          "basis": "logged",
+          "basis": "derived",
           "place": "Mombiti",
           "date": "1875-03-28",
-          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 505"
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 505",
+          "note": "Longitude corrected by 0.3 degrees: places that keep their names today show that the printed longitudes here run too far east."
         },
         {
-          "lon": 32.967,
-          "lat": 0.2,
-          "basis": "logged",
+          "lon": 32.878,
+          "lat": 0.191,
+          "basis": "derived",
           "place": "Buka",
           "date": "1875-04-02",
-          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 505"
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 505",
+          "note": "Longitude corrected by 0.1 degrees: places that keep their names today show that the printed longitudes here run too far east. Then moved to the nearest shore."
         },
         {
           "lon": 32.683,
@@ -339,52 +361,58 @@
           "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 505"
         },
         {
-          "lon": 31.95,
-          "lat": -1.033,
-          "basis": "logged",
+          "lon": 31.846,
+          "lat": -1.025,
+          "basis": "derived",
           "place": "Weza",
           "date": "1875-04-23",
-          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 505"
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 505",
+          "note": "Longitude corrected by 0.1 degrees: places that keep their names today show that the printed longitudes here run too far east. Then moved to the nearest shore."
         },
         {
-          "lon": 31.967,
+          "lon": 31.867,
           "lat": -1.15,
-          "basis": "logged",
+          "basis": "derived",
           "place": "South of Kagya",
           "date": "1875-04-24",
-          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 505"
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 505",
+          "note": "Longitude corrected by 0.1 degrees: places that keep their names today show that the printed longitudes here run too far east."
         },
         {
-          "lon": 31.95,
-          "lat": -1.283,
-          "basis": "logged",
+          "lon": 31.85,
+          "lat": -1.35,
+          "basis": "gazetteer",
           "place": "Musira Island",
           "date": "1875-04-25",
-          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 505"
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 505",
+          "coordSource": "geonames"
         },
         {
-          "lon": 32.683,
-          "lat": -2.133,
-          "basis": "logged",
+          "lon": 32.55,
+          "lat": -2.33,
+          "basis": "derived",
           "place": "Komeh Island",
           "date": "1875-05-02",
-          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 505"
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 505",
+          "note": "The table gives the east end of the island; placed there as mapped by Natural Earth, 0.2 degrees south of the printed latitude."
         },
         {
-          "lon": 33.017,
+          "lon": 32.877,
           "lat": -2.117,
-          "basis": "logged",
+          "basis": "derived",
           "place": "Wiru",
           "date": "1875-05-04",
-          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 505"
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 505",
+          "note": "Longitude corrected by 0.14 degrees: places that keep their names today show that the printed longitudes here run too far east."
         },
         {
-          "lon": 33.233,
+          "lon": 33.083,
           "lat": -2.35,
-          "basis": "logged",
+          "basis": "derived",
           "place": "Kagehyi",
           "date": "1875-05-08",
-          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 505"
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 505",
+          "note": "Longitude corrected by 0.15 degrees: places that keep their names today show that the printed longitudes here run too far east."
         },
         {
           "lon": 31.883,
@@ -399,12 +427,13 @@
           "stop": true
         },
         {
-          "lon": 31.95,
-          "lat": -1.283,
-          "basis": "logged",
+          "lon": 31.85,
+          "lat": -1.35,
+          "basis": "gazetteer",
           "place": "Musira Island",
           "date": "1875-08-08",
-          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 505"
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 505",
+          "coordSource": "geonames"
         },
         {
           "lon": 31.817,
@@ -636,193 +665,193 @@
           "coordSource": "wikidata"
         },
         {
-          "lon": 30.066,
+          "lon": 29.828,
           "lat": -5.55,
           "basis": "derived",
           "place": "South of Sigunga Island",
           "date": "1876-06-15",
           "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 506",
-          "note": "Stanley’s printed position, moved west: his longitude for Ujiji is 0.47 degrees too far east."
+          "note": "Printed latitude, on the lake shore as mapped by Natural Earth; his longitudes for the lake run up to half a degree too far east."
         },
         {
-          "lon": 30.15,
+          "lon": 29.944,
           "lat": -5.8,
           "basis": "derived",
           "place": "Urimba",
           "date": "1876-06-16",
           "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 506",
-          "note": "Stanley’s printed position, moved west: his longitude for Ujiji is 0.47 degrees too far east."
+          "note": "Printed latitude, on the lake shore as mapped by Natural Earth; his longitudes for the lake run up to half a degree too far east."
         },
         {
-          "lon": 29.85,
+          "lon": 29.827,
           "lat": -6,
           "basis": "derived",
           "place": "Karinzi Point",
           "date": "1876-06-18",
           "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 506",
-          "note": "Stanley’s printed position, moved west: his longitude for Ujiji is 0.47 degrees too far east."
+          "note": "Printed latitude, on the lake shore as mapped by Natural Earth; his longitudes for the lake run up to half a degree too far east."
         },
         {
-          "lon": 29.966,
+          "lon": 29.864,
           "lat": -6.417,
           "basis": "derived",
           "place": "Kabogo Island",
           "date": "1876-06-20",
           "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 506",
-          "note": "Stanley’s printed position, moved west: his longitude for Ujiji is 0.47 degrees too far east."
+          "note": "Printed latitude, on the lake shore as mapped by Natural Earth; his longitudes for the lake run up to half a degree too far east."
         },
         {
-          "lon": 30.383,
+          "lon": 30.395,
           "lat": -6.75,
           "basis": "derived",
           "place": "Ruhinga",
           "date": "1876-06-23",
           "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 506",
-          "note": "Stanley’s printed position, moved west: his longitude for Ujiji is 0.47 degrees too far east."
+          "note": "Printed latitude, on the lake shore as mapped by Natural Earth; his longitudes for the lake run up to half a degree too far east."
         },
         {
-          "lon": 30.566,
+          "lon": 30.577,
           "lat": -7,
           "basis": "derived",
           "place": "Kipendi Point",
           "date": "1876-06-25",
           "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 506",
-          "note": "Stanley’s printed position, moved west: his longitude for Ujiji is 0.47 degrees too far east."
+          "note": "Printed latitude, on the lake shore as mapped by Natural Earth; his longitudes for the lake run up to half a degree too far east."
         },
         {
-          "lon": 30.533,
+          "lon": 30.598,
           "lat": -7.533,
           "basis": "derived",
           "place": "Mwekavanga",
           "date": "1876-06-27",
           "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 506",
-          "note": "Stanley’s printed position, moved west: his longitude for Ujiji is 0.47 degrees too far east."
+          "note": "Printed latitude, on the lake shore as mapped by Natural Earth; his longitudes for the lake run up to half a degree too far east."
         },
         {
-          "lon": 30.733,
+          "lon": 30.797,
           "lat": -7.867,
           "basis": "derived",
           "place": "Wanpembe",
           "date": "1876-06-29",
           "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 506",
-          "note": "Stanley’s printed position, moved west: his longitude for Ujiji is 0.47 degrees too far east."
+          "note": "Printed latitude, on the lake shore as mapped by Natural Earth; his longitudes for the lake run up to half a degree too far east."
         },
         {
-          "lon": 30.833,
+          "lon": 30.965,
           "lat": -8.217,
           "basis": "derived",
           "place": "Kirungwe cape",
           "date": "1876-07-01",
           "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 506",
-          "note": "Stanley’s printed position, moved west: his longitude for Ujiji is 0.47 degrees too far east."
+          "note": "Printed latitude, on the lake shore as mapped by Natural Earth; his longitudes for the lake run up to half a degree too far east."
         },
         {
-          "lon": 30.9,
+          "lon": 31.095,
           "lat": -8.783,
           "basis": "derived",
           "place": "Kapata river, south end of the lake",
           "date": "1876-07-04",
           "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 506",
-          "note": "Stanley’s printed position, moved west: his longitude for Ujiji is 0.47 degrees too far east."
+          "note": "Printed latitude, on the lake shore as mapped by Natural Earth; his longitudes for the lake run up to half a degree too far east."
         },
         {
-          "lon": 30.583,
+          "lon": 30.564,
           "lat": -8.533,
           "basis": "derived",
           "place": "Umisepa",
           "date": "1876-07-06",
           "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 506",
-          "note": "Stanley’s printed position, moved west: his longitude for Ujiji is 0.47 degrees too far east."
+          "note": "Printed latitude, on the lake shore as mapped by Natural Earth; his longitudes for the lake run up to half a degree too far east."
         },
         {
-          "lon": 30.416,
+          "lon": 30.466,
           "lat": -8.367,
           "basis": "derived",
           "place": "Kasawa Point",
           "date": "1876-07-08",
           "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 506",
-          "note": "Stanley’s printed position, moved west: his longitude for Ujiji is 0.47 degrees too far east."
+          "note": "Printed latitude, on the lake shore as mapped by Natural Earth; his longitudes for the lake run up to half a degree too far east."
         },
         {
-          "lon": 30.133,
+          "lon": 30.375,
           "lat": -7.917,
           "basis": "derived",
           "place": "Mapota",
           "date": "1876-07-09",
           "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 506",
-          "note": "Stanley’s printed position, moved west: his longitude for Ujiji is 0.47 degrees too far east."
+          "note": "Printed latitude, on the lake shore as mapped by Natural Earth; his longitudes for the lake run up to half a degree too far east."
         },
         {
-          "lon": 30.083,
+          "lon": 30.224,
           "lat": -7.683,
           "basis": "derived",
           "place": "Kawere",
           "date": "1876-07-11",
           "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 506",
-          "note": "Stanley’s printed position, moved west: his longitude for Ujiji is 0.47 degrees too far east."
+          "note": "Printed latitude, on the lake shore as mapped by Natural Earth; his longitudes for the lake run up to half a degree too far east."
         },
         {
-          "lon": 29.333,
+          "lon": 29.476,
           "lat": -6.617,
           "basis": "derived",
           "place": "South of Muganza",
           "date": "1876-07-14",
           "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 506",
-          "note": "Stanley’s printed position, moved west: his longitude for Ujiji is 0.47 degrees too far east."
+          "note": "Printed latitude, on the lake shore as mapped by Natural Earth; his longitudes for the lake run up to half a degree too far east."
         },
         {
-          "lon": 29.133,
+          "lon": 29.181,
           "lat": -5.917,
           "basis": "derived",
           "place": "Mouth of the Lukuga river",
           "date": "1876-07-16",
           "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 506",
-          "note": "Stanley’s printed position, moved west: his longitude for Ujiji is 0.47 degrees too far east."
+          "note": "Printed latitude, on the lake shore as mapped by Natural Earth; his longitudes for the lake run up to half a degree too far east."
         },
         {
-          "lon": 29.083,
+          "lon": 29.281,
           "lat": -5.45,
           "basis": "derived",
           "place": "North of Kawasindi Island",
           "date": "1876-07-22",
           "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 506",
-          "note": "Stanley’s printed position, moved west: his longitude for Ujiji is 0.47 degrees too far east."
+          "note": "Printed latitude, on the lake shore as mapped by Natural Earth; his longitudes for the lake run up to half a degree too far east."
         },
         {
-          "lon": 28.883,
+          "lon": 29.104,
           "lat": -4.933,
           "basis": "derived",
           "place": "South of Musama",
           "date": "1876-07-24",
           "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 507",
-          "note": "Stanley’s printed position, moved west: his longitude for Ujiji is 0.47 degrees too far east."
+          "note": "Printed latitude, on the lake shore as mapped by Natural Earth; his longitudes for the lake run up to half a degree too far east."
         },
         {
-          "lon": 29.05,
+          "lon": 29.139,
           "lat": -4.567,
           "basis": "derived",
           "place": "South of Kiukwe",
           "date": "1876-07-26",
           "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 507",
-          "note": "Stanley’s printed position, moved west: his longitude for Ujiji is 0.47 degrees too far east."
+          "note": "Printed latitude, on the lake shore as mapped by Natural Earth; his longitudes for the lake run up to half a degree too far east."
         },
         {
-          "lon": 29,
+          "lon": 29.241,
           "lat": -4.05,
           "basis": "derived",
           "place": "Ubwari",
           "date": "1876-07-26",
           "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 507",
-          "note": "Stanley’s printed position, moved west: his longitude for Ujiji is 0.47 degrees too far east."
+          "note": "Printed latitude, on the lake shore as mapped by Natural Earth; his longitudes for the lake run up to half a degree too far east."
         },
         {
-          "lon": 29.366,
+          "lon": 29.504,
           "lat": -4.167,
           "basis": "derived",
           "place": "Kioga",
           "date": "1876-07-29",
           "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 507",
-          "note": "Stanley’s printed position, moved west: his longitude for Ujiji is 0.47 degrees too far east."
+          "note": "Printed latitude, on the lake shore as mapped by Natural Earth; his longitudes for the lake run up to half a degree too far east."
         },
         {
           "lon": 29.683,
@@ -851,31 +880,31 @@
           "coordSource": "wikidata"
         },
         {
-          "lon": 29.983,
+          "lon": 29.805,
           "lat": -5.25,
           "basis": "derived",
           "place": "Mouth of the Malagarazi",
           "date": "1876-08-28",
           "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 507",
-          "note": "Stanley’s printed position, moved west: his longitude for Ujiji is 0.47 degrees too far east, an error taken to shrink evenly on the way to Nyangwe."
+          "note": "Printed latitude, on the lake shore as mapped by Natural Earth; his longitudes for the lake run up to half a degree too far east."
         },
         {
-          "lon": 29.866,
+          "lon": 29.746,
           "lat": -5.45,
           "basis": "derived",
           "place": "Msehazy",
           "date": "1876-09-03",
           "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 507",
-          "note": "Stanley’s printed position, moved west: his longitude for Ujiji is 0.47 degrees too far east, an error taken to shrink evenly on the way to Nyangwe."
+          "note": "Printed latitude, on the lake shore as mapped by Natural Earth; his longitudes for the lake run up to half a degree too far east."
         },
         {
-          "lon": 29.375,
+          "lon": 29.329,
           "lat": -5.8,
           "basis": "derived",
           "place": "Arab crossing place",
           "date": "1876-09-14",
           "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 507",
-          "note": "Stanley’s printed position, moved west: his longitude for Ujiji is 0.47 degrees too far east, an error taken to shrink evenly on the way to Nyangwe."
+          "note": "Printed latitude, on the lake shore as mapped by Natural Earth; his longitudes for the lake run up to half a degree too far east."
         },
         {
           "lon": 28.744,

@@ -42,6 +42,18 @@
       "title": "Wikidata, coordinate locations (P625)",
       "url": "https://www.wikidata.org/",
       "licence": "CC0 1.0"
+    },
+    {
+      "id": "geonames",
+      "title": "GeoNames, place coordinates",
+      "url": "https://www.geonames.org/",
+      "licence": "CC BY 4.0"
+    },
+    {
+      "id": "osm",
+      "title": "OpenStreetMap, courses of rivers (Overpass API)",
+      "url": "https://www.openstreetmap.org/copyright",
+      "licence": "ODbL 1.0"
     }
   ],
   "legs": [
@@ -62,11 +74,12 @@
           "stop": true
         },
         {
-          "lon": 25.217,
-          "lat": -17.527,
-          "basis": "logged",
+          "lon": 24.85,
+          "lat": -17.517,
+          "basis": "gazetteer",
           "place": "Sesheke",
-          "ref": "Missionary Travels, chapter 9, position of Sesheke"
+          "ref": "Missionary Travels, chapter 9, position of Sesheke",
+          "coordSource": "geonames"
         }
       ]
     },
@@ -77,36 +90,12 @@
       "source": "book",
       "waypoints": [
         {
-          "lon": 25.217,
-          "lat": -17.527,
-          "basis": "logged",
+          "lon": 24.85,
+          "lat": -17.517,
+          "basis": "gazetteer",
           "place": "Sesheke",
-          "ref": "Missionary Travels, chapter 9, position of Sesheke"
-        },
-        {
-          "lon": 25.04,
-          "lat": -17.584,
-          "basis": "river"
-        },
-        {
-          "lon": 24.998,
-          "lat": -17.588,
-          "basis": "river"
-        },
-        {
-          "lon": 24.958,
-          "lat": -17.552,
-          "basis": "river"
-        },
-        {
-          "lon": 24.937,
-          "lat": -17.561,
-          "basis": "river"
-        },
-        {
-          "lon": 24.898,
-          "lat": -17.531,
-          "basis": "river"
+          "ref": "Missionary Travels, chapter 9, position of Sesheke",
+          "coordSource": "geonames"
         },
         {
           "lon": 24.684,
@@ -721,11 +710,13 @@
           "basis": "river"
         },
         {
-          "lon": 22.817,
+          "lon": 22.76,
           "lat": -12.876,
-          "basis": "logged",
+          "basis": "derived",
           "place": "Nyamoana's village, where the Lofuje joins the Leeba",
-          "ref": "Missionary Travels, appendix table of positions: Nyamoana village"
+          "ref": "Missionary Travels, appendix table of positions: Nyamoana village",
+          "coordSource": "osm",
+          "note": "Printed latitude, on the Zambezi (his Leeba) as mapped by OpenStreetMap; the printed longitude is 0.06 degrees further east."
         }
       ]
     },
@@ -736,16 +727,18 @@
       "source": "book",
       "waypoints": [
         {
-          "lon": 22.817,
+          "lon": 22.76,
           "lat": -12.876,
-          "basis": "logged",
+          "basis": "derived",
           "place": "Nyamoana's village, where the Lofuje joins the Leeba",
-          "ref": "Missionary Travels, appendix table of positions: Nyamoana village"
+          "ref": "Missionary Travels, appendix table of positions: Nyamoana village",
+          "coordSource": "osm",
+          "note": "Printed latitude, on the Zambezi (his Leeba) as mapped by OpenStreetMap; the printed longitude is 0.06 degrees further east."
         },
         {
-          "lon": 22.783,
+          "lon": 22.623,
           "lat": -12.626,
-          "basis": "logged",
+          "basis": "derived",
           "place": "Shinte's town",
           "date": "1854-01",
           "note": "The Lunda chief Shinte received them and lent them a guide.",
@@ -753,37 +746,40 @@
           "stop": true
         },
         {
-          "lon": 22.95,
+          "lon": 22.7,
           "lat": -12.102,
-          "basis": "logged",
+          "basis": "derived",
           "place": "Village below the hill Peeri",
           "date": "1854-02-01",
-          "ref": "Missionary Travels, appendix table of positions: village 2 miles N.W. of the Leeba"
+          "ref": "Missionary Travels, appendix table of positions: village 2 miles N.W. of the Leeba",
+          "note": "Longitude corrected by 0.25 degrees: places that keep their names today show that the printed longitudes here run too far east."
         },
         {
-          "lon": 22.7,
+          "lon": 22.34,
           "lat": -11.823,
-          "basis": "logged",
+          "basis": "derived",
           "place": "Soana Molopo's village",
           "date": "1854-02-07",
-          "ref": "Missionary Travels, appendix table of positions: Soana Molopo"
+          "ref": "Missionary Travels, appendix table of positions: Soana Molopo",
+          "note": "Longitude corrected by 0.36 degrees: places that keep their names today show that the printed longitudes here run too far east."
         },
         {
-          "lon": 22.55,
+          "lon": 22.12,
           "lat": -11.688,
           "basis": "derived",
           "place": "Quendende's village",
           "date": "1854-02-11",
           "ref": "Missionary Travels, appendix table of positions: Quendende",
-          "note": "Latitude printed in the table; longitude estimated between the villages before and after."
+          "note": "Printed latitude; the longitude follows from the nine miles he gives to Katema’s town."
         },
         {
-          "lon": 22.45,
+          "lon": 22.0,
           "lat": -11.597,
-          "basis": "logged",
+          "basis": "derived",
           "place": "Katema's town",
           "ref": "Missionary Travels, Katema's town, latitude 11°35′49″S",
-          "date": "1854-02-17"
+          "date": "1854-02-17",
+          "note": "Printed latitude; placed by Lake Dilolo, which he puts at the same longitude, and four miles west of its southern arm."
         },
         {
           "lon": 22.05,
@@ -794,12 +790,23 @@
           "coordSource": "wikidata"
         },
         {
-          "lon": 20.417,
+          "lon": 21.252,
+          "lat": -11.283,
+          "basis": "derived",
+          "place": "Ford of the Kasai",
+          "date": "1854-02-28",
+          "ref": "Missionary Travels, appendix table of positions: village near the ford of the River Kasai; the ford is in latitude 11°17′",
+          "note": "Placed where the river, as mapped by OpenStreetMap, crosses the latitude he gives.",
+          "coordSource": "osm"
+        },
+        {
+          "lon": 20.883,
           "lat": -10.958,
           "basis": "logged",
           "place": "Banks of the Chihune",
           "date": "1854-03-08",
-          "ref": "Missionary Travels, appendix table of positions: Chihune stream (longitude as corrected in the edition’s footnote)"
+          "ref": "Missionary Travels, appendix table of positions: Chihune stream, 20°53′E, marked doubtful",
+          "note": "Printed position, which he marks as doubtful. The edition’s footnote suggests 20°25′, but that lies beyond the Chihombo, the river he reached later."
         },
         {
           "lon": 20.25,
@@ -826,25 +833,28 @@
           "stop": true
         },
         {
-          "lon": 17.45,
+          "lon": 17.226,
           "lat": -9.71,
-          "basis": "logged",
+          "basis": "gazetteer",
           "place": "Tala Mungongo",
-          "ref": "Missionary Travels, appendix table of positions: Tala Mungongo"
+          "ref": "Missionary Travels, appendix table of positions: Tala Mungongo",
+          "coordSource": "geonames"
         },
         {
-          "lon": 16.983,
-          "lat": -9.629,
-          "basis": "logged",
+          "lon": 16.833,
+          "lat": -9.583,
+          "basis": "gazetteer",
           "place": "Sanza, on the Quize",
-          "ref": "Missionary Travels, appendix table of positions: Sanza"
+          "ref": "Missionary Travels, appendix table of positions: Sanza",
+          "coordSource": "geonames"
         },
         {
-          "lon": 15.383,
-          "lat": -9.276,
-          "basis": "logged",
+          "lon": 15.175,
+          "lat": -9.268,
+          "basis": "gazetteer",
           "place": "Ambaca",
-          "ref": "Missionary Travels, appendix table of positions: Ambaca"
+          "ref": "Missionary Travels, appendix table of positions: Ambaca",
+          "coordSource": "geonames"
         },
         {
           "lon": 14.767,
@@ -910,53 +920,58 @@
           "coordSource": "wikidata"
         },
         {
-          "lon": 15.383,
-          "lat": -9.276,
-          "basis": "logged",
+          "lon": 15.175,
+          "lat": -9.268,
+          "basis": "gazetteer",
           "place": "Ambaca",
           "date": "1854-12-06",
-          "ref": "Missionary Travels, appendix table of positions: Ambaca"
+          "ref": "Missionary Travels, appendix table of positions: Ambaca",
+          "coordSource": "geonames"
         },
         {
-          "lon": 15.5,
-          "lat": -9.704,
-          "basis": "logged",
+          "lon": 15.589,
+          "lat": -9.67,
+          "basis": "gazetteer",
           "place": "Pungo Andongo",
           "ref": "Missionary Travels, Pungo Andongo, latitude 9°42′14″S",
-          "date": "1854-12-11"
+          "date": "1854-12-11",
+          "coordSource": "geonames"
         },
         {
-          "lon": 15.75,
+          "lon": 15.81,
           "lat": -9.713,
           "basis": "derived",
           "place": "Candumba, on the Cuanza",
           "date": "1855-01-02",
           "ref": "Missionary Travels, appendix table of positions: Candumba, 15 miles E. of Pungo Andongo",
-          "note": "Latitude printed in the table; longitude estimated from the places around it."
+          "note": "Printed latitude; fifteen miles east of Pungo Andongo, as his table says."
         },
         {
-          "lon": 16.983,
-          "lat": -9.629,
-          "basis": "logged",
+          "lon": 16.833,
+          "lat": -9.583,
+          "basis": "gazetteer",
           "place": "Sanza, on the Quize",
           "date": "1855-01-07",
-          "ref": "Missionary Travels, appendix table of positions: Sanza"
+          "ref": "Missionary Travels, appendix table of positions: Sanza",
+          "coordSource": "geonames"
         },
         {
-          "lon": 17.417,
+          "lon": 17.197,
           "lat": -9.71,
-          "basis": "logged",
+          "basis": "derived",
           "place": "Source of the Quize",
           "date": "1855-01-10",
-          "ref": "Missionary Travels, appendix table of positions: Banks of the Quize"
+          "ref": "Missionary Travels, appendix table of positions: Banks of the Quize",
+          "note": "Longitude corrected by 0.22 degrees: places that keep their names today show that the printed longitudes here run too far east."
         },
         {
-          "lon": 17.45,
+          "lon": 17.226,
           "lat": -9.71,
-          "basis": "logged",
+          "basis": "gazetteer",
           "place": "Tala Mungongo",
           "date": "1855-01-11",
-          "ref": "Missionary Travels, appendix table of positions: Tala Mungongo"
+          "ref": "Missionary Travels, appendix table of positions: Tala Mungongo",
+          "coordSource": "geonames"
         },
         {
           "lon": 17.817,
@@ -966,36 +981,44 @@
           "ref": "Missionary Travels, Cassange, latitude 9°37′30″S"
         },
         {
-          "lon": 19.7,
+          "lon": 20.03,
           "lat": -10.167,
-          "basis": "logged",
+          "basis": "derived",
           "place": "River Chikapa",
           "date": "1855-03-25",
-          "ref": "Missionary Travels, chapter 23, River Chikapa, latitude 10°10′S, longitude 19°42′E"
+          "ref": "Missionary Travels, chapter 23, River Chikapa, latitude 10°10′S, longitude 19°42′E",
+          "coordSource": "osm",
+          "note": "Placed where the river, as mapped by OpenStreetMap, crosses the printed latitude; the printed longitude is 0.33 degrees too far west."
         },
         {
-          "lon": 20.226,
+          "lon": 20.86,
           "lat": -9.633,
-          "basis": "logged",
+          "basis": "derived",
           "place": "River Moamba",
           "date": "1855-05-07",
-          "ref": "Missionary Travels, chapter 23, River Moamba, latitude 9°38′S, longitude 20°13′34″E"
+          "ref": "Missionary Travels, chapter 23, River Moamba, latitude 9°38′S, longitude 20°13′34″E",
+          "coordSource": "osm",
+          "note": "Placed on the stream that OpenStreetMap maps at the printed latitude, between the Luachimo and the Chiumbe; the printed longitude is 0.63 degrees too far west."
         },
         {
-          "lon": 20.522,
+          "lon": 21.11,
           "lat": -9.517,
-          "basis": "logged",
+          "basis": "derived",
           "place": "Cabango",
           "date": "1855",
-          "ref": "Missionary Travels, Cabango, latitude 9°31′S"
+          "ref": "Missionary Travels, Cabango, latitude 9°31′S",
+          "coordSource": "osm",
+          "note": "He says it stood on the Chihombo: placed where the Chiumbe, as mapped by OpenStreetMap, crosses the printed latitude. The printed longitude is 0.59 degrees too far west."
         },
         {
-          "lon": 20.967,
+          "lon": 21.32,
           "lat": -10.381,
-          "basis": "logged",
+          "basis": "derived",
           "place": "Bango's village",
           "date": "1855",
-          "ref": "Missionary Travels, chief Bango's village, latitude 12°22′53″S"
+          "ref": "Missionary Travels, chief Bango's village, latitude 12°22′53″S",
+          "coordSource": "osm",
+          "note": "Printed latitude, and ten minutes west of the Loembwe, as his table says; the river is the Luembe as mapped by OpenStreetMap."
         },
         {
           "lon": 22.05,
@@ -1009,27 +1032,30 @@
         {
           "lon": 22.3,
           "lat": -11.682,
-          "basis": "logged",
+          "basis": "derived",
           "place": "Banks of the Lovoa",
           "date": "1855-06-20",
-          "ref": "Missionary Travels, appendix table of positions: Banks of the Lovoa (latitude only)"
+          "ref": "Missionary Travels, appendix table of positions: Banks of the Lovoa (latitude only)",
+          "note": "Printed latitude; the longitude is estimated between Lake Dilolo and Shinte’s town."
         },
         {
-          "lon": 22.783,
+          "lon": 22.623,
           "lat": -12.626,
           "basis": "derived",
           "place": "Shinte's town",
           "ref": "Missionary Travels, Shinte's town, latitude 12°37′35″S, longitude 22°47′E",
           "date": "1855-07-03",
-          "note": "Latitude printed in the table; longitude estimated from the places around it."
+          "note": "Longitude corrected by 0.16 degrees: places that keep their names today show that the printed longitudes here run too far east."
         },
         {
-          "lon": 22.817,
+          "lon": 22.76,
           "lat": -12.876,
-          "basis": "logged",
+          "basis": "derived",
           "place": "Nyamoana's village, where the Lofuje joins the Leeba",
           "ref": "Missionary Travels, appendix table of positions: Nyamoana village",
-          "date": "1855-07-07"
+          "date": "1855-07-07",
+          "coordSource": "osm",
+          "note": "Printed latitude, on the Zambezi (his Leeba) as mapped by OpenStreetMap; the printed longitude is 0.06 degrees further east."
         }
       ]
     },
@@ -1040,12 +1066,14 @@
       "source": "book",
       "waypoints": [
         {
-          "lon": 22.817,
+          "lon": 22.76,
           "lat": -12.876,
-          "basis": "logged",
+          "basis": "derived",
           "place": "Nyamoana's village, where the Lofuje joins the Leeba",
           "ref": "Missionary Travels, appendix table of positions: Nyamoana village",
-          "date": "1855-07-07"
+          "date": "1855-07-07",
+          "coordSource": "osm",
+          "note": "Printed latitude, on the Zambezi (his Leeba) as mapped by OpenStreetMap; the printed longitude is 0.06 degrees further east."
         },
         {
           "lon": 22.703,
@@ -1506,37 +1534,13 @@
           "basis": "river"
         },
         {
-          "lon": 24.898,
-          "lat": -17.531,
-          "basis": "river"
-        },
-        {
-          "lon": 24.937,
-          "lat": -17.561,
-          "basis": "river"
-        },
-        {
-          "lon": 24.958,
-          "lat": -17.552,
-          "basis": "river"
-        },
-        {
-          "lon": 24.998,
-          "lat": -17.588,
-          "basis": "river"
-        },
-        {
-          "lon": 25.04,
-          "lat": -17.584,
-          "basis": "river"
-        },
-        {
-          "lon": 25.217,
-          "lat": -17.527,
-          "basis": "logged",
+          "lon": 24.85,
+          "lat": -17.517,
+          "basis": "gazetteer",
           "place": "Sesheke",
           "ref": "Missionary Travels, chapter 9, position of Sesheke",
-          "date": "1855-08-31"
+          "date": "1855-08-31",
+          "coordSource": "geonames"
         }
       ]
     },
@@ -1547,11 +1551,12 @@
       "source": "book",
       "waypoints": [
         {
-          "lon": 25.217,
-          "lat": -17.527,
-          "basis": "logged",
+          "lon": 24.85,
+          "lat": -17.517,
+          "basis": "gazetteer",
           "place": "Sesheke",
-          "ref": "Missionary Travels, chapter 9, position of Sesheke"
+          "ref": "Missionary Travels, chapter 9, position of Sesheke",
+          "coordSource": "geonames"
         },
         {
           "lon": 23.836,
@@ -1580,12 +1585,13 @@
           "ref": "Missionary Travels, left 3 November 1855"
         },
         {
-          "lon": 25.217,
-          "lat": -17.527,
-          "basis": "logged",
+          "lon": 24.85,
+          "lat": -17.517,
+          "basis": "gazetteer",
           "place": "Sesheke",
           "ref": "Missionary Travels, chapter 9, position of Sesheke",
-          "date": "1855-11"
+          "date": "1855-11",
+          "coordSource": "geonames"
         }
       ]
     },
@@ -1596,12 +1602,38 @@
       "source": "book",
       "waypoints": [
         {
-          "lon": 25.217,
-          "lat": -17.527,
-          "basis": "logged",
+          "lon": 24.85,
+          "lat": -17.517,
+          "basis": "gazetteer",
           "place": "Sesheke",
           "ref": "Missionary Travels, chapter 9, position of Sesheke",
-          "date": "1855-11-13"
+          "date": "1855-11-13",
+          "coordSource": "geonames"
+        },
+        {
+          "lon": 24.898,
+          "lat": -17.531,
+          "basis": "river"
+        },
+        {
+          "lon": 24.937,
+          "lat": -17.561,
+          "basis": "river"
+        },
+        {
+          "lon": 24.958,
+          "lat": -17.552,
+          "basis": "river"
+        },
+        {
+          "lon": 24.998,
+          "lat": -17.588,
+          "basis": "river"
+        },
+        {
+          "lon": 25.04,
+          "lat": -17.584,
+          "basis": "river"
         },
         {
           "lon": 25.138,
@@ -1652,12 +1684,13 @@
           "basis": "river"
         },
         {
-          "lon": 25.683,
-          "lat": -17.865,
-          "basis": "logged",
+          "lon": 25.822,
+          "lat": -17.896,
+          "basis": "gazetteer",
           "place": "Kalai island, above the falls",
           "date": "1855-11-18",
-          "ref": "Missionary Travels, appendix table of positions: Kalai"
+          "ref": "Missionary Travels, appendix table of positions: Kalai",
+          "coordSource": "geonames"
         }
       ]
     },
@@ -1668,11 +1701,12 @@
       "source": "book",
       "waypoints": [
         {
-          "lon": 25.683,
-          "lat": -17.865,
-          "basis": "logged",
+          "lon": 25.822,
+          "lat": -17.896,
+          "basis": "gazetteer",
           "place": "Kalai island, above the falls",
-          "ref": "Missionary Travels, appendix table of positions: Kalai"
+          "ref": "Missionary Travels, appendix table of positions: Kalai",
+          "coordSource": "geonames"
         },
         {
           "lon": 25.858,
@@ -1760,12 +1794,13 @@
           "ref": "Missionary Travels, appendix table of positions: Ma-Mburuma"
         },
         {
-          "lon": 30.539,
-          "lat": -15.623,
-          "basis": "logged",
+          "lon": 30.447,
+          "lat": -15.618,
+          "basis": "gazetteer",
           "place": "Zumbo",
           "date": "1856-01",
-          "ref": "Missionary Travels, ruined church at Zumbo"
+          "ref": "Missionary Travels, ruined church at Zumbo",
+          "coordSource": "geonames"
         },
         {
           "lon": 30.867,
@@ -1807,14 +1842,15 @@
           "ref": "Missionary Travels, Monina's village, latitude 16°13′38″S"
         },
         {
-          "lon": 33.467,
-          "lat": -16.151,
-          "basis": "logged",
+          "lon": 33.587,
+          "lat": -16.156,
+          "basis": "gazetteer",
           "place": "Tete",
           "date": "1856-03",
           "note": "He left most of the Kololo here, promising to come back for them.",
           "ref": "Missionary Travels, commandant's house at Tete, March 1856",
-          "stop": true
+          "stop": true,
+          "coordSource": "geonames"
         }
       ]
     },
@@ -1825,12 +1861,13 @@
       "source": "book",
       "waypoints": [
         {
-          "lon": 33.467,
-          "lat": -16.151,
-          "basis": "logged",
+          "lon": 33.587,
+          "lat": -16.156,
+          "basis": "gazetteer",
           "place": "Tete",
           "ref": "Missionary Travels, commandant's house at Tete, March 1856",
-          "date": "1856-04-22"
+          "date": "1856-04-22",
+          "coordSource": "geonames"
         },
         {
           "lon": 33.511,
@@ -1916,12 +1953,13 @@
           "basis": "river"
         },
         {
-          "lon": 35.167,
-          "lat": -17.45,
-          "basis": "logged",
+          "lon": 35.027,
+          "lat": -17.442,
+          "basis": "gazetteer",
           "place": "Sena",
           "date": "1856-04",
-          "ref": "Missionary Travels, Senna, commandant's house"
+          "ref": "Missionary Travels, Senna, commandant's house",
+          "coordSource": "geonames"
         },
         {
           "lon": 35.085,

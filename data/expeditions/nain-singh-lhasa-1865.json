@@ -44,6 +44,12 @@
       "title": "OpenStreetMap place data, searched through Nominatim",
       "url": "https://www.openstreetmap.org/copyright",
       "licence": "ODbL 1.0"
+    },
+    {
+      "id": "geonames",
+      "title": "GeoNames, place coordinates",
+      "url": "https://www.geonames.org/",
+      "licence": "CC BY 4.0"
     }
   ],
   "legs": [
@@ -139,13 +145,13 @@
           "stop": true
         },
         {
-          "lon": 84.046,
-          "lat": 29.675,
-          "basis": "derived",
+          "lon": 84.167,
+          "lat": 29.65,
+          "basis": "gazetteer",
           "place": "Tradom (Tadum) monastery",
           "date": "1865-09-06",
-          "note": "Worked out from the report: 118 minutes of latitude north and 75 minutes of longitude west of Kathmandu.",
-          "ref": "Montgomerie 1868, 6 September 1865, pace calculation"
+          "ref": "Montgomerie 1868, 6 September 1865, pace calculation",
+          "coordSource": "geonames"
         },
         {
           "lon": 85.231,
@@ -250,14 +256,15 @@
           "coordSource": "osm"
         },
         {
-          "lon": 90.995,
-          "lat": 29.655,
-          "basis": "logged",
+          "lon": 91.1,
+          "lat": 29.65,
+          "basis": "gazetteer",
           "place": "Lhasa",
           "date": "1866-01-10",
           "note": "He stayed three months, earning money by teaching accounts while taking observations.",
           "ref": "Montgomerie 1868, 10 January 1866; position 29°39′17″N, 90°59′43″E",
-          "stop": true
+          "stop": true,
+          "coordSource": "geonames"
         }
       ]
     },
@@ -268,12 +275,13 @@
       "source": "jrgs",
       "waypoints": [
         {
-          "lon": 90.995,
-          "lat": 29.655,
-          "basis": "logged",
+          "lon": 91.1,
+          "lat": 29.65,
+          "basis": "gazetteer",
           "place": "Lhasa",
           "date": "1866-04-21",
-          "ref": "Montgomerie 1868, left 21 April 1866"
+          "ref": "Montgomerie 1868, left 21 April 1866",
+          "coordSource": "geonames"
         },
         {
           "lon": 90.741,
@@ -366,13 +374,13 @@
           "coordSource": "wikidata"
         },
         {
-          "lon": 84.046,
-          "lat": 29.675,
-          "basis": "derived",
+          "lon": 84.167,
+          "lat": 29.65,
+          "basis": "gazetteer",
           "place": "Tradom (Tadum) monastery",
           "date": "1866-06-01",
-          "note": "Worked out as on the way out.",
-          "ref": "Montgomerie 1868, 1 June 1866"
+          "ref": "Montgomerie 1868, 1 June 1866",
+          "coordSource": "geonames"
         },
         {
           "lon": 82.437,

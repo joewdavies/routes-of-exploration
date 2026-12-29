@@ -54,6 +54,12 @@
       "title": "Wikidata, coordinate locations (P625)",
       "url": "https://www.wikidata.org/",
       "licence": "CC0 1.0"
+    },
+    {
+      "id": "geonames",
+      "title": "GeoNames, place coordinates",
+      "url": "https://www.geonames.org/",
+      "licence": "CC BY 4.0"
     }
   ],
   "legs": [
@@ -1228,328 +1234,404 @@
           "coordSource": "wikidata"
         },
         {
-          "lon": 88.342,
-          "lat": 22.576,
+          "lon": 88.345,
+          "lat": 22.579,
           "basis": "river"
         },
         {
-          "lon": 88.366,
-          "lat": 22.699,
+          "lon": 88.313,
+          "lat": 22.55,
           "basis": "river"
         },
         {
-          "lon": 88.348,
-          "lat": 22.788,
+          "lon": 88.24,
+          "lat": 22.561,
           "basis": "river"
         },
         {
-          "lon": 88.398,
-          "lat": 22.897,
-          "basis": "river"
-        },
-        {
-          "lon": 88.418,
-          "lat": 22.987,
-          "basis": "river"
-        },
-        {
-          "lon": 88.448,
-          "lat": 23.021,
-          "basis": "river"
-        },
-        {
-          "lon": 88.44,
-          "lat": 23.028,
-          "basis": "river"
-        },
-        {
-          "lon": 88.495,
-          "lat": 23.049,
-          "basis": "river"
-        },
-        {
-          "lon": 88.468,
-          "lat": 23.063,
-          "basis": "river"
-        },
-        {
-          "lon": 88.496,
-          "lat": 23.107,
-          "basis": "river"
-        },
-        {
-          "lon": 88.447,
-          "lat": 23.142,
-          "basis": "river"
-        },
-        {
-          "lon": 88.468,
-          "lat": 23.193,
-          "basis": "river"
-        },
-        {
-          "lon": 88.457,
-          "lat": 23.212,
-          "basis": "river"
-        },
-        {
-          "lon": 88.392,
-          "lat": 23.216,
-          "basis": "river"
-        },
-        {
-          "lon": 88.348,
-          "lat": 23.27,
-          "basis": "river"
-        },
-        {
-          "lon": 88.341,
-          "lat": 23.334,
-          "basis": "river"
-        },
-        {
-          "lon": 88.367,
-          "lat": 23.346,
-          "basis": "river"
-        },
-        {
-          "lon": 88.379,
-          "lat": 23.391,
-          "basis": "river"
-        },
-        {
-          "lon": 88.376,
-          "lat": 23.414,
-          "basis": "river"
-        },
-        {
-          "lon": 88.341,
-          "lat": 23.438,
-          "basis": "river"
-        },
-        {
-          "lon": 88.368,
-          "lat": 23.512,
-          "basis": "river"
-        },
-        {
-          "lon": 88.352,
-          "lat": 23.535,
-          "basis": "river"
-        },
-        {
-          "lon": 88.295,
-          "lat": 23.536,
-          "basis": "river"
-        },
-        {
-          "lon": 88.283,
-          "lat": 23.549,
-          "basis": "river"
-        },
-        {
-          "lon": 88.321,
-          "lat": 23.574,
-          "basis": "river"
-        },
-        {
-          "lon": 88.325,
-          "lat": 23.61,
-          "basis": "river"
-        },
-        {
-          "lon": 88.264,
-          "lat": 23.577,
-          "basis": "river"
-        },
-        {
-          "lon": 88.236,
-          "lat": 23.638,
-          "basis": "river"
-        },
-        {
-          "lon": 88.219,
-          "lat": 23.607,
-          "basis": "river"
-        },
-        {
-          "lon": 88.148,
-          "lat": 23.634,
-          "basis": "river"
-        },
-        {
-          "lon": 88.16,
-          "lat": 23.7,
-          "basis": "river"
-        },
-        {
-          "lon": 88.208,
-          "lat": 23.761,
-          "basis": "river"
-        },
-        {
-          "lon": 88.228,
-          "lat": 23.756,
-          "basis": "river"
-        },
-        {
-          "lon": 88.238,
-          "lat": 23.775,
-          "basis": "river"
-        },
-        {
-          "lon": 88.199,
-          "lat": 23.973,
-          "basis": "river"
-        },
-        {
-          "lon": 88.229,
-          "lat": 23.988,
-          "basis": "river"
-        },
-        {
-          "lon": 88.195,
-          "lat": 24.001,
-          "basis": "river"
-        },
-        {
-          "lon": 88.257,
-          "lat": 24.141,
-          "basis": "river"
-        },
-        {
-          "lon": 88.253,
-          "lat": 24.271,
-          "basis": "river"
-        },
-        {
-          "lon": 88.229,
-          "lat": 24.289,
-          "basis": "river"
-        },
-        {
-          "lon": 88.252,
-          "lat": 24.312,
-          "basis": "river"
-        },
-        {
-          "lon": 88.156,
-          "lat": 24.372,
-          "basis": "river"
-        },
-        {
-          "lon": 88.15,
-          "lat": 24.406,
-          "basis": "river"
-        },
-        {
-          "lon": 88.126,
-          "lat": 24.399,
-          "basis": "river"
-        },
-        {
-          "lon": 88.113,
-          "lat": 24.409,
+          "lon": 88.239,
+          "lat": 22.525,
           "basis": "river"
         },
         {
           "lon": 88.119,
-          "lat": 24.447,
+          "lat": 22.466,
           "basis": "river"
         },
         {
-          "lon": 88.078,
-          "lat": 24.456,
+          "lon": 88.141,
+          "lat": 22.413,
           "basis": "river"
         },
         {
-          "lon": 88.05,
-          "lat": 24.505,
+          "lon": 88.094,
+          "lat": 22.367,
           "basis": "river"
         },
         {
-          "lon": 88.057,
-          "lat": 24.516,
-          "basis": "river"
-        },
-        {
-          "lon": 87.941,
-          "lat": 24.619,
-          "basis": "river"
-        },
-        {
-          "lon": 87.92,
-          "lat": 24.727,
-          "basis": "river"
-        },
-        {
-          "lon": 87.92,
-          "lat": 24.782,
-          "basis": "river"
-        },
-        {
-          "lon": 87.938,
-          "lat": 24.806,
-          "basis": "river"
-        },
-        {
-          "lon": 87.959,
-          "lat": 24.717,
-          "basis": "river"
-        },
-        {
-          "lon": 88.006,
-          "lat": 24.656,
+          "lon": 88.096,
+          "lat": 22.306,
           "basis": "river"
         },
         {
           "lon": 88.057,
-          "lat": 24.634,
+          "lat": 22.21,
           "basis": "river"
         },
         {
-          "lon": 88.085,
-          "lat": 24.594,
+          "lon": 88.169,
+          "lat": 22.177,
           "basis": "river"
         },
         {
-          "lon": 88.086,
-          "lat": 24.537,
+          "lon": 88.195,
+          "lat": 22.143,
           "basis": "river"
         },
         {
-          "lon": 88.133,
-          "lat": 24.482,
+          "lon": 88.203,
+          "lat": 22.092,
           "basis": "river"
         },
         {
-          "lon": 88.171,
-          "lat": 24.464,
+          "lon": 88.172,
+          "lat": 22.025,
           "basis": "river"
         },
         {
-          "lon": 88.225,
-          "lat": 24.461,
+          "lon": 88.072,
+          "lat": 21.901,
           "basis": "river"
         },
         {
-          "lon": 88.308,
-          "lat": 24.486,
+          "lon": 87.99,
+          "lat": 21.866,
+          "basis": "gazetteer",
+          "place": "Kedgeree (Khejuri)",
+          "ref": "chapter 12, 10 December: down the stream to the sea as far as Katcherie",
+          "coordSource": "geonames",
+          "date": "1847-12-10"
+        },
+        {
+          "lon": 88.117,
+          "lat": 21.918,
+          "basis": "gazetteer",
+          "place": "Mud Point",
+          "ref": "chapter 12, 11 December: rounded Mud Point and entered the Sundarbans",
+          "coordSource": "geonames",
+          "date": "1847-12-11"
+        },
+        {
+          "lon": 89.564,
+          "lat": 22.81,
+          "basis": "gazetteer",
+          "place": "Culna (Khulna)",
+          "ref": "chapter 12: through the Sundarbans as far as Culna",
+          "coordSource": "geonames",
+          "note": "The channels taken through the Sundarbans are not named, so the line across them is direct."
+        },
+        {
+          "lon": 89.572,
+          "lat": 22.818,
           "basis": "river"
         },
         {
-          "lon": 88.427,
-          "lat": 24.357,
+          "lon": 89.554,
+          "lat": 22.833,
           "basis": "river"
         },
         {
-          "lon": 88.483,
+          "lon": 89.572,
+          "lat": 22.887,
+          "basis": "river"
+        },
+        {
+          "lon": 89.573,
+          "lat": 22.954,
+          "basis": "river"
+        },
+        {
+          "lon": 89.556,
+          "lat": 22.962,
+          "basis": "river"
+        },
+        {
+          "lon": 89.554,
+          "lat": 22.991,
+          "basis": "river"
+        },
+        {
+          "lon": 89.565,
+          "lat": 23.013,
+          "basis": "river"
+        },
+        {
+          "lon": 89.537,
+          "lat": 23.033,
+          "basis": "river"
+        },
+        {
+          "lon": 89.539,
+          "lat": 23.072,
+          "basis": "river"
+        },
+        {
+          "lon": 89.497,
+          "lat": 23.108,
+          "basis": "river"
+        },
+        {
+          "lon": 89.526,
+          "lat": 23.142,
+          "basis": "river"
+        },
+        {
+          "lon": 89.501,
+          "lat": 23.17,
+          "basis": "river"
+        },
+        {
+          "lon": 89.527,
+          "lat": 23.188,
+          "basis": "river"
+        },
+        {
+          "lon": 89.509,
+          "lat": 23.218,
+          "basis": "river"
+        },
+        {
+          "lon": 89.531,
+          "lat": 23.239,
+          "basis": "river"
+        },
+        {
+          "lon": 89.478,
+          "lat": 23.294,
+          "basis": "river"
+        },
+        {
+          "lon": 89.499,
+          "lat": 23.34,
+          "basis": "river"
+        },
+        {
+          "lon": 89.517,
+          "lat": 23.338,
+          "basis": "river"
+        },
+        {
+          "lon": 89.524,
+          "lat": 23.378,
+          "basis": "river"
+        },
+        {
+          "lon": 89.49,
+          "lat": 23.42,
+          "basis": "river"
+        },
+        {
+          "lon": 89.496,
+          "lat": 23.462,
+          "basis": "river"
+        },
+        {
+          "lon": 89.458,
+          "lat": 23.471,
+          "basis": "river"
+        },
+        {
+          "lon": 89.471,
+          "lat": 23.474,
+          "basis": "river"
+        },
+        {
+          "lon": 89.466,
+          "lat": 23.488,
+          "basis": "river"
+        },
+        {
+          "lon": 89.437,
+          "lat": 23.486,
+          "basis": "river"
+        },
+        {
+          "lon": 89.439,
+          "lat": 23.511,
+          "basis": "river"
+        },
+        {
+          "lon": 89.464,
+          "lat": 23.529,
+          "basis": "river"
+        },
+        {
+          "lon": 89.455,
+          "lat": 23.541,
+          "basis": "river"
+        },
+        {
+          "lon": 89.416,
+          "lat": 23.54,
+          "basis": "river"
+        },
+        {
+          "lon": 89.415,
+          "lat": 23.573,
+          "basis": "river"
+        },
+        {
+          "lon": 89.357,
+          "lat": 23.62,
+          "basis": "river"
+        },
+        {
+          "lon": 89.308,
+          "lat": 23.61,
+          "basis": "river"
+        },
+        {
+          "lon": 89.294,
+          "lat": 23.637,
+          "basis": "river"
+        },
+        {
+          "lon": 89.256,
+          "lat": 23.64,
+          "basis": "river"
+        },
+        {
+          "lon": 89.25,
+          "lat": 23.681,
+          "basis": "river"
+        },
+        {
+          "lon": 89.234,
+          "lat": 23.686,
+          "basis": "river"
+        },
+        {
+          "lon": 89.204,
+          "lat": 23.668,
+          "basis": "river"
+        },
+        {
+          "lon": 89.166,
+          "lat": 23.698,
+          "basis": "river"
+        },
+        {
+          "lon": 89.197,
+          "lat": 23.713,
+          "basis": "river"
+        },
+        {
+          "lon": 89.219,
+          "lat": 23.748,
+          "basis": "river"
+        },
+        {
+          "lon": 89.197,
+          "lat": 23.827,
+          "basis": "river"
+        },
+        {
+          "lon": 89.218,
+          "lat": 23.846,
+          "basis": "river"
+        },
+        {
+          "lon": 89.209,
+          "lat": 23.853,
+          "basis": "river"
+        },
+        {
+          "lon": 89.234,
+          "lat": 23.855,
+          "basis": "river"
+        },
+        {
+          "lon": 89.242,
+          "lat": 23.861,
+          "basis": "gazetteer",
+          "place": "Commercolly (Kumarkhali)",
+          "ref": "chapter 12, 16 December: hove to near Commercolly",
+          "coordSource": "geonames",
+          "date": "1847-12-16"
+        },
+        {
+          "lon": 89.234,
+          "lat": 23.855,
+          "basis": "river"
+        },
+        {
+          "lon": 89.182,
+          "lat": 23.853,
+          "basis": "river"
+        },
+        {
+          "lon": 89.179,
+          "lat": 23.894,
+          "basis": "river"
+        },
+        {
+          "lon": 89.119,
+          "lat": 23.919,
+          "basis": "river"
+        },
+        {
+          "lon": 89.111,
+          "lat": 23.959,
+          "basis": "river"
+        },
+        {
+          "lon": 89.055,
+          "lat": 23.988,
+          "basis": "river"
+        },
+        {
+          "lon": 89.008,
+          "lat": 24.124,
+          "basis": "river"
+        },
+        {
+          "lon": 88.944,
+          "lat": 24.138,
+          "basis": "river"
+        },
+        {
+          "lon": 88.911,
+          "lat": 24.105,
+          "basis": "river"
+        },
+        {
+          "lon": 88.839,
+          "lat": 24.113,
+          "basis": "river"
+        },
+        {
+          "lon": 88.741,
+          "lat": 24.213,
+          "basis": "river"
+        },
+        {
+          "lon": 88.737,
+          "lat": 24.269,
+          "basis": "river"
+        },
+        {
+          "lon": 88.7,
+          "lat": 24.326,
+          "basis": "river"
+        },
+        {
+          "lon": 88.668,
+          "lat": 24.344,
+          "basis": "river"
+        },
+        {
+          "lon": 88.594,
           "lat": 24.353,
-          "basis": "river"
-        },
-        {
-          "lon": 88.516,
-          "lat": 24.367,
           "basis": "river"
         },
         {

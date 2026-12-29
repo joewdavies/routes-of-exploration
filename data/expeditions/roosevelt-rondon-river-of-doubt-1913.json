@@ -936,29 +936,33 @@
           "ref": "Through the Brazilian Wilderness, ch. VIII, 27 February"
         },
         {
-          "lon": -60.3,
+          "lon": -60.44,
           "lat": -11.733,
-          "basis": "logged",
+          "basis": "derived",
           "place": "Navaité rapids",
           "date": "1914-03-03",
-          "ref": "Through the Brazilian Wilderness, ch. VIII, first rapids, 11° 44′ S"
+          "ref": "Through the Brazilian Wilderness, ch. VIII, first rapids, 11° 44′ S",
+          "note": "Latitude printed in the book; longitude is that of the Roosevelt River at this latitude in OpenStreetMap.",
+          "coordSource": "osm"
         },
         {
-          "lon": -60.25,
+          "lon": -60.472,
           "lat": -11.033,
           "basis": "derived",
           "place": "Canoe-building camp",
-          "note": "New canoes were built about here; longitude is that of the start, which they were due north of.",
+          "note": "New canoes were built about here, on the Roosevelt River at the latitude printed in the book.",
           "ref": "Through the Brazilian Wilderness, ch. IX, 11° 2′ S",
-          "stop": true
+          "stop": true,
+          "coordSource": "osm"
         },
         {
-          "lon": -60.25,
+          "lon": -60.455,
           "lat": -10.967,
           "basis": "derived",
           "place": "Junction with the Cardozo",
-          "note": "Latitude 10° 58′ S as observed; longitude of the start, since the book says they were nearly north of it.",
-          "ref": "Through the Brazilian Wilderness, ch. IX"
+          "note": "Latitude printed in the book; longitude is that of the Roosevelt River at this latitude in OpenStreetMap.",
+          "ref": "Through the Brazilian Wilderness, ch. IX",
+          "coordSource": "osm"
         },
         {
           "lon": -60.599,
