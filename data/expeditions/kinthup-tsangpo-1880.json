@@ -46,6 +46,12 @@
       "title": "OpenStreetMap, place locations (Nominatim)",
       "url": "https://www.openstreetmap.org/copyright",
       "licence": "ODbL 1.0"
+    },
+    {
+      "id": "osm",
+      "title": "OpenStreetMap, course of the Lhasa river and the Yarlung Tsangpo (Overpass API)",
+      "url": "https://www.openstreetmap.org/copyright",
+      "licence": "ODbL 1.0"
     }
   ],
   "legs": [
@@ -113,6 +119,56 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 91.116,
+          "lat": 29.643,
+          "basis": "river"
+        },
+        {
+          "lon": 91.033,
+          "lat": 29.626,
+          "basis": "river"
+        },
+        {
+          "lon": 91.01,
+          "lat": 29.586,
+          "basis": "river"
+        },
+        {
+          "lon": 91.008,
+          "lat": 29.534,
+          "basis": "river"
+        },
+        {
+          "lon": 90.971,
+          "lat": 29.534,
+          "basis": "river"
+        },
+        {
+          "lon": 90.941,
+          "lat": 29.517,
+          "basis": "river"
+        },
+        {
+          "lon": 90.917,
+          "lat": 29.401,
+          "basis": "river"
+        },
+        {
+          "lon": 90.868,
+          "lat": 29.367,
+          "basis": "river"
+        },
+        {
+          "lon": 90.812,
+          "lat": 29.368,
+          "basis": "river"
+        },
+        {
+          "lon": 90.762,
+          "lat": 29.338,
+          "basis": "river"
+        },
+        {
           "lon": 90.741,
           "lat": 29.352,
           "basis": "gazetteer",
@@ -121,12 +177,132 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 90.762,
+          "lat": 29.339,
+          "basis": "river"
+        },
+        {
+          "lon": 90.757,
+          "lat": 29.296,
+          "basis": "river"
+        },
+        {
+          "lon": 90.773,
+          "lat": 29.276,
+          "basis": "river"
+        },
+        {
+          "lon": 90.849,
+          "lat": 29.283,
+          "basis": "river"
+        },
+        {
+          "lon": 90.897,
+          "lat": 29.318,
+          "basis": "river"
+        },
+        {
+          "lon": 90.952,
+          "lat": 29.296,
+          "basis": "river"
+        },
+        {
+          "lon": 90.993,
+          "lat": 29.322,
+          "basis": "river"
+        },
+        {
+          "lon": 91.036,
+          "lat": 29.296,
+          "basis": "river"
+        },
+        {
+          "lon": 91.11,
+          "lat": 29.325,
+          "basis": "river"
+        },
+        {
+          "lon": 91.126,
+          "lat": 29.312,
+          "basis": "river"
+        },
+        {
+          "lon": 91.179,
+          "lat": 29.322,
+          "basis": "river"
+        },
+        {
+          "lon": 91.194,
+          "lat": 29.287,
+          "basis": "river"
+        },
+        {
+          "lon": 91.233,
+          "lat": 29.275,
+          "basis": "river"
+        },
+        {
+          "lon": 91.368,
+          "lat": 29.293,
+          "basis": "river"
+        },
+        {
+          "lon": 91.403,
+          "lat": 29.279,
+          "basis": "river"
+        },
+        {
+          "lon": 91.448,
+          "lat": 29.286,
+          "basis": "river"
+        },
+        {
+          "lon": 91.48,
+          "lat": 29.268,
+          "basis": "river"
+        },
+        {
+          "lon": 91.511,
+          "lat": 29.279,
+          "basis": "river"
+        },
+        {
           "lon": 91.504,
           "lat": 29.326,
           "basis": "gazetteer",
           "place": "Samye",
           "ref": "Kinthup narrative (Records viii.2), para 1",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 91.511,
+          "lat": 29.279,
+          "basis": "river"
+        },
+        {
+          "lon": 91.532,
+          "lat": 29.271,
+          "basis": "river"
+        },
+        {
+          "lon": 91.586,
+          "lat": 29.293,
+          "basis": "river"
+        },
+        {
+          "lon": 91.62,
+          "lat": 29.264,
+          "basis": "river"
+        },
+        {
+          "lon": 91.741,
+          "lat": 29.259,
+          "basis": "river"
+        },
+        {
+          "lon": 91.792,
+          "lat": 29.27,
+          "basis": "river"
         },
         {
           "lon": 91.783,

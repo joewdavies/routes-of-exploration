@@ -82,6 +82,12 @@
       "title": "Wikidata, coordinate locations (P625)",
       "url": "https://www.wikidata.org/",
       "licence": "CC0 1.0"
+    },
+    {
+      "id": "osm",
+      "title": "OpenStreetMap, course of the Yangtze (Overpass API)",
+      "url": "https://www.openstreetmap.org/copyright",
+      "licence": "ODbL 1.0"
     }
   ],
   "legs": [
@@ -101,6 +107,156 @@
           "stop": true,
           "ref": "Qianwen ji, \"Xia Xiyang\"",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 118.727,
+          "lat": 32.101,
+          "basis": "river"
+        },
+        {
+          "lon": 118.872,
+          "lat": 32.179,
+          "basis": "river"
+        },
+        {
+          "lon": 119.01,
+          "lat": 32.181,
+          "basis": "river"
+        },
+        {
+          "lon": 119.087,
+          "lat": 32.243,
+          "basis": "river"
+        },
+        {
+          "lon": 119.169,
+          "lat": 32.242,
+          "basis": "river"
+        },
+        {
+          "lon": 119.303,
+          "lat": 32.192,
+          "basis": "river"
+        },
+        {
+          "lon": 119.356,
+          "lat": 32.206,
+          "basis": "river"
+        },
+        {
+          "lon": 119.431,
+          "lat": 32.261,
+          "basis": "river"
+        },
+        {
+          "lon": 119.474,
+          "lat": 32.267,
+          "basis": "river"
+        },
+        {
+          "lon": 119.546,
+          "lat": 32.231,
+          "basis": "river"
+        },
+        {
+          "lon": 119.557,
+          "lat": 32.195,
+          "basis": "river"
+        },
+        {
+          "lon": 119.611,
+          "lat": 32.19,
+          "basis": "river"
+        },
+        {
+          "lon": 119.665,
+          "lat": 32.212,
+          "basis": "river"
+        },
+        {
+          "lon": 119.737,
+          "lat": 32.314,
+          "basis": "river"
+        },
+        {
+          "lon": 119.794,
+          "lat": 32.32,
+          "basis": "river"
+        },
+        {
+          "lon": 119.867,
+          "lat": 32.265,
+          "basis": "river"
+        },
+        {
+          "lon": 119.945,
+          "lat": 32.034,
+          "basis": "river"
+        },
+        {
+          "lon": 120.021,
+          "lat": 31.97,
+          "basis": "river"
+        },
+        {
+          "lon": 120.149,
+          "lat": 31.939,
+          "basis": "river"
+        },
+        {
+          "lon": 120.251,
+          "lat": 31.938,
+          "basis": "river"
+        },
+        {
+          "lon": 120.43,
+          "lat": 32.034,
+          "basis": "river"
+        },
+        {
+          "lon": 120.474,
+          "lat": 32.04,
+          "basis": "river"
+        },
+        {
+          "lon": 120.627,
+          "lat": 31.999,
+          "basis": "river"
+        },
+        {
+          "lon": 120.796,
+          "lat": 31.997,
+          "basis": "river"
+        },
+        {
+          "lon": 120.829,
+          "lat": 31.97,
+          "basis": "river"
+        },
+        {
+          "lon": 120.926,
+          "lat": 31.8,
+          "basis": "river"
+        },
+        {
+          "lon": 120.948,
+          "lat": 31.783,
+          "basis": "river"
+        },
+        {
+          "lon": 121.022,
+          "lat": 31.779,
+          "basis": "river"
+        },
+        {
+          "lon": 121.114,
+          "lat": 31.75,
+          "basis": "river"
+        },
+        {
+          "lon": 121.347,
+          "lat": 31.57,
+          "basis": "river"
         },
         {
           "lon": 121.266,

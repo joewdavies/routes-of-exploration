@@ -86,7 +86,7 @@
     },
     {
       "id": "osm",
-      "title": "OpenStreetMap, place coordinates",
+      "title": "OpenStreetMap, place coordinates and river lines",
       "url": "https://www.openstreetmap.org/",
       "licence": "ODbL 1.0",
       "author": "OpenStreetMap contributors"
@@ -420,7 +420,7 @@
           "lat": -0.717,
           "basis": "gazetteer",
           "place": "Nazareth Bay, mouth of the Ogowe",
-          "date": "1895-06-06",
+          "date": "1895-06-05",
           "ref": "Kingsley, Travels in West Africa, chapter 4; placed at Port-Gentil",
           "coordSource": "wikidata"
         }
@@ -437,9 +437,119 @@
           "lat": -0.717,
           "basis": "gazetteer",
           "place": "Nazareth Bay",
-          "date": "1895-06-06",
+          "date": "1895-06-05",
           "ref": "Kingsley, Travels in West Africa, chapter 4",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 8.943,
+          "lat": -0.728,
+          "basis": "river"
+        },
+        {
+          "lon": 8.957,
+          "lat": -0.793,
+          "basis": "river"
+        },
+        {
+          "lon": 9.022,
+          "lat": -0.825,
+          "basis": "river"
+        },
+        {
+          "lon": 9.011,
+          "lat": -0.93,
+          "basis": "river"
+        },
+        {
+          "lon": 9.069,
+          "lat": -1.02,
+          "basis": "river"
+        },
+        {
+          "lon": 9.124,
+          "lat": -1.047,
+          "basis": "river"
+        },
+        {
+          "lon": 9.205,
+          "lat": -1.059,
+          "basis": "river"
+        },
+        {
+          "lon": 9.225,
+          "lat": -1.076,
+          "basis": "river"
+        },
+        {
+          "lon": 9.317,
+          "lat": -1.066,
+          "basis": "river"
+        },
+        {
+          "lon": 9.393,
+          "lat": -0.996,
+          "basis": "river"
+        },
+        {
+          "lon": 9.487,
+          "lat": -1.004,
+          "basis": "river"
+        },
+        {
+          "lon": 9.584,
+          "lat": -0.968,
+          "basis": "river"
+        },
+        {
+          "lon": 9.632,
+          "lat": -0.928,
+          "basis": "river"
+        },
+        {
+          "lon": 9.679,
+          "lat": -0.922,
+          "basis": "river"
+        },
+        {
+          "lon": 9.739,
+          "lat": -0.861,
+          "basis": "river"
+        },
+        {
+          "lon": 9.865,
+          "lat": -0.848,
+          "basis": "river"
+        },
+        {
+          "lon": 9.928,
+          "lat": -0.809,
+          "basis": "river"
+        },
+        {
+          "lon": 9.957,
+          "lat": -0.808,
+          "basis": "river"
+        },
+        {
+          "lon": 9.998,
+          "lat": -0.832,
+          "basis": "river"
+        },
+        {
+          "lon": 10.144,
+          "lat": -0.829,
+          "basis": "river"
+        },
+        {
+          "lon": 10.177,
+          "lat": -0.84,
+          "basis": "river"
+        },
+        {
+          "lon": 10.185,
+          "lat": -0.78,
+          "basis": "river"
         },
         {
           "lon": 10.232,
@@ -451,6 +561,46 @@
           "ref": "Kingsley, Travels in West Africa, chapter 4",
           "coordSource": "wikidata",
           "stop": true
+        },
+        {
+          "lon": 10.281,
+          "lat": -0.626,
+          "basis": "river"
+        },
+        {
+          "lon": 10.307,
+          "lat": -0.506,
+          "basis": "river"
+        },
+        {
+          "lon": 10.42,
+          "lat": -0.453,
+          "basis": "river"
+        },
+        {
+          "lon": 10.453,
+          "lat": -0.423,
+          "basis": "river"
+        },
+        {
+          "lon": 10.469,
+          "lat": -0.323,
+          "basis": "river"
+        },
+        {
+          "lon": 10.585,
+          "lat": -0.259,
+          "basis": "river"
+        },
+        {
+          "lon": 10.654,
+          "lat": -0.174,
+          "basis": "river"
+        },
+        {
+          "lon": 10.727,
+          "lat": -0.175,
+          "basis": "river"
         },
         {
           "lon": 10.737,
@@ -469,6 +619,51 @@
           "ref": "Kingsley, Travels in West Africa, chapters 4-5",
           "coordSource": "wikidata",
           "stop": true
+        },
+        {
+          "lon": 10.747,
+          "lat": -0.191,
+          "basis": "river"
+        },
+        {
+          "lon": 10.727,
+          "lat": -0.175,
+          "basis": "river"
+        },
+        {
+          "lon": 10.654,
+          "lat": -0.174,
+          "basis": "river"
+        },
+        {
+          "lon": 10.585,
+          "lat": -0.259,
+          "basis": "river"
+        },
+        {
+          "lon": 10.469,
+          "lat": -0.323,
+          "basis": "river"
+        },
+        {
+          "lon": 10.453,
+          "lat": -0.423,
+          "basis": "river"
+        },
+        {
+          "lon": 10.42,
+          "lat": -0.453,
+          "basis": "river"
+        },
+        {
+          "lon": 10.307,
+          "lat": -0.506,
+          "basis": "river"
+        },
+        {
+          "lon": 10.281,
+          "lat": -0.626,
+          "basis": "river"
         },
         {
           "lon": 10.232,

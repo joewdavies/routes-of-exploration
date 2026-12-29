@@ -52,6 +52,12 @@
       "title": "Wikidata, coordinate locations (P625)",
       "url": "https://www.wikidata.org/",
       "licence": "CC0 1.0"
+    },
+    {
+      "id": "naturalearth-rivers",
+      "title": "Natural Earth, river lines 1:10m",
+      "url": "https://www.naturalearthdata.com/",
+      "licence": "Public domain"
     }
   ],
   "legs": [
@@ -1305,55 +1311,15 @@
           "basis": "river"
         },
         {
-          "lon": -59.896,
-          "lat": -3.185,
-          "basis": "river"
-        },
-        {
           "lon": -59.905,
           "lat": -3.127,
-          "basis": "river"
-        },
-        {
-          "lon": -59.969,
-          "lat": -3.168,
-          "basis": "river"
-        },
-        {
-          "lon": -60.03,
-          "lat": -3.16,
-          "basis": "river"
-        },
-        {
-          "lon": -60.022,
-          "lat": -3.119,
           "basis": "gazetteer",
           "place": "Mouth of the Rio Negro",
           "date": "1542-06-03",
           "note": "Passed a great river of black water.",
           "ref": "Markham 1859, p. 31; identified by modern writers",
-          "coordSource": "wikidata",
+          "coordSource": "naturalearth-rivers",
           "stop": true
-        },
-        {
-          "lon": -60.03,
-          "lat": -3.16,
-          "basis": "river"
-        },
-        {
-          "lon": -59.969,
-          "lat": -3.168,
-          "basis": "river"
-        },
-        {
-          "lon": -59.906,
-          "lat": -3.131,
-          "basis": "river"
-        },
-        {
-          "lon": -59.888,
-          "lat": -3.099,
-          "basis": "river"
         },
         {
           "lon": -59.806,

@@ -62,7 +62,7 @@
     },
     {
       "id": "osm",
-      "title": "OpenStreetMap place data, searched through Nominatim",
+      "title": "OpenStreetMap, place coordinates and river lines",
       "url": "https://www.openstreetmap.org/copyright",
       "licence": "ODbL 1.0"
     },
@@ -1159,6 +1159,141 @@
           "ref": "Personal Narrative, vol. 2",
           "coordSource": "wikidata",
           "date": "1800-04-26"
+        },
+        {
+          "lon": -67.708,
+          "lat": 4.045,
+          "basis": "river"
+        },
+        {
+          "lon": -67.69,
+          "lat": 3.932,
+          "basis": "river"
+        },
+        {
+          "lon": -67.645,
+          "lat": 3.852,
+          "basis": "river"
+        },
+        {
+          "lon": -67.635,
+          "lat": 3.783,
+          "basis": "river"
+        },
+        {
+          "lon": -67.603,
+          "lat": 3.752,
+          "basis": "river"
+        },
+        {
+          "lon": -67.54,
+          "lat": 3.756,
+          "basis": "river"
+        },
+        {
+          "lon": -67.519,
+          "lat": 3.775,
+          "basis": "river"
+        },
+        {
+          "lon": -67.501,
+          "lat": 3.767,
+          "basis": "river"
+        },
+        {
+          "lon": -67.479,
+          "lat": 3.705,
+          "basis": "river"
+        },
+        {
+          "lon": -67.448,
+          "lat": 3.676,
+          "basis": "river"
+        },
+        {
+          "lon": -67.444,
+          "lat": 3.587,
+          "basis": "river"
+        },
+        {
+          "lon": -67.412,
+          "lat": 3.539,
+          "basis": "river"
+        },
+        {
+          "lon": -67.401,
+          "lat": 3.48,
+          "basis": "river"
+        },
+        {
+          "lon": -67.339,
+          "lat": 3.451,
+          "basis": "river"
+        },
+        {
+          "lon": -67.313,
+          "lat": 3.395,
+          "basis": "river"
+        },
+        {
+          "lon": -67.334,
+          "lat": 3.335,
+          "basis": "river"
+        },
+        {
+          "lon": -67.382,
+          "lat": 3.292,
+          "basis": "river"
+        },
+        {
+          "lon": -67.387,
+          "lat": 3.231,
+          "basis": "river"
+        },
+        {
+          "lon": -67.375,
+          "lat": 3.209,
+          "basis": "river"
+        },
+        {
+          "lon": -67.388,
+          "lat": 3.195,
+          "basis": "river"
+        },
+        {
+          "lon": -67.395,
+          "lat": 3.083,
+          "basis": "river"
+        },
+        {
+          "lon": -67.433,
+          "lat": 3.055,
+          "basis": "river"
+        },
+        {
+          "lon": -67.436,
+          "lat": 3.027,
+          "basis": "river"
+        },
+        {
+          "lon": -67.464,
+          "lat": 3.006,
+          "basis": "river"
+        },
+        {
+          "lon": -67.449,
+          "lat": 2.97,
+          "basis": "river"
+        },
+        {
+          "lon": -67.458,
+          "lat": 2.957,
+          "basis": "river"
+        },
+        {
+          "lon": -67.426,
+          "lat": 2.934,
+          "basis": "river"
         },
         {
           "lon": -67.435,

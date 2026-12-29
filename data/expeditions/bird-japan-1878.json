@@ -55,6 +55,12 @@
       "title": "Wikidata, coordinate locations (P625)",
       "url": "https://www.wikidata.org/",
       "licence": "CC0 1.0"
+    },
+    {
+      "id": "osm",
+      "title": "OpenStreetMap, course of the Agano river (Overpass API)",
+      "url": "https://www.openstreetmap.org/copyright",
+      "licence": "ODbL 1.0"
     }
   ],
   "legs": [
@@ -152,6 +158,71 @@
           "date": "1878-07-04",
           "ref": "Letter XV, 4 July",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 139.464,
+          "lat": 37.685,
+          "basis": "river"
+        },
+        {
+          "lon": 139.399,
+          "lat": 37.703,
+          "basis": "river"
+        },
+        {
+          "lon": 139.38,
+          "lat": 37.686,
+          "basis": "river"
+        },
+        {
+          "lon": 139.38,
+          "lat": 37.721,
+          "basis": "river"
+        },
+        {
+          "lon": 139.364,
+          "lat": 37.712,
+          "basis": "river"
+        },
+        {
+          "lon": 139.32,
+          "lat": 37.743,
+          "basis": "river"
+        },
+        {
+          "lon": 139.232,
+          "lat": 37.746,
+          "basis": "river"
+        },
+        {
+          "lon": 139.179,
+          "lat": 37.786,
+          "basis": "river"
+        },
+        {
+          "lon": 139.177,
+          "lat": 37.804,
+          "basis": "river"
+        },
+        {
+          "lon": 139.152,
+          "lat": 37.813,
+          "basis": "river"
+        },
+        {
+          "lon": 139.153,
+          "lat": 37.847,
+          "basis": "river"
+        },
+        {
+          "lon": 139.175,
+          "lat": 37.868,
+          "basis": "river"
+        },
+        {
+          "lon": 139.133,
+          "lat": 37.951,
+          "basis": "river"
         },
         {
           "lon": 139.036,

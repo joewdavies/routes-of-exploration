@@ -48,6 +48,12 @@
       "title": "Wikidata, coordinate locations (P625)",
       "url": "https://www.wikidata.org/",
       "licence": "CC0 1.0"
+    },
+    {
+      "id": "osm",
+      "title": "OpenStreetMap, course of the Fox river (Overpass API)",
+      "url": "https://www.openstreetmap.org/copyright",
+      "licence": "ODbL 1.0"
     }
   ],
   "legs": [
@@ -87,6 +93,91 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": -88.065,
+          "lat": 44.449,
+          "basis": "river"
+        },
+        {
+          "lon": -88.154,
+          "lat": 44.336,
+          "basis": "river"
+        },
+        {
+          "lon": -88.219,
+          "lat": 44.311,
+          "basis": "river"
+        },
+        {
+          "lon": -88.251,
+          "lat": 44.278,
+          "basis": "river"
+        },
+        {
+          "lon": -88.358,
+          "lat": 44.277,
+          "basis": "river"
+        },
+        {
+          "lon": -88.447,
+          "lat": 44.241,
+          "basis": "river"
+        },
+        {
+          "lon": -88.469,
+          "lat": 44.2,
+          "basis": "river"
+        },
+        {
+          "lon": -88.456,
+          "lat": 44.187,
+          "basis": "river"
+        },
+        {
+          "lon": -88.567,
+          "lat": 44.039,
+          "basis": "river"
+        },
+        {
+          "lon": -88.682,
+          "lat": 44.078,
+          "basis": "river"
+        },
+        {
+          "lon": -88.715,
+          "lat": 44.07,
+          "basis": "river"
+        },
+        {
+          "lon": -88.732,
+          "lat": 44.042,
+          "basis": "river"
+        },
+        {
+          "lon": -88.828,
+          "lat": 44.025,
+          "basis": "river"
+        },
+        {
+          "lon": -88.872,
+          "lat": 43.994,
+          "basis": "river"
+        },
+        {
+          "lon": -88.895,
+          "lat": 44.001,
+          "basis": "river"
+        },
+        {
+          "lon": -88.916,
+          "lat": 43.985,
+          "basis": "river"
+        },
+        {
+          "lon": -88.949,
+          "lat": 43.987,
+          "basis": "river"
+        },
+        {
           "lon": -88.949,
           "lat": 43.97,
           "basis": "gazetteer",
@@ -96,6 +187,106 @@
           "ref": "Marquette's narrative in Shea (1852), 7 June; site approximate",
           "coordSource": "wikidata",
           "stop": true
+        },
+        {
+          "lon": -88.964,
+          "lat": 43.948,
+          "basis": "river"
+        },
+        {
+          "lon": -88.99,
+          "lat": 43.956,
+          "basis": "river"
+        },
+        {
+          "lon": -89.022,
+          "lat": 43.94,
+          "basis": "river"
+        },
+        {
+          "lon": -89.046,
+          "lat": 43.908,
+          "basis": "river"
+        },
+        {
+          "lon": -89.117,
+          "lat": 43.893,
+          "basis": "river"
+        },
+        {
+          "lon": -89.137,
+          "lat": 43.827,
+          "basis": "river"
+        },
+        {
+          "lon": -89.193,
+          "lat": 43.828,
+          "basis": "river"
+        },
+        {
+          "lon": -89.193,
+          "lat": 43.806,
+          "basis": "river"
+        },
+        {
+          "lon": -89.157,
+          "lat": 43.814,
+          "basis": "river"
+        },
+        {
+          "lon": -89.13,
+          "lat": 43.798,
+          "basis": "river"
+        },
+        {
+          "lon": -89.104,
+          "lat": 43.764,
+          "basis": "river"
+        },
+        {
+          "lon": -89.116,
+          "lat": 43.756,
+          "basis": "river"
+        },
+        {
+          "lon": -89.25,
+          "lat": 43.74,
+          "basis": "river"
+        },
+        {
+          "lon": -89.314,
+          "lat": 43.786,
+          "basis": "river"
+        },
+        {
+          "lon": -89.344,
+          "lat": 43.788,
+          "basis": "river"
+        },
+        {
+          "lon": -89.471,
+          "lat": 43.753,
+          "basis": "river"
+        },
+        {
+          "lon": -89.468,
+          "lat": 43.723,
+          "basis": "river"
+        },
+        {
+          "lon": -89.395,
+          "lat": 43.678,
+          "basis": "river"
+        },
+        {
+          "lon": -89.434,
+          "lat": 43.615,
+          "basis": "river"
+        },
+        {
+          "lon": -89.436,
+          "lat": 43.557,
+          "basis": "river"
         },
         {
           "lon": -89.467,

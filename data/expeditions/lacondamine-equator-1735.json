@@ -82,6 +82,18 @@
       "title": "Wikidata, coordinate locations (P625)",
       "url": "https://www.wikidata.org/",
       "licence": "CC0 1.0"
+    },
+    {
+      "id": "geonames",
+      "title": "GeoNames, place positions",
+      "url": "https://www.geonames.org/",
+      "licence": "CC BY 4.0"
+    },
+    {
+      "id": "naturalearth-rivers",
+      "title": "Natural Earth, river lines 1:10m",
+      "url": "https://www.naturalearthdata.com/",
+      "licence": "Public domain"
     }
   ],
   "legs": [
@@ -2726,6 +2738,36 @@
           "date": "1743-09",
           "ref": "La Condamine, Relation abrégée (1745), the fort of Curupa",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": -50.577,
+          "lat": -1.717,
+          "basis": "gazetteer",
+          "place": "Tagipuru channel",
+          "ref": "La Condamine, Journal du voyage (1751), p. 195",
+          "source": "journal",
+          "coordSource": "geonames",
+          "note": "La Condamine says he went from Curupa through the winding Tagipuru channel into the river of Pará. The point is GeoNames’ Furo Tajapuru."
+        },
+        {
+          "lon": -50.45,
+          "lat": -1.76,
+          "basis": "shaping"
+        },
+        {
+          "lon": -49.795,
+          "lat": -1.85,
+          "basis": "shaping"
+        },
+        {
+          "lon": -49.2,
+          "lat": -1.72,
+          "basis": "shaping"
+        },
+        {
+          "lon": -48.75,
+          "lat": -1.5,
+          "basis": "shaping"
         },
         {
           "lon": -48.504,

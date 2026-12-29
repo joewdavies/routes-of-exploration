@@ -49,6 +49,12 @@
       "title": "Wikidata, coordinate locations (P625)",
       "url": "https://www.wikidata.org/",
       "licence": "CC0 1.0"
+    },
+    {
+      "id": "osm",
+      "title": "OpenStreetMap, course of the St Lawrence (Overpass API)",
+      "url": "https://www.openstreetmap.org/copyright",
+      "licence": "ODbL 1.0"
     }
   ],
   "legs": [
@@ -325,28 +331,33 @@
           "coordSource": "wikidata"
         },
         {
-          "lon": -71.536,
-          "lat": 46.866,
+          "lon": -71.196,
+          "lat": 46.81,
           "basis": "river"
         },
         {
-          "lon": -71.618,
-          "lat": 46.845,
+          "lon": -71.281,
+          "lat": 46.747,
           "basis": "river"
         },
         {
-          "lon": -71.694,
-          "lat": 46.774,
+          "lon": -71.529,
+          "lat": 46.699,
           "basis": "river"
         },
         {
-          "lon": -71.7,
-          "lat": 46.732,
+          "lon": -71.671,
+          "lat": 46.653,
           "basis": "river"
         },
         {
-          "lon": -71.749,
-          "lat": 46.687,
+          "lon": -71.787,
+          "lat": 46.652,
+          "basis": "river"
+        },
+        {
+          "lon": -71.836,
+          "lat": 46.676,
           "basis": "river"
         },
         {
@@ -359,6 +370,51 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": -71.836,
+          "lat": 46.676,
+          "basis": "river"
+        },
+        {
+          "lon": -71.885,
+          "lat": 46.669,
+          "basis": "river"
+        },
+        {
+          "lon": -72.034,
+          "lat": 46.573,
+          "basis": "river"
+        },
+        {
+          "lon": -72.167,
+          "lat": 46.553,
+          "basis": "river"
+        },
+        {
+          "lon": -72.224,
+          "lat": 46.504,
+          "basis": "river"
+        },
+        {
+          "lon": -72.252,
+          "lat": 46.439,
+          "basis": "river"
+        },
+        {
+          "lon": -72.453,
+          "lat": 46.383,
+          "basis": "river"
+        },
+        {
+          "lon": -72.584,
+          "lat": 46.293,
+          "basis": "river"
+        },
+        {
+          "lon": -72.838,
+          "lat": 46.187,
+          "basis": "river"
+        },
+        {
           "lon": -72.832,
           "lat": 46.204,
           "basis": "gazetteer",
@@ -368,58 +424,38 @@
           "coordSource": "wikidata"
         },
         {
-          "lon": -72.991,
-          "lat": 46.177,
+          "lon": -72.838,
+          "lat": 46.187,
           "basis": "river"
         },
         {
-          "lon": -73.108,
-          "lat": 46.154,
+          "lon": -72.925,
+          "lat": 46.15,
           "basis": "river"
         },
         {
-          "lon": -73.17,
-          "lat": 46.094,
+          "lon": -73.042,
+          "lat": 46.066,
           "basis": "river"
         },
         {
-          "lon": -73.179,
-          "lat": 46.053,
+          "lon": -73.152,
+          "lat": 46.048,
           "basis": "river"
         },
         {
-          "lon": -73.128,
-          "lat": 46.039,
+          "lon": -73.279,
+          "lat": 45.844,
           "basis": "river"
         },
         {
-          "lon": -73.15,
-          "lat": 45.989,
+          "lon": -73.441,
+          "lat": 45.708,
           "basis": "river"
         },
         {
-          "lon": -73.153,
-          "lat": 45.855,
-          "basis": "river"
-        },
-        {
-          "lon": -73.202,
-          "lat": 45.737,
-          "basis": "river"
-        },
-        {
-          "lon": -73.195,
-          "lat": 45.624,
-          "basis": "river"
-        },
-        {
-          "lon": -73.221,
-          "lat": 45.547,
-          "basis": "river"
-        },
-        {
-          "lon": -73.269,
-          "lat": 45.491,
+          "lon": -73.542,
+          "lat": 45.511,
           "basis": "river"
         },
         {
@@ -432,6 +468,96 @@
           "ref": "Second voyage, Baxter 1906: 2 October",
           "coordSource": "wikidata",
           "stop": true
+        },
+        {
+          "lon": -73.542,
+          "lat": 45.511,
+          "basis": "river"
+        },
+        {
+          "lon": -73.441,
+          "lat": 45.708,
+          "basis": "river"
+        },
+        {
+          "lon": -73.279,
+          "lat": 45.844,
+          "basis": "river"
+        },
+        {
+          "lon": -73.152,
+          "lat": 46.048,
+          "basis": "river"
+        },
+        {
+          "lon": -73.027,
+          "lat": 46.072,
+          "basis": "river"
+        },
+        {
+          "lon": -72.925,
+          "lat": 46.15,
+          "basis": "river"
+        },
+        {
+          "lon": -72.584,
+          "lat": 46.293,
+          "basis": "river"
+        },
+        {
+          "lon": -72.453,
+          "lat": 46.383,
+          "basis": "river"
+        },
+        {
+          "lon": -72.252,
+          "lat": 46.439,
+          "basis": "river"
+        },
+        {
+          "lon": -72.224,
+          "lat": 46.504,
+          "basis": "river"
+        },
+        {
+          "lon": -72.167,
+          "lat": 46.553,
+          "basis": "river"
+        },
+        {
+          "lon": -72.034,
+          "lat": 46.573,
+          "basis": "river"
+        },
+        {
+          "lon": -71.865,
+          "lat": 46.678,
+          "basis": "river"
+        },
+        {
+          "lon": -71.787,
+          "lat": 46.652,
+          "basis": "river"
+        },
+        {
+          "lon": -71.671,
+          "lat": 46.653,
+          "basis": "river"
+        },
+        {
+          "lon": -71.529,
+          "lat": 46.699,
+          "basis": "river"
+        },
+        {
+          "lon": -71.281,
+          "lat": 46.747,
+          "basis": "river"
+        },
+        {
+          "lon": -71.196,
+          "lat": 46.81,
+          "basis": "river"
         },
         {
           "lon": -71.224,

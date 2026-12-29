@@ -44,6 +44,12 @@
       "title": "OpenStreetMap, place locations (Nominatim)",
       "url": "https://www.openstreetmap.org/copyright",
       "licence": "ODbL 1.0"
+    },
+    {
+      "id": "osm",
+      "title": "OpenStreetMap, course of the Nile (Overpass API)",
+      "url": "https://www.openstreetmap.org/copyright",
+      "licence": "ODbL 1.0"
     }
   ],
   "legs": [
@@ -391,6 +397,146 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 31.22,
+          "lat": 30.018,
+          "basis": "river"
+        },
+        {
+          "lon": 31.235,
+          "lat": 29.966,
+          "basis": "river"
+        },
+        {
+          "lon": 31.271,
+          "lat": 29.942,
+          "basis": "river"
+        },
+        {
+          "lon": 31.283,
+          "lat": 29.913,
+          "basis": "river"
+        },
+        {
+          "lon": 31.296,
+          "lat": 29.801,
+          "basis": "river"
+        },
+        {
+          "lon": 31.265,
+          "lat": 29.718,
+          "basis": "river"
+        },
+        {
+          "lon": 31.3,
+          "lat": 29.669,
+          "basis": "river"
+        },
+        {
+          "lon": 31.27,
+          "lat": 29.627,
+          "basis": "river"
+        },
+        {
+          "lon": 31.28,
+          "lat": 29.543,
+          "basis": "river"
+        },
+        {
+          "lon": 31.236,
+          "lat": 29.459,
+          "basis": "river"
+        },
+        {
+          "lon": 31.21,
+          "lat": 29.442,
+          "basis": "river"
+        },
+        {
+          "lon": 31.231,
+          "lat": 29.39,
+          "basis": "river"
+        },
+        {
+          "lon": 31.213,
+          "lat": 29.339,
+          "basis": "river"
+        },
+        {
+          "lon": 31.226,
+          "lat": 29.245,
+          "basis": "river"
+        },
+        {
+          "lon": 31.132,
+          "lat": 29.082,
+          "basis": "river"
+        },
+        {
+          "lon": 31.049,
+          "lat": 29.018,
+          "basis": "river"
+        },
+        {
+          "lon": 30.993,
+          "lat": 28.907,
+          "basis": "river"
+        },
+        {
+          "lon": 30.926,
+          "lat": 28.875,
+          "basis": "river"
+        },
+        {
+          "lon": 30.892,
+          "lat": 28.708,
+          "basis": "river"
+        },
+        {
+          "lon": 30.844,
+          "lat": 28.636,
+          "basis": "river"
+        },
+        {
+          "lon": 30.821,
+          "lat": 28.508,
+          "basis": "river"
+        },
+        {
+          "lon": 30.847,
+          "lat": 28.469,
+          "basis": "river"
+        },
+        {
+          "lon": 30.844,
+          "lat": 28.445,
+          "basis": "river"
+        },
+        {
+          "lon": 30.771,
+          "lat": 28.372,
+          "basis": "river"
+        },
+        {
+          "lon": 30.739,
+          "lat": 28.301,
+          "basis": "river"
+        },
+        {
+          "lon": 30.762,
+          "lat": 28.21,
+          "basis": "river"
+        },
+        {
+          "lon": 30.74,
+          "lat": 28.163,
+          "basis": "river"
+        },
+        {
+          "lon": 30.769,
+          "lat": 28.09,
+          "basis": "river"
+        },
+        {
           "lon": 30.75,
           "lat": 28.083,
           "basis": "gazetteer",
@@ -398,6 +544,131 @@
           "date": "1183-05-08",
           "ref": "Rihla, Muharram 579",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 30.769,
+          "lat": 28.09,
+          "basis": "river"
+        },
+        {
+          "lon": 30.832,
+          "lat": 28.038,
+          "basis": "river"
+        },
+        {
+          "lon": 30.867,
+          "lat": 27.965,
+          "basis": "river"
+        },
+        {
+          "lon": 30.833,
+          "lat": 27.875,
+          "basis": "river"
+        },
+        {
+          "lon": 30.83,
+          "lat": 27.819,
+          "basis": "river"
+        },
+        {
+          "lon": 30.896,
+          "lat": 27.784,
+          "basis": "river"
+        },
+        {
+          "lon": 30.865,
+          "lat": 27.734,
+          "basis": "river"
+        },
+        {
+          "lon": 30.897,
+          "lat": 27.67,
+          "basis": "river"
+        },
+        {
+          "lon": 30.861,
+          "lat": 27.627,
+          "basis": "river"
+        },
+        {
+          "lon": 30.846,
+          "lat": 27.563,
+          "basis": "river"
+        },
+        {
+          "lon": 30.868,
+          "lat": 27.506,
+          "basis": "river"
+        },
+        {
+          "lon": 30.848,
+          "lat": 27.457,
+          "basis": "river"
+        },
+        {
+          "lon": 30.875,
+          "lat": 27.417,
+          "basis": "river"
+        },
+        {
+          "lon": 30.914,
+          "lat": 27.405,
+          "basis": "river"
+        },
+        {
+          "lon": 30.929,
+          "lat": 27.381,
+          "basis": "river"
+        },
+        {
+          "lon": 30.975,
+          "lat": 27.37,
+          "basis": "river"
+        },
+        {
+          "lon": 30.959,
+          "lat": 27.343,
+          "basis": "river"
+        },
+        {
+          "lon": 31.0,
+          "lat": 27.326,
+          "basis": "river"
+        },
+        {
+          "lon": 31.017,
+          "lat": 27.286,
+          "basis": "river"
+        },
+        {
+          "lon": 31.038,
+          "lat": 27.273,
+          "basis": "river"
+        },
+        {
+          "lon": 31.097,
+          "lat": 27.275,
+          "basis": "river"
+        },
+        {
+          "lon": 31.125,
+          "lat": 27.258,
+          "basis": "river"
+        },
+        {
+          "lon": 31.124,
+          "lat": 27.208,
+          "basis": "river"
+        },
+        {
+          "lon": 31.162,
+          "lat": 27.218,
+          "basis": "river"
+        },
+        {
+          "lon": 31.193,
+          "lat": 27.192,
+          "basis": "river"
         },
         {
           "lon": 31.171,
@@ -408,12 +679,177 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 31.193,
+          "lat": 27.192,
+          "basis": "river"
+        },
+        {
+          "lon": 31.207,
+          "lat": 27.177,
+          "basis": "river"
+        },
+        {
+          "lon": 31.301,
+          "lat": 27.156,
+          "basis": "river"
+        },
+        {
+          "lon": 31.318,
+          "lat": 27.116,
+          "basis": "river"
+        },
+        {
+          "lon": 31.319,
+          "lat": 27.055,
+          "basis": "river"
+        },
+        {
+          "lon": 31.394,
+          "lat": 26.969,
+          "basis": "river"
+        },
+        {
+          "lon": 31.478,
+          "lat": 26.914,
+          "basis": "river"
+        },
+        {
+          "lon": 31.526,
+          "lat": 26.815,
+          "basis": "river"
+        },
+        {
+          "lon": 31.524,
+          "lat": 26.783,
+          "basis": "river"
+        },
+        {
+          "lon": 31.596,
+          "lat": 26.727,
+          "basis": "river"
+        },
+        {
+          "lon": 31.647,
+          "lat": 26.646,
+          "basis": "river"
+        },
+        {
+          "lon": 31.707,
+          "lat": 26.634,
+          "basis": "river"
+        },
+        {
+          "lon": 31.706,
+          "lat": 26.544,
+          "basis": "river"
+        },
+        {
           "lon": 31.746,
           "lat": 26.564,
           "basis": "gazetteer",
           "place": "Akhmim",
           "ref": "Rihla, Muharram 579",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 31.798,
+          "lat": 26.562,
+          "basis": "river"
+        },
+        {
+          "lon": 31.815,
+          "lat": 26.514,
+          "basis": "river"
+        },
+        {
+          "lon": 31.81,
+          "lat": 26.44,
+          "basis": "river"
+        },
+        {
+          "lon": 31.926,
+          "lat": 26.329,
+          "basis": "river"
+        },
+        {
+          "lon": 31.996,
+          "lat": 26.29,
+          "basis": "river"
+        },
+        {
+          "lon": 32.021,
+          "lat": 26.177,
+          "basis": "river"
+        },
+        {
+          "lon": 32.123,
+          "lat": 26.204,
+          "basis": "river"
+        },
+        {
+          "lon": 32.149,
+          "lat": 26.141,
+          "basis": "river"
+        },
+        {
+          "lon": 32.247,
+          "lat": 26.09,
+          "basis": "river"
+        },
+        {
+          "lon": 32.248,
+          "lat": 26.049,
+          "basis": "river"
+        },
+        {
+          "lon": 32.264,
+          "lat": 26.028,
+          "basis": "river"
+        },
+        {
+          "lon": 32.305,
+          "lat": 26.031,
+          "basis": "river"
+        },
+        {
+          "lon": 32.316,
+          "lat": 26.08,
+          "basis": "river"
+        },
+        {
+          "lon": 32.369,
+          "lat": 26.066,
+          "basis": "river"
+        },
+        {
+          "lon": 32.435,
+          "lat": 26.112,
+          "basis": "river"
+        },
+        {
+          "lon": 32.59,
+          "lat": 26.126,
+          "basis": "river"
+        },
+        {
+          "lon": 32.633,
+          "lat": 26.179,
+          "basis": "river"
+        },
+        {
+          "lon": 32.736,
+          "lat": 26.134,
+          "basis": "river"
+        },
+        {
+          "lon": 32.761,
+          "lat": 26.105,
+          "basis": "river"
+        },
+        {
+          "lon": 32.787,
+          "lat": 25.989,
+          "basis": "river"
         },
         {
           "lon": 32.75,

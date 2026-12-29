@@ -37,7 +37,7 @@
   "sources": [
     {
       "id": "osm",
-      "title": "OpenStreetMap, place coordinates",
+      "title": "OpenStreetMap, place coordinates and river lines",
       "url": "https://www.openstreetmap.org/",
       "licence": "ODbL 1.0",
       "author": "OpenStreetMap contributors"
@@ -989,6 +989,46 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 113.93,
+          "lat": 22.35,
+          "basis": "shaping"
+        },
+        {
+          "lon": 113.8,
+          "lat": 22.48,
+          "basis": "shaping"
+        },
+        {
+          "lon": 113.62,
+          "lat": 22.79,
+          "basis": "shaping"
+        },
+        {
+          "lon": 113.559,
+          "lat": 22.911,
+          "basis": "river"
+        },
+        {
+          "lon": 113.507,
+          "lat": 23.045,
+          "basis": "river"
+        },
+        {
+          "lon": 113.481,
+          "lat": 23.082,
+          "basis": "river"
+        },
+        {
+          "lon": 113.397,
+          "lat": 23.108,
+          "basis": "river"
+        },
+        {
+          "lon": 113.263,
+          "lat": 23.116,
+          "basis": "river"
+        },
+        {
           "lon": 113.26,
           "lat": 23.13,
           "basis": "gazetteer",
@@ -998,6 +1038,46 @@
           "ref": "chapter 8, 13 July to 20 August",
           "coordSource": "wikidata",
           "stop": true
+        },
+        {
+          "lon": 113.263,
+          "lat": 23.116,
+          "basis": "river"
+        },
+        {
+          "lon": 113.397,
+          "lat": 23.108,
+          "basis": "river"
+        },
+        {
+          "lon": 113.481,
+          "lat": 23.082,
+          "basis": "river"
+        },
+        {
+          "lon": 113.507,
+          "lat": 23.045,
+          "basis": "river"
+        },
+        {
+          "lon": 113.559,
+          "lat": 22.911,
+          "basis": "river"
+        },
+        {
+          "lon": 113.62,
+          "lat": 22.79,
+          "basis": "shaping"
+        },
+        {
+          "lon": 113.8,
+          "lat": 22.48,
+          "basis": "shaping"
+        },
+        {
+          "lon": 113.93,
+          "lat": 22.35,
+          "basis": "shaping"
         },
         {
           "lon": 114.159,

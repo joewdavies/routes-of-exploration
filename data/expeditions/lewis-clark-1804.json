@@ -73,6 +73,18 @@
       "title": "Wikipedia, used to check modern names (Sacagawea, Drouillard, Salish, site identifications)",
       "url": "https://en.wikipedia.org/wiki/Lewis_and_Clark_Expedition",
       "licence": "CC BY-SA 4.0 (facts only)"
+    },
+    {
+      "id": "naturalearth-rivers",
+      "title": "Natural Earth, river lines 1:10m",
+      "url": "https://www.naturalearthdata.com/",
+      "licence": "Public domain"
+    },
+    {
+      "id": "osm",
+      "title": "OpenStreetMap, course of the Columbia river (Overpass API)",
+      "url": "https://www.openstreetmap.org/copyright",
+      "licence": "ODbL 1.0"
     }
   ],
   "legs": [
@@ -1629,76 +1641,12 @@
         {
           "lon": -102.254,
           "lat": 47.623,
-          "basis": "river"
-        },
-        {
-          "lon": -102.402,
-          "lat": 47.594,
-          "basis": "river"
-        },
-        {
-          "lon": -102.435,
-          "lat": 47.531,
-          "basis": "river"
-        },
-        {
-          "lon": -102.481,
-          "lat": 47.515,
-          "basis": "river"
-        },
-        {
-          "lon": -102.653,
-          "lat": 47.535,
-          "basis": "river"
-        },
-        {
-          "lon": -102.695,
-          "lat": 47.576,
-          "basis": "river"
-        },
-        {
-          "lon": -102.721,
-          "lat": 47.58,
-          "basis": "river"
-        },
-        {
-          "lon": -102.7231,
-          "lat": 47.5781,
-          "basis": "gazetteer",
+          "basis": "derived",
           "date": "1805-04-12",
           "place": "Mouth of the Little Missouri",
           "ref": "Journals, Lewis, 12 April 1805",
-          "coordSource": "wikidata"
-        },
-        {
-          "lon": -102.721,
-          "lat": 47.58,
-          "basis": "river"
-        },
-        {
-          "lon": -102.695,
-          "lat": 47.576,
-          "basis": "river"
-        },
-        {
-          "lon": -102.653,
-          "lat": 47.535,
-          "basis": "river"
-        },
-        {
-          "lon": -102.451,
-          "lat": 47.516,
-          "basis": "river"
-        },
-        {
-          "lon": -102.402,
-          "lat": 47.594,
-          "basis": "river"
-        },
-        {
-          "lon": -102.254,
-          "lat": 47.623,
-          "basis": "river"
+          "coordSource": "naturalearth-rivers",
+          "note": "Where the Little Missouri joins the Missouri in Natural Earth’s river lines; the old mouth is now under Lake Sakakawea."
         },
         {
           "lon": -102.266,
@@ -1721,8 +1669,8 @@
           "basis": "river"
         },
         {
-          "lon": -102.621,
-          "lat": 47.822,
+          "lon": -102.594,
+          "lat": 47.81,
           "basis": "river"
         },
         {
@@ -1731,13 +1679,13 @@
           "basis": "river"
         },
         {
-          "lon": -102.629,
-          "lat": 47.93,
+          "lon": -102.622,
+          "lat": 47.949,
           "basis": "river"
         },
         {
-          "lon": -102.566,
-          "lat": 48.019,
+          "lon": -102.56,
+          "lat": 48.007,
           "basis": "river"
         },
         {
@@ -1802,12 +1750,12 @@
         },
         {
           "lon": -103.834,
-          "lat": 47.988,
+          "lat": 47.989,
           "basis": "river"
         },
         {
-          "lon": -103.947,
-          "lat": 47.998,
+          "lon": -104.035,
+          "lat": 48.013,
           "basis": "river"
         },
         {
@@ -3243,6 +3191,76 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": -122.652,
+          "lat": 45.609,
+          "basis": "river"
+        },
+        {
+          "lon": -122.753,
+          "lat": 45.649,
+          "basis": "river"
+        },
+        {
+          "lon": -122.773,
+          "lat": 45.68,
+          "basis": "river"
+        },
+        {
+          "lon": -122.763,
+          "lat": 45.761,
+          "basis": "river"
+        },
+        {
+          "lon": -122.793,
+          "lat": 45.812,
+          "basis": "river"
+        },
+        {
+          "lon": -122.785,
+          "lat": 45.865,
+          "basis": "river"
+        },
+        {
+          "lon": -122.807,
+          "lat": 45.945,
+          "basis": "river"
+        },
+        {
+          "lon": -122.906,
+          "lat": 46.084,
+          "basis": "river"
+        },
+        {
+          "lon": -123.155,
+          "lat": 46.189,
+          "basis": "river"
+        },
+        {
+          "lon": -123.276,
+          "lat": 46.147,
+          "basis": "river"
+        },
+        {
+          "lon": -123.382,
+          "lat": 46.15,
+          "basis": "river"
+        },
+        {
+          "lon": -123.428,
+          "lat": 46.179,
+          "basis": "river"
+        },
+        {
+          "lon": -123.43,
+          "lat": 46.233,
+          "basis": "river"
+        },
+        {
+          "lon": -123.47,
+          "lat": 46.264,
+          "basis": "river"
+        },
+        {
           "lon": -123.5872,
           "lat": 46.2581,
           "basis": "derived",
@@ -3290,6 +3308,101 @@
           "place": "Fort Clatsop",
           "ref": "Journals, Lewis, 23 March 1806",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": -123.861,
+          "lat": 46.216,
+          "basis": "river"
+        },
+        {
+          "lon": -123.77,
+          "lat": 46.225,
+          "basis": "river"
+        },
+        {
+          "lon": -123.664,
+          "lat": 46.26,
+          "basis": "river"
+        },
+        {
+          "lon": -123.559,
+          "lat": 46.254,
+          "basis": "river"
+        },
+        {
+          "lon": -123.489,
+          "lat": 46.267,
+          "basis": "river"
+        },
+        {
+          "lon": -123.433,
+          "lat": 46.239,
+          "basis": "river"
+        },
+        {
+          "lon": -123.428,
+          "lat": 46.179,
+          "basis": "river"
+        },
+        {
+          "lon": -123.382,
+          "lat": 46.15,
+          "basis": "river"
+        },
+        {
+          "lon": -123.276,
+          "lat": 46.147,
+          "basis": "river"
+        },
+        {
+          "lon": -123.155,
+          "lat": 46.189,
+          "basis": "river"
+        },
+        {
+          "lon": -123.053,
+          "lat": 46.155,
+          "basis": "river"
+        },
+        {
+          "lon": -122.897,
+          "lat": 46.078,
+          "basis": "river"
+        },
+        {
+          "lon": -122.81,
+          "lat": 45.952,
+          "basis": "river"
+        },
+        {
+          "lon": -122.785,
+          "lat": 45.865,
+          "basis": "river"
+        },
+        {
+          "lon": -122.793,
+          "lat": 45.812,
+          "basis": "river"
+        },
+        {
+          "lon": -122.763,
+          "lat": 45.761,
+          "basis": "river"
+        },
+        {
+          "lon": -122.773,
+          "lat": 45.68,
+          "basis": "river"
+        },
+        {
+          "lon": -122.753,
+          "lat": 45.649,
+          "basis": "river"
+        },
+        {
+          "lon": -122.652,
+          "lat": 45.609,
+          "basis": "river"
         },
         {
           "lon": -122.401,

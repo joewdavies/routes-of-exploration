@@ -66,6 +66,12 @@
       "title": "Wikidata, coordinate locations (P625)",
       "url": "https://www.wikidata.org/",
       "licence": "CC0 1.0"
+    },
+    {
+      "id": "osm",
+      "title": "OpenStreetMap, course of the Kankakee and Illinois rivers (Overpass API)",
+      "url": "https://www.openstreetmap.org/copyright",
+      "licence": "ODbL 1.0"
     }
   ],
   "legs": [
@@ -318,6 +324,216 @@
           "source": "cox",
           "date": "1679-12",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": -86.263,
+          "lat": 41.691,
+          "basis": "river"
+        },
+        {
+          "lon": -86.468,
+          "lat": 41.585,
+          "basis": "river"
+        },
+        {
+          "lon": -86.544,
+          "lat": 41.507,
+          "basis": "river"
+        },
+        {
+          "lon": -86.601,
+          "lat": 41.483,
+          "basis": "river"
+        },
+        {
+          "lon": -86.643,
+          "lat": 41.432,
+          "basis": "river"
+        },
+        {
+          "lon": -86.7,
+          "lat": 41.402,
+          "basis": "river"
+        },
+        {
+          "lon": -86.74,
+          "lat": 41.322,
+          "basis": "river"
+        },
+        {
+          "lon": -86.784,
+          "lat": 41.285,
+          "basis": "river"
+        },
+        {
+          "lon": -86.969,
+          "lat": 41.22,
+          "basis": "river"
+        },
+        {
+          "lon": -87.06,
+          "lat": 41.27,
+          "basis": "river"
+        },
+        {
+          "lon": -87.131,
+          "lat": 41.286,
+          "basis": "river"
+        },
+        {
+          "lon": -87.394,
+          "lat": 41.163,
+          "basis": "river"
+        },
+        {
+          "lon": -87.447,
+          "lat": 41.174,
+          "basis": "river"
+        },
+        {
+          "lon": -87.536,
+          "lat": 41.16,
+          "basis": "river"
+        },
+        {
+          "lon": -87.645,
+          "lat": 41.169,
+          "basis": "river"
+        },
+        {
+          "lon": -87.686,
+          "lat": 41.159,
+          "basis": "river"
+        },
+        {
+          "lon": -87.808,
+          "lat": 41.074,
+          "basis": "river"
+        },
+        {
+          "lon": -87.874,
+          "lat": 41.114,
+          "basis": "river"
+        },
+        {
+          "lon": -87.897,
+          "lat": 41.149,
+          "basis": "river"
+        },
+        {
+          "lon": -87.948,
+          "lat": 41.165,
+          "basis": "river"
+        },
+        {
+          "lon": -87.981,
+          "lat": 41.202,
+          "basis": "river"
+        },
+        {
+          "lon": -88.128,
+          "lat": 41.246,
+          "basis": "river"
+        },
+        {
+          "lon": -88.156,
+          "lat": 41.322,
+          "basis": "river"
+        },
+        {
+          "lon": -88.186,
+          "lat": 41.328,
+          "basis": "river"
+        },
+        {
+          "lon": -88.192,
+          "lat": 41.35,
+          "basis": "river"
+        },
+        {
+          "lon": -88.242,
+          "lat": 41.359,
+          "basis": "river"
+        },
+        {
+          "lon": -88.268,
+          "lat": 41.399,
+          "basis": "river"
+        },
+        {
+          "lon": -88.551,
+          "lat": 41.324,
+          "basis": "river"
+        },
+        {
+          "lon": -88.602,
+          "lat": 41.299,
+          "basis": "river"
+        },
+        {
+          "lon": -88.809,
+          "lat": 41.343,
+          "basis": "river"
+        },
+        {
+          "lon": -88.932,
+          "lat": 41.318,
+          "basis": "river"
+        },
+        {
+          "lon": -89.008,
+          "lat": 41.328,
+          "basis": "river"
+        },
+        {
+          "lon": -89.176,
+          "lat": 41.309,
+          "basis": "river"
+        },
+        {
+          "lon": -89.268,
+          "lat": 41.322,
+          "basis": "river"
+        },
+        {
+          "lon": -89.341,
+          "lat": 41.297,
+          "basis": "river"
+        },
+        {
+          "lon": -89.358,
+          "lat": 41.226,
+          "basis": "river"
+        },
+        {
+          "lon": -89.32,
+          "lat": 41.165,
+          "basis": "river"
+        },
+        {
+          "lon": -89.334,
+          "lat": 41.122,
+          "basis": "river"
+        },
+        {
+          "lon": -89.402,
+          "lat": 41.057,
+          "basis": "river"
+        },
+        {
+          "lon": -89.454,
+          "lat": 40.938,
+          "basis": "river"
+        },
+        {
+          "lon": -89.548,
+          "lat": 40.824,
+          "basis": "river"
+        },
+        {
+          "lon": -89.547,
+          "lat": 40.72,
+          "basis": "river"
         },
         {
           "lon": -89.59,

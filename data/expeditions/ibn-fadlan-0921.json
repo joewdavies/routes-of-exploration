@@ -46,6 +46,12 @@
       "url": "https://ar.wikisource.org/wiki/%D8%B1%D8%AD%D9%84%D8%A9_%D8%A7%D8%A8%D9%86_%D9%81%D8%B6%D9%84%D8%A7%D9%86",
       "licence": "Public domain (tenth-century text); site CC BY-SA 4.0",
       "author": "Ahmad ibn Fadlan"
+    },
+    {
+      "id": "osm",
+      "title": "OpenStreetMap, course of the Amu Darya (Overpass API)",
+      "url": "https://www.openstreetmap.org/copyright",
+      "licence": "ODbL 1.0"
     }
   ],
   "legs": [
@@ -480,6 +486,126 @@
           "place": "Kath (near Beruniy)",
           "ref": "Russian article on Ibn Fadlan, section \"Journey\"",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 60.707,
+          "lat": 41.658,
+          "basis": "river"
+        },
+        {
+          "lon": 60.685,
+          "lat": 41.667,
+          "basis": "river"
+        },
+        {
+          "lon": 60.631,
+          "lat": 41.76,
+          "basis": "river"
+        },
+        {
+          "lon": 60.525,
+          "lat": 41.787,
+          "basis": "river"
+        },
+        {
+          "lon": 60.514,
+          "lat": 41.856,
+          "basis": "river"
+        },
+        {
+          "lon": 60.45,
+          "lat": 41.885,
+          "basis": "river"
+        },
+        {
+          "lon": 60.45,
+          "lat": 41.958,
+          "basis": "river"
+        },
+        {
+          "lon": 60.329,
+          "lat": 41.981,
+          "basis": "river"
+        },
+        {
+          "lon": 60.267,
+          "lat": 42.051,
+          "basis": "river"
+        },
+        {
+          "lon": 60.25,
+          "lat": 42.144,
+          "basis": "river"
+        },
+        {
+          "lon": 60.203,
+          "lat": 42.154,
+          "basis": "river"
+        },
+        {
+          "lon": 60.115,
+          "lat": 42.209,
+          "basis": "river"
+        },
+        {
+          "lon": 60.101,
+          "lat": 42.247,
+          "basis": "river"
+        },
+        {
+          "lon": 60.075,
+          "lat": 42.242,
+          "basis": "river"
+        },
+        {
+          "lon": 59.908,
+          "lat": 42.313,
+          "basis": "river"
+        },
+        {
+          "lon": 59.768,
+          "lat": 42.294,
+          "basis": "river"
+        },
+        {
+          "lon": 59.706,
+          "lat": 42.339,
+          "basis": "river"
+        },
+        {
+          "lon": 59.622,
+          "lat": 42.342,
+          "basis": "river"
+        },
+        {
+          "lon": 59.615,
+          "lat": 42.368,
+          "basis": "river"
+        },
+        {
+          "lon": 59.582,
+          "lat": 42.379,
+          "basis": "river"
+        },
+        {
+          "lon": 59.54,
+          "lat": 42.481,
+          "basis": "river"
+        },
+        {
+          "lon": 59.406,
+          "lat": 42.527,
+          "basis": "river"
+        },
+        {
+          "lon": 59.391,
+          "lat": 42.572,
+          "basis": "river"
+        },
+        {
+          "lon": 59.34,
+          "lat": 42.553,
+          "basis": "river"
         },
         {
           "lon": 59.153,

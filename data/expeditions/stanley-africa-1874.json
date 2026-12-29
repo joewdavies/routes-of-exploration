@@ -81,7 +81,7 @@
     },
     {
       "id": "naturalearth",
-      "title": "Natural Earth, lakes 1:10m",
+      "title": "Natural Earth, lakes and rivers 1:10m",
       "url": "https://www.naturalearthdata.com/",
       "licence": "Public domain"
     }
@@ -1020,28 +1020,34 @@
           "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 507"
         },
         {
-          "lon": 26.083,
+          "lon": 26.18,
           "lat": -3.8,
-          "basis": "logged",
+          "basis": "derived",
           "place": "Wane Kamankua",
           "date": "1876-11-14",
-          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 507"
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 507",
+          "coordSource": "naturalearth",
+          "note": "Stanley’s printed latitude. His longitude is moved east, because the one he observed at the Lualaba on 19 November is about 0.18 degrees too far west."
         },
         {
-          "lon": 26,
+          "lon": 26.15,
           "lat": -3.7,
-          "basis": "logged",
+          "basis": "derived",
           "place": "Wane Kirumbu",
           "date": "1876-11-16",
-          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 507"
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 507",
+          "coordSource": "naturalearth",
+          "note": "Stanley’s printed latitude. His longitude is moved east, because the one he observed at the Lualaba on 19 November is about 0.18 degrees too far west."
         },
         {
-          "lon": 25.883,
+          "lon": 26.08,
           "lat": -3.617,
-          "basis": "logged",
+          "basis": "derived",
           "place": "Kampunzu",
           "date": "1876-11-18",
-          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 507"
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 507",
+          "coordSource": "naturalearth",
+          "note": "Stanley’s printed latitude. He marched about five miles west from here to the Lualaba, so the point is moved east of the mapped river."
         }
       ]
     },
@@ -1052,28 +1058,104 @@
       "source": "v2",
       "waypoints": [
         {
-          "lon": 25.883,
+          "lon": 26.08,
           "lat": -3.617,
-          "basis": "logged",
+          "basis": "derived",
           "place": "Kampunzu",
           "date": "1876-11-18",
-          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 507"
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 507",
+          "coordSource": "naturalearth",
+          "note": "Stanley’s printed latitude. He marched about five miles west from here to the Lualaba, so the point is moved east of the mapped river."
         },
         {
-          "lon": 25.55,
+          "lon": 26.05,
+          "lat": -3.692,
+          "basis": "river"
+        },
+        {
+          "lon": 25.889,
+          "lat": -3.454,
+          "basis": "river"
+        },
+        {
+          "lon": 25.889,
           "lat": -3.433,
-          "basis": "logged",
+          "basis": "derived",
           "place": "Mouth of the Ruiki river",
           "date": "1876-11-24",
-          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 507"
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 507",
+          "coordSource": "naturalearth",
+          "note": "Stanley’s printed latitude; his longitude is about 0.34 degrees too far west, so the point is where Natural Earth’s river line crosses that latitude."
         },
         {
-          "lon": 25.533,
+          "lon": 25.889,
+          "lat": -3.454,
+          "basis": "river"
+        },
+        {
+          "lon": 25.883,
+          "lat": -3.321,
+          "basis": "river"
+        },
+        {
+          "lon": 25.883,
           "lat": -3.333,
-          "basis": "logged",
+          "basis": "derived",
           "place": "North-east bend below Hilly Ridge",
           "date": "1876-11-27",
-          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 507"
+          "ref": "Stanley, Through the Dark Continent (1878), vol. 2, table of positions, p. 507",
+          "coordSource": "naturalearth",
+          "note": "Stanley’s printed latitude; his longitude is about 0.35 degrees too far west, so the point is where Natural Earth’s river line crosses that latitude."
+        },
+        {
+          "lon": 25.883,
+          "lat": -3.321,
+          "basis": "river"
+        },
+        {
+          "lon": 25.938,
+          "lat": -3.17,
+          "basis": "river"
+        },
+        {
+          "lon": 25.927,
+          "lat": -3.122,
+          "basis": "river"
+        },
+        {
+          "lon": 25.95,
+          "lat": -3.107,
+          "basis": "river"
+        },
+        {
+          "lon": 25.925,
+          "lat": -2.997,
+          "basis": "river"
+        },
+        {
+          "lon": 25.944,
+          "lat": -2.824,
+          "basis": "river"
+        },
+        {
+          "lon": 25.876,
+          "lat": -2.752,
+          "basis": "river"
+        },
+        {
+          "lon": 25.817,
+          "lat": -2.65,
+          "basis": "river"
+        },
+        {
+          "lon": 25.814,
+          "lat": -2.58,
+          "basis": "river"
+        },
+        {
+          "lon": 25.759,
+          "lat": -2.358,
+          "basis": "river"
         },
         {
           "lon": 25.76,
