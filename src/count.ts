@@ -10,6 +10,9 @@ interface Hit {
   event?: boolean;
 }
 
+/** The utm_ tags of a shared link, read at the start because the map soon rewrites the address. */
+const campaign = new URLSearchParams([...new URLSearchParams(location.search)].filter(([name]) => name.startsWith('utm_')));
+
 /** Counts a page view or an event. GoatCounter's own count() would send the address too, with its searches and filters. */
 function count(hit: Hit): void {
   const { goatcounter } = window as { goatcounter?: Partial<GoatCounter> };
@@ -22,6 +25,7 @@ function count(hit: Hit): void {
   if (!address) return;
   const url = new URL(address);
   url.searchParams.delete('q');
+  if (campaign.size) url.searchParams.set('q', `?${campaign}`);
   navigator.sendBeacon(url);
 }
 

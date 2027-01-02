@@ -515,7 +515,7 @@ test.describe('state', () => {
     await expect(page.getByRole('switch', { name: 'Relief' })).not.toBeChecked();
   });
 
-  test('counts the visit and each expedition opened, but no searches or filters', async ({ page }) => {
+  test('counts the visit, its campaign and each expedition opened, but no searches or filters', async ({ page }) => {
     // The real script, told to count on localhost too, with the hits caught before they leave.
     await page.addInitScript(() => Object.assign(window, { goatcounter: { allow_local: true } }));
     const hits: URLSearchParams[] = [];
@@ -523,11 +523,12 @@ test.describe('state', () => {
       hits.push(new URL(r.request().url()).searchParams);
       return r.fulfill({ status: 200 });
     });
-    await visit(page, '?q=erebus&era=1800');
+    await visit(page, '?q=erebus&utm_source=bluesky&era=1800&utm_campaign=shackleton');
     await page.getByRole('searchbox').fill('terror');
     await page.getByRole('button', { name: /Ross's Antarctic/ }).click();
     await expect.poll(() => hits.length).toBe(2);
     expect(hits.map((h) => [h.get('p'), h.get('e')])).toEqual([['/', null], ['open-ross-antarctic-1839', 'true']]);
+    expect(hits.map((h) => h.get('q'))).toEqual(Array(2).fill('?utm_source=bluesky&utm_campaign=shackleton'));
     expect(hits.join()).not.toMatch(/erebus|terror|1800/);
   });
 
