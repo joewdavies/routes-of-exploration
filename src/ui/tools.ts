@@ -91,11 +91,18 @@ export function buildTools(container: HTMLElement, change: (patch: Partial<State
       menu.querySelector('summary')!.focus();
     });
   }
+  let dismissed = false;
   document.addEventListener('pointerdown', (e) => {
-    for (const menu of menus) if (!menu.contains(e.target as Node)) menu.open = false;
+    const left = menus.filter((menu) => menu.open && !menu.contains(e.target as Node));
+    dismissed = left.length > 0;
+    for (const menu of left) menu.open = false;
   });
   container.append(views, key, languages);
   return {
+    /** The latest press closed a menu, so it is not also meant for the map under it. */
+    get dismissed() {
+      return dismissed;
+    },
     show: (state: State) => {
       const { view } = state;
       const { name, note: text, drawing } = VIEWS[view];

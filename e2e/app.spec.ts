@@ -432,6 +432,19 @@ test.describe('state', () => {
     for (const name of ['Relief', 'Place names', 'Relief']) await flip(name);
   });
 
+  test('a map zoomed by one notch of the wheel stays there when the window changes', async ({ page }) => {
+    await visit(page, '?expedition=shackleton-endurance-1914');
+    await page.waitForTimeout(1300);
+    await page.mouse.move(850, 400);
+    await page.mouse.wheel(0, -120);
+    await expect(page).toHaveURL(/at=/);
+    const zoom = () => page.evaluate(() => window.atlas.camera.zoom);
+    const before = await zoom();
+    await page.setViewportSize({ ...DESKTOP, height: DESKTOP.height - 60 });
+    await page.waitForTimeout(1300);
+    expect(await zoom()).toBeCloseTo(before, 2);
+  });
+
   test('place names and relief are extras: off and not downloaded until asked for', async ({ page }) => {
     const asked: string[] = [];
     page.on('request', (r) => /places-|relief/.test(r.url()) && asked.push(r.url().replace(/.*data\//, '')));
@@ -593,6 +606,32 @@ test.describe('touch', () => {
     await page.touchscreen.tap(x, y);
   };
   const choice = (page: Page) => page.getByRole('group', { name: 'Several routes pass here' });
+
+  test('a tap that closes the map menu neither drops the route nor opens another', async ({ page }) => {
+    await visit(page, '?expedition=shackleton-endurance-1914&at=-50,-25,3');
+    const before = await page.evaluate(() => window.atlas.camera);
+    const spot = (hit: boolean) => page.evaluate((hit) => {
+      for (let y = 330; y > 90; y -= 8) {
+        for (let x = 20; x < 300; x += 8) {
+          if (document.elementFromPoint(x, y)?.tagName === 'CANVAS' && window.atlas.pick(x, y).length > 0 === hit) return [x, y] as const;
+        }
+      }
+      throw new Error('No such spot');
+    }, hit);
+    for (const hit of [true, false]) {
+      await page.locator('.views > summary').tap();
+      await page.getByRole('switch', { name: 'Place names' }).tap();
+      await page.touchscreen.tap(...(await spot(hit)));
+      await expect(page.getByRole('switch', { name: 'Place names' })).toBeHidden();
+      await page.waitForTimeout(600);
+      await expect(page).toHaveURL(/expedition=shackleton/);
+      expect(await page.evaluate(() => window.atlas.camera)).toEqual(before);
+      await expect(page.locator('.chooser')).toHaveCount(0);
+    }
+    // The next tap is for the map again.
+    await page.touchscreen.tap(...(await spot(false)));
+    await expect(page).not.toHaveURL(/expedition=/);
+  });
 
   test('nothing is left floating after a tap', async ({ page }) => {
     await visit(page);

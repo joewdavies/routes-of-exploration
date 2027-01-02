@@ -269,6 +269,8 @@ async function start(): Promise<void> {
     roaming = true;
     floating.close();
   };
+  // MapLibre does not say that the first notch of a wheel came from the user.
+  byId('map').addEventListener('wheel', () => (roaming = true), { passive: true });
   // A tap on the map itself is for onPick, which closes the choice without dropping the selection.
   document.addEventListener('pointerdown', (e) => {
     if (!(e.target as Element).closest('#map, #floating')) floating.close();
@@ -285,7 +287,7 @@ async function start(): Promise<void> {
   };
   map.onHover = (expedition, x, y) => floating.name(expedition === undefined ? undefined : index[expedition], x, y);
   map.onPick = (hits, x, y) => {
-    if (player) return;
+    if (player || tools.dismissed) return;
     const [first] = hits;
     if (hits.length > 1) floating.choose(hits.map((e) => index[e]), x, y, select);
     else if (first !== undefined) select(index[first].id);
