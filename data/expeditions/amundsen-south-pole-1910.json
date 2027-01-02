@@ -477,7 +477,7 @@
     {
       "id": "fram-across-the-ross-sea",
       "mode": "sea",
-      "certainty": "documented",
+      "certainty": "approximate",
       "source": "south-pole",
       "waypoints": [
         {

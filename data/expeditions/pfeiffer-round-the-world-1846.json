@@ -2286,6 +2286,22 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 80.35,
+          "lat": 26.465,
+          "basis": "gazetteer",
+          "place": "Caunipoor (Kanpur)",
+          "ref": "chapter 13, 11 January",
+          "coordSource": "geonames"
+        },
+        {
+          "lon": 79.298,
+          "lat": 27.219,
+          "basis": "gazetteer",
+          "place": "Beura (Bewar)",
+          "ref": "chapter 13, 12 January",
+          "coordSource": "geonames"
+        },
+        {
           "lon": 78.02,
           "lat": 27.18,
           "basis": "gazetteer",
@@ -2311,6 +2327,41 @@
           "ref": "chapter 13, 20 January",
           "coordSource": "wikidata",
           "stop": true
+        },
+        {
+          "lon": 77.313,
+          "lat": 28.411,
+          "basis": "gazetteer",
+          "place": "Faridabad",
+          "date": "1848-01-30",
+          "ref": "chapter 14, 30 January",
+          "coordSource": "geonames"
+        },
+        {
+          "lon": 77.326,
+          "lat": 28.337,
+          "basis": "gazetteer",
+          "place": "Balamgalam (Ballabgarh)",
+          "ref": "chapter 14, 31 January",
+          "coordSource": "geonames"
+        },
+        {
+          "lon": 77.325,
+          "lat": 28.145,
+          "basis": "gazetteer",
+          "place": "Palwal",
+          "date": "1848-01-31",
+          "ref": "chapter 14, 31 January",
+          "coordSource": "geonames"
+        },
+        {
+          "lon": 77.437,
+          "lat": 27.794,
+          "basis": "gazetteer",
+          "place": "Cossi (Kosi)",
+          "date": "1848-02-01",
+          "ref": "chapter 14, 1 February",
+          "coordSource": "geonames"
         },
         {
           "lon": 77.674,
@@ -2340,6 +2391,15 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 76.19,
+          "lat": 25.728,
+          "basis": "gazetteer",
+          "place": "Indergur (Indargarh)",
+          "date": "1848-02-09",
+          "ref": "chapter 14, 9 February",
+          "coordSource": "geonames"
+        },
+        {
           "lon": 75.83,
           "lat": 25.18,
           "basis": "gazetteer",
@@ -2356,6 +2416,15 @@
           "date": "1848-02-17",
           "ref": "chapter 15, 17 February",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 75.806,
+          "lat": 24.398,
+          "basis": "gazetteer",
+          "place": "Batschbachar (Pachpahar)",
+          "note": "Matched by sound and position.",
+          "ref": "chapter 15, 17 February",
+          "coordSource": "geonames"
         },
         {
           "lon": 75.777,
@@ -2376,6 +2445,77 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 75.911,
+          "lat": 22.539,
+          "basis": "gazetteer",
+          "place": "Simarola (Simrol)",
+          "date": "1848-02-23",
+          "ref": "chapter 15, 23 February",
+          "coordSource": "geonames"
+        },
+        {
+          "lon": 76.039,
+          "lat": 22.254,
+          "basis": "gazetteer",
+          "place": "Burwai (Barwaha)",
+          "date": "1848-02-24",
+          "ref": "chapter 15, 24 February",
+          "coordSource": "geonames"
+        },
+        {
+          "lon": 76.275,
+          "lat": 21.7,
+          "basis": "gazetteer",
+          "place": "Rostampoor (Rustampur)",
+          "date": "1848-02-26",
+          "ref": "chapter 15, 26 February",
+          "coordSource": "geonames"
+        },
+        {
+          "lon": 76.294,
+          "lat": 21.471,
+          "basis": "gazetteer",
+          "place": "Assergur (Asirgarh)",
+          "ref": "chapter 15, 27 February",
+          "coordSource": "geonames"
+        },
+        {
+          "lon": 76.23,
+          "lat": 21.309,
+          "basis": "gazetteer",
+          "place": "Berhampoor (Burhanpur)",
+          "date": "1848-02-27",
+          "ref": "chapter 15, 27 February",
+          "coordSource": "geonames"
+        },
+        {
+          "lon": 76.156,
+          "lat": 21.155,
+          "basis": "gazetteer",
+          "place": "Ichapoor (Ichhapur)",
+          "date": "1848-02-28",
+          "ref": "chapter 15, 28 February",
+          "coordSource": "geonames"
+        },
+        {
+          "lon": 75.993,
+          "lat": 20.878,
+          "basis": "gazetteer",
+          "place": "Bodur (Bodwad)",
+          "date": "1848-03-01",
+          "ref": "chapter 15, 1 March",
+          "coordSource": "geonames"
+        },
+        {
+          "lon": 75.723,
+          "lat": 20.584,
+          "basis": "gazetteer",
+          "place": "Furdapoor (Fardapur)",
+          "date": "1848-03-02",
+          "ref": "chapter 15, 2 March",
+          "coordSource": "geonames"
+        },
+        {
           "lon": 75.7,
           "lat": 20.553,
           "basis": "gazetteer",
@@ -2383,6 +2523,15 @@
           "date": "1848-03-03",
           "ref": "chapter 15, 3 March",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 75.192,
+          "lat": 20.007,
+          "basis": "gazetteer",
+          "place": "Roja (Khuldabad)",
+          "date": "1848-03-05",
+          "ref": "chapter 15, 5 March",
+          "coordSource": "geonames"
         },
         {
           "lon": 75.179,
@@ -2403,6 +2552,33 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": 74.738,
+          "lat": 19.095,
+          "basis": "gazetteer",
+          "place": "Ahmednugger (Ahmednagar)",
+          "date": "1848-03-11",
+          "ref": "chapter 16, 11 March",
+          "coordSource": "geonames"
+        },
+        {
+          "lon": 74.375,
+          "lat": 18.828,
+          "basis": "gazetteer",
+          "place": "Serur (Shirur)",
+          "date": "1848-03-12",
+          "ref": "chapter 16, 12 March",
+          "coordSource": "geonames"
+        },
+        {
+          "lon": 74.059,
+          "lat": 18.646,
+          "basis": "gazetteer",
+          "place": "Obelisk near Lony (Koregaon)",
+          "date": "1848-03-13",
+          "ref": "chapter 16, 13 March",
+          "coordSource": "geonames"
+        },
+        {
           "lon": 73.855,
           "lat": 18.521,
           "basis": "gazetteer",
@@ -2410,6 +2586,32 @@
           "date": "1848-03-14",
           "ref": "chapter 16, 14 March",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 73.639,
+          "lat": 18.739,
+          "basis": "gazetteer",
+          "place": "Woodgown (Vadgaon)",
+          "date": "1848-03-15",
+          "ref": "chapter 16, 15 March",
+          "coordSource": "geonames"
+        },
+        {
+          "lon": 73.369,
+          "lat": 18.759,
+          "basis": "gazetteer",
+          "place": "Kundalla (Khandala)",
+          "ref": "chapter 16, 16 March",
+          "coordSource": "geonames"
+        },
+        {
+          "lon": 73.346,
+          "lat": 18.786,
+          "basis": "gazetteer",
+          "place": "Cumpuily (Khopoli)",
+          "date": "1848-03-16",
+          "ref": "chapter 16, 16 March",
+          "coordSource": "geonames"
         },
         {
           "lon": 73.1,

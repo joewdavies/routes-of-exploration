@@ -74,6 +74,30 @@
       "author": "ACRE and the Met Office (P. Brohan and others)",
       "url": "https://github.com/oldweather/Expeditions/tree/master/ToDo/voyages/ross_1840-2",
       "licence": "Open Government Licence v2.0"
+    },
+    {
+      "id": "sabine3",
+      "title": "Contributions to Terrestrial Magnetism, No. III, Philosophical Transactions of the Royal Society (daily positions of the ships)",
+      "author": "Edward Sabine",
+      "year": 1842,
+      "url": "https://archive.org/details/philtrans06278918",
+      "licence": "Public domain"
+    },
+    {
+      "id": "sabine5",
+      "title": "Contributions to Terrestrial Magnetism, No. V, Philosophical Transactions of the Royal Society (daily positions of the ships)",
+      "author": "Edward Sabine",
+      "year": 1843,
+      "url": "https://archive.org/details/jstor-108379",
+      "licence": "Public domain"
+    },
+    {
+      "id": "sabine6",
+      "title": "Contributions to Terrestrial Magnetism, No. VI, Philosophical Transactions of the Royal Society (daily positions of the ships)",
+      "author": "Edward Sabine",
+      "year": 1844,
+      "url": "https://archive.org/details/philtrans01781579",
+      "licence": "Public domain"
     }
   ],
   "legs": [
@@ -105,23 +129,58 @@
           "basis": "shaping"
         },
         {
-          "lon": 1.4,
-          "lat": 50.9,
+          "lon": 1.387,
+          "lat": 51.137,
           "basis": "shaping"
         },
         {
-          "lon": -2,
-          "lat": 50,
+          "lon": 0.912,
+          "lat": 50.887,
           "basis": "shaping"
         },
         {
-          "lon": -7,
-          "lat": 48.8,
-          "basis": "shaping"
+          "lon": 0.583,
+          "lat": 50.7,
+          "basis": "logged",
+          "date": "1839-10-01",
+          "ref": "Table I, Erebus",
+          "source": "sabine3"
         },
         {
-          "lon": -16.687,
-          "lat": 32.737,
+          "lon": -2.567,
+          "lat": 50.283,
+          "basis": "logged",
+          "date": "1839-10-03",
+          "ref": "Table I, Erebus",
+          "source": "sabine3"
+        },
+        {
+          "lon": -9.3,
+          "lat": 47.783,
+          "basis": "logged",
+          "date": "1839-10-08",
+          "ref": "Table I, Erebus",
+          "source": "sabine3"
+        },
+        {
+          "lon": -11.833,
+          "lat": 41.1,
+          "basis": "logged",
+          "date": "1839-10-13",
+          "ref": "Table I, Erebus",
+          "source": "sabine3"
+        },
+        {
+          "lon": -12.15,
+          "lat": 39.5,
+          "basis": "logged",
+          "date": "1839-10-14",
+          "ref": "Table I, Erebus",
+          "source": "sabine3"
+        },
+        {
+          "lon": -16.713,
+          "lat": 32.713,
           "basis": "shaping"
         },
         {
@@ -149,9 +208,73 @@
           "coordSource": "wikidata"
         },
         {
-          "lon": -23.113,
-          "lat": 16.487,
+          "lon": -16.833,
+          "lat": 30.783,
+          "basis": "logged",
+          "date": "1839-11-01",
+          "ref": "Table I, Erebus",
+          "source": "sabine3"
+        },
+        {
+          "lon": -17.363,
+          "lat": 27.963,
           "basis": "shaping"
+        },
+        {
+          "lon": -17.583,
+          "lat": 26.017,
+          "basis": "logged",
+          "date": "1839-11-06",
+          "ref": "Table I, Erebus",
+          "source": "sabine3"
+        },
+        {
+          "lon": -18.7,
+          "lat": 24.85,
+          "basis": "logged",
+          "date": "1839-11-07",
+          "ref": "Table I, Erebus",
+          "source": "sabine3"
+        },
+        {
+          "lon": -19.25,
+          "lat": 23.667,
+          "basis": "logged",
+          "date": "1839-11-08",
+          "ref": "Table I, Erebus",
+          "source": "sabine3"
+        },
+        {
+          "lon": -19.95,
+          "lat": 22.3,
+          "basis": "logged",
+          "date": "1839-11-09",
+          "ref": "Table I, Erebus",
+          "source": "sabine3"
+        },
+        {
+          "lon": -20.7,
+          "lat": 20.9,
+          "basis": "logged",
+          "date": "1839-11-10",
+          "ref": "Table I, Erebus",
+          "source": "sabine3"
+        },
+        {
+          "lon": -21.883,
+          "lat": 19.133,
+          "basis": "logged",
+          "date": "1839-11-11",
+          "ref": "Table I, Erebus",
+          "source": "sabine3"
+        },
+        {
+          "lon": -23.083,
+          "lat": 17.167,
+          "basis": "logged",
+          "date": "1839-11-12",
+          "ref": "Table I, Erebus",
+          "source": "sabine3"
         },
         {
           "lon": -23.412,
@@ -173,17 +296,316 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": -24.417,
+          "lat": 12.65,
+          "basis": "logged",
+          "date": "1839-11-21",
+          "ref": "Table I, Erebus",
+          "source": "sabine3"
+        },
+        {
+          "lon": -24.883,
+          "lat": 11.317,
+          "basis": "logged",
+          "date": "1839-11-22",
+          "ref": "Table I, Erebus",
+          "source": "sabine3"
+        },
+        {
+          "lon": -25.317,
+          "lat": 9.8,
+          "basis": "logged",
+          "date": "1839-11-23",
+          "ref": "Table I, Erebus",
+          "source": "sabine3"
+        },
+        {
+          "lon": -26.083,
+          "lat": 6.867,
+          "basis": "logged",
+          "date": "1839-11-25",
+          "ref": "Table I, Erebus",
+          "source": "sabine3"
+        },
+        {
+          "lon": -26.417,
+          "lat": 5.217,
+          "basis": "logged",
+          "date": "1839-11-26",
+          "ref": "Table I, Erebus",
+          "source": "sabine3"
+        },
+        {
+          "lon": -27.2,
+          "lat": 3.333,
+          "basis": "logged",
+          "date": "1839-11-29",
+          "ref": "Table I, Erebus",
+          "source": "sabine3"
+        },
+        {
+          "lon": -28.583,
+          "lat": 2.1,
+          "basis": "logged",
+          "date": "1839-11-30",
+          "ref": "Table I, Erebus",
+          "source": "sabine3"
+        },
+        {
           "lon": -29.333,
           "lat": 0.933,
           "basis": "logged",
           "place": "St Paul's Rocks",
-          "ref": "Vol. I, ch. I, St Paul's Rocks"
+          "ref": "Vol. I, ch. I, St Paul's Rocks",
+          "date": "1839-12-02"
         },
         {
-          "lon": -30.683,
-          "lat": -13.75,
+          "lon": -29.683,
+          "lat": 0.4,
           "basis": "logged",
-          "ref": "Vol. I, ch. I, magnetic equator crossing"
+          "date": "1839-12-03",
+          "ref": "Table I, Erebus",
+          "source": "sabine3"
+        },
+        {
+          "lon": -29.967,
+          "lat": -0.467,
+          "basis": "logged",
+          "date": "1839-12-04",
+          "ref": "Table I, Erebus",
+          "source": "sabine3"
+        },
+        {
+          "lon": -30.717,
+          "lat": -1.617,
+          "basis": "logged",
+          "date": "1839-12-05",
+          "ref": "Table I, Erebus",
+          "source": "sabine3"
+        },
+        {
+          "lon": -31.483,
+          "lat": -3.3,
+          "basis": "logged",
+          "date": "1839-12-06",
+          "ref": "Table I, Erebus",
+          "source": "sabine3"
+        },
+        {
+          "lon": -32.283,
+          "lat": -4.817,
+          "basis": "logged",
+          "date": "1839-12-07",
+          "ref": "Table I, Erebus",
+          "source": "sabine3"
+        },
+        {
+          "lon": -32.6,
+          "lat": -6.4,
+          "basis": "logged",
+          "date": "1839-12-08",
+          "ref": "Table I, Erebus",
+          "source": "sabine3"
+        },
+        {
+          "lon": -32.533,
+          "lat": -7.833,
+          "basis": "logged",
+          "date": "1839-12-09",
+          "ref": "Table I, Erebus",
+          "source": "sabine3"
+        },
+        {
+          "lon": -32.033,
+          "lat": -9.35,
+          "basis": "logged",
+          "date": "1839-12-10",
+          "ref": "Table I, Erebus",
+          "source": "sabine3"
+        },
+        {
+          "lon": -31.633,
+          "lat": -11.05,
+          "basis": "logged",
+          "date": "1839-12-11",
+          "ref": "Table I, Erebus",
+          "source": "sabine3"
+        },
+        {
+          "lon": -31.05,
+          "lat": -12.533,
+          "basis": "logged",
+          "date": "1839-12-12",
+          "ref": "Table I, Erebus",
+          "source": "sabine3"
+        },
+        {
+          "lon": -30.533,
+          "lat": -14,
+          "basis": "logged",
+          "date": "1839-12-13",
+          "ref": "Table I, Erebus",
+          "source": "sabine3"
+        },
+        {
+          "lon": -29.9,
+          "lat": -15.067,
+          "basis": "logged",
+          "date": "1839-12-14",
+          "ref": "Table I, Erebus",
+          "source": "sabine3"
+        },
+        {
+          "lon": -29.55,
+          "lat": -16.867,
+          "basis": "logged",
+          "date": "1839-12-15",
+          "ref": "Table I, Erebus",
+          "source": "sabine3"
+        },
+        {
+          "lon": -29.25,
+          "lat": -19.017,
+          "basis": "logged",
+          "date": "1839-12-16",
+          "ref": "Table I, Erebus",
+          "source": "sabine3"
+        },
+        {
+          "lon": -29.367,
+          "lat": -20.517,
+          "basis": "logged",
+          "date": "1839-12-17",
+          "ref": "Table I, Erebus",
+          "source": "sabine3"
+        },
+        {
+          "lon": -29.217,
+          "lat": -21.517,
+          "basis": "logged",
+          "date": "1839-12-18",
+          "ref": "Table I, Erebus",
+          "source": "sabine3"
+        },
+        {
+          "lon": -29.183,
+          "lat": -23.133,
+          "basis": "logged",
+          "date": "1839-12-19",
+          "ref": "Table I, Erebus",
+          "source": "sabine3"
+        },
+        {
+          "lon": -28.25,
+          "lat": -24.267,
+          "basis": "logged",
+          "date": "1839-12-20",
+          "ref": "Table I, Erebus",
+          "source": "sabine3"
+        },
+        {
+          "lon": -27.317,
+          "lat": -25.633,
+          "basis": "logged",
+          "date": "1839-12-21",
+          "ref": "Table I, Erebus",
+          "source": "sabine3"
+        },
+        {
+          "lon": -26.5,
+          "lat": -26.817,
+          "basis": "logged",
+          "date": "1839-12-22",
+          "ref": "Table I, Erebus",
+          "source": "sabine3"
+        },
+        {
+          "lon": -26.617,
+          "lat": -26.2,
+          "basis": "logged",
+          "date": "1839-12-23",
+          "ref": "Table I, Erebus",
+          "source": "sabine3"
+        },
+        {
+          "lon": -25.833,
+          "lat": -27.067,
+          "basis": "logged",
+          "date": "1839-12-24",
+          "ref": "Table I, Erebus",
+          "source": "sabine3"
+        },
+        {
+          "lon": -24.933,
+          "lat": -27.767,
+          "basis": "logged",
+          "date": "1839-12-25",
+          "ref": "Table I, Erebus",
+          "source": "sabine3"
+        },
+        {
+          "lon": -24.567,
+          "lat": -26.883,
+          "basis": "logged",
+          "date": "1839-12-26",
+          "ref": "Table I, Erebus",
+          "source": "sabine3"
+        },
+        {
+          "lon": -24.683,
+          "lat": -26.1,
+          "basis": "logged",
+          "date": "1839-12-27",
+          "ref": "Table I, Erebus",
+          "source": "sabine3"
+        },
+        {
+          "lon": -24.533,
+          "lat": -25.35,
+          "basis": "logged",
+          "date": "1839-12-28",
+          "ref": "Table I, Erebus",
+          "source": "sabine3"
+        },
+        {
+          "lon": -23.8,
+          "lat": -26.2,
+          "basis": "logged",
+          "date": "1839-12-29",
+          "ref": "Table I, Erebus",
+          "source": "sabine3"
+        },
+        {
+          "lon": -22.633,
+          "lat": -27.067,
+          "basis": "logged",
+          "date": "1839-12-30",
+          "ref": "Table I, Erebus",
+          "source": "sabine3"
+        },
+        {
+          "lon": -21.433,
+          "lat": -27.717,
+          "basis": "logged",
+          "date": "1839-12-31",
+          "ref": "Table I, Erebus",
+          "source": "sabine3"
+        },
+        {
+          "lon": -19.833,
+          "lat": -28.317,
+          "basis": "logged",
+          "date": "1840-01-01",
+          "ref": "Table I, Erebus",
+          "source": "sabine3"
+        },
+        {
+          "lon": -18.167,
+          "lat": -27.95,
+          "basis": "logged",
+          "date": "1840-01-02",
+          "ref": "Table I, Erebus",
+          "source": "sabine3"
         },
         {
           "lon": -17.483,
@@ -193,11 +615,220 @@
           "ref": "Vol. I, ch. II, 3 January 1840"
         },
         {
-          "lon": -15.5,
-          "lat": -21,
+          "lon": -17,
+          "lat": -26.7,
+          "basis": "logged",
+          "date": "1840-01-04",
+          "ref": "Table I, Erebus",
+          "source": "sabine3"
+        },
+        {
+          "lon": -17.05,
+          "lat": -25.65,
+          "basis": "logged",
+          "date": "1840-01-05",
+          "ref": "Table I, Erebus",
+          "source": "sabine3"
+        },
+        {
+          "lon": -16.95,
+          "lat": -24.217,
+          "basis": "logged",
+          "date": "1840-01-06",
+          "ref": "Table I, Erebus",
+          "source": "sabine3"
+        },
+        {
+          "lon": -16.417,
+          "lat": -22.817,
+          "basis": "logged",
+          "date": "1840-01-07",
+          "ref": "Table I, Erebus",
+          "source": "sabine3"
+        },
+        {
+          "lon": -15.75,
+          "lat": -21.567,
           "basis": "logged",
           "date": "1840-01-08",
-          "ref": "Vol. I, ch. II, 8 January 1840"
+          "ref": "Table I, Erebus",
+          "source": "sabine3"
+        },
+        {
+          "lon": -14.833,
+          "lat": -20.4,
+          "basis": "logged",
+          "date": "1840-01-09",
+          "ref": "Table I, Erebus",
+          "source": "sabine3"
+        },
+        {
+          "lon": -14.25,
+          "lat": -18.95,
+          "basis": "logged",
+          "date": "1840-01-10",
+          "ref": "Table I, Erebus",
+          "source": "sabine3"
+        },
+        {
+          "lon": -13.783,
+          "lat": -17.55,
+          "basis": "logged",
+          "date": "1840-01-11",
+          "ref": "Table I, Erebus",
+          "source": "sabine3"
+        },
+        {
+          "lon": -13.333,
+          "lat": -17.183,
+          "basis": "logged",
+          "date": "1840-01-12",
+          "ref": "Table I, Erebus",
+          "source": "sabine3"
+        },
+        {
+          "lon": -12.783,
+          "lat": -16.583,
+          "basis": "logged",
+          "date": "1840-01-13",
+          "ref": "Table I, Erebus",
+          "source": "sabine3"
+        },
+        {
+          "lon": -12,
+          "lat": -15.317,
+          "basis": "logged",
+          "date": "1840-01-14",
+          "ref": "Table I, Erebus",
+          "source": "sabine3"
+        },
+        {
+          "lon": -11.883,
+          "lat": -15.333,
+          "basis": "logged",
+          "date": "1840-01-15",
+          "ref": "Table I, Erebus",
+          "source": "sabine3"
+        },
+        {
+          "lon": -11.85,
+          "lat": -15.817,
+          "basis": "logged",
+          "date": "1840-01-16",
+          "ref": "Table I, Erebus",
+          "source": "sabine3"
+        },
+        {
+          "lon": -11.15,
+          "lat": -15.5,
+          "basis": "logged",
+          "date": "1840-01-17",
+          "ref": "Table I, Erebus",
+          "source": "sabine3"
+        },
+        {
+          "lon": -10.483,
+          "lat": -14.6,
+          "basis": "logged",
+          "date": "1840-01-18",
+          "ref": "Table I, Erebus",
+          "source": "sabine3"
+        },
+        {
+          "lon": -9.517,
+          "lat": -13.65,
+          "basis": "logged",
+          "date": "1840-01-19",
+          "ref": "Table I, Erebus",
+          "source": "sabine3"
+        },
+        {
+          "lon": -9.45,
+          "lat": -14.317,
+          "basis": "logged",
+          "date": "1840-01-20",
+          "ref": "Table I, Erebus",
+          "source": "sabine3"
+        },
+        {
+          "lon": -9.483,
+          "lat": -14.85,
+          "basis": "logged",
+          "date": "1840-01-21",
+          "ref": "Table I, Erebus",
+          "source": "sabine3"
+        },
+        {
+          "lon": -8.483,
+          "lat": -14.133,
+          "basis": "logged",
+          "date": "1840-01-22",
+          "ref": "Table I, Erebus",
+          "source": "sabine3"
+        },
+        {
+          "lon": -7.983,
+          "lat": -13.717,
+          "basis": "logged",
+          "date": "1840-01-23",
+          "ref": "Table I, Erebus",
+          "source": "sabine3"
+        },
+        {
+          "lon": -8.05,
+          "lat": -14.433,
+          "basis": "logged",
+          "date": "1840-01-24",
+          "ref": "Table I, Erebus",
+          "source": "sabine3"
+        },
+        {
+          "lon": -8.1,
+          "lat": -15.05,
+          "basis": "logged",
+          "date": "1840-01-25",
+          "ref": "Table I, Erebus",
+          "source": "sabine3"
+        },
+        {
+          "lon": -7.9,
+          "lat": -15.383,
+          "basis": "logged",
+          "date": "1840-01-26",
+          "ref": "Table I, Erebus",
+          "source": "sabine3"
+        },
+        {
+          "lon": -7.417,
+          "lat": -15.283,
+          "basis": "logged",
+          "date": "1840-01-27",
+          "ref": "Table I, Erebus",
+          "source": "sabine3"
+        },
+        {
+          "lon": -6.783,
+          "lat": -15.317,
+          "basis": "logged",
+          "date": "1840-01-28",
+          "ref": "Table I, Erebus",
+          "source": "sabine3"
+        },
+        {
+          "lon": -6.267,
+          "lat": -15.117,
+          "basis": "logged",
+          "date": "1840-01-29",
+          "ref": "Table I, Erebus",
+          "source": "sabine3"
+        },
+        {
+          "lon": -5.867,
+          "lat": -15.083,
+          "basis": "logged",
+          "date": "1840-01-30",
+          "ref": "Table I, Erebus",
+          "source": "sabine3"
         },
         {
           "lon": -5.718,
@@ -226,10 +857,140 @@
           "basis": "shaping"
         },
         {
-          "lon": -12.833,
-          "lat": -26.167,
+          "lon": -6.5,
+          "lat": -17.367,
           "basis": "logged",
-          "ref": "Vol. I, ch. II, February 1840"
+          "date": "1840-02-10",
+          "ref": "Table I, Erebus",
+          "source": "sabine3"
+        },
+        {
+          "lon": -7.233,
+          "lat": -18.767,
+          "basis": "logged",
+          "date": "1840-02-11",
+          "ref": "Table I, Erebus",
+          "source": "sabine3"
+        },
+        {
+          "lon": -8,
+          "lat": -20.683,
+          "basis": "logged",
+          "date": "1840-02-12",
+          "ref": "Table I, Erebus",
+          "source": "sabine3"
+        },
+        {
+          "lon": -8.617,
+          "lat": -22.2,
+          "basis": "logged",
+          "date": "1840-02-13",
+          "ref": "Table I, Erebus",
+          "source": "sabine3"
+        },
+        {
+          "lon": -9.267,
+          "lat": -23.7,
+          "basis": "logged",
+          "date": "1840-02-14",
+          "ref": "Table I, Erebus",
+          "source": "sabine3"
+        },
+        {
+          "lon": -11.5,
+          "lat": -24.6,
+          "basis": "logged",
+          "date": "1840-02-15",
+          "ref": "Table I, Erebus",
+          "source": "sabine3"
+        },
+        {
+          "lon": -12.183,
+          "lat": -25.4,
+          "basis": "logged",
+          "date": "1840-02-16",
+          "ref": "Table I, Erebus",
+          "source": "sabine3"
+        },
+        {
+          "lon": -12.95,
+          "lat": -26.133,
+          "basis": "logged",
+          "date": "1840-02-17",
+          "ref": "Table I, Erebus",
+          "source": "sabine3"
+        },
+        {
+          "lon": -13.467,
+          "lat": -27.1,
+          "basis": "logged",
+          "date": "1840-02-18",
+          "ref": "Table I, Erebus",
+          "source": "sabine3"
+        },
+        {
+          "lon": -13.233,
+          "lat": -27.95,
+          "basis": "logged",
+          "date": "1840-02-19",
+          "ref": "Table I, Erebus",
+          "source": "sabine3"
+        },
+        {
+          "lon": -11.467,
+          "lat": -28.95,
+          "basis": "logged",
+          "date": "1840-02-20",
+          "ref": "Table I, Erebus",
+          "source": "sabine3"
+        },
+        {
+          "lon": -8.517,
+          "lat": -30.017,
+          "basis": "logged",
+          "date": "1840-02-21",
+          "ref": "Table I, Erebus",
+          "source": "sabine3"
+        },
+        {
+          "lon": -6,
+          "lat": -31.167,
+          "basis": "logged",
+          "date": "1840-02-22",
+          "ref": "Table I, Erebus",
+          "source": "sabine3"
+        },
+        {
+          "lon": -3.367,
+          "lat": -31.767,
+          "basis": "logged",
+          "date": "1840-02-23",
+          "ref": "Table I, Erebus",
+          "source": "sabine3"
+        },
+        {
+          "lon": -1.367,
+          "lat": -31.217,
+          "basis": "logged",
+          "date": "1840-02-24",
+          "ref": "Table I, Erebus",
+          "source": "sabine3"
+        },
+        {
+          "lon": -0.083,
+          "lat": -30.233,
+          "basis": "logged",
+          "date": "1840-02-25",
+          "ref": "Table I, Erebus",
+          "source": "sabine3"
+        },
+        {
+          "lon": -0.6,
+          "lat": -31.15,
+          "basis": "logged",
+          "date": "1840-02-26",
+          "ref": "Table I, Erebus",
+          "source": "sabine3"
         },
         {
           "lon": 0,
@@ -240,6 +1001,38 @@
           "ref": "Vol. I, ch. II, 27 February 1840"
         },
         {
+          "lon": 2.283,
+          "lat": -32.017,
+          "basis": "logged",
+          "date": "1840-02-28",
+          "ref": "Table I, Erebus",
+          "source": "sabine3"
+        },
+        {
+          "lon": 4.3,
+          "lat": -32.65,
+          "basis": "logged",
+          "date": "1840-02-29",
+          "ref": "Table I, Erebus",
+          "source": "sabine3"
+        },
+        {
+          "lon": 5.8,
+          "lat": -33.15,
+          "basis": "logged",
+          "date": "1840-03-01",
+          "ref": "Table I, Erebus",
+          "source": "sabine3"
+        },
+        {
+          "lon": 7.683,
+          "lat": -33.383,
+          "basis": "logged",
+          "date": "1840-03-02",
+          "ref": "Table I, Erebus",
+          "source": "sabine3"
+        },
+        {
           "lon": 9,
           "lat": -33.35,
           "basis": "logged",
@@ -247,8 +1040,96 @@
           "ref": "Vol. I, ch. II, 3 March 1840"
         },
         {
-          "lon": 18.488,
-          "lat": -34.337,
+          "lon": 10.183,
+          "lat": -33.133,
+          "basis": "logged",
+          "date": "1840-03-04",
+          "ref": "Table I, Erebus",
+          "source": "sabine3"
+        },
+        {
+          "lon": 11.95,
+          "lat": -33.183,
+          "basis": "logged",
+          "date": "1840-03-05",
+          "ref": "Table I, Erebus",
+          "source": "sabine3"
+        },
+        {
+          "lon": 14,
+          "lat": -32.95,
+          "basis": "logged",
+          "date": "1840-03-06",
+          "ref": "Table I, Erebus",
+          "source": "sabine3"
+        },
+        {
+          "lon": 15.4,
+          "lat": -32.55,
+          "basis": "logged",
+          "date": "1840-03-07",
+          "ref": "Table I, Erebus",
+          "source": "sabine3"
+        },
+        {
+          "lon": 17,
+          "lat": -32.283,
+          "basis": "logged",
+          "date": "1840-03-08",
+          "ref": "Table I, Erebus",
+          "source": "sabine3"
+        },
+        {
+          "lon": 17.683,
+          "lat": -32.517,
+          "basis": "logged",
+          "date": "1840-03-09",
+          "ref": "Table I, Erebus",
+          "source": "sabine3"
+        },
+        {
+          "lon": 16.617,
+          "lat": -32.75,
+          "basis": "logged",
+          "date": "1840-03-10",
+          "ref": "Table I, Erebus",
+          "source": "sabine3"
+        },
+        {
+          "lon": 16.767,
+          "lat": -33.05,
+          "basis": "logged",
+          "date": "1840-03-11",
+          "ref": "Table I, Erebus",
+          "source": "sabine3"
+        },
+        {
+          "lon": 16.85,
+          "lat": -33.283,
+          "basis": "logged",
+          "date": "1840-03-12",
+          "ref": "Table I, Erebus",
+          "source": "sabine3"
+        },
+        {
+          "lon": 18.167,
+          "lat": -33.933,
+          "basis": "logged",
+          "date": "1840-03-13",
+          "ref": "Table I, Erebus",
+          "source": "sabine3"
+        },
+        {
+          "lon": 17.95,
+          "lat": -34.333,
+          "basis": "logged",
+          "date": "1840-03-14",
+          "ref": "Table I, Erebus",
+          "source": "sabine3"
+        },
+        {
+          "lon": 18.463,
+          "lat": -34.362,
           "basis": "shaping"
         },
         {
@@ -308,11 +1189,200 @@
           "basis": "shaping"
         },
         {
+          "lon": 18.512,
+          "lat": -34.237,
+          "basis": "shaping"
+        },
+        {
+          "lon": 18.45,
+          "lat": -35.233,
+          "basis": "logged",
+          "date": "1840-04-07",
+          "ref": "Table IV, Erebus",
+          "source": "sabine3"
+        },
+        {
+          "lon": 18.783,
+          "lat": -35.8,
+          "basis": "logged",
+          "date": "1840-04-08",
+          "ref": "Table IV, Erebus",
+          "source": "sabine3"
+        },
+        {
+          "lon": 19.317,
+          "lat": -36.067,
+          "basis": "logged",
+          "date": "1840-04-09",
+          "ref": "Table IV, Erebus",
+          "source": "sabine3"
+        },
+        {
+          "lon": 20.7,
+          "lat": -36.183,
+          "basis": "logged",
+          "date": "1840-04-10",
+          "ref": "Table IV, Erebus",
+          "source": "sabine3"
+        },
+        {
+          "lon": 21.333,
+          "lat": -36.583,
+          "basis": "logged",
+          "date": "1840-04-11",
+          "ref": "Table IV, Erebus",
+          "source": "sabine3"
+        },
+        {
+          "lon": 21.617,
+          "lat": -37.317,
+          "basis": "logged",
+          "date": "1840-04-12",
+          "ref": "Table IV, Erebus",
+          "source": "sabine3"
+        },
+        {
+          "lon": 21.5,
+          "lat": -38.217,
+          "basis": "logged",
+          "date": "1840-04-13",
+          "ref": "Table IV, Erebus",
+          "source": "sabine3"
+        },
+        {
+          "lon": 20.633,
+          "lat": -40.083,
+          "basis": "logged",
+          "date": "1840-04-14",
+          "ref": "Table IV, Erebus",
+          "source": "sabine3"
+        },
+        {
+          "lon": 22.367,
+          "lat": -40.483,
+          "basis": "logged",
+          "date": "1840-04-15",
+          "ref": "Table IV, Erebus",
+          "source": "sabine3"
+        },
+        {
           "lon": 25,
           "lat": -41.4,
           "basis": "logged",
           "date": "1840-04-16",
           "ref": "Vol. I, ch. III, 16 April 1840"
+        },
+        {
+          "lon": 26.633,
+          "lat": -41.967,
+          "basis": "logged",
+          "date": "1840-04-17",
+          "ref": "Table IV, Erebus",
+          "source": "sabine3"
+        },
+        {
+          "lon": 28.717,
+          "lat": -43.117,
+          "basis": "logged",
+          "date": "1840-04-18",
+          "ref": "Table IV, Erebus",
+          "source": "sabine3"
+        },
+        {
+          "lon": 31.1,
+          "lat": -44.317,
+          "basis": "logged",
+          "date": "1840-04-19",
+          "ref": "Table IV, Erebus",
+          "source": "sabine3"
+        },
+        {
+          "lon": 34.267,
+          "lat": -45.733,
+          "basis": "logged",
+          "date": "1840-04-20",
+          "ref": "Table IV, Erebus",
+          "source": "sabine3"
+        },
+        {
+          "lon": 37.233,
+          "lat": -47,
+          "basis": "logged",
+          "date": "1840-04-21",
+          "ref": "Table IV, Erebus",
+          "source": "sabine3"
+        },
+        {
+          "lon": 38.8,
+          "lat": -47,
+          "basis": "logged",
+          "date": "1840-04-22",
+          "ref": "Table IV, Erebus",
+          "source": "sabine3"
+        },
+        {
+          "lon": 42.683,
+          "lat": -46.767,
+          "basis": "logged",
+          "date": "1840-04-23",
+          "ref": "Table IV, Erebus",
+          "source": "sabine3"
+        },
+        {
+          "lon": 46.167,
+          "lat": -47.017,
+          "basis": "logged",
+          "date": "1840-04-24",
+          "ref": "Table IV, Erebus",
+          "source": "sabine3"
+        },
+        {
+          "lon": 50.867,
+          "lat": -46.683,
+          "basis": "logged",
+          "date": "1840-04-26",
+          "ref": "Table IV, Erebus",
+          "source": "sabine3"
+        },
+        {
+          "lon": 52.717,
+          "lat": -46.467,
+          "basis": "logged",
+          "date": "1840-04-28",
+          "ref": "Table IV, Erebus",
+          "source": "sabine3"
+        },
+        {
+          "lon": 52.433,
+          "lat": -46.483,
+          "basis": "logged",
+          "date": "1840-04-29",
+          "ref": "Table IV, Erebus",
+          "source": "sabine3"
+        },
+        {
+          "lon": 52.067,
+          "lat": -46.3,
+          "basis": "logged",
+          "date": "1840-04-30",
+          "ref": "Table IV, Erebus",
+          "source": "sabine3"
+        },
+        {
+          "lon": 52.017,
+          "lat": -46.417,
+          "basis": "logged",
+          "date": "1840-05-01",
+          "ref": "Table IV, Erebus",
+          "source": "sabine3"
+        },
+        {
+          "lon": 55.65,
+          "lat": -46.95,
+          "basis": "logged",
+          "date": "1840-05-02",
+          "ref": "Table IV, Erebus",
+          "source": "sabine3"
         },
         {
           "lon": 58.833,
@@ -323,8 +1393,24 @@
           "ref": "Vol. I, ch. III, 3 May 1840"
         },
         {
-          "lon": 69.063,
-          "lat": -48.637,
+          "lon": 62.983,
+          "lat": -47.683,
+          "basis": "logged",
+          "date": "1840-05-04",
+          "ref": "Table IV, Erebus",
+          "source": "sabine3"
+        },
+        {
+          "lon": 69.35,
+          "lat": -48.6,
+          "basis": "logged",
+          "date": "1840-05-07",
+          "ref": "Table IV, Erebus",
+          "source": "sabine3"
+        },
+        {
+          "lon": 69.088,
+          "lat": -48.687,
           "basis": "shaping"
         },
         {
@@ -377,6 +1463,14 @@
           "date": "1840-07-26",
           "ref": "Noon position in the transcribed log",
           "source": "log"
+        },
+        {
+          "lon": 93,
+          "lat": -47.05,
+          "basis": "logged",
+          "date": "1840-07-27",
+          "ref": "Inclinations, Erebus, July-August 1840",
+          "source": "sabine5"
         },
         {
           "lon": 97.12,
@@ -443,11 +1537,27 @@
           "source": "log"
         },
         {
+          "lon": 124.717,
+          "lat": -47.567,
+          "basis": "logged",
+          "date": "1840-08-05",
+          "ref": "Inclinations, Erebus, July-August 1840",
+          "source": "sabine5"
+        },
+        {
           "lon": 128.433,
           "lat": -46.733,
           "basis": "logged",
           "date": "1840-08-06",
           "ref": "Vol. I, ch. V, 6 August 1840"
+        },
+        {
+          "lon": 132,
+          "lat": -46.217,
+          "basis": "logged",
+          "date": "1840-08-07",
+          "ref": "Inclinations, Erebus, July-August 1840",
+          "source": "sabine5"
         },
         {
           "lon": 134.5,
@@ -457,18 +1567,42 @@
           "ref": "Vol. I, ch. V, 8 August 1840"
         },
         {
-          "lon": 147.375,
-          "lat": -43.625,
+          "lon": 139.317,
+          "lat": -45.283,
+          "basis": "logged",
+          "date": "1840-08-09",
+          "ref": "Inclinations, Erebus, July-August 1840",
+          "source": "sabine5"
+        },
+        {
+          "lon": 141.65,
+          "lat": -44.4,
+          "basis": "logged",
+          "date": "1840-08-10",
+          "ref": "Inclinations, Erebus, July-August 1840",
+          "source": "sabine5"
+        },
+        {
+          "lon": 142.633,
+          "lat": -44.267,
+          "basis": "logged",
+          "date": "1840-08-11",
+          "ref": "Inclinations, Erebus, July-August 1840",
+          "source": "sabine5"
+        },
+        {
+          "lon": 146.888,
+          "lat": -43.612,
           "basis": "shaping"
         },
         {
-          "lon": 147.462,
+          "lon": 147.288,
           "lat": -43.212,
           "basis": "shaping"
         },
         {
-          "lon": 147.388,
-          "lat": -42.937,
+          "lon": 147.288,
+          "lat": -43.112,
           "basis": "shaping"
         },
         {
@@ -540,10 +1674,28 @@
           "basis": "shaping"
         },
         {
-          "lon": 152.75,
+          "lon": 152.817,
           "lat": -45.55,
           "basis": "logged",
-          "ref": "Vol. I, ch. VI, November 1840"
+          "date": "1840-11-15",
+          "ref": "Declinations, Erebus",
+          "source": "sabine5"
+        },
+        {
+          "lon": 154.9,
+          "lat": -46.5,
+          "basis": "logged",
+          "date": "1840-11-16",
+          "ref": "Declinations, Erebus",
+          "source": "sabine5"
+        },
+        {
+          "lon": 160.933,
+          "lat": -49.7,
+          "basis": "logged",
+          "date": "1840-11-18",
+          "ref": "Declinations, Erebus",
+          "source": "sabine5"
         },
         {
           "lon": 166.227,
@@ -576,6 +1728,54 @@
           "place": "Perseverance Harbour, Campbell Island",
           "ref": "Vol. I, ch. VI",
           "coordSource": "wikidata"
+        },
+        {
+          "lon": 169.1,
+          "lat": -54.2,
+          "basis": "logged",
+          "date": "1840-12-18",
+          "ref": "Declinations, Erebus",
+          "source": "sabine5"
+        },
+        {
+          "lon": 169.633,
+          "lat": -55.367,
+          "basis": "logged",
+          "date": "1840-12-19",
+          "ref": "Declinations, Erebus",
+          "source": "sabine5"
+        },
+        {
+          "lon": 170.35,
+          "lat": -57.517,
+          "basis": "logged",
+          "date": "1840-12-21",
+          "ref": "Declinations, Erebus",
+          "source": "sabine5"
+        },
+        {
+          "lon": 170.917,
+          "lat": -59,
+          "basis": "logged",
+          "date": "1840-12-22",
+          "ref": "Declinations, Erebus",
+          "source": "sabine5"
+        },
+        {
+          "lon": 170.133,
+          "lat": -59.6,
+          "basis": "logged",
+          "date": "1840-12-23",
+          "ref": "Declinations, Erebus",
+          "source": "sabine5"
+        },
+        {
+          "lon": 170.4,
+          "lat": -60.167,
+          "basis": "logged",
+          "date": "1840-12-24",
+          "ref": "Declinations, Erebus",
+          "source": "sabine5"
         },
         {
           "lon": 170.4,
@@ -949,8 +2149,28 @@
           "ref": "Vol. I, ch. VIII, February 1841"
         },
         {
-          "lon": 170.625,
-          "lat": -71.125,
+          "lon": 170.888,
+          "lat": -71.862,
+          "basis": "shaping"
+        },
+        {
+          "lon": 170.788,
+          "lat": -71.762,
+          "basis": "shaping"
+        },
+        {
+          "lon": 170.763,
+          "lat": -71.712,
+          "basis": "shaping"
+        },
+        {
+          "lon": 170.538,
+          "lat": -71.487,
+          "basis": "shaping"
+        },
+        {
+          "lon": 170.438,
+          "lat": -71.387,
           "basis": "shaping"
         },
         {
@@ -1213,6 +2433,22 @@
           "source": "log"
         },
         {
+          "lon": 135.4,
+          "lat": -52.917,
+          "basis": "logged",
+          "date": "1841-04-01",
+          "ref": "Declinations, Erebus",
+          "source": "sabine5"
+        },
+        {
+          "lon": 136.917,
+          "lat": -51.2,
+          "basis": "logged",
+          "date": "1841-04-02",
+          "ref": "Declinations, Erebus",
+          "source": "sabine5"
+        },
+        {
           "lon": 140.6,
           "lat": -46.567,
           "basis": "logged",
@@ -1220,18 +2456,39 @@
           "date": "1841-04"
         },
         {
-          "lon": 147.388,
-          "lat": -43.462,
+          "lon": 143.5,
+          "lat": -44.867,
+          "basis": "logged",
+          "date": "1841-04-05",
+          "ref": "Declinations, Erebus",
+          "source": "sabine5"
+        },
+        {
+          "lon": 145.7,
+          "lat": -44.1,
+          "basis": "logged",
+          "date": "1841-04-06",
+          "ref": "Declinations, Erebus",
+          "source": "sabine5"
+        },
+        {
+          "lon": 146.913,
+          "lat": -43.587,
           "basis": "shaping"
         },
         {
-          "lon": 147.375,
-          "lat": -43.375,
+          "lon": 147.212,
+          "lat": -43.287,
           "basis": "shaping"
         },
         {
-          "lon": 147.462,
-          "lat": -43.237,
+          "lon": 147.288,
+          "lat": -43.212,
+          "basis": "shaping"
+        },
+        {
+          "lon": 147.288,
+          "lat": -43.112,
           "basis": "shaping"
         },
         {
@@ -1301,14 +2558,57 @@
           "basis": "shaping"
         },
         {
-          "lon": 147.938,
-          "lat": -43.237,
+          "lon": 148.313,
+          "lat": -43.137,
           "basis": "shaping"
         },
         {
-          "lon": 151.625,
-          "lat": -39.375,
-          "basis": "shaping"
+          "lon": 148.467,
+          "lat": -43,
+          "basis": "logged",
+          "date": "1841-07-08",
+          "ref": "Erebus and Terror, sailing in company",
+          "source": "sabine6"
+        },
+        {
+          "lon": 149.417,
+          "lat": -42.217,
+          "basis": "logged",
+          "date": "1841-07-09",
+          "ref": "Erebus and Terror, sailing in company",
+          "source": "sabine6"
+        },
+        {
+          "lon": 149.2,
+          "lat": -40.917,
+          "basis": "logged",
+          "date": "1841-07-10",
+          "ref": "Erebus and Terror, sailing in company",
+          "source": "sabine6"
+        },
+        {
+          "lon": 150.367,
+          "lat": -37.833,
+          "basis": "logged",
+          "date": "1841-07-11",
+          "ref": "Erebus and Terror, sailing in company",
+          "source": "sabine6"
+        },
+        {
+          "lon": 151.55,
+          "lat": -37.35,
+          "basis": "logged",
+          "date": "1841-07-12",
+          "ref": "Erebus and Terror, sailing in company",
+          "source": "sabine6"
+        },
+        {
+          "lon": 151.8,
+          "lat": -36.017,
+          "basis": "logged",
+          "date": "1841-07-13",
+          "ref": "Erebus and Terror, sailing in company",
+          "source": "sabine6"
         },
         {
           "lon": 151.313,
@@ -1335,11 +2635,51 @@
           "basis": "shaping"
         },
         {
+          "lon": 160.75,
+          "lat": -33.417,
+          "basis": "logged",
+          "date": "1841-08-08",
+          "ref": "Erebus and Terror, sailing in company",
+          "source": "sabine6"
+        },
+        {
           "lon": 164.3,
           "lat": -33.667,
           "basis": "logged",
           "date": "1841-08-09",
           "ref": "Vol. II, ch. II, 9 August 1841"
+        },
+        {
+          "lon": 166.5,
+          "lat": -33.733,
+          "basis": "logged",
+          "date": "1841-08-10",
+          "ref": "Erebus and Terror, sailing in company",
+          "source": "sabine6"
+        },
+        {
+          "lon": 167.583,
+          "lat": -33.533,
+          "basis": "logged",
+          "date": "1841-08-11",
+          "ref": "Erebus and Terror, sailing in company",
+          "source": "sabine6"
+        },
+        {
+          "lon": 169.5,
+          "lat": -32.883,
+          "basis": "logged",
+          "date": "1841-08-12",
+          "ref": "Erebus and Terror, sailing in company",
+          "source": "sabine6"
+        },
+        {
+          "lon": 171.833,
+          "lat": -33.933,
+          "basis": "logged",
+          "date": "1841-08-15",
+          "ref": "Erebus and Terror, sailing in company",
+          "source": "sabine6"
         },
         {
           "lon": 172,
@@ -1349,8 +2689,16 @@
           "ref": "Vol. II, ch. II, August 1841"
         },
         {
-          "lon": 173.038,
-          "lat": -34.412,
+          "lon": 172.75,
+          "lat": -34.333,
+          "basis": "logged",
+          "date": "1841-08-16",
+          "ref": "Erebus and Terror, sailing in company",
+          "source": "sabine6"
+        },
+        {
+          "lon": 173.013,
+          "lat": -34.387,
           "basis": "shaping"
         },
         {
@@ -1412,6 +2760,38 @@
           "basis": "logged",
           "date": "1841-11-25",
           "ref": "Vol. II, ch. V, 25 November 1841"
+        },
+        {
+          "lon": -177.45,
+          "lat": -39.05,
+          "basis": "logged",
+          "date": "1841-11-26",
+          "ref": "Declinations, Terror, in company with Erebus",
+          "source": "sabine6"
+        },
+        {
+          "lon": -176.917,
+          "lat": -40.633,
+          "basis": "logged",
+          "date": "1841-11-28",
+          "ref": "Declinations, Terror, in company with Erebus",
+          "source": "sabine6"
+        },
+        {
+          "lon": -176.5,
+          "lat": -41.55,
+          "basis": "logged",
+          "date": "1841-11-29",
+          "ref": "Declinations, Terror, in company with Erebus",
+          "source": "sabine6"
+        },
+        {
+          "lon": -176.917,
+          "lat": -43.617,
+          "basis": "logged",
+          "date": "1841-11-30",
+          "ref": "Declinations, Terror, in company with Erebus",
+          "source": "sabine6"
         },
         {
           "lon": -176.683,
@@ -3166,11 +4546,6 @@
           "basis": "shaping"
         },
         {
-          "lon": 18.463,
-          "lat": -34.187,
-          "basis": "shaping"
-        },
-        {
           "lon": 18.436,
           "lat": -34.193,
           "basis": "gazetteer",
@@ -3184,7 +4559,7 @@
     {
       "id": "homeward",
       "mode": "sea",
-      "certainty": "documented",
+      "certainty": "approximate",
       "source": "ross2",
       "waypoints": [
         {
@@ -3195,11 +4570,6 @@
           "place": "Simon's Bay, Cape of Good Hope",
           "ref": "Vol. II, ch. XIII, 30 April 1843",
           "coordSource": "wikidata"
-        },
-        {
-          "lon": 18.463,
-          "lat": -34.187,
-          "basis": "shaping"
         },
         {
           "lon": 18.488,

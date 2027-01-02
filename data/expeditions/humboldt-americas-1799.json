@@ -86,6 +86,12 @@
       "licence": "Public domain",
       "author": "Karl Bruhns and others, translated by J. and C. Lassell",
       "year": 1873
+    },
+    {
+      "id": "geonames",
+      "title": "GeoNames, place coordinates",
+      "url": "https://www.geonames.org/",
+      "licence": "CC BY 4.0"
     }
   ],
   "legs": [
@@ -3591,6 +3597,14 @@
           "coordSource": "wikidata"
         },
         {
+          "lon": -78.607,
+          "lat": -6.764,
+          "basis": "gazetteer",
+          "place": "Silver mines of Gualgayoc (Hualgayoc)",
+          "ref": "Bruhns, Life of Humboldt, vol. 1, pp. 324-325",
+          "coordSource": "geonames"
+        },
+        {
           "lon": -78.517,
           "lat": -7.157,
           "basis": "gazetteer",
@@ -3608,6 +3622,23 @@
           "source": "bruhns",
           "coordSource": "wikidata"
         },
+        {
+          "lon": -79.029,
+          "lat": -8.112,
+          "basis": "gazetteer",
+          "place": "Trujillo",
+          "ref": "Bruhns, Life of Humboldt, vol. 1, near p. 325",
+          "source": "bruhns",
+          "coordSource": "wikidata"
+        }
+      ]
+    },
+    {
+      "id": "desert-coast",
+      "mode": "land",
+      "certainty": "approximate",
+      "source": "bruhns",
+      "waypoints": [
         {
           "lon": -79.029,
           "lat": -8.112,

@@ -83,7 +83,7 @@
     {
       "id": "atlantic",
       "mode": "sea",
-      "certainty": "documented",
+      "certainty": "approximate",
       "source": "kotz",
       "waypoints": [
         {
@@ -451,7 +451,7 @@
     {
       "id": "pacific",
       "mode": "sea",
-      "certainty": "documented",
+      "certainty": "approximate",
       "source": "kotz",
       "waypoints": [
         {
