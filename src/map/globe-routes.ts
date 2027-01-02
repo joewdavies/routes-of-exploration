@@ -5,7 +5,7 @@ import { buildRibbon, FLOATS_PER_VERTEX, type Ribbon } from '../geo/ribbon.ts';
 import type { GlobeView } from '../geo/pick.ts';
 import { withoutRetraced } from '../geo/retrace.ts';
 import { eraOf } from '../data/eras.ts';
-import { CASING_COLOR, CASING_WIDTH, DASH, OPACITY, WIDTH, type Status } from './route-style.ts';
+import { CASING_COLOR, CASING_WIDTH, DASH, OPACITY, strokeOf, WIDTH, type Status } from './route-style.ts';
 
 /**
  * Draws on the globe what native line layers cannot:
@@ -250,7 +250,10 @@ export class GlobeRoutes {
       if (playing && !d.playbackOnly) continue;
       gl.uniform1f(uniforms.u_travelled, playing ? (this.travelled.get(d.leg) ?? 0) : FULL_LENGTH);
       if (pass === 'casing') stroke(d, CASING_WIDTH, CASING_COLOR, 1, DASH.documented);
-      else stroke(d, WIDTH[status], d.color, OPACITY[status], DASH[d.certainty]);
+      else {
+        const { width: lineWidth, opacity } = strokeOf(status, map.getZoom());
+        stroke(d, lineWidth, d.color, opacity, DASH[d.certainty]);
+      }
     }
     gl.bindVertexArray(null);
   }

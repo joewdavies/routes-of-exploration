@@ -6,7 +6,7 @@ import type { Routes } from '../data/types.ts';
 import { PLANES, toLngLat, type Plane } from '../geo/plane.ts';
 import { withoutRetraced } from '../geo/retrace.ts';
 import { coastline, decodeRing } from '../geo/rings.ts';
-import { byStatus, CASING_COLOR, CASING_WIDTH, colorExpression, dashExpression, OPACITY, WIDTH, type Status } from './route-style.ts';
+import { byStatus, byStatusAndZoom, CASING_COLOR, CASING_WIDTH, colorExpression, dashExpression, OPACITY, WIDTH, type Status } from './route-style.ts';
 
 export interface LandFile {
   land: number[][][];
@@ -119,7 +119,7 @@ function buildMap({ prefix, ground, coast: file, routes, ring, lines }: Drawing)
     layout: { 'line-join': 'round', ...(kind === 'broken' && { 'line-cap': ['match', ['get', 'certainty'], 'conjectural', 'round', 'butt'] }) },
     paint: { 'line-color': colorExpression, ...(kind === 'broken' && { 'line-dasharray': dashExpression }), ...paint },
   });
-  const base = { 'line-width': byStatus({ ...WIDTH, playing: WIDTH.faded }), 'line-opacity': byStatus({ ...OPACITY, selected: 0, playing: OPACITY.faded }) };
+  const base = { 'line-width': byStatusAndZoom({ ...WIDTH, playing: WIDTH.faded }, 'width'), 'line-opacity': byStatusAndZoom({ ...OPACITY, selected: 0, playing: OPACITY.faded }, 'opacity') };
   const selected = { 'line-width': WIDTH.selected, 'line-opacity': only({ selected: OPACITY.selected }) };
 
   return {

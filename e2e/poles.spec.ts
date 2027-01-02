@@ -7,15 +7,15 @@ test.use({ viewport: { width: 600, height: 600 } });
 
 const tap = (page: import('@playwright/test').Page, x: number, y: number) => page.evaluate(([x, y]) => window.atlas.pick(x, y), [x, y]);
 
-for (const deviceScaleFactor of [1, 2]) {
-  test.describe(`at ${deviceScaleFactor}x`, () => {
-    test.use({ deviceScaleFactor });
+for (const [deviceScaleFactor, hasTouch, zoom] of [[1, false, 1], [2, false, 1], [2, true, 1], [2, true, 2.5]] as const) {
+  test.describe(`at ${deviceScaleFactor}x and zoom ${zoom}${hasTouch ? ' on a phone' : ''}`, () => {
+    test.use({ deviceScaleFactor, hasTouch });
 
     test('native and polar sections of a solid line join without a seam', async ({ page }) => {
       await openWith(page, [{ points: [[90, -75], [90, -90]] }]);
       for (const status of ['normal', 'selected', 'faded'] as const) {
         await setAll(page, status);
-        await look(page, [90, -MERCATOR_LIMIT], 1);
+        await look(page, [90, -MERCATOR_LIMIT], zoom);
         const rows = await pixels(page, { x: 285, y: 270, width: 30, height: 60 });
         const [background] = rows[0];
         // Ink per row, and where its centre lies; a gap, overlap, width change or offset would show in either.
@@ -26,6 +26,27 @@ for (const deviceScaleFactor of [1, 2]) {
         expect(mean, status).toBeGreaterThan(20);
         for (const total of totals) expect(Math.abs(total - mean) / mean, status).toBeLessThan(0.06);
         expect(Math.max(...centres) - Math.min(...centres), status).toBeLessThan(0.35);
+      }
+    });
+  });
+}
+
+for (const hasTouch of [false, true]) {
+  test.describe(hasTouch ? 'on a phone' : 'on a computer', () => {
+    test.use({ hasTouch, deviceScaleFactor: 2 });
+
+    test(`routes are ${hasTouch ? 'quieter until the map is closer' : 'equally strong at every zoom'}`, async ({ page }) => {
+      // A solid leg is drawn by MapLibre, a dashed one by our own layer.
+      await openWith(page, [{ points: [[-10, 0], [10, 0]] }, { certainty: 'approximate', points: [[-10, -3], [10, -3]] }]);
+      const strength = async (zoom: number, lat: number) => {
+        await look(page, [0, lat], zoom);
+        const rows = await pixels(page, { x: 280, y: 290, width: 40, height: 20 });
+        return Math.max(...rows.flat().map((p) => p[0]));
+      };
+      for (const lat of [0, -3]) {
+        const gained = (await strength(3.5, lat)) - (await strength(1.5, lat));
+        if (hasTouch) expect(gained).toBeGreaterThan(15);
+        else expect(Math.abs(gained)).toBeLessThan(8);
       }
     });
   });
